@@ -1,5 +1,6 @@
 /* Hidden Ask/Prayer preview page (ask.html): hidden from nav and sitemap, on-device only,
-   tier detection order, consent before download, search-only answers and Scripture prayers. */
+   tier detection order, consent before any Gemini Nano session, availability and
+   download-cancel fallbacks, search-only answers and Scripture prayers. */
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
@@ -53,6 +54,186 @@ const read = (f) => fs.readFileSync(path.join(root, f), 'utf8');
   assert.strictEqual((await A.detectTier({ LanguageModel: { availability: async () => { throw new Error('x'); } } })).id, 'search');
   ['qwen4b', 'qwen17b', 'qwen06b', 'wasm'].forEach((id) => assert.ok(A.TIERS[id].mb > 0 && /\d/.test(A.TIERS[id].size), id + ' shows its download size'));
   assert.ok(src.indexOf('openConsent') > 0 && src.includes('Nothing downloads unless you choose Download'));
+  const readyNano = await A.detectTier({ LanguageModel: { availability: async () => 'available' } });
+  assert.strictEqual(readyNano.availability, 'available');
+  assert.strictEqual(readyNano.ready, true);
+  const downloading = await A.detectTier({ LanguageModel: { availability: async () => 'downloading' } });
+  assert.strictEqual(downloading.id, 'nano');
+  assert.strictEqual(downloading.availability, 'downloading');
+  assert.strictEqual(downloading.ready, false);
+  assert.strictEqual(dl.availability, 'downloadable');
+  const oldReady = await A.detectTier({ ai: { languageModel: { capabilities: async () => ({ available: 'readily' }) } } });
+  assert.strictEqual(oldReady.id, 'nano');
+  assert.strictEqual(oldReady.availability, 'available');
+  const oldDownload = await A.detectTier({ ai: { languageModel: { capabilities: async () => ({ available: 'after-download' }) } } });
+  assert.strictEqual(oldDownload.availability, 'downloadable');
+  assert.strictEqual(oldDownload.ready, false);
+  assert.strictEqual(A.normalizeNanoAvailability('no'), 'unavailable');
+  assert.strictEqual(A.normalizeNanoAvailability(''), 'unavailable');
+  assert.strictEqual(await A.readNanoAvailability(null), 'unavailable');
+  assert.strictEqual(await A.readNanoAvailability({ availability: async () => { throw new Error('x'); } }), 'unavailable');
+
+  // Gemini Nano session: only the fixed smoke prompt, with availability, progress, and cancel.
+  assert.strictEqual(A.SMOKE_PROMPT, 'Reply with ok.');
+  assert.ok(A.nanoStatusMessage({ ok: true }, 'Chrome built-in Gemini Nano').startsWith('On-device AI ready'));
+  assert.ok(A.nanoStatusMessage({ ok: false, reason: 'cancelled' }).includes('verse search'));
+  assert.ok(A.nanoStatusMessage({ ok: false, reason: 'unavailable' }).includes('not available'));
+  assert.ok(A.nanoStatusMessage({ ok: false, reason: 'failed' }).includes('could not start'));
+  assert.ok(A.nanoStatusMessage({ ok: false, reason: 'failed' }).includes('verse search'));
+
+  const yesAt = src.indexOf("consent = 'yes'");
+  const armAt = src.indexOf('armNano();');
+  assert.ok(yesAt > 0 && armAt > yesAt, 'the on-device session starts only after consent');
+  assert.strictEqual((src.match(/armNano\(\)/g) || []).length, 2, 'one definition and one call, from consent');
+  assert.strictEqual((src.match(/beginNanoSession\(/g) || []).length, 2, 'one definition and one call');
+  assert.ok(src.includes('downloadprogress') && src.includes('new AbortController'));
+  assert.ok(src.includes('On-device AI ready'));
+  assert.ok(src.includes('No AI was used.') && src.includes('Found by verse search on your device (no AI).'));
+  assert.ok(!src.includes('prompt(q') && !src.includes('prompt(raw') && !src.includes("prompt($('#askQ')"));
+  assert.ok(!read('sw.js').includes('ask.html') && !read('sw.js').includes('js/ask.js') && !read('sw.js').includes('css/ask.css'), 'ask page is not precached');
+
+  function nanoMock(state, hooks) {
+    hooks = hooks || {};
+    const api = {
+      created: 0,
+      prompted: [],
+      destroyed: 0,
+      availability: async () => hooks.availability || state,
+      async create(opts) {
+        api.created += 1;
+        api.opts = opts;
+        assert.strictEqual(typeof opts.monitor, 'function');
+        assert.ok(opts.signal, 'create takes an AbortSignal');
+        if (hooks.throwOnCreate) throw new Error('NotAllowedError');
+        if (hooks.monitor) opts.monitor({ addEventListener: hooks.monitor });
+        if (hooks.hangUntilAbort) {
+          return new Promise((resolve, reject) => {
+            opts.signal.addEventListener('abort', () => reject(Object.assign(new Error('aborted'), { name: 'AbortError' })));
+          });
+        }
+        return {
+          destroy() { api.destroyed += 1; },
+          prompt(text, promptOpts) {
+            if (hooks.oldPrompt && promptOpts) throw new Error('old api');
+            api.prompted.push(text);
+            if (hooks.abortInPrompt) {
+              return new Promise((resolve, reject) => {
+                promptOpts.signal.addEventListener('abort', () => reject(Object.assign(new Error('aborted'), { name: 'AbortError' })));
+                hooks.abortInPrompt();
+              });
+            }
+            if (hooks.promptError) return Promise.reject(new Error('prompt failed'));
+            return Promise.resolve(hooks.reply == null ? 'ok' : hooks.reply);
+          },
+        };
+      },
+    };
+    return api;
+  }
+
+  const secret = 'READER-QUESTION-must-not-be-sent';
+  const readyApi = nanoMock('available');
+  const ready = await A.beginNanoSession(readyApi, {
+    availability: 'available',
+    question: secret,
+  });
+  const readyResult = await ready.done;
+  assert.strictEqual(readyResult.ok, true);
+  assert.strictEqual(readyResult.reason, 'ready');
+  assert.strictEqual(readyResult.text, 'ok');
+  assert.strictEqual(readyApi.created, 1);
+  assert.deepStrictEqual(readyApi.prompted, [A.SMOKE_PROMPT]);
+  assert.strictEqual(readyApi.destroyed, 0, 'a ready session is kept');
+  assert.ok(!JSON.stringify(readyApi.prompted).includes(secret));
+  assert.deepStrictEqual(Object.keys(readyApi.opts).sort(), ['monitor', 'signal']);
+
+  const dlApi = nanoMock('downloadable', {
+    monitor(type, fn) {
+      if (type !== 'downloadprogress') return;
+      fn({ loaded: 0 });
+      fn({ loaded: 0.4 });
+      fn({ loaded: 1.8 });
+      fn({ loaded: -3 });
+      fn(null);
+    },
+  });
+  const loads = [];
+  const dlSession = A.beginNanoSession(dlApi, { availability: 'downloading', onProgress(n) { loads.push(n); } });
+  const dlResult = await dlSession.done;
+  assert.strictEqual(dlResult.ok, true);
+  assert.strictEqual(dlResult.availability, 'downloadable');
+  assert.deepStrictEqual(loads, [0, 0.4, 1, 0, 0]);
+  assert.strictEqual(dlApi.created, 1);
+
+  let blocked = 0;
+  const unavailableApi = {
+    availability: async () => 'unavailable',
+    create() { blocked += 1; return { prompt: async () => 'ok' }; },
+  };
+  const blockedResult = await (await A.beginNanoSession(unavailableApi, { availability: 'unavailable' })).done;
+  assert.strictEqual(blockedResult.ok, false);
+  assert.strictEqual(blockedResult.reason, 'unavailable');
+  assert.strictEqual(blocked, 0, 'unavailable must not call create');
+  const noHint = await (await A.beginNanoSession(unavailableApi, {})).done;
+  assert.strictEqual(noHint.reason, 'unavailable');
+  assert.strictEqual(blocked, 0);
+
+  const stale = nanoMock('unavailable', { availability: 'unavailable' });
+  const staleResult = await (await A.beginNanoSession(stale, { availability: 'downloadable' })).done;
+  assert.strictEqual(stale.created, 1, 'a click-time downloadable state still creates when a later read says unavailable');
+  assert.strictEqual(staleResult.ok, true);
+
+  const oldApi = {
+    capabilities: async () => ({ available: 'after-download' }),
+    create(opts) {
+      opts.monitor({ addEventListener() {} });
+      return { prompt(text) { return text; } };
+    },
+  };
+  const oldResult = await (await A.beginNanoSession(oldApi, {})).done;
+  assert.strictEqual(oldResult.ok, true);
+  assert.strictEqual(oldResult.text, A.SMOKE_PROMPT);
+
+  const legacyPrompt = nanoMock('available', { oldPrompt: true });
+  const legacyResult = await (await A.beginNanoSession(legacyPrompt, { availability: 'readily' })).done;
+  assert.strictEqual(legacyResult.ok, true);
+  assert.deepStrictEqual(legacyPrompt.prompted, [A.SMOKE_PROMPT]);
+
+  const emptyApi = nanoMock('available', { reply: '   ' });
+  const emptyResult = await (await A.beginNanoSession(emptyApi, { availability: 'available' })).done;
+  assert.strictEqual(emptyResult.ok, false);
+  assert.strictEqual(emptyResult.reason, 'failed');
+  assert.strictEqual(emptyApi.destroyed, 1);
+
+  const boom = nanoMock('available', { promptError: true });
+  const boomResult = await (await A.beginNanoSession(boom, { availability: 'available' })).done;
+  assert.strictEqual(boomResult.reason, 'failed');
+  assert.strictEqual(boom.destroyed, 1);
+
+  const denied = nanoMock('downloadable', { throwOnCreate: true });
+  const deniedResult = await (await A.beginNanoSession(denied, { availability: 'downloadable' })).done;
+  assert.strictEqual(deniedResult.ok, false);
+  assert.strictEqual(deniedResult.reason, 'failed');
+
+  const missing = { availability: async () => 'available' };
+  const missingResult = await (await A.beginNanoSession(missing, { availability: 'available' })).done;
+  assert.strictEqual(missingResult.reason, 'failed');
+
+  const hang = nanoMock('downloading', { hangUntilAbort: true });
+  const hangHandle = A.beginNanoSession(hang, { availability: 'downloading' });
+  hangHandle.abort();
+  const hangResult = await hangHandle.done;
+  assert.strictEqual(hangResult.ok, false);
+  assert.strictEqual(hangResult.reason, 'cancelled');
+  assert.strictEqual(hang.prompted.length, 0);
+
+  let abortHandle;
+  const mid = nanoMock('available', { abortInPrompt() { abortHandle.abort(); } });
+  abortHandle = A.beginNanoSession(mid, { availability: 'available' });
+  const midResult = await abortHandle.done;
+  assert.strictEqual(midResult.reason, 'cancelled');
+  assert.strictEqual(mid.destroyed, 1);
+  assert.deepStrictEqual(mid.prompted, [A.SMOKE_PROMPT]);
 
   // Search-only answers from this site's own published verses.
   const cat = JSON.parse(read('data/books.json'));
