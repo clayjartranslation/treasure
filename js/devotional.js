@@ -160,7 +160,7 @@
           ? Devo.formatLong(now)
           : Devo.formatKey(selected.date);
         document.getElementById('entryTitle').textContent = selected.title;
-        document.getElementById('entryText').textContent = selected.text;
+        document.getElementById('entryText').textContent = String(selected.text || '').replace(/\{[a-z]+\}/g, '');
         var caption = document.getElementById('entryRef');
         caption.replaceChildren();
         var href = readHref(selected);
