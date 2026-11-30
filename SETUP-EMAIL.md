@@ -89,7 +89,7 @@ A live run (the print switch off) still emails only people whose local time is 4
 
 ## What the daily send does
 
-GitHub starts a job at the top of every hour, with extra runs around 4–6 AM Eastern. The script emails only confirmed subscribers whose local time is 4:00 AM or later and who have not already received that local date’s reading. The reading itself is the one for the reader’s local date. If a time zone is missing or invalid, America/New_York is used.
+GitHub starts a job at the top of every hour, with extra runs around 4–6 AM Eastern. The script emails only confirmed subscribers whose local time is 4:00 AM or later and who have not already received that local date’s reading. The reading itself is the one for the reader’s local date. If a subscriber’s time zone belongs to Canada, the United Kingdom, Australia, the Philippines, Nigeria, India, Mexico, or Brazil, and that local date is one of that country’s national patriotic days (independence, national day, remembrance, flag day, or republic day), the email uses that country’s patriotic devotional instead of the ordinary daily one. The website calendar stays on the ordinary daily reading. Christian holidays such as Christmas and Easter keep the daily devotional. United States subscribers are unchanged. Time zones that are not in those eight countries default to the ordinary daily reading. If a time zone is missing or invalid, America/New_York is used.
 
 The signup form posts a hidden `TIMEZONE` field. If the hosted Brevo form has no matching `TIMEZONE` attribute field, Brevo may ignore that value, and those readers are emailed at 4:00 Eastern until the time zone is stored. The send job creates the `TIMEZONE` and `LAST_DEVO_DATE` attributes if they are missing.
 

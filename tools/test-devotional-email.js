@@ -521,6 +521,58 @@ async function asyncChecks() {
     assert.match(logs.join('\n'), /Nothing is sent/);
     assert.ok(logs.join('\n').includes(entry.text));
   });
+
+  logs.length = 0;
+  code = await mail.run({
+    EVENT_NAME: 'schedule',
+    PREVIEW_DATES: '2027-07-01,2027-01-26,2026-12-30',
+    BREVO_API_KEY: 'secret-key',
+    BREVO_LIST_ID: '4',
+    BREVO_SENDER_EMAIL: 'news@example.com'
+  }, { log });
+  check('PREVIEW_DATES prints regional groups and sends no email', () => {
+    assert.strictEqual(code, 0);
+    assert.match(logs.join('\n'), /Preview \(no email is sent\)/);
+    assert.match(logs.join('\n'), /Canada Day/);
+    assert.match(logs.join('\n'), /Republic Day/);
+    assert.match(logs.join('\n'), /Rizal Day/);
+    assert.ok(!logs.join('\n').includes('secret-key'));
+  });
+
+  logs.length = 0;
+  let drySendCalls = 0;
+  code = await mail.run({
+    EVENT_NAME: 'schedule',
+    DRY_RUN: 'true',
+    DEVOTIONAL_NOW: '2027-07-01T12:05:00Z',
+    BREVO_API_KEY: 'secret-key',
+    BREVO_LIST_ID: '4',
+    BREVO_SENDER_EMAIL: 'news@example.com'
+  }, {
+    log,
+    request: mockRequest({
+      'POST': async (key, method, url) => {
+        if (url.startsWith('/contacts/attributes/')) return { ok: true, status: 201, json: {}, text: '' };
+        drySendCalls += 1;
+        throw new Error('dry run must not send ' + url);
+      },
+      'GET': async (key, method, url) => {
+        if (url.startsWith('/contacts?')) return { ok: true, status: 200, json: { contacts: [
+          { email: 'toronto@example.com', attributes: { TIMEZONE: 'America/Toronto' } },
+          { email: 'ny@example.com', attributes: { TIMEZONE: 'America/New_York' } }
+        ] }, text: '' };
+        if (url.startsWith('/smtp/blockedContacts')) return { ok: true, status: 200, json: { contacts: [] }, text: '' };
+        throw new Error('unexpected GET ' + url);
+      }
+    })
+  });
+  check('dry run on Canada Day uses the regional devotional and sends nothing', () => {
+    assert.strictEqual(code, 0);
+    assert.strictEqual(drySendCalls, 0);
+    assert.match(logs.join('\n'), /Nothing is sent/i);
+    assert.match(logs.join('\n'), /Canada Day/);
+    assert.match(logs.join('\n'), /Joyful Is the Country/);
+  });
 }
 
 asyncChecks().then(() => {
