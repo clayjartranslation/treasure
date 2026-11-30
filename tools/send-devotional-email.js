@@ -25,11 +25,15 @@
         TEST_EMAIL=address sends today's devotional only to that address
         through Brevo transactional mail. The list is not emailed, and
         LAST_CTB_DEVO_DATE is not updated.
-        DEVOTIONAL_NOW or NOW=ISO-8601 is a test clock. The workflow does not set it. */
+        DEVOTIONAL_NOW or NOW=ISO-8601 is a test clock. The workflow does not set it.
+        PREVIEW_DATES=YYYY-MM-DD,YYYY-MM-DD prints, for each date, which
+        country groups would receive the daily or a regional patriotic
+        devotional. Nothing is sent. Christian holidays keep the daily. */
 'use strict';
 
 const fs = require('fs');
 const path = require('path');
+const regionalDays = require('./regional-days');
 
 const ROOT = path.join(__dirname, '..');
 const COPYRIGHT = 'Devotionals © 2026 Jose Santiago. All rights reserved.';
@@ -274,8 +278,12 @@ function esc(s) {
   return String(s == null ? '' : s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
 }
 
-function campaignName(isoDate) {
-  return 'CTB devotional ' + isoDate;
+function campaignName(isoDate, entry) {
+  const base = 'CTB devotional ' + isoDate;
+  if (entry && entry.regional && entry.holidayName) {
+    return base + ' (' + entry.holidayName + ')';
+  }
+  return base;
 }
 
 function unsubscribeUrl(email) {
@@ -308,20 +316,34 @@ function escapeHtml(value) {
   }[ch]));
 }
 
-function pageUrl(key) {
+function pageUrl(key, entry) {
+  if (entry && entry.regional) return SITE;
   return SITE + '?d=' + encodeURIComponent(key);
+}
+
+function loadRegionalData(deps) {
+  if (deps && deps.regional) return regionalDays.attachIndex(deps.regional);
+  return regionalDays.attachIndex(regionalDays.loadRegional());
+}
+
+function chooseForZone(entries, isoDate, timeZone, deps) {
+  return regionalDays.chooseEntry(entries, isoDate, timeZone, loadRegionalData(deps), findEntry);
 }
 
 function buildEmail(entry, isoDate, unsub) {
   const key = entry.date;
-  const url = pageUrl(key);
-  const when = longDate(isoDate);
+  const url = pageUrl(key, entry);
+  const when = (entry.regional && entry.holidayName)
+    ? entry.holidayName + ' · ' + longDate(isoDate)
+    : longDate(isoDate);
   const title = String(entry.title || '').trim();
   const ref = String(entry.reference || '').trim();
   const verse = String(entry.text || '').replace(/\{[a-z]+\}/g, '');
   const reflection = String(entry.reflection || '');
   const prayer = String(entry.prayer || '');
-  const subject = 'Daily devotional: ' + title;
+  const subject = (entry.regional && entry.holidayName)
+    ? entry.holidayName + ': ' + title
+    : 'Daily devotional: ' + title;
   const unsubLink = unsub || unsubscribeUrl('');
   const image = pickDevotionalImage(entry);
   const verseHtml = escapeHtml(verse).replace(/\n/g, '<br>\n');
@@ -390,7 +412,7 @@ function buildEmail(entry, isoDate, unsub) {
 </html>`;
   const preview = String(verse).split('\n')[0].slice(0, 140);
   return {
-    name: campaignName(isoDate),
+    name: campaignName(isoDate, entry),
     subject,
     previewText: preview,
     preview,
@@ -710,6 +732,11 @@ async function run(env, deps) {
 
   const secrets = testing ? readTransactionalSecrets(env) : readSecrets(env);
   const entries = (deps && deps.load ? deps.load() : (deps && deps.loadEntries ? deps.loadEntries() : loadDevotionals()));
+  const previewDates = regionalDays.parsePreviewDates(env);
+  if (previewDates.length) {
+    log(regionalDays.formatPreview(previewDates, entries, loadRegionalData(deps), findEntry));
+    return 0;
+  }
 
   if (testing) {
     const entry = findEntry(entries, ny.key);
@@ -835,16 +862,32 @@ async function run(env, deps) {
 
   if (dry) {
     log('Dry run for ' + stamp + '. The counts above were loaded from the list. Nothing is sent, and LAST_CTB_DEVO_DATE is not updated.');
-    const previewGroup = dueGroups(groups)[0];
-    const previewDate = previewGroup ? previewGroup.localDate : ny.isoDate;
-    const previewKey = previewGroup ? previewGroup.key : ny.key;
-    const previewEntry = findEntry(entries, previewKey);
-    if (!previewEntry) {
-      log('No devotional is written for ' + previewKey + ' (' + previewDate + ').');
+    const ready = dueGroups(groups);
+    let previewGroup = null;
+    let previewPick = null;
+    ready.forEach((group) => {
+      const picked = chooseForZone(entries, group.localDate, group.timeZone, deps);
+      if (!picked.entry) {
+        log(group.timeZone + ': no devotional for ' + group.localDate);
+        return;
+      }
+      if (picked.regional) {
+        log(group.timeZone + ': ' + picked.holidayName + ' — "' + picked.entry.title + '"');
+      } else {
+        log(group.timeZone + ': daily — "' + picked.entry.title + '"');
+      }
+      if (!previewPick) {
+        previewGroup = group;
+        previewPick = picked;
+      }
+    });
+    if (!previewPick || !previewPick.entry) {
+      if (!ready.length) log('No subscribers are due this run.');
       return 0;
     }
-    const email = buildEmail(previewEntry, previewDate, unsubscribeUrl(''));
-    log('Sample for ' + (previewGroup ? previewGroup.timeZone : DEFAULT_TZ) + ' on ' + previewDate + ':');
+    const previewDate = previewGroup.localDate;
+    const email = buildEmail(previewPick.entry, previewDate, unsubscribeUrl(''));
+    log('Sample for ' + previewGroup.timeZone + ' on ' + previewDate + ':');
     log('Campaign: ' + email.name);
     log('Subject: ' + email.subject);
     log('--- plain text ---');
@@ -862,10 +905,14 @@ async function run(env, deps) {
 
   let totalSent = 0;
   for (const group of ready) {
-    const entry = findEntry(entries, group.key);
+    const picked = chooseForZone(entries, group.localDate, group.timeZone, deps);
+    const entry = picked.entry;
     if (!entry) {
       log('No devotional is written for ' + group.key + ' (' + group.localDate + ') in ' + group.timeZone + '. Skipping that group.');
       continue;
+    }
+    if (picked.regional) {
+      log('Using the ' + picked.holidayName + ' devotional for ' + entry.countryName + ' in ' + group.timeZone + '.');
     }
     const email = buildEmail(entry, group.localDate, unsubscribeUrl(''));
     const result = await sendTransactionalBatch(secrets.apiKey, secrets.sender, email, group.recipients, request);
@@ -922,6 +969,9 @@ module.exports = {
   forTestSend,
   findEntry,
   chooseEntry,
+  chooseForZone,
+  loadRegionalData,
+  pageUrl,
   usable,
   buildMessage,
   loadDevotionals,
