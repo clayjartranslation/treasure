@@ -16,8 +16,27 @@
   var CJT_REC = 'https://huggingface.co/datasets/pdoggjoe/clay-jar-translation-audio/resolve/main/';
   var CTB_REC = 'https://huggingface.co/datasets/pdoggjoe/clay-jar-treasure-audio/resolve/main/';
   var REC_FALLBACK = { drama_f: 'af_heart', drama_m: 'am_michael' };
+  var BIAY_NARRATION_KEY = 'ctb-biay-narration';
+  var NARRATION_LABELS = { drama: 'Dramatized audio', drama_f: 'Dramatized audio (female narrator)', drama_m: 'Dramatized audio (male narrator)', af_heart: 'Female narrator', am_michael: 'Male narrator' };
+  var sessionNarration = null;
+  function normalizeNarration(value) {
+    return value === 'af_heart' || value === 'am_michael' ? value : 'drama';
+  }
+  function narrationChoices(value) {
+    var choice = normalizeNarration(value);
+    return choice === 'drama' ? ['drama_f', 'drama_m', 'af_heart', 'am_michael'] : [choice];
+  }
+  function readBiayNarration() {
+    if (sessionNarration !== null) return sessionNarration;
+    try { return normalizeNarration(localStorage.getItem(BIAY_NARRATION_KEY)); }
+    catch (e) { return 'drama'; }
+  }
+  function saveBiayNarration(value) {
+    sessionNarration = normalizeNarration(value);
+    try { localStorage.setItem(BIAY_NARRATION_KEY, sessionNarration); } catch (e) {}
+  }
   var SETTINGS_KEY = { cjt: 'cjt-settings', ctb: 'ctb-settings' };
-  var CACHE_VERSION = 'ctb-v102';
+  var CACHE_VERSION = 'ctb-v103';
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function nyToday(now) {
@@ -321,8 +340,8 @@
   }
 
   function textSource(site, info, seg) {
-    if (info && info.source) return info.source;
-    if (site === 'ctb' && seg && seg.ctbPublished) return 'ctb';
+    // Treasure Bible pages never render a different edition.
+    if (site === 'ctb') return 'ctb';
     return 'cjt';
   }
 
@@ -355,8 +374,10 @@
   function readSettings(site) {
     try {
       var raw = JSON.parse(localStorage.getItem(SETTINGS_KEY[site] || 'cjt-settings') || '{}');
-      return raw && typeof raw === 'object' ? raw : {};
-    } catch (e) { return {}; }
+      raw = raw && typeof raw === 'object' ? raw : {};
+      if (site === 'ctb') raw.biayNarr = readBiayNarration();
+      return raw;
+    } catch (e) { return site === 'ctb' ? { biayNarr: readBiayNarration() } : {}; }
   }
 
   function chosenVoice(settings, recIndex) {
@@ -413,7 +434,7 @@
 
     function recBase(which) { return which === 'ctb' ? CTB_REC : CJT_REC; }
     function bookUrl(which, id) {
-      if (which === 'cjt' && site === 'ctb') return '../data/books/' + id + '.json';
+      if (site === 'ctb' && which !== 'ctb') throw new Error('Treasure Bible edition only');
       return 'data/books/' + id + '.json';
     }
 
@@ -439,7 +460,7 @@
       if (!voice || !window.crypto || !crypto.subtle) return null;
       var idx = await loadIndex(which);
       var v = voice;
-      if (!indexHas(idx, v, seg.book, seg.ch) && REC_FALLBACK[v]) v = REC_FALLBACK[v];
+      if (site !== 'ctb' && !indexHas(idx, v, seg.book, seg.ch) && REC_FALLBACK[v]) v = REC_FALLBACK[v];
       var want = wantedHash(idx, v, seg.book, seg.ch);
       if (!want) return null;
       var book = await loadBook(which, seg.book);
@@ -475,26 +496,31 @@
     }
 
     async function resolveAudio(seg, settings) {
-      var key = [site, seg.book, seg.ch, seg.startV, seg.endV, (settings && settings.narr) || ''].join(':');
+      var choice = site === 'ctb' ? normalizeNarration(settings && settings.biayNarr) : ((settings && settings.narr) || '');
+      var key = [site, seg.book, seg.ch, seg.startV, seg.endV, choice].join(':');
       if (audioCache[key]) return audioCache[key];
       var p = (async function () {
-        var cjtIdx = await loadIndex('cjt');
-        var ctbIdx = site === 'ctb' ? await loadIndex('ctb') : null;
-        var voiceCtb = chosenVoice(settings, ctbIdx);
-        var voiceCjt = chosenVoice(settings, cjtIdx);
-        var tryCtb = site === 'ctb' && seg.ctbPublished;
-        if (tryCtb) {
-          var ctb = await resolveOne(seg, 'ctb', voiceCtb || voiceCjt);
-          if (ctb) return ctb;
+        if (site === 'ctb') {
+          if (!seg.ctbPublished) return null;
+          var voices = narrationChoices(choice);
+          for (var n = 0; n < voices.length; n++) {
+            var info = null;
+            try { info = await resolveOne(seg, 'ctb', voices[n]); } catch (e) {}
+            if (info) {
+              info.narrationLabel = NARRATION_LABELS[info.voice];
+              info.narrationFallback = choice === 'drama' && !/^drama_/.test(info.voice);
+              return info;
+            }
+          }
+          return null;
         }
-        var cjt = await resolveOne(seg, 'cjt', voiceCjt || voiceCtb);
-        if (cjt) {
-          if (tryCtb) cjt.fellBackToCjt = true;
-          return cjt;
-        }
-        return null;
+        var idx = await loadIndex('cjt');
+        return resolveOne(seg, 'cjt', chosenVoice(settings, idx));
       })();
       audioCache[key] = p;
+      // Failed lookups can be retried after a new recording is published.
+      p.then(function (info) { if (!info && audioCache[key] === p) delete audioCache[key]; },
+        function () { if (audioCache[key] === p) delete audioCache[key]; });
       return p;
     }
 
@@ -574,16 +600,12 @@
       var which = textSource(site, info, seg);
       return loadBook(which, seg.book).then(function (book) {
         if (tok !== player.token) return { stale: true };
-        if ((!book || !chapterVerseCount(book, seg.ch)) && which !== 'cjt') return loadBook('cjt', seg.book).then(function (fb) {
-          return tok !== player.token ? { stale: true } : fb;
-        });
         return book;
       }).then(function (book) {
         if (tok !== player.token || (book && book.stale)) return;
         var html = portionScripture(book, seg.ch, seg.startV, seg.endV, {
           label: seg.label,
-          kindLabel: seg.kindLabel,
-          fellBack: !!(info && info.fellBackToCjt)
+          kindLabel: seg.kindLabel
         });
         pane.innerHTML = html || '<p class="muted">The text for this portion could not be loaded.</p>';
         pane.hidden = false;
@@ -712,8 +734,11 @@
         if (info) {
           player.i = i;
           if (info.usedFullChapter) player.usedFullChapter = true;
-          if (info.fellBackToCjt) {
-            player.fallbackNotes.push(seg.label + ' is playing from the Clay Jar Translation recording.');
+          player.fallbackNotes = [];
+          if (info.narrationLabel) {
+            player.fallbackNotes.push(info.narrationFallback ?
+              'No matching dramatized recording for this passage yet. Playing the Treasure Bible with the ' + info.narrationLabel.toLowerCase() + '.' :
+              'Treasure Bible · ' + info.narrationLabel + '.');
           }
           var audio = ensureAudio();
           var start = fromStart === false ? (audio.currentTime || info.start || 0) : (info.start || 0);
@@ -926,12 +951,48 @@
       playIndex(i, true);
     }
 
+    function attachNarrationSettings() {
+      if (site !== 'ctb') return;
+      var button = document.getElementById('biaySettingsBtn');
+      var panel = document.getElementById('biaySettings');
+      var select = document.getElementById('biayNarration');
+      var done = document.getElementById('biaySettingsDone');
+      if (!button || !panel || !select || !done) return;
+      function setOpen(open) {
+        panel.hidden = !open;
+        button.setAttribute('aria-expanded', String(open));
+        if (open) select.focus();
+        else button.focus();
+      }
+      select.value = readBiayNarration();
+      button.disabled = false;
+      button.addEventListener('click', function () { setOpen(panel.hidden); });
+      done.addEventListener('click', function () { setOpen(false); });
+      panel.addEventListener('keydown', function (event) { if (event.key === 'Escape') setOpen(false); });
+      select.addEventListener('change', function () {
+        saveBiayNarration(select.value);
+        var wasPlaying = player.playing;
+        var hasStarted = player.audio && (player.audio.getAttribute('data-src') || player.advancing);
+        player.fallbackNotes = [];
+        if (hasStarted) {
+          // A new narrator has different verse timings: restart this portion, never reuse its old playhead.
+          if (wasPlaying) playIndex(player.i, true);
+          else { stopPlay(); player.retry = true; }
+        }
+        var hint = document.getElementById('biayNarrationSelected');
+        if (hint) hint.textContent = 'Narration: ' + NARRATION_LABELS[readBiayNarration()];
+      });
+    }
+
     function attachPlayer(playlist) {
       player.list = playlist;
       player.i = 0;
       ensureAudio();
       var playDay = document.getElementById('biayPlayDay');
-      if (playDay) playDay.addEventListener('click', function () { startFrom(null); });
+      if (playDay) {
+        playDay.disabled = !playlist.length;
+        playDay.addEventListener('click', function () { startFrom(null); });
+      }
       var toggle = document.getElementById('biayToggle');
       if (toggle) toggle.addEventListener('click', function () { if (player.playing) pausePlay(); else resumePlay(); });
       var prev = document.getElementById('biayPrev');
@@ -950,6 +1011,7 @@
         '<audio id="biayAudio" preload="auto" playsinline hidden></audio>' +
         '<button type="button" class="btn primary" id="biayPlayDay">Play today’s readings</button>' +
         '<p class="muted" id="biayPlayHint">As the recording plays, the words of that portion appear below, and the verse being read is marked.</p>' +
+        (site === 'ctb' ? '<p class="muted" id="biayNarrationSelected">Narration: ' + esc(NARRATION_LABELS[readBiayNarration()]) + '</p>' : '') +
         '<p class="muted" id="biayPlayerVersion">Player ' + CACHE_VERSION + '</p>' +
         '<div class="biay-scripture" id="biayScripture" hidden></div>' +
         '<div class="biay-player-bar" id="biayPlayerBar" hidden>' +
@@ -977,7 +1039,7 @@
       function link(p) {
         var path = '#/read/' + encodeURIComponent(p.book) + '/' + p.ch + (p.v > 1 ? '/' + p.v : '');
         if (site === 'ctb' && !(done[p.book] && done[p.book][p.ch])) {
-          return '<a href="../' + path + '" title="Not yet in the Clay Jar Treasure Bible; opens the Clay Jar Translation">' + esc(p.label) + '</a> <small class="muted">(Clay Jar Translation)</small>';
+          return esc(p.label) + ' <small class="muted">(Treasure Bible translation not yet available)</small>';
         }
         return '<a href="./' + path + '">' + esc(p.label) + '</a>';
       }
@@ -998,29 +1060,33 @@
         });
       });
       var loads = Object.keys(needed).map(function (id) {
-        var items = needed[id];
-        var hasCtb = site === 'ctb' && done[id] && Object.keys(done[id]).length > 0;
-        if (!hasCtb) {
-          return loadBook('cjt', id).then(function (bk) { return [id, bk]; });
-        }
-        return loadBook('ctb', id).then(function (ctbBk) {
-          if (!bookNeedsFallback(ctbBk, items)) return [id, ctbBk];
-          return loadBook('cjt', id).then(function (cjtBk) {
-            return [id, mergeBooks(ctbBk, cjtBk)];
-          });
+        return loadBook(site === 'ctb' ? 'ctb' : 'cjt', id).then(function (bk) {
+          if (site === 'ctb' && bk) {
+            bk = Object.assign({}, bk, { chapters: (bk.chapters || []).filter(function (chapter) { return !!(done[id] && done[id][chapter.n]); }) });
+          }
+          return [id, bk];
         });
       });
       return Promise.all(loads).then(function (pairs) {
         var booksById = {};
         pairs.forEach(function (pair) { if (pair[1]) booksById[pair[0]] = pair[1]; });
+        var unavailable = [];
+        if (site === 'ctb') KINDS.forEach(function (k) {
+          (day[k[0]] || []).forEach(function (p) {
+            if (bookNeedsFallback(booksById[p.book], [p])) unavailable.push(p.label);
+          });
+        });
+        var playlist = dayPlaylist(day, booksById, cat);
+        playlist.forEach(function (seg) { seg.ctbPublished = !!(done[seg.book] && done[seg.book][seg.ch]); });
         var html = '<section class="card biay-today" aria-labelledby="biayDay">' +
           '<p class="eyebrow">' + (isToday ? 'Today' : 'Day ' + (idx + 1) + ' of 365') + '</p>' +
           '<h2 id="biayDay">' + esc(niceDate(key, now.year)) + '</h2>' +
           (key === '02-29' ? '<p class="muted">Leap day: read the February 28 portion again, or catch up on a day you missed.</p>' : '') +
           '<ul class="biay-portions">' + portionGroups(day, cat).map(function (g) {
             return '<li><strong>' + esc(g.kindLabel) + ':</strong> ' + g.items.map(link).join('; ') +
-              ' <button type="button" class="btn biay-play-part" data-biay-play="' + g.kind + '">Play from here</button></li>';
+              (playlist.some(function (seg) { return seg.kind === g.kind; }) ? ' <button type="button" class="btn biay-play-part" data-biay-play="' + g.kind + '">Play from here</button>' : '') + '</li>';
           }).join('') + '</ul>' +
+          (unavailable.length ? '<p class="muted">Treasure Bible text not yet available for all of: ' + esc(unavailable.join('; ')) + '. No other translation will be substituted.</p>' : '') +
           playerMarkup() +
           '<p class="biay-nav"><a class="btn" href="?d=' + prev + '">← ' + esc(shortDate(prev)) + '</a> ' +
           (isToday ? '' : '<a class="btn" href="bible-in-a-year.html">Today</a> ') +
@@ -1037,11 +1103,8 @@
         }
         main.innerHTML = html;
         main.removeAttribute('aria-busy');
-        var playlist = dayPlaylist(day, booksById, cat);
-        playlist.forEach(function (s) {
-          s.ctbPublished = !!(done[s.book] && done[s.book][s.ch]);
-        });
         attachPlayer(playlist);
+        attachNarrationSettings();
         // Warm the first few audio lookups so a tap can start promptly.
         var settings = readSettings(site);
         playlist.slice(0, 3).forEach(function (s) { resolveAudio(s, settings).catch(function () {}); });
@@ -1086,6 +1149,8 @@
     mergeBooks: mergeBooks,
     bookNeedsFallback: bookNeedsFallback,
     chosenVoice: chosenVoice,
+    normalizeNarration: normalizeNarration,
+    narrationChoices: narrationChoices,
     mount: mount
   };
 });
