@@ -219,10 +219,14 @@ assert.strictEqual(biay.timingsReliable({ v: { '1': 10, '2': 5 } }, 1, 2), false
 assert.strictEqual(biay.clipTimes({ v: { '1': 3, '2': 8 }, d: 12.5 }, 1, 2).end, 12.5);
 
 assert.strictEqual(biay.textSource('cjt', { source: 'cjt' }, {}), 'cjt');
-assert.strictEqual(biay.textSource('ctb', { source: 'cjt', fellBackToCjt: true }, { ctbPublished: true }), 'cjt');
+assert.strictEqual(biay.textSource('ctb', { source: 'cjt', fellBackToCjt: true }, { ctbPublished: true }), 'ctb');
 assert.strictEqual(biay.textSource('ctb', { source: 'ctb' }, { ctbPublished: true }), 'ctb');
 assert.strictEqual(biay.textSource('ctb', null, { ctbPublished: true }), 'ctb');
-assert.strictEqual(biay.textSource('ctb', null, { ctbPublished: false }), 'cjt');
+assert.strictEqual(biay.textSource('ctb', null, { ctbPublished: false }), 'ctb');
+assert.strictEqual(biay.normalizeNarration(null), 'drama');
+assert.deepStrictEqual(biay.narrationChoices('drama'), ['drama_f', 'drama_m', 'af_heart', 'am_michael']);
+assert.deepStrictEqual(biay.narrationChoices('am_michael'), ['am_michael']);
+assert.deepStrictEqual(biay.narrationChoices('af_heart'), ['af_heart']);
 
 
 // Full chapters must play from the start of the file until "ended", not a verse-1
