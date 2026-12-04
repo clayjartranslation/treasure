@@ -17,7 +17,7 @@
   var CTB_REC = 'https://huggingface.co/datasets/pdoggjoe/clay-jar-treasure-audio/resolve/main/';
   var REC_FALLBACK = { drama_f: 'af_heart', drama_m: 'am_michael' };
   var SETTINGS_KEY = { cjt: 'cjt-settings', ctb: 'ctb-settings' };
-  var CACHE_VERSION = 'ctb-v101';
+  var CACHE_VERSION = 'ctb-v102';
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function nyToday(now) {
@@ -174,7 +174,7 @@
       floor = Number(prev) + Math.max(0.2, (clip.start - Number(prev)) * 0.7);
     }
     start = Math.max(floor, clip.start - lead, 0);
-    return { start: start, end: clip.end, timed: true, usedFullChapter: false };
+    return { start: seg.startV === 1 ? 0 : start, end: seg.endV === seg.lastV ? null : clip.end, timed: true, usedFullChapter: false };
   }
 
   function shouldAdvanceAtTime(currentTime, clipEnd, playing) {
@@ -207,10 +207,8 @@
   }
 
   function itemIndexAtTime(times, currentTime) {
-    // Verse timestamps are slightly before the audible start (about 50–70ms
-    // in the recordings). A small lookahead keeps the highlight on the verse
-    // that is actually being read.
-    var t = Number(currentTime) + 0.08, k = -1;
+    // Follow the recording's actual playhead without anticipating the next verse.
+    var t = Number(currentTime), k = -1;
     if (isNaN(t)) return -1;
     for (var i = 0; i < times.length; i++) if (times[i] != null && !isNaN(times[i]) && times[i] <= t) k = i;
     return k;
@@ -222,9 +220,9 @@
     if (need < 1) return false;
     for (var v = startV; v <= endV; v++) {
       var ts = meta.v[String(v)];
-      if (ts == null || ts === '' || isNaN(Number(ts))) continue;
+      if (ts == null || ts === '' || !Number.isFinite(Number(ts))) continue;
       ts = Number(ts);
-      if (ts < prev - 0.001) return false;
+      if (ts < 0 || ts <= prev) return false;
       prev = ts;
       have += 1;
     }
@@ -408,7 +406,9 @@
       meta: null,
       canHighlight: false,
       seekPending: false,
-      times: []
+      times: [],
+      renderedToken: null,
+      retry: false
     };
 
     function recBase(which) { return which === 'ctb' ? CTB_REC : CJT_REC; }
@@ -429,7 +429,7 @@
 
     function loadIndex(which) {
       if (recIndexes[which] && recIndexes[which].then) return recIndexes[which];
-      recIndexes[which] = fetch(recBase(which) + 'index.json').then(function (r) {
+      recIndexes[which] = fetch(recBase(which) + 'index.json', { cache: 'no-cache' }).then(function (r) {
         return r.ok ? r.json() : null;
       }).catch(function () { return null; });
       return recIndexes[which];
@@ -449,13 +449,20 @@
       var h = await sha12(chapterHashText(ch));
       if (h !== want) return null;
       var base = recBase(which) + v + '/' + seg.book + '/' + seg.ch;
-      var res = await fetch(base + '.json');
+      var res = await fetch(base + '.json', { cache: 'no-cache' });
       if (!res.ok) return null;
       var meta = await res.json();
       if (meta.h !== want) return null;
-      var win = playbackWindow(seg, meta);
+      var lastV = ch.verses[ch.verses.length - 1].v;
+      if (seg.endV > lastV) return null;
+      var actualSeg = Object.assign({}, seg, { lastV: lastV, fullChapter: seg.startV === 1 && seg.endV === lastV });
+      var win = playbackWindow(actualSeg, meta);
+      // Never guess the end of a partial recording without a valid boundary.
+      if (!actualSeg.fullChapter && (!timingsReliable(meta, seg.startV, seg.endV) ||
+          (seg.endV < lastV && (!meta.v || meta.v[String(seg.endV + 1)] == null || meta.v[String(seg.endV + 1)] === '' || !Number.isFinite(Number(meta.v[String(seg.endV + 1)])) ||
+           Number(meta.v[String(seg.endV + 1)]) <= Number(meta.v[String(seg.endV)]))))) return null;
       return {
-        url: base + '.opus',
+        url: base + '.opus?v=' + await sha12(JSON.stringify(meta)),
         meta: meta,
         voice: v,
         source: which,
@@ -536,17 +543,17 @@
       var root = scriptureEl();
       if (!root) return;
       clearSpeaking();
-      if (!player.canHighlight || player.advancing) return;
+      if (!player.canHighlight || player.advancing || player.seekPending || player.renderedToken !== player.token) return;
       var seg = player.list[player.i];
       var audio = player.audio;
-      if (!seg || !audio) return;
+      if (!seg || !audio || audio.seeking || audio.readyState < 1) return;
       var target = highlightForPlayback(player.meta, audio.currentTime, seg.startV, seg.endV, {
         clipStart: player.clipStart,
         clipEnd: player.clipEnd,
         usedFullChapter: !!player.clipUsedFull
       });
       if (!target) return;
-      var el = target.kind === 'title' ? root.querySelector('.ch-title') : document.getElementById('biay-v' + target.v);
+      var el = target.kind === 'title' ? root.querySelector('.ch-title') : target.kind === 'intro' ? root.querySelector('.biay-reading-head h3') : root.querySelector('#biay-v' + target.v);
       if (!el) return;
       el.classList.add('speaking');
       var bar = barEl();
@@ -580,6 +587,7 @@
         });
         pane.innerHTML = html || '<p class="muted">The text for this portion could not be loaded.</p>';
         pane.hidden = false;
+        player.renderedToken = tok;
         markSpeaking();
       });
     }
@@ -606,7 +614,7 @@
         var bits = [];
         if (player.usedFullChapter) bits.push('A verse range in this day’s readings has no verse timings, so the full chapter is playing.');
         if (player.fallbackNotes.length) bits.push(player.fallbackNotes[player.fallbackNotes.length - 1]);
-        if (player.skipped.length && !player.playing && player.i >= player.list.length) bits.push('Skipped ' + player.skipped.join(', ') + ' (no recording yet).');
+        if (player.skipped.length && !player.playing && player.i >= player.list.length) bits.push('Skipped ' + player.skipped.join(', ') + ' (no matching recording or verse timings).');
         note.textContent = bits.join(' ');
       }
       if (seg) setMediaSession(seg);
@@ -619,25 +627,38 @@
       }
     }
 
+    // Never advance with the previous source's playhead or during a seek.
+    function updatePlayback() {
+      var a = player.audio;
+      if (!player.playing || !a || player.advancing || a.readyState < 1 || a.seeking || a.paused) return;
+      if (player.seekPending) {
+        if (Math.abs(a.currentTime - player.clipStart) > 0.5) return;
+        player.seekPending = false;
+      }
+      if (shouldAdvanceAtTime(a.currentTime, player.clipEnd, true)) {
+        advance(1, false);
+        return;
+      }
+      markSpeaking();
+    }
+
     function startClock() {
       stopClock();
-      player.clock = setInterval(function () {
-        if (!player.playing || !player.audio) return;
-        var a = player.audio;
-        if (player.seekPending) {
-          if (inClipWindow(a.currentTime, player.clipStart, player.clipEnd) ||
-              Math.abs((a.currentTime || 0) - (player.clipStart || 0)) <= 0.35) {
-            player.seekPending = false;
-          } else if (!player.advancing && player.clipStart > 0.15) {
-            try { a.currentTime = player.clipStart; } catch (e) {}
-          }
-        }
-        if (shouldAdvanceAtTime(a.currentTime, player.clipEnd, player.playing && !player.advancing)) {
-          advance(1, false);
-          return;
-        }
-        markSpeaking();
-      }, 50);
+      player.clock = setInterval(updatePlayback, 50);
+    }
+
+    function playbackFailed(message) {
+      player.token += 1;
+      player.playing = false;
+      player.advancing = false;
+      player.seekPending = false;
+      player.retry = true;
+      stopClock();
+      try { player.audio.pause(); } catch (e) {}
+      clearSpeaking();
+      updateUi();
+      var note = noteEl();
+      if (note) note.textContent = message + ' Tap Play to retry this reading.';
     }
 
     function ensureAudio() {
@@ -656,30 +677,15 @@
         // Ignore ended that fires when we swap src, or a stale ended from the
         // previous file after the token has moved on.
         if (!player.playing || player.advancing) return;
-        if (String(a.getAttribute('data-play-token') || '') !== String(player.token)) return;
+        if (String(a.getAttribute('data-play-token') || '') !== String(player.token) || !a.ended || a.seeking || player.seekPending) return;
         advance(1, false);
       });
-      a.addEventListener('timeupdate', function () {
-        if (player.advancing) return;
-        if (player.seekPending) {
-          if (inClipWindow(a.currentTime, player.clipStart, player.clipEnd)) {
-            player.seekPending = false;
-            markSpeaking();
-          }
-          return;
-        }
-        if (shouldAdvanceAtTime(a.currentTime, player.clipEnd, player.playing)) {
-          advance(1, false);
-          return;
-        }
-        markSpeaking();
-      });
+      a.addEventListener('timeupdate', updatePlayback);
+      a.addEventListener('seeked', updatePlayback);
       a.addEventListener('error', function () {
-        if (!player.playing) return;
-        var seg = player.list[player.i];
-        if (seg) player.skipped.push(seg.label);
-        player.advancing = false;
-        advance(1, false);
+        if (!player.playing || !a.error ||
+            String(a.getAttribute('data-play-token') || '') !== String(player.token)) return;
+        playbackFailed('Audio was interrupted.');
       });
       player.audio = a;
       return a;
@@ -688,10 +694,18 @@
     async function playIndex(i, fromStart) {
       var tok = ++player.token;
       player.advancing = true;
+      player.playing = true;
+      player.retry = false;
+      player.renderedToken = null;
+      stopClock();
+      clearSpeaking();
+      if (player.audio) player.audio.pause();
       var settings = readSettings(site);
       var list = player.list;
       while (i >= 0 && i < list.length) {
         var seg = list[i];
+        player.i = i;
+        updateUi();
         var info = null;
         try { info = await resolveAudio(seg, settings); } catch (e) { info = null; }
         if (tok !== player.token) return;
@@ -710,8 +724,8 @@
           player.clipUsedFull = !!info.usedFullChapter;
           player.canHighlight = timingsReliable(player.meta, seg.startV, seg.endV) && !info.usedFullChapter;
           player.times = recTimes(player.meta, portionItems(player.meta, seg.startV, seg.endV));
-          player.seekPending = start > 0.15;
-          var sameSrc = audio.getAttribute('data-src') === info.url;
+          player.seekPending = true;
+          var sameSrc = !audio.error && audio.getAttribute('data-src') === info.url;
           if (!sameSrc) {
             try { audio.pause(); } catch (e) {}
             audio.src = info.url;
@@ -721,8 +735,10 @@
           }
           audio.setAttribute('data-play-token', String(tok));
           audio.playbackRate = Number(settings.rate) || 1;
+          var seekApplied = false;
           var applySeek = function () {
-            if (tok !== player.token) return;
+            if (tok !== player.token || seekApplied || audio.readyState < 1) return;
+            seekApplied = true;
             // Full chapters start at 0; do not seek to verse 1 (that skips the intro).
             // Reset to 0 only when replaying the same audio element from the start.
             if (start <= 0) {
@@ -737,14 +753,16 @@
           };
           var seekDone = function () {
             if (tok !== player.token) return;
-            if (start <= 0.15 || inClipWindow(audio.currentTime, player.clipStart, player.clipEnd)) {
+            if (!audio.seeking && audio.readyState >= 1 && Math.abs(audio.currentTime - start) <= 0.5) {
               player.seekPending = false;
               markSpeaking();
             }
           };
           var releaseAdvance = function () {
             if (tok !== player.token) return;
+            if (!seekApplied) return;
             player.advancing = false;
+            seekDone();
           };
           if (audio.readyState >= 1) applySeek();
           else {
@@ -754,9 +772,9 @@
           audio.addEventListener('seeked', seekDone, { once: true });
           audio.addEventListener('playing', function () {
             if (tok !== player.token) return;
+            applySeek();
             releaseAdvance();
-            if (player.seekPending) applySeek();
-            else markSpeaking();
+            updatePlayback();
           }, { once: true });
           player.playing = true;
           updateUi();
@@ -769,13 +787,11 @@
               applySeek();
               releaseAdvance();
               startClock();
-              markSpeaking();
+              updatePlayback();
             }).catch(function (err) {
               if (err && err.name === 'AbortError') return;
               if (tok !== player.token) return;
-              player.advancing = false;
-              player.playing = false;
-              updateUi();
+              playbackFailed('Audio could not start.');
             });
           }
           prefetch(i + 1, settings);
@@ -788,6 +804,7 @@
       player.i = Math.max(0, list.length - 1);
       player.playing = false;
       player.advancing = false;
+      stopClock();
       try { ensureAudio().pause(); } catch (e) {}
       if ('mediaSession' in navigator) { try { navigator.mediaSession.playbackState = 'none'; } catch (e) {} }
       var note = noteEl();
@@ -831,7 +848,7 @@
         var now = nowEl();
         if (now) now.textContent = 'End of today’s readings';
         var note = noteEl();
-        if (note) note.textContent = 'End of today’s readings.';
+        if (note) note.textContent = 'End of today’s readings.' + (player.skipped.length ? ' Skipped ' + player.skipped.join(', ') + ' (no matching recording or verse timings).' : '');
         var tb = toggleBtn();
         if (tb) { tb.textContent = 'Play'; tb.setAttribute('aria-label', 'Play'); }
         clearSpeaking();
@@ -841,6 +858,12 @@
     }
 
     function pausePlay() {
+      if (player.advancing || player.seekPending) {
+        player.token += 1;
+        player.advancing = false;
+        player.seekPending = false;
+        player.retry = true;
+      }
       player.playing = false;
       stopClock();
       try { ensureAudio().pause(); } catch (e) {}
@@ -851,17 +874,21 @@
     function resumePlay() {
       if (!player.list.length) return;
       var audio = ensureAudio();
+      if (player.retry || audio.error) { playIndex(player.i, true); return; }
       if (audio.getAttribute('data-src')) {
         player.playing = true;
         updateUi();
+        startClock();
+        var tok = player.token;
         var pr = audio.play();
-        if (pr && pr.catch) pr.catch(function () { player.playing = false; updateUi(); });
+        if (pr && pr.catch) pr.catch(function (err) { if (tok === player.token && player.playing && (!err || err.name !== 'AbortError')) playbackFailed('Audio could not resume.'); });
         return;
       }
       playIndex(player.i, false);
     }
 
     function stopPlay() {
+      player.retry = true;
       player.token += 1;
       player.playing = false;
       player.advancing = false;
