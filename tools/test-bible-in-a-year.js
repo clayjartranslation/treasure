@@ -290,4 +290,12 @@ assert.strictEqual(merged.chapters.length, 2);
 assert.strictEqual(merged.chapters[0].verses[0].text, 'a');
 assert.strictEqual(merged.chapters[1].n, 39);
 
+// Regression: partial chapters ending at the last verse play to native ended.
+const tailWindow = biay.playbackWindow({ startV: 2, endV: 3, lastV: 3, fullChapter: false }, { v: { '1': 2, '2': 8, '3': 16 }, d: 22 });
+assert.strictEqual(tailWindow.end, null);
+const headWindow = biay.playbackWindow({ startV: 1, endV: 2, lastV: 3, fullChapter: false }, { v: { '1': 2, '2': 8, '3': 16 }, d: 22 });
+assert.strictEqual(headWindow.start, 0);
+assert.strictEqual(headWindow.end, 16);
+assert.strictEqual(biay.verseAtTime({ v: { '1': 0, '2': 5 } }, 4.97, 1, 2), 1);
+assert.strictEqual(biay.timingsReliable({ v: { '1': 1, '2': 1 } }, 1, 2), false);
 console.log('bible-in-a-year tests ok');
