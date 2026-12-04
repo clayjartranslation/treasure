@@ -11,7 +11,7 @@ function loadBook(id, stub) {
   return stub;
 }
 function stubBook(id, name, counts) {
-  return { id, name, chapters: Object.keys(counts).map((n) => ({ n: Number(n), verses: Array(counts[n]).fill({ v: 1, text: '' }) })) };
+  return { id, name, chapters: Object.keys(counts).map((n) => ({ n: Number(n), verses: Array.from({ length: counts[n] }, (_, i) => ({ v: i + 1, text: '' })) })) };
 }
 const psalms = loadBook('psalms');
 const proverbs = loadBook('proverbs');
@@ -302,4 +302,24 @@ assert.strictEqual(headWindow.start, 0);
 assert.strictEqual(headWindow.end, 16);
 assert.strictEqual(biay.verseAtTime({ v: { '1': 0, '2': 5 } }, 4.97, 1, 2), 1);
 assert.strictEqual(biay.timingsReliable({ v: { '1': 1, '2': 1 } }, 1, 2), false);
+// Matthew's traditional verse numbers intentionally contain gaps.
+const matthew = loadBook('matthew');
+for (const [chapter, omitted] of [[17, 21], [18, 11], [23, 14]]) {
+  const verses = matthew.chapters.find(c => c.n === chapter).verses;
+  const nums = verses.map(v => v.v);
+  assert.ok(!nums.includes(omitted));
+  assert.deepStrictEqual(plan.verseNumbers.matthew[String(chapter)], nums);
+  assert.strictEqual(plan.verseCounts.matthew[String(chapter)], nums.length);
+  const segments = biay.expandItem({ book: 'matthew', ch: chapter, v: 1, verses: nums.length }, matthew);
+  assert.strictEqual(segments.length, 1);
+  assert.strictEqual(segments[0].endV, nums.at(-1));
+  assert.ok(segments[0].fullChapter);
+}
+const mattJan27 = plan.days.find(d => d.date === '01-27').nt;
+assert.deepStrictEqual(biay.expandItem(mattJan27[0], matthew).map(s => [s.startV,s.endV,s.verseCount]), [[17,27,10]]);
+assert.deepStrictEqual(biay.expandItem(mattJan27[1], matthew).map(s => [s.startV,s.endV,s.verseCount]), [[1,10,10]]);
+const gapMeta = { verseNumbers: [1,2,4,5], v: { '1': 0, '2': 5, '4': 10, '5': 15 }, d: 20 };
+assert.strictEqual(biay.clipTimes(gapMeta, 1, 2).end, 10);
+assert.ok(biay.timingsReliable(gapMeta, 1, 5));
+assert.strictEqual(biay.verseAtTime(gapMeta, 11, 1, 5), 4);
 console.log('bible-in-a-year tests ok');
