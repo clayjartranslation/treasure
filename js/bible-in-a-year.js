@@ -36,7 +36,7 @@
     try { localStorage.setItem(BIAY_NARRATION_KEY, sessionNarration); } catch (e) {}
   }
   var SETTINGS_KEY = { cjt: 'cjt-settings', ctb: 'ctb-settings' };
-  var CACHE_VERSION = 'ctb-v103';
+  var CACHE_VERSION = 'ctb-v104';
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function nyToday(now) {
@@ -58,10 +58,13 @@
   }
   function shortDate(key) { return MONTHS[+key.slice(0, 2) - 1].slice(0, 3) + ' ' + (+key.slice(3)); }
 
-  function chapterVerseCount(book, ch) {
-    if (!book || !Array.isArray(book.chapters)) return 0;
+  function chapterVerseNumbers(book, ch) {
+    if (!book || !Array.isArray(book.chapters)) return [];
     var c = book.chapters.filter(function (x) { return x.n === ch; })[0];
-    return c && Array.isArray(c.verses) ? c.verses.length : 0;
+    return c && Array.isArray(c.verses) ? c.verses.map(function (v) { return Number(v.v); }) : [];
+  }
+  function chapterVerseCount(book, ch) {
+    return chapterVerseNumbers(book, ch).length;
   }
 
   function bookNameOf(book, id) { return (book && book.name) || id; }
@@ -80,25 +83,29 @@
     var v = Number(item.v) || 1;
     var remaining = Number(item.verses);
     if (!remaining || remaining < 1) {
-      var n0 = chapterVerseCount(book, ch);
-      remaining = Math.max(0, n0 - v + 1);
+      remaining = chapterVerseNumbers(book, ch).filter(function (n) { return n >= v; }).length;
     }
     var guard = 0;
     while (remaining > 0 && guard < 200) {
       guard += 1;
-      var n = chapterVerseCount(book, ch);
-      if (!n || v > n) break;
-      var take = Math.min(remaining, n - v + 1);
+      var nums = chapterVerseNumbers(book, ch);
+      var offset = nums.indexOf(v);
+      if (!nums.length || offset < 0) break;
+      var picked = nums.slice(offset, offset + remaining);
+      var take = picked.length;
+      var last = nums[nums.length - 1];
+      var end = picked[take - 1];
       if (take <= 0) break;
       segments.push({
         book: item.book,
         bookName: bookNameOf(book, item.book),
         ch: ch,
         startV: v,
-        endV: v + take - 1,
-        lastV: n,
-        fullChapter: v === 1 && (v + take - 1) >= n,
-        label: segmentLabel(book, item.book, ch, v, v + take - 1, n),
+        endV: end,
+        lastV: last,
+        verseCount: take,
+        fullChapter: offset === 0 && end === last,
+        label: segmentLabel(book, item.book, ch, v, end, last),
         portionLabel: item.label || ''
       });
       remaining -= take;
@@ -162,11 +169,18 @@
     return null;
   }
 
+  function nextVerseNumber(meta, endV) {
+    if (meta && Array.isArray(meta.verseNumbers)) {
+      for (var i = 0; i < meta.verseNumbers.length; i++) if (meta.verseNumbers[i] > endV) return meta.verseNumbers[i];
+      return null;
+    }
+    return Number(endV) + 1;
+  }
   function clipTimes(meta, startV, endV) {
     if (!meta || !meta.v) return null;
     var start = meta.v[String(startV)];
     if (start == null || start === '') return null;
-    var end = meta.v[String(Number(endV) + 1)];
+    var end = meta.v[String(nextVerseNumber(meta, endV))];
     if (end == null || end === '') end = clipDuration(meta);
     return { start: Number(start), end: end == null || end === '' || isNaN(Number(end)) ? null : Number(end), timed: true };
   }
@@ -209,7 +223,9 @@
     var items = [];
     if (startV <= 1 && meta && meta.intro != null && meta.intro !== '') items.push({ kind: 'intro', v: 0 });
     if (startV <= 1 && meta && meta.title != null && meta.title !== '') items.push({ kind: 'title', v: 0 });
-    for (var v = startV; v <= endV; v++) items.push({ kind: 'verse', v: v });
+    for (var v = startV; v <= endV; v++) {
+      if (!meta || !Array.isArray(meta.verseNumbers) || meta.verseNumbers.indexOf(v) !== -1) items.push({ kind: 'verse', v: v });
+    }
     return items;
   }
 
@@ -235,9 +251,10 @@
 
   function timingsReliable(meta, startV, endV) {
     if (!meta || !meta.v) return false;
-    var prev = -Infinity, have = 0, need = endV - startV + 1;
-    if (need < 1) return false;
+    var prev = -Infinity, have = 0, need = 0;
     for (var v = startV; v <= endV; v++) {
+      if (Array.isArray(meta.verseNumbers) && meta.verseNumbers.indexOf(v) === -1) continue;
+      need += 1;
       var ts = meta.v[String(v)];
       if (ts == null || ts === '' || !Number.isFinite(Number(ts))) continue;
       ts = Number(ts);
@@ -364,7 +381,7 @@
     for (var i = 0; i < (items || []).length; i++) {
       var segs = expandItem(items[i], bk);
       var got = 0;
-      segs.forEach(function (sg) { got += (sg.endV - sg.startV + 1); });
+      segs.forEach(function (sg) { got += sg.verseCount; });
       var want = Number(items[i].verses) || 0;
       if (!segs.length || (want > 0 && got < want)) return true;
     }
@@ -474,14 +491,16 @@
       if (!res.ok) return null;
       var meta = await res.json();
       if (meta.h !== want) return null;
-      var lastV = ch.verses[ch.verses.length - 1].v;
-      if (seg.endV > lastV) return null;
+      meta.verseNumbers = ch.verses.map(function (v) { return Number(v.v); });
+      var lastV = meta.verseNumbers[meta.verseNumbers.length - 1];
+      if (meta.verseNumbers.indexOf(seg.startV) < 0 || meta.verseNumbers.indexOf(seg.endV) < 0) return null;
+      var nextV = nextVerseNumber(meta, seg.endV);
       var actualSeg = Object.assign({}, seg, { lastV: lastV, fullChapter: seg.startV === 1 && seg.endV === lastV });
       var win = playbackWindow(actualSeg, meta);
       // Never guess the end of a partial recording without a valid boundary.
       if (!actualSeg.fullChapter && (!timingsReliable(meta, seg.startV, seg.endV) ||
-          (seg.endV < lastV && (!meta.v || meta.v[String(seg.endV + 1)] == null || meta.v[String(seg.endV + 1)] === '' || !Number.isFinite(Number(meta.v[String(seg.endV + 1)])) ||
-           Number(meta.v[String(seg.endV + 1)]) <= Number(meta.v[String(seg.endV)]))))) return null;
+          (seg.endV < lastV && (!meta.v || meta.v[String(nextV)] == null || meta.v[String(nextV)] === '' || !Number.isFinite(Number(meta.v[String(nextV)])) ||
+           Number(meta.v[String(nextV)]) <= Number(meta.v[String(seg.endV)]))))) return null;
       return {
         url: base + '.opus?v=' + await sha12(JSON.stringify(meta)),
         meta: meta,
