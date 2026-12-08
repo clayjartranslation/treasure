@@ -646,11 +646,16 @@ def build(root, fallback=None, out_path=None):
         raise SystemExit("A book was placed in more than one stream")
 
     counts = {}
+    numbering = {}
     fallbacks = set()
     day_units = {}
     for key in STREAM_KEYS:
         chapters, ch_counts, used_fb = load_chapters(root, catalog_books, ids[key], fallback)
         counts.update(ch_counts)
+        for chapter in chapters:
+            nums = [v["v"] for v in chapter["verses"]]
+            if nums != list(range(1, len(nums) + 1)):
+                numbering.setdefault(chapter["book"], {})[str(chapter["ch"])] = nums
         fallbacks.update(used_fb)
         packed = pack_stream_even(chapters, DAYS)
         if len(packed) != DAYS:
@@ -694,6 +699,7 @@ def build(root, fallback=None, out_path=None):
             "streams": ids,
         },
         "verseCounts": counts,
+        "verseNumbers": numbering,
         "days": days,
     }
     dest = out_path or os.path.join(root, "data", "bible-in-a-year.json")

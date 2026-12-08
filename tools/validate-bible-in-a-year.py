@@ -35,11 +35,23 @@ def resolve_book_file(root, entry, fallback):
     return None
 
 
+def verse_numbers(counts, numbering, bid, ch):
+    """Use explicit verse numbers for chapters with intentional gaps."""
+    n = int((counts.get(bid) or {}).get(str(ch), 0))
+    nums = (numbering.get(bid) or {}).get(str(ch))
+    if nums is None:
+        return list(range(1, n + 1))
+    if len(nums) != n or nums != sorted(set(nums)) or any(v < 1 for v in nums):
+        raise AssertionError("Invalid verseNumbers for {0} {1}".format(bid, ch))
+    return nums
+
+
 def expected_verses(root, catalog, plan, fallback):
     """Map (book, ch, v) from book files and/or the plan's verseCounts."""
     expected = set()
     sources = {}
     counts = plan.get("verseCounts") or {}
+    numbering = plan.get("verseNumbers") or {}
     by_id = {b["id"]: b for b in catalog["books"]}
     for b in catalog["books"]:
         bid = b["id"]
@@ -51,6 +63,8 @@ def expected_verses(root, catalog, plan, fallback):
                 n = ch["n"]
                 vs = ch.get("verses") or []
                 book_counts[str(n)] = len(vs)
+                if bid in counts and verse_numbers(counts, numbering, bid, n) != [int(verse["v"]) for verse in vs]:
+                    raise AssertionError("verseNumbers for {0} {1} do not match the book file".format(bid, n))
                 for verse in vs:
                     expected.add((bid, int(n), int(verse["v"])))
             sources[bid] = "file"
@@ -59,7 +73,7 @@ def expected_verses(root, catalog, plan, fallback):
                 raise AssertionError("verseCounts for {0} do not match the book file".format(bid))
         elif bid in counts:
             for ch, nverses in counts[bid].items():
-                for v in range(1, int(nverses) + 1):
+                for v in verse_numbers(counts, numbering, bid, ch):
                     expected.add((bid, int(ch), v))
             sources[bid] = "verseCounts"
         else:
@@ -67,30 +81,27 @@ def expected_verses(root, catalog, plan, fallback):
     return expected, sources
 
 
-def expand_portion(item, counts):
+def expand_portion(item, counts, numbering=None):
     """Expand a plan item into (book, ch, v) using verseCounts, same rule as the player."""
     bid = item["book"]
     ch = int(item["ch"])
     v = int(item.get("v") or 1)
     remaining = int(item.get("verses") or 0)
-    book_counts = counts.get(bid) or {}
-    def ch_len(c):
-        return int(book_counts.get(str(c), 0))
+    numbering = numbering or {}
     if remaining < 1:
-        remaining = max(0, ch_len(ch) - v + 1)
+        nums = verse_numbers(counts, numbering, bid, ch)
+        remaining = len([n for n in nums if n >= v])
     out = []
-    guard = 0
-    while remaining > 0 and guard < 10000:
-        guard += 1
-        n = ch_len(ch)
-        if not n or v > n:
+    while remaining > 0:
+        nums = verse_numbers(counts, numbering, bid, ch)
+        if v not in nums:
             raise AssertionError("Cannot expand {0} {1}:{2} with {3} verses left".format(bid, ch, v, remaining))
-        take = min(remaining, n - v + 1)
-        for i in range(take):
-            out.append((bid, ch, v + i))
-        remaining -= take
+        take = nums[nums.index(v):][:remaining]
+        out.extend((bid, ch, n) for n in take)
+        remaining -= len(take)
         ch += 1
-        v = 1
+        next_nums = verse_numbers(counts, numbering, bid, ch)
+        v = next_nums[0] if next_nums else 1
     return out
 
 
@@ -119,6 +130,7 @@ def validate(root, fallback=None, plan_path=None):
         errors.append("Plan is missing verseCounts; cannot prove coverage without them or book files")
         counts = counts or {}
 
+    numbering = plan.get("verseNumbers") or {}
     expected, sources = expected_verses(root, catalog, plan, fallback)
     seen = []
     daily = []
@@ -136,7 +148,7 @@ def validate(root, fallback=None, plan_path=None):
             for item in items:
                 books_in_plan.add(item["book"])
                 try:
-                    verses = expand_portion(item, counts)
+                    verses = expand_portion(item, counts, numbering)
                 except AssertionError as e:
                     errors.append("{0} {1}: {2}".format(day.get("date"), k, e))
                     verses = []
@@ -196,7 +208,7 @@ def validate(root, fallback=None, plan_path=None):
                     errors.append("{0} places {1} in the {2} stream, but it belongs in {3}".format(
                         day.get("date"), bid, k, want))
                 try:
-                    stream_seen[k].extend(expand_portion(item, counts))
+                    stream_seen[k].extend(expand_portion(item, counts, numbering))
                 except AssertionError:
                     pass
 
@@ -226,7 +238,7 @@ def validate(root, fallback=None, plan_path=None):
             last_day_verses = []
             for item in last.get(k) or []:
                 try:
-                    last_day_verses.extend(expand_portion(item, counts))
+                    last_day_verses.extend(expand_portion(item, counts, numbering))
                 except AssertionError:
                     pass
             if last_expected and last_expected not in last_day_verses:
@@ -234,7 +246,7 @@ def validate(root, fallback=None, plan_path=None):
             first_verses = []
             for item in first.get(k) or []:
                 try:
-                    first_verses.extend(expand_portion(item, counts))
+                    first_verses.extend(expand_portion(item, counts, numbering))
                 except AssertionError:
                     pass
             if first_expected and first_verses and first_verses[0] != first_expected:
@@ -248,7 +260,7 @@ def validate(root, fallback=None, plan_path=None):
             n = 0
             for item in day.get(k) or []:
                 try:
-                    n += len(expand_portion(item, counts))
+                    n += len(expand_portion(item, counts, numbering))
                 except AssertionError:
                     pass
             daily_k.append(n)

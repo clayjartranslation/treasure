@@ -16,8 +16,27 @@
   var CJT_REC = 'https://huggingface.co/datasets/pdoggjoe/clay-jar-translation-audio/resolve/main/';
   var CTB_REC = 'https://huggingface.co/datasets/pdoggjoe/clay-jar-treasure-audio/resolve/main/';
   var REC_FALLBACK = { drama_f: 'af_heart', drama_m: 'am_michael' };
+  var BIAY_NARRATION_KEY = 'ctb-biay-narration';
+  var NARRATION_LABELS = { drama: 'Dramatized audio', drama_f: 'Dramatized audio (female narrator)', drama_m: 'Dramatized audio (male narrator)', af_heart: 'Female narrator', am_michael: 'Male narrator' };
+  var sessionNarration = null;
+  function normalizeNarration(value) {
+    return value === 'af_heart' || value === 'am_michael' ? value : 'drama';
+  }
+  function narrationChoices(value) {
+    var choice = normalizeNarration(value);
+    return choice === 'drama' ? ['drama_f', 'drama_m', 'af_heart', 'am_michael'] : [choice];
+  }
+  function readBiayNarration() {
+    if (sessionNarration !== null) return sessionNarration;
+    try { return normalizeNarration(localStorage.getItem(BIAY_NARRATION_KEY)); }
+    catch (e) { return 'drama'; }
+  }
+  function saveBiayNarration(value) {
+    sessionNarration = normalizeNarration(value);
+    try { localStorage.setItem(BIAY_NARRATION_KEY, sessionNarration); } catch (e) {}
+  }
   var SETTINGS_KEY = { cjt: 'cjt-settings', ctb: 'ctb-settings' };
-  var CACHE_VERSION = 'ctb-v102';
+  var CACHE_VERSION = 'ctb-v105';
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function nyToday(now) {
@@ -39,10 +58,13 @@
   }
   function shortDate(key) { return MONTHS[+key.slice(0, 2) - 1].slice(0, 3) + ' ' + (+key.slice(3)); }
 
-  function chapterVerseCount(book, ch) {
-    if (!book || !Array.isArray(book.chapters)) return 0;
+  function chapterVerseNumbers(book, ch) {
+    if (!book || !Array.isArray(book.chapters)) return [];
     var c = book.chapters.filter(function (x) { return x.n === ch; })[0];
-    return c && Array.isArray(c.verses) ? c.verses.length : 0;
+    return c && Array.isArray(c.verses) ? c.verses.map(function (v) { return Number(v.v); }) : [];
+  }
+  function chapterVerseCount(book, ch) {
+    return chapterVerseNumbers(book, ch).length;
   }
 
   function bookNameOf(book, id) { return (book && book.name) || id; }
@@ -61,25 +83,29 @@
     var v = Number(item.v) || 1;
     var remaining = Number(item.verses);
     if (!remaining || remaining < 1) {
-      var n0 = chapterVerseCount(book, ch);
-      remaining = Math.max(0, n0 - v + 1);
+      remaining = chapterVerseNumbers(book, ch).filter(function (n) { return n >= v; }).length;
     }
     var guard = 0;
     while (remaining > 0 && guard < 200) {
       guard += 1;
-      var n = chapterVerseCount(book, ch);
-      if (!n || v > n) break;
-      var take = Math.min(remaining, n - v + 1);
+      var nums = chapterVerseNumbers(book, ch);
+      var offset = nums.indexOf(v);
+      if (!nums.length || offset < 0) break;
+      var picked = nums.slice(offset, offset + remaining);
+      var take = picked.length;
+      var last = nums[nums.length - 1];
+      var end = picked[take - 1];
       if (take <= 0) break;
       segments.push({
         book: item.book,
         bookName: bookNameOf(book, item.book),
         ch: ch,
         startV: v,
-        endV: v + take - 1,
-        lastV: n,
-        fullChapter: v === 1 && (v + take - 1) >= n,
-        label: segmentLabel(book, item.book, ch, v, v + take - 1, n),
+        endV: end,
+        lastV: last,
+        verseCount: take,
+        fullChapter: offset === 0 && end === last,
+        label: segmentLabel(book, item.book, ch, v, end, last),
         portionLabel: item.label || ''
       });
       remaining -= take;
@@ -143,11 +169,18 @@
     return null;
   }
 
+  function nextVerseNumber(meta, endV) {
+    if (meta && Array.isArray(meta.verseNumbers)) {
+      for (var i = 0; i < meta.verseNumbers.length; i++) if (meta.verseNumbers[i] > endV) return meta.verseNumbers[i];
+      return null;
+    }
+    return Number(endV) + 1;
+  }
   function clipTimes(meta, startV, endV) {
     if (!meta || !meta.v) return null;
     var start = meta.v[String(startV)];
     if (start == null || start === '') return null;
-    var end = meta.v[String(Number(endV) + 1)];
+    var end = meta.v[String(nextVerseNumber(meta, endV))];
     if (end == null || end === '') end = clipDuration(meta);
     return { start: Number(start), end: end == null || end === '' || isNaN(Number(end)) ? null : Number(end), timed: true };
   }
@@ -174,7 +207,7 @@
       floor = Number(prev) + Math.max(0.2, (clip.start - Number(prev)) * 0.7);
     }
     start = Math.max(floor, clip.start - lead, 0);
-    return { start: start, end: clip.end, timed: true, usedFullChapter: false };
+    return { start: seg.startV === 1 ? 0 : start, end: seg.endV === seg.lastV ? null : clip.end, timed: true, usedFullChapter: false };
   }
 
   function shouldAdvanceAtTime(currentTime, clipEnd, playing) {
@@ -190,7 +223,9 @@
     var items = [];
     if (startV <= 1 && meta && meta.intro != null && meta.intro !== '') items.push({ kind: 'intro', v: 0 });
     if (startV <= 1 && meta && meta.title != null && meta.title !== '') items.push({ kind: 'title', v: 0 });
-    for (var v = startV; v <= endV; v++) items.push({ kind: 'verse', v: v });
+    for (var v = startV; v <= endV; v++) {
+      if (!meta || !Array.isArray(meta.verseNumbers) || meta.verseNumbers.indexOf(v) !== -1) items.push({ kind: 'verse', v: v });
+    }
     return items;
   }
 
@@ -207,10 +242,8 @@
   }
 
   function itemIndexAtTime(times, currentTime) {
-    // Verse timestamps are slightly before the audible start (about 50–70ms
-    // in the recordings). A small lookahead keeps the highlight on the verse
-    // that is actually being read.
-    var t = Number(currentTime) + 0.08, k = -1;
+    // Follow the recording's actual playhead without anticipating the next verse.
+    var t = Number(currentTime), k = -1;
     if (isNaN(t)) return -1;
     for (var i = 0; i < times.length; i++) if (times[i] != null && !isNaN(times[i]) && times[i] <= t) k = i;
     return k;
@@ -218,13 +251,14 @@
 
   function timingsReliable(meta, startV, endV) {
     if (!meta || !meta.v) return false;
-    var prev = -Infinity, have = 0, need = endV - startV + 1;
-    if (need < 1) return false;
+    var prev = -Infinity, have = 0, need = 0;
     for (var v = startV; v <= endV; v++) {
+      if (Array.isArray(meta.verseNumbers) && meta.verseNumbers.indexOf(v) === -1) continue;
+      need += 1;
       var ts = meta.v[String(v)];
-      if (ts == null || ts === '' || isNaN(Number(ts))) continue;
+      if (ts == null || ts === '' || !Number.isFinite(Number(ts))) continue;
       ts = Number(ts);
-      if (ts < prev - 0.001) return false;
+      if (ts < 0 || ts <= prev) return false;
       prev = ts;
       have += 1;
     }
@@ -323,8 +357,8 @@
   }
 
   function textSource(site, info, seg) {
-    if (info && info.source) return info.source;
-    if (site === 'ctb' && seg && seg.ctbPublished) return 'ctb';
+    // Treasure Bible pages never render a different edition.
+    if (site === 'ctb') return 'ctb';
     return 'cjt';
   }
 
@@ -347,7 +381,7 @@
     for (var i = 0; i < (items || []).length; i++) {
       var segs = expandItem(items[i], bk);
       var got = 0;
-      segs.forEach(function (sg) { got += (sg.endV - sg.startV + 1); });
+      segs.forEach(function (sg) { got += sg.verseCount; });
       var want = Number(items[i].verses) || 0;
       if (!segs.length || (want > 0 && got < want)) return true;
     }
@@ -357,8 +391,10 @@
   function readSettings(site) {
     try {
       var raw = JSON.parse(localStorage.getItem(SETTINGS_KEY[site] || 'cjt-settings') || '{}');
-      return raw && typeof raw === 'object' ? raw : {};
-    } catch (e) { return {}; }
+      raw = raw && typeof raw === 'object' ? raw : {};
+      if (site === 'ctb') raw.biayNarr = readBiayNarration();
+      return raw;
+    } catch (e) { return site === 'ctb' ? { biayNarr: readBiayNarration() } : {}; }
   }
 
   function chosenVoice(settings, recIndex) {
@@ -408,12 +444,14 @@
       meta: null,
       canHighlight: false,
       seekPending: false,
-      times: []
+      times: [],
+      renderedToken: null,
+      retry: false
     };
 
     function recBase(which) { return which === 'ctb' ? CTB_REC : CJT_REC; }
     function bookUrl(which, id) {
-      if (which === 'cjt' && site === 'ctb') return '../data/books/' + id + '.json';
+      if (site === 'ctb' && which !== 'ctb') throw new Error('Treasure Bible edition only');
       return 'data/books/' + id + '.json';
     }
 
@@ -429,7 +467,7 @@
 
     function loadIndex(which) {
       if (recIndexes[which] && recIndexes[which].then) return recIndexes[which];
-      recIndexes[which] = fetch(recBase(which) + 'index.json').then(function (r) {
+      recIndexes[which] = fetch(recBase(which) + 'index.json', { cache: 'no-cache' }).then(function (r) {
         return r.ok ? r.json() : null;
       }).catch(function () { return null; });
       return recIndexes[which];
@@ -439,7 +477,7 @@
       if (!voice || !window.crypto || !crypto.subtle) return null;
       var idx = await loadIndex(which);
       var v = voice;
-      if (!indexHas(idx, v, seg.book, seg.ch) && REC_FALLBACK[v]) v = REC_FALLBACK[v];
+      if (site !== 'ctb' && !indexHas(idx, v, seg.book, seg.ch) && REC_FALLBACK[v]) v = REC_FALLBACK[v];
       var want = wantedHash(idx, v, seg.book, seg.ch);
       if (!want) return null;
       var book = await loadBook(which, seg.book);
@@ -449,13 +487,22 @@
       var h = await sha12(chapterHashText(ch));
       if (h !== want) return null;
       var base = recBase(which) + v + '/' + seg.book + '/' + seg.ch;
-      var res = await fetch(base + '.json');
+      var res = await fetch(base + '.json', { cache: 'no-cache' });
       if (!res.ok) return null;
       var meta = await res.json();
       if (meta.h !== want) return null;
-      var win = playbackWindow(seg, meta);
+      meta.verseNumbers = ch.verses.map(function (v) { return Number(v.v); });
+      var lastV = meta.verseNumbers[meta.verseNumbers.length - 1];
+      if (meta.verseNumbers.indexOf(seg.startV) < 0 || meta.verseNumbers.indexOf(seg.endV) < 0) return null;
+      var nextV = nextVerseNumber(meta, seg.endV);
+      var actualSeg = Object.assign({}, seg, { lastV: lastV, fullChapter: seg.startV === 1 && seg.endV === lastV });
+      var win = playbackWindow(actualSeg, meta);
+      // Never guess the end of a partial recording without a valid boundary.
+      if (!actualSeg.fullChapter && (!timingsReliable(meta, seg.startV, seg.endV) ||
+          (seg.endV < lastV && (!meta.v || meta.v[String(nextV)] == null || meta.v[String(nextV)] === '' || !Number.isFinite(Number(meta.v[String(nextV)])) ||
+           Number(meta.v[String(nextV)]) <= Number(meta.v[String(seg.endV)]))))) return null;
       return {
-        url: base + '.opus',
+        url: base + '.opus?v=' + await sha12(JSON.stringify(meta)),
         meta: meta,
         voice: v,
         source: which,
@@ -468,26 +515,31 @@
     }
 
     async function resolveAudio(seg, settings) {
-      var key = [site, seg.book, seg.ch, seg.startV, seg.endV, (settings && settings.narr) || ''].join(':');
+      var choice = site === 'ctb' ? normalizeNarration(settings && settings.biayNarr) : ((settings && settings.narr) || '');
+      var key = [site, seg.book, seg.ch, seg.startV, seg.endV, choice].join(':');
       if (audioCache[key]) return audioCache[key];
       var p = (async function () {
-        var cjtIdx = await loadIndex('cjt');
-        var ctbIdx = site === 'ctb' ? await loadIndex('ctb') : null;
-        var voiceCtb = chosenVoice(settings, ctbIdx);
-        var voiceCjt = chosenVoice(settings, cjtIdx);
-        var tryCtb = site === 'ctb' && seg.ctbPublished;
-        if (tryCtb) {
-          var ctb = await resolveOne(seg, 'ctb', voiceCtb || voiceCjt);
-          if (ctb) return ctb;
+        if (site === 'ctb') {
+          if (!seg.ctbPublished) return null;
+          var voices = narrationChoices(choice);
+          for (var n = 0; n < voices.length; n++) {
+            var info = null;
+            try { info = await resolveOne(seg, 'ctb', voices[n]); } catch (e) {}
+            if (info) {
+              info.narrationLabel = NARRATION_LABELS[info.voice];
+              info.narrationFallback = choice === 'drama' && !/^drama_/.test(info.voice);
+              return info;
+            }
+          }
+          return null;
         }
-        var cjt = await resolveOne(seg, 'cjt', voiceCjt || voiceCtb);
-        if (cjt) {
-          if (tryCtb) cjt.fellBackToCjt = true;
-          return cjt;
-        }
-        return null;
+        var idx = await loadIndex('cjt');
+        return resolveOne(seg, 'cjt', chosenVoice(settings, idx));
       })();
       audioCache[key] = p;
+      // Failed lookups can be retried after a new recording is published.
+      p.then(function (info) { if (!info && audioCache[key] === p) delete audioCache[key]; },
+        function () { if (audioCache[key] === p) delete audioCache[key]; });
       return p;
     }
 
@@ -536,17 +588,17 @@
       var root = scriptureEl();
       if (!root) return;
       clearSpeaking();
-      if (!player.canHighlight || player.advancing) return;
+      if (!player.canHighlight || player.advancing || player.seekPending || player.renderedToken !== player.token) return;
       var seg = player.list[player.i];
       var audio = player.audio;
-      if (!seg || !audio) return;
+      if (!seg || !audio || audio.seeking || audio.readyState < 1) return;
       var target = highlightForPlayback(player.meta, audio.currentTime, seg.startV, seg.endV, {
         clipStart: player.clipStart,
         clipEnd: player.clipEnd,
         usedFullChapter: !!player.clipUsedFull
       });
       if (!target) return;
-      var el = target.kind === 'title' ? root.querySelector('.ch-title') : document.getElementById('biay-v' + target.v);
+      var el = target.kind === 'title' ? root.querySelector('.ch-title') : target.kind === 'intro' ? root.querySelector('.biay-reading-head h3') : root.querySelector('#biay-v' + target.v);
       if (!el) return;
       el.classList.add('speaking');
       var bar = barEl();
@@ -567,19 +619,16 @@
       var which = textSource(site, info, seg);
       return loadBook(which, seg.book).then(function (book) {
         if (tok !== player.token) return { stale: true };
-        if ((!book || !chapterVerseCount(book, seg.ch)) && which !== 'cjt') return loadBook('cjt', seg.book).then(function (fb) {
-          return tok !== player.token ? { stale: true } : fb;
-        });
         return book;
       }).then(function (book) {
         if (tok !== player.token || (book && book.stale)) return;
         var html = portionScripture(book, seg.ch, seg.startV, seg.endV, {
           label: seg.label,
-          kindLabel: seg.kindLabel,
-          fellBack: !!(info && info.fellBackToCjt)
+          kindLabel: seg.kindLabel
         });
         pane.innerHTML = html || '<p class="muted">The text for this portion could not be loaded.</p>';
         pane.hidden = false;
+        player.renderedToken = tok;
         markSpeaking();
       });
     }
@@ -606,7 +655,7 @@
         var bits = [];
         if (player.usedFullChapter) bits.push('A verse range in this day’s readings has no verse timings, so the full chapter is playing.');
         if (player.fallbackNotes.length) bits.push(player.fallbackNotes[player.fallbackNotes.length - 1]);
-        if (player.skipped.length && !player.playing && player.i >= player.list.length) bits.push('Skipped ' + player.skipped.join(', ') + ' (no recording yet).');
+        if (player.skipped.length && !player.playing && player.i >= player.list.length) bits.push('Skipped ' + player.skipped.join(', ') + ' (no matching recording or verse timings).');
         note.textContent = bits.join(' ');
       }
       if (seg) setMediaSession(seg);
@@ -619,25 +668,38 @@
       }
     }
 
+    // Never advance with the previous source's playhead or during a seek.
+    function updatePlayback() {
+      var a = player.audio;
+      if (!player.playing || !a || player.advancing || a.readyState < 1 || a.seeking || a.paused) return;
+      if (player.seekPending) {
+        if (Math.abs(a.currentTime - player.clipStart) > 0.5) return;
+        player.seekPending = false;
+      }
+      if (shouldAdvanceAtTime(a.currentTime, player.clipEnd, true)) {
+        advance(1, false);
+        return;
+      }
+      markSpeaking();
+    }
+
     function startClock() {
       stopClock();
-      player.clock = setInterval(function () {
-        if (!player.playing || !player.audio) return;
-        var a = player.audio;
-        if (player.seekPending) {
-          if (inClipWindow(a.currentTime, player.clipStart, player.clipEnd) ||
-              Math.abs((a.currentTime || 0) - (player.clipStart || 0)) <= 0.35) {
-            player.seekPending = false;
-          } else if (!player.advancing && player.clipStart > 0.15) {
-            try { a.currentTime = player.clipStart; } catch (e) {}
-          }
-        }
-        if (shouldAdvanceAtTime(a.currentTime, player.clipEnd, player.playing && !player.advancing)) {
-          advance(1, false);
-          return;
-        }
-        markSpeaking();
-      }, 50);
+      player.clock = setInterval(updatePlayback, 50);
+    }
+
+    function playbackFailed(message) {
+      player.token += 1;
+      player.playing = false;
+      player.advancing = false;
+      player.seekPending = false;
+      player.retry = true;
+      stopClock();
+      try { player.audio.pause(); } catch (e) {}
+      clearSpeaking();
+      updateUi();
+      var note = noteEl();
+      if (note) note.textContent = message + ' Tap Play to retry this reading.';
     }
 
     function ensureAudio() {
@@ -656,30 +718,15 @@
         // Ignore ended that fires when we swap src, or a stale ended from the
         // previous file after the token has moved on.
         if (!player.playing || player.advancing) return;
-        if (String(a.getAttribute('data-play-token') || '') !== String(player.token)) return;
+        if (String(a.getAttribute('data-play-token') || '') !== String(player.token) || !a.ended || a.seeking || player.seekPending) return;
         advance(1, false);
       });
-      a.addEventListener('timeupdate', function () {
-        if (player.advancing) return;
-        if (player.seekPending) {
-          if (inClipWindow(a.currentTime, player.clipStart, player.clipEnd)) {
-            player.seekPending = false;
-            markSpeaking();
-          }
-          return;
-        }
-        if (shouldAdvanceAtTime(a.currentTime, player.clipEnd, player.playing)) {
-          advance(1, false);
-          return;
-        }
-        markSpeaking();
-      });
+      a.addEventListener('timeupdate', updatePlayback);
+      a.addEventListener('seeked', updatePlayback);
       a.addEventListener('error', function () {
-        if (!player.playing) return;
-        var seg = player.list[player.i];
-        if (seg) player.skipped.push(seg.label);
-        player.advancing = false;
-        advance(1, false);
+        if (!player.playing || !a.error ||
+            String(a.getAttribute('data-play-token') || '') !== String(player.token)) return;
+        playbackFailed('Audio was interrupted.');
       });
       player.audio = a;
       return a;
@@ -688,18 +735,29 @@
     async function playIndex(i, fromStart) {
       var tok = ++player.token;
       player.advancing = true;
+      player.playing = true;
+      player.retry = false;
+      player.renderedToken = null;
+      stopClock();
+      clearSpeaking();
+      if (player.audio) player.audio.pause();
       var settings = readSettings(site);
       var list = player.list;
       while (i >= 0 && i < list.length) {
         var seg = list[i];
+        player.i = i;
+        updateUi();
         var info = null;
         try { info = await resolveAudio(seg, settings); } catch (e) { info = null; }
         if (tok !== player.token) return;
         if (info) {
           player.i = i;
           if (info.usedFullChapter) player.usedFullChapter = true;
-          if (info.fellBackToCjt) {
-            player.fallbackNotes.push(seg.label + ' is playing from the Clay Jar Translation recording.');
+          player.fallbackNotes = [];
+          if (info.narrationLabel) {
+            player.fallbackNotes.push(info.narrationFallback ?
+              'No matching dramatized recording for this passage yet. Playing the Treasure Bible with the ' + info.narrationLabel.toLowerCase() + '.' :
+              'Treasure Bible · ' + info.narrationLabel + '.');
           }
           var audio = ensureAudio();
           var start = fromStart === false ? (audio.currentTime || info.start || 0) : (info.start || 0);
@@ -710,8 +768,8 @@
           player.clipUsedFull = !!info.usedFullChapter;
           player.canHighlight = timingsReliable(player.meta, seg.startV, seg.endV) && !info.usedFullChapter;
           player.times = recTimes(player.meta, portionItems(player.meta, seg.startV, seg.endV));
-          player.seekPending = start > 0.15;
-          var sameSrc = audio.getAttribute('data-src') === info.url;
+          player.seekPending = true;
+          var sameSrc = !audio.error && audio.getAttribute('data-src') === info.url;
           if (!sameSrc) {
             try { audio.pause(); } catch (e) {}
             audio.src = info.url;
@@ -721,8 +779,10 @@
           }
           audio.setAttribute('data-play-token', String(tok));
           audio.playbackRate = Number(settings.rate) || 1;
+          var seekApplied = false;
           var applySeek = function () {
-            if (tok !== player.token) return;
+            if (tok !== player.token || seekApplied || audio.readyState < 1) return;
+            seekApplied = true;
             // Full chapters start at 0; do not seek to verse 1 (that skips the intro).
             // Reset to 0 only when replaying the same audio element from the start.
             if (start <= 0) {
@@ -737,14 +797,16 @@
           };
           var seekDone = function () {
             if (tok !== player.token) return;
-            if (start <= 0.15 || inClipWindow(audio.currentTime, player.clipStart, player.clipEnd)) {
+            if (!audio.seeking && audio.readyState >= 1 && Math.abs(audio.currentTime - start) <= 0.5) {
               player.seekPending = false;
               markSpeaking();
             }
           };
           var releaseAdvance = function () {
             if (tok !== player.token) return;
+            if (!seekApplied) return;
             player.advancing = false;
+            seekDone();
           };
           if (audio.readyState >= 1) applySeek();
           else {
@@ -754,9 +816,9 @@
           audio.addEventListener('seeked', seekDone, { once: true });
           audio.addEventListener('playing', function () {
             if (tok !== player.token) return;
+            applySeek();
             releaseAdvance();
-            if (player.seekPending) applySeek();
-            else markSpeaking();
+            updatePlayback();
           }, { once: true });
           player.playing = true;
           updateUi();
@@ -769,13 +831,11 @@
               applySeek();
               releaseAdvance();
               startClock();
-              markSpeaking();
+              updatePlayback();
             }).catch(function (err) {
               if (err && err.name === 'AbortError') return;
               if (tok !== player.token) return;
-              player.advancing = false;
-              player.playing = false;
-              updateUi();
+              playbackFailed('Audio could not start.');
             });
           }
           prefetch(i + 1, settings);
@@ -788,6 +848,7 @@
       player.i = Math.max(0, list.length - 1);
       player.playing = false;
       player.advancing = false;
+      stopClock();
       try { ensureAudio().pause(); } catch (e) {}
       if ('mediaSession' in navigator) { try { navigator.mediaSession.playbackState = 'none'; } catch (e) {} }
       var note = noteEl();
@@ -831,7 +892,7 @@
         var now = nowEl();
         if (now) now.textContent = 'End of today’s readings';
         var note = noteEl();
-        if (note) note.textContent = 'End of today’s readings.';
+        if (note) note.textContent = 'End of today’s readings.' + (player.skipped.length ? ' Skipped ' + player.skipped.join(', ') + ' (no matching recording or verse timings).' : '');
         var tb = toggleBtn();
         if (tb) { tb.textContent = 'Play'; tb.setAttribute('aria-label', 'Play'); }
         clearSpeaking();
@@ -841,6 +902,12 @@
     }
 
     function pausePlay() {
+      if (player.advancing || player.seekPending) {
+        player.token += 1;
+        player.advancing = false;
+        player.seekPending = false;
+        player.retry = true;
+      }
       player.playing = false;
       stopClock();
       try { ensureAudio().pause(); } catch (e) {}
@@ -851,17 +918,21 @@
     function resumePlay() {
       if (!player.list.length) return;
       var audio = ensureAudio();
+      if (player.retry || audio.error) { playIndex(player.i, true); return; }
       if (audio.getAttribute('data-src')) {
         player.playing = true;
         updateUi();
+        startClock();
+        var tok = player.token;
         var pr = audio.play();
-        if (pr && pr.catch) pr.catch(function () { player.playing = false; updateUi(); });
+        if (pr && pr.catch) pr.catch(function (err) { if (tok === player.token && player.playing && (!err || err.name !== 'AbortError')) playbackFailed('Audio could not resume.'); });
         return;
       }
       playIndex(player.i, false);
     }
 
     function stopPlay() {
+      player.retry = true;
       player.token += 1;
       player.playing = false;
       player.advancing = false;
@@ -899,12 +970,48 @@
       playIndex(i, true);
     }
 
+    function attachNarrationSettings() {
+      if (site !== 'ctb') return;
+      var button = document.getElementById('biaySettingsBtn');
+      var panel = document.getElementById('biaySettings');
+      var select = document.getElementById('biayNarration');
+      var done = document.getElementById('biaySettingsDone');
+      if (!button || !panel || !select || !done) return;
+      function setOpen(open) {
+        panel.hidden = !open;
+        button.setAttribute('aria-expanded', String(open));
+        if (open) select.focus();
+        else button.focus();
+      }
+      select.value = readBiayNarration();
+      button.disabled = false;
+      button.addEventListener('click', function () { setOpen(panel.hidden); });
+      done.addEventListener('click', function () { setOpen(false); });
+      panel.addEventListener('keydown', function (event) { if (event.key === 'Escape') setOpen(false); });
+      select.addEventListener('change', function () {
+        saveBiayNarration(select.value);
+        var wasPlaying = player.playing;
+        var hasStarted = player.audio && (player.audio.getAttribute('data-src') || player.advancing);
+        player.fallbackNotes = [];
+        if (hasStarted) {
+          // A new narrator has different verse timings: restart this portion, never reuse its old playhead.
+          if (wasPlaying) playIndex(player.i, true);
+          else { stopPlay(); player.retry = true; }
+        }
+        var hint = document.getElementById('biayNarrationSelected');
+        if (hint) hint.textContent = 'Narration: ' + NARRATION_LABELS[readBiayNarration()];
+      });
+    }
+
     function attachPlayer(playlist) {
       player.list = playlist;
       player.i = 0;
       ensureAudio();
       var playDay = document.getElementById('biayPlayDay');
-      if (playDay) playDay.addEventListener('click', function () { startFrom(null); });
+      if (playDay) {
+        playDay.disabled = !playlist.length;
+        playDay.addEventListener('click', function () { startFrom(null); });
+      }
       var toggle = document.getElementById('biayToggle');
       if (toggle) toggle.addEventListener('click', function () { if (player.playing) pausePlay(); else resumePlay(); });
       var prev = document.getElementById('biayPrev');
@@ -923,6 +1030,7 @@
         '<audio id="biayAudio" preload="auto" playsinline hidden></audio>' +
         '<button type="button" class="btn primary" id="biayPlayDay">Play today’s readings</button>' +
         '<p class="muted" id="biayPlayHint">As the recording plays, the words of that portion appear below, and the verse being read is marked.</p>' +
+        (site === 'ctb' ? '<p class="muted" id="biayNarrationSelected">Narration: ' + esc(NARRATION_LABELS[readBiayNarration()]) + '</p>' : '') +
         '<p class="muted" id="biayPlayerVersion">Player ' + CACHE_VERSION + '</p>' +
         '<div class="biay-scripture" id="biayScripture" hidden></div>' +
         '<div class="biay-player-bar" id="biayPlayerBar" hidden>' +
@@ -950,7 +1058,7 @@
       function link(p) {
         var path = '#/read/' + encodeURIComponent(p.book) + '/' + p.ch + (p.v > 1 ? '/' + p.v : '');
         if (site === 'ctb' && !(done[p.book] && done[p.book][p.ch])) {
-          return '<a href="../' + path + '" title="Not yet in the Clay Jar Treasure Bible; opens the Clay Jar Translation">' + esc(p.label) + '</a> <small class="muted">(Clay Jar Translation)</small>';
+          return esc(p.label) + ' <small class="muted">(Treasure Bible translation not yet available)</small>';
         }
         return '<a href="./' + path + '">' + esc(p.label) + '</a>';
       }
@@ -971,29 +1079,33 @@
         });
       });
       var loads = Object.keys(needed).map(function (id) {
-        var items = needed[id];
-        var hasCtb = site === 'ctb' && done[id] && Object.keys(done[id]).length > 0;
-        if (!hasCtb) {
-          return loadBook('cjt', id).then(function (bk) { return [id, bk]; });
-        }
-        return loadBook('ctb', id).then(function (ctbBk) {
-          if (!bookNeedsFallback(ctbBk, items)) return [id, ctbBk];
-          return loadBook('cjt', id).then(function (cjtBk) {
-            return [id, mergeBooks(ctbBk, cjtBk)];
-          });
+        return loadBook(site === 'ctb' ? 'ctb' : 'cjt', id).then(function (bk) {
+          if (site === 'ctb' && bk) {
+            bk = Object.assign({}, bk, { chapters: (bk.chapters || []).filter(function (chapter) { return !!(done[id] && done[id][chapter.n]); }) });
+          }
+          return [id, bk];
         });
       });
       return Promise.all(loads).then(function (pairs) {
         var booksById = {};
         pairs.forEach(function (pair) { if (pair[1]) booksById[pair[0]] = pair[1]; });
+        var unavailable = [];
+        if (site === 'ctb') KINDS.forEach(function (k) {
+          (day[k[0]] || []).forEach(function (p) {
+            if (bookNeedsFallback(booksById[p.book], [p])) unavailable.push(p.label);
+          });
+        });
+        var playlist = dayPlaylist(day, booksById, cat);
+        playlist.forEach(function (seg) { seg.ctbPublished = !!(done[seg.book] && done[seg.book][seg.ch]); });
         var html = '<section class="card biay-today" aria-labelledby="biayDay">' +
           '<p class="eyebrow">' + (isToday ? 'Today' : 'Day ' + (idx + 1) + ' of 365') + '</p>' +
           '<h2 id="biayDay">' + esc(niceDate(key, now.year)) + '</h2>' +
           (key === '02-29' ? '<p class="muted">Leap day: read the February 28 portion again, or catch up on a day you missed.</p>' : '') +
           '<ul class="biay-portions">' + portionGroups(day, cat).map(function (g) {
             return '<li><strong>' + esc(g.kindLabel) + ':</strong> ' + g.items.map(link).join('; ') +
-              ' <button type="button" class="btn biay-play-part" data-biay-play="' + g.kind + '">Play from here</button></li>';
+              (playlist.some(function (seg) { return seg.kind === g.kind; }) ? ' <button type="button" class="btn biay-play-part" data-biay-play="' + g.kind + '">Play from here</button>' : '') + '</li>';
           }).join('') + '</ul>' +
+          (unavailable.length ? '<p class="muted">Treasure Bible text not yet available for all of: ' + esc(unavailable.join('; ')) + '. No other translation will be substituted.</p>' : '') +
           playerMarkup() +
           '<p class="biay-nav"><a class="btn" href="?d=' + prev + '">← ' + esc(shortDate(prev)) + '</a> ' +
           (isToday ? '' : '<a class="btn" href="bible-in-a-year.html">Today</a> ') +
@@ -1010,11 +1122,8 @@
         }
         main.innerHTML = html;
         main.removeAttribute('aria-busy');
-        var playlist = dayPlaylist(day, booksById, cat);
-        playlist.forEach(function (s) {
-          s.ctbPublished = !!(done[s.book] && done[s.book][s.ch]);
-        });
         attachPlayer(playlist);
+        attachNarrationSettings();
         // Warm the first few audio lookups so a tap can start promptly.
         var settings = readSettings(site);
         playlist.slice(0, 3).forEach(function (s) { resolveAudio(s, settings).catch(function () {}); });
@@ -1059,6 +1168,8 @@
     mergeBooks: mergeBooks,
     bookNeedsFallback: bookNeedsFallback,
     chosenVoice: chosenVoice,
+    normalizeNarration: normalizeNarration,
+    narrationChoices: narrationChoices,
     mount: mount
   };
 });

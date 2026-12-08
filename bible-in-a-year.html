@@ -31,6 +31,12 @@
       <img src="icons/emblem-96.png" alt="" width="30" height="30">
       <span>CTB<span class="tm">™</span></span>
     </a>
+    <span class="bar-title" hidden></span>
+    <nav class="bar-actions" aria-label="Audio controls">
+      <button class="icon-btn" id="biaySettingsBtn" type="button" aria-label="Audio settings" title="Audio settings" aria-expanded="false" aria-controls="biaySettings" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+      </button>
+    </nav>
   </header>
   <nav class="site-nav" aria-label="Site">
     <a href="./">Read</a>
@@ -40,11 +46,24 @@
     <a href="how-to-use.html">How to use</a>
     <a href="./#/books">Books</a>
   </nav>
+  <section class="settings" id="biaySettings" aria-label="Bible in a Year audio settings" hidden>
+    <div class="setting">
+      <label class="setting-label" for="biayNarration">Narration</label>
+      <select id="biayNarration" class="btn" aria-describedby="biayNarrationHelp">
+        <option value="drama">Dramatized audio</option>
+        <option value="am_michael">Male narrator</option>
+        <option value="af_heart">Female narrator</option>
+      </select>
+    </div>
+    <p class="muted" id="biayNarrationHelp">Dramatized recordings are preferred when available. Otherwise a regular Treasure Bible narrator is used if available. Your choice is saved on this device.</p>
+    <div class="setting"><button class="btn" id="biaySettingsDone" type="button">Done</button></div>
+  </section>
   <p class="lang-notice" id="langNotice" hidden>Machine translation by Google. The English text is the official Clay Jar Treasure Bible.</p>
   <main class="legal-page devo" id="main" tabindex="-1">
     <p class="eyebrow">Clay Jar Treasure Bible</p>
     <h1 id="pageTitle">Bible in a Year</h1>
     <p class="muted">Read this whole Bible in 365 days, including the Apocrypha and the other extra books in this edition. Each day has a reading from the Old Testament, the Psalms, Proverbs, the New Testament, and those extra books. Each section is divided evenly over the year and finishes on December 31. Long chapters are split by verse when that keeps the days even. Labels follow this Bible’s book groups, so Jubilees, 4 Maccabees, and the other extra books are not called Old or New Testament. Today’s date follows Eastern Time (New York). On February 29 in a leap year, read the February 28 portion again, or catch up.</p>
+    <p class="muted">Scripture and recordings on this page use only the Clay Jar Treasure Bible. Passages not yet translated are marked as unavailable, rather than replaced with another translation.</p>
     <section class="card email-signup" id="biay-email-signup" aria-labelledby="biayEmailTitle">
       <h2 id="biayEmailTitle">Get each day’s reading by email</h2>
       <p>A free email each morning at 4:00 Eastern Time with that day’s readings and a link to open them. No ads.</p>
