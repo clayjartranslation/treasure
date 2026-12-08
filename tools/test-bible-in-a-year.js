@@ -1,6 +1,8 @@
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
+const vm = require('node:vm');
+const { createHash, webcrypto } = require('node:crypto');
 const biay = require('../js/bible-in-a-year.js');
 
 const root = path.join(__dirname, '..');
@@ -322,4 +324,106 @@ const gapMeta = { verseNumbers: [1,2,4,5], v: { '1': 0, '2': 5, '4': 10, '5': 15
 assert.strictEqual(biay.clipTimes(gapMeta, 1, 2).end, 10);
 assert.ok(biay.timingsReliable(gapMeta, 1, 5));
 assert.strictEqual(biay.verseAtTime(gapMeta, 11, 1, 5), 4);
-console.log('bible-in-a-year tests ok');
+// Exercise the mounted player with media events and a deterministic clock.
+const source = fs.readFileSync(path.join(root, 'js/bible-in-a-year.js'), 'utf8');
+const data = {
+  'data/bible-in-a-year.json': plan,
+  'data/books.json': catalog,
+  'data/books/genesis.json': genesis,
+};
+const timings = Object.fromEntries(genesis.chapters.filter(chapter => chapter.n === 2 || chapter.n === 3).map(chapter => {
+  const text = chapter.verses.map(verse => verse.text).join('\n') + (chapter.title ? '\n' + chapter.title : '');
+  const h = createHash('sha256').update(text).digest('hex').slice(0, 12);
+  return [chapter.n, { h, v: Object.fromEntries(chapter.verses.map(verse => [verse.v, verse.v * 2])), d: chapter.verses.length * 2 + 2 }];
+}));
+const index = { voices: { drama_f: { genesis: Object.fromEntries(Object.entries(timings).map(([ch, t]) => [ch, t.h])) } } };
+
+class PlayerTestElement extends EventTarget {
+  attributes = new Map();
+  classes = new Set();
+  classList = { add: name => this.classes.add(name), remove: name => this.classes.delete(name), toggle() {} };
+  setAttribute(k, v) { this.attributes.set(k, v); }
+  getAttribute(k) { return this.attributes.get(k); }
+  removeAttribute(k) { this.attributes.delete(k); }
+  getBoundingClientRect() { return { top: 100, bottom: 110 }; }
+  scrollIntoView() {}
+}
+
+async function testSeek(failAll) {
+  const dom = Object.fromEntries(['biay', 'biayAudio', 'biayPlayDay', 'biayScripture', 'biayNow', 'biayNote', 'biayToggle', 'biayPlayerBar', 'verse25'].map(id => [id, new PlayerTestElement()]));
+  dom.biay.setAttribute('data-site', 'ctb');
+  const audio = dom.biayAudio;
+  Object.assign(audio, { readyState: 1, seeking: false, paused: true, ended: false });
+  let clock, time = 0, playhead = 0, seeks = 0;
+  Object.defineProperties(audio, {
+    src: { set() { playhead = 0; audio.ended = false; } },
+    currentTime: { get() { return playhead; }, set(t) {
+      if (t > 0 && (++seeks === 1 || failAll)) throw new Error('seek temporarily unavailable');
+      playhead = t;
+    } },
+  });
+  audio.play = () => {
+    audio.paused = false;
+    queueMicrotask(() => audio.dispatchEvent(new Event('playing')));
+    return Promise.resolve();
+  };
+  audio.pause = () => { audio.paused = true; };
+  dom.biayScripture.querySelectorAll = () => dom.verse25.classes.has('speaking') ? [dom.verse25] : [];
+  dom.biayScripture.querySelector = key => key === '#biay-v25' ? dom.verse25 : null;
+  class ScriptDate extends Date { static now() { return 10_000 + time; } }
+  vm.runInNewContext(source, {
+    document: { getElementById: key => dom[key], querySelector: () => null, querySelectorAll: () => [] },
+    window: { crypto: webcrypto, innerHeight: 700 },
+    crypto: webcrypto,
+    localStorage: { getItem: () => null },
+    location: { search: '?d=01-02' },
+    navigator: {},
+    URLSearchParams, TextEncoder, Intl, Date: ScriptDate,
+    setInterval: callback => { clock = callback; return 1; },
+    clearInterval: () => { clock = null; },
+    fetch: async url => {
+      const match = url.match(/\/drama_f\/genesis\/(\d+)\.json$/);
+      const body = data[url] || (url.endsWith('/index.json') ? index : match && timings[match[1]]);
+      return { ok: !!body, json: async () => structuredClone(body) };
+    },
+  });
+  async function waitFor(check) {
+    for (let i = 0; i < 100 && !check(); i += 1) await new Promise(setImmediate);
+    assert.ok(check(), 'expected page state never arrived');
+  }
+  await waitFor(() => dom.biay.innerHTML);
+  dom.biayPlayDay.dispatchEvent(new Event('click'));
+  await waitFor(() => audio.getAttribute('data-play-token') === '1' && !audio.paused);
+  await waitFor(() => dom.biayScripture.innerHTML);
+  assert.equal(dom.biayNow.textContent, 'Old Testament: Genesis 2:25');
+  assert.equal(seeks, 1);
+
+  time = 300;
+  clock();
+  if (failAll) {
+    time = 2300;
+    clock();
+    assert.match(dom.biayNote.textContent, /Tap Play to retry this reading/);
+    assert.equal(dom.biayToggle.textContent, 'Play');
+    assert.equal(audio.paused, true);
+    assert.equal(dom.verse25.classes.has('speaking'), false);
+    return;
+  }
+  assert.equal(seeks, 2, 'player should retry a rejected first seek');
+  playhead = 50.1;
+  audio.dispatchEvent(new Event('timeupdate'));
+  assert.equal(dom.verse25.classes.has('speaking'), true);
+  audio.dispatchEvent(new Event('ended'));
+  assert.equal(dom.biayNow.textContent, 'Old Testament: Genesis 2:25');
+  audio.paused = true;
+  audio.ended = true;
+  audio.dispatchEvent(new Event('ended'));
+  await waitFor(() => audio.getAttribute('data-play-token') === '2' && !audio.paused);
+  assert.equal(dom.biayNow.textContent, 'Old Testament: Genesis 3');
+}
+
+(async () => {
+  await testSeek(false);
+  await testSeek(true);
+  console.log('bible-in-a-year tests ok');
+})().catch(error => { console.error(error); process.exitCode = 1; });
