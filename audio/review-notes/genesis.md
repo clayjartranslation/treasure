@@ -7,3 +7,11 @@ The repository README identifies the CTB as copyright 2026 Jose Santiago, all ri
 Genesis 1 draft performance script exists at `audio/scripts/genesis/1.json`; casting review and exact source SHA-256 remain pending. Free Kokoro/FFmpeg synthetic test passed (GitHub Actions run 47324619179); no Scripture recording or permanent hosting verified. Voice asset rights, listening review, effects and free delivery remain outstanding.
 
 Status: NOT APPROVED. Leave `audio/reviews.json` unchanged until all required whole-book checks are documented. Next review batch: establish specific Hebrew source edition and license, then compare Genesis 1 against it.
+
+## Genesis 1–5 rehearsal scripts
+
+2026-12-08. Draft casting covers Genesis 1–5 from the same Genesis book blob, with file SHA-256 `968bb2b650fde9469f7beae09b95ad2dfa1af4c0a094751c9047f1ac1d5ab7d2`. The scripts reconstruct every verse in order after removing footnote markers and normalizing whitespace. The five chapters contain 138 verses and 193 performance segments. The cast marks the narrator, God, Adam, Eve, the serpent, Cain, and the two distinct characters named Lamech.
+
+The owner attested that GrokBot's completed books had undergone copyright review. That attestation does not identify the edition witnesses or establish voice-asset rights for this render. The approved serpent audition is a performance reference for cunning delivery and a restrained hiss. The revised audition for God uses an older, commanding delivery and strong thunder ducked under the speech. Auditions use fictional lines and are shared privately.
+
+The named script roles still need approved production voice assignments in `audio/cast.json`. Keep each script's casting review pending until those assignments and performance choices are reviewed. The Scripture release ledger remains empty.
