@@ -145,6 +145,8 @@
           score += occ * 8;
           if (at < 48) score += 10;
           if (row.fold.length < 160) score += 8;
+          // Prefer concise direct matches that express the query as a central idea.
+          if (row.set[term] && row.fold.length < 80) score += 24;
         } else if (topics[t]) {
           var syn = wordsInSet(row, topics[t].words).filter(function (w) { return !sameFamily(w, term); });
           if (!syn.length) { ok = false; break; }
