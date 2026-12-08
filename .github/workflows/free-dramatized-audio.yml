@@ -2,10 +2,6 @@ name: Free dramatized audio pilot
 on:
   push:
     branches: [audio/free-cloud-pipeline]
-    paths:
-      - 'tools/render_dramatized.py'
-      - 'audio/**'
-      - '.github/workflows/free-dramatized-audio.yml'
   workflow_dispatch:
     inputs:
       book:
@@ -45,8 +41,13 @@ jobs:
           if [[ -n "$BOOK" || -n "$CHAPTER" ]]; then
             python tools/render_dramatized.py --check --book "$BOOK" --chapter "$CHAPTER"
           else
-            if python tools/render_dramatized.py --check --book genesis --chapter 1; then
+            if gate_output=$(python tools/render_dramatized.py --check --book genesis --chapter 1 2>&1); then
               echo "Unexpected approval; use an explicitly unapproved book for this negative test."
+              exit 1
+            fi
+            printf '%s\n' "$gate_output"
+            if [[ "$gate_output" != *"ValueError: Book review missing or stale" ]]; then
+              echo "The renderer failed before confirming that the book review is missing or stale."
               exit 1
             fi
           fi
