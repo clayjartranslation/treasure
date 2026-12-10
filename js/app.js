@@ -1060,11 +1060,13 @@
     if (!synth.speaking && !synth.pending && Date.now() - au.t0 > 2500) { au.token++; stepForward(); }
   }, 1500);
 
-  // ---------- Recorded narration (Hugging Face) ----------
+  // ---------- Recorded narration (local MP3 or Hugging Face Opus) ----------
   // Natural recordings (Kokoro-82M, Apache-2.0) live in a public dataset. A chapter plays from its recording only when the
   // recording's source-text hash matches the text on screen; otherwise the device voice reads it (see /audio README).
   const REC_BASE = 'https://huggingface.co/datasets/pdoggjoe/clay-jar-treasure-audio/resolve/main/';
-  const REC_VOICES = { af_heart: 'Recorded voice, female', am_michael: 'Recorded voice, male', drama_f: 'Dramatized (cast, music, sounds), female narrator', drama_m: 'Dramatized (cast, music, sounds), male narrator' };
+  const LOCAL_REC_BASE = 'audio/recordings/';
+  const LOCAL_REC_VOICES = ['am_oak', 'af_mica', 'drama_cast'];
+  const REC_VOICES = { drama_cast: 'Dramatized (full cast and sound effects)', am_oak: 'Recorded voice, male (Oak)', af_mica: 'Recorded voice, female (Mica)', af_heart: 'Recorded voice, female', am_michael: 'Recorded voice, male', drama_f: 'Dramatized (cast, music, sounds), female narrator', drama_m: 'Dramatized (cast, music, sounds), male narrator' };
   // A dramatized chapter that is not recorded yet plays in the matching plain recorded voice (and that falls back to the device voice).
   const REC_FALLBACK = { drama_f: 'af_heart', drama_m: 'am_michael' };
   const audioEl = document.createElement('audio');
@@ -1177,10 +1179,26 @@
     audioEl.addEventListener('play', () => { if (!sl.fading) try { audioEl.volume = 1; } catch (e) {} });
     sleepRender();
   })();
-  let recIndex = null; const recCache = new Map();
+  let recIndex = null, customRecordings = []; const recCache = new Map();
   function loadRecIndex() {
-    return fetch(REC_BASE + 'index.json').then((r) => (r.ok ? r.json() : null))
-      .then((j) => { if (j && j.voices && Object.keys(j.voices).length) { recIndex = j; fillNarr(); } return recIndex; }).catch(() => null);
+    const sync = (base) => fetch(base + 'index.json', { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    return Promise.all([sync(REC_BASE), sync(LOCAL_REC_BASE)]).then(([remote, local]) => {
+      const voices = Object.assign({}, remote && remote.voices);
+      customRecordings = [
+        { base: REC_BASE, origin: 'hugging-face', voices: remote && remote.voices },
+        { base: LOCAL_REC_BASE, origin: 'local', voices: local && local.voices },
+      ];
+      // Show a custom track only if at least one catalog indexes a chapter.
+      for (const voice of LOCAL_REC_VOICES) {
+        delete voices[voice];
+        if (customRecordings.some(({ voices: catalog }) => catalog && catalog[voice] &&
+          Object.values(catalog[voice]).some((chapters) => chapters && Object.values(chapters)
+            .some((hash) => typeof hash === 'string' && /^[0-9a-f]{12}$/.test(hash))))) voices[voice] = true;
+      }
+      if (Object.keys(voices).length) { recIndex = { voices }; fillNarr(); }
+      return recIndex;
+    });
   }
   const recIndexP = loadRecIndex();
   function narrVoice() {
@@ -1188,7 +1206,7 @@
     const c = settings.narr;
     if (c === 'device') return '';
     if (c && recIndex.voices[c]) return c;
-    return recIndex.voices.af_heart ? 'af_heart' : recIndex.voices.am_michael ? 'am_michael' : '';
+    return recIndex.voices.af_heart ? 'af_heart' : recIndex.voices.am_oak ? 'am_oak' : recIndex.voices.af_mica ? 'af_mica' : recIndex.voices.am_michael ? 'am_michael' : '';
   }
   function fillNarr() {
     const sel = $('#plNarr'), wrap = $('#plNarrWrap'); if (!sel || !wrap) return;
@@ -1217,19 +1235,37 @@
     const key = 'r/' + voice + '/' + bookId + '/' + ch.n;
     if (recCache.has(key)) return recCache.get(key);
     const ent = { done: false, info: null, promise: null };
-    const idx = recIndex && recIndex.voices[voice] && recIndex.voices[voice][bookId];
-    const want = idx && idx[String(ch.n)];
-    if (!want || !(window.crypto && crypto.subtle)) { ent.done = true; ent.promise = Promise.resolve(null); }
+    const custom = LOCAL_REC_VOICES.includes(voice);
+    const sources = custom ? customRecordings : [{ base: REC_BASE, origin: 'hugging-face', voices: recIndex && recIndex.voices }];
+    const indexed = sources.map(({ base, origin, voices }) => ({
+      base, origin, want: voices?.[voice]?.[bookId]?.[String(ch.n)]
+    })).filter(({ want }) => typeof want === 'string' && /^[0-9a-f]{12}$/.test(want));
+    if (!indexed.length || !(window.crypto && crypto.subtle)) { ent.done = true; ent.promise = Promise.resolve(null); }
     else ent.promise = (async () => {
-      try {
-        if ((await chapterHash(ch)) !== want) return null;            // text changed since it was recorded: use the device voice
-        const base = REC_BASE + voice + '/' + bookId + '/' + ch.n;
-        const r = await fetch(base + '.json'); if (!r.ok) return null;
-        const meta = await r.json(); if (meta.h !== want) return null;
-        ent.info = { url: base + '.opus', meta, book: bookId, ch: ch.n, voice };
-        return ent.info;
-      } catch (e) { return null; }
-    })().then((i) => { ent.done = true; return i; });
+      const h = await chapterHash(ch);
+      const matches = indexed.filter(({ want }) => want === h);
+      for (const source of matches) {
+        try {
+          const base = source.base + voice + '/' + bookId + '/' + ch.n;
+          const r = await fetch(base + '.json'); if (!r.ok) continue;
+          const meta = await r.json(); if (meta.h !== h) continue;
+          if (custom) {
+            // Each version has its own complete time map. Never apply another version's offsets.
+            let prev = -1;
+            if (!meta.v || !ch.verses.every(({ v }) => {
+              const start = meta.v[String(v)];
+              if (typeof start !== 'number' || !Number.isFinite(start) || start < 0 || start <= prev) return false;
+              prev = start; return true;
+            })) continue;
+            if (meta.duration != null && (typeof meta.duration !== 'number' || !Number.isFinite(meta.duration) || meta.duration <= prev)) continue;
+          }
+          const mp3 = custom && (source.origin === 'local' || meta.format === 'mp3');
+          ent.info = { url: base + (mp3 ? '.mp3' : '.opus'), meta, book: bookId, ch: ch.n, voice, origin: source.origin };
+          return ent.info;
+        } catch (e) { /* missing, invalid or offline: try the next matching source */ }
+      }
+      return null;
+    })().catch(() => null).then((i) => { ent.done = true; return i; });
     recCache.set(key, ent); return ent;
   }
   function nextFor(id, n) {

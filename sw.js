@@ -1,7 +1,7 @@
 /* Service worker: saves the whole site for offline reading. Bump VERSION when files change
    (tools/add-book.js does this automatically). All paths are relative, so the site works
    from a domain root or a subpath such as https://USER.github.io/treasure/. */
-const VERSION = 'ctb-v105';
+const VERSION = 'ctb-v106';
 const CORE = [
   './', 'index.html', 'terms.html', 'privacy.html', 'devotional.html', 'bible-in-a-year.html', 'unsubscribe.html', 'downloads.html', 'how-to-use.html', 'css/style.css', 'js/share.js', 'js/app.js', 'js/find-verses.js', 'js/firebase-config.js', 'js/devotional-email-config.js', 'js/devotional.js', 'js/bible-in-a-year.js', 'js/visitors.js', 'js/sw-update.js', 'js/range-response.js', 'js/devotional-form.js', 'js/unsubscribe.js', 'js/languages.js', 'js/lang.js', 'js/register-sw.js', 'js/sync-merge.js', 'js/phone-countries.js', 'js/accounts.js', 'manifest.webmanifest', '.well-known/security.txt',
   'data/books.json', 'data/front-matter.json', 'data/devotionals.json', 'data/bible-in-a-year.json',
@@ -57,7 +57,7 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
   const path = new URL(req.url).pathname;
-  const isData = /\/data\/.+\.json$/.test(path);
+  const isData = /\/(?:data|audio\/recordings)\/.+\.json$/.test(path);
   /* Account and devotional-email config are edited in place. Fetch them from the network when
      online so a filled-in file shows up without waiting for the next cache bump. */
   const isConfig = /\/js\/(?:firebase-config|devotional-email-config)\.js$/.test(path);
