@@ -104,12 +104,42 @@
         return { keys: keys, by: by, selected: selected, mode: mode, todayKey: todayKey };
       }
 
+      function audioParts(entry) {
+        function clean(value) { return String(value || '').replace(/\{[A-Za-z]+\}/g, '').replace(/\s+/g, ' ').trim(); }
+        return [entry.title, entry.reference, entry.text]
+          .concat(String(entry.reflection || '').split(/\n\n+/), ['Prayer', entry.prayer])
+          .map(clean).filter(Boolean);
+      }
+
+      // Keep utterances short because several device voices stop partway through long ones.
+      function speechChunks(parts) {
+        var chunks = [];
+        parts.forEach(function (paragraph) {
+          var rest = paragraph;
+          while (rest.length > 170) {
+            var lead = rest.slice(0, 171);
+            var sentence = /[.!?][”"')\]]*\s/g, match, boundary = 0;
+            while ((match = sentence.exec(lead))) boundary = match.index + match[0].length;
+            var cut = boundary > 35 ? boundary : lead.lastIndexOf(' ');
+            if (cut < 1) cut = 170;
+            // Do not split a UTF-16 surrogate pair.
+            if (/^[\uDC00-\uDFFF]/.test(rest.slice(cut))) cut--;
+            chunks.push(rest.slice(0, cut).trim());
+            rest = rest.slice(cut).trim();
+          }
+          if (rest) chunks.push(rest);
+        });
+        return chunks;
+      }
+
       root.Devo = {
         choose: choose,
         formatLong: formatLong,
         formatKey: formatKey,
         monthDay: monthDay,
-        validKey: validKey
+        validKey: validKey,
+        audioParts: audioParts,
+        speechChunks: speechChunks
       };
     })(typeof window !== 'undefined' ? window : globalThis);
 
@@ -147,6 +177,119 @@
         back.href = 'devotional.html';
         back.textContent = "Today's devotional";
         note.appendChild(back);
+      }
+
+      function offerAudio(entry) {
+        var box = document.getElementById('devoAudioControls');
+        if (!box) return;
+        var button = document.getElementById('devoListen');
+        var selector = document.getElementById('devoVoice');
+        var message = document.getElementById('devoAudioStatus');
+        var voiceWrap = document.getElementById('devoVoiceWrap');
+        var recording = document.getElementById('devoRecording');
+        var synth = window.speechSynthesis;
+        var device = !!(synth && window.SpeechSynthesisUtterance);
+        var parts = Devo.audioParts(entry);
+        var chunks = Devo.speechChunks(parts);
+        var releases = {};
+        var voices = { am_oak: 'Oak (recorded male)', af_mica: 'Mica (recorded female)' };
+        var running = false, index = 0, utterance = null, activeMode = null, token = 0;
+        var base = 'audio/recordings/devotionals/';
+        function choose(value, label) {
+          var opt = document.createElement('option');
+          opt.value = value;
+          opt.textContent = label;
+          selector.appendChild(opt);
+        }
+        function stop(reason) {
+          token++;
+          running = false;
+          if (activeMode === 'device') synth.cancel();
+          if (activeMode === 'recording') recording.pause();
+          activeMode = null;
+          utterance = null;
+          button.textContent = 'Listen to devotional';
+          message.textContent = reason || '';
+        }
+        function speak(id) {
+          if (!running || id !== token) return;
+          if (index >= chunks.length) return stop('Devotional finished.');
+          var u = new SpeechSynthesisUtterance(chunks[index++]);
+          u.lang = 'en-US';
+          // Prefer a local English voice when the device has one. Do not label it Oak or Mica.
+          var available = synth.getVoices ? synth.getVoices() : [];
+          var local = available.find(function (v) { return v.localService && /^en(?:-|_|$)/i.test(v.lang); });
+          if (local) u.voice = local;
+          utterance = u;
+          u.onend = function () { if (id === token && utterance === u) speak(id); };
+          u.onerror = function () {
+            if (id === token && utterance === u) stop('Device narration stopped. Tap Listen to start again.');
+          };
+          try { synth.speak(u); } catch (error) { stop('This browser could not start device narration.'); }
+        }
+        box.hidden = false;
+        if (device) {
+          choose('device', 'Device voice');
+          button.hidden = false;
+          message.textContent = 'Reads the verse, reflection, and prayer aloud using your device.';
+        } else {
+          message.textContent = 'Device narration is not supported in this browser.';
+        }
+        selector.addEventListener('change', function () {
+          stop(selector.value === 'device' ? 'Device voice selected.' : 'Recorded voice selected.');
+        });
+        button.addEventListener('click', function () {
+          if (running) return stop('Listening stopped.');
+          var source = releases[selector.value];
+          if (!source && !device) return;
+          running = true;
+          var id = ++token;
+          button.textContent = 'Stop listening';
+          if (source) {
+            activeMode = 'recording';
+            message.textContent = 'Playing the selected recording.';
+            recording.src = source;
+            try {
+              var started = recording.play();
+              if (started && started.catch) started.catch(function () {
+                if (id === token && activeMode === 'recording') stop('Recording could not play. Try again' + (device ? ' or choose Device voice.' : '.'));
+              });
+            } catch (error) { stop('This browser could not start the recording.'); }
+          } else {
+            activeMode = 'device';
+            message.textContent = 'Reading with your device voice.';
+            index = 0;
+            speak(id);
+          }
+        });
+        recording.addEventListener('ended', function () {
+          if (running && activeMode === 'recording') stop('Devotional finished.');
+        });
+        recording.addEventListener('error', function () {
+          if (running && activeMode === 'recording') stop('Recording could not play. Try again' + (device ? ' or choose Device voice.' : '.'));
+        });
+        window.addEventListener('pagehide', function () { stop(); });
+        if (!window.crypto || !crypto.subtle || !window.TextEncoder) return;
+        // A recording can only appear if its release index matches the exact spoken script.
+        // This is optional and never blocks the device button.
+        Promise.all([
+          fetch(base + 'index.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }),
+          crypto.subtle.digest('SHA-256', new TextEncoder().encode(parts.join('\n')))
+        ]).then(function (results) {
+          var catalog = results[0];
+          if (!catalog || !catalog.voices) return;
+          var hash = Array.from(new Uint8Array(results[1])).map(function (b) { return b.toString(16).padStart(2, '0'); }).join('');
+          Object.keys(voices).forEach(function (voice) {
+            var dates = catalog.voices[voice];
+            if (!dates || dates[entry.date] !== hash) return;
+            releases[voice] = base + voice + '/' + entry.date + '.mp3?h=' + hash;
+            choose(voice, voices[voice]);
+          });
+          if (!Object.keys(releases).length) return;
+          voiceWrap.hidden = false;
+          button.hidden = false;
+          if (!running) message.textContent = 'Choose a narration voice, then tap Listen.';
+        }).catch(function () { /* optional recordings unavailable; device control stays usable */ });
       }
 
       function showEntry(choice, now) {
@@ -189,6 +332,7 @@
         } else {
           chapterLink.hidden = true;
         }
+        offerAudio(selected);
         entryEl.hidden = false;
       }
 

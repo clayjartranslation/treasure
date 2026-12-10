@@ -52,6 +52,14 @@
     <article id="entry" hidden>
       <p class="eyebrow" id="entryDate"></p>
       <h2 id="entryTitle"></h2>
+      <div id="devoAudioControls" hidden>
+        <label id="devoVoiceWrap" hidden>Narration voice
+          <select id="devoVoice" class="btn"></select>
+        </label>
+        <button type="button" class="btn" id="devoListen" hidden>Listen to devotional</button>
+        <p id="devoAudioStatus" class="muted" role="status"></p>
+        <audio id="devoRecording" preload="none" playsinline hidden></audio>
+      </div>
       <figure class="card devo-verse">
         <blockquote id="entryText"></blockquote>
         <figcaption id="entryRef"></figcaption>
