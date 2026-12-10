@@ -51,12 +51,32 @@ def render(segments, output):
     import numpy as np
     import soundfile as sf
     from kokoro import KPipeline
-    voices = load(ROOT / "audio/cast.json")["voices"]
+    import torch
+    # Only exact, locally supplied, checksum-pinned original synthetic voices.
+    # Never pass a preset name to Kokoro, which can trigger a fallback download.
+    cast = load(ROOT / "audio/cast.json")
+    voices = cast["voices"]
+    pins = {
+        "am_slate": "c3a56146ae166f1754a67873734fe70df71a78803c9fea87e68c055ff6946ffd",
+        "af_amber": "471daa9809de3f45de5076b245db331a7fc87a306fe3400cd3356a67fc5744b2",
+        "am_granite": "9d564d9fda369753e96216fe306d132286b05eea342b4378fff6399443ef4544",
+    }
+    require(voices.get("narrator") == "am_slate", "Male narrator must use am_slate")
+    require(voices.get("father") == "am_granite", "Divine voice must use am_granite")
+    tensors = {}
+    for speaker in {s["speaker"] for s in segments}:
+        voice = voices[speaker]
+        require(voice in pins, "Voice provenance not pinned: " + voice)
+        file = ROOT / "audio" / "voice-assets" / (voice + ".pt")
+        require(file.is_file(), "Pinned local voice missing: " + voice)
+        require(hashlib.sha256(file.read_bytes()).hexdigest() == pins[voice], "Voice checksum mismatch: " + voice)
+        tensors[speaker] = torch.load(file, map_location="cpu", weights_only=True)
+        require(isinstance(tensors[speaker], torch.Tensor) and bool(torch.isfinite(tensors[speaker]).all()), "Invalid voice tensor")
     pipeline = KPipeline(lang_code="a", device="cpu")
     rate = 24000
     chunks = []
     for seg in segments:
-        audio = [np.asarray(a, dtype=np.float32) for _, _, a in pipeline(seg["text"], voice=voices[seg["speaker"]], speed=1.0)]
+        audio = [np.asarray(a, dtype=np.float32) for _, _, a in pipeline(seg["text"], voice=tensors[seg["speaker"]], speed=1.0)]
         require(bool(audio) and all(a.size and np.isfinite(a).all() for a in audio), "Invalid synthesized segment")
         chunks.extend(audio)
         chunks.append(np.zeros(int(rate * 0.25), dtype=np.float32))
