@@ -389,11 +389,14 @@ async function testSeek(failAll, testSleep = false) {
       return { ok: !!body, json: async () => structuredClone(body) };
     },
   });
-  async function waitFor(check) {
-    for (let i = 0; i < 100 && !check(); i += 1) await new Promise(setImmediate);
-    assert.ok(check(), 'expected page state never arrived');
+  async function waitFor(check, description) {
+    // Web Crypto runs on a worker; an arbitrary number of event-loop turns can
+    // elapse before that worker is scheduled on a busy CI runner.
+    const deadline = Date.now() + 3000;
+    while (!check() && Date.now() < deadline) await new Promise(resolve => setTimeout(resolve, 5));
+    assert.ok(check(), 'expected page state never arrived: ' + description);
   }
-  await waitFor(() => dom.biay.innerHTML);
+  await waitFor(() => dom.biay.innerHTML, 'rendered daily readings');
   if (testSleep) {
     assert.equal(audio.paused, true, 'page load should never autoplay');
     dom.biaySleep.value = 'custom';
@@ -410,8 +413,8 @@ async function testSeek(failAll, testSleep = false) {
     assert.equal(typeof sleepWake, 'function');
   }
   dom.biayPlayDay.dispatchEvent(new Event('click'));
-  await waitFor(() => audio.getAttribute('data-play-token') === '1' && !audio.paused);
-  await waitFor(() => dom.biayScripture.innerHTML);
+  await waitFor(() => audio.getAttribute('data-play-token') === '1' && !audio.paused, 'first reading playing');
+  await waitFor(() => dom.biayScripture.innerHTML, 'scripture panel rendered');
   assert.equal(dom.biayNow.textContent, 'Old Testament: Genesis 2:25');
   assert.equal(seeks, 1);
 
@@ -435,7 +438,7 @@ async function testSeek(failAll, testSleep = false) {
   audio.paused = true;
   audio.ended = true;
   audio.dispatchEvent(new Event('ended'));
-  await waitFor(() => audio.getAttribute('data-play-token') === '2' && !audio.paused);
+  await waitFor(() => audio.getAttribute('data-play-token') === '2' && !audio.paused, 'second reading playing');
   assert.equal(dom.biayNow.textContent, 'Old Testament: Genesis 3');
   if (testSleep) {
     assert.equal(typeof sleepWake, 'function', 'timer must keep running over a portion change');
