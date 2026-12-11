@@ -1027,7 +1027,7 @@
       const here = au.active && readerCtx && readerCtx.id === au.book && readerCtx.ch.n === au.ch;
       const saved = !here ? savedAudioHere() : null;
       const resumeAt = saved ? ('▶ Resume at ' + saved.ch + ':' + (saved.v || 1)) : '';
-      lb.textContent = here ? (au.playing ? '❚❚ Pause' : '▶ Resume listening') : (resumeAt || '▶ Listen to this chapter');
+      lb.textContent = here ? (au.playing ? (au.mode === 'rec' && !au.rec ? 'Preparing audio…' : '❚❚ Pause') : '▶ Resume listening') : (resumeAt || '▶ Listen to this chapter');
       lb.setAttribute('aria-pressed', String(!!(here && au.playing)));
     }
     const now = $('#plNow');
@@ -1180,16 +1180,16 @@
     sleepRender();
   })();
   let recIndex = null, customRecordings = []; const recCache = new Map();
+  let pendingLocalIndex = true, pendingRemoteIndex = true, recRemoteP;
   function loadRecIndex() {
     const sync = (base) => fetch(base + 'index.json', { cache: 'no-cache' })
       .then((r) => (r.ok ? r.json() : null)).catch(() => null);
-    return Promise.all([sync(REC_BASE), sync(LOCAL_REC_BASE)]).then(([remote, local]) => {
-      const voices = Object.assign({}, remote && remote.voices);
-      customRecordings = [
-        { base: REC_BASE, origin: 'hugging-face', voices: remote && remote.voices },
-        { base: LOCAL_REC_BASE, origin: 'local', voices: local && local.voices },
-      ];
-      // Show a custom track only if at least one catalog indexes a chapter.
+    const local = { base: LOCAL_REC_BASE, origin: 'local', voices: null };
+    const remote = { base: REC_BASE, origin: 'hugging-face', voices: null };
+    customRecordings = [local, remote];
+    function install(entry, data) {
+      entry.voices = data && data.voices;
+      const voices = Object.assign({}, remote.voices);
       for (const voice of LOCAL_REC_VOICES) {
         delete voices[voice];
         if (customRecordings.some(({ voices: catalog }) => catalog && catalog[voice] &&
@@ -1197,15 +1197,28 @@
             .some((hash) => typeof hash === 'string' && /^[0-9a-f]{12}$/.test(hash))))) voices[voice] = true;
       }
       if (Object.keys(voices).length) { recIndex = { voices }; fillNarr(); }
-      return recIndex;
-    });
+    }
+    // Start both requests, but don't gate the same-site MP3s on the external host.
+    recRemoteP = sync(REC_BASE).then((data) => { pendingRemoteIndex = false; install(remote, data); });
+    return sync(LOCAL_REC_BASE).then((data) => { pendingLocalIndex = false; install(local, data); return recIndex; });
   }
   const recIndexP = loadRecIndex();
+  function indexedLocalVoice(ctx) {
+    const local = customRecordings.find((source) => source.origin === 'local');
+    if (!ctx || !local || !local.voices) return '';
+    for (const voice of ['am_oak', 'af_mica']) {
+      const hash = local.voices[voice]?.[ctx.id]?.[String(ctx.ch.n)];
+      if (typeof hash === 'string' && /^[0-9a-f]{12}$/.test(hash)) return voice;
+    }
+    return '';
+  }
   function narrVoice() {
     if (!recIndex) return '';
     const c = settings.narr;
     if (c === 'device') return '';
     if (c && recIndex.voices[c]) return c;
+    const covered = indexedLocalVoice(readerCtx);
+    if (covered) return covered;
     return recIndex.voices.af_heart ? 'af_heart' : recIndex.voices.am_oak ? 'am_oak' : recIndex.voices.af_mica ? 'af_mica' : recIndex.voices.am_michael ? 'am_michael' : '';
   }
   function fillNarr() {
@@ -1285,6 +1298,7 @@
   async function prepNarration(book, ch) {
     try {
       await recIndexP;
+      fillNarr();
       const e = recFor(book.id, ch);
       if (e) await e.promise;
       updateNarrNote();
@@ -1300,11 +1314,28 @@
     n.textContent = e && e.done ? (e.info ? (e.fellBack ? 'There is no dramatized recording of this chapter yet, so the regular recorded voice reads it.' : 'A recording is ready for this chapter.') : 'There is no recording of this chapter yet, so your device voice reads it.') : '';
   }
   function startNarration(ctx, fromVerse, atTime) {
+    const voice = narrVoice();
+    const explicitRemote = settings.narr && !LOCAL_REC_VOICES.includes(settings.narr);
+    const needRemote = explicitRemote || (!settings.narr && !indexedLocalVoice(ctx)) || !voice;
+    const waitForIndex = settings.narr === 'device' ? null : pendingLocalIndex ? recIndexP :
+      pendingRemoteIndex && needRemote ? recRemoteP : null;
+    if (waitForIndex) {
+      au.mode = 'rec';
+      const token = ++au.token;
+      updatePlayer();
+      waitForIndex.then(() => {
+        if (token !== au.token || !au.active || !au.playing) return;
+        if (startNarration(ctx, fromVerse, atTime)) return;
+        if (SPEECH) speakNow(); else stopAudio();
+      });
+      return true;
+    }
     const e = recFor(ctx.id, ctx.ch);
     if (!e || (e.done && !e.info)) { au.mode = 'tts'; return false; }
     au.mode = 'rec';
     if (e.info) { playRec(e.info, fromVerse, atTime); return true; }
     const tok = ++au.token;                                             // still checking the recording: wait for it
+    updatePlayer();
     e.promise.then((info) => {
       if (tok !== au.token || !au.active) return;
       if (info) playRec(info, fromVerse, atTime); else { au.mode = 'tts'; if (SPEECH) speakNow(); else stopAudio(); }
@@ -1331,6 +1362,7 @@
   }
   function pauseRec() { au.playing = false; au.token++; try { audioEl.pause(); } catch (e) {} updatePlayer(); if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused'; }
   function resumeRec() {
+    if (!au.rec) { startAudio(); return; }
     au.playing = true; updatePlayer();
     const pr = audioEl.play();
     if (pr && pr.catch) pr.catch(() => { pauseRec(); toast('The recording could not start. Tap play to try again.'); });
