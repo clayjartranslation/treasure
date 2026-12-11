@@ -43,7 +43,11 @@
     var end = ch.verses.findIndex(function (v) { return v.v === seg.endV; });
     if (start < 0 || end < start) return [];
     return ch.verses.slice(start, end + 1).map(function (v) {
-      return { v: v.v, text: String(v.text || '').replace(/\{[a-z]+\}/gi, '').replace(/\s+/g, ' ').trim() };
+      var section = (ch.sections || []).find(function (s) {
+        return s.kind === 'textual-appendix' && v.v === Math.max(seg.startV, s.start) && v.v <= s.end;
+      });
+      var cue = section ? section.label + '. ' : '';
+      return { v: v.v, text: cue + String(v.text || '').replace(/\{[a-z]+\}/gi, '').replace(/\s+/g, ' ').trim() };
     }).filter(function (v) { return v.text; });
   }
   function readBiayNarration() {
@@ -56,7 +60,7 @@
     try { localStorage.setItem(BIAY_NARRATION_KEY, sessionNarration); } catch (e) {}
   }
   var SETTINGS_KEY = { cjt: 'cjt-settings', ctb: 'ctb-settings' };
-  var CACHE_VERSION = 'ctb-v114';
+  var CACHE_VERSION = 'ctb-v115';
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function nyToday(now) {
@@ -338,6 +342,9 @@
       });
     }
     var paraStarts = (Array.isArray(ch.paras) && ch.paras.length) ? ch.paras.slice() : [ch.verses[0].v];
+    if (Array.isArray(ch.omittedVerses) && ch.omittedVerses.length) {
+      paraStarts = paraStarts.map(function (position) { return ch.verses[position - 1].v; });
+    }
     var ends = paraStarts.concat([ch.verses[ch.verses.length - 1].v + 1]);
     var blocks = [];
     if (startV <= 1 && ch.heading) blocks.push('<h3 class="ch-heading">' + esc(ch.heading) + '</h3>');
@@ -361,6 +368,10 @@
         }
         return '<span class="verse" id="biay-v' + v.v + '" data-v="' + v.v + '">' + sup + body + '</span>';
       }).join(' ');
+      var section = (ch.sections || []).find(function (s) {
+        return s.kind === 'textual-appendix' && slice[0].v === Math.max(startV, s.start) && slice[0].v <= s.end;
+      });
+      if (section) sub = '<h3 class="ch-sub">' + esc(section.label) + '</h3>';
       blocks.push(sub + '<p' + (poem ? ' class="poem"' : '') + '>' + html + '</p>');
     }
     var notes = (ch.notes || []).filter(function (n) { return usedMarks[n.m]; });
