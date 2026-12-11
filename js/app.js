@@ -1012,6 +1012,7 @@
   }
   function finishChapter() {
     if (sl.eoc) { sleepReset(); stopAudio(); toast('Sleep timer: stopped at the end of the chapter.'); return; }
+    if (sl.endAt && Date.now() >= sl.endAt) { sleepFire(); return; }
     const nxt = settings.autoNext ? nextTarget() : null;
     if (!nxt) { stopAudio(); toast('Finished the chapter.'); return; }
     au.advancing = true; au.token++;
@@ -1066,7 +1067,7 @@
   const REC_BASE = 'https://huggingface.co/datasets/pdoggjoe/clay-jar-treasure-audio/resolve/main/';
   const LOCAL_REC_BASE = 'audio/recordings/';
   const LOCAL_REC_VOICES = ['am_oak', 'af_mica', 'drama_cast'];
-  const REC_VOICES = { drama_cast: 'Dramatized (full cast and sound effects)', am_oak: 'Recorded voice, male (Oak)', af_mica: 'Recorded voice, female (Mica)', af_heart: 'Recorded voice, female', am_michael: 'Recorded voice, male', drama_f: 'Dramatized (cast, music, sounds), female narrator', drama_m: 'Dramatized (cast, music, sounds), male narrator' };
+  const REC_VOICES = { am_oak: 'Single narration (male) · Oak', af_mica: 'Single narration (female) · Mica', drama_cast: 'Dramatized narration · Full cast', af_heart: 'Single narration (female) · Legacy recording', am_michael: 'Single narration (male) · Legacy recording', drama_f: 'Dramatized narration · Female narrator', drama_m: 'Dramatized narration · Male narrator' };
   // A dramatized chapter that is not recorded yet plays in the matching plain recorded voice (and that falls back to the device voice).
   const REC_FALLBACK = { drama_f: 'af_heart', drama_m: 'am_michael' };
   const audioEl = document.createElement('audio');
@@ -1311,7 +1312,7 @@
     if (!v) { n.textContent = 'Reading with your device voice.'; return; }
     if (!readerCtx) { n.textContent = ''; return; }
     const e = recCache.get(v + '/' + readerCtx.id + '/' + readerCtx.ch.n);
-    n.textContent = e && e.done ? (e.info ? (e.fellBack ? 'There is no dramatized recording of this chapter yet, so the regular recorded voice reads it.' : 'A recording is ready for this chapter.') : 'There is no recording of this chapter yet, so your device voice reads it.') : '';
+    n.textContent = e && e.done ? (e.info ? (e.fellBack ? 'No matching dramatized recording for this chapter. A single recorded narrator will read it.' : 'A matching recording is ready for this chapter.') : 'No matching recording for this chapter. Your device voice will read it.') : 'Recordings vary by chapter.';
   }
   function startNarration(ctx, fromVerse, atTime) {
     const voice = narrVoice();
@@ -1454,8 +1455,9 @@
     if (au.active && au.book === book.id && au.ch === ch.n) markSpeaking();
     if (au.advancing) {
       au.advancing = false;
-      if (au.active && au.mode === 'rec' && au.rec && au.book === book.id && au.ch === ch.n && au.playing) syncRecItems(ch);
-      else if (au.active) { au.playing = true; startAudio(); }
+      if (au.active && au.mode === 'rec' && au.rec && au.book === book.id && au.ch === ch.n) syncRecItems(ch);
+      else if (au.active && au.playing) startAudio();
+      else if (au.active) stopAudio();  // pause or sleep won the race with loading the next chapter
     }
     trackPosition();
   }

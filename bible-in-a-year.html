@@ -50,12 +50,30 @@
     <div class="setting">
       <label class="setting-label" for="biayNarration">Narration</label>
       <select id="biayNarration" class="btn" aria-describedby="biayNarrationHelp">
-        <option value="drama">Dramatized audio</option>
-        <option value="am_michael">Male narrator (Oak where available)</option>
-        <option value="af_heart">Female narrator (Mica where available)</option>
+        <option value="drama">Dramatized narration (when available)</option>
+        <option value="am_michael">Single narration (male) · Oak when available</option>
+        <option value="af_heart">Single narration (female) · Mica when available</option>
       </select>
     </div>
     <p class="muted" id="biayNarrationHelp">Your choice is saved on this device. The page uses the selected Treasure Bible recordings where they match the reading. For published passages without a matching recording, your device voice reads the text.</p>
+    <div class="setting">
+      <label class="setting-label" for="biaySleep">Sleep timer</label>
+      <select id="biaySleep" class="btn">
+        <option value="5">5 minutes</option><option value="10">10 minutes</option>
+        <option value="15">15 minutes</option><option value="30">30 minutes</option>
+        <option value="45">45 minutes</option><option value="60">60 minutes</option>
+        <option value="90">90 minutes</option><option value="custom">Custom…</option>
+      </select>
+    </div>
+    <div class="setting" id="biaySleepCustom" hidden>
+      <label class="setting-label" for="biaySleepMinutes">Minutes (1 to 600)</label>
+      <input type="number" id="biaySleepMinutes" inputmode="numeric" min="1" max="600" step="1" autocomplete="off">
+    </div>
+    <div class="setting">
+      <button class="btn" id="biaySleepStart" type="button">Start timer</button>
+      <button class="btn" id="biaySleepCancel" type="button" hidden>Cancel timer</button>
+    </div>
+    <p class="muted" id="biaySleepStatus" role="status">Sleep timer is off.</p>
     <div class="setting"><button class="btn" id="biaySettingsDone" type="button">Done</button></div>
   </section>
   <p class="lang-notice" id="langNotice" hidden>Machine translation by Google. The English text is the official Clay Jar Treasure Bible.</p>
