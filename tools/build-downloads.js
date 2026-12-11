@@ -45,7 +45,8 @@ function typstMarked(text, ch) {
   }).join('');
 }
 function chapterParagraphs(ch) {
-  const starts = new Set((ch.paras && ch.paras.length) ? ch.paras : [1]);
+  const paragraphStarts = (ch.paras && ch.paras.length) ? ch.paras : [1];
+  const starts = new Set((ch.omittedVerses || []).length ? paragraphStarts.map((pos) => ch.verses[pos - 1].v) : paragraphStarts);
   const groups = [];
   let cur = [];
   for (const v of ch.verses || []) {

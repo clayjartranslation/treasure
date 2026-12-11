@@ -29,3 +29,13 @@ assert(!/Longer Ending of Mark/.test(speechPortion(mark,{ch:16,startV:1,endV:8})
 assert.equal(mark.chapters[15].mainTextEndsAt,8);
 assert.match(mark.chapters[15].subheads['9'],/Longer Ending/);
 console.log('All Mark readings and paragraph verses match canonical numbering; the Longer Ending is marked in the reader, plan and device narration.');
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const exportBuilder=fs.readFileSync(path.join(__dirname,'build-downloads.js'),'utf8');
+const snippet=exportBuilder.slice(exportBuilder.indexOf('function chapterParagraphs('),exportBuilder.indexOf('function loadBooks('));
+const paragraphs=vm.runInNewContext(snippet+';chapterParagraphs');
+for(const ch of mark.chapters){
+ const groups=Array.from(paragraphs(ch), g=>Array.from(g, v=>v.v));
+ assert.deepEqual(groups.map(g=>g[0]), ch.paras.map(p=>ch.verses[p-1].v));
+ assert.deepEqual(groups.flat(),ch.verses.map(v=>v.v));
+}
+console.log('Download-builder paragraph grouping preserves canonical gaps; Mark 16:9 remains a labeled heading.');
