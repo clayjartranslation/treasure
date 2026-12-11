@@ -1237,18 +1237,27 @@
   function recFor(bookId, ch, voice) {
     voice = voice || narrVoice(); if (!voice) return null;
     const key = voice + '/' + bookId + '/' + ch.n;
-    if (recCache.has(key)) return recCache.get(key);
+    const cached = recCache.get(key);
+    if (cached && (!cached.done || !cached.retry)) return cached;
     const first = recOne(bookId, ch, voice), fb = REC_FALLBACK[voice];
     if (!fb) { recCache.set(key, first); return first; }
-    const ent = { done: false, info: null, promise: null, fellBack: false };
+    const ent = { done: false, info: null, promise: null, fellBack: false, retry: false };
     const fin = (info, fell) => { ent.info = info ? Object.assign({}, info, { sel: voice }) : null; ent.fellBack = !!(info && fell); ent.done = true; return ent.info; };
-    ent.promise = first.promise.then((i) => (i ? fin(i, false) : recOne(bookId, ch, fb).promise.then((j) => fin(j, true)))).catch(() => fin(null, false));
+    ent.promise = first.promise.then((i) => {
+      if (i) return fin(i, false);
+      const fallback = recOne(bookId, ch, fb);
+      return fallback.promise.then((j) => {
+        ent.retry = first.retry || fallback.retry;
+        return fin(j, true);
+      });
+    }).catch(() => fin(null, false));
     recCache.set(key, ent); return ent;
   }
   function recOne(bookId, ch, voice) {
     const key = 'r/' + voice + '/' + bookId + '/' + ch.n;
-    if (recCache.has(key)) return recCache.get(key);
-    const ent = { done: false, info: null, promise: null };
+    const cached = recCache.get(key);
+    if (cached && (!cached.done || !cached.retry)) return cached;
+    const ent = { done: false, info: null, promise: null, retry: false };
     const custom = LOCAL_REC_VOICES.includes(voice);
     const sources = custom ? customRecordings : [{ base: REC_BASE, origin: 'hugging-face', voices: recIndex && recIndex.voices }];
     const indexed = sources.map(({ base, origin, voices }) => ({
@@ -1261,7 +1270,13 @@
       for (const source of matches) {
         try {
           const base = source.base + voice + '/' + bookId + '/' + ch.n;
-          const r = await fetch(base + '.json'); if (!r.ok) continue;
+          const r = await fetch(base + '.json');
+          if (!r.ok) {
+            // A prefetch made while the connection was interrupted must not
+            // permanently blacklist a valid recording for the next chapter.
+            if (r.status >= 500 || r.status === 408 || r.status === 429) ent.retry = true;
+            continue;
+          }
           const meta = await r.json(); if (meta.h !== h) continue;
           if (custom) {
             // Each version has its own complete time map. Never apply another version's offsets.
@@ -1274,9 +1289,10 @@
             if (meta.duration != null && (typeof meta.duration !== 'number' || !Number.isFinite(meta.duration) || meta.duration <= prev)) continue;
           }
           const mp3 = custom && (source.origin === 'local' || meta.format === 'mp3');
+          ent.retry = false;
           ent.info = { url: base + (mp3 ? '.mp3' : '.opus'), meta, book: bookId, ch: ch.n, voice, origin: source.origin };
           return ent.info;
-        } catch (e) { /* missing, invalid or offline: try the next matching source */ }
+        } catch (e) { ent.retry = true; /* interrupted fetch: try other sources or a later lookup */ }
       }
       return null;
     })().catch(() => null).then((i) => { ent.done = true; return i; });
@@ -1314,7 +1330,7 @@
     const e = recCache.get(v + '/' + readerCtx.id + '/' + readerCtx.ch.n);
     n.textContent = e && e.done ? (e.info ? (e.fellBack ? 'No matching dramatized recording for this chapter. A single recorded narrator will read it.' : 'A matching recording is ready for this chapter.') : 'No matching recording for this chapter. Your device voice will read it.') : 'Recordings vary by chapter.';
   }
-  function startNarration(ctx, fromVerse, atTime) {
+  function startNarration(ctx, fromVerse, atTime, mayRetry = true) {
     const voice = narrVoice();
     const explicitRemote = settings.narr && !LOCAL_REC_VOICES.includes(settings.narr);
     const needRemote = explicitRemote || (!settings.narr && !indexedLocalVoice(ctx)) || !voice;
@@ -1326,7 +1342,7 @@
       updatePlayer();
       waitForIndex.then(() => {
         if (token !== au.token || !au.active || !au.playing) return;
-        if (startNarration(ctx, fromVerse, atTime)) return;
+        if (startNarration(ctx, fromVerse, atTime, mayRetry)) return;
         if (SPEECH) speakNow(); else stopAudio();
       });
       return true;
@@ -1339,7 +1355,9 @@
     updatePlayer();
     e.promise.then((info) => {
       if (tok !== au.token || !au.active) return;
-      if (info) playRec(info, fromVerse, atTime); else { au.mode = 'tts'; if (SPEECH) speakNow(); else stopAudio(); }
+      if (info) { playRec(info, fromVerse, atTime); return; }
+      if (mayRetry && e.retry && startNarration(ctx, fromVerse, atTime, false)) return;
+      au.mode = 'tts'; if (SPEECH) speakNow(); else stopAudio();
     });
     return true;
   }
