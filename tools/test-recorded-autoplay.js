@@ -3,6 +3,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const { webcrypto } = require('node:crypto');
+const dubs = require('../js/audio-dubs.js');
+const { isDub } = dubs;
 
 const root = path.join(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
@@ -26,7 +28,7 @@ function harness(outcome) {
   let requests = 0;
   const plays = [], speech = [];
   const c = vm.createContext({
-    au, settings: { narr: voice }, narrVoice: () => voice,
+    isDub, au, settings: { narr: voice }, narrVoice: () => voice,
     recCache: new Map(), customRecordings: [{ base, origin: 'local', voices: index.voices }],
     LOCAL_REC_VOICES: [voice], pendingLocalIndex: false, pendingRemoteIndex: false,
     REC_FALLBACK: {}, window: { crypto: webcrypto }, crypto: webcrypto, TextEncoder,
@@ -47,12 +49,12 @@ async function settled(condition) {
 }
 
 // The chapter boundary still honors both the explicit setting and either timer mode.
-function boundary({ auto = true, eoc = false, endAt = 0 } = {}) {
+function boundary({ auto = true, eoc = false, endAt = 0, dub = false, dubNext = false } = {}) {
   const calls = [];
   const location = { hash: '#/read/genesis/1' };
-  const au = { token: 1, advancing: false };
+  const au = { token: 1, advancing: false, rec: dub ? {voice: "dub_es_419"} : null };
   const context = vm.createContext({
-    au, location, settings: { autoNext: auto }, sl: { eoc, endAt },
+    isDub, dubs, dubCatalog: dubNext ? {voices: {dub_es_419: {genesis: {2: "aaaa1111bbbb"}}}} : null, au, location, settings: { autoNext: auto }, sl: { eoc, endAt },
     Date: { now: () => 5000 }, nextTarget: () => '#/read/genesis/2',
     sleepReset: () => calls.push('reset'), stopAudio: () => calls.push('stop'),
     sleepFire: () => calls.push('timer'), toast() {}, chainRec: target => calls.push(target),
@@ -64,6 +66,8 @@ assert.deepEqual(boundary(), { hash: '#/read/genesis/2', calls: ['#/read/genesis
 assert.deepEqual(boundary({ auto: false }), { hash: '#/read/genesis/1', calls: ['stop'] });
 assert.deepEqual(boundary({ eoc: true }), { hash: '#/read/genesis/1', calls: ['reset', 'stop'] });
 assert.deepEqual(boundary({ endAt: 5000 }), { hash: '#/read/genesis/1', calls: ['timer'] });
+assert.deepEqual(boundary({ dub: true }), { hash: '#/read/genesis/1', calls: ['stop'] });
+assert.deepEqual(boundary({ dub: true, dubNext: true }), { hash: '#/read/genesis/2', calls: ['#/read/genesis/2'] });
 
 (async () => {
   const recovered = harness(n => n === 1 ? { ok: false, status: 503 } : ok);

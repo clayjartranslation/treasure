@@ -1015,6 +1015,12 @@
     if (sl.endAt && Date.now() >= sl.endAt) { sleepFire(); return; }
     const nxt = settings.autoNext ? nextTarget() : null;
     if (!nxt) { stopAudio(); toast('Finished the chapter.'); return; }
+    if (isDub(au.rec?.voice)) {
+      const target = /^#\/read\/([^/]+)\/(\d+)/.exec(nxt);
+      if (!target || !dubs.indexed(dubCatalog, au.rec.voice, target[1], Number(target[2]))) {
+        stopAudio(); toast('There’s no translated recording for the next chapter.'); return;
+      }
+    }
     au.advancing = true; au.token++;
     chainRec(nxt);                      // recordings roll straight into the next chapter, even with the screen locked
     location.hash = nxt;                // reader() starts the new chapter when it has drawn it
@@ -1204,6 +1210,19 @@
     return sync(LOCAL_REC_BASE).then((data) => { pendingLocalIndex = false; install(local, data); return recIndex; });
   }
   const recIndexP = loadRecIndex();
+  const dubs = window.BibleAudioDubs;
+  let dubCatalog = null, dubPending = true;
+  const isDub = (voice) => !!dubs?.isDub(voice);
+  const dubIndexP = dubs ? dubs.loadIndex(fetch).then((catalog) => {
+    dubCatalog = catalog; dubPending = false; fillNarr();
+  }) : Promise.resolve().then(() => { dubPending = false; });
+  const dubNote = 'Machine-assisted audio translation. The official Bible text is in English.';
+  const dubUnavailable = 'This translated audio isn’t available here. Choose another narration in Audio settings.';
+  function showDubProblem(message) {
+    stopAudio(); updateNarrNote();
+    player.hidden = false; document.body.classList.add('has-player');
+    $('#plNow').textContent = message; toast(message);
+  }
   function indexedLocalVoice(ctx) {
     const local = customRecordings.find((source) => source.origin === 'local');
     if (!ctx || !local || !local.voices) return '';
@@ -1214,6 +1233,7 @@
     return '';
   }
   function narrVoice() {
+    if (isDub(settings.narr)) return settings.narr;
     if (!recIndex) return '';
     const c = settings.narr;
     if (c === 'device') return '';
@@ -1225,8 +1245,12 @@
   function fillNarr() {
     const sel = $('#plNarr'), wrap = $('#plNarrWrap'); if (!sel || !wrap) return;
     const vs = Object.keys(REC_VOICES).filter((v) => recIndex && recIndex.voices[v]);
+    const localized = readerCtx ? (dubs?.available(dubCatalog, readerCtx.id, readerCtx.ch.n) || []) : [];
+    const chosen = settings.narr;
+    if (isDub(chosen) && !localized.includes(chosen)) localized.push(chosen);
+    vs.push(...localized);
     if (!vs.length) { wrap.hidden = true; return; }
-    sel.innerHTML = vs.map((v) => `<option value="${v}">${REC_VOICES[v]}</option>`).join('') + '<option value="device">Device voice</option>';
+    sel.innerHTML = vs.map((v) => `<option value="${v}"${isDub(v) ? ' translate="no" class="notranslate"' : ''}>${REC_VOICES[v] || dubs.labels[v]}</option>`).join('') + '<option value="device">Device voice</option>';
     sel.value = narrVoice() || 'device'; wrap.hidden = false; $('#plNarrNote').hidden = false; updateNarrNote();
   }
   async function sha12(str) {
@@ -1239,6 +1263,12 @@
     const key = voice + '/' + bookId + '/' + ch.n;
     const cached = recCache.get(key);
     if (cached && (!cached.done || !cached.retry)) return cached;
+    if (isDub(voice)) {
+      const ent = { done: false, info: null, promise: null, fellBack: false };
+      ent.promise = dubIndexP.then(() => dubs.recording(dubCatalog, voice, bookId, ch, chapterHash, fetch))
+        .catch(() => null).then((info) => { ent.done = true; ent.info = info; return info; });
+      recCache.set(key, ent); return ent;
+    }
     const first = recOne(bookId, ch, voice), fb = REC_FALLBACK[voice];
     if (!fb) { recCache.set(key, first); return first; }
     const ent = { done: false, info: null, promise: null, fellBack: false, retry: false };
@@ -1314,7 +1344,7 @@
   }
   async function prepNarration(book, ch) {
     try {
-      await recIndexP;
+      if (isDub(settings.narr)) await dubIndexP; else await recIndexP;
       fillNarr();
       const e = recFor(book.id, ch);
       if (e) await e.promise;
@@ -1323,7 +1353,15 @@
     } catch (err) {}
   }
   function updateNarrNote() {
-    const n = $('#plNarrNote'); if (!n || !recIndex) return;
+    const n = $('#plNarrNote'); if (!n) return;
+    if (isDub(settings.narr)) {
+      const ctx = readerCtx;
+      const ent = ctx && recCache.get(settings.narr + '/' + ctx.id + '/' + ctx.ch.n);
+      const ready = ctx && dubs.indexed(dubCatalog, settings.narr, ctx.id, ctx.ch.n);
+      n.textContent = !dubPending && (!ready || (ent && ent.done && !ent.info)) ? dubUnavailable : dubNote;
+      return;
+    }
+    if (!recIndex) return;
     const v = narrVoice();
     if (!v) { n.textContent = 'Reading with your device voice.'; return; }
     if (!readerCtx) { n.textContent = ''; return; }
@@ -1331,6 +1369,28 @@
     n.textContent = e && e.done ? (e.info ? (e.fellBack ? 'No matching dramatized recording for this chapter. A single recorded narrator will read it.' : 'A matching recording is ready for this chapter.') : 'No matching recording for this chapter. Your device voice will read it.') : 'Recordings vary by chapter.';
   }
   function startNarration(ctx, fromVerse, atTime, mayRetry = true) {
+    if (isDub(settings.narr)) {
+      const e = recFor(ctx.id, ctx.ch, settings.narr);
+      const play = (info) => {
+        if (!info) { showDubProblem(dubUnavailable); return; }
+        // Saved seconds from a differently timed recording are not portable.
+        playRec(info, fromVerse);
+      };
+      au.mode = 'rec';
+      if (e.done) play(e.info);
+      else {
+        au.rec = null; au.times = []; au.spk = '';
+        if (!audioEl.paused) { try { audioEl.pause(); } catch (err) {} }
+        const token = ++au.token;
+        updatePlayer();
+        e.promise.then((info) => {
+          if (au.token !== token || !au.active || !au.playing) return;
+          if (sl.endAt && Date.now() >= sl.endAt) { sleepFire(); return; }
+          play(info);
+        });
+      }
+      return true;
+    }
     const voice = narrVoice();
     const explicitRemote = settings.narr && !LOCAL_REC_VOICES.includes(settings.narr);
     const needRemote = explicitRemote || (!settings.narr && !indexedLocalVoice(ctx)) || !voice;
@@ -1450,12 +1510,17 @@
   audioEl.addEventListener('play', () => { if (au.mode === 'rec' && au.active && !au.playing) { au.playing = true; updatePlayer(); } });
   audioEl.addEventListener('error', () => {            // the recording is unreachable: carry on with the device voice
     if (au.mode !== 'rec' || !au.active) return;
+    if (isDub(au.rec?.voice || settings.narr)) {
+      showDubProblem('The translated recording couldn’t load. Tap play to try again.'); return;
+    }
     const was = au.playing; au.mode = 'tts'; au.rec = null; au.times = [];
     if (SPEECH && was) { au.items = au.items.length ? au.items : buildItems({ name: readerCtx.name }, readerCtx.ch); speakNow(); }
     else { stopAudio(); toast('The recording could not be loaded.'); }
   });
   $('#plNarr').addEventListener('change', (e) => {
-    settings.narr = e.target.value; touchAudioSettings();
+    settings.narr = e.target.value;
+    if (readerCtx && isDub(settings.narr)) prepNarration({ id: readerCtx.id }, readerCtx.ch);
+     touchAudioSettings();
     if (au.active) {
       const it = au.items[au.i], v = it && it.kind === 'verse' ? it.v : 0, was = au.playing;
       stopAudio(); if (was) startAudio(v || undefined);
