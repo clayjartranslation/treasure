@@ -2,7 +2,7 @@
  "id": "mark",
  "name": "Mark",
  "division": "New Testament",
- "sourceNote": "Draft 0.1, Mark 1–2: independently rendered from B. F. Westcott and F. J. A. Hort, The New Testament in the Original Greek (1881), public-domain Greek text, consulted at https://www.ccel.org/ccel/westcott/gnt/files/mark/mark_1.htm, https://ntarchive.org/bible/wh/mark/1/, https://www.ccel.org/ccel/westcott/gnt/files/mark/mark_2.htm and https://ntarchive.org/bible/wh/mark/2/. Public-domain edition documented at https://www.loc.gov/resource/gdcmassbookdig.newtestamentinor01west/?st=gallery. Greek source edition differs from the NA28 reference cited for Matthew; textual consistency, independent bilingual review, and systematic originality checks remain pending. Not a final reviewed translation.",
+ "sourceNote": "Draft 0.1, Mark 1–2: independently rendered from B. F. Westcott and F. J. A. Hort, The New Testament in the Original Greek (1881), public-domain Greek text, consulted at https://www.ccel.org/ccel/westcott/gnt/files/mark/mark_1.htm, https://ntarchive.org/bible/wh/mark/1/, https://www.ccel.org/ccel/westcott/gnt/files/mark/mark_2.htm and https://ntarchive.org/bible/wh/mark/2/. Public-domain edition documented at https://www.loc.gov/resource/gdcmassbookdig.newtestamentinor01west/?st=gallery. Greek source edition differs from the NA28 reference cited for Matthew; textual consistency, independent bilingual review, and systematic originality checks remain pending. Not a final reviewed translation. Mark 3:1–35 continues from the same public-domain 1881 edition, using the main text at https://ntarchive.org/bible/wh/mark/3/. Independent Greek review is pending.",
  "chapters": [
   {
    "n": 1,
@@ -388,6 +388,191 @@
      "m": "d",
      "ref": "2:26",
      "text": "The Greek phrase refers to Abiathar the high priest. In 1 Samuel 21:1–6, Ahimelech is the priest who gives David the bread. This draft retains the name that appears in the Greek base text."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paras": [
+    1,
+    6,
+    7,
+    13,
+    16,
+    20,
+    22,
+    23,
+    27,
+    28,
+    31
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Jesus went into a synagogue again. A man there had a withered hand."
+    },
+    {
+     "v": 2,
+     "text": "The Pharisees kept an eye on Jesus. If He healed the man on the Sabbath, they would have grounds to accuse Him."
+    },
+    {
+     "v": 3,
+     "text": "Jesus told the man with the withered hand, “Stand up here where everyone can see you.”"
+    },
+    {
+     "v": 4,
+     "text": "Then He asked the Pharisees, “What does the law allow on the Sabbath? Doing someone good or doing them harm? Saving a life or taking one?” They kept quiet."
+    },
+    {
+     "v": 5,
+     "text": "Jesus looked around at them in anger, grieved that their hearts had grown so hard. “Hold out your hand,” He told the man. The man held it out, and his hand was sound again."
+    },
+    {
+     "v": 6,
+     "text": "The Pharisees went straight out and began talking with Herod’s supporters about how to do away with Jesus."
+    },
+    {
+     "v": 7,
+     "text": "Jesus and His disciples withdrew to the Sea of Galilee. A great crowd from Galilee followed. People also came from Judea,"
+    },
+    {
+     "v": 8,
+     "text": "Jerusalem, Idumea, across the Jordan River, and the country around Tyre and Sidon. So many came to Jesus because they kept hearing about all He was doing."
+    },
+    {
+     "v": 9,
+     "text": "Jesus asked His disciples to keep a small boat ready for Him so the crowd would have no chance to crush Him."
+    },
+    {
+     "v": 10,
+     "text": "He had healed so many people that all who suffered from disease were pressing against Him, trying to touch Him."
+    },
+    {
+     "v": 11,
+     "text": "Whenever the unclean spirits saw Jesus, they fell down before Him and shouted, “You are the Son of God!”"
+    },
+    {
+     "v": 12,
+     "text": "Jesus gave them strict orders to keep His identity to themselves."
+    },
+    {
+     "v": 13,
+     "text": "Jesus went up the mountain and called the people He wanted. They came to Him there."
+    },
+    {
+     "v": 14,
+     "text": "He appointed twelve, whom He also named apostles.{a} They were to stay with Him, and He would send them out to proclaim His message"
+    },
+    {
+     "v": 15,
+     "text": "with authority to drive out demons.{b}"
+    },
+    {
+     "v": 16,
+     "text": "These were the twelve He appointed. To Simon He gave the name Peter."
+    },
+    {
+     "v": 17,
+     "text": "To James son of Zebedee and his brother John He gave the name Boanerges, which means “Sons of Thunder.”"
+    },
+    {
+     "v": 18,
+     "text": "The others were Andrew, Philip, Bartholomew, Matthew, Thomas, James son of Alphaeus, Thaddaeus,{c} Simon the Zealot,"
+    },
+    {
+     "v": 19,
+     "text": "and Judas Iscariot, the one who handed Jesus over."
+    },
+    {
+     "v": 20,
+     "text": "Jesus went into a house. Again the crowd gathered, leaving Jesus and His disciples no chance even to eat."
+    },
+    {
+     "v": 21,
+     "text": "When His family heard about it, they set out to take hold of Him. They were saying, “He’s out of His mind!”"
+    },
+    {
+     "v": 22,
+     "text": "The teachers of the law who had come down from Jerusalem said, “Beelzebul has hold of Him! He gets His power to drive demons out from the ruler of the demons.”"
+    },
+    {
+     "v": 23,
+     "text": "Jesus called the teachers over and answered them with comparisons. “How can Satan drive Satan out?"
+    },
+    {
+     "v": 24,
+     "text": "If a kingdom splits into factions that fight each other, that kingdom cannot stand."
+    },
+    {
+     "v": 25,
+     "text": "If the members of a household turn against each other, that household will fall apart."
+    },
+    {
+     "v": 26,
+     "text": "So if Satan has risen up against himself and his forces are divided, he cannot stand. His end has come."
+    },
+    {
+     "v": 27,
+     "text": "“Think of a strong man’s house. Who could get in and carry off his belongings without first tying him up? Once the strong man is bound, the intruder can strip his house bare."
+    },
+    {
+     "v": 28,
+     "text": "“I give you My word. People can receive forgiveness for every sin they commit and every slander against God they utter."
+    },
+    {
+     "v": 29,
+     "text": "But whoever slanders the Holy Spirit will never receive forgiveness. That person bears the guilt of a sin that lasts forever.”{d}"
+    },
+    {
+     "v": 30,
+     "text": "Jesus said this because the teachers kept saying that He had an unclean spirit."
+    },
+    {
+     "v": 31,
+     "text": "Jesus’ mother and brothers arrived. They stayed outside and sent word for Him to come to them."
+    },
+    {
+     "v": 32,
+     "text": "A crowd was sitting around Jesus. They told Him, “Your mother and Your brothers are outside looking for You.”{e}"
+    },
+    {
+     "v": 33,
+     "text": "Jesus asked them, “Who are My mother and My brothers?”"
+    },
+    {
+     "v": 34,
+     "text": "He looked around the circle of people sitting there. “Here are My mother and My brothers!” He said."
+    },
+    {
+     "v": 35,
+     "text": "“Whoever does what God wants is a brother, a sister, or a mother to Me.”"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "3:14",
+     "text": "Westcott and Hort include the words identifying the Twelve as apostles. Some Greek texts omit this clause and the repeated appointment in verse 16."
+    },
+    {
+     "m": "b",
+     "ref": "3:15",
+     "text": "Some Greek texts also give the Twelve authority to heal diseases here. Westcott and Hort mention only expelling demons in this verse."
+    },
+    {
+     "m": "c",
+     "ref": "3:18",
+     "text": "Westcott and Hort print Thaddaeus and give Lebbaeus in the margin."
+    },
+    {
+     "m": "d",
+     "ref": "3:29",
+     "text": "Westcott and Hort read ‘eternal sin.’ Another reading has ‘eternal judgment.’"
+    },
+    {
+     "m": "e",
+     "ref": "3:32",
+     "text": "Westcott and Hort give ‘and Your sisters’ in the margin. The translation follows their main text."
     }
    ]
   }
