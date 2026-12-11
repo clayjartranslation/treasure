@@ -20,11 +20,31 @@ IPA={
     'Asenath':'ɑːsɛnˈæθ',
     'Zaphenath-paneah':'zɑːfənˈæθ pɑːnˈeɪəx',
 }
-RX=re.compile(r'\b('+ '|'.join(IPA)+r")([’']s)?\b")
 
 # The JSON is the pronunciation ruleset shared with the actor guide.
 # "next_words" contains positive neighboring context and may never be empty.
 LEXICON = json.loads(Path(__file__).with_name("english-pronunciations.json").read_text(encoding="utf-8"))
+def load_proper_names(lexicon, existing):
+    """Load additional literal names, not ordinary words with competing meanings."""
+    values = lexicon.get("proper_names", [])
+    if not isinstance(values, list):
+        raise ValueError("proper_names must be a JSON list")
+    result = dict(existing)
+    seen = {k.casefold() for k in result}
+    for entry in values:
+        if not isinstance(entry, dict):
+            raise ValueError("each proper name must be a JSON object")
+        n, ipa, cue, source = (entry.get(k) for k in ("name", "ipa", "actor_cue", "source"))
+        if (not isinstance(n,str) or not re.fullmatch(r"[A-Z][A-Za-z]*(?:-[A-Za-z]+)*",n)
+                or n.casefold() in seen or not isinstance(ipa,str) or not ipa or re.search(r"[\s\d{}<>]", ipa)
+                or not isinstance(cue,str) or not cue or not isinstance(source,str) or not source.startswith("https://")):
+            raise ValueError(f"invalid or duplicate proper-name rule: {n!r}")
+        result[n] = ipa
+        seen.add(n.casefold())
+    return result
+
+IPA = load_proper_names(LEXICON, IPA)
+RX = re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(IPA, key=lambda k: -len(k))) + r")([’']s)?\b")
 LIVE_WRONG = "lˈaɪv"
 LIVE_VERB = "lˈɪv"
 _SAFE_ID = re.compile(r"[a-z][a-z0-9-]+\Z")
