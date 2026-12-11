@@ -19,7 +19,8 @@
   var CTB_LOCAL_VOICES = ['am_oak', 'af_mica', 'drama_cast'];
   var REC_FALLBACK = { drama_f: 'af_heart', drama_m: 'am_michael' };
   var BIAY_NARRATION_KEY = 'ctb-biay-narration';
-  var NARRATION_LABELS = { drama: 'Dramatized audio', drama_f: 'Dramatized audio (female narrator)', drama_m: 'Dramatized audio (male narrator)', af_heart: 'Female narrator', am_michael: 'Male narrator', am_oak: 'Male narrator (Oak)', af_mica: 'Female narrator (Mica)', drama_cast: 'Dramatized audio (full cast)' };
+  var NARRATION_LABELS = { drama: 'Dramatized narration (when available)', drama_f: 'Dramatized narration · Female narrator', drama_m: 'Dramatized narration · Male narrator', af_heart: 'Single narration (female) · Legacy recording', am_michael: 'Single narration (male) · Legacy recording', am_oak: 'Single narration (male) · Oak', af_mica: 'Single narration (female) · Mica', drama_cast: 'Dramatized narration · Full cast' };
+  var PREFERENCE_LABELS = { drama: 'Dramatized narration (when available)', am_michael: 'Single narration (male) · Oak when available', af_heart: 'Single narration (female) · Mica when available' };
   var sessionNarration = null;
   function normalizeNarration(value) {
     return value === 'af_heart' || value === 'am_michael' ? value : 'drama';
@@ -55,7 +56,7 @@
     try { localStorage.setItem(BIAY_NARRATION_KEY, sessionNarration); } catch (e) {}
   }
   var SETTINGS_KEY = { cjt: 'cjt-settings', ctb: 'ctb-settings' };
-  var CACHE_VERSION = 'ctb-v109';
+  var CACHE_VERSION = 'ctb-v110';
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function nyToday(now) {
@@ -716,6 +717,7 @@
 
     // Never advance with the previous source's playhead or during a seek.
     function updatePlayback() {
+      if (expireSleep()) return;
       var a = player.audio;
       if (!player.playing || !a || player.advancing || a.readyState < 1 || a.paused) return;
       if (!syncPlaybackStart(a) || a.seeking) return;
@@ -753,7 +755,7 @@
       player.fallbackNotes = ['No matching recording yet. Reading the Treasure Bible with your device voice.'];
       updateUi();
       function next(offset) {
-        if (tok !== player.token || !player.playing) return;
+        if (tok !== player.token || !player.playing || expireSleep()) return;
         if (offset >= verses.length) {
           player.speaking = null;
           advance(1, false);
@@ -842,7 +844,7 @@
         updateUi();
         var info = null;
         try { info = await resolveAudio(seg, settings); } catch (e) { info = null; }
-        if (tok !== player.token) return;
+        if (tok !== player.token || expireSleep()) return;
         if (info) {
           player.i = i;
           if (info.usedFullChapter) player.usedFullChapter = true;
@@ -913,6 +915,7 @@
       try { ensureAudio().pause(); } catch (e) {}
       if ('mediaSession' in navigator) { try { navigator.mediaSession.playbackState = 'none'; } catch (e) {} }
       var note = noteEl();
+      clearSleep();
       var endMsg = 'End of today’s readings.';
       if (player.skipped.length) endMsg += ' Skipped ' + player.skipped.join(', ') + ' (no recording yet).';
       if (note) note.textContent = endMsg;
@@ -930,7 +933,7 @@
     }
 
     function advance(dir, manual) {
-      if (player.advancing && !manual) return;
+      if (expireSleep() || (player.advancing && !manual)) return;
       var next = player.i + (dir || 1);
       player.advancing = true;
       try { ensureAudio().pause(); } catch (e) {}
@@ -943,6 +946,7 @@
         return;
       }
       if (next >= player.list.length) {
+        clearSleep();
         player.token += 1;
         cancelSpeech();
         player.playing = false;
@@ -979,7 +983,7 @@
     }
 
     function resumePlay() {
-      if (!player.list.length) return;
+      if (!player.list.length || expireSleep()) return;
       var audio = ensureAudio();
       if (player.retry || audio.error) { playIndex(player.i, true); return; }
       if (audio.getAttribute('data-src')) {
@@ -1034,6 +1038,66 @@
       playIndex(i, true);
     }
 
+    // The timer follows wall-clock time across recorded and device-voice portions.
+    // Loading the page or starting a timer never starts playback.
+    var sleepDeadline = 0, sleepWake = null;
+    function setSleepStatus(text) {
+      var status = document.getElementById('biaySleepStatus');
+      var cancel = document.getElementById('biaySleepCancel');
+      if (status) status.textContent = text;
+      if (cancel) cancel.hidden = !sleepDeadline;
+    }
+    function clearSleep(text) {
+      if (sleepWake !== null) clearTimeout(sleepWake);
+      sleepWake = null;
+      sleepDeadline = 0;
+      setSleepStatus(text || 'Sleep timer is off.');
+    }
+    function expireSleep() {
+      if (!sleepDeadline || Date.now() < sleepDeadline) return false;
+      var wasPlaying = player.playing || player.advancing;
+      clearSleep('Sleep timer ended.');
+      if (wasPlaying) {
+        pausePlay();
+        var note = noteEl();
+        if (note) note.textContent = 'Sleep timer ended. Playback paused.';
+      }
+      return wasPlaying;
+    }
+    function scheduleSleep() {
+      sleepWake = null;
+      if (!sleepDeadline || expireSleep() || !sleepDeadline) return;
+      sleepWake = setTimeout(scheduleSleep, Math.max(1, sleepDeadline - Date.now()));
+    }
+    function attachSleepSettings() {
+      var select = document.getElementById('biaySleep');
+      var input = document.getElementById('biaySleepMinutes');
+      var custom = document.getElementById('biaySleepCustom');
+      var start = document.getElementById('biaySleepStart');
+      var cancel = document.getElementById('biaySleepCancel');
+      if (!select || !input || !custom || !start || !cancel) return;
+      function choose() {
+        var raw = String(select.value === 'custom' ? input.value : select.value).trim();
+        var minutes = /^\d+$/.test(raw) ? Number(raw) : NaN;
+        if (!Number.isInteger(minutes) || minutes < 1 || minutes > 600) {
+          setSleepStatus('Enter a whole number of minutes from 1 to 600.' + (sleepDeadline ? ' The current timer is still active.' : ''));
+          return;
+        }
+        clearSleep();
+        sleepDeadline = Date.now() + minutes * 60000;
+        setSleepStatus('Sleep timer set for ' + minutes + ' minute' + (minutes === 1 ? '' : 's') + '.');
+        scheduleSleep();
+      }
+      select.addEventListener('change', function () {
+        custom.hidden = select.value !== 'custom';
+      });
+      input.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter') { event.preventDefault(); choose(); }
+      });
+      start.addEventListener('click', choose);
+      cancel.addEventListener('click', function () { clearSleep('Sleep timer cancelled.'); });
+    }
+
     function attachNarrationSettings() {
       if (site !== 'ctb') return;
       var button = document.getElementById('biaySettingsBtn');
@@ -1041,6 +1105,7 @@
       var select = document.getElementById('biayNarration');
       var done = document.getElementById('biaySettingsDone');
       if (!button || !panel || !select || !done) return;
+      attachSleepSettings();
       function setOpen(open) {
         panel.hidden = !open;
         button.setAttribute('aria-expanded', String(open));
@@ -1063,7 +1128,7 @@
           else { stopPlay(); player.retry = true; }
         }
         var hint = document.getElementById('biayNarrationSelected');
-        if (hint) hint.textContent = 'Narration: ' + NARRATION_LABELS[readBiayNarration()];
+        if (hint) hint.textContent = 'Narration: ' + PREFERENCE_LABELS[readBiayNarration()];
       });
     }
 
@@ -1071,7 +1136,9 @@
       player.list = playlist;
       player.i = 0;
       ensureAudio();
+      if (document.addEventListener) document.addEventListener('visibilitychange', expireSleep);
       if (window.addEventListener) window.addEventListener('pagehide', function () {
+        clearSleep();
         player.token += 1;
         stopClock();
         cancelSpeech();
@@ -1089,7 +1156,7 @@
       var next = document.getElementById('biayNext');
       if (next) next.addEventListener('click', function () { skip(1); });
       var stop = document.getElementById('biayStop');
-      if (stop) stop.addEventListener('click', function () { stopPlay(); });
+      if (stop) stop.addEventListener('click', function () { clearSleep(); stopPlay(); });
       Array.prototype.forEach.call(document.querySelectorAll('[data-biay-play]'), function (btn) {
         btn.addEventListener('click', function () { startFrom(btn.getAttribute('data-biay-play')); });
       });
@@ -1098,9 +1165,9 @@
     function playerMarkup() {
       return '<div class="biay-player" id="biayPlayer">' +
         '<audio id="biayAudio" preload="auto" playsinline hidden></audio>' +
-        '<button type="button" class="btn primary" id="biayPlayDay">Play today’s readings</button>' +
+        '<button type="button" class="btn primary" id="biayPlayDay">Play all today’s readings</button>' +
         '<p class="muted" id="biayPlayHint">Tap Play to hear today’s passages in order. Where no matching recording is available, your device voice reads the published Treasure Bible text.</p>' +
-        (site === 'ctb' ? '<p class="muted" id="biayNarrationSelected">Narration: ' + esc(NARRATION_LABELS[readBiayNarration()]) + '</p>' : '') +
+        (site === 'ctb' ? '<p class="muted" id="biayNarrationSelected">Narration: ' + esc(PREFERENCE_LABELS[readBiayNarration()]) + '</p>' : '') +
         '<p class="muted" id="biayPlayerVersion">Player ' + CACHE_VERSION + '</p>' +
         '<div class="biay-scripture" id="biayScripture" hidden></div>' +
         '<div class="biay-player-bar" id="biayPlayerBar" hidden>' +

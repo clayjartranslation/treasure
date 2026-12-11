@@ -349,12 +349,12 @@ class PlayerTestElement extends EventTarget {
   scrollIntoView() {}
 }
 
-async function testSeek(failAll) {
-  const dom = Object.fromEntries(['biay', 'biayAudio', 'biayPlayDay', 'biayScripture', 'biayNow', 'biayNote', 'biayToggle', 'biayPlayerBar', 'verse25'].map(id => [id, new PlayerTestElement()]));
+async function testSeek(failAll, testSleep = false) {
+  const dom = Object.fromEntries(['biay', 'biayAudio', 'biayPlayDay', 'biayScripture', 'biayNow', 'biayNote', 'biayToggle', 'biayPlayerBar', 'verse25', 'biaySettingsBtn', 'biaySettings', 'biayNarration', 'biaySettingsDone', 'biaySleep', 'biaySleepMinutes', 'biaySleepCustom', 'biaySleepStart', 'biaySleepCancel', 'biaySleepStatus'].map(id => [id, new PlayerTestElement()]));
   dom.biay.setAttribute('data-site', 'ctb');
   const audio = dom.biayAudio;
   Object.assign(audio, { readyState: 1, seeking: false, paused: true, ended: false });
-  let clock, time = 0, playhead = 0, seeks = 0;
+  let clock, sleepWake, time = 0, playhead = 0, seeks = 0;
   Object.defineProperties(audio, {
     src: { set() { playhead = 0; audio.ended = false; } },
     currentTime: { get() { return playhead; }, set(t) {
@@ -381,6 +381,8 @@ async function testSeek(failAll) {
     URLSearchParams, TextEncoder, Intl, Date: ScriptDate,
     setInterval: callback => { clock = callback; return 1; },
     clearInterval: () => { clock = null; },
+    setTimeout: callback => { sleepWake = callback; return 2; },
+    clearTimeout: () => { sleepWake = null; },
     fetch: async url => {
       const match = url.match(/\/drama_f\/genesis\/(\d+)\.json$/);
       const body = data[url] || (url.endsWith('/index.json') ? index : match && timings[match[1]]);
@@ -392,6 +394,21 @@ async function testSeek(failAll) {
     assert.ok(check(), 'expected page state never arrived');
   }
   await waitFor(() => dom.biay.innerHTML);
+  if (testSleep) {
+    assert.equal(audio.paused, true, 'page load should never autoplay');
+    dom.biaySleep.value = 'custom';
+    dom.biaySleep.dispatchEvent(new Event('change'));
+    assert.equal(dom.biaySleepCustom.hidden, false);
+    dom.biaySleepMinutes.value = '601';
+    dom.biaySleepStart.dispatchEvent(new Event('click'));
+    assert.match(dom.biaySleepStatus.textContent, /1 to 600/);
+    assert.equal(sleepWake, undefined);
+    dom.biaySleepMinutes.value = '2';
+    dom.biaySleepStart.dispatchEvent(new Event('click'));
+    assert.match(dom.biaySleepStatus.textContent, /2 minutes/);
+    assert.equal(audio.paused, true, 'starting a timer should never autoplay');
+    assert.equal(typeof sleepWake, 'function');
+  }
   dom.biayPlayDay.dispatchEvent(new Event('click'));
   await waitFor(() => audio.getAttribute('data-play-token') === '1' && !audio.paused);
   await waitFor(() => dom.biayScripture.innerHTML);
@@ -420,10 +437,47 @@ async function testSeek(failAll) {
   audio.dispatchEvent(new Event('ended'));
   await waitFor(() => audio.getAttribute('data-play-token') === '2' && !audio.paused);
   assert.equal(dom.biayNow.textContent, 'Old Testament: Genesis 3');
+  if (testSleep) {
+    assert.equal(typeof sleepWake, 'function', 'timer must keep running over a portion change');
+    time = 120_000;
+    audio.ended = true;
+    audio.dispatchEvent(new Event('ended'));
+    assert.equal(audio.getAttribute('data-play-token'), '2', 'expired timer must block the next portion even before its timeout callback');
+    assert.equal(audio.paused, true);
+    assert.match(dom.biayNote.textContent, /Sleep timer ended. Playback paused/);
+    assert.equal(dom.biaySleepCancel.hidden, true);
+    assert.equal(sleepWake, null);
+  }
+}
+
+// Exercise the chapter reader's actual route-completion function without a media engine.
+const chapterPlayerSrc = fs.readFileSync(path.join(root, 'js/app.js'), 'utf8');
+const routeRender = chapterPlayerSrc.slice(chapterPlayerSrc.indexOf('  function afterReaderRender('), chapterPlayerSrc.indexOf('  // ---------- Where I left off ----------'));
+assert.ok(routeRender.startsWith('  function afterReaderRender('));
+for (const [kind, playing, shouldStart, shouldStop, shouldSync] of [
+  ['rec', false, false, true, false],
+  ['rec-ready', false, false, false, true],
+  ['tts', false, false, true, false],
+  ['rec', true, true, false, false],
+  ['rec-ready', true, false, false, true],
+]) {
+  const book = { id: 'genesis' }, ch = { n: 2 };
+  const au = { active: true, advancing: true, playing, book: book.id, ch: kind === 'rec-ready' ? 2 : 1,
+    mode: kind === 'tts' ? 'tts' : 'rec', rec: {} };
+  const Calls = [];
+  vm.runInNewContext(routeRender + '\nafterReaderRender(book, ch);', {
+    au, book, ch, paintAll() {}, markBookmarks() {}, prepNarration() {}, updatePlayer() {}, markSpeaking() {},
+    trackPosition() {}, startAudio() { Calls.push('start'); }, stopAudio() { Calls.push('stop'); },
+    syncRecItems() { Calls.push('sync'); },
+  });
+  assert.equal(au.advancing, false);
+  assert.equal(au.playing, playing, 'route completion must preserve an intervening pause');
+  assert.deepStrictEqual(Calls, shouldStart ? ['start'] : shouldStop ? ['stop'] : shouldSync ? ['sync'] : []);
 }
 
 (async () => {
   await testSeek(false);
   await testSeek(true);
+  await testSeek(false, true);
   console.log('bible-in-a-year tests ok');
 })().catch(error => { console.error(error); process.exitCode = 1; });
