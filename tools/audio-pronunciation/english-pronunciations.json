@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "language": "en-US",
+  "notes": "Apply only to narration. Do not respell or change published Bible text. All matching context is significant.",
+  "rules": [
+    {
+      "id": "live-verb-enduring-life",
+      "word": "live",
+      "next_words": [
+        "forever",
+        "for ever",
+        "without end"
+      ],
+      "ipa": "lɪv",
+      "kokoro_phonemes": "lˈɪv",
+      "actor_cue": "lih-v, with the short i in ship; means to stay alive",
+      "do_not_apply": [
+        "live broadcast",
+        "live concert",
+        "went live",
+        "alive"
+      ],
+      "examples": [
+        {
+          "edition": "Treasure",
+          "passage": "Genesis 3:22",
+          "short_phrase": "live without end"
+        },
+        {
+          "edition": "Original Clay Jar",
+          "passage": "Genesis 3:22",
+          "short_phrase": "live forever"
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/us/pronunciation/english/live",
+      "known_engine_phonemes": [
+        "lˈaɪv"
+      ]
+    }
+  ]
+}
