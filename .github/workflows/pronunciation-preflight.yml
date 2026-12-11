@@ -1,0 +1,38 @@
+name: English audio pronunciation preflight
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/books.json'
+      - 'data/books/**'
+      - 'tools/audio-pronunciation/**'
+      - '.github/workflows/pronunciation-preflight.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Test the offline scanner
+        run: python3 -m unittest discover -s tools/audio-pronunciation -p test_scan_preflight.py
+      - name: Verify reference dictionary and rank pronunciation candidates
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/pronunciation"
+          mkdir -p "$D"
+          SOURCE=https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690
+          curl -fsSL --max-time 45 "$SOURCE/cmudict.dict" -o "$D/cmudict.dict"
+          curl -fsSL --max-time 45 "$SOURCE/LICENSE" -o "$D/LICENSE"
+          printf '%s  %s\n'             81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22 "$D/cmudict.dict"             bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a "$D/LICENSE" | sha256sum -c -
+          python3 tools/audio-pronunciation/scan_preflight.py --root . \
+            --cmu "$D/cmudict.dict" \
+            --expect-cmu-sha256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22 \
+            --source-revision "$GITHUB_SHA" \
+            --lexicon tools/audio-pronunciation/english-pronunciations.json \
+            --strict --limit 40
