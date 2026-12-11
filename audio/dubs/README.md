@@ -7,3 +7,5 @@ These optional recordings are machine-assisted spoken adaptations of this editio
 © 2026 Jose Santiago. All rights reserved.
 
 Rendered with Apache-2.0 [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), with eSpeak NG pronunciation by locale and the CC0 [Mica synthetic style](https://raw.githubusercontent.com/n33kos/kokoro-voices/bbf160ee12f887b872d4f7f18ec0c29ce186086c/README.md). No identifiable person’s voice or original cast recording was copied. No additional paid services were used. Pronunciation and translation have not been independently reviewed by fluent speakers.
+
+The optional male tracks use Oak (a blend of CC0 original synthetic Granite, Slate, and Ash styles from the same pinned package). They read the very same localized drafts as the corresponding female tracks. Compare the `script_sha256` in a male timing file with its matching female draft; no separate translation was introduced.

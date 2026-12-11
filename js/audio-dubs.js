@@ -1,9 +1,12 @@
 'use strict';
 (function (root) {
   const labels = Object.freeze({
-    dub_es_419: 'Español latinoamericano · Audio traducido (beta)',
-    dub_pt_br: 'Português (Brasil) · Áudio traduzido (beta)',
-    dub_fr: 'Français · Audio traduit (bêta)'
+    dub_es_419: 'Español latinoamericano · Voz femenina (beta)',
+    dub_es_419_m: 'Español latinoamericano · Voz masculina (beta)',
+    dub_pt_br: 'Português (Brasil) · Voz feminina (beta)',
+    dub_pt_br_m: 'Português (Brasil) · Voz masculina (beta)',
+    dub_fr: 'Français · Voix féminine (bêta)',
+    dub_fr_m: 'Français · Voix masculine (bêta)'
   });
   const isDub = (voice) => Object.hasOwn(labels, voice);
   const base = 'audio/dubs/';
