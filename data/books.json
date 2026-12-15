@@ -1448,14 +1448,32 @@
     27,
     28
    ],
-  "file": "data/books/matthew.json"
+   "file": "data/books/matthew.json"
   },
   {
    "id": "mark",
    "name": "Mark",
    "division": "New Testament",
    "chapterCount": 16,
-   "translated": []
+   "translated": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "file": "data/books/mark.json"
   },
   {
    "id": "luke",

@@ -840,7 +840,11 @@
   function buildItems(book, ch) {
     const items = [{ v: 0, kind: 'intro', text: `${book.name}, chapter ${ch.n}.` }];
     if (ch.title) items.push({ v: 0, kind: 'title', text: plain(ch.title).replace(/\s+/g, ' ').trim() });
-    ch.verses.forEach((x) => items.push({ v: x.v, kind: 'verse', text: plain(x.text).replace(/\s*\n\s*/g, ' ').replace(/\s+/g, ' ').trim() }));
+    ch.verses.forEach((x) => {
+      const section = (ch.sections || []).find((s) => s.start === x.v && s.kind === 'textual-appendix');
+      if (section) items.push({ v: 0, kind: 'section', text: section.label + '.' });
+      items.push({ v: x.v, kind: 'verse', text: plain(x.text).replace(/\s*\n\s*/g, ' ').replace(/\s+/g, ' ').trim() });
+    });
     items.forEach((it) => { it.chunks = chunkText(it.text); });
     return items.filter((it) => it.text);
   }
