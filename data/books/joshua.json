@@ -2,7 +2,7 @@
  "id": "joshua",
  "name": "Joshua",
  "division": "Old Testament",
- "sourceNote": "Joshua 1–15: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures Joshua transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; source SHA-256 a066200ab2269c0a86a2e9ba119a3d0fce8c5f7ecc44bb53ec134b83dffc6006). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Josh.xml. Joshua 16–24 retain the earlier Treasure text; their original source editions have not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Joshua 1–20: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures Joshua transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; source SHA-256 a066200ab2269c0a86a2e9ba119a3d0fce8c5f7ecc44bb53ec134b83dffc6006). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Josh.xml. Joshua 21–24 retain the earlier Treasure text; their original source editions have not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "chapters": [
   {
    "n": 1,
@@ -2198,70 +2198,57 @@
    "n": 16,
    "paras": [
     1,
-    5
+    4,
+    5,
+    9
    ],
    "verses": [
     {
      "v": 1,
-     "text": "The lot for Joseph’s descendants started at the Jordan by Jericho, where the springs lie east of the town. The line crossed the wilderness and rose from Jericho toward the Bethel hills."
+     "text": "The territory assigned by lot to Joseph’s descendants ran from the Jordan by Jericho eastward to the waters of Jericho, then climbed through the wilderness from Jericho into the hill country toward Bethel."
     },
     {
      "v": 2,
-     "text": "Out of Bethel it ran to Luz{a} and then Ataroth, home of the Archites."
+     "text": "It went from Bethel to Luz and passed into the territory of the Archites at Ataroth.{a}"
     },
     {
      "v": 3,
-     "text": "Then it dropped westward to Japhletite country, down to Lower Beth-horon and Gezer, and met the sea."
+     "text": "It descended west into the territory of the Japhletites as far as Lower Beth-horon, then on to Gezer, ending at the sea."
     },
     {
      "v": 4,
-     "text": "This was the share received by Joseph’s descendants, Manasseh and Ephraim."
+     "text": "So Manasseh and Ephraim, Joseph’s descendants, received their inheritance."
     },
     {
      "v": 5,
-     "text": "This is the land of the Ephraimite{b} clans. Their eastern border ran from Ataroth-addar to Upper Beth-horon,"
+     "text": "Here was the territory of Ephraim’s descendants, clan by clan. On the east the border of their inheritance ran from Ataroth-addar to Upper Beth-horon."
     },
     {
      "v": 6,
-     "text": "and reached the sea. Michmethath lay on the north. The border then curved east to Taanath-shiloh and went past it on the east side to Janoah."
+     "text": "The border ran westward, with Michmethath to the north. Then it turned east to Taanath-shiloh and passed it on the east toward Janoah."
     },
     {
      "v": 7,
-     "text": "From Janoah it fell away to Ataroth and Naarah, brushed Jericho, and reached the Jordan."
+     "text": "From Janoah it went down to Ataroth and Naarah, touched Jericho, and reached the Jordan."
     },
     {
      "v": 8,
-     "text": "Starting at Tappuah, the line went westward along the Kanah Brook{c} and met the sea. This was the share of the tribe of Ephraim, by clan."
+     "text": "From Tappuah the border went west down the Kanah Wadi and ended at the sea. This was the inheritance of Ephraim’s tribe, clan by clan."
     },
     {
      "v": 9,
-     "text": "It also included some towns and villages set apart for the Ephraimites inside the land that belonged to Manasseh."
+     "text": "Set apart for Ephraim were towns within Manasseh’s inheritance, together with all their outlying villages."
     },
     {
      "v": 10,
-     "text": "The Canaanites living in Gezer were never driven out. So they still live among the Ephraimites, doing forced labor for them.{d}"
+     "text": "But they did not drive out the Canaanites living at Gezer. The Canaanites still live among the Ephraimites to this day and are made to serve at forced labor."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "16:2",
-     "text": "Luz means “almond tree.” It was the older name of Bethel (Genesis 28:19), but here the two places seem to be told apart."
-    },
-    {
-     "m": "b",
-     "ref": "16:5",
-     "text": "Ephraim means “doubly fruitful” (Genesis 41:52)."
-    },
-    {
-     "m": "c",
-     "ref": "16:8",
-     "text": "Kanah means “reed.”"
-    },
-    {
-     "m": "d",
-     "ref": "16:10",
-     "text": "The Greek Old Testament lacks “and they have become forced laborers.” Instead it adds, “until Pharaoh king of Egypt went up and took it and burned it with fire. He destroyed the Canaanites, the Perizzites, and those living in Gaza, and gave the land as a dowry to his daughter.” Compare 1 Kings 9:16."
+     "text": "The Hebrew here describes a route ‘from Bethel to Luz.’ Joshua 18:13 identifies Luz with Bethel. The different wording is preserved rather than harmonized."
     }
    ],
    "subheads": {
@@ -2274,102 +2261,93 @@
     1,
     3,
     7,
+    11,
     14
    ],
    "verses": [
     {
      "v": 1,
-     "text": "This was the share for the tribe of Manasseh,{a} Joseph’s firstborn. Machir was Manasseh’s firstborn and the father of Gilead. Machir was a warrior, so Gilead and Bashan were given to him."
+     "text": "Manasseh’s tribe was assigned land by lot, for he was Joseph’s firstborn. Machir, Manasseh’s firstborn and father of Gilead, received Gilead and Bashan because he was a man of war."
     },
     {
      "v": 2,
-     "text": "The rest of Manasseh’s descendants received shares too, clan by clan. These clans were named for Abiezer, Helek, Asriel, Shechem, Hepher, and Shemida, all sons of Manasseh son of Joseph."
+     "text": "Land also went to Manasseh’s remaining descendants by their clans: Abiezer, Helek, Asriel, Shechem, Hepher, and Shemida. These were the male descendants of Manasseh son of Joseph, clan by clan."
     },
     {
      "v": 3,
-     "text": "Zelophehad had no sons, only daughters. His father was Hepher, his grandfather Gilead, his great-grandfather Machir, and his great-great-grandfather Manasseh. He had five daughters: Mahlah, Noah, Hoglah, Milcah, and Tirzah."
+     "text": "Now Zelophehad son of Hepher, son of Gilead, son of Machir, son of Manasseh, had no sons, only daughters. Their names were Mahlah, Noah, Hoglah, Milcah, and Tirzah."
     },
     {
      "v": 4,
-     "text": "The sisters approached Eleazar the priest, Joshua son of Nun, and the leaders. “Yahweh ordered Moses to give us land among our relatives,” they said. So Joshua obeyed Yahweh’s order and gave them land among their father’s brothers."
+     "text": "They came before Eleazar the priest, Joshua son of Nun, and the leaders and said, “Yahweh commanded Moses to give us an inheritance among our brothers.” So, at Yahweh’s command, Joshua gave them an inheritance among their father’s brothers."
     },
     {
      "v": 5,
-     "text": "That brought Manasseh ten shares, apart from Gilead and Bashan across the Jordan,"
+     "text": "Ten portions fell to Manasseh, apart from Gilead and Bashan across the Jordan,"
     },
     {
      "v": 6,
-     "text": "because Manasseh’s daughters received land along with his sons. The land of Gilead went to the rest of Manasseh’s descendants."
+     "text": "because the daughters of Manasseh received an inheritance alongside his sons. The land of Gilead went to Manasseh’s other descendants."
     },
     {
      "v": 7,
-     "text": "Manasseh’s border ran from Asher to Michmethath, east of Shechem. It then turned south toward the people of En-tappuah."
+     "text": "Manasseh’s border ran from Asher to Michmethath opposite Shechem. It then went to the right, toward the inhabitants of En-tappuah.{a}"
     },
     {
      "v": 8,
-     "text": "Manasseh held the countryside around Tappuah,{b} but the town itself, on Manasseh’s border, went to Ephraim."
+     "text": "The territory of Tappuah belonged to Manasseh, but the town of Tappuah, on Manasseh’s boundary, belonged to Ephraim."
     },
     {
      "v": 9,
-     "text": "The border then dropped to the Kanah Brook. The towns south of the brook belonged to Ephraim, although they stood among Manasseh’s towns. Manasseh’s land lay north of the brook, and its border met the sea."
+     "text": "The border went down to the Kanah Wadi. South of the wadi were these towns of Ephraim among Manasseh’s towns. Manasseh’s border lay north of the wadi and ended at the sea."
     },
     {
      "v": 10,
-     "text": "The land to the south was Ephraim’s, and the land to the north was Manasseh’s. The sea was their western border. Manasseh touched Asher on the north and Issachar on the east."
+     "text": "The land to the south was Ephraim’s and that to the north Manasseh’s, with the sea as Manasseh’s border. Their territory touched Asher on the north and Issachar on the east."
     },
     {
      "v": 11,
-     "text": "Within Issachar and Asher, Manasseh also owned Beth-shean, Ibleam, and their towns. It owned the people of Dor, En-dor, Taanach, and Megiddo and their towns. The third one was Naphath.{c}"
+     "text": "Within Issachar and Asher, Manasseh had Beth-shean and its dependent towns, Ibleam and its dependent towns, and the inhabitants of Dor, En-dor, Taanach, and Megiddo, each with its dependent towns — three districts.{b}"
     },
     {
      "v": 12,
-     "text": "But the Manassites could not take those towns, because the Canaanites were set on staying in that land."
+     "text": "Manasseh’s descendants could not take possession of these towns, and the Canaanites persisted in living in that land."
     },
     {
      "v": 13,
-     "text": "When Israel became strong enough, the Israelites made the Canaanites work as forced laborers, though they never fully drove them out."
+     "text": "When the Israelites grew stronger, they imposed forced labor on the Canaanites but did not drive them out."
     },
     {
      "v": 14,
-     "text": "Joseph’s descendants complained to Joshua, “Why did you give us just one lot and one share? We are a large people, and Yahweh has blessed us until now.”"
+     "text": "Joseph’s descendants said to Joshua, “Why have you given us only one lot and one portion as our inheritance? We are a numerous people, since Yahweh has blessed us so greatly.”"
     },
     {
      "v": 15,
-     "text": "Joshua answered, “If your people are so many, go up to the forest. Clear some land for yourselves there, in the country of the Perizzites and Rephaim, because the hill country of Ephraim is too small for you.”"
+     "text": "Joshua replied, “If you are such a numerous people and the hills of Ephraim are too narrow for you, go up into the forest and clear land for yourselves in the territory of the Perizzites and Rephaim.”"
     },
     {
      "v": 16,
-     "text": "Joseph’s descendants said, “The hill country is not enough for us. Besides, every Canaanite in the lowlands, at Beth-shean and its towns and in the Valley of Jezreel,{d} owns iron chariots.”"
+     "text": "Joseph’s descendants answered, “The hill country is not enough for us. And the Canaanites in the valley lands have iron chariots, both those at Beth-shean and its dependent towns and those in the Valley of Jezreel.”"
     },
     {
      "v": 17,
-     "text": "Joshua then told the house of Joseph, Ephraim and Manasseh, “You are many and powerful. You will not get just one lot."
+     "text": "Joshua said to the house of Joseph, to Ephraim and Manasseh, “You are a numerous people with great strength. You will not have just one lot."
     },
     {
      "v": 18,
-     "text": "The hill country will be yours too. It is forested, but you will clear it and own it to its farthest edge. The Canaanites are strong and have iron chariots, yet you will drive them out.”"
+     "text": "The hill country will be yours. Though it is forest, clear it, and it will be yours to its farthest reaches. You will drive out the Canaanites, though they have iron chariots and are strong.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "17:1",
-     "text": "Manasseh means “making forget” (Genesis 41:51). Parts of this chapter (verses 1-5 and 11-15) survive in the Qumran scroll 4QJosh-b (about 50 B.C.), which closely matches the Hebrew text."
+     "ref": "17:7",
+     "text": "Literally ‘to the right.’ That can describe a southerly direction when facing east, but the Hebrew does not expressly say south."
     },
     {
      "m": "b",
-     "ref": "17:8",
-     "text": "Tappuah means “apple” (or another fruit tree). The same goes for En-tappuah, “apple spring,” in verse 7."
-    },
-    {
-     "m": "c",
      "ref": "17:11",
-     "text": "Or “the three heights.” The Hebrew is uncertain. The Greek Old Testament lacks Ibleam and En-dor here and reads “the third part of Napheth.”"
-    },
-    {
-     "m": "d",
-     "ref": "17:16",
-     "text": "Jezreel means “God sows.”"
+     "text": "The Hebrew ends with ‘three districts’ (or ‘three heights’). How that phrase relates to the preceding list is uncertain; the list and phrase are both retained."
     }
    ],
    "subheads": {
@@ -2381,95 +2359,97 @@
    "n": 18,
    "paras": [
     1,
-    2,
+    3,
     8,
     11,
-    21
+    15,
+    21,
+    25
    ],
    "verses": [
     {
      "v": 1,
-     "text": "All Israel assembled at Shiloh{a} and put up the meeting tent there. By now the country lay under their control."
+     "text": "The whole assembly of Israel gathered at Shiloh and set up the tent of meeting there. The land had been subdued before them."
     },
     {
      "v": 2,
-     "text": "Seven of the tribes had still not received their shares."
+     "text": "Seven tribes still remained among the Israelites that had not received their inheritance."
     },
     {
      "v": 3,
-     "text": "So Joshua asked the Israelites, “Why do you wait? Yahweh, the God of your ancestors, gave you this land, yet you have not gone in to take it."
+     "text": "Joshua said to Israel, “How long will you hold back from going in to take the land Yahweh, the God of your ancestors, has given you?"
     },
     {
      "v": 4,
-     "text": "Choose three men from every tribe. I will send them out to survey the land and write down how it should be divided. Then they must return to me."
+     "text": "Choose three men from each tribe. I will send them out to go through the land and write a description of it for the allotments. Then they will return to me."
     },
     {
      "v": 5,
-     "text": "They will split it into seven parts. Judah will stay in its own land in the south, and the house of Joseph will stay in its own land in the north."
+     "text": "They will divide it into seven portions. Judah is to remain in its territory in the south, and the house of Joseph in its territory in the north."
     },
     {
      "v": 6,
-     "text": "Write the land up in seven parts and bring the report back to me here. Here in front of Yahweh our God I will throw lots for you."
+     "text": "Write out a description of the seven portions of the land and bring it here to me. Here I will cast lots for you before Yahweh our God."
     },
     {
      "v": 7,
-     "text": "The Levites will not get a share among you, because serving Yahweh as priests is their share. Gad, Reuben, and half of Manasseh have already taken their land east of the Jordan, the land that Moses, Yahweh’s servant, gave them.”"
+     "text": "The Levites have no portion among you because Yahweh’s priesthood is their inheritance. Gad, Reuben, and half the tribe of Manasseh have received their inheritance east of the Jordan, where Moses, Yahweh’s servant, assigned it.”"
     },
     {
      "v": 8,
-     "text": "The men started out. Joshua gave the surveyors these orders: “Go and tour the country, put down on paper what you see, and then report to me. After that I will throw lots for you at Shiloh in front of Yahweh.”"
+     "text": "The men prepared to leave. Joshua told those going to make the survey, “Go through the land, describe it in writing, and come back to me. Here at Shiloh I will cast lots for you before Yahweh.”"
     },
     {
      "v": 9,
-     "text": "The men went out and toured the country. They recorded it on a scroll, listing the towns, in seven parts. Then they returned to Joshua at the Shiloh camp."
+     "text": "The men went through the land and recorded it by towns in seven portions in a book. Then they came back to Joshua in the camp at Shiloh."
     },
     {
      "v": 10,
-     "text": "Joshua threw lots for them at Shiloh in front of Yahweh. There he gave the Israelites their shares of the land, tribe by tribe."
+     "text": "Joshua cast lots for them in Shiloh before Yahweh and there divided the land among the Israelites according to their portions."
     },
     {
      "v": 11,
-     "text": "The first lot came up for the clans of the tribe of Benjamin.{b} Their land lay between Judah’s and Joseph’s."
+     "text": "The lot fell to Benjamin’s tribe, clan by clan. The boundary of their allotment lay between Judah’s descendants and Joseph’s."
     },
     {
      "v": 12,
-     "text": "On the north the border began at the Jordan, climbed the slope north of Jericho, went west up through the hill country, and finished in the Wilderness of Beth-aven."
+     "text": "On the north their border began at the Jordan. It went up along the north side of Jericho, continued west into the hills, and ended at the wilderness of Beth-aven."
     },
     {
      "v": 13,
-     "text": "From there it turned south toward Luz, along Luz’s ridge (that is, Bethel), and down to Ataroth-addar, on the hill south of Lower Beth-horon."
+     "text": "From there the border passed toward Luz, along the southern slope of Luz, that is, Bethel. Then it descended to Ataroth-addar, by the hill south of Lower Beth-horon."
     },
     {
      "v": 14,
-     "text": "There the border bent and curved south along the west side, from the hill facing Beth-horon on the south, and ended at Kiriath-baal (that is, Kiriath-jearim), a town of Judah. That was the western side."
+     "text": "The border curved around the western side and turned south from the hill facing Beth-horon on its south. It ended at Kiriath-baal, that is, Kiriath-jearim, a town of Judah. This was the west side."
     },
     {
      "v": 15,
-     "text": "On the south the border began at the outskirts of Kiriath-jearim and ran west{c} to the spring of Nephtoah."
+     "text": "The southern side began at the outskirts of Kiriath-jearim. The boundary went out westward and came to the spring of the waters of Nephtoah.{a}"
     },
     {
      "v": 16,
-     "text": "It dropped to the foot of the mountain that faces the Valley of Ben-Hinnom, where the Valley of Rephaim ends in the north. Then it went down the Hinnom Valley, along the Jebusite town’s southern flank, and reached En-rogel."
+     "text": "It descended to the foot of the hill facing the Valley of Ben-hinnom, at the northern end of the Valley of Rephaim. It went down the Hinnom Valley along the south slope of the Jebusite city and descended to En-rogel."
     },
     {
      "v": 17,
-     "text": "It then bent north to En-shemesh and Geliloth, which faces the Red Pass. From there it went down to the Stone of Bohan, Reuben’s son,"
+     "text": "From there it curved north to En-shemesh and went out to Geliloth opposite the Ascent of Adummim. It descended to the stone of Bohan son of Reuben."
     },
     {
      "v": 18,
-     "text": "passed north of the shoulder of Beth-arabah,{d} and went down into the Arabah."
+     "text": "It passed along the north slope facing the Arabah and descended into the Arabah."
     },
     {
      "v": 19,
-     "text": "It continued past the slope of Beth-hoglah on the north and finished at the north bay of the Dead Sea, where the Jordan enters from the south. That was the southern border."
+     "text": "The boundary then passed the north slope of Beth-hoglah and ended at the northern bay of the Salt Sea, at the Jordan’s southern end. This was the southern border."
     },
     {
      "v": 20,
-     "text": "The Jordan formed the eastern border. This was the share of the clans of Benjamin, with its borders on every side."
+     "text": "The Jordan marked the eastern border. This is the inheritance of Benjamin’s descendants, clan by clan, with its border all around."
     },
     {
      "v": 21,
-     "text": "Benjamin’s clans owned these towns: Jericho, Beth-hoglah, Emek-keziz,"
+     "text": "The towns of Benjamin’s tribe, clan by clan, were Jericho, Beth-hoglah, Emek-keziz,"
     },
     {
      "v": 22,
@@ -2481,60 +2461,35 @@
     },
     {
      "v": 24,
-     "text": "Chephar-ammoni, Ophni, and Geba. That makes twelve towns with their villages."
+     "text": "Kephar-haammonah, Ophni, and Geba. Twelve towns with their villages.{b}"
     },
     {
      "v": 25,
-     "text": "Gibeon, Ramah,{e} Beeroth,"
+     "text": "Gibeon, Ramah, Beeroth,"
     },
     {
      "v": 26,
-     "text": "Mizpeh, Chephirah, and Mozah,"
+     "text": "Mizpeh, Chephirah, Mozah,"
     },
     {
      "v": 27,
-     "text": "then Rekem, Irpeel, and Taralah,"
+     "text": "Rekem, Irpeel, Taralah,"
     },
     {
      "v": 28,
-     "text": "Zela, Haeleph, the Jebusite town (which is Jerusalem), Gibeath,{f} and Kiriath.{g} That makes fourteen towns with their villages. This was the share of the clans of Benjamin."
+     "text": "Zelah, Eleph, the Jebusite city, that is, Jerusalem, Gibeath, and Kiriath. Fourteen towns with their villages. This was Benjamin’s inheritance, clan by clan."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "18:1",
-     "text": "Shiloh may mean “place of rest” or “tranquility.” It became the site of the sanctuary during the time of the judges (1 Samuel 1-4)."
+     "ref": "18:15",
+     "text": "The Hebrew says the boundary went ‘westward’ at this point. The site identifications and exact course of the boundary are uncertain; the draft retains the direction as written."
     },
     {
      "m": "b",
-     "ref": "18:11",
-     "text": "Benjamin means “son of the right hand” or “son of the south” (Genesis 35:18)."
-    },
-    {
-     "m": "c",
-     "ref": "18:15",
-     "text": "Or “to the sea.” The text is hard. The Greek Old Testament reads “to Gasin.”"
-    },
-    {
-     "m": "d",
-     "ref": "18:18",
-     "text": "The Hebrew reads “to the shoulder opposite the Arabah.” Some ancient witnesses read “Beth-arabah,” as in 15:6."
-    },
-    {
-     "m": "e",
-     "ref": "18:25",
-     "text": "Ramah means “height.”"
-    },
-    {
-     "m": "f",
-     "ref": "18:28",
-     "text": "Gibeath means “hill.” It is probably Gibeah, Saul’s town (1 Samuel 10:26)."
-    },
-    {
-     "m": "g",
-     "ref": "18:28",
-     "text": "Hebrew Qiryat, “city.” Some suggest reading Kiriath-jearim, but 18:14 gives that town to Judah."
+     "ref": "18:24",
+     "text": "The written form ends in -ammoni; the traditional reading is -ammonah, reflected in ‘Kephar-haammonah.’"
     }
    ],
    "subheads": {
@@ -2551,17 +2506,16 @@
     24,
     32,
     40,
-    49,
-    51
+    49
    ],
    "verses": [
     {
      "v": 1,
-     "text": "The second lot came out for Simeon,{a} for the clans of the tribe of Simeon. Their land lay inside the land of Judah."
+     "text": "The second lot came out for Simeon’s tribe, clan by clan. Their inheritance lay within Judah’s inheritance."
     },
     {
      "v": 2,
-     "text": "They received Beersheba, Sheba,{b} Moladah,"
+     "text": "They received Beersheba, Sheba, Moladah,"
     },
     {
      "v": 3,
@@ -2577,55 +2531,55 @@
     },
     {
      "v": 6,
-     "text": "Beth-lebaoth, and Sharuhen. That was thirteen towns with their villages."
+     "text": "Beth-lebaoth, and Sharuhen. The stated total is thirteen towns with their villages.{a}"
     },
     {
      "v": 7,
-     "text": "Ain, Rimmon, Ether, and Ashan made four more towns with their villages,"
+     "text": "Ain, Rimmon, Ether, and Ashan: four towns with their villages."
     },
     {
      "v": 8,
-     "text": "plus all the villages around those towns as far as Baalath-beer, which is Ramah of the Negev. This was the share of the tribe of Simeon, by clan."
+     "text": "They also received all the villages around these towns as far as Baalath-beer, Ramath-negeb. This was the inheritance of Simeon’s tribe, clan by clan.{b}"
     },
     {
      "v": 9,
-     "text": "Simeon’s share was cut out of Judah’s land, because Judah’s portion was too big for Judah. So the Simeonites received their land inside Judah’s."
+     "text": "Simeon received its inheritance from Judah’s portion, because Judah’s share was larger than it needed. So Simeon’s descendants settled within Judah’s inheritance."
     },
     {
      "v": 10,
-     "text": "The third lot came out for the clans of Zebulun.{c} Their territory reached as far as Sarid."
+     "text": "The third lot fell to the descendants of Zebulun, clan by clan. Their boundary reached Sarid."
     },
     {
      "v": 11,
-     "text": "Its border went west and up to Maralah, touched Dabbesheth, and reached the brook near Jokneam."
+     "text": "It went west and up toward Maralah, touched Dabbesheth, and reached the wadi opposite Jokneam."
     },
     {
      "v": 12,
-     "text": "From Sarid it turned the other way, east toward the sunrise, to the edge of Chisloth-tabor. Then it passed Daberath and climbed to Japhia."
+     "text": "Turning east from Sarid, the boundary ran toward sunrise, along the border of Chisloth-tabor. It reached Daberath and went up to Japhia."
     },
     {
      "v": 13,
-     "text": "From there it crossed east to Gath-hepher and Eth-kazin, continued to Rimmon, and bent toward Neah."
+     "text": "From there it passed east, toward sunrise, to Gath-hepher and Eth-kazin, and reached Rimmon, turning toward Neah.{c}"
     },
     {
      "v": 14,
-     "text": "On the north the border circled to Hannathon and ended at the Valley of Iphtahel."
+     "text": "The border curved around it north of Hannathon and ended in the Valley of Iphtah-el."
     },
     {
      "v": 15,
-     "text": "The land also held Kattath, Nahalal, Shimron, Idalah, and Bethlehem.{d} That was twelve towns with their villages."
+     "text": "There were also Kattath, Nahalal, Shimron, Idalah, and Bethlehem. The stated total is twelve towns with their villages.{d}"
     },
     {
      "v": 16,
-     "text": "These towns and villages were the share of the clans of Zebulun."
+     "text": "This was the inheritance of Zebulun’s descendants, clan by clan, these towns with their villages."
     },
     {
      "v": 17,
-     "text": "The fourth lot came out for Issachar,{e} for the clans of Issachar."
+     "text": "The fourth lot came out for Issachar, for its descendants clan by clan."
     },
     {
      "v": 18,
-     "text": "Their land took in Jezreel, Chesulloth, Shunem,"
+     "text": "Their territory included Jezreel, Chesulloth, Shunem,"
     },
     {
      "v": 19,
@@ -2641,59 +2595,59 @@
     },
     {
      "v": 22,
-     "text": "It also touched Tabor, Shahazumah, and Beth-shemesh before it ended at the Jordan. That was sixteen towns with their villages."
+     "text": "The border touched Tabor, Shahazimah, and Beth-shemesh, and ended at the Jordan. Sixteen towns with their villages.{e}"
     },
     {
      "v": 23,
-     "text": "These towns and villages were the share of the tribe of Issachar, by clan."
+     "text": "This was the inheritance of Issachar’s tribe, clan by clan, the towns with their villages."
     },
     {
      "v": 24,
-     "text": "The fifth lot came out for the clans of the tribe of Asher.{f}"
+     "text": "The fifth lot came out for Asher’s tribe, clan by clan."
     },
     {
      "v": 25,
-     "text": "Their land took in Helkath, Hali, Beten, Achshaph,"
+     "text": "Their territory included Helkath, Hali, Beten, Achshaph,"
     },
     {
      "v": 26,
-     "text": "Allammelech, Amad, and Mishal were also there. At the west end the border reached Carmel{g} and Shihor-libnath."
+     "text": "Allammelech, Amad, and Mishal. It touched Carmel on the west and Shihor-libnath."
     },
     {
      "v": 27,
-     "text": "There it swung east toward Beth-dagon, met Zebulun and the Valley of Iphtahel, then ran north to Beth-emek and Neiel. Past those it went on to Cabul,"
+     "text": "It turned toward sunrise to Beth-dagon and touched Zebulun and the Valley of Iphtah-el on the north. It passed Beth-emek and Neiel and came out to Cabul on the north."
     },
     {
      "v": 28,
-     "text": "Ebron,{h} Rehob, Hammon, and Kanah. Its farthest point was Great Sidon."
+     "text": "It went through Ebron, Rehob, Hammon, and Kanah as far as Greater Sidon."
     },
     {
      "v": 29,
-     "text": "The border then turned to Ramah and to the walled city of Tyre.{i} It bent toward Hosah and ended at the sea. The share also held Mahalab,{j} Achzib,"
+     "text": "The border turned toward Ramah and went to the fortified city of Tyre, then turned toward Hosah and reached the sea from the district of Achzib."
     },
     {
      "v": 30,
-     "text": "Ummah, Aphek, and Rehob. That was twenty-two towns with their villages."
+     "text": "It also included Ummah, Aphek, and Rehob. Twenty-two towns with their villages.{f}"
     },
     {
      "v": 31,
-     "text": "These towns and villages were the share of the tribe of Asher, by clan."
+     "text": "This was the inheritance of Asher’s tribe, clan by clan, these towns with their villages."
     },
     {
      "v": 32,
-     "text": "Naphtali{k} received the sixth lot, for its clans."
+     "text": "The sixth lot came out for Naphtali’s descendants, clan by clan."
     },
     {
      "v": 33,
-     "text": "Their line began at Heleph and the oak at Zaanannim, passed Adami-nekeb and Jabneel, and went on to Lakkum. The Jordan was its end."
+     "text": "Their border ran from Heleph and the oak at Zaanannim through Adami-nekeb and Jabneel to Lakkum. It ended at the Jordan."
     },
     {
      "v": 34,
-     "text": "It turned west to Aznoth-tabor and ran from there to Hukkok. Zebulun lay on its south, Asher on its west, and Judah{l} at the Jordan on its east."
+     "text": "It turned west to Aznoth-tabor, then went out from there to Hukkok. It touched Zebulun to the south and Asher to the west, and Judah at the Jordan toward sunrise.{g}"
     },
     {
      "v": 35,
-     "text": "The walled towns were Ziddim, Zer, Hammath, Rakkath, Chinnereth,"
+     "text": "The fortified towns were Ziddim, Zer, Hammath, Rakkath, Chinnereth,"
     },
     {
      "v": 36,
@@ -2701,23 +2655,23 @@
     },
     {
      "v": 37,
-     "text": "Kedesh, Edrei, and En-hazor,"
+     "text": "Kedesh, Edrei, En-hazor,"
     },
     {
      "v": 38,
-     "text": "along with Yiron, Migdal-el, Horem, Beth-anath, and Beth-shemesh. Together there were nineteen towns, each with villages."
+     "text": "Yiron, Migdal-el, Horem, Beth-anath, and Beth-shemesh. The stated total is nineteen towns with their villages.{h}"
     },
     {
      "v": 39,
-     "text": "These towns and villages were the share of the tribe of Naphtali, by clan."
+     "text": "This was the inheritance of Naphtali’s tribe, clan by clan, the towns with their villages."
     },
     {
      "v": 40,
-     "text": "The seventh lot came out for the tribe of Dan,{m} for its clans."
+     "text": "The seventh lot fell to the tribe of Dan, clan by clan."
     },
     {
      "v": 41,
-     "text": "Their land took in Zorah, Eshtaol, Ir-shemesh,"
+     "text": "Their territory included Zorah, Eshtaol, Ir-shemesh,"
     },
     {
      "v": 42,
@@ -2737,104 +2691,74 @@
     },
     {
      "v": 46,
-     "text": "Me-jarkon, and Rakkon, with the land facing Joppa."
+     "text": "Me-jarkon, and Rakkon, with the territory opposite Joppa."
     },
     {
      "v": 47,
-     "text": "Later the Danites lost their land.{n} They went up, attacked Leshem, captured it, and killed its people with the sword. They moved in and settled there. They renamed Leshem “Dan,” after their ancestor Dan."
+     "text": "Dan’s territory went out from them. The Danites went up against Leshem, seized it, struck it with the sword, took possession of it, and settled there. They named Leshem Dan after their ancestor Dan.{i}"
     },
     {
      "v": 48,
-     "text": "These towns and villages were the share of the tribe of Dan, by clan."
+     "text": "This was the inheritance of Dan’s tribe, clan by clan, these towns with their villages."
     },
     {
      "v": 49,
-     "text": "When the Israelites had finished dividing the land, they gave Joshua son of Nun a share among them."
+     "text": "When Israel had finished assigning the land within its boundaries, the Israelites gave Joshua son of Nun an inheritance among them."
     },
     {
      "v": 50,
-     "text": "Yahweh had given an order, so they gave him the town he had asked for. It was Timnath-serah{o}, in Ephraim’s hills. Joshua built it up again and made his home there."
+     "text": "At Yahweh’s direction they gave him the town he had asked for, Timnath-serah in the hills of Ephraim. He rebuilt the town and settled there."
     },
     {
      "v": 51,
-     "text": "These are the shares that Eleazar the priest, Joshua, and the family heads of the tribes handed out by lot at Shiloh, in front of Yahweh, at the entrance to the meeting tent. That is how they finished dividing the land."
+     "text": "These were the inheritances Eleazar the priest, Joshua son of Nun, and the ancestral leaders of Israel’s tribes assigned by lot before Yahweh at Shiloh, at the entrance to the tent of meeting. The division of the land was complete."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "19:1",
-     "text": "Simeon means “heard” (Genesis 29:33)."
+     "ref": "19:6",
+     "text": "The list preserves both Beersheba and Sheba in the Hebrew, although the stated total is thirteen. Whether Sheba is an alternate name or a distinct entry is uncertain."
     },
     {
      "m": "b",
-     "ref": "19:2",
-     "text": "Or “Shema,” as in 15:26 and 1 Chronicles 4:28. The list adds up to thirteen only if Sheba repeats Beersheba."
+     "ref": "19:8",
+     "text": "Baalath-beer and Ramath-negeb may name a single location or adjacent sites. They remain as paired names here."
     },
     {
      "m": "c",
-     "ref": "19:10",
-     "text": "Zebulun may mean “honor” or “dwelling” (Genesis 30:20)."
+     "ref": "19:13",
+     "text": "‘Turning toward Neah’ follows one construction of the Hebrew. Some readers take the words together as part of the place-name."
     },
     {
      "m": "d",
      "ref": "19:15",
-     "text": "This is a Bethlehem in Galilee, about 7 miles (11 kilometers) northwest of Nazareth, not Bethlehem of Judah."
+     "text": "The Hebrew gives twelve as the total. This sentence names five towns, after the preceding boundary description; not every counted town can be identified from it."
     },
     {
      "m": "e",
-     "ref": "19:17",
-     "text": "Issachar sounds like the Hebrew for “there is a reward” (Genesis 30:18)."
+     "ref": "19:22",
+     "text": "The written form gives Shahazumah; the traditional reading is Shahazimah, followed here."
     },
     {
      "m": "f",
-     "ref": "19:24",
-     "text": "Asher means “happy” or “blessed” (Genesis 30:13)."
+     "ref": "19:30",
+     "text": "The stated total is twenty-two; the boundary description includes repeated and regional names, so the draft does not infer a reconstructed list."
     },
     {
      "m": "g",
-     "ref": "19:26",
-     "text": "Carmel means “garden land” or “orchard.”"
+     "ref": "19:34",
+     "text": "The Hebrew reads ‘Judah [at] the Jordan’; the geographic reference is uncertain. The names are retained without relocating Naphtali next to the territory of Judah in the south."
     },
     {
      "m": "h",
-     "ref": "19:28",
-     "text": "Some Hebrew manuscripts read Abdon (compare 21:30)."
+     "ref": "19:38",
+     "text": "The Hebrew states nineteen; the immediately preceding list has fewer names on a straightforward count. Both the names and the stated total are retained."
     },
     {
      "m": "i",
-     "ref": "19:29",
-     "text": "Tyre (Hebrew Tsor) means “rock.”"
-    },
-    {
-     "m": "j",
-     "ref": "19:29",
-     "text": "Hebrew “from Hebel.” The reading Mahalab, a town known from Assyrian records, takes a small change."
-    },
-    {
-     "m": "k",
-     "ref": "19:32",
-     "text": "Naphtali means “my wrestling” (Genesis 30:8)."
-    },
-    {
-     "m": "l",
-     "ref": "19:34",
-     "text": "That is how the Hebrew reads. The Greek Old Testament lacks “and Judah.” The phrase may refer to Jair’s towns east of the Jordan (1 Chronicles 2:21-23), or the text may be damaged."
-    },
-    {
-     "m": "m",
-     "ref": "19:40",
-     "text": "Dan means “he judged” or “judge” (Genesis 30:6)."
-    },
-    {
-     "m": "n",
      "ref": "19:47",
-     "text": "Literally “went out from them.” The Greek Old Testament has a different text in verses 47-48. It says the Amorites pushed the Danites into the hill country and would not let them come down to the plain, that the Danites took Lachish (the Hebrew has Leshem) and named it Lasendan, and that the Amorites stayed in Edom and Shaalbim until Ephraim made them pay tribute. Compare Judges 1:34-35; 18:27-29."
-    },
-    {
-     "m": "o",
-     "ref": "19:50",
-     "text": "Timnath-serah means “portion that remains” (or “extra portion”). Judges 2:9 calls it Timnath-heres, “portion of the sun,” and Serah may be a deliberate reversal of the letters. The Greek Old Testament spells it Thamnasarach."
+     "text": "The opening statement is difficult: literally, Dan’s border ‘went out from them.’ It may refer to loss of territory or to expansion beyond the territory first allotted. The draft leaves the expression open and preserves the separate account of the move to Leshem."
     }
    ],
    "subheads": {
@@ -2851,71 +2775,63 @@
    "n": 20,
    "paras": [
     1,
-    7
+    4,
+    7,
+    9
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then Yahweh said to Joshua,"
+     "text": "Yahweh spoke to Joshua:"
     },
     {
      "v": 2,
-     "text": "“Tell the people of Israel to pick the towns of safety. I described them to you through Moses."
+     "text": "“Tell the Israelites, ‘Name the cities of refuge I told you about through Moses."
     },
     {
      "v": 3,
-     "text": "A person who kills someone by accident, without meaning to, can run to one of them. In these towns you will be safe from the family avenger.{a}"
+     "text": "Anyone who causes another person’s death by mistake and without intent is to flee there. Those towns are to be a refuge from the blood avenger.{a}"
     },
     {
      "v": 4,
-     "text": "The killer must flee to one of these towns, stop at the gate, and tell the town’s elders his story. They must bring him inside, give him a home, and let him stay with them.{b}"
+     "text": "The person is to flee to one of these towns, stand at the entrance to the city gate, and present the case before its elders. They are to take the person into the town and give that person a place to live among them."
     },
     {
      "v": 5,
-     "text": "If the family avenger comes after him, the people must not hand the killer over. He killed his neighbor by accident and had no earlier hatred for him."
+     "text": "If the blood avenger pursues, the elders must not hand the person over. The killing happened without intent, and the person had not previously hated the one who died."
     },
     {
      "v": 6,
-     "text": "He must stay there until the assembly has judged his case, and until the high priest of that time has died. After that, the killer may return to the home in the town he ran from.”"
+     "text": "The person is to live in that town until standing before the assembly for judgment, and until the death of the high priest then in office. Then the person may go back to the town and home from which they fled.’”"
     },
     {
      "v": 7,
-     "text": "So they set apart Kedesh{c} in Galilee,{d} in Naphtali’s hills, Shechem{e} in Ephraim’s hills, and Kiriath-arba (that is, Hebron) in Judah’s hills."
+     "text": "So they set apart Kedesh in Galilee, in the hills of Naphtali; Shechem in the hills of Ephraim; and Kiriath-arba, that is, Hebron, in the hills of Judah."
     },
     {
      "v": 8,
-     "text": "On the other side of the Jordan, across from Jericho, they chose Bezer on the desert plateau, from Reuben’s land, Ramoth in Gilead, from Gad’s land, and Golan in Bashan, from Manasseh’s land."
+     "text": "East of the Jordan opposite Jericho, they appointed Bezer in the wilderness tableland, from the tribe of Reuben; Ramoth in Gilead, from Gad; and Golan in Bashan, from Manasseh.{b}"
     },
     {
      "v": 9,
-     "text": "These towns were meant for every Israelite and for the foreigners living among them. Anyone who killed by accident could flee there. The family avenger could not kill him before he stood trial in front of the community."
+     "text": "These towns were designated for all the Israelites and for resident foreigners living among them. Anyone who killed someone unintentionally could flee there and not die at the hand of the blood avenger before standing before the assembly.{c}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "20:3",
-     "text": "Hebrew go’el haddam, the nearest relative, whose duty was to take responsibility when a family member was killed. The same word go’el means “redeemer” in other places (Ruth 4:1-6)."
+     "text": "The Hebrew phrase ‘blood avenger’ refers to the person, typically a relative, responsible for pursuing a case of bloodshed. The city provides refuge pending judgment."
     },
     {
      "m": "b",
-     "ref": "20:4",
-     "text": "The Greek Old Testament lacks verses 4-6 and the phrase “without knowing it” in verse 3. In verse 3 it reads instead, “until he stands before the community for judgment.” The longer Hebrew text echoes Deuteronomy 19:1-13, and the shorter Greek text echoes Numbers 35:9-28."
+     "ref": "20:8",
+     "text": "The Hebrew written form and traditional reading differ in spelling; the draft follows the traditional form Golan."
     },
     {
      "m": "c",
-     "ref": "20:7",
-     "text": "Kedesh means “holy place.”"
-    },
-    {
-     "m": "d",
-     "ref": "20:7",
-     "text": "Galilee (Hebrew galil) means “circle” or “district.”"
-    },
-    {
-     "m": "e",
-     "ref": "20:7",
-     "text": "Shechem means “shoulder” or “ridge,” perhaps from its place on the saddle between Mount Ebal and Mount Gerizim."
+     "ref": "20:9",
+     "text": "The Hebrew describes an unintentional killing, not a general immunity from judgment. Verse 6 names both judgment before the assembly and the high priest’s death."
     }
    ],
    "subheads": {
