@@ -2,7 +2,7 @@
  "id": "judges",
  "name": "Judges",
  "division": "Old Testament",
- "sourceNote": "Judges 1–10: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures Judges transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; source SHA-256 59de5f6b196352145901d9894def7b9518a0417bbaa2a77f2ce7f91196a52807). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Judg.xml. This verified source attribution applies to Judges 1–10 only; the source workflow for Judges 11–21 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Judges 1–15: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures Judges transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; source SHA-256 59de5f6b196352145901d9894def7b9518a0417bbaa2a77f2ce7f91196a52807). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Judg.xml. This verified source attribution applies to Judges 1–15 only; the source workflow for Judges 16–21 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "chapters": [
   {
    "n": 1,
@@ -1769,207 +1769,201 @@
    "paras": [
     1,
     4,
+    11,
     12,
+    15,
     29,
-    34
+    32,
+    34,
+    39
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Jephthah{a} from Gilead was a mighty warrior. His mother was a prostitute, and his father was Gilead."
+     "text": "Jephthah the Gileadite was a seasoned warrior. His mother was a prostitute, and his father was Gilead."
     },
     {
      "v": 2,
-     "text": "Gilead’s wife had sons of her own. When they were grown, they forced Jephthah to leave. “You will get nothing from our father’s family,” they told him. “Your mother was another woman.”"
+     "text": "Gilead’s wife bore him sons. When her sons grew up, they drove Jephthah out. “You won’t share our father’s inheritance,” they told him. “You are another woman’s son.”"
     },
     {
      "v": 3,
-     "text": "Jephthah fled from his brothers and lived in the land of Tob. Worthless men joined him there and went out on raids with him."
+     "text": "Jephthah fled from his brothers and settled in the land of Tob. Men with nothing to lose gathered around him and went out with him."
     },
     {
      "v": 4,
-     "text": "Some time later the Ammonites made war on Israel."
+     "text": "Some time afterward the Ammonites went to war against Israel."
     },
     {
      "v": 5,
-     "text": "As the fighting with Ammon began, the elders of Gilead set out to fetch Jephthah home from Tob."
+     "text": "When they fought Israel, the elders of Gilead went to bring Jephthah back from Tob."
     },
     {
      "v": 6,
-     "text": "“Come and lead our army,” they said, “so that we can fight the Ammonites.”"
+     "text": "“Come and be our commander,” they said, “so that we can fight the Ammonites.”"
     },
     {
      "v": 7,
-     "text": "Jephthah answered the elders of Gilead, “You hated me. You threw me out of my father’s house. Is it only trouble that brings you to me now?”"
+     "text": "Jephthah answered the elders, “Weren’t you the ones who hated me and drove me from my father’s home? Why come to me now that you are in trouble?”"
     },
     {
      "v": 8,
-     "text": "The elders said, “That is the very reason we have come back to you. Go with us and fight the Ammonites. Then you will be the ruler of all who live in Gilead.”"
+     "text": "“That is why we have come back to you now,” the elders said. “You will go with us to fight the Ammonites and become head over all the people of Gilead.”"
     },
     {
      "v": 9,
-     "text": "Jephthah asked them, “Suppose you bring me back to fight the Ammonites, and Yahweh gives them to me. Will I really be your ruler?”"
+     "text": "Jephthah said, “If you bring me back to fight the Ammonites and Yahweh puts them at my mercy, will I really be your head?”"
     },
     {
      "v": 10,
-     "text": "The elders replied, “May Yahweh be our witness. We will do just what you say.”"
+     "text": "The elders told him, “Yahweh is listening between us. We will do exactly as you have said.”"
     },
     {
      "v": 11,
-     "text": "So Jephthah left with the elders of Gilead. The people appointed him as their ruler and army leader. Then at Mizpah, Jephthah repeated all that he had said in front of Yahweh."
+     "text": "Jephthah went with the elders of Gilead. The people made him their head and commander, and he laid out all the terms before Yahweh at Mizpah."
     },
     {
      "v": 12,
-     "text": "Jephthah sent men with a message for the king of Ammon. “What have you got against me?” they asked. “Why do you march into my land?”"
+     "text": "Jephthah sent envoys to the Ammonite king, asking, “What quarrel do you have with me that you have come to fight in my land?”"
     },
     {
      "v": 13,
-     "text": "The king of Ammon told Jephthah’s messengers, “When Israel came up out of Egypt, they took my land from the Arnon to the Jabbok and the Jordan. Now give it back, and let us have peace.”"
+     "text": "The king answered Jephthah’s envoys, “When Israel came up from Egypt, it took my land from the Arnon to the Jabbok and as far as the Jordan. Now give it back peaceably.”"
     },
     {
      "v": 14,
-     "text": "Jephthah sent messengers to the king of Ammon a second time."
+     "text": "Jephthah again sent envoys to the Ammonite king"
     },
     {
      "v": 15,
-     "text": "“Jephthah says this,” they told him. “Israel did not take any land from Moab or from Ammon."
+     "text": "with this message: “Jephthah says that Israel did not take Moab’s land or the land of the Ammonites."
     },
     {
      "v": 16,
-     "text": "After leaving Egypt, they crossed the desert to the Red Sea{b} and came to Kadesh."
+     "text": "When Israel came up from Egypt, they traveled through the wilderness to the Sea of Reeds and came to Kadesh."
     },
     {
      "v": 17,
-     "text": "From there Israel sent word to the king of Edom: ‘Please let us go through your land.’ But the king of Edom would not hear of it. The king of Moab got the same request, and he too said no. So Israel stayed on at Kadesh."
+     "text": "They sent envoys to Edom’s king, asking permission to cross his land, but he would not listen. They also sent to Moab’s king, but he refused. So Israel stayed at Kadesh."
     },
     {
      "v": 18,
-     "text": "Then they went around Edom and Moab through the desert. They came to the east side of Moab and camped on the far side of the Arnon. They never entered Moab, because the Arnon was Moab’s border."
+     "text": "They went through the wilderness around Edom and Moab, came east of Moab, and camped on the far side of the Arnon. They never entered Moab’s territory, for the Arnon marked its border."
     },
     {
      "v": 19,
-     "text": "Israel then sent word to Sihon, king of the Amorites, who ruled from Heshbon. ‘Allow us to cross your land on our way home,’ they said."
+     "text": "Israel sent envoys to Sihon, king of the Amorites, who ruled in Heshbon. Israel asked him, ‘Please let us cross through your land to our own place.’"
     },
     {
      "v": 20,
-     "text": "But Sihon did not trust Israel enough to let them cross his land. He called out his whole army, camped at Jahaz, and fought Israel."
+     "text": "But Sihon did not trust Israel to pass through his territory. He mustered all his people, camped at Jahaz, and fought Israel."
     },
     {
      "v": 21,
-     "text": "Yahweh, the God of Israel, put Sihon and all his army in Israel’s hands, and Israel defeated them. So all the land of the Amorites in that country became Israel’s."
+     "text": "Yahweh, the God of Israel, gave Sihon and all his people into Israel’s hands. Israel struck them down and took possession of all the Amorite land in that region."
     },
     {
      "v": 22,
-     "text": "Israel took the whole Amorite territory. It stretched from the Arnon on one side to the Jabbok on the other, and from the desert to the Jordan."
+     "text": "They took the whole Amorite territory from the Arnon to the Jabbok and from the wilderness to the Jordan."
     },
     {
      "v": 23,
-     "text": "Yahweh, the God of Israel, cleared the Amorites away so that his people could have room. Do you now think you can take it from us?"
+     "text": "So Yahweh, the God of Israel, dispossessed the Amorites before his people Israel. Are you now going to dispossess them?"
     },
     {
      "v": 24,
-     "text": "Do you not hold on to whatever Chemosh, your god, gives you? We will hold on to everything Yahweh our God has given us."
+     "text": "Don’t you take possession of whatever Chemosh your god gives you? We will take possession of whatever Yahweh our God has cleared before us.{a}"
     },
     {
      "v": 25,
-     "text": "Are you a better king than Balak son of Zippor, who ruled Moab? Did that man ever pick a fight with Israel?"
+     "text": "Are you really any better than Balak son of Zippor, king of Moab? Did he press a claim against Israel or fight them?"
     },
     {
      "v": 26,
-     "text": "For three hundred years Israel has lived in Heshbon, Aroer, the villages around them, and all the towns along the Arnon. Why did you not take them back during all that time?"
+     "text": "Israel has lived in Heshbon and its villages, Aroer and its villages, and all the towns along the Arnon for three hundred years. Why didn’t you recover them then?"
     },
     {
      "v": 27,
-     "text": "I have done nothing wrong to you, yet you are doing wrong to me by going to war with me. May Yahweh, the Judge, rule today between Israel and Ammon.”"
+     "text": "I have not wronged you, but you are wronging me by making war on me. Let Yahweh the Judge decide today between the Israelites and the Ammonites.”"
     },
     {
      "v": 28,
-     "text": "But the Ammonite king would not listen to Jephthah’s message."
+     "text": "But Ammon’s king ignored the message Jephthah sent."
     },
     {
      "v": 29,
-     "text": "Then Yahweh’s Spirit filled Jephthah. He passed through Gilead and Manasseh to Mizpah of Gilead, and from Mizpah he marched against the Ammonites."
+     "text": "Yahweh’s Spirit came upon Jephthah. He crossed Gilead and Manasseh, passed through Mizpah of Gilead, and from there crossed over against the Ammonites."
     },
     {
      "v": 30,
-     "text": "Jephthah made a vow to Yahweh. “If you really put the Ammonites in my power,” he said,"
+     "text": "Jephthah made this vow to Yahweh: “If you really hand the Ammonites over to me,"
     },
     {
      "v": 31,
-     "text": "“then the first living thing{c} that comes through the door of my house to meet me, when I come home safe from Ammon, will belong to Yahweh. I will burn it as an offering to him.”"
+     "text": "whoever or whatever comes out of my house doors to meet me when I return safely from the Ammonites will belong to Yahweh, and I will offer it up as a burnt offering.”{b}"
     },
     {
      "v": 32,
-     "text": "Jephthah went over to fight the Ammonites, and Yahweh gave them to him."
+     "text": "Jephthah crossed over to fight Ammon, and Yahweh handed the Ammonites over to him."
     },
     {
      "v": 33,
-     "text": "He struck them down with a great slaughter, from Aroer to near Minnith, taking twenty towns, and as far as Abel-keramim.{d} So the Ammonites were beaten down by Israel."
+     "text": "He struck them down from Aroer all the way to Minnith, twenty towns, and as far as Abel-keramim. He dealt them a crushing defeat, and the Ammonites were subdued before Israel."
     },
     {
      "v": 34,
-     "text": "When Jephthah came home to Mizpah, his daughter came out to meet him, dancing and beating a tambourine. She was his only child. Besides her he had neither son nor daughter."
+     "text": "When Jephthah reached his house at Mizpah, there was his daughter coming out to meet him, dancing and playing tambourines. She was his only child. Apart from her he had neither son nor daughter."
     },
     {
      "v": 35,
-     "text": "As soon as he saw her, he ripped his clothes. “Oh, my daughter!” he cried. “You have broken my heart. You have become a cause of my pain. I gave Yahweh my word, and I cannot take it back.”"
+     "text": "When he saw her, he tore his clothes. “Oh, my daughter! You have brought me to my knees. You are the one who has undone me! I opened my mouth to Yahweh, and I cannot take it back.”"
     },
     {
      "v": 36,
-     "text": "She said, “Father, you gave Yahweh your word. Do to me what you promised, now that Yahweh has punished your enemies, the Ammonites.”"
+     "text": "She answered, “Father, you opened your mouth to Yahweh. Do to me what you promised, now that Yahweh has avenged you on your enemies, the Ammonites.”"
     },
     {
      "v": 37,
-     "text": "Then she said, “Let me ask for one thing. Give me two months to go and wander{e} in the hills with my friends and cry because I will never marry.”"
+     "text": "Then she asked her father, “Grant me one thing. Let me go for two months, so my friends and I can go down into the mountains and weep over my virginity.”{c}"
     },
     {
      "v": 38,
-     "text": "“Go,” he said, and two months were hers. She and her friends climbed into the hills and cried for her lost chance to marry."
+     "text": "“Go,” he said, and he let her go for two months. She went with her companions and mourned her virginity on the mountains."
     },
     {
      "v": 39,
-     "text": "When the two months were over, she came back to her father, and he kept the promise he had made. She never slept with a man.{f} This led to a custom in Israel."
+     "text": "At the end of the two months she returned to her father, and he did to her what he had vowed. She had never been with a man. This became a custom in Israel:{d}"
     },
     {
      "v": 40,
-     "text": "Each year Israel’s young women spent four days remembering{g} Jephthah’s daughter from Gilead."
+     "text": "Every year the daughters of Israel went for four days to commemorate the daughter of Jephthah the Gileadite.{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "11:1",
-     "text": "Jephthah means “he opens” or “he sets free.”"
+     "ref": "11:24",
+     "text": "Chemosh is named as the opponent’s god in this speech although elsewhere the Bible associates him with Moab. The wording is not harmonized."
     },
     {
      "m": "b",
-     "ref": "11:16",
-     "text": "Hebrew yam suf, which means “Sea of Reeds.”"
+     "ref": "11:31",
+     "text": "The Hebrew does not specify the kind of being that will come out. The clauses are joined with an ordinary ‘and’; the familiar alternative ‘or I will offer it’ is an interpretive proposal, not an explicit alternative in the text."
     },
     {
      "m": "c",
-     "ref": "11:31",
-     "text": "Or “whoever.” The Hebrew can mean a person or an animal. Houses in those days often kept animals on the ground floor."
+     "ref": "11:37",
+     "text": "The written consonants have an unusual form; the traditional reading and the plural reference in verse 38 support ‘my companions.’ The mourning concerns her virginity, without specifying the mechanics of the vow’s fulfillment."
     },
     {
      "m": "d",
-     "ref": "11:33",
-     "text": "Abel-keramim means “meadow of vineyards.”"
+     "ref": "11:39",
+     "text": "The narrator says he fulfilled the vow and emphasizes her virginity. The burnt-offering language in verse 31 points to sacrifice; some read lifelong dedication instead. The account does not separately narrate how he carried it out, or say Yahweh commanded the vow."
     },
     {
      "m": "e",
-     "ref": "11:37",
-     "text": "Hebrew “go down.” Many scholars change one small thing in the Hebrew and read “wander.”"
-    },
-    {
-     "m": "f",
-     "ref": "11:39",
-     "text": "Some readers, ancient and modern, understand verses 39-40 to mean that Jephthah set his daughter apart to stay unmarried for life, not that he offered her as a sacrifice. The plain meaning of verse 31 is a burnt offering."
-    },
-    {
-     "m": "g",
      "ref": "11:40",
-     "text": "Or “to cry for” or “to tell the story of.” The meaning of the Hebrew verb is not certain."
+     "text": "The rare verb can describe commemorating or recounting; in this setting some understand it as mourning or lamenting."
     }
    ],
    "subheads": {
@@ -1984,6 +1978,7 @@
    "n": 12,
    "paras": [
     1,
+    4,
     7,
     8,
     11,
@@ -1992,95 +1987,85 @@
    "verses": [
     {
      "v": 1,
-     "text": "The men of Ephraim called out their army and crossed to Zaphon.{a} They said to Jephthah, “You went to fight the Ammonites and never called us to go with you. Why? We will set your house on fire with you inside!”"
+     "text": "The men of Ephraim were called to arms and crossed over toward Zaphon.{a} They said to Jephthah, “Why did you cross over to fight the Ammonites without calling us to go with you? We will burn your house down with you inside.”"
     },
     {
      "v": 2,
-     "text": "Jephthah answered, “My people and I were in a hard fight with Ammon. I called you for help, but you did not save me from them."
+     "text": "Jephthah replied, “My people and I were in a bitter conflict with the Ammonites. I called for you, but you didn’t rescue me from them."
     },
     {
      "v": 3,
-     "text": "When I saw that you would not help, I put my life in danger and crossed over against the Ammonites. Yahweh gave them to me. So why come up here today to fight me?”"
+     "text": "When I saw that you wouldn’t help, I took my life in my hands and crossed over against the Ammonites. Yahweh gave them into my hands. Why have you come up to fight me today?”"
     },
     {
      "v": 4,
-     "text": "Jephthah then gathered all the men of Gilead and fought Ephraim. The Gileadites won, because Ephraim had mocked them: “You people of Gilead ran away from Ephraim. You live between Ephraim and Manasseh.”{b}"
+     "text": "Jephthah gathered every man of Gilead and fought Ephraim. The Gileadites defeated them because they had said, “You Gileadites are runaways from Ephraim, living among Ephraim and Manasseh.”{b}"
     },
     {
      "v": 5,
-     "text": "The Gileadites seized the crossings of the Jordan to cut off Ephraim. When an Ephraimite who had escaped said, “Let me cross,” the men of Gilead asked, “Do you belong to Ephraim?” If he answered, “No,”"
+     "text": "Gilead took the Jordan crossings leading to Ephraim. Whenever a fugitive asked to cross, the Gileadites asked, “Are you an Ephraimite?” If he said no,"
     },
     {
      "v": 6,
-     "text": "they said, “Then say ‘Shibboleth.’”{c} If he said “Sibboleth,” because he could not say the word right, they grabbed him and killed him at the Jordan crossing. Ephraim lost forty-two thousand{d} men in this way."
+     "text": "they told him, “Say ‘Shibboleth.’” If he said “Sibboleth,” because he could not say it that way, they seized him and slaughtered him at the Jordan crossings. Forty-two thousand Ephraimites fell at that time.{c}"
     },
     {
      "v": 7,
-     "text": "Jephthah led Israel six years. Then Jephthah of Gilead died, and he was buried in a town of Gilead.{e}"
+     "text": "Jephthah judged Israel for six years. Then Jephthah the Gileadite died and was buried in the towns of Gilead.{d}"
     },
     {
      "v": 8,
-     "text": "After him Ibzan from Bethlehem{f} led Israel."
+     "text": "After him Ibzan of Bethlehem judged Israel."
     },
     {
      "v": 9,
-     "text": "Ibzan had thirty sons and thirty daughters. He gave his daughters to husbands outside the clan and brought home thirty brides from outside for his sons. His time as leader lasted seven years."
+     "text": "He had thirty sons. He arranged marriages outside his household for thirty daughters and brought in thirty women from outside for his sons. He judged Israel for seven years."
     },
     {
      "v": 10,
-     "text": "Ibzan died, and Bethlehem was where they buried him."
+     "text": "Ibzan died and was buried in Bethlehem."
     },
     {
      "v": 11,
-     "text": "Elon from the tribe of Zebulun led Israel after him, for ten years."
+     "text": "After him Elon the Zebulunite judged Israel for ten years."
     },
     {
      "v": 12,
-     "text": "Elon of Zebulun died and was buried in Aijalon, in Zebulun’s land."
+     "text": "Elon died and was buried in Aijalon in the land of Zebulun."
     },
     {
      "v": 13,
-     "text": "Abdon son of Hillel, from Pirathon, led Israel after him."
+     "text": "After him Abdon son of Hillel, of Pirathon, judged Israel."
     },
     {
      "v": 14,
-     "text": "Abdon had forty sons and thirty grandsons. They rode seventy donkeys. He led Israel for eight years."
+     "text": "He had forty sons and thirty grandsons who rode seventy donkeys. He judged Israel for eight years."
     },
     {
      "v": 15,
-     "text": "Abdon son of Hillel from Pirathon died and was buried in Pirathon, in Ephraim’s land, in the hills of the Amalekites."
+     "text": "Abdon died and was buried in Pirathon in Ephraim, in the hill country of the Amalekites."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "12:1",
-     "text": "Or “northward.” Zaphon was a town in the Jordan Valley (Joshua 13:27)."
+     "text": "The Hebrew can mean ‘northward’ or give the place name Zaphon."
     },
     {
      "m": "b",
      "ref": "12:4",
-     "text": "The meaning of the Ephraimites’ mocking words is not certain. The Greek Old Testament (B text) says that the Ephraimites who got away were the ones speaking: “You are of Gilead in the midst of Ephraim and in the midst of Manasseh.”"
+     "text": "The shifts of speaker and address are terse. The rendering understands the insult as aimed at Gilead; the relationship of the tribal names in the last phrase is not entirely clear."
     },
     {
      "m": "c",
      "ref": "12:6",
-     "text": "Hebrew shibboleth means “head of grain” or “flowing stream.” The Ephraimites’ way of talking seems to have lacked the “sh” sound, so they said “sibboleth” with an “s.” The Greek Old Testament (B text) translates the word as “head of grain” (Stachys). The A text translates it as “password.”"
+     "text": "The Hebrew records the sh/s pronunciation contrast, which the transliterations retain. ‘Shibboleth’ can denote a stream or an ear of grain."
     },
     {
      "m": "d",
-     "ref": "12:6",
-     "text": "Or “forty-two units.” On the Hebrew word elef (“thousand,” and perhaps also “clan” or “military unit”), compare 20:2."
-    },
-    {
-     "m": "e",
      "ref": "12:7",
-     "text": "Hebrew “in the towns of Gilead.” The Greek Old Testament reads “in his town, in Gilead.”"
-    },
-    {
-     "m": "f",
-     "ref": "12:8",
-     "text": "This was probably the Bethlehem in Zebulun (Joshua 19:15), not Bethlehem of Judah."
+     "text": "The Masoretic wording has the plural ‘towns of Gilead’ and does not name one burial town."
     }
    ],
    "subheads": {
@@ -2092,143 +2077,142 @@
    "n": 13,
    "paras": [
     1,
-    2,
+    3,
+    6,
     8,
+    12,
     15,
+    19,
+    21,
     24
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Once more the Israelites did what Yahweh saw as evil, and he gave them to the Philistines for forty years."
+     "text": "Once again the Israelites did what Yahweh saw as evil, and Yahweh put them in the power of the Philistines for forty years."
     },
     {
      "v": 2,
-     "text": "In Zorah lived a man of the Dan family named Manoah.{a} His wife could not have children."
+     "text": "There was a man from Zorah, a Danite named Manoah. His wife could not conceive and had had no children."
     },
     {
      "v": 3,
-     "text": "Yahweh’s messenger appeared to her with a word: “Up to now you have had no children, for you could not. Yet a son is coming, and you will carry him."
+     "text": "Yahweh’s messenger appeared to her and said, “You have not been able to conceive or have children, but you will become pregnant and bear a son."
     },
     {
      "v": 4,
-     "text": "Take care, then. Strong drink and wine are not for you, and neither is any food that is unclean."
+     "text": "Be careful from now on. Do not drink wine or other intoxicating drink, and do not eat anything ritually unclean."
     },
     {
      "v": 5,
-     "text": "You are expecting a son. No razor may ever touch his head, for he will be set apart to God as a Nazirite{b} from the day he is born. He will start the work of freeing Israel from the Philistines.”"
+     "text": "You will conceive and bear a son. No razor is to touch his head, because the boy is to be God’s Nazirite from the womb. He will begin to rescue Israel from the Philistines.”{a}"
     },
     {
      "v": 6,
-     "text": "She hurried to her husband. “A man of God visited me,” she said. “His face was like the face of God’s own messenger, and it filled me with fear. I never asked where he lived, and he never gave me his name."
+     "text": "The woman went and told her husband, “A man of God came to me. He looked like a messenger from God, so awesome that I was afraid. I didn’t ask where he came from, and he didn’t tell me his name."
     },
     {
      "v": 7,
-     "text": "He did say this: ‘A son is coming, and you will carry him. From today, keep away from wine and strong drink, and from unclean food. The boy is set apart to God as a Nazirite for his whole life, to the day he dies.’”"
+     "text": "He told me, ‘You will conceive and bear a son. Don’t drink wine or other intoxicating drink, and don’t eat anything unclean. The boy will be God’s Nazirite from the womb until the day he dies.’”"
     },
     {
      "v": 8,
-     "text": "Manoah prayed to Yahweh. “Lord, I beg you, send that man of God back to us. Let him teach us what to do when the boy is born and growing up.”"
+     "text": "Manoah pleaded with Yahweh, “Please, Lord, let the man of God you sent come back and teach us what to do for the boy when he is born.”"
     },
     {
      "v": 9,
-     "text": "God answered Manoah. His messenger returned to the woman as she sat in the field, but her husband Manoah was not there."
+     "text": "God listened to Manoah. God’s messenger came again to the woman while she was sitting in the field, but her husband Manoah was not with her."
     },
     {
      "v": 10,
-     "text": "She ran off to tell him. “Come!” she said. “The man who visited me before is here again.”"
+     "text": "She ran quickly to tell him, “Look! The man who came to me the other day has appeared again.”"
     },
     {
      "v": 11,
-     "text": "Manoah rose and went after his wife. Reaching the man, he asked, “Are you the one who talked with my wife?” “Yes,” he said."
+     "text": "Manoah got up and followed his wife. He came to the man and asked, “Are you the man who spoke to this woman?” “I am,” he answered."
     },
     {
      "v": 12,
-     "text": "Manoah asked, “When all this happens, how are we to raise the boy? What is he to do with his life?”"
+     "text": "Manoah said, “When your words come true, what rules should govern the boy, and what is he to do?”"
     },
     {
      "v": 13,
-     "text": "Yahweh’s messenger replied, “Your wife must keep everything I told her."
+     "text": "Yahweh’s messenger said to Manoah, “Your wife must be careful about everything I told her."
     },
     {
      "v": 14,
-     "text": "Nothing from the grapevine is for her. No wine, no strong drink, and no unclean food. She must follow every order I gave her.”"
+     "text": "She must eat nothing from the grapevine, drink no wine or other intoxicating drink, and eat nothing unclean. She must observe everything I commanded her.”"
     },
     {
      "v": 15,
-     "text": "Manoah said to Yahweh’s messenger, “Stay with us, please. We will get a young goat ready for you.”"
+     "text": "Manoah said to Yahweh’s messenger, “Please stay while we prepare a young goat for you.”"
     },
     {
      "v": 16,
-     "text": "Yahweh’s messenger answered, “Even if I stay, I will not eat your food. But a burnt offering, if you wish to make one, should go to Yahweh.” (Manoah had not yet realized that this was Yahweh’s messenger.)"
+     "text": "The messenger answered, “Even if you keep me here, I won’t eat your food. If you prepare a burnt offering, offer it to Yahweh.” Manoah had not realized that he was Yahweh’s messenger."
     },
     {
      "v": 17,
-     "text": "Manoah said, “Tell us your name. Then, when it all comes true, we can honor you.”"
+     "text": "Then Manoah asked the messenger, “What is your name? We want to honor you when your word comes true.”{b}"
     },
     {
      "v": 18,
-     "text": "Yahweh’s messenger said, “Why ask for my name? No one could grasp it.”{c}"
+     "text": "Yahweh’s messenger answered, “Why do you ask my name? It is beyond understanding.”{c}"
     },
     {
      "v": 19,
-     "text": "Manoah took a young goat and a grain offering and laid them on a rock as an offering to Yahweh. As Manoah and his wife watched, Yahweh did something amazing.{d}"
+     "text": "Manoah took the young goat and the grain offering and offered them on the rock to Yahweh. As Manoah and his wife watched, a wonder took place.{d}"
     },
     {
      "v": 20,
-     "text": "The flame rose from the altar toward the sky, and Yahweh’s messenger rose with it. Manoah and his wife saw it and dropped to the ground, faces down."
+     "text": "As the flame rose from the altar toward heaven, Yahweh’s messenger went up in the flame. Manoah and his wife saw it and fell facedown on the ground."
     },
     {
      "v": 21,
-     "text": "Yahweh’s messenger never showed himself to Manoah and his wife again. Only then did Manoah realize who he had been."
+     "text": "Yahweh’s messenger did not appear to Manoah or his wife again. Then Manoah knew that he was Yahweh’s messenger."
     },
     {
      "v": 22,
-     "text": "“We are going to die,” Manoah told his wife. “We have seen God.”"
+     "text": "Manoah said to his wife, “We are sure to die. We have seen God!”"
     },
     {
      "v": 23,
-     "text": "But she answered, “If Yahweh had meant to put us to death, would he have taken our burnt offering and grain offering? Would he have let us see all this, or told us what he did today?”"
+     "text": "But she said, “If Yahweh wanted to kill us, he would not have accepted the burnt offering and grain offering from us. He wouldn’t have shown us all these things or told us what we have just heard.”"
     },
     {
      "v": 24,
-     "text": "The woman gave birth to a son and named him Samson.{e} The boy grew, and Yahweh blessed him."
+     "text": "She bore a son and named him Samson. The boy grew, and Yahweh blessed him."
     },
     {
      "v": 25,
-     "text": "The Spirit of Yahweh began to stir in him at Mahaneh-dan,{f} between Zorah and Eshtaol."
+     "text": "Yahweh’s Spirit began to stir him at Mahaneh-dan, between Zorah and Eshtaol.{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "13:2",
-     "text": "Manoah means “rest.”"
+     "ref": "13:5",
+     "text": "A Nazirite is someone set apart for God. Here the calling begins before birth; the restrictions stated in this account are not expanded by importing other vow requirements."
     },
     {
      "m": "b",
-     "ref": "13:5",
-     "text": "Nazirite means “one set apart” (see Numbers 6:1-21). The Greek Old Testament (B text) keeps the Hebrew word (Nazir). The A text reads Naziraios, a form close to the wording of Matthew 2:23."
+     "ref": "13:17",
+     "text": "The Masoretic traditional reading points the term as singular ‘your word’; the written form can be read as plural ‘your words.’"
     },
     {
      "m": "c",
      "ref": "13:18",
-     "text": "Hebrew pil’i, “wonderful, beyond understanding.” Compare Isaiah 9:6."
+     "text": "The adjective has the sense of being wonderful, extraordinary, or beyond comprehension. It echoes the wonder in the next verse."
     },
     {
      "m": "d",
      "ref": "13:19",
-     "text": "Hebrew “and he did wonderfully,” meaning the messenger. The Greek Old Testament (A text) reads “offered it to Yahweh, who does wonders.”"
+     "text": "The Hebrew gives no explicit subject for the act of wonder; the draft leaves that actor unstated here. The messenger's ascent is identified in verse 20."
     },
     {
      "m": "e",
-     "ref": "13:24",
-     "text": "Samson (Hebrew Shimshon) is related to shemesh, “sun.” It may mean “little sun” or “of the sun.” Beth-shemesh, “house of the sun,” was near Zorah."
-    },
-    {
-     "m": "f",
      "ref": "13:25",
-     "text": "Mahaneh-dan means “camp of Dan” (compare 18:12)."
+     "text": "The place name means ‘camp of Dan.’"
     }
    ],
    "subheads": {
@@ -2241,109 +2225,110 @@
    "n": 14,
    "paras": [
     1,
-    5,
+    4,
     8,
     10,
+    12,
     15,
     19
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Samson went down to Timnah, and there he saw a young Philistine woman."
+     "text": "Samson went down to Timnah and saw a Philistine woman there."
     },
     {
      "v": 2,
-     "text": "When he came back, he said to his parents, “In Timnah I saw a Philistine woman. Get her for me as my wife.”"
+     "text": "He went back up and told his parents, “I saw a Philistine woman in Timnah. Now get her for me as my wife.”"
     },
     {
      "v": 3,
-     "text": "His parents said, “Surely some woman from our own relatives or our own people would do. Why go to the Philistines, who do not know our God, for a wife?” But Samson told his father, “Get her. She is the one I want.”"
+     "text": "His father and mother asked, “Isn’t there a woman among your relatives or anywhere among our people? Must you go to those uncircumcised Philistines to find a wife?” But Samson told his father, “Get her for me. She is the one who looks right to me.”"
     },
     {
      "v": 4,
-     "text": "His parents did not know that Yahweh was behind this. He wanted a chance to confront the Philistines, who were ruling Israel then."
+     "text": "His parents did not know that this was from Yahweh, who was seeking an occasion against the Philistines.{a} At that time the Philistines ruled Israel."
     },
     {
      "v": 5,
-     "text": "Samson went down to Timnah with his parents. As they came near the vineyards there, a young lion roared and ran at him."
+     "text": "Samson went down to Timnah with his father and mother. When they reached Timnah’s vineyards, a young lion came roaring toward him."
     },
     {
      "v": 6,
-     "text": "The Spirit of Yahweh rushed on him with power. Samson ripped the lion apart with nothing but his hands, as if it were a young goat. Yet he said nothing to his parents about it."
+     "text": "Yahweh’s Spirit rushed upon him. With nothing in his hands, he tore the lion apart as easily as a young goat. He did not tell his parents what he had done."
     },
     {
      "v": 7,
-     "text": "After that, he went down and spoke to the woman, and she pleased him."
+     "text": "He went down and talked with the woman, and to Samson she was right for him."
     },
     {
      "v": 8,
-     "text": "Later he set out again to marry her. On the way he turned aside to look at the dead lion. A swarm of bees had settled in its body, and there was honey in it."
+     "text": "Some time later, when he went back to marry her, he turned aside to look at the lion’s remains. A swarm of bees and some honey were inside the carcass."
     },
     {
      "v": 9,
-     "text": "He scooped some into his hands and ate it as he walked along. He gave some to his parents when he reached them, and they ate it too. But he did not say that the honey came from the body of a lion."
+     "text": "He scooped the honey into his hands and went on his way eating it. He shared it with his parents, and they ate too. But he did not tell them that he had scooped it out of the lion’s carcass."
     },
     {
      "v": 10,
-     "text": "His father went down to see the woman, and Samson gave a feast there, as young men did in those days."
+     "text": "His father went down to the woman, and Samson held a feast there, as young men used to do."
     },
     {
      "v": 11,
-     "text": "When the people saw him,{a} they chose thirty young men to keep him company."
+     "text": "When the people saw him, they chose thirty companions to stay with him."
     },
     {
      "v": 12,
-     "text": "Samson said to them, “Here is a riddle for you. Work it out before the seven days of the feast are over, and I will give you thirty linen shirts and thirty sets of fine clothes."
+     "text": "Samson told them, “Let me put a riddle to you. If you work out the answer and tell me within the seven days of the feast, I’ll give you thirty linen wraps and thirty changes of clothes."
     },
     {
      "v": 13,
-     "text": "If you cannot, then you must give me thirty linen shirts and thirty changes of fine clothes.” “Tell us your riddle,” they said. “We are listening.”"
+     "text": "But if you can’t tell me, you’ll owe me thirty linen wraps and thirty changes of clothes.” They said, “Tell us your riddle. Let’s hear it.”"
     },
     {
      "v": 14,
-     "text": "He said, “From the one who eats came food. From the strong one came something sweet.” Three days went by, and they could not work it out."
+     "text": "He said, “From the eater came food; from the strong came something sweet.” Three days passed, and they still could not answer."
     },
     {
      "v": 15,
-     "text": "On the seventh day{b} they went to Samson’s wife. “Persuade your husband to give us the answer,” they said. “If you will not, we will set fire to you and your father’s house. Did you ask us here to strip us of everything we own?”"
+     "text": "On the seventh day they told Samson’s wife, “Coax your husband into telling us the answer, or we’ll burn you and your father’s household. Did you invite us here to strip us of what we own?”{b}"
     },
     {
      "v": 16,
-     "text": "Samson’s wife threw herself on him, weeping. “You hate me!” she said. “You do not love me at all. You set my people a riddle, but you have not told me what it means.” “Not even my own father and mother know it,” he said. “Why should I tell you?”"
+     "text": "Samson’s wife wept before him. “You don’t love me. You hate me! You told my people a riddle, but you never told me the answer.” He said, “I didn’t even tell my father and mother. Why should I tell you?”"
     },
     {
      "v": 17,
-     "text": "She cried on him for the whole seven days of the feast. On the seventh day he gave in, because she kept pressing him. Then she told her people the answer."
+     "text": "She kept crying to him during the seven-day feast. On the seventh day he told her, because she had worn him down. Then she told the answer to her people."
     },
     {
      "v": 18,
-     "text": "Just before the sun set on the seventh day,{c} the townsmen came to him. “What is sweeter than honey?” they asked. “What is stronger than a lion?” Samson said, “If you had not used my young cow to plow, you would never have solved my riddle.”"
+     "text": "On the seventh day, before sunset, the men of the town asked, “What is sweeter than honey? What is stronger than a lion?” He said, “If you had not plowed with my heifer, you would not have solved my riddle.”{c}"
     },
     {
      "v": 19,
-     "text": "Then the Spirit of Yahweh rushed on him with power. He went down to Ashkelon and struck down thirty of its men. He stripped them of their clothes and handed these to the men who had answered the riddle. Then, burning with anger, he went back to his father’s house."
+     "text": "Yahweh’s Spirit rushed upon him. He went down to Ashkelon, killed thirty men there, took their clothing as spoils, and gave the changes of clothes to the men who had solved the riddle. He went back to his father’s house in a rage."
     },
     {
      "v": 20,
-     "text": "Samson’s wife was given to the friend who had stood beside him at the wedding."
+     "text": "Samson’s wife was given to the companion who had attended him at the wedding."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "14:11",
-     "text": "This follows the Hebrew and the Greek Old Testament. With other vowels, the Hebrew could be read “Because they feared him.”"
+     "ref": "14:4",
+     "text": "The Hebrew has a masculine pronoun rather than naming the seeker. The draft takes it to refer to Yahweh, the nearest named masculine referent; Samson is also possible."
     },
     {
      "m": "b",
      "ref": "14:15",
-     "text": "This follows the Hebrew. The Greek Old Testament and some other old translations read “the fourth day,” which fits better with verses 14 and 17."
+     "text": "The Masoretic text reads ‘seventh day.’ Some ancient witnesses read ‘fourth day,’ apparently fitting the preceding three days more directly. The Masoretic chronology is retained without harmonization."
     },
     {
      "m": "c",
      "ref": "14:18",
-     "text": "Hebrew harsah, “toward the sun” (a rare word for the sun). Many scholars change one letter and read “before he went into the bridal room.” The Greek Old Testament (B text) reads “before sunrise.”"
+     "text": "The draft understands the unusual spelling as a reference to the sun. Some take the final expression as referring to a room, rather than sunset."
     }
    ],
    "subheads": {
@@ -2356,127 +2341,120 @@
    "n": 15,
    "paras": [
     1,
+    4,
+    6,
     9,
+    11,
     14,
     18
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Some time later, during the wheat harvest (May or June),{a} Samson visited his wife and brought her a young goat. “I want to go to my wife in her room,” he said. But her father would not allow it."
+     "text": "Later, at wheat harvest, Samson brought a young goat to visit his wife. He said, “I’m going in to my wife’s room,” but her father would not let him enter."
     },
     {
      "v": 2,
-     "text": "Her father said, “I was certain you hated her, so she is now the wife of your best man. Look, her younger sister is lovelier. Have her instead.”"
+     "text": "Her father said, “I was sure you hated her, so I gave her to your companion. Her younger sister is better, isn’t she? Take her instead.”"
     },
     {
      "v": 3,
-     "text": "Samson said to them, “This time no one can blame me for what I do to the Philistines.”"
+     "text": "Samson told them, “This time the Philistines can’t blame me for the harm I do to them.”"
     },
     {
      "v": 4,
-     "text": "Samson went out and caught three hundred foxes.{b} He tied them tail to tail in pairs and fixed a torch between each two tails."
+     "text": "Samson went and caught three hundred foxes.{a} He took torches, paired the animals tail to tail, and put a torch between each pair of tails."
     },
     {
      "v": 5,
-     "text": "He set fire to the torches and sent the foxes into the Philistines’ ripe grain. Stacked grain, standing grain, vineyards, and olive trees all went up in flames."
+     "text": "He set the torches alight and let the animals loose in the Philistines’ standing grain. He burned up stacked sheaves and standing grain, and the olive orchards as well."
     },
     {
      "v": 6,
-     "text": "The Philistines asked, “Who did this?” Someone answered, “Samson. His wife’s father, the man of Timnah, took her away and gave her to Samson’s friend.” Then the Philistines went up and burned her and her father to death."
+     "text": "The Philistines asked, “Who did this?” They were told it was Samson, the Timnite’s son-in-law, because his wife had been taken and given to his companion. The Philistines went up and burned her and her father to death."
     },
     {
      "v": 7,
-     "text": "Samson told them, “Since you have done this, I swear I will pay you back. Then I will stop.”"
+     "text": "Samson told them, “If this is how you act, I won’t stop until I take revenge on you.”"
     },
     {
      "v": 8,
-     "text": "He attacked them with fury and killed many.{c} Then he left and settled in a cave inside the rock of Etam."
+     "text": "He struck them down, hip and thigh, in a great slaughter.{b} Then he went down and stayed in a cleft of the rock of Etam."
     },
     {
      "v": 9,
-     "text": "The Philistines marched up into Judah and made camp. They spread out near Lehi.{d}"
+     "text": "The Philistines came up and camped in Judah, spreading out near Lehi."
     },
     {
      "v": 10,
-     "text": "The men of Judah asked, “What do you want with us? Why have you come to fight?” The Philistines said, “We have come for Samson. We want to tie him up and give him the same treatment he gave us.”"
+     "text": "The men of Judah asked, “Why have you come against us?” They answered, “We came up to tie up Samson and do to him what he did to us.”"
     },
     {
      "v": 11,
-     "text": "So three thousand men of Judah went down to Samson’s cave in the rock of Etam. “Have you forgotten that the Philistines are our rulers?” they said. “Look what you have brought on us!” He said, “I only did to them what they did to me.”"
+     "text": "Three thousand men of Judah went down to the cleft at the rock of Etam. They told Samson, “Don’t you know that the Philistines rule us? What have you done to us?” He answered, “I did to them what they did to me.”"
     },
     {
      "v": 12,
-     "text": "They said, “We are here to tie you up and deliver you to the Philistines.” Samson said, “Then promise me you will not kill me yourselves.”"
+     "text": "They said, “We’ve come down to bind you and hand you over to the Philistines.” Samson said, “Swear to me that you will not strike me yourselves.”"
     },
     {
      "v": 13,
-     "text": "“No,” they said. “All we will do is tie you and turn you over to them. We swear we will not kill you.” They bound him with two new ropes and brought him up out of the rock."
+     "text": "They replied, “No, we will only tie you up and hand you over. We will not kill you.” They bound him with two new ropes and brought him up from the rock."
     },
     {
      "v": 14,
-     "text": "As he neared Lehi, the Philistines came running at him, shouting. The Spirit of Yahweh rushed on him with power. The ropes around his arms turned to charred threads and dropped from his wrists."
+     "text": "When he reached Lehi, the Philistines came shouting to meet him. Yahweh’s Spirit rushed upon him, and the ropes on his arms became like flax consumed by fire. His bonds melted off his hands."
     },
     {
      "v": 15,
-     "text": "Nearby lay the jawbone of a donkey, still fresh. He grabbed it and used it to strike down a thousand men."
+     "text": "He found a fresh donkey’s jawbone, reached for it, and struck down a thousand men with it."
     },
     {
      "v": 16,
-     "text": "“With a donkey’s jawbone I made one heap, then two,”{e} Samson said. “With that same jawbone I cut down a thousand men.”"
+     "text": "Samson said, “With a donkey’s jawbone, a heap, two heaps! With a donkey’s jawbone I struck down a thousand men.”{c}"
     },
     {
      "v": 17,
-     "text": "When he was done speaking, he tossed the jawbone aside. The place got the name Ramath-lehi.{f}"
+     "text": "When he finished speaking, he threw down the jawbone and called that place Ramath-lehi.{d}"
     },
     {
      "v": 18,
-     "text": "Samson grew terribly thirsty. He called to Yahweh, “You gave your servant this great win. Must I now die of thirst and fall into the hands of men who do not know you?”"
+     "text": "In terrible thirst he called to Yahweh: “You have given your servant this great victory. Must I now die of thirst and fall into the hands of the uncircumcised?”"
     },
     {
      "v": 19,
-     "text": "God broke open a hollow in the ground at Lehi, and water flowed out. Samson drank, and his strength came back to him. That is why the spring is called En-hakkore.{g} It can still be seen at Lehi."
+     "text": "God split open the hollow at Lehi, and water came out. Samson drank, his strength returned, and he revived. So he named it En-hakkore; it is still at Lehi to this day.{e}"
     },
     {
      "v": 20,
-     "text": "Samson led Israel twenty years, during the time when the Philistines ruled."
+     "text": "He judged Israel for twenty years during the time of the Philistines."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "15:1",
-     "text": "The wheat harvest came after the barley harvest, in late spring. It fell roughly in the Hebrew month Sivan (the time of Pentecost, also called Shavuot), in May or June."
+     "ref": "15:4",
+     "text": "The animal name is commonly translated foxes but can also denote jackals."
     },
     {
      "m": "b",
-     "ref": "15:4",
-     "text": "Or “jackals.”"
+     "ref": "15:8",
+     "text": "Literally ‘leg upon thigh’; the expression intensifies the account but does not explain exactly how the men were struck."
     },
     {
      "m": "c",
-     "ref": "15:8",
-     "text": "Hebrew “leg upon thigh,” a saying for a crushing defeat."
+     "ref": "15:16",
+     "text": "The line plays on similarly sounding Hebrew words for ‘donkey’ and ‘heap.’ The second heap word has the dual ending, hence ‘two heaps.’ The Hebrew does not mark a sequence between the two expressions."
     },
     {
      "m": "d",
-     "ref": "15:9",
-     "text": "Lehi means “jawbone.”"
+     "ref": "15:17",
+     "text": "The name evokes the jawbone; the first element can suggest a height. The exact nuance is uncertain."
     },
     {
      "m": "e",
-     "ref": "15:16",
-     "text": "Hebrew hamor homoratayim, a play on words. Hamor means “donkey,” and homer means “heap.” The Greek Old Testament reads “I have completely destroyed them.”"
-    },
-    {
-     "m": "f",
-     "ref": "15:17",
-     "text": "Ramath-lehi means “height of the jawbone.” The Greek Old Testament (B text) understands it as “the lifting (or throwing away) of the jawbone.”"
-    },
-    {
-     "m": "g",
      "ref": "15:19",
-     "text": "En-hakkore means “spring of the one who called.” The Greek Old Testament (B text) reads “Well of the one who prayed.”"
+     "text": "En-hakkore means ‘spring of the one who called.’ The hollow is located ‘at Lehi,’ not stated to be in the discarded bone."
     }
    ],
    "subheads": {
