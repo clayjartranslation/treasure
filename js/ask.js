@@ -4,7 +4,10 @@
    self.ai.languageModel) can create an on-device session, show download progress, and
    cancel that download. A fixed smoke prompt then shows "On-device AI ready".
    Questions and prayers still come from verse search and exact Scripture quotes.
-   Other model tiers are detected only; they are not downloaded. */
+   After the same consent, a WebGPU device can load Qwen3 4B / 1.7B / 0.6B with WebLLM
+   (js/vendor/web-llm.js, loaded from this site only then); the model files come from
+   Hugging Face (mlc-ai) and the compiled model library from raw.githubusercontent.com (mlc-ai).
+   That model is also only checked with the fixed smoke prompt. The WASM tier is detected only. */
 (function (root, factory) {
   var api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
@@ -285,6 +288,114 @@
   }
   function linkOf(h) { return './#/read/' + encodeURIComponent(h.id) + '/' + h.c + '/' + h.v; }
 
+  // ----- b2b: WebGPU Qwen3 (WebLLM), loaded only after the consent click -----
+  var QWEN_TIERS = { qwen4b: '4B', qwen17b: '1.7B', qwen06b: '0.6B' };
+  // The WebLLM runtime (js/vendor/web-llm.js) is fetched from this site only, after consent.
+  var WEBLLM_PATH = 'js/vendor/web-llm.js';
+  // Small context window keeps GPU memory low. The smoke check needs only a few tokens.
+  var QWEN_CONTEXT = 1024;
+
+  function isQwenTier(id) { return Object.prototype.hasOwnProperty.call(QWEN_TIERS, id); }
+
+  // q4f16 needs the shader-f16 GPU feature; otherwise use the q4f32 build.
+  function qwenModelId(tierId, f16) {
+    if (!isQwenTier(tierId)) return '';
+    return 'Qwen3-' + QWEN_TIERS[tierId] + '-' + (f16 ? 'q4f16_1' : 'q4f32_1') + '-MLC';
+  }
+
+  function qwenFallbackText(reason) {
+    if (reason === 'aborted') return 'Download canceled. Ask and Prayer use verse search.';
+    return 'The on-device AI helper could not start on this device, so Ask and Prayer use verse search. Nothing you type leaves this device.';
+  }
+
+  function clampProgress(n) {
+    if (typeof n !== 'number' || n !== n) return 0;
+    return n < 0 ? 0 : n > 1 ? 1 : n;
+  }
+
+  function unloadEngine(engine) {
+    if (!engine || typeof engine.unload !== 'function') return;
+    try { Promise.resolve(engine.unload()).catch(function () {}); } catch (e) { /* already gone */ }
+  }
+
+  // WebLLM has no AbortSignal, so a cancel stops waiting: the result is dropped (and unloaded) if it arrives later.
+  function untilAborted(promise, signal) {
+    if (!signal) return promise;
+    return new Promise(function (resolve, reject) {
+      var onAbort = function () {
+        promise.then(unloadEngine, function () {});
+        var err = new Error('aborted');
+        err.name = 'AbortError';
+        reject(err);
+      };
+      if (signal.aborted) { onAbort(); return; }
+      signal.addEventListener('abort', onAbort, { once: true });
+      promise.then(resolve, reject);
+    });
+  }
+
+  // Import the runtime from this site's own origin (ask.html is in the site root).
+  function loadWebLlm(doc) {
+    var base = (doc && doc.baseURI) || '/';
+    return import(new URL(WEBLLM_PATH, base).href);
+  }
+
+  // Load one Qwen3 model on this device and run only the fixed smoke prompt.
+  // env: { tierId, f16, gpu, loadRuntime(), signal, onProgress(loaded 0..1) }. Never receives reader text.
+  async function prepareQwenEngine(env) {
+    env = env || {};
+    var signal = env.signal;
+    function stopped(engine) {
+      unloadEngine(engine);
+      return { ok: false, fallback: true, reason: 'aborted' };
+    }
+    function failed(reason, engine) {
+      unloadEngine(engine);
+      return { ok: false, fallback: true, reason: reason };
+    }
+    if (signal && signal.aborted) return stopped();
+    var modelId = qwenModelId(env.tierId, !!env.f16);
+    if (!modelId) return failed('unsupported');
+    if (!env.gpu || typeof env.gpu.requestAdapter !== 'function') return failed('no-webgpu');
+    var adapter = null;
+    try { adapter = await env.gpu.requestAdapter(); } catch (e) { adapter = null; }
+    if (!adapter) return failed('no-webgpu');
+    if (signal && signal.aborted) return stopped();
+    var W;
+    try { W = await untilAborted(Promise.resolve().then(function () { return env.loadRuntime(); }), signal); } catch (e1) {
+      return signal && signal.aborted ? stopped() : failed('runtime-failed');
+    }
+    if (!W || typeof W.CreateMLCEngine !== 'function') return failed('runtime-failed');
+    if (signal && signal.aborted) return stopped();
+    var engine;
+    try {
+      engine = await untilAborted(Promise.resolve().then(function () {
+        return W.CreateMLCEngine(modelId, {
+          initProgressCallback: function (r) {
+            if ((signal && signal.aborted) || typeof env.onProgress !== 'function') return;
+            try { env.onProgress(clampProgress(r && r.progress)); } catch (e2) { /* a display error must not stop the load */ }
+          },
+        }, { context_window_size: QWEN_CONTEXT });
+      }), signal);
+    } catch (e3) {
+      return signal && signal.aborted ? stopped() : failed('load-failed');
+    }
+    if (signal && signal.aborted) return stopped(engine);
+    if (!engine || !engine.chat || !engine.chat.completions || typeof engine.chat.completions.create !== 'function') return failed('load-failed', engine);
+    var reply;
+    try {
+      var out = await untilAborted(Promise.resolve().then(function () {
+        return engine.chat.completions.create({ messages: [{ role: 'user', content: SMOKE_PROMPT }], max_tokens: 16, temperature: 0 });
+      }), signal);
+      reply = out && out.choices && out.choices[0] && out.choices[0].message && out.choices[0].message.content;
+    } catch (e4) {
+      return signal && signal.aborted ? stopped() : failed('smoke-failed', engine);
+    }
+    if (signal && signal.aborted) return stopped(engine);
+    if (typeof reply !== 'string' || !reply.trim()) return failed('empty', engine);
+    return { ok: true, fallback: false, reason: '', modelId: modelId, reply: reply.trim(), engine: engine };
+  }
+
   // ----- Browser page -----
   function start(win, doc) {
     var $ = function (s) { return doc.querySelector(s); };
@@ -297,6 +408,11 @@
     var nanoNote = '';
     var nanoSession = null;
     var nanoBusy = false;
+    var qwenPhase = '';
+    var qwenAbort = null;
+    var qwenEngine = null;
+    var qwenReason = '';
+    var qwenPct = -1;
 
     function status(t) { $('#askStatus').textContent = t; }
 
@@ -384,10 +500,16 @@
     }
 
     function showTier() {
-      if (nanoState === 'starting') return;
+      if (nanoState === 'starting' || qwenPhase === 'working') return;
       var t = detected;
       var box = $('#askTier');
       if (!t) return;
+      var qwen = isQwenTier(t.id);
+      if (qwen && qwenPhase === 'fallback') {
+        box.innerHTML = '<p>' + esc(qwenFallbackText(qwenReason)) + '</p>';
+        focusTier();
+        return;
+      }
       if (t.id === 'nano' && nanoState === 'ready' && nanoSession) {
         var full = nanoStatusMessage({ ok: true }, t.name);
         var lead = 'On-device AI ready.';
@@ -406,7 +528,9 @@
         return;
       }
       var line = '<p>This device could run <strong>' + esc(t.name) + '</strong> (' + esc(t.engine) + '). Download: ' + esc(t.size) + '.</p>';
-      if (consent === 'yes') line += '<p class="ask-note">Thank you. The on-device model is not switched on in this preview yet, so nothing was downloaded. Answers use verse search for now.</p>';
+      if (qwen && qwenPhase === 'ready') line += '<p class="ask-note"><strong>On-device AI ready.</strong> It stays on this device. In this preview, Ask and Prayer still use verse search.</p>';
+      else if (qwen && qwenPhase === 'canceled') line += '<p class="ask-note">' + esc(qwenFallbackText('aborted')) + '</p><p><button class="btn" type="button" id="askEnable">Use on-device AI…</button></p>';
+      else if (consent === 'yes') line += '<p class="ask-note">Thank you. The on-device model is not switched on in this preview yet, so nothing was downloaded. Answers use verse search for now.</p>';
       else if (consent === 'no') line += '<p class="ask-note">No problem. Nothing was downloaded. Ask and Prayer use verse search.</p>';
       else line += '<p><button class="btn" type="button" id="askEnable">Use on-device AI…</button></p>';
       box.innerHTML = line;
@@ -430,6 +554,95 @@
       nanoNote = nanoStatusMessage(result, detected && detected.name);
       showTier();
       status('');
+    }
+
+    function focusTier() {
+      var box = $('#askTier');
+      if (box && box.setAttribute) {
+        box.setAttribute('tabindex', '-1');
+        if (box.focus) box.focus();
+      }
+    }
+
+    function endQwen(phase, reason) {
+      qwenPhase = phase;
+      qwenReason = reason || '';
+      qwenAbort = null;
+      if (phase === 'ready') status('On-device AI ready.');
+      else if (phase === 'canceled' || phase === 'fallback') status(qwenFallbackText(phase === 'canceled' ? 'aborted' : reason));
+      else status('');
+      showTier();
+      focusTier();
+    }
+
+    function showQwenProgress(loaded) {
+      if (qwenPhase !== 'working') return;
+      var pct = Math.round(loaded * 100);
+      var bar = $('#askProgress');
+      var work = $('#askWork');
+      if (bar) {
+        bar.hidden = false;
+        bar.value = loaded;
+        bar.textContent = pct + '%';
+      }
+      var label = pct >= 100 ? 'Finishing the on-device model…' : 'Downloading the on-device model… ' + pct + '%';
+      if (work) work.textContent = label;
+      if (pct !== 100 && qwenPct >= 0 && pct - qwenPct < 5) return;
+      qwenPct = pct;
+      status(label);
+    }
+
+    // Called only from the consent "Download" button, and only for a Qwen3 WebGPU tier.
+    function startQwen() {
+      if (qwenPhase === 'working') return;
+      unloadEngine(qwenEngine);
+      qwenEngine = null;
+      var controller;
+      try { controller = new win.AbortController(); } catch (e) {
+        endQwen('fallback', 'unsupported');
+        return;
+      }
+      qwenAbort = controller;
+      qwenPhase = 'working';
+      qwenPct = -1;
+      var tierId = detected.id;
+      var f16 = !!detected.f16;
+      $('#askTier').innerHTML = '<p id="askWork">Downloading the on-device model… 0%</p>' +
+        '<progress class="ask-progress" id="askProgress" max="1" value="0" aria-labelledby="askWork">0%</progress>' +
+        '<p class="ask-actions"><button class="btn ghost" type="button" id="askCancel">Cancel</button></p>';
+      $('#askCancel').addEventListener('click', function () {
+        if (qwenAbort) qwenAbort.abort();
+        status('Canceling the download…');
+      });
+      $('#askCancel').focus();
+      status('Downloading the on-device model… 0%');
+      prepareQwenEngine({
+        tierId: tierId,
+        f16: f16,
+        gpu: (win.navigator || {}).gpu,
+        loadRuntime: function () { return typeof win.clayJarLoadWebLLM === 'function' ? win.clayJarLoadWebLLM() : loadWebLlm(doc); },
+        signal: controller.signal,
+        onProgress: showQwenProgress,
+      }).then(function (result) {
+        if (qwenAbort !== controller) return;
+        if (controller.signal.aborted || (result && result.reason === 'aborted')) {
+          unloadEngine(result && result.engine);
+          qwenEngine = null;
+          endQwen('canceled', 'aborted');
+          return;
+        }
+        if (result && result.ok) {
+          qwenEngine = result.engine;
+          endQwen('ready');
+          return;
+        }
+        qwenEngine = null;
+        endQwen('fallback', result && result.reason);
+      }).catch(function () {
+        if (qwenAbort !== controller) return;
+        qwenEngine = null;
+        endQwen(controller.signal.aborted ? 'canceled' : 'fallback');
+      });
     }
 
     function armNano() {
@@ -483,6 +696,7 @@
         consent = 'yes';
         box.hidden = true;
         if (detected && detected.id === 'nano') { armNano(); return; }
+        if (detected && isQwenTier(detected.id)) { startQwen(); return; }
         showTier();
       });
       $('#askNo').addEventListener('click', function () { consent = 'no'; box.hidden = true; showTier(); });
@@ -519,6 +733,11 @@
     normalizeNanoAvailability: normalizeNanoAvailability,
     readNanoAvailability: readNanoAvailability,
     beginNanoSession: beginNanoSession,
+    isQwenTier: isQwenTier,
+    qwenModelId: qwenModelId,
+    prepareQwenEngine: prepareQwenEngine,
+    qwenFallbackText: qwenFallbackText,
+    WEBLLM_PATH: WEBLLM_PATH,
     nanoStatusMessage: nanoStatusMessage,
     contentTerms: contentTerms,
     findVerses: findVerses,
