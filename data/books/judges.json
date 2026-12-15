@@ -2,7 +2,7 @@
  "id": "judges",
  "name": "Judges",
  "division": "Old Testament",
- "sourceNote": "Written freshly, thought for thought, from the oldest Hebrew, Greek, and Aramaic witnesses (the Masoretic Text with the Dead Sea Scrolls, the Septuagint, and the Samaritan Pentateuch). © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Judges 1–5: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures Judges transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; source SHA-256 59de5f6b196352145901d9894def7b9518a0417bbaa2a77f2ce7f91196a52807). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Judg.xml. This verified source attribution applies to Judges 1–5 only; the source workflow for Judges 6–21 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "chapters": [
   {
    "n": 1,
@@ -11,240 +11,182 @@
     8,
     11,
     16,
+    18,
     22,
     27,
-    29,
-    30,
-    31,
-    33,
     34
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Joshua had died.{a} Then the Israelites asked Yahweh, “Which tribe should go first to fight the Canaanites for us?”"
+     "text": "After Joshua died, the Israelites asked Yahweh, “Which of us will go up first to fight the Canaanites?”"
     },
     {
      "v": 2,
-     "text": "Yahweh replied, “Judah. I have already put the land in their hands.”"
+     "text": "Yahweh answered, “Judah will go up. Look, I have put the land in Judah’s hands.”"
     },
     {
      "v": 3,
-     "text": "Judah told his brother tribe Simeon, “Join me in the land that fell to me, and we will fight the Canaanites together. After that, I will go with you into your land.” So Simeon went along."
+     "text": "Judah said to his brother Simeon, “Come with me into the land assigned to me, and let’s fight the Canaanites together. Then I’ll go with you into the land assigned to you.” So Simeon went along."
     },
     {
      "v": 4,
-     "text": "Judah attacked, and Yahweh gave them the Canaanites and the Perizzites. At Bezek they struck down ten thousand men."
+     "text": "Judah went up, and Yahweh handed the Canaanites and Perizzites over to them. They struck down ten thousand men at Bezek."
     },
     {
      "v": 5,
-     "text": "At Bezek they came across Adoni-bezek{b} and attacked him. The Canaanites and the Perizzites were beaten."
+     "text": "At Bezek they encountered the lord of Bezek. They fought him and defeated the Canaanites and Perizzites."
     },
     {
      "v": 6,
-     "text": "Adoni-bezek tried to escape. Judah’s men hunted him, caught him, and cut off both his thumbs and both his big toes."
+     "text": "The lord of Bezek fled. They ran after him, caught him, and cut off his thumbs and big toes."
     },
     {
      "v": 7,
-     "text": "“Seventy kings I once left without thumbs or big toes,” said Adoni-bezek. “They searched for scraps under my table. God has now done the same to me.” Judah’s men brought him to Jerusalem, and that is where he died."
+     "text": "He said, “Seventy kings with their thumbs and big toes cut off used to pick up scraps beneath my table. God has paid me back for what I did.” They took him to Jerusalem, and he died there."
     },
     {
      "v": 8,
-     "text": "Judah’s army fought Jerusalem and seized it. They killed its people by the sword and burned the town."
+     "text": "The people of Judah attacked Jerusalem and captured it. They killed its people with the sword and set the city on fire."
     },
     {
      "v": 9,
-     "text": "Afterward Judah’s army went down and fought the Canaanites in the hills, in the Negev,{c} and in the western foothills."
+     "text": "Afterward they went down to fight the Canaanites living in the hill country, the Negev, and the western foothills."
     },
     {
      "v": 10,
-     "text": "Next they went after the Canaanites of Hebron, a town once known as Kiriath-arba.{d} They beat Sheshai, Ahiman, and Talmai."
+     "text": "Judah marched against the Canaanites of Hebron, which used to be called Kiriath-arba, and struck down Sheshai, Ahiman, and Talmai."
     },
     {
      "v": 11,
-     "text": "From there they went against the people of Debir, a town earlier named Kiriath-sepher.{e}"
+     "text": "From there Judah went against the inhabitants of Debir, which used to be called Kiriath-sepher."
     },
     {
      "v": 12,
-     "text": "Caleb announced, “Any man who attacks Kiriath-sepher and captures it will get my daughter Achsah as his bride.”"
+     "text": "Caleb said, “I’ll give my daughter Achsah in marriage to whoever attacks Kiriath-sepher and takes it.”"
     },
     {
      "v": 13,
-     "text": "Caleb’s younger brother Othniel{f}, son of Kenaz, took the town. As a result Caleb gave Othniel his daughter Achsah as his wife."
+     "text": "Othniel son of Kenaz, Caleb’s younger brother,{a} took it. Caleb gave him his daughter Achsah in marriage."
     },
     {
      "v": 14,
-     "text": "On the day Achsah married Othniel, she pushed him to ask her father for a field. As she slid off her donkey, Caleb asked her, “What is it you want?”"
+     "text": "When Achsah came, she urged Othniel to ask her father for a field. She got down from her donkey, and Caleb asked her, “What would you like?”"
     },
     {
      "v": 15,
-     "text": "“A favor, please,” she said. “The land you gave me is dry, in the Negev. Give me pools of water as well.” And Caleb gave her both the upper pools and the lower pools.{g}"
+     "text": "“Give me a gift,” she said. “You’ve given me land in the Negev. Give me springs of water as well.” Caleb gave her the upper springs and the lower springs."
     },
     {
      "v": 16,
-     "text": "The descendants of Moses’ father-in-law, a Kenite,{h} had left the City of Palms{i} with Judah’s people. They went to the desert of Judah, in the Negev near Arad, and settled there among the people."
+     "text": "The descendants of Moses’ Kenite relative by marriage went up from the City of Palms with the people of Judah. They went into the wilderness of Judah, in the Negev near Arad, and settled there among the people."
     },
     {
      "v": 17,
-     "text": "Judah went with their brother tribe Simeon. Together they beat the Canaanites living at Zephath and destroyed the town completely.{j} They named it Hormah."
+     "text": "Judah went with his brother Simeon. They defeated the Canaanites living in Zephath and set the city apart for destruction. It was named Hormah.{b}"
     },
     {
      "v": 18,
-     "text": "Judah also took Gaza, Ashkelon, and Ekron, each with the land around it.{k}"
+     "text": "Judah captured Gaza and its territory, Ashkelon and its territory, and Ekron and its territory.{c}"
     },
     {
      "v": 19,
-     "text": "Yahweh stood by Judah, so Judah took over the hill country. The people of the coastal plain, however, had iron chariots,{l} and Judah could not force them out."
+     "text": "Yahweh was with Judah, and Judah took possession of the hill country. But Judah could not clear the valley of its inhabitants, because they had iron chariots."
     },
     {
      "v": 20,
-     "text": "Hebron went to Caleb, just as Moses had said. Caleb forced out the three sons of Anak who had lived in it."
+     "text": "As Moses had directed, they gave Hebron to Caleb. He drove out the three sons of Anak."
     },
     {
      "v": 21,
-     "text": "In Jerusalem, the Jebusites were never forced out by the Benjaminites. Jebusites and Benjaminites still share that town today."
+     "text": "But the Benjaminites did not drive out the Jebusites living in Jerusalem. The Jebusites live there alongside the Benjaminites to this day."
     },
     {
      "v": 22,
-     "text": "Joseph’s tribes marched against Bethel too, and Yahweh was with them."
+     "text": "Joseph’s people also went up, against Bethel, and Yahweh was with them."
     },
     {
      "v": 23,
-     "text": "The tribe sent men to spy out Bethel, a town once called Luz."
+     "text": "They sent scouts to Bethel, a city formerly called Luz."
     },
     {
      "v": 24,
-     "text": "The spies spotted a man walking out of the town. “Show us the way in,” they said, “and we will be kind to you.”"
+     "text": "When the scouts saw a man leaving the city, they said to him, “Please show us how to get into the city, and we’ll deal kindly with you.”"
     },
     {
      "v": 25,
-     "text": "So he pointed out the way into the town. Joseph’s tribes killed everyone in it with their swords. Only that man and his family were set free."
+     "text": "He showed them the way in. They put the city to the sword but let the man and his entire family go."
     },
     {
      "v": 26,
-     "text": "He moved to the land of the Hittites, built a town, and called it Luz. That name has stuck to this day."
+     "text": "The man went to the land of the Hittites and built a city. He named it Luz, and it still bears that name."
     },
     {
      "v": 27,
-     "text": "The tribe of Manasseh never took over Beth-shean and its villages,{m} or Taanach, Dor, Ibleam, and Megiddo with their villages. The Canaanites held on stubbornly to that region."
+     "text": "Manasseh did not drive out the people of Beth-shean or Taanach and their surrounding settlements, or the inhabitants of Dor,{e} Ibleam, and Megiddo and the settlements belonging to each. The Canaanites were determined to stay in that land."
     },
     {
      "v": 28,
-     "text": "In time Israel grew strong, and the Canaanites were put to forced labor. Even so, Israel never pushed them out for good."
+     "text": "When Israel grew stronger, the Israelites put the Canaanites to forced labor, but they never actually drove them out."
     },
     {
      "v": 29,
-     "text": "Ephraim’s people never forced the Canaanites out of Gezer. Canaanites went on living there beside them."
+     "text": "Ephraim did not drive the Canaanites out of Gezer. The Canaanites stayed there among the people of Ephraim."
     },
     {
      "v": 30,
-     "text": "Zebulun failed to throw out those living in Kitron and Nahalol. Canaanites remained in those towns and did forced labor for Zebulun."
+     "text": "Zebulun did not drive out the inhabitants of Kitron or Nahalol. The Canaanites stayed among them and were put to forced labor."
     },
     {
      "v": 31,
-     "text": "Asher also failed to push out the people of Acco, Sidon, Ahlab, Achzib, Helbah, Aphik, and Rehob."
+     "text": "Asher did not drive out the inhabitants of Acco, Sidon, Ahlab, Achzib, Helbah, Aphik, or Rehob."
     },
     {
      "v": 32,
-     "text": "For that reason, Asher’s people made their homes among the Canaanites who held the land. They had never forced them out."
+     "text": "So the people of Asher settled among the Canaanite inhabitants of the land, because they did not drive them out."
     },
     {
      "v": 33,
-     "text": "Beth-shemesh and Beth-anath were not emptied by Naphtali. Naphtali’s people settled among the Canaanites of that land, though the townspeople of those two places did forced labor for Naphtali."
+     "text": "Naphtali did not drive out the inhabitants of Beth-shemesh or Beth-anath. The people of Naphtali lived among the Canaanite inhabitants of the land, but made the people of Beth-shemesh and Beth-anath work for them under compulsion."
     },
     {
      "v": 34,
-     "text": "The Amorites squeezed the tribe of Dan into the hills. They would not allow Dan to go down into the plain."
+     "text": "The Amorites pressed the Danites back into the hill country and would not let them down into the valley."
     },
     {
      "v": 35,
-     "text": "The Amorites kept Har-heres,{n} Aijalon, and Shaalbim. But Joseph’s tribes grew stronger and made them work for Israel."
+     "text": "The Amorites were determined to stay at Mount Heres, Aijalon, and Shaalbim. But when Joseph’s people gained the upper hand, they put the Amorites to forced labor."
     },
     {
      "v": 36,
-     "text": "The Amorites’{o} border ran from the Akrabbim Pass,{p} from Sela, and on up."
+     "text": "The Amorite border ran from the Scorpion Ascent, from the Rock upward.{d}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "1:1",
-     "text": "The Greek Old Testament of Judges survives in two main forms, the B text (Codex Vaticanus and related manuscripts) and the A text (Codex Alexandrinus and related manuscripts). They often differ in wording and sometimes in meaning. Important differences are noted. Joshua means “Yahweh is salvation.”"
+     "ref": "1:13",
+     "text": "The Hebrew may make Kenaz or Othniel Caleb’s younger brother. The draft takes the phrase as describing Othniel; 3:9 uses the same construction."
     },
     {
      "m": "b",
-     "ref": "1:5",
-     "text": "Adoni-bezek means “lord of Bezek.”"
+     "ref": "1:17",
+     "text": "Hormah echoes the Hebrew verb used here for setting a place apart for destruction."
     },
     {
      "m": "c",
-     "ref": "1:9",
-     "text": "The Negev is the dry southern region of Judah. The word also means “south.”"
+     "ref": "1:18",
+     "text": "The Masoretic text names these three captures; 1:19 then limits what Judah could clear in the valley. The two statements are retained without harmonizing them."
     },
     {
      "m": "d",
-     "ref": "1:10",
-     "text": "Kiriath-arba means “city of Arba” or “city of four.” Hebron perhaps means “alliance.”"
+     "ref": "1:36",
+     "text": "Hebrew ‘the Rock’ (ha-selaʿ); the line does not establish whether it is a description or a place-name."
     },
     {
      "m": "e",
-     "ref": "1:11",
-     "text": "Kiriath-sepher means “town of the book” or “town of the scribe.”"
-    },
-    {
-     "m": "f",
-     "ref": "1:13",
-     "text": "Othniel perhaps means “my strength is God” or “lion of God.” The meaning is uncertain."
-    },
-    {
-     "m": "g",
-     "ref": "1:15",
-     "text": "Or “Gulloth-illith and Gulloth-tahtith.” Gulloth means “basins” or “pools.” Compare Joshua 15:16-19."
-    },
-    {
-     "m": "h",
-     "ref": "1:16",
-     "text": "The Greek Old Testament (B text) names him: “the sons of Jothor (Jethro) the Kenite.” Compare 4:11, which calls Moses’ father-in-law Hobab."
-    },
-    {
-     "m": "i",
-     "ref": "1:16",
-     "text": "That is, Jericho (Deuteronomy 34:3)."
-    },
-    {
-     "m": "j",
-     "ref": "1:17",
-     "text": "Hebrew charam, to give something over completely to God, usually by destroying it. Hormah sounds like the word for “given over to destruction.”"
-    },
-    {
-     "m": "k",
-     "ref": "1:18",
-     "text": "The Greek Old Testament says the opposite: “But Judah did not take Gaza and its land, or Ashkelon and its land, or Ekron and its land, or Ashdod and the land around it.” This fits verse 19 and the later history of the Philistine towns."
-    },
-    {
-     "m": "l",
-     "ref": "1:19",
-     "text": "Hebrew rekeb barzel. The Greek Old Testament (B text) takes rekeb as a name: “because Rechab stopped them.”"
-    },
-    {
-     "m": "m",
      "ref": "1:27",
-     "text": "Hebrew “daughters,” the usual word for the smaller towns that depend on a city. It is used this way all through this verse."
-    },
-    {
-     "m": "n",
-     "ref": "1:35",
-     "text": "Har-heres means “mountain of the sun.” Compare Ir-shemesh (“city of the sun”) in Joshua 19:41."
-    },
-    {
-     "m": "o",
-     "ref": "1:36",
-     "text": "Some Greek manuscripts and many scholars read “Edomites,” which fits the place of the Akrabbim Pass."
-    },
-    {
-     "m": "p",
-     "ref": "1:36",
-     "text": "Akrabbim means “scorpions.” Sela means “rock.”"
+     "text": "The written form at “Dor” is consonantally singular or shortened; the traditional reading in the WLC has the plural ‘inhabitants of Dor,’ followed here."
     }
    ],
    "subheads": {
@@ -265,127 +207,117 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh’s messenger traveled from Gilgal up to Bochim.{a} “Out of Egypt I led you,” he said, “into the land I swore to give your ancestors. I said that I would never break my covenant with you."
+     "text": "Yahweh’s messenger went up from Gilgal to Bochim and said, “I brought you out of Egypt and led you into the land I swore to give your ancestors. I said, ‘I will never break my covenant with you."
     },
     {
      "v": 2,
-     "text": "I also said you must make no agreements with the people of this land, and that you must destroy their altars. Yet you ignored me. How could you do this?"
+     "text": "For your part, you must not make a covenant with the people of this land. You must tear down their altars.’ But you haven’t listened to me. What have you done?"
     },
     {
      "v": 3,
-     "text": "So now I tell you this: I will not drive these people out ahead of you. They will be thorns in your sides,{b} and their gods will trap you.”"
+     "text": "So I have also said that I won’t drive them out before you. They will be a trouble at your sides,{a} and their gods will become a trap for you.”"
     },
     {
      "v": 4,
-     "text": "The messenger finished speaking to all the Israelites, and the people began to sob out loud."
+     "text": "When Yahweh’s messenger spoke these words to all Israel, the people raised their voices and wept."
     },
     {
      "v": 5,
-     "text": "They called the place Bochim, and there they made sacrifices to Yahweh."
+     "text": "They called the place Bochim,{b} and there they offered sacrifices to Yahweh."
     },
     {
      "v": 6,
-     "text": "Joshua sent the people away, and each tribe went to take the land it had been given."
+     "text": "When Joshua dismissed the people, the Israelites went off, each to their own inheritance, to take possession of the land."
     },
     {
      "v": 7,
-     "text": "The people served Yahweh all through Joshua’s life. They kept it up while the elders lived who outlasted Joshua and had seen the great things Yahweh did for Israel."
+     "text": "The people served Yahweh throughout Joshua’s lifetime and throughout the lives of the elders who outlived him and had seen all the great things Yahweh had done for Israel."
     },
     {
      "v": 8,
-     "text": "Joshua son of Nun, Yahweh’s servant, died at 110 years of age."
+     "text": "Joshua son of Nun, Yahweh’s servant, died at the age of one hundred and ten."
     },
     {
      "v": 9,
-     "text": "They buried him in the land that was his own, at Timnath-heres,{c} in the hill country of Ephraim, north of Mount Gaash."
+     "text": "They buried him inside the territory he had inherited, at Timnath-heres in the hill country of Ephraim, north of Mount Gaash.{c}"
     },
     {
      "v": 10,
-     "text": "In time, everyone from that generation had died. The next generation had never known Yahweh or his work for Israel."
+     "text": "That entire generation also died and joined their ancestors. Another generation took their place that knew neither Yahweh nor what he had done for Israel."
     },
     {
      "v": 11,
-     "text": "They did evil things before Yahweh by serving the Baals.{d}"
+     "text": "The Israelites did what Yahweh saw as evil: they served the Baals."
     },
     {
      "v": 12,
-     "text": "They deserted Yahweh, the God of their ancestors, the one who rescued them from Egypt. Instead they followed the gods of nearby peoples, bowed to them, and made Yahweh furious."
+     "text": "They abandoned Yahweh, the God of their ancestors, who had brought them out of Egypt. They went after other gods, gods of the peoples around them, and bowed down to them. They provoked Yahweh to anger."
     },
     {
      "v": 13,
-     "text": "They left Yahweh and served Baal and the Ashtaroth.{e}"
+     "text": "They abandoned Yahweh and served Baal and the Ashtoreths."
     },
     {
      "v": 14,
-     "text": "Yahweh’s anger flared up against Israel. He handed them over to robbers who took everything they had. He sold them to the enemies all around, and Israel could no longer stand up to them."
+     "text": "Yahweh grew angry with Israel and handed them over to raiders who plundered them. He sold them into the power of the enemies surrounding them, and they could no longer stand against their enemies."
     },
     {
      "v": 15,
-     "text": "Everywhere the Israelites went, Yahweh’s hand worked against them. He had warned them, and he had made them a promise. Now they were in terrible trouble."
+     "text": "Whenever they went out to fight, Yahweh’s hand was against them, bringing them disaster, just as he had told them and sworn to them. They were in terrible distress."
     },
     {
      "v": 16,
-     "text": "Then Yahweh sent judges,{f} who rescued them from the people who robbed them."
+     "text": "Then Yahweh raised up judges,{d} who rescued them from the people who plundered them."
     },
     {
      "v": 17,
-     "text": "But the Israelites would not listen even to their judges. They chased after other gods as if they were unfaithful to a husband, and they bowed down to them. Their ancestors had obeyed Yahweh’s commands, but the Israelites quickly left that road. They would not walk it."
+     "text": "Yet they wouldn’t listen even to their judges. They prostituted themselves to other gods and bowed down to them. They quickly turned from the path of their ancestors, who had obeyed Yahweh’s commands. They did not do what their ancestors had done."
     },
     {
      "v": 18,
-     "text": "Each time Yahweh gave them a judge, he was with that judge. As long as the judge lived, Yahweh saved the people from their enemies. He felt sorry for them when they groaned under those who hurt and crushed them."
+     "text": "Whenever Yahweh raised a judge for them, he was with that judge and rescued the people from their enemies as long as the judge lived. The groans of people under crushing oppression moved Yahweh to pity."
     },
     {
      "v": 19,
-     "text": "Yet each time a judge died, the people slid back into their old ways. They were even worse than their ancestors. They followed other gods, served them, and bowed down to them. They refused to quit their evil habits or their stubbornness."
+     "text": "But whenever the judge died, the people went back to behavior more corrupt than their ancestors’. They went after other gods to serve them and bow down to them. They refused to give up any of their practices or their stubborn ways."
     },
     {
      "v": 20,
-     "text": "So Yahweh burned with anger at Israel. He said, “This nation has broken the covenant I commanded their ancestors to keep, and they have ignored me."
+     "text": "Yahweh’s anger blazed against Israel. He said, “This nation has broken the covenant I laid upon their ancestors, and they have not listened to me."
     },
     {
      "v": 21,
-     "text": "From now on I will not drive out the nations that Joshua left behind when he died."
+     "text": "So I will no longer dislodge a single one of the nations Joshua left when he died."
     },
     {
      "v": 22,
-     "text": "They will be my test for Israel. I want to see whether Israel will walk in Yahweh’s way, as their ancestors did.”"
+     "text": "I will use them to test Israel, to see whether these people will stay on Yahweh’s path and follow it as their ancestors did.”"
     },
     {
      "v": 23,
-     "text": "That is why Yahweh left those nations in the land. He did not drive them out quickly, and he never gave them to Joshua."
+     "text": "That is why Yahweh allowed those nations to remain. He did not dispossess them all at once or hand them over to Joshua."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "2:1",
-     "text": "Bochim means “weepers” (verse 5). The Greek Old Testament adds “and to Bethel and to the house of Israel.”"
+     "ref": "2:3",
+     "text": "The Hebrew literally has ‘at your sides’ or ‘as sides to you,’ an unusual expression. ‘A trouble’ makes the evident threatening sense explicit; no word for thorns is printed in this Hebrew line."
     },
     {
      "m": "b",
-     "ref": "2:3",
-     "text": "Hebrew “they will be sides to you.” “Thorns in” comes from similar warnings in Numbers 33:55 and Joshua 23:13. The Greek Old Testament reads “they will be troubles to you,” and the Latin Vulgate reads “enemies.”"
+     "ref": "2:5",
+     "text": "Bochim sounds like the Hebrew for ‘people weeping.’"
     },
     {
      "m": "c",
      "ref": "2:9",
-     "text": "Timnath-heres means “portion of the sun.” In Joshua 19:50 and 24:30 the name is Timnath-serah (“leftover portion”), with two letters swapped."
+     "text": "The burial place is Timnath-heres here, compared with Timnath-serah in Joshua 24:30. This draft leaves each book’s form distinct."
     },
     {
      "m": "d",
-     "ref": "2:11",
-     "text": "Baal means “lord” or “master,” the title of the Canaanite storm god. The plural means the local forms of his worship."
-    },
-    {
-     "m": "e",
-     "ref": "2:13",
-     "text": "Ashtaroth is the plural of Ashtoreth (Astarte), a Canaanite goddess of fertility and war."
-    },
-    {
-     "m": "f",
      "ref": "2:16",
-     "text": "Hebrew shophetim, leaders who rescued Israel and ruled it, not only judges in a court of law."
+     "text": "The judges in this account were deliverers and leaders, not only people who decided court cases."
     }
    ],
    "subheads": {
@@ -398,208 +330,171 @@
    "n": 3,
    "paras": [
     1,
+    5,
     7,
     12,
     15,
-    26,
+    20,
+    24,
+    27,
     31
    ],
    "verses": [
     {
      "v": 1,
-     "text": "These are the nations Yahweh left in the land to test Israel, all those who had never fought in the wars of Canaan."
+     "text": "These are the nations Yahweh left to test Israel, specifically the Israelites who had never experienced any of the wars in Canaan."
     },
     {
      "v": 2,
-     "text": "He did it so that Israel’s later generations would learn about war, those who had never known it before."
+     "text": "He did this so generations of Israelites could learn warfare, teaching it only to those who had no previous experience of it.{a}"
     },
     {
      "v": 3,
-     "text": "These were the five Philistine rulers,{a} every Canaanite, the Sidonians, and the Hivites of the Lebanon hills, from Mount Baal-hermon to the entrance of Hamath.{b}"
+     "text": "They were the five Philistine rulers, all the Canaanites, the Sidonians, and the Hivites who lived in the Lebanon mountains from Mount Baal-hermon to Lebo-hamath."
     },
     {
      "v": 4,
-     "text": "They were there as a test. Would Israel keep the commands Yahweh gave their ancestors through Moses?"
+     "text": "They were left to put Israel to the test and find out whether the people would obey the commands Yahweh had given their ancestors through Moses."
     },
     {
      "v": 5,
-     "text": "So Israelites settled among the Canaanites, the Hittites, the Amorites, the Perizzites, the Hivites, and the Jebusites."
+     "text": "The Israelites lived among the Canaanites, Hittites, Amorites, Perizzites, Hivites, and Jebusites."
     },
     {
      "v": 6,
-     "text": "They took those peoples’ daughters as wives, gave their own daughters to those peoples’ sons, and began to serve their gods."
+     "text": "They took those peoples’ daughters as wives, gave their own daughters to those peoples’ sons, and served their gods."
     },
     {
      "v": 7,
-     "text": "Israel did evil in Yahweh’s sight. They forgot Yahweh their God and served the Baals and the Asheroth.{c}"
+     "text": "The Israelites did what Yahweh saw as evil. They forgot Yahweh their God and served the Baals and the Asherahs.{b}"
     },
     {
      "v": 8,
-     "text": "Yahweh was angry with Israel and sold them to Cushan-rishathaim,{d} king of Aram-naharaim.{e} Israel served him eight years."
+     "text": "Yahweh grew angry with Israel and sold them into the power of Cushan-rishathaim, king of Aram-naharaim. The Israelites served Cushan-rishathaim for eight years."
     },
     {
      "v": 9,
-     "text": "When the Israelites cried out to Yahweh, he sent them a rescuer, Othniel. His father was Kenaz, and his uncle was Caleb."
+     "text": "When the Israelites cried out to Yahweh, he raised up someone to rescue them: Othniel son of Kenaz, Caleb’s younger brother. He delivered them."
     },
     {
      "v": 10,
-     "text": "Yahweh’s Spirit came on Othniel, and he became Israel’s judge. He went to war, and Yahweh handed Cushan-rishathaim, king of Aram, over to him. Othniel beat him."
+     "text": "Yahweh’s Spirit came upon Othniel, and he became Israel’s judge. When he went to war, Yahweh put Cushan-rishathaim king of Aram into his hands, and Othniel overpowered him."
     },
     {
      "v": 11,
-     "text": "For forty years the land was at rest. Then Othniel died."
+     "text": "The land was at peace for forty years. Then Othniel son of Kenaz died."
     },
     {
      "v": 12,
-     "text": "Once more Israel did evil in Yahweh’s sight. So Yahweh gave Eglon,{f} king of Moab, power over Israel, because of their evil."
+     "text": "Once again the Israelites did what Yahweh saw as evil. Because of that, Yahweh gave King Eglon of Moab the strength to prevail over Israel."
     },
     {
      "v": 13,
-     "text": "Eglon brought the Ammonites and the Amalekites together, attacked Israel, and took the City of Palms."
+     "text": "Eglon rallied the Ammonites and Amalekites to his side. He marched against Israel and defeated them, and they took possession of the City of Palms."
     },
     {
      "v": 14,
-     "text": "For eighteen years Israel was under Eglon, king of Moab."
+     "text": "The Israelites served King Eglon of Moab for eighteen years."
     },
     {
      "v": 15,
-     "text": "Again the Israelites called to Yahweh for help, and he sent them a rescuer. His name was Ehud,{g} the left-handed{h} son of Gera, from the tribe of Benjamin. Israel used him to carry their tribute to King Eglon of Moab."
+     "text": "When they cried out to Yahweh, he raised up a rescuer for them, Ehud son of Gera, a left-handed Benjaminite.{c} The Israelites sent him with a tribute payment for King Eglon of Moab."
     },
     {
      "v": 16,
-     "text": "Ehud forged a sword for himself with two sharp edges, about a foot{i} long. He tied it under his clothes on his right thigh."
+     "text": "Ehud made himself a short, double-edged sword about a gomed long.{d} He strapped it to his right thigh underneath his clothes."
     },
     {
      "v": 17,
-     "text": "He handed the tribute to Eglon, who ruled Moab and was a very fat man."
+     "text": "He presented the tribute to King Eglon of Moab, who was very fat."
     },
     {
      "v": 18,
-     "text": "When Ehud had handed over the tribute, he sent away the men who had carried it."
+     "text": "When Ehud finished presenting the tribute, he sent the people who had carried it on their way."
     },
     {
      "v": 19,
-     "text": "But at the carved stones{j} near Gilgal, Ehud turned back. “Your Majesty, I bring you a secret message,” he said. “Be quiet!” said the king, and everyone standing near him left."
+     "text": "But he himself turned back at the carved images near Gilgal.{e} He said, “I have a secret message for you, my king.” Eglon called for silence, and all his attendants left him."
     },
     {
      "v": 20,
-     "text": "Ehud walked up to him while he sat alone in his cool upstairs room. “God has sent me with a message for you,” he said. The king rose from his seat."
+     "text": "Ehud approached him while he was sitting alone in his cool upstairs room. “I have a message from God for you,” Ehud said. The king stood up from his seat."
     },
     {
      "v": 21,
-     "text": "Ehud’s left hand shot out, drew the sword from his right thigh, and drove it into the king’s belly."
+     "text": "Ehud reached with his left hand, took the sword from his right thigh, and thrust it into the king’s belly."
     },
     {
      "v": 22,
-     "text": "Even the handle went in behind the blade. The fat swallowed the blade, and Ehud left it there. The king’s bowels emptied.{k}"
+     "text": "The handle followed the blade in, and the fat closed over the blade because Ehud left the sword in his belly. Then waste came out.{f}"
     },
     {
      "v": 23,
-     "text": "Ehud stepped out to the porch,{l} pulled the doors of the upstairs room closed, and locked them from outside."
+     "text": "Ehud went out into the passageway, closed the upstairs doors behind him, and locked them."
     },
     {
      "v": 24,
-     "text": "After he left, the king’s servants came and saw the locked doors. “He must be using the toilet{m} in the cool inner room,” they said."
+     "text": "After he left, the king’s attendants came and found the upstairs doors locked. They said, “He must be relieving himself in the cool room.”"
     },
     {
      "v": 25,
-     "text": "They waited so long they felt embarrassed. When the king still did not open the doors, they got a key and unlocked them. There on the floor lay their master, dead."
+     "text": "They waited until they felt uneasy, but still he didn’t open the upstairs doors. They fetched the key and opened them. Their master lay dead on the floor."
     },
     {
      "v": 26,
-     "text": "Ehud slipped away while they waited. He went past the carved stones and reached Seirah."
+     "text": "While they delayed, Ehud escaped. He passed the carved images and got away to Seirah."
     },
     {
      "v": 27,
-     "text": "On arriving, he blew a ram’s horn in Ephraim’s hills. The Israelites came down from the hills with Ehud leading them."
+     "text": "When he arrived, he sounded a ram’s horn in the hill country of Ephraim. The Israelites came down out of the hills with him in the lead."
     },
     {
      "v": 28,
-     "text": "“Come after me,” he said, “because Yahweh has put your enemy Moab in your power.” They went down behind him, took the Jordan crossings that led to Moab, and let nobody over."
+     "text": "“Follow me!” he told them. “Yahweh has given you victory over your enemies, the Moabites.” They followed him down, seized the Jordan crossings into Moab, and let no one through."
     },
     {
      "v": 29,
-     "text": "At that time they killed about ten thousand Moabites, all of them strong, brave men. Not one got away."
+     "text": "At that time they struck down about ten thousand Moabites, all sturdy, capable fighters. Not one escaped."
     },
     {
      "v": 30,
-     "text": "That day Moab was crushed under Israel’s power. Eighty years of peace followed."
+     "text": "Moab was brought under Israel’s power that day, and the land was at peace for eighty years."
     },
     {
      "v": 31,
-     "text": "Next came Shamgar son of Anath.{n} With a stick used to drive oxen, six hundred Philistines fell to him. He, too, rescued Israel."
+     "text": "After Ehud came Shamgar son of Anath. He struck down six hundred Philistines with an ox goad, and he too rescued Israel."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "3:3",
-     "text": "Hebrew seren, a Philistine title, perhaps related to the Greek word tyrannos."
+     "ref": "3:2",
+     "text": "The Hebrew syntax is compact. The last clause identifies people without earlier experience; the statement about learning warfare is kept alongside the separate test of obedience in verse 4."
     },
     {
      "m": "b",
-     "ref": "3:3",
-     "text": "Or “the entrance of Hamath.”"
+     "ref": "3:7",
+     "text": "The plural Asherahs can denote objects associated with the cult or representations of the goddess Asherah. The Hebrew does not specify their form here."
     },
     {
      "m": "c",
-     "ref": "3:7",
-     "text": "The Asheroth were wooden poles or images linked to the goddess Asherah. The Greek Old Testament reads “the groves.”"
+     "ref": "3:15",
+     "text": "Literally, ‘restricted in his right hand.’ The left-handed rendering describes the way Ehud uses his left hand in verse 21, without diagnosing an impairment."
     },
     {
      "m": "d",
-     "ref": "3:8",
-     "text": "Cushan-rishathaim means “Cushan of double wickedness,” probably a mocking twist on a foreign name."
+     "ref": "3:16",
+     "text": "Gomed is a short measure of uncertain exact length; its value is not assumed to be the usual cubit."
     },
     {
      "m": "e",
-     "ref": "3:8",
-     "text": "That is, “Aram of the two rivers,” upper Mesopotamia."
+     "ref": "3:19",
+     "text": "The Hebrew noun may refer to carved idols or carved stones; the passage does not explain what stood by Gilgal."
     },
     {
      "m": "f",
-     "ref": "3:12",
-     "text": "Eglon sounds like the Hebrew word for “calf” (egel)."
-    },
-    {
-     "m": "g",
-     "ref": "3:15",
-     "text": "Ehud perhaps means “where is the glory?” The meaning is uncertain."
-    },
-    {
-     "m": "h",
-     "ref": "3:15",
-     "text": "Hebrew “held back in his right hand.” The same phrase is used of the Benjaminite slingers in 20:16. Benjamin means “son of the right hand.”"
-    },
-    {
-     "m": "i",
-     "ref": "3:16",
-     "text": "Hebrew gomed, a measure found only here, perhaps a short cubit of about 13 inches (33 centimeters). The Greek Old Testament reads “a span” (about 9 inches, 23 centimeters)."
-    },
-    {
-     "m": "j",
-     "ref": "3:19",
-     "text": "Or “the stone quarries” (also in verse 26). The Hebrew word pesilim usually means carved idols."
-    },
-    {
-     "m": "k",
      "ref": "3:22",
-     "text": "The meaning of the rare Hebrew word parshedon is uncertain. The Greek Old Testament (B text) lacks this clause."
-    },
-    {
-     "m": "l",
-     "ref": "3:23",
-     "text": "The meaning of the rare Hebrew word misderon is uncertain. It may mean “entrance hall” or “toilet room.”"
-    },
-    {
-     "m": "m",
-     "ref": "3:24",
-     "text": "Hebrew “covering his feet,” a polite way of speaking."
-    },
-    {
-     "m": "n",
-     "ref": "3:31",
-     "text": "Anath was a Canaanite goddess of war. “Son of Anath” may point to Shamgar’s town (Beth-anath), or it may describe him as a warrior."
+     "text": "The final Hebrew word is exceptionally obscure. This draft reads it of bodily waste; another interpretation makes the line refer to an exit or opening. The next verse explicitly names Ehud as the one going out."
     }
    ],
    "subheads": {
@@ -614,159 +509,125 @@
    "paras": [
     1,
     4,
+    8,
     11,
-    12,
+    14,
     17,
-    23
+    22
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Ehud was gone, and once more Israel did what Yahweh saw as evil."
+     "text": "With Ehud dead, the Israelites again did what Yahweh saw as evil."
     },
     {
      "v": 2,
-     "text": "So Yahweh gave them over to Jabin,{a} a Canaanite king whose throne was in Hazor. Sisera, who lived in Harosheth-hagoyim,{b} commanded Jabin’s army."
+     "text": "So Yahweh sold them into the power of King Jabin of Canaan, who reigned in Hazor. His army commander was Sisera, who lived at Harosheth-hagoyim."
     },
     {
      "v": 3,
-     "text": "Jabin had nine hundred iron chariots, and for twenty years he was cruel to the Israelites. At last they cried out to Yahweh for help."
+     "text": "The Israelites cried out to Yahweh because Sisera had nine hundred iron chariots and had oppressed them cruelly for twenty years."
     },
     {
      "v": 4,
-     "text": "At that time Israel’s judge was a prophet named Deborah,{c} the wife of Lappidoth.{d}"
+     "text": "At that time Deborah, a prophet and the wife of Lappidoth,{a} was judging Israel."
     },
     {
      "v": 5,
-     "text": "Her seat was under a palm tree named for her, Deborah’s Palm, in Ephraim’s hills between Ramah and Bethel. Israelites went up to her whenever they had a dispute."
+     "text": "She used to sit under Deborah’s Palm, between Ramah and Bethel in the hill country of Ephraim. The Israelites went up to her to have their disputes settled."
     },
     {
      "v": 6,
-     "text": "She called Barak{e} son of Abinoam from Kedesh, a town of Naphtali. “Yahweh, Israel’s God, gives you this order,” she said. “Lead ten thousand men from Naphtali and Zebulun up to Mount Tabor."
+     "text": "She sent for Barak son of Abinoam from Kedesh in Naphtali and said, “Hasn’t Yahweh, the God of Israel, commanded you? ‘Go, deploy at Mount Tabor, and take ten thousand men with you from Naphtali and Zebulun."
     },
     {
      "v": 7,
-     "text": "Sisera, the commander of Jabin’s army, will come to the Kishon Brook to fight you, with his chariots and his soldiers. I will give him into your power.”"
+     "text": "I’ll draw Sisera, Jabin’s army commander, to you at the Kishon River with his chariots and his troops, and I’ll hand him over to you.’”{b}"
     },
     {
      "v": 8,
-     "text": "Barak said to her, “If you will come with me, I will go. If you stay behind, so will I.”{f}"
+     "text": "Barak said to her, “If you come with me, I’ll go. If you won’t come with me, I won’t go.”"
     },
     {
      "v": 9,
-     "text": "“I will certainly come,” she said. “But the honor in this trip will not go to you. Yahweh will let a woman defeat Sisera.” Then Deborah rose and went along with Barak to Kedesh."
+     "text": "“I’ll certainly come with you,” she said. “But you won’t get the honor from this campaign, because Yahweh will deliver Sisera into a woman’s hands.” So Deborah got up and went with Barak to Kedesh."
     },
     {
      "v": 10,
-     "text": "Barak summoned the tribes of Zebulun and Naphtali to meet in Kedesh. Ten thousand men went up behind him,{g} and Deborah went up too."
+     "text": "Barak called Zebulun and Naphtali together at Kedesh. Ten thousand men marched behind him, and Deborah went up with him."
     },
     {
      "v": 11,
-     "text": "A man named Heber, a Kenite, had separated from the rest of the Kenites, who came from Hobab, Moses’ brother-in-law. Heber’s tent stood near Kedesh, beside the great tree at Zaanannim.{h}"
+     "text": "Heber the Kenite had separated from the Kenites, the descendants of Hobab, Moses’ relative by marriage. He had pitched his tent near the tree at Zaanannim, by Kedesh.{c}"
     },
     {
      "v": 12,
-     "text": "Sisera heard that Barak son of Abinoam had gone up Mount Tabor."
+     "text": "Sisera was told that Barak son of Abinoam had gone up Mount Tabor."
     },
     {
      "v": 13,
-     "text": "Sisera called out every chariot he had, nine hundred of them with iron fittings, and the troops who were with him. They moved from Harosheth-hagoyim toward the Kishon River."
+     "text": "He called out all his chariots, nine hundred iron chariots in all, and all the troops with him, from Harosheth-hagoyim to the Kishon River."
     },
     {
      "v": 14,
-     "text": "“Go!” Deborah said to Barak. “This is the day Yahweh gives Sisera to you. Has Yahweh not gone out ahead of you?” So Barak hurried down from Mount Tabor, and ten thousand men followed."
+     "text": "Deborah told Barak, “Get up! This is the day Yahweh has handed Sisera over to you. Hasn’t Yahweh already gone ahead of you?” So Barak came down Mount Tabor with ten thousand men following him."
     },
     {
      "v": 15,
-     "text": "Yahweh filled Sisera, his chariots, and his whole army with panic as Barak’s swords struck. Sisera jumped down from his chariot and ran away on foot."
+     "text": "Yahweh routed Sisera, all his chariots, and his entire army by the sword before Barak. Sisera climbed down from his chariot and fled on foot."
     },
     {
      "v": 16,
-     "text": "Barak raced after the chariots and the soldiers as far as Harosheth-haggoyim. Sisera’s whole army fell by the sword. No one was left."
+     "text": "Barak pursued the chariots and the army as far as Harosheth-hagoyim. Sisera’s entire army fell to the sword; not a man remained."
     },
     {
      "v": 17,
-     "text": "Sisera himself fled on foot to the tent of Jael,{i} who was married to Heber the Kenite. Peace stood between King Jabin of Hazor and Heber’s household."
+     "text": "Sisera fled on foot to the tent of Jael, the wife of Heber the Kenite. King Jabin of Hazor and Heber’s household were at peace with one another."
     },
     {
      "v": 18,
-     "text": "Jael came out to greet Sisera. “Turn in here, my lord,” she said. “Turn in to me. Have no fear.” He entered her tent, and she hid him under a rug."
+     "text": "Jael went out to meet Sisera. “Come in, my lord,” she said. “Come in here. You needn’t be afraid.” He went into her tent, and she covered him with a blanket."
     },
     {
      "v": 19,
-     "text": "“Give me a little water to drink,” he said, “for I am thirsty.” She untied a leather bottle of milk, let him drink, and hid him again."
+     "text": "“Please give me a little water to drink,” he told her. “I’m thirsty.” She opened a skin of milk, gave him a drink, and covered him again."
     },
     {
      "v": 20,
-     "text": "He said, “Stand in the doorway of the tent. If someone comes and asks whether a man is inside, tell him no.”"
+     "text": "“Stand at the entrance to the tent,” he told her. “If someone comes and asks, ‘Is anyone here?’ say, ‘No.’”"
     },
     {
      "v": 21,
-     "text": "Then Jael, Heber’s wife, took a tent peg and picked up a hammer. Quietly she went to him as he lay in a deep sleep, worn out. She drove the peg through his head and pinned him to the ground. So he died.{j}"
+     "text": "Jael, Heber’s wife, took a tent peg and picked up a hammer. She crept up to Sisera and drove the peg through his temple into the ground. He was fast asleep, exhausted. He died there."
     },
     {
      "v": 22,
-     "text": "Barak arrived just then, still chasing Sisera. Jael stepped out to meet him. “Come,” she said, “and I will show you the man you want.” He followed her in, and there was Sisera on the ground, dead, the peg through his head."
+     "text": "Barak came by, still pursuing Sisera. Jael went out to meet him and said, “Come. I’ll show you the man you’re looking for.” He went in with her and saw Sisera lying dead with the peg in his temple."
     },
     {
      "v": 23,
-     "text": "So on that day God humbled Jabin, the Canaanite king, before Israel."
+     "text": "That day God humbled King Jabin of Canaan before Israel."
     },
     {
      "v": 24,
-     "text": "The Israelites grew stronger and stronger against Jabin, king of Canaan, until they had wiped him out."
+     "text": "Israel pressed harder and harder against King Jabin of Canaan, until the Israelites destroyed him."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "4:2",
-     "text": "Jabin means “he understands.” A king of Hazor with the same name appears in Joshua 11:1."
+     "ref": "4:4",
+     "text": "The phrase normally means ‘wife of Lappidoth.’ Some read a wordplay or epithet involving ‘torches’; the passage supplies no other information about Lappidoth."
     },
     {
      "m": "b",
-     "ref": "4:2",
-     "text": "Harosheth-hagoyim perhaps means “woodland of the nations” or “farmland of the nations.”"
+     "ref": "4:7",
+     "text": "The two Hebrew verbs share a root: Barak is told to draw out or deploy his force, and Yahweh will draw Sisera down to meet him."
     },
     {
      "m": "c",
-     "ref": "4:4",
-     "text": "Deborah means “bee.”"
-    },
-    {
-     "m": "d",
-     "ref": "4:4",
-     "text": "Or “a woman of fire” or “a fiery woman.” Lappidoth means “torches,” and it may be a name or a description."
-    },
-    {
-     "m": "e",
-     "ref": "4:6",
-     "text": "Barak means “lightning.” Abinoam means “my father is pleasantness.”"
-    },
-    {
-     "m": "f",
-     "ref": "4:8",
-     "text": "The Greek Old Testament adds, “for I do not know the day on which the angel of Yahweh will give me success.”"
-    },
-    {
-     "m": "g",
-     "ref": "4:10",
-     "text": "Hebrew “at his feet,” that is, following him. The same phrase is used in verse 15 of chapter 5."
-    },
-    {
-     "m": "h",
      "ref": "4:11",
-     "text": "Or “the oak of Zaanannim.” The Greek Old Testament reads “the oak of the greedy ones.” Hobab is perhaps the same person as Jethro (Exodus 3:1) or a son of Reuel (Numbers 10:29). The Hebrew word for “father-in-law” can also mean “brother-in-law.”"
-    },
-    {
-     "m": "i",
-     "ref": "4:17",
-     "text": "Jael means “mountain goat.”"
-    },
-    {
-     "m": "j",
-     "ref": "4:21",
-     "text": "Or “he was fast asleep and worn out. So he died.” The Hebrew is hard to read. The Greek Old Testament reads “and he fainted away, and darkness fell on him, and he died.”"
+     "text": "The place is written with a shorter consonantal form, and read Zaanannim in the Hebrew reading tradition recorded in the WLC. The tree word can be rendered oak or terebinth."
     }
    ],
    "subheads": {
@@ -778,9 +639,15 @@
    "n": 5,
    "paras": [
     1,
+    2,
+    4,
     6,
+    9,
     12,
+    14,
+    17,
     19,
+    23,
     24,
     28,
     31
@@ -788,239 +655,184 @@
    "verses": [
     {
      "v": 1,
-     "text": "On that day Deborah and Barak son of Abinoam sang this song:"
+     "text": "That day Deborah and Barak son of Abinoam sang:"
     },
     {
      "v": 2,
-     "text": "“When leaders let their hair hang loose{a} in Israel,\nwhen the people give themselves freely,\npraise Yahweh!"
+     "text": "When leaders stepped forward in Israel,{a}\nwhen the people offered themselves freely,\nbless Yahweh!"
     },
     {
      "v": 3,
-     "text": "Hear this, you kings! Give ear, you rulers!\nTo Yahweh I will sing,\nand to Israel’s God I will play my music."
+     "text": "Listen, you kings! Pay attention, you rulers!\nI will sing, yes, I will sing to Yahweh;\nI will make music for Yahweh, the God of Israel."
     },
     {
      "v": 4,
-     "text": "“Yahweh, when you marched out of Seir,\nwhen you walked from the fields of Edom,\nthe earth shook and the sky poured down rain.\nYes, the clouds poured down water."
+     "text": "Yahweh, when you came out from Seir,\nwhen you marched from the fields of Edom,\nthe earth shook, the skies poured,\nand the clouds poured down water."
     },
     {
      "v": 5,
-     "text": "The mountains shook{b} at the sight of Yahweh,\nthe God of Sinai,{c}\nat the sight of Israel’s God."
+     "text": "Mountains melted before Yahweh,\nSinai itself before Yahweh, the God of Israel.{b}"
     },
     {
      "v": 6,
-     "text": "“In the days of Shamgar son of Anath,\nin the days of Jael,\nthe highways were empty.{d}\nTravelers took the back paths."
+     "text": "In the days of Shamgar son of Anath, in the days of Jael,\nthe highways lay deserted,\nand travelers took winding tracks."
     },
     {
      "v": 7,
-     "text": "Life in the villages{e} stopped.\nIt stopped in Israel\nuntil I, Deborah, stood up,{f}\nuntil I stood up as a mother for Israel."
+     "text": "Village life in Israel came to a halt, came to a halt,{c}\nuntil I, Deborah, arose,\nuntil I arose, a mother in Israel."
     },
     {
      "v": 8,
-     "text": "New gods were what they picked,\nand war pounded at their gates.{g}\nOf forty thousand men in Israel,\nnot one carried shield or spear."
+     "text": "When Israel chose new gods, war came to the gates.{d}\nDid anyone see a shield or spear\namong forty thousand in Israel?"
     },
     {
      "v": 9,
-     "text": "My heart is with Israel’s commanders,\nwho gave themselves freely among the people.\nPraise Yahweh!"
+     "text": "My heart goes out to Israel’s leaders,\nto those among the people who freely stepped forward.\nBless Yahweh!"
     },
     {
      "v": 10,
-     "text": "“You who ride on pale{h} donkeys,\nyou who sit on fine rugs,{i}\nyou who walk along the road,\nthink about this!{j}"
+     "text": "You who ride pale she-donkeys,\nyou who sit on saddle blankets,{e}\nand you who walk the road, speak of it!"
     },
     {
      "v": 11,
-     "text": "Listen to the singers{k} at the wells.\nThey tell of Yahweh’s victories,\nthe victories of his villagers in Israel.\nDown to the gates Yahweh’s people marched."
+     "text": "Hear the voices at the watering places.{f}\nThere they recount Yahweh’s righteous deeds,\nhis righteous deeds for his villages in Israel.\nThen Yahweh’s people went down to the gates."
     },
     {
      "v": 12,
-     "text": "“Awake, awake, Deborah!\nAwake, awake, and start a song!\nRise up, Barak!\nLead your prisoners away, son of Abinoam."
+     "text": "Awake, awake, Deborah!\nAwake, awake, sing out!\nRise, Barak son of Abinoam,\nand take your captives away!"
     },
     {
      "v": 13,
-     "text": "Then a few survivors came down to the strong ones.\nYahweh’s people came down to join me against the mighty.{l}"
+     "text": "Then survivors went down to the nobles;\nYahweh’s people came down to me among the warriors.{g}"
     },
     {
      "v": 14,
-     "text": "From Ephraim came men whose roots were in Amalek.{m}\nBenjamin came behind you with his own people.\nFrom Machir came commanders.\nFrom Zebulun came men who carried the marshal’s staff.{n}"
+     "text": "From Ephraim came those rooted in Amalek’s country;\nafter you, Benjamin, among your troops.{h}\nFrom Machir came leaders,\nand from Zebulun, those who carry a scribe’s staff."
     },
     {
      "v": 15,
-     "text": "Issachar’s princes were with Deborah.\nIssachar was loyal to Barak\nand rushed into the valley behind him.\nIn the clans of Reuben\nthere was long and serious thought.{o}"
+     "text": "The chiefs of Issachar were with Deborah;\nIssachar was with Barak, sent into the valley at his heels.\nAmong Reuben’s divisions, hearts made great resolutions.{i}"
     },
     {
      "v": 16,
-     "text": "Why did you stay behind among the sheep pens,{p}\nhearing the shepherds whistle to their flocks?\nAmong Reuben’s clans\nthere was much doubt."
+     "text": "Why did you stay among the sheepfolds,\nlistening to the calls for the flocks?\nAmong Reuben’s divisions, hearts weighed the matter deeply."
     },
     {
      "v": 17,
-     "text": "Gilead stayed east of the Jordan.\nAnd Dan, why did you hang around the ships?{q}\nAsher sat still on the seacoast\nand stayed by his harbors."
+     "text": "Gilead stayed across the Jordan;\nand Dan, why did he linger by the ships?\nAsher stayed by the seashore\nand made his home by its inlets."
     },
     {
      "v": 18,
-     "text": "But Zebulun’s people risked their lives to the point of death,\nand so did Naphtali, out on the high fields."
+     "text": "Zebulun was a people who defied death,\nas did Naphtali on the heights of the open country."
     },
     {
      "v": 19,
-     "text": "“Kings came and fought.\nThe kings of Canaan fought at Taanach,\nby the waters of Megiddo.\nThey carried off no silver."
+     "text": "Kings came and fought;\nthen Canaan’s kings fought\nat Taanach beside the waters of Megiddo.\nNot a scrap of silver did they take."
     },
     {
      "v": 20,
-     "text": "The stars fought from heaven.\nAlong their tracks in the sky\nthey fought Sisera."
+     "text": "From the heavens the stars fought;\nfrom their courses they fought against Sisera."
     },
     {
      "v": 21,
-     "text": "The old river Kishon{r}\nwashed them all away,\nthe river Kishon itself.\nGo forward, my soul, in strength!{s}"
+     "text": "The Kishon swept them away,\nthe ancient river, the Kishon.\nMarch on, my soul, in strength!"
     },
     {
      "v": 22,
-     "text": "Then the horses’ hooves pounded,\npounded as his strong horses galloped."
+     "text": "Then the horses’ hooves pounded\nas the mighty steeds galloped, galloped."
     },
     {
      "v": 23,
-     "text": "‘Put a curse on Meroz,’{t} said Yahweh’s messenger.\n‘Put a bitter curse on those who live there,\nfor they did not come to help Yahweh,\nto help Yahweh against the warriors.’"
+     "text": "“Curse Meroz,” said Yahweh’s messenger,\n“curse its inhabitants bitterly.\nThey did not come to help Yahweh,\nto help Yahweh against the warriors.”{j}"
     },
     {
      "v": 24,
-     "text": "“Jael is the most blessed of women,\nthe wife of Heber the Kenite.\nOf all women who live in tents, she is the most blessed."
+     "text": "Blessed above women be Jael,\nthe wife of Heber the Kenite;\nabove women in tents, blessed be she."
     },
     {
      "v": 25,
-     "text": "He asked her for water, and milk was what she gave.\nIn a splendid bowl she brought him thick cream."
+     "text": "He asked for water; she gave him milk.\nIn a nobleman’s bowl she brought him curds."
     },
     {
      "v": 26,
-     "text": "She reached her hand for the tent peg,\nand her right hand for the hammer of a worker.\nShe struck Sisera and crushed his head.\nShe smashed his skull and pierced it through."
+     "text": "She reached with one hand for the peg,\nwith her right hand for the workman’s hammer.\nShe struck Sisera, crushed his head,\nsmashed and pierced his temple."
     },
     {
      "v": 27,
-     "text": "Between her feet he sank down and fell.\nHe lay still.\nHe sank down between her feet and fell.\nAnd where he sank down, there he lay, dead."
+     "text": "Between her feet he buckled, fell, lay still.\nBetween her feet he buckled, fell.\nWhere he buckled, there he fell, struck down."
     },
     {
      "v": 28,
-     "text": "“Sisera’s mother looked out the window.\nShe cried out from behind the lattice:\n‘What is keeping his chariot?\nWhy are the wheels of his chariots so late?’"
+     "text": "Through the window Sisera’s mother watched;\nthrough the lattice she cried,\n“Why is his chariot so long in coming?\nWhy is the beat of his chariots so late?”"
     },
     {
      "v": 29,
-     "text": "The wisest of her ladies answered her,\nand she told herself the same thing:"
+     "text": "The wisest of her noblewomen answer her,\nand she repeats the answer to herself:"
     },
     {
      "v": 30,
-     "text": "‘They must be finding treasure and dividing it.\nThere must be a girl or two{u} for every man,\nand colored cloth for Sisera,\ncolored cloth with fine stitching,\ntwo pieces of stitched cloth\nfor the necks of those who took the loot.’{v}"
+     "text": "“Surely they are finding and dividing the plunder:\na woman or two for every man,{k}\ndyed cloth for Sisera, dyed and embroidered spoils,\ntwo pieces of dyed embroidery for the necks.”"
     },
     {
      "v": 31,
-     "text": "“May all your enemies be destroyed like that, Yahweh!\nBut may those who love him shine like the rising sun in all its power.” After that, the land had rest for forty years."
+     "text": "May all your enemies perish like this, Yahweh!\nBut may those who love him be like the rising sun in its strength.\nThe land was at peace for forty years."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "5:2",
-     "text": "Or “When leaders take the lead.” The Hebrew phrase is one of many hard expressions in this ancient poem. It may mean that warriors let their hair hang loose to show they were dedicated (compare Numbers 6:5), or that leaders took charge. The Greek Old Testament (B text) reads “When a message was given in Israel.” Other Greek copies take it to mean rulers taking charge."
+     "text": "The opening expression is disputed: it can be understood as chiefs taking the lead, or connect to warriors letting their hair hang loose. The following line clearly praises people who volunteered."
     },
     {
      "m": "b",
      "ref": "5:5",
-     "text": "Or “flowed” or “melted.” The Hebrew may come from a word meaning “shake,” as the Greek Old Testament has it (“were shaken”), or from one meaning “flow.”"
+     "text": "The Hebrew verb pictures melting or flowing. ‘Sinai itself’ takes the abrupt ‘this Sinai’ as singling out the mountain within the parallel lines."
     },
     {
      "m": "c",
-     "ref": "5:5",
-     "text": "Or “this is Sinai,” or “even Sinai.” Many scholars take the Hebrew words zeh sinai as an ancient title, “the One of Sinai” (compare Psalm 68:8)."
+     "ref": "5:7",
+     "text": "The rare Hebrew term may describe open-settlement life, or the people living in unwalled settlements. A related form occurs in verse 11."
     },
     {
      "m": "d",
-     "ref": "5:6",
-     "text": "Or “caravans stopped.”"
+     "ref": "5:8",
+     "text": "The clipped Hebrew does not name the subject of ‘chose,’ and the phrase at the gates can be read as ‘war at the gates.’ The draft takes Israel as the implied subject."
     },
     {
      "m": "e",
-     "ref": "5:7",
-     "text": "Or “Warriors.” The meaning of the Hebrew word perazon (also in verse 11) is not certain. It may mean people of villages without walls, or rulers or warriors. The Greek Old Testament (B text) reads “the mighty men.”"
+     "ref": "5:10",
+     "text": "The exact term for what these people sit on is uncertain; saddle coverings or fine cloths are possible."
     },
     {
      "m": "f",
-     "ref": "5:7",
-     "text": "Or “until you stood up, Deborah, until you stood up.” The Hebrew form qamti can be read as an old form meaning “you.” The Greek Old Testament follows that reading (“until Deborah stood up”)."
+     "ref": "5:11",
+     "text": "The people or sounds at the watering places are uncertain. The word can be associated with dividing or apportioning, but some take the sound as archers or singers. The draft keeps the stanza anchored to the recounted deeds."
     },
     {
      "m": "g",
-     "ref": "5:8",
-     "text": "The Hebrew of this line is very hard. The Greek Old Testament (B text) agrees with “They had chosen new gods.” Some translators read “God chose new leaders.” The second part is also not certain (“then there was fighting in the gates,” or “then there was barley bread”)."
+     "ref": "5:13",
+     "text": "The relationship of ‘survivors,’ ‘nobles,’ ‘Yahweh’s people,’ and ‘warriors’ is uncertain in this terse verse. The draft follows the Masoretic division of the clauses and retains ‘to me.’"
     },
     {
      "m": "h",
-     "ref": "5:10",
-     "text": "Or “reddish-brown.” The Greek Old Testament (B text) reads “at noon,” reading the Hebrew word as tsohorayim."
+     "ref": "5:14",
+     "text": "The tightly packed Hebrew shifts to ‘after you, Benjamin, among your peoples.’ Benjamin may be directly addressed, or may be the group following Ephraim. The draft leaves the line open. ‘Their root in Amalek’ may refer to country associated with Amalek, not to Amalekite ancestry. The staff in the last line may belong to an officer or muster scribe."
     },
     {
      "m": "i",
-     "ref": "5:10",
-     "text": "The meaning of the Hebrew word middin is not certain. It may mean “saddle blankets.” The Greek Old Testament (B text) reads “on the judge’s seat,” linking it to the word for “judgment.”"
+     "ref": "5:15",
+     "text": "The near-matching Hebrew lines use different words: something decided or inscribed in the heart in verse 15, then something searched or explored in verse 16."
     },
     {
      "m": "j",
-     "ref": "5:10",
-     "text": "Or “talk about it!” or “sing about it!”"
+     "ref": "5:23",
+     "text": "The final Hebrew phrase may mean ‘against the warriors’ or ‘among the warriors.’ The draft relates it to the opponents in battle."
     },
     {
      "m": "k",
-     "ref": "5:11",
-     "text": "Or “of those who divide the flocks,” or “of the musicians.” The meaning of the Hebrew word mechatsetsim is not certain. The Greek Old Testament (B text) reads “from the noise of troublemakers among the water carriers.”"
-    },
-    {
-     "m": "l",
-     "ref": "5:13",
-     "text": "The Hebrew of verse 13 is hard and has been read in several ways. The Greek Old Testament (B text) reads “Then those who remained went down to the strong. Yahweh’s people went down for him among the mighty ones from me.”"
-    },
-    {
-     "m": "m",
-     "ref": "5:14",
-     "text": "The meaning is not certain. Perhaps Ephraim had settled on land that Amalek once held. The Greek Old Testament (B text) reads “Ephraim pulled them up by the roots in Amalek.”"
-    },
-    {
-     "m": "n",
-     "ref": "5:14",
-     "text": "Or “the staff of the scribe,” or “the rod of the officer.” Hebrew shebet sopher."
-    },
-    {
-     "m": "o",
-     "ref": "5:15",
-     "text": "Hebrew chiqqe-leb, “decisions of the heart.” Many Hebrew copies and the matching line in verse 16 read chiqre-leb, “searchings of the heart.” The difference is one letter. The Greek Old Testament (B text) reads “great pains reached the heart.”"
-    },
-    {
-     "m": "p",
-     "ref": "5:16",
-     "text": "Or “saddlebags” or “campfires.” The meaning of the Hebrew word mishpetayim is not certain."
-    },
-    {
-     "m": "q",
-     "ref": "5:17",
-     "text": "Or “why did he live as a foreigner on ships?” The Hebrew verb gur means to stay as a foreign resident."
-    },
-    {
-     "m": "r",
-     "ref": "5:21",
-     "text": "The meaning of the Hebrew word qedumim is not certain. It may mean “ancient,” or “rushing,” or “of battles.”"
-    },
-    {
-     "m": "s",
-     "ref": "5:21",
-     "text": "Or “You trampled the strong, O my soul!” The Greek Old Testament (B text) reads “my mighty soul will trample him down.”"
-    },
-    {
-     "m": "t",
-     "ref": "5:23",
-     "text": "The location of Meroz is not known."
-    },
-    {
-     "m": "u",
      "ref": "5:30",
-     "text": "Hebrew “a womb, two wombs,” a rough soldiers’ word for captive women."
-    },
-    {
-     "m": "v",
-     "ref": "5:30",
-     "text": "The Hebrew of the last line is hard. Some read “for my neck as plunder,” or “for the neck of the queen.” The Greek Old Testament (B text) has “he will surely be kind to every man ... they are the spoils for his neck.”"
+     "text": "The Hebrew brutally calls a captive woman a ‘womb.’ In the mother’s imagined victory, captive women are treated as spoils. The last line has a dual form, which may mean two pieces of embroidery or double embroidery. The phrase literally rendered ‘necks of spoil’ is uncertain; the draft does not specify whose necks."
     }
    ],
    "subheads": {
