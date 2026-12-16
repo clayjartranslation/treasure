@@ -2,7 +2,7 @@
  "id": "2-chronicles",
  "name": "2 Chronicles",
  "division": "Old Testament",
- "sourceNote": "2 Chronicles reader 1–15: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. WLC 13:23 is reader 14:1, and WLC 14:1–14 is reader 14:2–15. Other source and reader coordinates agree within this batch. This verified translation covers 315 existing reader records. The source workflow for reader chapters 16–36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "2 Chronicles reader 1–20: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. WLC 13:23 is reader 14:1, and WLC 14:1–14 is reader 14:2–15. Other source and reader coordinates agree within this batch. This verified translation covers 430 existing reader records. The source workflow for reader chapters 21–36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -69,6 +69,11 @@
    {
     "source": "15:1–19",
     "reader": "15:1–19",
+    "verseOffset": 0
+   },
+   {
+    "source": "16:1–20:37",
+    "reader": "16:1–20:37",
     "verseOffset": 0
    }
   ]
@@ -1779,479 +1784,330 @@
    "paras": [
     1,
     7,
-    11
+    11,
+    12
    ],
    "verses": [
     {
      "v": 1,
-     "text": "In the thirty-sixth year Asa was king, Baasha, king of Israel, came to attack Judah. He began building Ramah into a fortress so that no one could travel in or out of Asa’s land.{a}"
+     "text": "In the thirty-sixth year of Asa’s reign, King Baasha of Israel came against Judah and fortified Ramah, so that no one could go to or come from King Asa of Judah.{a}"
     },
     {
      "v": 2,
-     "text": "So Asa took silver and gold out of the treasure rooms of Yahweh’s house and the royal palace. He shipped it off to Damascus, where Ben-hadad ruled as Aram’s king, along with a note:{b}"
+     "text": "Asa took silver and gold from the treasuries of Yahweh’s house and of the royal palace and sent them to King Ben-hadad of Aram, who lived in Damascus. His message said,"
     },
     {
      "v": 3,
-     "text": "“Our fathers had a pact. Let us have one too. Take this silver and gold as my gift. Then tear up your pact with Baasha, Israel’s king, and he will have to pull back from my land.”"
+     "text": "“Let there be an alliance between us as there was between our fathers. I have sent you silver and gold. Break your alliance with King Baasha of Israel so he will withdraw from me.”"
     },
     {
      "v": 4,
-     "text": "Ben-hadad accepted King Asa’s offer. He sent the leaders of his army to attack Israel’s towns. They conquered Ijon, Dan and Abel-maim, along with all the towns in Naphtali where supplies were stored.{c}"
+     "text": "Ben-hadad agreed to King Asa’s request and sent his commanders against Israel’s towns. They struck Ijon, Dan, Abel-maim, and all the storage towns of Naphtali."
     },
     {
      "v": 5,
-     "text": "Baasha heard about it and gave up building Ramah. He stopped all his work there."
+     "text": "When Baasha heard about it, he stopped fortifying Ramah and abandoned the work."
     },
     {
      "v": 6,
-     "text": "Then King Asa brought together all the men of Judah. They hauled away the stones and timber Baasha had been using at Ramah. Asa used them to build up the towns of Geba and Mizpah.{d}"
+     "text": "King Asa mobilized all Judah to carry away the stone and timber Baasha had used at Ramah. Asa used them to build up Geba and Mizpah."
     },
     {
      "v": 7,
-     "text": "Around then, Hanani the seer paid a visit to Asa, Judah’s king. “You trusted the king of Aram instead of trusting Yahweh your God,” he said. “Because of that, you have lost your chance to defeat Aram’s army.{e}"
+     "text": "At that time Hanani the seer came to King Asa of Judah and told him, “Because you relied on the king of Aram and did not rely on Yahweh your God, the army of the king of Aram has escaped you."
     },
     {
      "v": 8,
-     "text": "Remember the Cushites and the Libyans? They had a massive army with many chariots and horsemen. But you trusted Yahweh, and he handed them over to you."
+     "text": "Were not the Cushites and Libyans a vast army with many chariots and horsemen? Yet because you relied on Yahweh, he gave them into your hands."
     },
     {
      "v": 9,
-     "text": "Yahweh’s eyes search across the whole earth. He is looking for people whose hearts are fully loyal to him, so that he can make them strong. What you did was foolish. From now on you will always have wars.”"
+     "text": "Yahweh’s eyes range over the entire earth to show his strength on behalf of those whose hearts are entirely his. You have acted foolishly in this, and from now on you will face wars.”"
     },
     {
      "v": 10,
-     "text": "Asa became furious with the seer for saying this. He was so angry that he had Hanani locked up with his feet in wooden blocks. At the same time Asa began to treat some of the people cruelly.{f}"
+     "text": "Asa was furious with the seer for saying this and put him in prison in the stocks. At that time Asa also oppressed some of his people.{b}"
     },
     {
      "v": 11,
-     "text": "The full story of Asa’s reign, first to last, can be found in the book of the kings of Judah and Israel.{g}"
+     "text": "Asa’s deeds, from first to last, are recorded in the Book of the Kings of Judah and Israel."
     },
     {
      "v": 12,
-     "text": "In the thirty-ninth year Asa was king, he got a disease in his feet. His sickness became very bad. But even when he was sick, he did not ask Yahweh for help. He went only to the doctors.{h}"
+     "text": "In the thirty-ninth year of his reign, Asa developed a severe disease in his feet. Even in his illness, he sought help from physicians instead of seeking Yahweh."
     },
     {
      "v": 13,
-     "text": "In the forty-first year he was king, Asa died and joined his ancestors."
+     "text": "Asa died in the forty-first year of his reign and joined his ancestors in death."
     },
     {
      "v": 14,
-     "text": "They placed his body in a tomb he had dug out of the rock for himself in David’s City. They laid him on a bed covered with sweet-smelling spices and perfumes, mixed by skilled perfume makers. Then they built a huge fire to honor him.{i}"
+     "text": "They buried him in the tomb he had prepared for himself in David’s city, laying him on a bed filled with spices and various blended perfumes. They lit a very large fire in his honor.{c}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "16:1",
-     "text": "Verses 1-6 are much like 1 Kings 15:16-22. Ramah means “height.” See the note on 15:19."
+     "text": "The stated year is preserved as written. It is difficult to reconcile with the chronology of Baasha’s reign in 1 Kings 15:33 and 16:8."
     },
     {
      "m": "b",
-     "ref": "16:2",
-     "text": "Ben-hadad means “son of Hadad,” the storm god."
+     "ref": "16:10",
+     "text": "The Hebrew term suggests an instrument of confinement or punishment; its exact form is uncertain."
     },
     {
      "m": "c",
-     "ref": "16:4",
-     "text": "Ijon may mean “ruin.” Abel-maim means “meadow of waters.” 1 Kings 15:20 calls it Abel-beth-maacah. Naphtali means “my struggle.”"
-    },
-    {
-     "m": "d",
-     "ref": "16:6",
-     "text": "Geba means “hill.” Mizpah means “lookout tower.”"
-    },
-    {
-     "m": "e",
-     "ref": "16:7",
-     "text": "Hanani means “kind.” Verses 7-10 are not found in Kings."
-    },
-    {
-     "m": "f",
-     "ref": "16:10",
-     "text": "The Hebrew says “the house of the stocks.” Stocks were heavy wooden frames that held a prisoner’s feet."
-    },
-    {
-     "m": "g",
-     "ref": "16:11",
-     "text": "Compare 1 Kings 15:23-24."
-    },
-    {
-     "m": "h",
-     "ref": "16:12",
-     "text": "Asa’s name may mean “healer,” so there may be a play on words here."
-    },
-    {
-     "m": "i",
      "ref": "16:14",
-     "text": "The fire was for burning spices to honor him. His body was not burned. Compare 21:19 and Jeremiah 34:5."
+     "text": "The fire is described as being made for Asa, after the account of his burial; the verse does not say that his body was burned."
     }
-   ],
-   "subheads": {
-    "1": "Asa Makes a Deal with Aram",
-    "7": "Hanani Warns Asa",
-    "11": "Asa Dies"
-   }
+   ]
   },
   {
    "n": 17,
    "paras": [
     1,
     7,
-    10
+    10,
+    12,
+    14
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Asa’s son Jehoshaphat took the throne after him. He made his kingdom strong so it could stand against Israel.{a}"
+     "text": "Asa’s son Jehoshaphat succeeded him as king and strengthened his position against Israel."
     },
     {
      "v": 2,
-     "text": "He stationed troops in every walled town of Judah. He set up army posts across Judah’s land and in the Ephraim towns that had fallen to his father Asa."
+     "text": "He stationed forces in all Judah’s fortified towns and placed garrisons in Judah and in the towns of Ephraim his father Asa had captured."
     },
     {
      "v": 3,
-     "text": "Yahweh stood by Jehoshaphat, who in his first years walked in the path his forefather David had taken. He refused to seek the Baal gods.{b}"
+     "text": "Yahweh was with Jehoshaphat because he followed the earlier ways of his ancestor David and did not seek the Baals."
     },
     {
      "v": 4,
-     "text": "Instead he looked to the God his father had worshiped and obeyed his commands. He did not act the way the people of Israel did."
+     "text": "Instead he sought the God of his father, followed his commands, and did not live as Israel did."
     },
     {
      "v": 5,
-     "text": "So Yahweh made the kingdom secure under Jehoshaphat’s rule. All the people of Judah brought him gifts, and he became very rich and highly honored."
+     "text": "Yahweh established the kingdom in his hands, and all Judah brought Jehoshaphat gifts. He gained great wealth and honor."
     },
     {
      "v": 6,
-     "text": "He was proud to follow Yahweh’s ways. He went on to remove the hilltop shrines and the Asherah poles from Judah.{c}"
+     "text": "He took courage in following Yahweh’s ways and removed the high places and Asherah poles from Judah."
     },
     {
      "v": 7,
-     "text": "In his third year as king, Jehoshaphat sent out some of his officials to teach in Judah’s towns. Their names were Ben-hail, Obadiah, Zechariah, Nethanel and Micaiah.{d}"
+     "text": "In the third year of his reign he sent his officials Ben-hail, Obadiah, Zechariah, Nethanel, and Micaiah to teach in Judah’s towns."
     },
     {
      "v": 8,
-     "text": "Levites went with them: Shemaiah, Nethaniah, Zebadiah, Asahel, Shemiramoth, Jehonathan, Adonijah, Tobijah and Tob-adonijah. Two priests also joined them, Elishama and Jehoram.{e}"
+     "text": "With them went the Levites Shemaiah, Nethaniah, Zebadiah, Asahel, Shemiramoth, Jehonathan, Adonijah, Tobijah, and Tob-adonijah. The priests Elishama and Jehoram went too."
     },
     {
      "v": 9,
-     "text": "They carried the book of Yahweh’s law with them and taught the people of Judah. They traveled from town to town all through Judah, teaching the people."
+     "text": "They brought the book of Yahweh’s instruction with them and traveled through all the towns of Judah, teaching the people."
     },
     {
      "v": 10,
-     "text": "The kingdoms in the lands around Judah were filled with fear of Yahweh. So none of them went to war with Jehoshaphat."
+     "text": "The terror of Yahweh fell on all the kingdoms around Judah, and they did not make war on Jehoshaphat."
     },
     {
      "v": 11,
-     "text": "Some Philistines brought gifts to Jehoshaphat and paid him silver as a tax. Arab herders brought him seven thousand seven hundred rams, and the same number of male goats."
+     "text": "Some Philistines brought Jehoshaphat gifts and silver as tribute. The Arabians also brought him flocks: seven thousand seven hundred rams and seven thousand seven hundred male goats."
     },
     {
      "v": 12,
-     "text": "Jehoshaphat kept growing more and more powerful. He built forts and towns for storing supplies throughout Judah."
+     "text": "Jehoshaphat grew more and more powerful. He built forts and storage towns in Judah."
     },
     {
      "v": 13,
-     "text": "He kept great stores of supplies in Judah’s towns. In Jerusalem he kept an army of trained, brave soldiers."
+     "text": "He had extensive works in Judah’s towns and capable fighting men in Jerusalem."
     },
     {
      "v": 14,
-     "text": "Here is how they were listed by families. From Judah came the commanders of units of a thousand. Adnah was the chief commander, over 300,000 brave soldiers.{f}"
+     "text": "They were registered by ancestral houses. Judah’s commanders of thousands were led by Adnah the commander, with three hundred thousand capable warriors."
     },
     {
      "v": 15,
-     "text": "Next in command was Jehohanan, with 280,000 men.{g}"
+     "text": "Alongside him was Jehohanan the commander, with two hundred eighty thousand."
     },
     {
      "v": 16,
-     "text": "Next came Amasiah, Zichri’s son, who had volunteered to serve Yahweh. He led 200,000 brave soldiers.{h}"
+     "text": "Alongside him was Amasiah son of Zichri, who had volunteered for Yahweh, with two hundred thousand capable warriors."
     },
     {
      "v": 17,
-     "text": "From Benjamin came Eliada, a brave soldier. He led 200,000 men armed with bows and shields.{i}"
+     "text": "From Benjamin came Eliada, a capable warrior, with two hundred thousand men armed with bows and shields."
     },
     {
      "v": 18,
-     "text": "Next came Jehozabad, with 180,000 men ready for battle.{j}"
+     "text": "Alongside him was Jehozabad, with one hundred eighty thousand men equipped for service."
     },
     {
      "v": 19,
-     "text": "These men all served the king. They were in addition to the troops he had placed in the walled towns all over Judah."
+     "text": "These were the king’s service troops, besides those he stationed in the fortified towns throughout Judah."
     }
-   ],
-   "notes": [
-    {
-     "m": "a",
-     "ref": "17:1",
-     "text": "Jehoshaphat means “Yahweh has judged.” Compare 1 Kings 15:24 and 22:41-50."
-    },
-    {
-     "m": "b",
-     "ref": "17:3",
-     "text": "The Septuagint and some Hebrew copies do not have “David.” Then it would read “the early ways of his father,” meaning Asa. The Baals were local forms of the god Baal, whose name means “lord” or “owner.”"
-    },
-    {
-     "m": "c",
-     "ref": "17:6",
-     "text": "The Hebrew says “his heart was high.” Here it means he was bold and eager in a good way. Compare 20:33."
-    },
-    {
-     "m": "d",
-     "ref": "17:7",
-     "text": "Ben-hail means “son of strength.” Obadiah means “servant of Yahweh.” Zechariah means “Yahweh remembers.”"
-    },
-    {
-     "m": "e",
-     "ref": "17:8",
-     "text": "Nethaniah means “Yahweh has given.” Adonijah means “my lord is Yahweh.” Tobijah means “Yahweh is good.” Elishama means “God has heard.” Jehoram means “Yahweh is lifted up.”"
-    },
-    {
-     "m": "f",
-     "ref": "17:14",
-     "text": "Adnah means “joy.” The total in verses 14-18 is 1,160,000, a very large number. See the note on 13:3."
-    },
-    {
-     "m": "g",
-     "ref": "17:15",
-     "text": "Jehohanan means “Yahweh is kind.”"
-    },
-    {
-     "m": "h",
-     "ref": "17:16",
-     "text": "Amasiah means “Yahweh carries.” Zichri means “remembered.”"
-    },
-    {
-     "m": "i",
-     "ref": "17:17",
-     "text": "Eliada means “God knows.”"
-    },
-    {
-     "m": "j",
-     "ref": "17:18",
-     "text": "Jehozabad means “Yahweh has given.”"
-    }
-   ],
-   "subheads": {
-    "1": "Jehoshaphat Becomes King of Judah",
-    "10": "Jehoshaphat’s Army"
-   }
+   ]
   },
   {
    "n": 18,
    "paras": [
     1,
     4,
+    9,
     12,
+    14,
+    18,
     23,
     28
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Jehoshaphat was very rich and highly honored. He joined his family to Ahab’s family through marriage.{a}"
+     "text": "Jehoshaphat had great wealth and honor, and he became related to Ahab by marriage."
     },
     {
      "v": 2,
-     "text": "Some years later Jehoshaphat went down to visit Ahab in Samaria. Ahab had many sheep and cattle butchered to feast Jehoshaphat and the men who came with him. Then Ahab tried to talk him into attacking Ramoth-gilead.{b}"
+     "text": "Some years later he went down to visit Ahab in Samaria. Ahab sacrificed many sheep and cattle for him and his companions and persuaded him to go up to Ramoth-gilead."
     },
     {
      "v": 3,
-     "text": "Ahab, Israel’s king, asked Judah’s king Jehoshaphat, “Will you march with me against Ramoth-gilead?” Jehoshaphat answered, “You and I are one, and my troops are yours. Count on us to fight at your side.”"
+     "text": "King Ahab of Israel asked King Jehoshaphat of Judah, “Will you go with me to Ramoth-gilead?” He replied, “I am with you, and my people are as your people. We will join you in battle.”"
     },
     {
      "v": 4,
-     "text": "Jehoshaphat then said, “Before anything else, ask for a word from Yahweh.”"
+     "text": "Jehoshaphat then told the king of Israel, “First, please ask what Yahweh says.”"
     },
     {
      "v": 5,
-     "text": "So Israel’s king brought together his prophets, four hundred of them. “Do we attack Ramoth-gilead,” he asked, “or do I wait?” “March!” they answered. “God will put the city in the king’s hands.”"
+     "text": "The king of Israel assembled four hundred prophets and asked them, “Should we go to war against Ramoth-gilead, or should I hold back?” They answered, “Go. God will give it into the king’s hands.”"
     },
     {
      "v": 6,
-     "text": "Jehoshaphat, though, asked, “Is no other prophet of Yahweh around whom we could also consult?”"
+     "text": "But Jehoshaphat asked, “Is there not another prophet of Yahweh here whom we can consult?”"
     },
     {
      "v": 7,
-     "text": "Israel’s king told Jehoshaphat, “There is still one man we could ask to find out Yahweh’s will. But I can’t stand him. He never says anything good about me. It’s always bad news. His name is Micaiah, Imla’s son.” Jehoshaphat said, “The king should not talk that way.”{c}"
+     "text": "The king of Israel told Jehoshaphat, “There is still one man through whom we could ask Yahweh, but I hate him. He never prophesies anything good about me; all his days it has been bad. His name is Micaiah son of Imlah.” Jehoshaphat replied, “The king should not say that.”"
     },
     {
      "v": 8,
-     "text": "So Israel’s king called one of his officials and told him, “Hurry and get Micaiah, Imla’s son.”{d}"
+     "text": "So the king of Israel called an officer and said, “Bring Micaiah son of Imlah quickly.”"
     },
     {
      "v": 9,
-     "text": "The two kings, Ahab of Israel and Jehoshaphat of Judah, were dressed in their royal robes. They sat on their thrones on the open threshing floor at the entrance to Samaria’s gate. All the prophets were acting out their messages in front of them.{e}"
+     "text": "The king of Israel and King Jehoshaphat of Judah sat on their thrones wearing their robes at the threshing floor by the entrance to Samaria’s gate. All the prophets were prophesying before them."
     },
     {
      "v": 10,
-     "text": "One of them, Zedekiah, Chenaanah’s son, had made a pair of iron horns. He announced, “Yahweh says, ‘With horns like these you will gore the Arameans until there are none left!’”{f}"
+     "text": "Zedekiah son of Chenaanah made iron horns for himself and said, “This is what Yahweh says: ‘With these you will gore Aram until it is finished.’”"
     },
     {
      "v": 11,
-     "text": "All the other prophets agreed. “Attack Ramoth-gilead and win!” they said. “Yahweh will give it to the king!”"
+     "text": "All the prophets gave the same message: “Go up to Ramoth-gilead and succeed. Yahweh will hand it over to the king.”"
     },
     {
      "v": 12,
-     "text": "The messenger who went to bring Micaiah told him, “Listen, every one of the prophets is promising the king success. Please agree with them and say something good.”"
+     "text": "The messenger who had gone for Micaiah told him, “Look, all the prophets are saying the same favorable thing to the king. Please say what they are saying, and give him a favorable answer.”"
     },
     {
      "v": 13,
-     "text": "But Micaiah answered, “I promise, as surely as Yahweh lives, I will say only what my God tells me.”"
+     "text": "Micaiah answered, “As surely as Yahweh lives, I will say whatever my God tells me.”"
     },
     {
      "v": 14,
-     "text": "Micaiah came in, and the king asked, “Micaiah, do we attack Ramoth-gilead or do I wait?” “March up and win,” Micaiah replied. “They will be placed in your power.”"
+     "text": "When he came before the king, the king asked him, “Micaiah, should we go to war against Ramoth-gilead, or should I hold back?” He answered, “Go and succeed. They will be handed over to you.”"
     },
     {
      "v": 15,
-     "text": "The king snapped at him, “How often must I put you under oath to speak only truth to me in Yahweh’s name?”"
+     "text": "The king said, “How many times must I put you under oath to tell me nothing but the truth in Yahweh’s name?”"
     },
     {
      "v": 16,
-     "text": "So Micaiah said, “I saw all Israel scattered over the hills like sheep with no shepherd. And Yahweh said, ‘These people have no master. Send each of them safely back home.’”"
+     "text": "Micaiah replied, “I saw all Israel scattered on the hills like sheep with no shepherd. Yahweh said, ‘These people have no masters. Let each return home in peace.’”"
     },
     {
      "v": 17,
-     "text": "Then Israel’s king turned to Jehoshaphat. “What did I say? He never predicts anything good for me. Only trouble!”"
+     "text": "The king of Israel said to Jehoshaphat, “Did I not tell you? He never prophesies anything good about me, only bad.”"
     },
     {
      "v": 18,
-     "text": "Micaiah went on, “So hear what Yahweh says! I saw Yahweh seated on his throne. Heaven’s whole army stood about him on both sides."
+     "text": "Micaiah continued, “Then hear Yahweh’s word. I saw Yahweh sitting on his throne, with all heaven’s host standing on his right and left."
     },
     {
      "v": 19,
-     "text": "Yahweh asked, ‘Who will trick Ahab, Israel’s king, into attacking Ramoth-gilead so he will be killed there?’ Some said one thing, and some said another."
+     "text": "Yahweh said, ‘Who will entice King Ahab of Israel to go up and fall at Ramoth-gilead?’ One said one thing and another said something else."
     },
     {
      "v": 20,
-     "text": "At last a spirit stepped out and took his place before Yahweh. ‘I will trick him,’ the spirit said. ‘How will you do it?’ Yahweh asked.{g}"
+     "text": "Then a spirit came forward and stood before Yahweh. ‘I will entice him,’ the spirit said. Yahweh asked, ‘How?’"
     },
     {
      "v": 21,
-     "text": "The spirit answered, ‘I will go out and put lies in the mouths of all his prophets.’ Yahweh said, ‘You will trick him, and it will work. Go and do it.’"
+     "text": "The spirit said, ‘I will go out and become a lying spirit in the mouths of all his prophets.’ Yahweh said, ‘You will entice him and succeed. Go and do it.’"
     },
     {
      "v": 22,
-     "text": "“So now you see, Yahweh has put a lying spirit in the mouths of these prophets of yours. Yahweh has announced disaster for you.”"
+     "text": "So now Yahweh has put a lying spirit in the mouths of these prophets of yours. Yahweh has pronounced disaster against you.”"
     },
     {
      "v": 23,
-     "text": "Then Zedekiah, Chenaanah’s son, walked up and slapped Micaiah across the face. “And just when did Yahweh’s Spirit pass from me over to you?” he sneered."
+     "text": "Zedekiah son of Chenaanah stepped forward, struck Micaiah on the cheek, and asked, “Which way did Yahweh’s Spirit pass from me to speak to you?”"
     },
     {
      "v": 24,
-     "text": "“The day you go hiding in some inner room,” Micaiah replied, “you’ll know.”"
+     "text": "Micaiah replied, “You will see on the day you go into an inner room to hide.”"
     },
     {
      "v": 25,
-     "text": "Israel’s king ordered, “Arrest Micaiah! Hand him over to Amon, who governs the city, and to Prince Joash.{h}"
+     "text": "The king of Israel said, “Take Micaiah and send him back to Amon the city governor and to Joash the king’s son."
     },
     {
      "v": 26,
-     "text": "Give them this order from the king: ‘Lock this man up. Give him nothing but a little bread and water until I come home safely.’”{i}"
+     "text": "Tell them, ‘This is what the king says: Put this man in prison and give him only meager rations of bread and water until I return safely.’”"
     },
     {
      "v": 27,
-     "text": "Micaiah said, “If you ever come home safely, then Yahweh has not spoken through me.” Then he added, “Remember what I said, all you people!”{j}"
+     "text": "Micaiah answered, “If you do return safely, Yahweh has not spoken through me.” Then he said, “Hear this, all you peoples!”"
     },
     {
      "v": 28,
-     "text": "So Israel’s king and Jehoshaphat, Judah’s king, marched up to Ramoth-gilead."
+     "text": "The king of Israel and King Jehoshaphat of Judah went up to Ramoth-gilead."
     },
     {
      "v": 29,
-     "text": "Ahab told Jehoshaphat, “I will go into battle in disguise, but you wear your royal robes.” So Israel’s king disguised himself, and both kings headed into the fight."
+     "text": "The king of Israel told Jehoshaphat, “I will disguise myself and go into battle, but you wear your robes.” So the king of Israel disguised himself, and they went into battle."
     },
     {
      "v": 30,
-     "text": "Aram’s king had commanded his chariot officers: “Don’t fight anyone else, big or small. Attack only the king of Israel.”"
+     "text": "The king of Aram had commanded his chariot officers, “Do not fight anyone, low or high, except the king of Israel.”"
     },
     {
      "v": 31,
-     "text": "When the chariot commanders saw Jehoshaphat, they thought, “That’s Israel’s king!” They wheeled around to charge at him. Jehoshaphat screamed for help, and Yahweh came to his rescue. God turned the soldiers away from him.{k}"
+     "text": "When the chariot officers saw Jehoshaphat, they said, “That is the king of Israel.” They turned to attack him, but Jehoshaphat cried out, and Yahweh helped him. God drew them away from him."
     },
     {
      "v": 32,
-     "text": "The commanders saw that he was not Israel’s king after all, so they stopped chasing him."
+     "text": "When the chariot officers saw that he was not the king of Israel, they stopped pursuing him."
     },
     {
      "v": 33,
-     "text": "But one soldier shot an arrow without aiming at anyone in particular. It hit Israel’s king in a gap between the pieces of his armor. “Turn the chariot!” the king told his driver. “Take me away from the battle. I’m badly wounded!”{l}"
+     "text": "But a man shot an arrow without aiming at anyone in particular, and it struck the king of Israel between sections of his armor. The king told his chariot driver, “Turn around and get me out of the camp; I am wounded.”{a}"
     },
     {
      "v": 34,
-     "text": "The battle raged all day long. Israel’s king propped himself up in his chariot facing the Arameans until evening. As the sun was setting, he died.{m}"
+     "text": "The battle grew fiercer that day. The king of Israel kept himself upright in his chariot facing the Arameans until evening. He died as the sun went down."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "18:1",
-     "text": "Ahab means “father’s brother.” Jehoshaphat’s son Jehoram married Ahab’s daughter Athaliah (21:6; 22:2). This chapter is much like 1 Kings 22:1-35."
-    },
-    {
-     "m": "b",
-     "ref": "18:2",
-     "text": "Samaria means “lookout.” Ramoth-gilead means “heights of Gilead.”"
-    },
-    {
-     "m": "c",
-     "ref": "18:7",
-     "text": "Micaiah means “who is like Yahweh?” Imla means “he fills.”"
-    },
-    {
-     "m": "d",
-     "ref": "18:8",
-     "text": "Some Hebrew copies spell the name Micaihu, a longer form."
-    },
-    {
-     "m": "e",
-     "ref": "18:9",
-     "text": "Or “in an open place.”"
-    },
-    {
-     "m": "f",
-     "ref": "18:10",
-     "text": "Zedekiah means “Yahweh is right.” Chenaanah may mean “trader.”"
-    },
-    {
-     "m": "g",
-     "ref": "18:20",
-     "text": "The Hebrew says “With what?”"
-    },
-    {
-     "m": "h",
-     "ref": "18:25",
-     "text": "Amon may mean “faithful.” Joash may mean “Yahweh has given.”"
-    },
-    {
-     "m": "i",
-     "ref": "18:26",
-     "text": "The Hebrew says “bread of trouble and water of trouble,” meaning very small prison meals."
-    },
-    {
-     "m": "j",
-     "ref": "18:27",
-     "text": "The same words begin the book of Micah (Micah 1:2)."
-    },
-    {
-     "m": "k",
-     "ref": "18:31",
-     "text": "The words “Yahweh came to his rescue. God turned the soldiers away” are not in 1 Kings 22:32."
-    },
-    {
-     "m": "l",
      "ref": "18:33",
-     "text": "The Hebrew says “out of the camp.”"
-    },
-    {
-     "m": "m",
-     "ref": "18:34",
-     "text": "1 Kings 22:35-38 adds that his blood ran into the chariot and that dogs licked it up in Samaria."
+     "text": "The phrase can describe the archer’s unintentional or unaware action; it does not name his intended target."
     }
-   ],
-   "subheads": {
-    "1": "Micaiah Warns Ahab",
-    "28": "Ahab Dies in Battle"
-   }
+   ]
   },
   {
    "n": 19,
@@ -2263,90 +2119,56 @@
    "verses": [
     {
      "v": 1,
-     "text": "Jehoshaphat, Judah’s king, made it home safe and sound to his palace in Jerusalem."
+     "text": "King Jehoshaphat of Judah returned safely to his palace in Jerusalem."
     },
     {
      "v": 2,
-     "text": "But the seer Jehu, Hanani’s son, came out to face him. He told King Jehoshaphat, “Is it right for you to help evil people and to be friends with those who hate Yahweh? Because you did this, Yahweh is angry with you.{a}"
+     "text": "Jehu son of Hanani the seer went out to meet him and said, “Should you help the wicked and love those who hate Yahweh? Because of this you have brought Yahweh’s anger on yourself."
     },
     {
      "v": 3,
-     "text": "Still, some good is in you. You cleared the Asherah poles out of the land, and you made up your mind to follow God.”{b}"
+     "text": "Still, there is good in you. You removed the Asherah poles from the land and set your heart on seeking God.”"
     },
     {
      "v": 4,
-     "text": "Jehoshaphat made Jerusalem his home. But he went out once more among his people. He traveled from Beersheba in the south to the hills of Ephraim in the north. Everywhere he went, he led them back to Yahweh, the God their forefathers worshiped.{c}"
+     "text": "Jehoshaphat stayed in Jerusalem. Then he went out again among the people from Beersheba to the hill country of Ephraim and turned them back to Yahweh, the God of their ancestors."
     },
     {
      "v": 5,
-     "text": "He placed judges throughout the land, one set for each walled town of Judah.{d}"
+     "text": "He appointed judges throughout the land, in every fortified town of Judah."
     },
     {
      "v": 6,
-     "text": "He gave the judges this charge: “Be careful how you do your work. You are not judging for any human being. You judge for Yahweh, and he stands beside you each time you decide a case."
+     "text": "He told the judges, “Pay attention to what you do. You are judging not for human beings but for Yahweh, and he is with you when you give judgment."
     },
     {
      "v": 7,
-     "text": "So let respect for Yahweh guide you. Watch what you do. Yahweh our God has no part in crooked deals. He never favors one side, and he never takes a bribe.”"
+     "text": "Let the fear of Yahweh guide you. Be careful what you do, for there is no injustice, favoritism, or acceptance of bribes with Yahweh our God.”"
     },
     {
      "v": 8,
-     "text": "In Jerusalem too, Jehoshaphat chose some Levites, priests, and leaders of Israel’s family clans. They were to judge cases for Yahweh and settle quarrels among the people. They lived in Jerusalem.{e}"
+     "text": "In Jerusalem Jehoshaphat also appointed some Levites, priests, and heads of Israel’s families to make judgments on Yahweh’s behalf and resolve disputes. They took up their duties in Jerusalem.{a}"
     },
     {
      "v": 9,
-     "text": "He gave them orders: “Always act out of deep respect for Yahweh. Be honest, and give your whole heart to your work."
+     "text": "He charged them, “Serve in the fear of Yahweh, with faithfulness and a wholehearted commitment."
     },
     {
      "v": 10,
-     "text": "Your fellow Israelites in the towns will bring cases to you. Some will be about killings. Others will be about laws, rules, commands, or decisions. Each time, caution them so they don’t become guilty before Yahweh. If you fail to warn them, his anger will fall on you and on them. Do your job this way, and no blame will rest on you.{f}"
+     "text": "Whenever your brothers in their towns bring you a dispute, whether about bloodshed or about instruction, commandments, statutes, or rulings, warn them so they do not incur guilt before Yahweh and bring anger upon you and them. Do this, and you will not incur guilt."
     },
     {
      "v": 11,
-     "text": "“In all of Yahweh’s business, Amariah the high priest is your head. In all of the king’s business, Zebadiah, Ishmael’s son, leader of the tribe of Judah, is your head. The Levites will serve you as officers. Be brave and do your work. May Yahweh be with those who do right.”{g}"
+     "text": "Amariah the chief priest will oversee you in all matters concerning Yahweh, and Zebadiah son of Ishmael, leader of the house of Judah, in all matters concerning the king. The Levites will serve as officers before you. Take courage and act. May Yahweh be with those who do what is good.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "19:2",
-     "text": "Jehu means “Yahweh is he.” For Hanani, see 16:7."
-    },
-    {
-     "m": "b",
-     "ref": "19:3",
-     "text": "The Hebrew word is Asheroth, the plural of Asherah. See the note at 14:3."
-    },
-    {
-     "m": "c",
-     "ref": "19:4",
-     "text": "Beersheba means “well of seven” or “well of the promise.” Jehoshaphat’s own name means “Yahweh has judged,” which fits the changes he made in the courts (verses 5-11)."
-    },
-    {
-     "m": "d",
-     "ref": "19:5",
-     "text": "See Deuteronomy 16:18-20 and 17:8-13."
-    },
-    {
-     "m": "e",
      "ref": "19:8",
-     "text": "The Hebrew says “and they returned to Jerusalem.” The Greek translation reads “to judge the people living in Jerusalem,” which comes from reading the same Hebrew letters a different way."
-    },
-    {
-     "m": "f",
-     "ref": "19:10",
-     "text": "The Hebrew says “between blood and blood,” meaning cases of murder and bloodshed."
-    },
-    {
-     "m": "g",
-     "ref": "19:11",
-     "text": "Amariah means “Yahweh has said.” For Zebadiah, see 17:8. Ishmael means “God hears.”"
+     "text": "The Hebrew closes with ‘they returned to Jerusalem’ or ‘they settled in Jerusalem,’ without clearly identifying the subject."
     }
-   ],
-   "subheads": {
-    "1": "A Prophet Scolds Jehoshaphat",
-    "4": "Jehoshaphat Sets Up Judges"
-   }
+   ]
   },
   {
    "n": 20,
@@ -2356,6 +2178,7 @@
     13,
     18,
     20,
+    24,
     26,
     31,
     35
@@ -2363,253 +2186,185 @@
    "verses": [
     {
      "v": 1,
-     "text": "After these things, Moab’s and Ammon’s armies, joined by some Meunites, set out to fight Jehoshaphat.{a}"
+     "text": "Afterward, the Moabites and Ammonites, with some of the Ammonites, came to make war on Jehoshaphat.{a}"
     },
     {
      "v": 2,
-     "text": "Messengers came to Jehoshaphat with a report. “A massive army is on its way to fight you,” they said. “It is coming from Aram, from the far side of the Dead Sea. It has already reached Hazazon-tamar.” (Hazazon-tamar is another name for En-gedi.){b}"
+     "text": "Messengers brought Jehoshaphat word: “A great host is coming against you from across the sea, from Aram. They are already in Hazazon-tamar, that is, En-gedi.”{b}"
     },
     {
      "v": 3,
-     "text": "Fear gripped Jehoshaphat, and he decided to turn to Yahweh. He called a fast for everyone in Judah."
+     "text": "Jehoshaphat was afraid. He turned to seek Yahweh and proclaimed a fast throughout Judah."
     },
     {
      "v": 4,
-     "text": "People from every town in Judah came together. They all came to ask Yahweh to help them."
+     "text": "The people of Judah gathered to seek help from Yahweh. From every town of Judah they came to seek him."
     },
     {
      "v": 5,
-     "text": "Jehoshaphat stood up in front of the gathered people of Judah and Jerusalem. He stood at Yahweh’s temple, facing the new courtyard."
+     "text": "Jehoshaphat stood in the assembly of Judah and Jerusalem in Yahweh’s house, in front of the new courtyard."
     },
     {
      "v": 6,
-     "text": "He prayed, “Yahweh, God of our forefathers, you are God who lives in heaven! You rule every kingdom of every nation. You are strong and mighty. Nobody can hold out against you."
+     "text": "He prayed, “Yahweh, God of our ancestors, are you not God in heaven? You rule every kingdom of the nations. Power and might are yours, and no one can stand against you."
     },
     {
      "v": 7,
-     "text": "Our God, it was you who pushed out this land’s earlier peoples so your people Israel could have it. You handed it over to the family of your friend Abraham to keep for all time.{c}"
+     "text": "Did you not, our God, drive out the people of this land before your people Israel and give it forever to the descendants of Abraham, your friend?"
     },
     {
      "v": 8,
-     "text": "Our people settled here. They built a temple here to honor your name. Then they declared,"
+     "text": "They lived here and built a sanctuary for your name, saying,"
     },
     {
      "v": 9,
-     "text": "‘Disaster may strike us, whether war, a judgment, plague, or famine. When that happens, we will stand at this temple that bears your name, standing in your presence. We will call out to you in our misery, and you will listen and save us.’{d}"
+     "text": "‘If disaster comes on us, whether the sword of judgment, plague, or famine, we will stand before this house and before you, because your name is here. We will cry to you in our distress, and you will hear and save us.’"
     },
     {
      "v": 10,
-     "text": "“Now look at the armies coming from Ammon, Moab, and the hills of Seir! When Israel came out of Egypt long ago, you would not let our people invade those lands. So Israel went around them and left them alone.{e}"
+     "text": "Now look at the Ammonites, Moabites, and the people of Mount Seir. You did not let Israel invade them when our people came from Egypt. Instead Israel turned away and did not destroy them."
     },
     {
      "v": 11,
-     "text": "Now see how they pay us back! They mean to throw us off the land you let us inherit."
+     "text": "See how they repay us. They come to drive us from the land you gave us as our inheritance."
     },
     {
      "v": 12,
-     "text": "Our God, won’t you punish them? This vast army marching on us is far too strong for us. We have no plan. Our eyes are fixed on you.”"
+     "text": "Our God, will you not judge them? We have no strength against this great host that is coming against us. We do not know what to do, but our eyes are on you.”"
     },
     {
      "v": 13,
-     "text": "Judah’s men, their wives, their children, and even their little babies stood there together before Yahweh."
+     "text": "All Judah stood before Yahweh, including their little ones, wives, and children."
     },
     {
      "v": 14,
-     "text": "Then Yahweh’s Spirit came on a man in the crowd named Jahaziel. This Levite belonged to Asaph’s family line. His father was Zechariah. His grandfather was Benaiah, and before him came Jeiel and Mattaniah.{f}"
+     "text": "Then, in the middle of the assembly, Yahweh’s Spirit came upon Jahaziel son of Zechariah, son of Benaiah, son of Jeiel, son of Mattaniah, a Levite descended from Asaph."
     },
     {
      "v": 15,
-     "text": "Jahaziel said, “Pay attention, King Jehoshaphat and all you people of Judah and Jerusalem! Yahweh has this message for you: ‘Stop being afraid. Don’t lose heart because of this huge army. This is God’s fight, not yours."
+     "text": "He said, “Listen, all Judah, all who live in Jerusalem, and you, King Jehoshaphat. This is what Yahweh says to you: ‘Do not be afraid or lose heart because of this great host. The battle is not yours but God’s."
     },
     {
      "v": 16,
-     "text": "Tomorrow, march down to meet them. They will be climbing up through the Ziz Pass. You will find them at the far end of the valley that faces the Jeruel wilderness.{g}"
+     "text": "Tomorrow go down to meet them. They will be coming up the ascent of Ziz, and you will find them at the far end of the ravine, facing the wilderness of Jeruel."
     },
     {
      "v": 17,
-     "text": "You will not have to fight at all. Just take your places and stand there. Watch how Yahweh will save you, Judah and Jerusalem.’ So don’t be afraid or lose heart. Go out to face them tomorrow. Yahweh will be there with you.”{h}"
+     "text": "You will not have to fight in this battle. Take your positions, stand, and see Yahweh’s deliverance with you, Judah and Jerusalem. Do not be afraid or lose heart. Tomorrow go out to meet them. Yahweh is with you.’”"
     },
     {
      "v": 18,
-     "text": "Jehoshaphat bowed down low with his face on the ground. All the people of Judah and Jerusalem bowed down too and worshiped Yahweh."
+     "text": "Jehoshaphat bowed with his face to the ground, and all Judah and the people of Jerusalem fell before Yahweh and worshiped him."
     },
     {
      "v": 19,
-     "text": "Next, Levites of the Kohath and Korah clans rose to their feet. They praised Yahweh, the God of Israel, shouting as loudly as they could.{i}"
+     "text": "Levites from the families of Kohath and Korah stood and praised Yahweh, Israel’s God, with a very loud voice."
     },
     {
      "v": 20,
-     "text": "The people got up early the next morning and headed out to the Tekoa wilderness. As they were leaving, Jehoshaphat stood and called out, “Hear me, Judah and Jerusalem! Trust Yahweh your God, and nothing will shake you. Believe his prophets, and you will win.”{j}"
+     "text": "Early in the morning they went out to the wilderness of Tekoa. As they set out, Jehoshaphat stood and said, “Listen to me, Judah and people of Jerusalem. Trust Yahweh your God, and you will stand firm. Trust his prophets, and you will succeed.”"
     },
     {
      "v": 21,
-     "text": "After talking with the people, Jehoshaphat chose men to sing to Yahweh. They were to march in front of the soldiers, praising him for his holy beauty. They sang, “Thank Yahweh! His faithful love lasts forever!”{k}"
+     "text": "After consulting with the people, he appointed singers to praise Yahweh for the splendor of holiness as they went ahead of the armed men. They sang:\n“Give thanks to Yahweh,\n  for his faithful love lasts forever.”{c}"
     },
     {
      "v": 22,
-     "text": "The moment they started singing and praising, Yahweh set traps for the armies of Ammon, Moab, and Seir that were invading Judah. The enemy was beaten."
+     "text": "As soon as they began to sing and praise, Yahweh set ambushes against the Ammonites, Moabites, and people of Mount Seir who were coming against Judah, and they were defeated."
     },
     {
      "v": 23,
-     "text": "The Ammonites and Moabites turned on the men from Seir and wiped them out completely. When they had finished them off, they began killing each other."
+     "text": "The Ammonites and Moabites rose against the people of Mount Seir and destroyed them. When they finished with Seir, they turned on one another."
     },
     {
      "v": 24,
-     "text": "Judah’s army came to the lookout point in the desert. They gazed toward the vast enemy force. Corpses covered the ground everywhere. Not one enemy soldier had escaped."
+     "text": "When Judah reached the lookout over the wilderness and looked toward the host, there were bodies lying on the ground. No one had escaped."
     },
     {
      "v": 25,
-     "text": "Jehoshaphat and his men went down to collect the goods the enemy left behind. They found large amounts of supplies, clothing, and valuable things, far too much to haul away. For three whole days they gathered it, because there was so much.{l}"
+     "text": "Jehoshaphat and his people came to take the plunder. They found abundant property, bodies, and precious articles among them, and took more than they could carry. There was so much plunder that they spent three days gathering it.{d}"
     },
     {
      "v": 26,
-     "text": "On the fourth day they met in a valley and praised Yahweh there. That is why it is still named Beracah Valley, which means “Blessing Valley.”{m}"
+     "text": "On the fourth day they gathered in the Valley of Beracah, for there they blessed Yahweh. That is why the place has been called the Valley of Beracah to this day.{e}"
     },
     {
      "v": 27,
-     "text": "Then all the men of Judah and Jerusalem headed back home to Jerusalem, with Jehoshaphat leading them. They were full of joy, because Yahweh had let them triumph over their foes."
+     "text": "All the men of Judah and Jerusalem went back to Jerusalem in joy with Jehoshaphat at their head, for Yahweh had given them joy over their enemies."
     },
     {
      "v": 28,
-     "text": "They marched into Jerusalem and up to Yahweh’s temple playing harps, lyres, and trumpets."
+     "text": "They entered Jerusalem with harps, lyres, and trumpets and went to Yahweh’s house."
     },
     {
      "v": 29,
-     "text": "All the kingdoms around heard how Yahweh had fought Israel’s enemies. They became terrified of God."
+     "text": "Fear of God fell on all the kingdoms of the lands when they heard that Yahweh had fought against Israel’s enemies."
     },
     {
      "v": 30,
-     "text": "So Jehoshaphat’s kingdom had peace. His God gave him rest from enemies on every side."
+     "text": "Jehoshaphat’s kingdom had peace, for his God gave him rest on every side."
     },
     {
      "v": 31,
-     "text": "Jehoshaphat ruled over Judah. At thirty-five he became king, and his rule in Jerusalem lasted twenty-five years. Azubah was his mother, and Shilhi was her father.{n}"
+     "text": "Jehoshaphat was thirty-five years old when he became king of Judah and reigned twenty-five years in Jerusalem. His mother was Azubah daughter of Shilhi."
     },
     {
      "v": 32,
-     "text": "He lived as his father Asa had lived and never turned away from that path. He did what Yahweh saw as right."
+     "text": "He followed the way of his father Asa without turning aside, doing what was right in Yahweh’s eyes."
     },
     {
      "v": 33,
-     "text": "Even so, the hilltop shrines were left standing. The people had still not set their hearts firmly on their forefathers’ God.{o}"
+     "text": "But the high places were not removed, and the people had still not set their hearts on the God of their ancestors."
     },
     {
      "v": 34,
-     "text": "You can read about everything else Jehoshaphat did, from start to finish, in the record of Jehu, Hanani’s son. It was copied into the book about Israel’s kings."
+     "text": "The rest of Jehoshaphat’s deeds, from first to last, are recorded in the account of Jehu son of Hanani, which was entered in the Book of the Kings of Israel."
     },
     {
      "v": 35,
-     "text": "Later on, Jehoshaphat, Judah’s king, made a deal with Ahaziah, Israel’s king, a very evil man.{p}"
+     "text": "Afterward King Jehoshaphat of Judah joined with King Ahaziah of Israel. There was wrongdoing in this.{f}"
     },
     {
      "v": 36,
-     "text": "The two of them agreed to build trading ships to sail to Tarshish. They built the ships at Ezion-geber.{q}"
+     "text": "He joined him in building ships to go to Tarshish. They built them at Ezion-geber."
     },
     {
      "v": 37,
-     "text": "Then a man from Mareshah named Eliezer, Dodavahu’s son, spoke a prophecy against Jehoshaphat. “You partnered with Ahaziah,” he said, “so Yahweh will wreck what you have built.” The ships were smashed and never sailed to Tarshish.{r}"
+     "text": "Eliezer son of Dodavahu from Mareshah prophesied against Jehoshaphat: “Because you joined with Ahaziah, Yahweh has wrecked what you made.” The ships broke apart and could not go to Tarshish."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "20:1",
-     "text": "The Hebrew says “some of the Ammonites,” which repeats the Ammonites already named. The Greek translation reads “Minaeans,” meaning Meunites (see 26:7). For Moab, see the note at 1 Chronicles 1:46. Ammon means “people.”"
+     "text": "The pinned Hebrew names Ammonites both as a main group and in the accompanying group. Some translations read Meunites for the latter group; the repetition is retained here."
     },
     {
      "m": "b",
      "ref": "20:2",
-     "text": "The Hebrew and Greek say “from Aram.” Many experts read “from Edom,” since the two words look very much alike in Hebrew and the attackers came from the south, around the Dead Sea. The Hebrew says simply “the sea.” Hazazon-tamar may mean “gravel bed of the palm tree.” En-gedi means “spring of the young goat.”"
+     "text": "The pinned Hebrew reads Aram, though the approach from beyond the sea to En-gedi fits an approach from the vicinity of Edom."
     },
     {
      "m": "c",
-     "ref": "20:7",
-     "text": "See Isaiah 41:8 and James 2:23."
+     "ref": "20:21",
+     "text": "‘Splendor of holiness’ may describe the praise or sacred adornment associated with the worshipers."
     },
     {
      "m": "d",
-     "ref": "20:9",
-     "text": "See Solomon’s prayer in 6:28-30."
+     "ref": "20:25",
+     "text": "The pinned Hebrew explicitly includes ‘bodies.’ Some translations read a word for garments here instead."
     },
     {
      "m": "e",
-     "ref": "20:10",
-     "text": "Seir means “hairy,” and it is the hill country of Edom. See Deuteronomy 2:4-19."
+     "ref": "20:26",
+     "text": "Beracah means ‘blessing.’ The name echoes the action of blessing Yahweh."
     },
     {
      "m": "f",
-     "ref": "20:14",
-     "text": "Jahaziel means “God sees.” Benaiah means “Yahweh has built.” The meaning of Jeiel is not known. Mattaniah means “gift of Yahweh.” Asaph means “gatherer.”"
-    },
-    {
-     "m": "g",
-     "ref": "20:16",
-     "text": "Ziz may mean “blossom.” Jeruel may mean “founded by God.” The Hebrew says “before,” meaning to the east."
-    },
-    {
-     "m": "h",
-     "ref": "20:17",
-     "text": "See Exodus 14:13."
-    },
-    {
-     "m": "i",
-     "ref": "20:19",
-     "text": "The Kohathites came from Kohath, a name that may mean “gathering.” The Korahites came from Korah, which may mean “bald.”"
-    },
-    {
-     "m": "j",
-     "ref": "20:20",
-     "text": "Tekoa may mean “trumpet blast.” “Put your faith ... stand strong” is a word play on two forms of the same Hebrew word. See Isaiah 7:9."
-    },
-    {
-     "m": "k",
-     "ref": "20:21",
-     "text": "Or “dressed in holy clothes.” “Faithful love” is the Hebrew word hesed."
-    },
-    {
-     "m": "l",
-     "ref": "20:25",
-     "text": "Many Hebrew copies say “dead bodies.” Some experts read “clothing,” which differs by one Hebrew letter. The Greek translation reads “cattle and furniture and spoils.”"
-    },
-    {
-     "m": "m",
-     "ref": "20:26",
-     "text": "Beracah means “blessing.”"
-    },
-    {
-     "m": "n",
-     "ref": "20:31",
-     "text": "Verses 31-34 are much like 1 Kings 22:41-45. Azubah means “left alone.” Shilhi may mean “sent.”"
-    },
-    {
-     "m": "o",
-     "ref": "20:33",
-     "text": "1 Kings 22:43 says people still offered sacrifices and burned incense at the hilltop shrines. In 17:6 Jehoshaphat removed hilltop shrines. The two verses may speak of different kinds of shrines or different times in his rule."
-    },
-    {
-     "m": "p",
      "ref": "20:35",
-     "text": "Ahaziah means “Yahweh has taken hold.” Or “and he (Jehoshaphat) did wrong by doing this.”"
-    },
-    {
-     "m": "q",
-     "ref": "20:36",
-     "text": "Tarshish was a faraway port in the west (see the note at 9:21). 1 Kings 22:48-49 says Jehoshaphat built “Tarshish ships” (a kind of large ocean ship) to go to Ophir for gold, and that he turned down Ahaziah’s offer to join him. Chronicles may have understood “Tarshish ships” as ships going to Tarshish. Ezion-geber was on the Red Sea, not the Mediterranean. Its name may mean “backbone of a man.”"
-    },
-    {
-     "m": "r",
-     "ref": "20:37",
-     "text": "Eliezer means “God is help.” Dodavahu means “loved by Yahweh.” This prophecy is not in Kings."
+     "text": "Hebrew says ‘he acted wickedly’ without naming which king. It can refer to Ahaziah’s conduct or to Jehoshaphat’s decision to join him; verse 37 condemns the alliance."
     }
-   ],
-   "subheads": {
-    "1": "Enemies Attack Judah",
-    "5": "Jehoshaphat Prays",
-    "13": "Yahweh Answers",
-    "20": "Singers Lead the Army",
-    "26": "The Valley of Blessing",
-    "31": "The End of Jehoshaphat’s Rule"
-   }
+   ]
   },
   {
    "n": 21,
