@@ -2,7 +2,7 @@
  "id": "2-chronicles",
  "name": "2 Chronicles",
  "division": "Old Testament",
- "sourceNote": "2 Chronicles reader 1–20: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. WLC 13:23 is reader 14:1, and WLC 14:1–14 is reader 14:2–15. Other source and reader coordinates agree within this batch. This verified translation covers 430 existing reader records. The source workflow for reader chapters 21–36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "2 Chronicles reader 1–25: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. WLC 13:23 is reader 14:1, and WLC 14:1–14 is reader 14:2–15. Other source and reader coordinates agree within this batch. This verified translation covers 538 existing reader records. The source workflow for reader chapters 26–36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -74,6 +74,11 @@
    {
     "source": "16:1–20:37",
     "reader": "16:1–20:37",
+    "verseOffset": 0
+   },
+   {
+    "source": "21:1–25:28",
+    "reader": "21:1–25:28",
     "verseOffset": 0
    }
   ]
@@ -2370,812 +2375,586 @@
    "n": 21,
    "paras": [
     1,
-    5,
+    4,
+    8,
+    11,
     12,
-    16
+    16,
+    18
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Jehoshaphat died and joined his forefathers. He was laid in their family tomb in David’s City, and his son Jehoram took the throne after him.{a}"
+     "text": "Jehoshaphat died and was buried with his ancestors in David’s city. His son Jehoram became king in his place."
     },
     {
      "v": 2,
-     "text": "Jehoshaphat had other sons too, Jehoram’s brothers: Michael, Shephatiah, Azariah, Jehiel, Zechariah and Azariahu. All six were sons of Jehoshaphat, Israel’s king.{b}"
+     "text": "Jehoram’s brothers, the sons of Jehoshaphat, were Azariah, Jehiel, Zechariah, Azariahu, Michael, and Shephatiah. All were sons of Jehoshaphat, king of Israel.{a}"
     },
     {
      "v": 3,
-     "text": "Their father had handed them generous gifts of silver, gold and other treasures, plus walled towns in Judah. But the crown went to Jehoram, since he was the oldest son."
+     "text": "Their father gave them many gifts of silver, gold, and valuables, along with fortified towns in Judah. But he gave the kingdom to Jehoram, his firstborn."
     },
     {
      "v": 4,
-     "text": "Once Jehoram had his father’s kingdom firmly under control, he put every one of his brothers to death with the sword. Some of Israel’s leaders died with them."
+     "text": "When Jehoram took control of his father’s kingdom and secured his power, he killed all his brothers and some of Israel’s officials."
     },
     {
      "v": 5,
-     "text": "Jehoram became king at thirty-two. For eight years he ruled from Jerusalem.{c}"
+     "text": "Jehoram was thirty-two years old when he became king, and he ruled eight years in Jerusalem."
     },
     {
      "v": 6,
-     "text": "He copied the kings of Israel, just as Ahab’s family did, since his wife was Ahab’s daughter. In Yahweh’s eyes, what he did was evil."
+     "text": "He followed the ways of Israel’s kings, behaving as Ahab’s house had done, for he had married Ahab’s daughter. He did evil in Yahweh’s eyes."
     },
     {
      "v": 7,
-     "text": "Yet Yahweh was unwilling to wipe out David’s royal line, because of the covenant he had made with David. He had promised that a lamp would keep burning for David and his sons for all time.{d}"
+     "text": "Yet Yahweh was unwilling to destroy David’s house, because of the covenant he had made with David and his promise to give David and his descendants a lamp for all time.{b}"
     },
     {
      "v": 8,
-     "text": "While Jehoram was king, Edom broke free from Judah’s rule and crowned a king of its own."
+     "text": "In Jehoram’s day Edom rebelled against Judah’s rule and appointed a king of its own."
     },
     {
      "v": 9,
-     "text": "So Jehoram crossed over with his officers and every chariot he had. The Edomites surrounded him and his chariot captains, but he got up in the night and broke through their lines.{e}"
+     "text": "Jehoram crossed over with his officers and all his chariots. He rose at night and struck the Edomites who surrounded him and the chariot officers.{c}"
     },
     {
      "v": 10,
-     "text": "Edom has stayed free of Judah’s control ever since. Libnah broke away from his rule about the same time. This happened because Jehoram had turned away from Yahweh, the God his forefathers served.{f}"
+     "text": "So Edom broke away from Judah’s rule, and has remained apart to this day. Libnah also broke away from Jehoram’s rule at that time, because he had abandoned Yahweh, the God of his ancestors."
     },
     {
      "v": 11,
-     "text": "He even built hilltop shrines in the hills of Judah. He led Jerusalem’s people to be unfaithful to God, and he pulled Judah off the right path.{g}"
+     "text": "Jehoram also built high places in Judah’s hills, led the people of Jerusalem into unfaithfulness, and drove Judah astray."
     },
     {
      "v": 12,
-     "text": "Then a letter reached Jehoram from Elijah the prophet. It said: “Here is the message of Yahweh, the God your forefather David served: ‘Your father Jehoshaphat walked a good road, and so did Asa, who ruled Judah before him. You have not.{h}"
+     "text": "A letter reached him from the prophet Elijah: “This is what Yahweh, the God of your ancestor David, says: ‘You did not follow the ways of your father Jehoshaphat or of King Asa of Judah."
     },
     {
      "v": 13,
-     "text": "Instead, you have followed the path of Israel’s kings. You have led Judah and the people in Jerusalem to be unfaithful to me, the way Ahab’s family did. You also murdered your own brothers, your father’s sons, men who were better than you."
+     "text": "Instead, you followed the ways of Israel’s kings and led Judah and Jerusalem into unfaithfulness, as Ahab’s house had done. You also killed your own brothers from your father’s household, though they were better than you."
     },
     {
      "v": 14,
-     "text": "Now watch! Yahweh is about to bring a terrible blow on your people, your sons, your wives, and everything you own."
+     "text": "Now Yahweh will strike your people, your sons, your wives, and all your possessions with a crushing blow."
     },
     {
      "v": 15,
-     "text": "You yourself will become very sick with a disease in your bowels. It will get worse day after day, until your insides come out.’”"
+     "text": "You yourself will suffer severe illness in your bowels, until the illness displaces your bowels as it worsens day after day.’”{d}"
     },
     {
      "v": 16,
-     "text": "Yahweh stirred up the Philistines against Jehoram. He also stirred up the Arabs who lived next to the Cushites.{i}"
+     "text": "Yahweh stirred up against Jehoram the Philistines and the Arabs who lived near the Cushites."
     },
     {
      "v": 17,
-     "text": "These armies marched up, invaded Judah and smashed their way in. They hauled off all the riches in the king’s palace, even his wives and sons. Only one son was left to him, his youngest, Jehoahaz.{j}"
+     "text": "They invaded Judah, broke through, and carried off all the property they found in the royal palace, along with Jehoram’s sons and wives. Only Jehoahaz, his youngest son, remained to him.{e}"
     },
     {
      "v": 18,
-     "text": "After all of this happened, Yahweh struck Jehoram with a sickness in his bowels that could not be cured."
+     "text": "After all this Yahweh struck him with an incurable disease of the bowels."
     },
     {
      "v": 19,
-     "text": "It dragged on, and two years later his insides came out because of the illness. He died in terrible agony. His people did not light a great fire to honor him, as they had done for the kings before him.{k}"
+     "text": "As time passed, after two years the illness displaced his bowels, and he died in great suffering. His people did not light a funeral fire in his honor, as they had for his ancestors."
     },
     {
      "v": 20,
-     "text": "Jehoram had been thirty-two when he started to rule, and he ruled eight years in Jerusalem. When he died, no one was sorry. He was buried in David’s City, but they did not put him in the royal tombs.{l}"
+     "text": "He was thirty-two when he became king and reigned eight years in Jerusalem. He died unmourned. They buried him in David’s city, but not in the royal tombs."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "21:1",
-     "text": "Jehoram means “Yahweh is lifted high.” He is also called Joram. Verses 1 and 5-10 are much like 2 Kings 8:16-22."
+     "ref": "21:2",
+     "text": "The Hebrew calls Jehoshaphat king of Israel here, though 20:31 says he reigned over Judah. The two brothers named Azariah and Azariahu have slightly different Hebrew forms."
     },
     {
      "m": "b",
-     "ref": "21:2",
-     "text": "Azariah and Azariahu are two forms of a name that means “Yahweh has helped.” Jehiel means “God lives.” Michael means “who is like God?” Shephatiah means “Yahweh has judged.” Here “king of Israel” means king of Judah, which Chronicles sees as the true Israel. The Greek translation reads “king of Judah.”"
+     "ref": "21:7",
+     "text": "The lamp pictures the continuation of David’s royal line."
     },
     {
      "m": "c",
-     "ref": "21:5",
-     "text": "Jehoram may have ruled for some years together with his father (see 2 Kings 1:17; 3:1; 8:16)."
+     "ref": "21:9",
+     "text": "The Hebrew narration of the fighting is compressed. It reports the night encounter without explicitly saying how Jehoram got away."
     },
     {
      "m": "d",
-     "ref": "21:7",
-     "text": "The “lamp” means a living son of David on the throne (see 1 Kings 11:36)."
+     "ref": "21:15",
+     "text": "The letter describes an increasingly severe intestinal disease; verses 18–19 recount the outcome without naming a diagnosis."
     },
     {
      "m": "e",
-     "ref": "21:9",
-     "text": "2 Kings 8:21 says Joram went over to Zair and that his army ran away home. It was an escape, not a victory."
-    },
-    {
-     "m": "f",
-     "ref": "21:10",
-     "text": "Libnah means “whiteness.” It was a town in the low hills near Philistia."
-    },
-    {
-     "m": "g",
-     "ref": "21:11",
-     "text": "The Greek translation reads “in the towns of Judah.” The Hebrew says “caused them to commit sexual sin,” which pictures turning from Yahweh to idols."
-    },
-    {
-     "m": "h",
-     "ref": "21:12",
-     "text": "Elijah means “my God is Yahweh.” Elijah is not linked with Jehoram of Judah anywhere else. 2 Kings 2-3 seems to show Elijah leaving the earth before Jehoram’s rule (Elisha is already working under Jehoshaphat, 2 Kings 3:11). Elijah may have written the letter ahead of time, or he may have lived into the early years when Jehoram ruled with his father. Experts disagree."
-    },
-    {
-     "m": "i",
-     "ref": "21:16",
-     "text": "For Cush, see 12:3."
-    },
-    {
-     "m": "j",
      "ref": "21:17",
-     "text": "Jehoahaz means “Yahweh has taken hold.” It has the same parts as the name Ahaziah (22:1), but in reverse order."
-    },
-    {
-     "m": "k",
-     "ref": "21:19",
-     "text": "The Hebrew says “in severe diseases.” For the fire, see the note at 16:14."
-    },
-    {
-     "m": "l",
-     "ref": "21:20",
-     "text": "The detail that he was not put in the royal tombs is not in Kings (see 2 Kings 8:24)."
+     "text": "Jehoahaz is named here; the narrative calls Jehoram’s youngest son Ahaziah in 22:1."
     }
-   ],
-   "subheads": {
-    "1": "Jehoram Rules Judah",
-    "12": "A Letter from Elijah",
-    "16": "Jehoram’s Painful Death"
-   }
+   ]
   },
   {
    "n": 22,
    "paras": [
     1,
+    3,
+    5,
     7,
     10
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Jerusalem’s people crowned Ahaziah, Jehoram’s youngest son, as the next king. The raiders who came into the camp with the Arabs had killed all of his older brothers. So Ahaziah, Jehoram’s son, began to rule Judah.{a}"
+     "text": "The people of Jerusalem made Jehoram’s youngest son Ahaziah king after him. A raiding band that came with the Arabs to the camp had killed all his older sons. So Ahaziah son of Jehoram became king of Judah."
     },
     {
      "v": 2,
-     "text": "Ahaziah was twenty-two when he took the throne, and he lasted only one year as king in Jerusalem. His mother, Athaliah, came from Omri’s family.{b}"
+     "text": "Ahaziah was forty-two years old when he became king, and he reigned one year in Jerusalem. His mother was Athaliah daughter of Omri.{a}"
     },
     {
      "v": 3,
-     "text": "He too lived like Ahab’s family did. His mother kept giving him wicked advice."
+     "text": "He too followed the ways of Ahab’s house, because his mother advised him to act wickedly."
     },
     {
      "v": 4,
-     "text": "He did evil in Yahweh’s sight, like Ahab’s family. After his father died, they became his advisers, and their advice ruined him."
+     "text": "He did evil in Yahweh’s eyes, just as Ahab’s house had done. After his father died, they became his advisers, to his ruin."
     },
     {
      "v": 5,
-     "text": "Following their advice, he joined Joram, Ahab’s son, the king of Israel, in a war against Hazael, Aram’s king, at Ramoth-gilead. There the Arameans wounded Joram.{c}"
+     "text": "Following their advice, he joined King Jehoram son of Ahab of Israel in war against King Hazael of Aram at Ramoth-gilead. The Arameans wounded Jehoram."
     },
     {
      "v": 6,
-     "text": "Joram went back to Jezreel to heal from the wounds he got at Ramah while fighting King Hazael of Aram. Ahaziah, Jehoram’s son and Judah’s king, traveled down to Jezreel to see how Joram, Ahab’s son, was doing, since he was still hurt.{d}"
+     "text": "Jehoram returned to Jezreel to recover from the wounds they had inflicted at Ramah while he was fighting Hazael king of Aram. Azariah son of Jehoram, king of Judah, went down to Jezreel to see Jehoram son of Ahab because he was wounded.{b}"
     },
     {
      "v": 7,
-     "text": "God used this visit to bring Ahaziah down. When he got there, he rode out with Joram to meet Jehu, Nimshi’s son. Yahweh had anointed Jehu to wipe out Ahab’s family.{e}"
+     "text": "God brought about Ahaziah’s downfall through his visit to Jehoram. When he arrived, he went out with Jehoram to meet Jehu son of Nimshi, whom Yahweh had anointed to cut off Ahab’s house."
     },
     {
      "v": 8,
-     "text": "While Jehu was carrying out judgment on Ahab’s family, he came across some of Judah’s leaders and the sons of Ahaziah’s relatives who served Ahaziah. Jehu killed them.{f}"
+     "text": "While Jehu was executing judgment on Ahab’s house, he found the officials of Judah and the sons of Ahaziah’s brothers who served Ahaziah, and killed them."
     },
     {
      "v": 9,
-     "text": "Then Jehu hunted for Ahaziah. His men found him hiding in Samaria and dragged him to Jehu, who had him killed. They gave him a burial. “His grandfather was Jehoshaphat,” they said, “a man who sought Yahweh with his whole heart.” No one in Ahaziah’s family was left strong enough to rule the kingdom.{g}"
+     "text": "He searched for Ahaziah, who was hiding in Samaria. They caught him and brought him to Jehu, and they put him to death. They buried him because they said, “He is a descendant of Jehoshaphat, who sought Yahweh wholeheartedly.” Ahaziah’s house had no one strong enough to hold the throne."
     },
     {
      "v": 10,
-     "text": "When word reached Athaliah, Ahaziah’s mother, that her son had been killed, she set out to kill off the whole royal family of Judah.{h}"
+     "text": "When Ahaziah’s mother Athaliah saw that her son was dead, she set out to destroy the whole royal line of Judah."
     },
     {
      "v": 11,
-     "text": "But Jehoshabeath, King Jehoram’s daughter, rescued Ahaziah’s baby son Joash. She snatched him from among the king’s sons who were marked for death and hid him with his nurse in a bedroom. Jehoshabeath was the sister of Ahaziah, and she was married to Jehoiada the priest. Because she hid the boy, Athaliah never found him to kill him.{i}"
+     "text": "But Jehoshabeath, the king’s daughter, took Ahaziah’s son Joash away from among the royal sons who were being killed. She put him and his nurse in the room where the beds were kept. Jehoshabeath was King Jehoram’s daughter, Ahaziah’s sister and the wife of Jehoiada the priest. She hid Joash from Athaliah, so Athaliah did not kill him."
     },
     {
      "v": 12,
-     "text": "For six years Joash stayed hidden with them at God’s temple, while Athaliah ruled the land."
+     "text": "He remained hidden with them in God’s house for six years while Athaliah ruled the land."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "22:1",
-     "text": "Ahaziah means “Yahweh has taken hold.” He is also called Jehoahaz (21:17). Verses 1-6 are much like 2 Kings 8:24-29."
+     "ref": "22:2",
+     "text": "The pinned Hebrew gives forty-two; 2 Kings 8:26 gives twenty-two. The Hebrew calls Athaliah ‘daughter of Omri’; this can refer to a descendant as well as a daughter."
     },
     {
      "m": "b",
-     "ref": "22:2",
-     "text": "The Hebrew here says “forty-two,” which cannot be right if his father died at forty (21:20). 2 Kings 8:26 says “twenty-two,” and the Greek translation here says “twenty.” Athaliah means “Yahweh is lifted high.” The meaning of Omri is not known. The Hebrew calls her Omri’s “daughter,” in the wider sense. She was Ahab’s daughter (21:6)."
-    },
-    {
-     "m": "c",
-     "ref": "22:5",
-     "text": "Hazael means “God sees.”"
-    },
-    {
-     "m": "d",
      "ref": "22:6",
-     "text": "Ramah is a short form of Ramoth-gilead. The Hebrew says “Azariah,” but the Greek translation and 2 Kings 8:29 say “Ahaziah,” which is surely correct (see verses 1 and 7). Jezreel means “God plants.”"
-    },
-    {
-     "m": "e",
-     "ref": "22:7",
-     "text": "For Jehu, see 19:2. Nimshi may mean “weasel.” See 2 Kings 9-10."
-    },
-    {
-     "m": "f",
-     "ref": "22:8",
-     "text": "2 Kings 10:12-14 calls them “Ahaziah’s relatives” and says there were forty-two of them."
-    },
-    {
-     "m": "g",
-     "ref": "22:9",
-     "text": "2 Kings 9:27-28 says Ahaziah was wounded near Ibleam, fled to Megiddo and died there. His servants carried him to Jerusalem to be buried. Chronicles tells it more briefly and differently. The two reports may come from different sources or describe different parts of his escape."
-    },
-    {
-     "m": "h",
-     "ref": "22:10",
-     "text": "Verses 10-12 are much like 2 Kings 11:1-3."
-    },
-    {
-     "m": "i",
-     "ref": "22:11",
-     "text": "Jehoshabeath means “Yahweh is a promise.” 2 Kings 11:2 calls her Jehosheba. For Joash, see 18:25. Jehoiada means “Yahweh knows.” Only Chronicles says she was Jehoiada’s wife."
+     "text": "The pinned Hebrew calls Judah’s king Azariah here and Ahaziah elsewhere in the chapter. It also shortens Ramoth to Ramah here."
     }
-   ],
-   "subheads": {
-    "1": "Ahaziah Rules Judah",
-    "10": "Athaliah Seizes the Throne"
-   }
+   ]
   },
   {
    "n": 23,
    "paras": [
     1,
+    3,
     8,
+    11,
     12,
-    16
+    16,
+    20
    ],
    "verses": [
     {
      "v": 1,
-     "text": "In the seventh year, Jehoiada found his courage. He made a binding agreement with five army officers, each in charge of a hundred men. They were Azariah son of Jeroham, Ishmael son of Jehohanan, Azariah son of Obed, Maaseiah son of Adaiah, and Elishaphat son of Zichri.{a}"
+     "text": "In the seventh year Jehoiada took courage and made a covenant with five commanders of hundreds: Azariah son of Jeroham, Ishmael son of Jehohanan, Azariah son of Obed, Maaseiah son of Adaiah, and Elishaphat son of Zichri."
     },
     {
      "v": 2,
-     "text": "These officers went all through Judah. In every town they gathered the Levites and the leaders of Israel’s family clans and brought them to Jerusalem."
+     "text": "They went through Judah and gathered the Levites from all its towns and the heads of Israel’s ancestral families, and they came to Jerusalem."
     },
     {
      "v": 3,
-     "text": "There at God’s temple, the whole crowd made a covenant with the young king. Jehoiada told them, “Here is the king’s son! He is the one who must rule, just as Yahweh promised about David’s descendants."
+     "text": "The whole assembly made a covenant with the king in God’s house. Jehoiada told them, “The king’s son will reign, as Yahweh promised concerning David’s descendants."
     },
     {
      "v": 4,
-     "text": "Here is your plan. You priests and Levites who start your duty on the Sabbath will split into three groups. One group will guard the temple doors.{b}"
+     "text": "Here is what you must do. A third of you, the priests and Levites coming on duty on the Sabbath, will watch the threshold gates."
     },
     {
      "v": 5,
-     "text": "Another group will guard the palace. The last group will guard the Foundation Gate. Everyone else must stay in the courtyards of Yahweh’s temple.{c}"
+     "text": "A third will be at the royal palace, and a third at the Foundation Gate. All the people will be in the courtyards of Yahweh’s house."
     },
     {
      "v": 6,
-     "text": "Don’t let anyone into Yahweh’s temple but the priests and those Levites serving their shift. Only they may enter, because they are set apart as holy. All the other people must obey Yahweh’s rules and stay outside.{d}"
+     "text": "No one may enter Yahweh’s house except the priests and the Levites on duty. They may enter because they are consecrated. Everyone else must observe Yahweh’s charge."
     },
     {
      "v": 7,
-     "text": "The Levites must form a ring around the king, every man holding his weapons. Kill anyone else who tries to come into the temple. Stay at the king’s side wherever he goes.”"
+     "text": "The Levites must surround the king, each with his weapon in hand. Anyone who enters the house must be put to death. Stay with the king as he comes and goes.”"
     },
     {
      "v": 8,
-     "text": "The Levites and all of Judah carried out every order Jehoiada the priest gave. Each officer took his men, both those starting their Sabbath shift and those finishing it, because Jehoiada had not let any of the groups go home."
+     "text": "The Levites and all Judah did everything Jehoiada the priest had commanded. Each commander took his men, both those coming on duty on the Sabbath and those going off duty, because Jehoiada had not dismissed the divisions."
     },
     {
      "v": 9,
-     "text": "Then Jehoiada handed the officers the spears and the big and small shields that once belonged to King David. These had been kept in God’s temple."
+     "text": "Jehoiada the priest gave the commanders of hundreds the spears, large shields, and smaller shields that had belonged to King David and were kept in God’s house."
     },
     {
      "v": 10,
-     "text": "He placed all the men, each one gripping his weapon, around the king. Their line stretched across the temple courtyard, from its right-hand side over to its left, close by the altar and the temple building."
+     "text": "He stationed all the people with their weapons in hand, from the right side of the temple to the left side, by the altar and the temple, all around the king."
     },
     {
      "v": 11,
-     "text": "Then Jehoiada and his sons led out the king’s son. They put the crown on his head and handed him a copy of God’s covenant laws. They made him king and poured oil on his head. “Long live the king!” everyone shouted.{e}"
+     "text": "They brought out the king’s son, placed the crown and the testimony on him, and made him king. Jehoiada and his sons anointed him and said, “Long live the king!”{a}"
     },
     {
      "v": 12,
-     "text": "The sound of people rushing about and cheering the king reached Athaliah. So she came to Yahweh’s temple where the crowd was."
+     "text": "Athaliah heard the people running and praising the king and came to the crowd at Yahweh’s house."
     },
     {
      "v": 13,
-     "text": "There she saw the king standing by his pillar at the entrance. The officers and trumpet players were next to him. The common people were full of joy, sounding trumpets. Singers with instruments were leading everyone in praise. Athaliah ripped her clothes and screamed, “Traitors! Traitors!”{f}"
+     "text": "She looked and saw the king standing at his pillar by the entrance, with officers and trumpets beside him. All the people of the land were rejoicing and sounding trumpets, and the singers with their instruments were leading the praise. Athaliah tore her clothes and cried, “Treason! Treason!”"
     },
     {
      "v": 14,
-     "text": "Jehoiada the priest called out the army officers who commanded the hundreds. “March her out between your lines,” he told them. “Kill anyone who comes after her.” He had said, “Don’t kill her inside Yahweh’s temple.”"
+     "text": "Jehoiada the priest brought out the commanders of hundreds who supervised the troops and ordered them, “Take her out between the ranks. Anyone who follows her is to be put to death.” For he had said, “Do not kill her in Yahweh’s house.”"
     },
     {
      "v": 15,
-     "text": "So they grabbed her as she reached the Horse Gate entrance at the palace, and that is where she died.{g}"
+     "text": "They seized her, and when she reached the Horse Gate entrance to the royal palace, they put her to death there."
     },
     {
      "v": 16,
-     "text": "Next, Jehoiada had the king, the people and himself agree together in a covenant. They promised to be Yahweh’s people."
+     "text": "Jehoiada made a covenant between himself, all the people, and the king, that they would be Yahweh’s people."
     },
     {
      "v": 17,
-     "text": "Then the whole crowd went to Baal’s temple and tore it down. They smashed his altars and statues to bits. They killed Mattan, Baal’s priest, in front of the altars.{h}"
+     "text": "All the people went to Baal’s temple and tore it down. They smashed its altars and images and killed Mattan, Baal’s priest, in front of the altars."
     },
     {
      "v": 18,
-     "text": "Jehoiada put the Levite priests in charge of Yahweh’s temple, just as David had divided their work long before. They were to offer burnt offerings to Yahweh as the Law of Moses says. They were to do it with joy and singing, as David had ordered."
+     "text": "Jehoiada put the oversight of Yahweh’s house in the hands of the Levitical priests, whom David had assigned over Yahweh’s house. They were to present Yahweh’s burnt offerings as written in Moses’ instruction, with rejoicing and singing as David had directed.{b}"
     },
     {
      "v": 19,
-     "text": "He placed guards at the gates of Yahweh’s temple. They were to keep out anyone who was unclean for any reason."
+     "text": "He stationed gatekeepers at the gates of Yahweh’s house so that no one who was unclean in any way could enter."
     },
     {
      "v": 20,
-     "text": "He gathered the army officers, the important men, the leaders of the people and all the people of the land. Together they led the king down from Yahweh’s temple. Passing through the Upper Gate, they entered the royal house and seated him on his throne."
+     "text": "He took the commanders of hundreds, the nobles, the rulers of the people, and all the people of the land, and brought the king down from Yahweh’s house. They entered the royal palace through the Upper Gate and seated the king on the royal throne."
     },
     {
      "v": 21,
-     "text": "Joy filled everyone across the land. With Athaliah dead by the sword, the city became calm."
+     "text": "All the people of the land rejoiced and the city was quiet. Athaliah had been put to death."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "23:1",
-     "text": "Chapter 23 is much like 2 Kings 11:4-20. Chronicles gives the names of the five officers and gives the Levites a larger part. For Azariah, see 15:1. Jeroham means “he is shown kindness.” For Ishmael, see 19:11. For Jehohanan, see 17:15. Obed means “servant.” Maaseiah means “work of Yahweh.” Adaiah means “Yahweh has decorated.” Elishaphat means “God has judged.” For Zichri, see 17:16."
+     "ref": "23:11",
+     "text": "The Hebrew calls what accompanied the crown ‘the testimony’; this verse does not specify its exact form."
     },
     {
      "m": "b",
-     "ref": "23:4",
-     "text": "The Hebrew says “of the thresholds,” meaning the temple doorways."
-    },
-    {
-     "m": "c",
-     "ref": "23:5",
-     "text": "2 Kings 11:6 says “the Sur Gate.”"
-    },
-    {
-     "m": "d",
-     "ref": "23:6",
-     "text": "This means they must stay in the outer courtyards, as Yahweh requires."
-    },
-    {
-     "m": "e",
-     "ref": "23:11",
-     "text": "The Hebrew says “the testimony.” This may have been a copy of the covenant law (see Deuteronomy 17:18) or some royal paper."
-    },
-    {
-     "m": "f",
-     "ref": "23:13",
-     "text": "The Hebrew says “Conspiracy! Conspiracy!”"
-    },
-    {
-     "m": "g",
-     "ref": "23:15",
-     "text": "The Hebrew says “they made two sides for her,” which may mean they opened a path for her or took hold of her."
-    },
-    {
-     "m": "h",
-     "ref": "23:17",
-     "text": "Mattan means “gift.”"
+     "ref": "23:18",
+     "text": "The Hebrew expression can be read as ‘the Levitical priests’ or as referring to priests and Levites."
     }
-   ],
-   "subheads": {
-    "1": "Joash Is Crowned King",
-    "12": "Athaliah Is Killed",
-    "16": "Jehoiada Restores Worship"
-   }
+   ]
   },
   {
    "n": 24,
    "paras": [
     1,
     4,
+    8,
+    11,
     15,
     17,
-    23
+    20,
+    23,
+    25,
+    27
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Joash was a boy of seven when he became king. He ruled from Jerusalem for forty years. His mother, Zibiah, came from Beersheba.{a}"
+     "text": "Joash was seven years old when he became king, and he reigned forty years in Jerusalem. His mother was Zibiah from Beersheba."
     },
     {
      "v": 2,
-     "text": "As long as Jehoiada the priest was alive, Joash did what pleased Yahweh."
+     "text": "Joash did what was right in Yahweh’s eyes all the days of Jehoiada the priest."
     },
     {
      "v": 3,
-     "text": "Jehoiada picked out two wives for him, and Joash had sons and daughters."
+     "text": "Jehoiada chose two wives for Joash, who became the father of sons and daughters."
     },
     {
      "v": 4,
-     "text": "Some time later, Joash set his heart on fixing up Yahweh’s temple.{b}"
+     "text": "Afterward Joash resolved to restore Yahweh’s house."
     },
     {
      "v": 5,
-     "text": "He called the priests and Levites together. “Travel through the towns of Judah,” he told them. “Every year, gather money from all the Israelites to keep your God’s temple in good repair. Do it quickly!” But the Levites dragged their feet."
+     "text": "He gathered the priests and Levites and said, “Go to the towns of Judah and collect money from all Israel to repair the house of your God, year after year. Do it quickly.” But the Levites did not act quickly."
     },
     {
      "v": 6,
-     "text": "So the king sent for Jehoiada, the head priest. “Why haven’t you made the Levites collect the tax from Judah and Jerusalem?” he asked. “Moses, Yahweh’s servant, and the people of Israel set up that tax for the Tent of God’s covenant laws.”{c}"
+     "text": "The king called Jehoiada the chief priest and asked, “Why have you not required the Levites to bring in from Judah and Jerusalem the levy that Moses, Yahweh’s servant, and the assembly laid on Israel for the tent of the testimony?”{a}"
     },
     {
      "v": 7,
-     "text": "Athaliah, that evil woman, and her sons had broken into God’s temple. They had even taken the holy objects from Yahweh’s temple and used them to worship the Baal gods.{d}"
+     "text": "The sons of that wicked woman Athaliah had broken into God’s house and had even used the sacred things from Yahweh’s house for the Baals."
     },
     {
      "v": 8,
-     "text": "So the king gave an order, and workers built a wooden chest. They set it outside, by the gate of Yahweh’s temple."
+     "text": "At the king’s command they made a chest and set it outside the gate of Yahweh’s house."
     },
     {
      "v": 9,
-     "text": "Word was spread throughout Judah and Jerusalem. Everyone was to bring Yahweh the tax that God’s servant Moses had required of Israel back in the wilderness."
+     "text": "They proclaimed throughout Judah and Jerusalem that people should bring to Yahweh the levy Moses, God’s servant, had laid on Israel in the wilderness."
     },
     {
      "v": 10,
-     "text": "Leaders and common people alike gladly brought their gifts. They kept dropping their money into the chest until it was full."
+     "text": "All the officials and people gladly brought their contributions and put them in the chest until they had finished."
     },
     {
      "v": 11,
-     "text": "From time to time the Levites would carry the chest to the king’s officials. When the officials saw it held a lot of money, the king’s secretary and the head priest’s helper came. They emptied out the chest and then carried it back to its spot. They did this again and again and gathered a great pile of money."
+     "text": "Whenever the Levites took the chest to the king’s officers and it was seen to contain a large sum, the royal secretary and the chief priest’s deputy came to empty it. They carried it back and returned it to its place. They did this day after day and collected a large amount of money."
     },
     {
      "v": 12,
-     "text": "The king and Jehoiada passed the money along to the men who managed the temple work. These men hired stone cutters and woodworkers to rebuild Yahweh’s temple. They also paid men skilled at working iron and bronze to fix it."
+     "text": "The king and Jehoiada handed the money to the people responsible for work on Yahweh’s house. They hired stonecutters and carpenters to restore it, and ironworkers and bronzeworkers to repair it."
     },
     {
      "v": 13,
-     "text": "The workers kept busy, and the repairs moved ahead under their care. They made God’s temple as strong and good as it had been at first."
+     "text": "The workers kept at their tasks, and the repairs advanced under their hands. They restored God’s house to its proper form and made it sound."
     },
     {
      "v": 14,
-     "text": "When the work was done, they took the leftover money to the king and Jehoiada. With it they made things for Yahweh’s temple: objects for the service and for the burnt offerings, small dishes, and other gold and silver items. Burnt offerings were given in Yahweh’s temple day after day for as long as Jehoiada lived.{e}"
+     "text": "When they finished, they brought the remaining money to the king and Jehoiada. It was used to make vessels for Yahweh’s house, vessels for service and offerings, along with ladles and gold and silver vessels. Burnt offerings were regularly presented in Yahweh’s house throughout Jehoiada’s lifetime."
     },
     {
      "v": 15,
-     "text": "Jehoiada lived a long, full life. He was 130 when he died.{f}"
+     "text": "Jehoiada grew old, having lived a full life, and died at the age of one hundred thirty."
     },
     {
      "v": 16,
-     "text": "They buried him among the kings in David’s City. He had served Israel well, and he had served God and God’s house."
+     "text": "They buried him with the kings in David’s city, because he had done good in Israel for God and his house."
     },
     {
      "v": 17,
-     "text": "Once Jehoiada was dead, Judah’s officials came to honor the king with deep bows, and Joash began to heed what they said."
+     "text": "After Jehoiada died, the leaders of Judah came and bowed to the king, and the king listened to them."
     },
     {
      "v": 18,
-     "text": "They turned their backs on the temple of Yahweh, their forefathers’ God. Instead they served idols and the poles of Asherah. Their guilt brought God’s anger down on Judah and Jerusalem."
+     "text": "They abandoned the house of Yahweh, the God of their ancestors, and served the Asherah poles and the idols. Because of this guilt, anger came upon Judah and Jerusalem."
     },
     {
      "v": 19,
-     "text": "Yahweh kept sending prophets to them to bring them back to him. Again and again the prophets spoke out against them, yet no one paid attention."
+     "text": "God sent prophets among them to bring them back to Yahweh. The prophets warned them, but they would not listen."
     },
     {
      "v": 20,
-     "text": "Then God’s Spirit came over Zechariah, the son of Jehoiada the priest. He stood up where the people could see him and said, “Here is God’s message: ‘Why are you breaking Yahweh’s commands? You will never do well this way! You turned your backs on Yahweh, so he has turned his back on you.’”{g}"
+     "text": "Then God’s Spirit clothed Zechariah son of Jehoiada the priest. He stood above the people and told them, “This is what God says: ‘Why are you breaking Yahweh’s commands? You will not prosper. Because you have abandoned Yahweh, he has abandoned you.’”"
     },
     {
      "v": 21,
-     "text": "But a plot was formed against Zechariah. On the king’s command they stoned him to death, right in the courtyard of Yahweh’s temple."
+     "text": "They conspired against him and, at the king’s command, stoned him to death in the courtyard of Yahweh’s house."
     },
     {
      "v": 22,
-     "text": "King Joash forgot how loyal and kind Jehoiada, Zechariah’s father, had been to him. He killed Jehoiada’s son anyway. As Zechariah lay dying, he cried out, “May Yahweh see this and make you pay!”{h}"
+     "text": "King Joash did not remember the kindness Jehoiada, Zechariah’s father, had shown him. Instead he killed his son. As Zechariah was dying, he said, “May Yahweh see and call it to account.”"
     },
     {
      "v": 23,
-     "text": "In the spring, Aram’s army came to attack Joash. They invaded Judah and Jerusalem, and they killed all the people’s leaders. They sent everything they captured to their king in Damascus.{i}"
+     "text": "At the turn of the year an Aramean army came against Joash. They entered Judah and Jerusalem, killed all the leaders of the people, and sent all their plunder to the king of Damascus."
     },
     {
      "v": 24,
-     "text": "Aram’s army was small, but Yahweh let it defeat Judah’s far bigger army. This was because Judah had deserted Yahweh, the God their forefathers knew. In this way, Joash was punished."
+     "text": "The Aramean army had come with only a few men, but Yahweh handed a very large army over to them because the people had abandoned Yahweh, the God of their ancestors. The Arameans carried out judgments against Joash."
     },
     {
      "v": 25,
-     "text": "The Arameans pulled back, leaving Joash badly wounded. Then his own officials made a plot to kill him, because he had murdered the son of Jehoiada the priest. While Joash lay on his bed, they struck him dead. His grave was in David’s City, though he was left out of the tombs of the kings.{j}"
+     "text": "They withdrew, leaving Joash severely stricken. His servants conspired against him because of the blood of the sons of Jehoiada the priest. They killed him on his bed. He was buried in David’s city, but not in the royal tombs.{b}"
     },
     {
      "v": 26,
-     "text": "The men who plotted against him were Zabad and Jehozabad. Zabad’s mother, Shimeath, was an Ammonite woman. Jehozabad’s mother, Shimrith, was a Moabite woman.{k}"
+     "text": "The conspirators were Zabad son of Shimeath the Ammonite and Jehozabad son of Shimrith the Moabite."
     },
     {
      "v": 27,
-     "text": "What happened to Joash’s sons, the many warnings spoken against him, and how he rebuilt God’s temple are all recorded in the notes on the book of the kings. After him the crown passed to his son Amaziah.{l}"
+     "text": "The account in the Book of the Kings records his sons, the numerous pronouncements concerning him, and the work on the foundation of God’s house. His son Amaziah became king in his place.{c}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "24:1",
-     "text": "Joash is also called Jehoash. See 18:25. Zibiah means “gazelle.” Verses 1-14 are much like 2 Kings 12:1-16, which tells about the collection a bit differently."
+     "ref": "24:6",
+     "text": "The Hebrew connects the levy with Moses, the assembly, and the tent of the testimony; it does not describe how it was administered in Moses’ day."
     },
     {
      "m": "b",
-     "ref": "24:4",
-     "text": "The Hebrew says “it was in the heart of Joash.”"
+     "ref": "24:25",
+     "text": "The pinned Hebrew says ‘sons’ in the plural, though only Zechariah’s death is narrated above."
     },
     {
      "m": "c",
-     "ref": "24:6",
-     "text": "See Exodus 30:12-16. That tax was half a shekel, about one-fifth of an ounce of silver."
-    },
-    {
-     "m": "d",
-     "ref": "24:7",
-     "text": "The Hebrew says “her sons,” which may mean her followers. Or “had torn down God’s temple.”"
-    },
-    {
-     "m": "e",
-     "ref": "24:14",
-     "text": "The Hebrew word means small pans used for incense. 2 Kings 12:13 says the money was not used for such objects. Chronicles may mean the money left over after the repairs."
-    },
-    {
-     "m": "f",
-     "ref": "24:15",
-     "text": "Jehoiada lived longer than Moses or Aaron."
-    },
-    {
-     "m": "g",
-     "ref": "24:20",
-     "text": "The Hebrew says “God’s Spirit clothed itself with Zechariah” (see Judges 6:34). For Zechariah, see 17:7. Jesus seems to speak of this murder in Matthew 23:35 and Luke 11:51. Matthew calls him “son of Barachiah” (see Zechariah 1:1)."
-    },
-    {
-     "m": "h",
-     "ref": "24:22",
-     "text": "Or “May Yahweh see and get justice.” See 2 Kings 12:17-18, which tells of Aram’s threat and the payment Joash made."
-    },
-    {
-     "m": "i",
-     "ref": "24:23",
-     "text": "The Hebrew says “at the turn of the year,” meaning spring, when kings went to war (1 Chronicles 20:1)."
-    },
-    {
-     "m": "j",
-     "ref": "24:25",
-     "text": "The Hebrew says “sons.” The Greek translation reads “son.” 2 Kings 12:20-21 says he died at the house of Millo."
-    },
-    {
-     "m": "k",
-     "ref": "24:26",
-     "text": "Zabad means “he has given.” 2 Kings 12:21 calls him Jozacar, “Yahweh has remembered.” Shimeath means “hearing.” For Jehozabad, see 17:18. Shimrith means “guard.” 2 Kings 12:21 has Shomer, a man’s name that also means “guard.” Kings does not say the mothers were from Ammon and Moab."
-    },
-    {
-     "m": "l",
      "ref": "24:27",
-     "text": "Hebrew copies spell the word for “many” in two slightly different ways. Amaziah means “Yahweh is strong.”"
+     "text": "The Hebrew term rendered ‘pronouncements’ can also refer to a burden or levy."
     }
-   ],
-   "subheads": {
-    "1": "Joash Repairs the Temple",
-    "15": "Joash Turns Away",
-    "23": "Joash’s Downfall"
-   }
+   ]
   },
   {
    "n": 25,
    "paras": [
     1,
+    3,
     5,
+    7,
     11,
     14,
     17,
+    20,
     25
    ],
    "verses": [
     {
      "v": 1,
-     "text": "At twenty-five Amaziah took the throne. Jerusalem was his royal city for twenty-nine years. Jehoaddan, a woman of Jerusalem, was his mother.{a}"
+     "text": "Amaziah was twenty-five years old when he became king, and he reigned twenty-nine years in Jerusalem. His mother was Jehoaddan of Jerusalem."
     },
     {
      "v": 2,
-     "text": "He did what Yahweh saw as right, but his heart was not fully devoted."
+     "text": "He did what was right in Yahweh’s eyes, but not with his whole heart."
     },
     {
      "v": 3,
-     "text": "As soon as he had a firm grip on the kingdom, he put to death the servants who had assassinated the king, his father."
+     "text": "When he had secured control of the kingdom, he put to death the servants who had struck down his father the king."
     },
     {
      "v": 4,
-     "text": "But he spared the killers’ children. He obeyed what is written in the Law, in Moses’ book, where Yahweh commanded: “No father is to be executed for his son’s crime, and no son for his father’s crime. Each one pays with his life only for his own sin.”{b}"
+     "text": "But he did not kill their children. He followed what is written in the instruction in the Book of Moses, where Yahweh commanded, “Parents must not be put to death for their children, nor children for their parents. Each must die for their own sin.”"
     },
     {
      "v": 5,
-     "text": "Amaziah called the men of Judah together. He arranged all of Judah and Benjamin by family clans and placed officers over groups of a thousand and groups of a hundred. He counted the men aged twenty and older. There were 300,000 of the best fighters, ready for war and skilled with spear and shield."
+     "text": "Amaziah assembled Judah, assigning all Judah and Benjamin by ancestral houses under commanders of thousands and hundreds. He registered those twenty years old or older and found three hundred thousand selected men fit for military service and armed with spears and large shields."
     },
     {
      "v": 6,
-     "text": "On top of that, he paid about three and three-quarter tons of silver to hire a hundred thousand of Israel’s mighty warriors.{c}"
+     "text": "He hired one hundred thousand capable warriors from Israel for one hundred talents of silver."
     },
     {
      "v": 7,
-     "text": "That is when a man of God arrived with a warning. “O king,” he said, “do not let Israel’s army march with you. Yahweh is not with Israel, not with any of those Ephraimites."
+     "text": "But a man of God came to him and said, “O king, do not let Israel’s army go with you, because Yahweh is not with Israel, with any of the Ephraimites."
     },
     {
      "v": 8,
-     "text": "Even if you go and fight bravely, God will make you fall before your enemy. God has the power both to help and to bring down.”{d}"
+     "text": "If you do go, make yourself strong for battle, but God will bring you down before the enemy. God has the power to help and to bring down.”{a}"
     },
     {
      "v": 9,
-     "text": "Amaziah questioned the man of God: “And my hundred talents? I’ve already handed them to Israel’s troops!” “Yahweh can repay you many times over,” came the reply."
+     "text": "Amaziah asked the man of God, “What about the hundred talents I gave Israel’s troops?” The man of God replied, “Yahweh can give you much more than that.”"
     },
     {
      "v": 10,
-     "text": "So Amaziah dismissed the troops who had come from Ephraim and sent them home. Judah’s treatment made them furious, and they went home burning with rage."
+     "text": "So Amaziah dismissed the troops who had come to him from Ephraim and sent them home. They were furious at Judah and returned home in a rage."
     },
     {
      "v": 11,
-     "text": "Then Amaziah gathered his courage and led his army out. At the Valley of Salt they cut down ten thousand Seirites.{e}"
+     "text": "Amaziah took courage, led his people to the Valley of Salt, and struck down ten thousand men of Seir."
     },
     {
      "v": 12,
-     "text": "Judah’s army also captured ten thousand men alive. They took them to the top of a cliff and threw them off, and every one of them was dashed to pieces.{f}"
+     "text": "The men of Judah captured another ten thousand alive and threw them from the top of a cliff. None survived."
     },
     {
      "v": 13,
-     "text": "Meanwhile the hired troops Amaziah had sent home, the ones he would not let fight with him, attacked Judah’s towns. They raided everything from Samaria to Beth-horon, leaving three thousand dead and hauling away great heaps of loot.{g}"
+     "text": "Meanwhile, the soldiers Amaziah had sent away instead of taking them into battle raided Judah’s towns from Samaria to Beth-horon. They killed three thousand people and seized much plunder."
     },
     {
      "v": 14,
-     "text": "After Amaziah came back from slaughtering the Edomites, he brought along the gods of Seir’s people. He set them up as his own gods, bowed to them and burned incense for them."
+     "text": "When Amaziah returned from defeating the Edomites, he brought back the gods of the people of Seir and set them up as his own gods. He bowed before them and burned offerings to them."
     },
     {
      "v": 15,
-     "text": "This made Yahweh burn with anger against Amaziah. He sent a prophet, who asked him, “Why would you turn to these people’s gods? Those gods failed to rescue their own nation from your hand!”"
+     "text": "Yahweh was angry with Amaziah and sent a prophet to him. The prophet asked, “Why have you sought this people’s gods when they could not save their own people from your hand?”"
     },
     {
      "v": 16,
-     "text": "While the prophet was still speaking, the king cut him off. “When did we make you a royal adviser? Stop! Do you want to be killed?” So the prophet fell silent, though not before adding, “It’s clear to me now: God plans to destroy you. You did this, and you would not take my advice.”{h}"
+     "text": "While the prophet was speaking, Amaziah answered, “Did we appoint you as the king’s adviser? Stop! Why should you be struck down?” The prophet stopped, but said, “I know God has resolved to destroy you, because you did this and would not listen to my advice.”"
     },
     {
      "v": 17,
-     "text": "Amaziah, Judah’s king, talked it over with his advisers. Then he sent a challenge to Israel’s king Joash, the son of Jehoahaz and grandson of Jehu. “Come,” he said, “let’s face each other in battle.”{i}"
+     "text": "After taking counsel, King Amaziah of Judah sent this message to King Joash of Israel, son of Jehoahaz and grandson of Jehu: “Come, let us meet face to face.”"
     },
     {
      "v": 18,
-     "text": "But Joash, Israel’s king, sent back this answer to Amaziah, Judah’s king: “Once a thornbush in Lebanon sent word to a cedar in Lebanon. ‘Let your daughter marry my son,’ it said. But then a wild animal of Lebanon came along and stomped the thornbush flat.{j}"
+     "text": "King Joash of Israel sent back this answer to King Amaziah of Judah: “A thornbush in Lebanon sent word to a cedar in Lebanon, ‘Give your daughter to my son as his wife.’ But a wild animal in Lebanon passed by and trampled the thornbush."
     },
     {
      "v": 19,
-     "text": "You keep saying, ‘Look, I beat Edom!’ Now you are proud and want to brag. Stay at home! Why ask for trouble? It will only bring you down, and Judah will fall with you.”{k}"
+     "text": "You say, ‘Look, I defeated Edom!’ and your heart has lifted you up to seek honor. Stay home. Why stir up trouble that will bring you down, and Judah with you?”"
     },
     {
      "v": 20,
-     "text": "Amaziah would not listen. God was behind this, because he planned to hand Judah over to their enemies. They had gone after Edom’s gods."
+     "text": "But Amaziah would not listen. This came from God, so the people would be handed over because they had sought Edom’s gods."
     },
     {
      "v": 21,
-     "text": "So King Joash of Israel marched out, and the two kings faced off in battle at Beth-shemesh in Judah.{l}"
+     "text": "So King Joash of Israel went up, and he and King Amaziah of Judah met face to face at Beth-shemesh in Judah."
     },
     {
      "v": 22,
-     "text": "Israel crushed Judah’s army, and every soldier of Judah ran home."
+     "text": "Judah was defeated by Israel, and everyone fled to their homes."
     },
     {
      "v": 23,
-     "text": "At Beth-shemesh, Joash, Israel’s king, captured Amaziah, Judah’s king, the son of Joash and grandson of Jehoahaz. Joash brought him to Jerusalem. He knocked down a section of the city wall six hundred feet long, all the way from Ephraim Gate over to Corner Gate.{m}"
+     "text": "King Joash of Israel captured King Amaziah of Judah, son of Joash and grandson of Jehoahaz, at Beth-shemesh and brought him to Jerusalem. He broke down four hundred cubits of Jerusalem’s wall, from the Ephraim Gate to the Corner Gate."
     },
     {
      "v": 24,
-     "text": "He grabbed all the gold and silver and every object he found in God’s temple, which Obed-edom’s family looked after. He took the palace treasures and some hostages too. Then he went back to Samaria.{n}"
+     "text": "He took all the gold and silver and all the vessels in God’s house in the care of Obed-edom, the treasures of the royal palace, and hostages. Then he returned to Samaria."
     },
     {
      "v": 25,
-     "text": "Amaziah son of Joash, Judah’s king, outlived Israel’s king Joash son of Jehoahaz by fifteen years."
+     "text": "Amaziah son of Joash, king of Judah, lived fifteen years after the death of Joash son of Jehoahaz, king of Israel."
     },
     {
      "v": 26,
-     "text": "Everything else Amaziah did, from first to last, is written in the book about the kings of Judah and Israel."
+     "text": "The rest of Amaziah’s deeds, from first to last, are recorded in the Book of the Kings of Judah and Israel."
     },
     {
      "v": 27,
-     "text": "From the time Amaziah stopped following Yahweh, people in Jerusalem plotted against him. He escaped to Lachish, yet the plotters had men chase him down and kill him in that town.{o}"
+     "text": "From the time Amaziah turned away from Yahweh, there was a conspiracy against him in Jerusalem. He fled to Lachish, but his enemies sent men after him to Lachish and killed him there."
     },
     {
      "v": 28,
-     "text": "They carried his body back on horses and buried him with his forefathers in Judah’s city.{p}"
+     "text": "They brought him back on horseback and buried him with his ancestors in the City of Judah.{b}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "25:1",
-     "text": "For Amaziah, see 24:27. Jehoaddan means “Yahweh is delight.” Verses 1-4 are much like 2 Kings 14:1-6. Verses 17-28 are much like 2 Kings 14:8-20."
+     "ref": "25:8",
+     "text": "The Hebrew is abrupt. It links Amaziah’s going into battle with defeat without an explicit change to a negative condition in the pinned text."
     },
     {
      "m": "b",
-     "ref": "25:4",
-     "text": "See Deuteronomy 24:16."
-    },
-    {
-     "m": "c",
-     "ref": "25:6",
-     "text": "The Hebrew says “a hundred talents.” A talent weighed about 75 pounds. So this was about 7,500 pounds of silver. Verses 5-16 are not in Kings."
-    },
-    {
-     "m": "d",
-     "ref": "25:8",
-     "text": "The Hebrew here is hard to understand. Some read it, “If you go thinking you are strong for battle, God will make you fall.”"
-    },
-    {
-     "m": "e",
-     "ref": "25:11",
-     "text": "The Valley of Salt was probably south of the Dead Sea. 2 Kings 14:7 says Amaziah also captured Sela, a name meaning “rock.”"
-    },
-    {
-     "m": "f",
-     "ref": "25:12",
-     "text": "The Hebrew word for “cliff” is sela, which may point to Sela, Edom’s mountain fortress (2 Kings 14:7)."
-    },
-    {
-     "m": "g",
-     "ref": "25:13",
-     "text": "Beth-horon means “house of the hollow.”"
-    },
-    {
-     "m": "h",
-     "ref": "25:16",
-     "text": "The Hebrew word for “advice” or “adviser” is used several times in verses 16-17, a word play."
-    },
-    {
-     "m": "i",
-     "ref": "25:17",
-     "text": "Joash, Israel’s king, is also called Jehoash. For Jehoahaz, see 21:17. For Jehu, see 19:2. Hebrew copies have an extra word here that is written and read slightly differently."
-    },
-    {
-     "m": "j",
-     "ref": "25:18",
-     "text": "Lebanon means “white,” because of its snowy mountain tops."
-    },
-    {
-     "m": "k",
-     "ref": "25:19",
-     "text": "The Hebrew says “You say, ‘Look, you have struck Edom.’” See 2 Kings 14:10."
-    },
-    {
-     "m": "l",
-     "ref": "25:21",
-     "text": "Beth-shemesh means “house of the sun.”"
-    },
-    {
-     "m": "m",
-     "ref": "25:23",
-     "text": "The Hebrew says “four hundred cubits.” A cubit was about eighteen inches."
-    },
-    {
-     "m": "n",
-     "ref": "25:24",
-     "text": "Obed-edom means “servant of Edom.” His family were gatekeepers (1 Chronicles 26:15). Kings does not mention this detail (verse 24)."
-    },
-    {
-     "m": "o",
-     "ref": "25:27",
-     "text": "The meaning of Lachish is not known."
-    },
-    {
-     "m": "p",
      "ref": "25:28",
-     "text": "The Greek translation and 2 Kings 14:20 say “in David’s City.”"
+     "text": "The pinned Hebrew reads ‘City of Judah,’ not ‘City of David.’"
     }
-   ],
-   "subheads": {
-    "1": "Amaziah Rules Judah",
-    "5": "Amaziah Sends Hired Soldiers Home",
-    "11": "Victory over Edom",
-    "14": "Amaziah Worships Edom’s Gods",
-    "17": "Israel Defeats Judah",
-    "25": "Amaziah’s End"
-   }
+   ]
   },
   {
    "n": 26,
