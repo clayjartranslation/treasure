@@ -2,7 +2,7 @@
  "id": "1-chronicles",
  "name": "1 Chronicles",
  "division": "Old Testament",
- "sourceNote": "1 Chronicles reader 1–25: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Chr.xml. This verified translation covers WLC chapters 1–25, in 825 existing reader records. WLC 5:1–26 stays at reader 5:1–26; WLC 5:27–41 corresponds to reader 6:1–15, and WLC 6:1–66 to reader 6:16–81. WLC 12:4–5 are retained together at reader 12:4; WLC 12:6–41 maps to reader 12:5–40. Other verified source and reader coordinates agree. The source workflow for reader chapters 26–29 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "1 Chronicles reader 1–29: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Chr.xml. This verified translation covers WLC chapters 1–29, in 942 existing reader records. WLC 5:1–26 stays at reader 5:1–26; WLC 5:27–41 corresponds to reader 6:1–15, and WLC 6:1–66 to reader 6:16–81. WLC 12:4–5 are retained together at reader 12:4; WLC 12:6–41 maps to reader 12:5–40. Other verified source and reader coordinates agree. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -151,6 +151,26 @@
    {
     "source": "25:1–31",
     "reader": "25:1–31",
+    "verseOffset": 0
+   },
+   {
+    "source": "26:1–32",
+    "reader": "26:1–32",
+    "verseOffset": 0
+   },
+   {
+    "source": "27:1–34",
+    "reader": "27:1–34",
+    "verseOffset": 0
+   },
+   {
+    "source": "28:1–21",
+    "reader": "28:1–21",
+    "verseOffset": 0
+   },
+   {
+    "source": "29:1–30",
+    "reader": "29:1–30",
     "verseOffset": 0
    }
   ]
@@ -4555,884 +4575,616 @@
    "n": 26,
    "paras": [
     1,
+    4,
+    9,
     12,
+    14,
+    19,
     20,
+    23,
+    26,
     29
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Here are the groups of gatekeepers. From Korah’s family came Meshelemiah, Kore’s son, one of Asaph’s descendants.{a}"
+     "text": "The gatekeepers were arranged in divisions. From the Korahites came Meshelemiah son of Kore, of Asaph’s descendants.{a}"
     },
     {
      "v": 2,
-     "text": "Meshelemiah’s oldest son was Zechariah. Jediael came second, Zebadiah third, Jathniel fourth,{b}"
+     "text": "Meshelemiah’s sons were Zechariah the firstborn, Jediael second, Zebadiah third, and Jathniel fourth,"
     },
     {
      "v": 3,
-     "text": "Elam fifth, Jehohanan sixth and Eliehoenai seventh.{c}"
+     "text": "Elam fifth, Jehohanan sixth, and Eliehoenai seventh."
     },
     {
      "v": 4,
-     "text": "Obed-edom’s oldest son was Shemaiah. Jehozabad came second, Joah third, Sachar fourth, Nethanel fifth,{d}"
+     "text": "Obed-edom’s sons were Shemaiah the firstborn, Jehozabad second, Joah third, Sacar fourth, and Nethanel fifth,"
     },
     {
      "v": 5,
-     "text": "Ammiel sixth, Issachar seventh and Peullethai eighth. God had truly blessed Obed-edom.{e}"
+     "text": "Ammiel sixth, Issachar seventh, and Peullethai eighth, for God had blessed Obed-edom."
     },
     {
      "v": 6,
-     "text": "Shemaiah, Obed-edom’s son, became the father of sons who rose to lead their family, because they were very able men."
+     "text": "Sons were also born to his son Shemaiah. They became leaders of their ancestral house, because they were capable men."
     },
     {
      "v": 7,
-     "text": "Othni, Rephael, Obed and Elzabad were born to Shemaiah. Two relatives of theirs, Elihu and Semachiah, were strong men too.{f}"
+     "text": "Shemaiah’s sons were Othni, Rephael, Obed, and Elzabad. His kinsmen Elihu and Semachiah were capable men."
     },
     {
      "v": 8,
-     "text": "Every one of these came from Obed-edom’s family. Together with their sons and relatives, they were capable men, strong enough for the work. Obed-edom’s family had 62 of them."
+     "text": "All these belonged to Obed-edom’s family. They, their sons, and their kin were strong, capable men for the work, sixty-two in all."
     },
     {
      "v": 9,
-     "text": "Meshelemiah’s family had 18 sons and relatives, all of them capable men."
+     "text": "Meshelemiah’s sons and kin numbered eighteen capable men."
     },
     {
      "v": 10,
-     "text": "Hosah, from Merari’s family, had sons too. Shimri was made the leader. He was not the oldest, but his father put him in charge.{g}"
+     "text": "Hosah, from Merari’s family, had sons. Shimri was chief, although he was not the firstborn, because his father made him chief."
     },
     {
      "v": 11,
-     "text": "Hilkiah came second, Tebaliah third and Zechariah fourth. Hosah’s sons and relatives numbered 13 in all.{h}"
+     "text": "Hilkiah was second, Tebaliah third, and Zechariah fourth. Hosah’s sons and kin numbered thirteen in all."
     },
     {
      "v": 12,
-     "text": "These groups of gatekeepers, led by their chief men, had duties at Yahweh’s house, just as their relatives did."
+     "text": "These divisions of gatekeepers, organized under their leaders, had duties alongside their kin in the service of Yahweh’s house."
     },
     {
      "v": 13,
-     "text": "Family by family, they drew lots to decide which gate each would guard. Small families and large ones were treated alike."
+     "text": "They cast lots for each gate by ancestral house, the least as well as the greatest."
     },
     {
      "v": 14,
-     "text": "Shelemiah won the lot for the East Gate. Then they drew lots for his son Zechariah, a man who gave wise advice, and he got the North Gate.{i}"
+     "text": "The lot for the east fell to Shelemiah. They cast lots for his son Zechariah, a discerning counselor, and his lot came out for the north.{b}"
     },
     {
      "v": 15,
-     "text": "Obed-edom drew the South Gate, and his sons drew the storehouse.{j}"
+     "text": "The south fell to Obed-edom, and the storehouse to his sons."
     },
     {
      "v": 16,
-     "text": "Shuppim and Hosah got the West Gate and the Shallecheth Gate on the road that climbs the hill. The guards took turns, one after another.{k}"
+     "text": "The west fell to Shuppim and Hosah, with the Shallecheth Gate on the road going up. One watch stood opposite the other."
     },
     {
      "v": 17,
-     "text": "Each day six Levites kept watch on the east side, while four stood guard to the north and four more to the south. Two at a time watched each storehouse."
+     "text": "On the east were six Levites; on the north, four a day; on the south, four a day; and at the storehouse, two at each post."
     },
     {
      "v": 18,
-     "text": "At the courtyard on the west side, four guarded the road and two guarded the courtyard.{l}"
+     "text": "At the Parbar on the west, four were at the road and two at the Parbar itself.{c}"
     },
     {
      "v": 19,
-     "text": "These were the groups of gatekeepers who came from the families of Korah and Merari."
+     "text": "These were the divisions of gatekeepers from the Korahites and the descendants of Merari."
     },
     {
      "v": 20,
-     "text": "Other Levites, led by Ahijah, took charge of the treasure rooms of God’s house and the rooms where gifts given to God were stored.{m}"
+     "text": "Of the Levites, Ahijah was responsible for the treasuries of God’s house and the treasuries of the dedicated gifts."
     },
     {
      "v": 21,
-     "text": "Ladan was a Gershonite, and his descendants led families. Jehieli was one of these leaders.{n}"
+     "text": "Of the descendants of Ladan, a Gershonite, Jehieli headed one of Ladan’s ancestral houses."
     },
     {
      "v": 22,
-     "text": "Jehieli’s sons, Zetham and his brother Joel, looked after the treasure rooms of Yahweh’s house."
+     "text": "Jehieli’s sons Zetham and his brother Joel were responsible for the treasuries of Yahweh’s house."
     },
     {
      "v": 23,
-     "text": "Other leaders came from the families of Amram, Izhar, Hebron and Uzziel."
+     "text": "The register also includes the Amramites, Izharites, Hebronites, and Uzzielites."
     },
     {
      "v": 24,
-     "text": "Shebuel, a descendant of Moses’ son Gershom, was the chief officer over the treasure rooms."
+     "text": "Shebuel son of Gershom, son of Moses, was chief over the treasuries."
     },
     {
      "v": 25,
-     "text": "His relatives came through Eliezer. Eliezer’s son was Rehabiah, and after him came Jeshaiah, Joram, Zichri and Shelomoth.{o}"
+     "text": "His relatives through Eliezer were Eliezer’s son Rehabiah, his son Jeshaiah, his son Joram, his son Zichri, and his son Shelomith."
     },
     {
      "v": 26,
-     "text": "Shelomoth and his relatives took care of all the treasures set apart for God. These had been given by King David, the family leaders, the commanders of thousands and of hundreds, and the other army officers.{p}"
+     "text": "Shelomith and his relatives were responsible for all the treasuries of dedicated gifts set apart by King David, the ancestral heads, commanders of thousands and hundreds, and army chiefs."
     },
     {
      "v": 27,
-     "text": "From the things they had captured in battle, they gave some to God to help repair and keep up Yahweh’s house."
+     "text": "They dedicated some of the spoils taken in battle to maintain Yahweh’s house."
     },
     {
      "v": 28,
-     "text": "Shelomoth and his relatives also cared for everything given to God by Samuel the seer, by Saul, the son of Kish, and by Ner’s son Abner and Zeruiah’s son Joab. All the holy gifts were in their care.{q}"
+     "text": "Everything dedicated by Samuel the seer, Saul son of Kish, Abner son of Ner, and Joab son of Zeruiah, and all other dedicated gifts, were under Shelomith and his kin."
     },
     {
      "v": 29,
-     "text": "From Izhar’s family, Chenaniah and his sons were given work away from the temple. They served Israel as officers and judges.{r}"
+     "text": "Of the Izharites, Chenaniah and his sons were assigned duties outside the sanctuary over Israel as officers and judges."
     },
     {
      "v": 30,
-     "text": "From Hebron’s family, Hashabiah and 1,700 of his relatives, all capable men, were given oversight of the Israelites living on the western side of the Jordan River. They handled all of Yahweh’s work there and also the king’s business.{s}"
+     "text": "Of the Hebronites, Hashabiah and his kin, seventeen hundred capable men, oversaw Israel west of the Jordan in all matters concerning Yahweh’s work and the king’s service."
     },
     {
      "v": 31,
-     "text": "Jerijah was the leader of Hebron’s family, according to their family records. In the fortieth year that David was king, a search was made in the records. Strong, able men from Hebron’s family were found living at Jazer in Gilead.{t}"
+     "text": "Jerijah was chief of the Hebronites by their family lines. In the fortieth year of David’s reign their records were searched, and capable men were found among them at Jazer in Gilead."
     },
     {
      "v": 32,
-     "text": "Jerijah had 2,700 relatives who were capable men and family leaders. King David gave them authority over the Reubenites, the Gadites, and the people of East Manasseh. They took care of everything that had to do with God and with the king."
+     "text": "Jerijah’s kin numbered twenty-seven hundred capable men, ancestral heads. King David appointed them over Reuben, Gad, and the half-tribe of Manasseh in every matter concerning God and the king."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "26:1",
-     "text": "Meshelemiah, called Shelemiah in verse 14, means “Yahweh pays back.” “Asaph” may be a copying mistake for Ebiasaph (9:19)."
+     "text": "This list says Asaph. Earlier passages give a differently formed genealogy for the Korahite gatekeepers; the present wording is retained."
     },
     {
      "m": "b",
-     "ref": "26:2",
-     "text": "Jathniel means “God gives.”"
+     "ref": "26:14",
+     "text": "The text names Meshelemiah in the earlier list and Shelemiah here."
     },
     {
      "m": "c",
-     "ref": "26:3",
-     "text": "Jehohanan means “Yahweh is kind.” Eliehoenai means “my eyes look to Yahweh.”"
-    },
-    {
-     "m": "d",
-     "ref": "26:4",
-     "text": "Jehozabad means “Yahweh has given.” Sachar means “reward.”"
-    },
-    {
-     "m": "e",
-     "ref": "26:5",
-     "text": "Ammiel means “God is my relative.” Peullethai means “Yahweh’s payment.” Compare 13:14."
-    },
-    {
-     "m": "f",
-     "ref": "26:7",
-     "text": "Othni may mean “my strength.” Rephael means “God heals.” Semachiah means “Yahweh holds up.”"
-    },
-    {
-     "m": "g",
-     "ref": "26:10",
-     "text": "Shimri means “Yahweh guards.”"
-    },
-    {
-     "m": "h",
-     "ref": "26:11",
-     "text": "Tebaliah means “Yahweh has dipped.”"
-    },
-    {
-     "m": "i",
-     "ref": "26:14",
-     "text": "Shelemiah is the same man as Meshelemiah in verse 1."
-    },
-    {
-     "m": "j",
-     "ref": "26:15",
-     "text": "The Hebrew says “house of gatherings.”"
-    },
-    {
-     "m": "k",
-     "ref": "26:16",
-     "text": "The name Shuppim may be a copying mistake repeating the last Hebrew word of verse 15. Shallecheth means “throwing out.”"
-    },
-    {
-     "m": "l",
      "ref": "26:18",
-     "text": "The meaning of the Hebrew word for “courtyard,” parbar, is not certain. It may mean a porch with columns."
-    },
-    {
-     "m": "m",
-     "ref": "26:20",
-     "text": "The Septuagint says “their relatives” instead of “Ahijah.”"
-    },
-    {
-     "m": "n",
-     "ref": "26:21",
-     "text": "Jehieli is a family name that comes from Jehiel (23:8)."
-    },
-    {
-     "m": "o",
-     "ref": "26:25",
-     "text": "Joram means “Yahweh is lifted up.”"
-    },
-    {
-     "m": "p",
-     "ref": "26:26",
-     "text": "Some Hebrew copies spell the name Shelomith."
-    },
-    {
-     "m": "q",
-     "ref": "26:28",
-     "text": "Abner means “father of light.” Samuel may mean “name of God” or “heard by God.”"
-    },
-    {
-     "m": "r",
-     "ref": "26:29",
-     "text": "Chenaniah means “Yahweh makes firm.”"
-    },
-    {
-     "m": "s",
-     "ref": "26:30",
-     "text": "The Hebrew says “beyond the Jordan westward,” that is, west of the Jordan."
-    },
-    {
-     "m": "t",
-     "ref": "26:31",
-     "text": "Jerijah, called Jeriah in 23:19, means “Yahweh sees.” Jazer means “he helps.”"
+     "text": "Parbar is an obscure designation for a feature or place at the west side. Its precise form is uncertain."
     }
    ],
    "subheads": {
-    "1": "The Gatekeepers",
-    "12": "Gate Duties",
-    "20": "The Treasurers",
-    "29": "Officials and Judges"
+    "1": "The Gatekeeper Divisions",
+    "12": "Gatekeeper Assignments",
+    "20": "The Treasuries",
+    "29": "Officers and Judges"
    }
   },
   {
    "n": 27,
    "paras": [
     1,
+    2,
+    7,
     16,
+    23,
     25,
     32
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Below are the Israelites who served the king: family heads, leaders over units of a thousand or a hundred, and their officers. They were in charge of the army groups that took turns on duty, one group each month all year long. Every group had 24,000 men.{a}"
+     "text": "This is the register of the Israelites who served the king in the divisions: the ancestral heads, commanders of thousands and hundreds, and their officers. Each division came on duty and went off duty in its month, throughout the year. Each numbered twenty-four thousand."
     },
     {
      "v": 2,
-     "text": "Jashobeam, Zabdiel’s son, led the group on duty in the first month, March to April. His group had 24,000 men.{b}"
+     "text": "Jashobeam son of Zabdiel led the first division for the first month. His division numbered twenty-four thousand."
     },
     {
      "v": 3,
-     "text": "He came from Perez’s family. He was chief over all the army officers who served that first month."
+     "text": "He was a descendant of Perez and was chief of all the army commanders for the first month."
     },
     {
      "v": 4,
-     "text": "Dodai from Ahoah led the group for the second month, April to May. Mikloth was its chief officer. That group also had 24,000 men.{c}"
+     "text": "Dodai the Ahohite was over the division for the second month, and Mikloth was its leader. The division numbered twenty-four thousand.{a}"
     },
     {
      "v": 5,
-     "text": "Benaiah led the group for the third month, May to June. His father was Jehoiada, the chief priest. Benaiah’s group had 24,000 men.{d}"
+     "text": "The third army commander, for the third month, was Benaiah son of Jehoiada the priest. He was chief over a division of twenty-four thousand."
     },
     {
      "v": 6,
-     "text": "Benaiah was a mighty fighter, one of the Thirty, and he commanded them. His son Ammizabad was in charge of his group.{e}"
+     "text": "This was Benaiah, a warrior of the Thirty and a commander over them. His son Ammizabad was over his division."
     },
     {
      "v": 7,
-     "text": "Asahel, Joab’s brother, led the group for the fourth month, June to July. His son Zebadiah took his place after him. There were 24,000 in his group.{f}"
+     "text": "The fourth, for the fourth month, was Asahel, Joab’s brother. His son Zebadiah followed him. His division numbered twenty-four thousand."
     },
     {
      "v": 8,
-     "text": "Shamhuth from Izrah led the group for the fifth month, July to August. He had 24,000 men.{g}"
+     "text": "The fifth commander, for the fifth month, was Shamhuth the Izrahite. His division numbered twenty-four thousand."
     },
     {
      "v": 9,
-     "text": "For the sixth month, August to September, the leader was Ira, Ikkesh’s son, from Tekoa. He had 24,000 men."
+     "text": "The sixth, for the sixth month, was Ira son of Ikkesh of Tekoa. His division numbered twenty-four thousand."
     },
     {
      "v": 10,
-     "text": "For the seventh month, September to October, the leader was Helez from Pelon, of Ephraim’s tribe. He had 24,000 men."
+     "text": "The seventh, for the seventh month, was Helez the Pelonite, of Ephraim’s descendants. His division numbered twenty-four thousand."
     },
     {
      "v": 11,
-     "text": "For the eighth month, October to November, the leader was Sibbecai from Hushah, of Zerah’s family. He had 24,000 men.{h}"
+     "text": "The eighth, for the eighth month, was Sibbecai the Hushathite, of Zerah’s line. His division numbered twenty-four thousand."
     },
     {
      "v": 12,
-     "text": "For the ninth month, November to December, the leader was Abiezer from Anathoth, of Benjamin’s tribe. He had 24,000 men."
+     "text": "The ninth, for the ninth month, was Abiezer of Anathoth, a Benjamite. His division numbered twenty-four thousand."
     },
     {
      "v": 13,
-     "text": "For the tenth month, December to January, the leader was Maharai from Netophah, of Zerah’s family. He had 24,000 men."
+     "text": "The tenth, for the tenth month, was Maharai the Netophathite, of Zerah’s line. His division numbered twenty-four thousand."
     },
     {
      "v": 14,
-     "text": "For the eleventh month, January to February, the leader was Benaiah from Pirathon, of Ephraim’s tribe. He had 24,000 men."
+     "text": "The eleventh, for the eleventh month, was Benaiah of Pirathon, of Ephraim’s descendants. His division numbered twenty-four thousand."
     },
     {
      "v": 15,
-     "text": "For the twelfth month, February to March, the leader was Heldai from Netophah, of Othniel’s family. He had 24,000 men.{i}"
+     "text": "The twelfth, for the twelfth month, was Heldai the Netophathite, of Othniel’s line. His division numbered twenty-four thousand."
     },
     {
      "v": 16,
-     "text": "These men were the officers over Israel’s tribes. Zichri’s son Eliezer led Reuben. Maacah’s son Shephatiah led Simeon.{j}"
+     "text": "These were the chiefs over Israel’s tribes: for Reuben, Eliezer son of Zichri; for Simeon, Shephatiah son of Maacah;"
     },
     {
      "v": 17,
-     "text": "Kemuel’s son Hashabiah led Levi. Zadok led Aaron’s family.{k}"
+     "text": "for Levi, Hashabiah son of Kemuel; for Aaron’s family, Zadok;"
     },
     {
      "v": 18,
-     "text": "Elihu, one of David’s brothers, led Judah. Michael’s son Omri led Issachar.{l}"
+     "text": "for Judah, Elihu, one of David’s brothers; for Issachar, Omri son of Michael;"
     },
     {
      "v": 19,
-     "text": "Obadiah’s son Ishmaiah led Zebulun. Azriel’s son Jerimoth led Naphtali.{m}"
+     "text": "for Zebulun, Ishmaiah son of Obadiah; for Naphtali, Jeremoth son of Azriel;"
     },
     {
      "v": 20,
-     "text": "Azaziah’s son Hoshea led Ephraim. Pedaiah’s son Joel led the western half of Manasseh.{n}"
+     "text": "for Ephraim, Hoshea son of Azaziah; for the half-tribe of Manasseh, Joel son of Pedaiah;"
     },
     {
      "v": 21,
-     "text": "Zechariah’s son Iddo led the half of Manasseh living in Gilead. Abner’s son Jaasiel led Benjamin.{o}"
+     "text": "for the half of Manasseh in Gilead, Iddo son of Zechariah; for Benjamin, Jaasiel son of Abner;"
     },
     {
      "v": 22,
-     "text": "Jeroham’s son Azarel led Dan. These were the officers in charge of Israel’s tribes.{p}"
+     "text": "and for Dan, Azarel son of Jeroham. These were the chiefs of Israel’s tribes."
     },
     {
      "v": 23,
-     "text": "David left out everyone younger than twenty when he counted the people. That was because Yahweh had promised to multiply Israel until they were like the countless stars overhead."
+     "text": "David did not take a count of those twenty years old and younger, because Yahweh had said he would multiply Israel like the stars of heaven."
     },
     {
      "v": 24,
-     "text": "Joab, Zeruiah’s son, began counting but stopped before he was done. Because of that count, God’s anger fell on Israel. So the total was never written in King David’s official history book.{q}"
+     "text": "Joab son of Zeruiah began counting but did not finish. Wrath came upon Israel over it, and the number was not entered in King David’s annals."
     },
     {
      "v": 25,
-     "text": "Azmaveth son of Adiel was in charge of the king’s treasure rooms. Jonathan son of Uzziah managed the storehouses out in the country, in the towns, in the villages and in the watchtowers.{r}"
+     "text": "Azmaveth son of Adiel was over the royal treasuries. Jonathan son of Uzziah was over the stores in the countryside, towns, villages, and towers."
     },
     {
      "v": 26,
-     "text": "Ezri son of Chelub managed the field workers who plowed the land.{s}"
+     "text": "Ezri son of Chelub was over the field workers who cultivated the land."
     },
     {
      "v": 27,
-     "text": "Shimei from Ramah took care of the vineyards. Zabdi from Shepham took care of the wine from the vineyards that was kept in the cellars.{t}"
+     "text": "Shimei of Ramah was over the vineyards, and Zabdi the Shiphmite was over their produce for the wine stores."
     },
     {
      "v": 28,
-     "text": "Baal-hanan, a man of Geder, oversaw the olive groves and the fig orchards in the low western hills. Joash was over the stores of olive oil.{u}"
+     "text": "Baal-hanan the Gederite was over the olive and sycamore trees in the lowlands, and Joash was over the oil stores."
     },
     {
      "v": 29,
-     "text": "Shitrai from Sharon looked after the cattle that grazed on the Sharon plain. Adlai’s son Shaphat looked after the cattle in the valleys.{v}"
+     "text": "Shitrai of Sharon was over the cattle grazing in Sharon, and Shaphat son of Adlai was over the cattle in the valleys."
     },
     {
      "v": 30,
-     "text": "Obil, an Ishmaelite, cared for the camels. Jehdeiah from Meronoth cared for the female donkeys.{w}"
+     "text": "Obil the Ishmaelite was over the camels, and Jehdeiah the Meronothite was over the female donkeys."
     },
     {
      "v": 31,
-     "text": "Jaziz, a Hagrite, cared for the sheep and goats. All these men managed the property that belonged to King David.{x}"
+     "text": "Jaziz the Hagrite was over the flocks. These were the officials over King David’s property."
     },
     {
      "v": 32,
-     "text": "David’s uncle Jonathan was a wise adviser and a writer who understood things well. Hachmoni’s son Jehiel helped bring up the king’s sons.{y}"
+     "text": "Jonathan, David’s uncle, was a counselor, a man of discernment, and a scribe. Jehiel son of Hachmoni attended the king’s sons.{b}"
     },
     {
      "v": 33,
-     "text": "Ahithophel gave advice to the king, and Hushai from the Arkite clan was the king’s close friend.{z}"
+     "text": "Ahithophel was the king’s counselor, and Hushai the Archite was the king’s friend."
     },
     {
      "v": 34,
-     "text": "When Ahithophel was gone, Jehoiada son of Benaiah and Abiathar took his place as advisers. Joab commanded the king’s army.{aa}"
+     "text": "After Ahithophel came Jehoiada son of Benaiah and Abiathar. Joab was commander of the king’s army."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "27:1",
-     "text": "The months in this chapter are counted from the new year in spring. The Hebrew says “the first month,” “the second month,” and so on. Because the months followed the moon, each one covers parts of two of our months."
+     "ref": "27:4",
+     "text": "The Hebrew lists both Dodai and Mikloth, but does not clearly distinguish their duties."
     },
     {
      "m": "b",
-     "ref": "27:2",
-     "text": "Zabdiel means “gift of God.” Perez means “breaking out.”"
-    },
-    {
-     "m": "c",
-     "ref": "27:4",
-     "text": "The Hebrew is unclear here. It may mean “Eleazar, son of Dodai” (11:12). Dodai means “loved one.”"
-    },
-    {
-     "m": "d",
-     "ref": "27:5",
-     "text": "Or “Benaiah son of Jehoiada, the chief.”"
-    },
-    {
-     "m": "e",
-     "ref": "27:6",
-     "text": "Ammizabad means “my people has given.”"
-    },
-    {
-     "m": "f",
-     "ref": "27:7",
-     "text": "Abner killed Asahel before David ruled all Israel (2 Samuel 2:23). So his son Zebadiah may have held this job in his father’s name."
-    },
-    {
-     "m": "g",
-     "ref": "27:8",
-     "text": "Shamhuth may mean “ruin.” He may be the Shammoth of 11:27."
-    },
-    {
-     "m": "h",
-     "ref": "27:11",
-     "text": "The Zerahites came from Zerah, Judah’s son (2:4)."
-    },
-    {
-     "m": "i",
-     "ref": "27:15",
-     "text": "Heldai, called Heled in 11:30, may mean “mole.” Othniel may mean “God is my strength.”"
-    },
-    {
-     "m": "j",
-     "ref": "27:16",
-     "text": "Gad and Asher are not listed. Levi and Aaron are counted separately."
-    },
-    {
-     "m": "k",
-     "ref": "27:17",
-     "text": "Kemuel means “God raises up.”"
-    },
-    {
-     "m": "l",
-     "ref": "27:18",
-     "text": "The Septuagint says Eliab, David’s oldest brother (2:13)."
-    },
-    {
-     "m": "m",
-     "ref": "27:19",
-     "text": "Ishmaiah means “Yahweh hears.” Azriel means “God is my help.”"
-    },
-    {
-     "m": "n",
-     "ref": "27:20",
-     "text": "Hoshea means “rescue.” Pedaiah means “Yahweh has set free.”"
-    },
-    {
-     "m": "o",
-     "ref": "27:21",
-     "text": "Iddo may mean “on time.” Jaasiel means “God makes.”"
-    },
-    {
-     "m": "p",
-     "ref": "27:22",
-     "text": "Azarel means “God helps.”"
-    },
-    {
-     "m": "q",
-     "ref": "27:24",
-     "text": "See chapter 21. The Hebrew says “the record of the days of King David.”"
-    },
-    {
-     "m": "r",
-     "ref": "27:25",
-     "text": "Adiel means “ornament of God.” Uzziah means “Yahweh is strength.”"
-    },
-    {
-     "m": "s",
-     "ref": "27:26",
-     "text": "Ezri means “my help.”"
-    },
-    {
-     "m": "t",
-     "ref": "27:27",
-     "text": "Ramah means “height.” Shepham may be the place named in Numbers 34:10."
-    },
-    {
-     "m": "u",
-     "ref": "27:28",
-     "text": "The Hebrew says “the Shephelah,” meaning “lowland.” These were the low hills west of Judah. Baal-hanan means “the Lord is kind.” The fig trees were sycamore figs."
-    },
-    {
-     "m": "v",
-     "ref": "27:29",
-     "text": "Sharon means “plain.” Shitrai may mean “officer.”"
-    },
-    {
-     "m": "w",
-     "ref": "27:30",
-     "text": "Obil means “camel driver.” The Ishmaelites came from Ishmael, whose name means “God hears.”"
-    },
-    {
-     "m": "x",
-     "ref": "27:31",
-     "text": "Jaziz may mean “he moves.” The Hagrites were a desert people (5:10)."
-    },
-    {
-     "m": "y",
      "ref": "27:32",
-     "text": "The Hebrew word for “uncle” can also mean “relative” or “loved one.” Hachmoni means “wise.”"
-    },
-    {
-     "m": "z",
-     "ref": "27:33",
-     "text": "Ahithophel means “brother of foolishness.” Hushai means “quick.” See 2 Samuel 15:12, 32-37."
-    },
-    {
-     "m": "aa",
-     "ref": "27:34",
-     "text": "Joab means “Yahweh is father.”"
+     "text": "The Hebrew relationship term can mean uncle or a close male relative. No specific family line is supplied here."
     }
    ],
    "subheads": {
-    "1": "Army Groups",
-    "16": "Leaders of the Tribes",
-    "25": "Managers of the King’s Property",
-    "32": "David’s Advisers"
+    "1": "The Monthly Divisions",
+    "16": "Tribal Chiefs",
+    "25": "Overseers of Royal Property",
+    "32": "The King’s Advisers"
    }
   },
   {
    "n": 28,
    "paras": [
     1,
-    9,
+    2,
+    8,
     11,
+    14,
+    19,
     20
    ],
    "verses": [
     {
      "v": 1,
-     "text": "David ordered all of Israel’s leaders to gather in Jerusalem. He called the heads of the tribes and the commanders of the army groups that served the king. He called the commanders of thousands and of hundreds and the men who managed all the land and animals owned by the king and his sons. He also called the palace officials, the heroes and all the brave soldiers."
+     "text": "David assembled all Israel’s officials in Jerusalem: tribal chiefs, commanders of the divisions serving the king, commanders of thousands and hundreds, overseers of all the property and livestock of the king and his sons, court officials, and the mighty and capable men."
     },
     {
      "v": 2,
-     "text": "King David rose to his feet and spoke. “Hear what I have to say, my brothers, my people,” he began. “I truly wanted to build a house where the ark of Yahweh’s covenant could rest. It would be a footstool for our God. I got everything ready to build it.{a}"
+     "text": "King David stood up and said, “Hear me, my brothers and my people. I intended to build a resting place for the ark of Yahweh’s covenant, the footstool of our God, and I made preparations to build it."
     },
     {
      "v": 3,
-     "text": "God, however, told me, ‘A house for my name is not a job for you. You have been a soldier, and you have killed people.’"
+     "text": "But God said to me, ‘You will not build a house for my name, because you have waged wars and shed blood.’"
     },
     {
      "v": 4,
-     "text": "Even so, Yahweh, Israel’s God, picked me out of my whole family to rule Israel forever. First he chose Judah to lead. From Judah’s clans he picked out my father’s household. And out of my father’s sons, he was glad to make me king of all Israel."
+     "text": "Yet Yahweh, the God of Israel, chose me from my father’s household to be king over Israel forever. He chose Judah to lead; from Judah he chose my father’s house; and from my father’s sons he was pleased to make me king over all Israel."
     },
     {
      "v": 5,
-     "text": "Yahweh has given me a great many sons. Out of them all, he picked my son Solomon to sit on the throne of Yahweh’s kingdom and rule Israel.{b}"
+     "text": "Of all my sons, and Yahweh has given me many, he chose my son Solomon to sit on the throne of Yahweh’s kingdom over Israel."
     },
     {
      "v": 6,
-     "text": "Yahweh told me, ‘It will be Solomon, your son, who builds my house and its courtyards. I have chosen him to be my son, and I will be his Father."
+     "text": "He said to me, ‘Your son Solomon will build my house and my courtyards. I have chosen him to be my son, and I will be his father."
     },
     {
      "v": 7,
-     "text": "If he keeps on obeying my commands and laws as carefully as he does now, his kingdom will stand firm for all time.’"
+     "text": "I will establish his kingdom forever if he remains firm in doing my commands and ordinances, as he does today.’"
     },
     {
      "v": 8,
-     "text": "So now, while all Israel, Yahweh’s people, watches, and while our God listens, I tell you this: Be careful to obey every command of Yahweh your God. Then this good land will stay yours, and you can hand it down to your children after you forever."
+     "text": "Now, in the sight of all Israel, Yahweh’s assembly, and in the hearing of our God, keep and seek out all the commands of Yahweh your God, so you may possess this good land and leave it to your children after you forever."
     },
     {
      "v": 9,
-     "text": "“Solomon, my son, come to know the God your father has served. Give yourself to serving him gladly, holding nothing back. Yahweh looks deep into every heart. He knows every plan and every thought. Search for him, and he will let himself be found by you. Leave him, and he will throw you off for good."
+     "text": "And you, Solomon my son, know the God of your father and serve him wholeheartedly and willingly. Yahweh searches every heart and understands every purpose behind our thoughts. If you seek him, you will find him; if you forsake him, he will reject you forever."
     },
     {
      "v": 10,
-     "text": "Pay attention! Yahweh has chosen you to build a house to be his holy place. Be strong and get it done.”"
+     "text": "See now that Yahweh has chosen you to build a house for the sanctuary. Be strong and do it.”"
     },
     {
      "v": 11,
-     "text": "Then David handed his son Solomon the plans for the temple. They showed the entry porch, the buildings, the storerooms, the upstairs rooms, the inside rooms, and the room for the ark’s lid, where sins were forgiven.{c}"
+     "text": "David gave Solomon the plan for the porch, the buildings, the storerooms, the upper rooms, the inner rooms, and the room of the atonement cover.{a}"
     },
     {
      "v": 12,
-     "text": "Every design the Spirit had given David{d} was in those plans. They covered the courtyards of Yahweh’s house and the rooms that surrounded them, the treasure rooms of God’s house, and the rooms for the holy gifts."
+     "text": "He gave him the plan for everything he had in mind: the courtyards of Yahweh’s house, the surrounding rooms, the treasuries of God’s house, and the treasuries for dedicated gifts.{b}"
     },
     {
      "v": 13,
-     "text": "David gave him directions for the groups of priests and Levites, for all the work of serving in Yahweh’s house, and for all the things used in worship there."
+     "text": "It included the divisions of priests and Levites, all the work of service in Yahweh’s house, and all the vessels used in its service."
     },
     {
      "v": 14,
-     "text": "He listed the weight of gold needed for each gold object and how much silver for each silver object, whatever its use."
+     "text": "It specified the weight of gold for each gold vessel for its particular service and the weight of silver for each silver vessel for its service,"
     },
     {
      "v": 15,
-     "text": "The gold lampstands and their lamps each had a set weight of gold. The silver lampstands and their lamps each had a set weight of silver, based on how each one would be used."
+     "text": "the weight of gold for each gold lampstand and its lamps, and the weight of silver for each silver lampstand and its lamps, according to each lampstand’s use."
     },
     {
      "v": 16,
-     "text": "He told him the weight of gold for each table that would hold the holy bread, and the silver for the silver tables."
+     "text": "It gave the weight of gold for each table for the bread laid in rows and of silver for the silver tables,"
     },
     {
      "v": 17,
-     "text": "He listed the pure gold for the meat forks, the bowls for sprinkling and the pitchers. He gave the weight of gold for each gold dish and the weight of silver for each silver dish."
+     "text": "the pure gold for the forks, bowls, and pitchers, and the weights for each gold basin and each silver basin."
     },
     {
      "v": 18,
-     "text": "He gave the weight of purified gold for the incense altar. He also gave him the design for the golden chariot of the winged creatures whose wings spread out over the ark of Yahweh’s covenant.{e}"
+     "text": "It gave the weight of refined gold for the incense altar and the plan for the golden chariot, the cherubim that spread their wings over the ark of Yahweh’s covenant."
     },
     {
      "v": 19,
-     "text": "David said, “All these plans were written down for me by Yahweh’s hand. He helped me understand every detail of the design.”{f}"
+     "text": "“All this was in writing from Yahweh’s hand upon me,” David said. “He gave me understanding of all the details of the plan.”"
     },
     {
      "v": 20,
-     "text": "Then David told his son Solomon, “Be strong and brave, and get to work. Don’t be scared, and don’t lose heart. Yahweh God, my God, is with you. He won’t fail you or walk away from you until all the work on Yahweh’s house is done."
+     "text": "David told Solomon, “Be strong and courageous, and do the work. Do not be afraid or dismayed, for Yahweh God, my God, is with you. He won’t fail you or abandon you until all the work for the service of Yahweh’s house is finished."
     },
     {
      "v": 21,
-     "text": "The groups of priests and Levites are ready for every kind of service at God’s house. Skilled workers who are eager to help will be at your side for every job. The leaders and all the people will do whatever you tell them.”"
+     "text": "The divisions of priests and Levites are ready for every duty in God’s house. You have willing people skilled in every kind of work, and the officials and all the people will follow all your directions.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "28:2",
-     "text": "The ark is called God’s footstool in Psalms 99:5 and 132:7."
+     "ref": "28:11",
+     "text": "The atonement cover was the cover associated with the ark; the Hebrew here names the room for it."
     },
     {
      "m": "b",
-     "ref": "28:5",
-     "text": "Compare 17:14 and 29:23, where the kingdom is called Yahweh’s kingdom."
-    },
-    {
-     "m": "c",
-     "ref": "28:11",
-     "text": "The Hebrew says “the house of the covering.” This was the gold lid on top of the ark, often called the “mercy seat” or “atonement cover” (Exodus 25:17-22)."
-    },
-    {
-     "m": "d",
      "ref": "28:12",
-     "text": "Or “everything he had in mind.” The Hebrew can mean “by the Spirit” or “in his spirit.”"
-    },
-    {
-     "m": "e",
-     "ref": "28:18",
-     "text": "The winged creatures are cherubim. They are pictured as God’s chariot throne (compare Ezekiel 1 and 10)."
-    },
-    {
-     "m": "f",
-     "ref": "28:19",
-     "text": "Or “Yahweh’s hand was on me, and he made it all clear to me in writing.” The Hebrew is hard to understand."
+     "text": "The Hebrew phrase can mean what David had in mind or refer to what was with him by the spirit. Verse 19 expressly attributes understanding to Yahweh."
     }
    ],
    "subheads": {
-    "1": "David’s Plans for the Temple",
-    "11": "David Gives Solomon the Plans"
+    "1": "David Addresses Israel",
+    "9": "David Charges Solomon",
+    "11": "The Plans for Yahweh’s House"
    }
   },
   {
    "n": 29,
    "paras": [
     1,
+    3,
     6,
+    9,
     10,
     14,
+    16,
     20,
+    22,
     26
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then King David spoke to everyone gathered there. “God has chosen my son Solomon, and him alone,” he said. “But Solomon is young and has not had much experience. The job ahead is enormous. This great building is not for any human being. It is for Yahweh God.{a}"
+     "text": "King David told the whole assembly, “My son Solomon, the one God has chosen, is young and inexperienced. The work is great because this splendid house is not for a human being but for Yahweh God."
     },
     {
      "v": 2,
-     "text": "I have worked as hard as I could to supply what is needed for my God’s house. I have gathered gold for the things made of gold, silver for the silver things, bronze for the bronze, iron for the iron, and wood for the wooden things. I have also gathered onyx stones and gems to set in metal, shiny black stones and stones of many colors, every kind of valuable jewel, and piles of white marble.{b}"
+     "text": "With all my strength I have prepared for my God’s house: gold for the gold work, silver for the silver, bronze for the bronze, iron for the iron, and wood for the wood. I have also provided onyx, stones for settings, dark and variegated stones, every kind of precious stone, and abundant marble.{a}"
     },
     {
      "v": 3,
-     "text": "Besides all this, I love my God’s house so much that I am giving my own private treasure of gold and silver for it. This is in addition to everything I have already gathered for the holy temple."
+     "text": "Because I delight in my God’s house, I give my own treasure of gold and silver for it, in addition to all that I have prepared for the sanctuary:"
     },
     {
      "v": 4,
-     "text": "I am giving about 112 tons of the finest gold, from Ophir, and about 262 tons of pure silver. It will overlay the inside walls of the temple buildings.{c}"
+     "text": "three thousand talents of gold from Ophir and seven thousand talents of refined silver for overlaying the walls of the buildings,"
     },
     {
      "v": 5,
-     "text": "It will be used for the gold and silver objects and for everything the skilled workers make. Now, which of you is willing to give yourself to Yahweh today by offering a gift?”{d}"
+     "text": "and for all the work that the craftsmen do in gold and silver. Now who will freely offer himself in service to Yahweh today?”{b}"
     },
     {
      "v": 6,
-     "text": "Then the leaders of families and of Israel’s tribes stepped forward and gave freely. So did the commanders of thousands and of hundreds and the officials who managed the king’s work."
+     "text": "Then the ancestral heads, the chiefs of Israel’s tribes, the commanders of thousands and hundreds, and the officials over the king’s work gave willingly."
     },
     {
      "v": 7,
-     "text": "For the work on God’s house they gave about 188 tons of gold, plus about 185 pounds of gold coins.{e} Silver came to about 375 tons, bronze to 675 tons, and iron to some 3,750 tons.{f}"
+     "text": "They gave for the service of God’s house five thousand talents and ten thousand darics of gold, ten thousand talents of silver, eighteen thousand talents of bronze, and a hundred thousand talents of iron.{c}"
     },
     {
      "v": 8,
-     "text": "Everyone who had jewels gave them to the treasury of Yahweh’s house. Jehiel from Gershon’s family took charge of them.{g}"
+     "text": "Those who had precious stones gave them to the treasury of Yahweh’s house, into the care of Jehiel the Gershonite."
     },
     {
      "v": 9,
-     "text": "The people were full of joy because their leaders had given so freely. They had given to Yahweh gladly and with all their hearts. King David was also overjoyed."
+     "text": "The people rejoiced over what was offered freely, because they gave to Yahweh wholeheartedly. King David also rejoiced greatly."
     },
     {
      "v": 10,
-     "text": "Then, in front of everyone, David praised Yahweh. “Blessed be you, Yahweh,” he prayed, “God of Israel, our forefather, for all time and beyond!{h}"
+     "text": "David blessed Yahweh before the whole assembly. He said:\n“Blessed are you, Yahweh, God of Israel our father,\nfrom everlasting to everlasting."
     },
     {
      "v": 11,
-     "text": "Yahweh, greatness belongs to you, and power and glory, victory and splendor. The skies above and the earth below, with all they hold, are yours. Yahweh, the kingdom is yours. You are lifted high as ruler over everything.{i}"
+     "text": "Yours, Yahweh, are greatness and might,\nglory, victory, and majesty,\nfor all in heaven and on earth is yours.\nYours, Yahweh, is the kingdom;\nyou rise above all as head."
     },
     {
      "v": 12,
-     "text": "Riches and honor flow from you. You are Lord of all. Strength and power are in your hands. You can make anyone great and give strength to all."
+     "text": "Riches and honor come from you,\nand you rule over all.\nPower and might are in your hand,\nand in your hand is the power to make anyone great and strong."
     },
     {
      "v": 13,
-     "text": "Our God, we bring you our thanks right now. We praise your wonderful name."
+     "text": "Now, our God, we thank you\nand praise your glorious name."
     },
     {
      "v": 14,
-     "text": "“But who am I, and who are my people, that we could give so freely like this? Everything comes from you. We have only given back to you what you first gave us."
+     "text": "But who am I, and who are my people,\nthat we have the strength to give willingly like this?\nEverything comes from you,\nand we give you what came from your hand."
     },
     {
      "v": 15,
-     "text": "To you, we are like strangers and visitors passing through, just as our ancestors were. Our days here slip past like a passing shadow. Nothing on earth lasts.{j}"
+     "text": "We are foreigners and settlers before you, as all our ancestors were.\nOur days on earth are like a shadow,\nand there is no lasting hope.{d}"
     },
     {
      "v": 16,
-     "text": "Yahweh our God, we have gathered all these riches to build a house for you, to honor your holy name. But all of it came from you. Every bit of it is yours already."
+     "text": "Yahweh our God, all this abundance that we have prepared to build you a house for your holy name comes from your hand. It all belongs to you."
     },
     {
      "v": 17,
-     "text": "My God, I know that you test our hearts. You are pleased when people are honest and true. I have given all these things gladly and with an honest heart. And now I have watched your people here give to you gladly, and it has filled me with joy."
+     "text": "I know, my God, that you test the heart and delight in uprightness. I have given these things freely with an upright heart, and now I have seen with joy your people here giving freely to you."
     },
     {
      "v": 18,
-     "text": "Yahweh, the God whom Abraham, Isaac and Israel worshiped, always keep this eager love alive within your people. Keep their hearts loyal to you."
+     "text": "Yahweh, God of Abraham, Isaac, and Israel our ancestors, keep this purpose forever in the thoughts and hearts of your people and direct their hearts toward you."
     },
     {
      "v": 19,
-     "text": "Give my son Solomon a heart that truly wants to obey your commands, your teachings and your rules. Help him do everything they say. Help him build this great house that I have gathered all these things for.”"
+     "text": "Give my son Solomon an undivided heart to keep your commands, testimonies, and statutes, to do all these things, and to build the splendid house for which I have made preparations.”"
     },
     {
      "v": 20,
-     "text": "Then David told all the people gathered there, “Now praise Yahweh your God!” So they all praised Yahweh, the God their fathers had worshiped. They bowed low and kneeled before Yahweh and before the king.{k}"
+     "text": "David said to the whole assembly, “Bless Yahweh your God.” The whole assembly blessed Yahweh, the God of their ancestors. They bowed down and gave homage to Yahweh and to the king."
     },
     {
      "v": 21,
-     "text": "On the following day they sacrificed animals to Yahweh. They brought him burnt offerings: one thousand bulls, one thousand rams and one thousand young male sheep. They also poured out drink offerings and brought many other sacrifices for all the people of Israel."
+     "text": "The day after that they sacrificed to Yahweh and offered him burnt offerings: a thousand bulls, a thousand rams, and a thousand lambs, with their drink offerings, and many other sacrifices on behalf of all Israel."
     },
     {
      "v": 22,
-     "text": "That day they ate and drank in Yahweh’s presence and were very happy. Then for the second time they crowned Solomon, David’s son, as their king. They poured oil on him to set him apart for Yahweh as ruler, and they did the same for Zadok to be priest.{l}"
+     "text": "That day they ate and drank before Yahweh with great joy. They made Solomon son of David king a second time, anointing him before Yahweh as ruler and Zadok as priest."
     },
     {
      "v": 23,
-     "text": "So Solomon took his seat on Yahweh’s throne as king after his father David. He did very well, and all Israel obeyed him."
+     "text": "Solomon sat on Yahweh’s throne as king in place of his father David. He prospered, and all Israel obeyed him."
     },
     {
      "v": 24,
-     "text": "All the officials and the heroes, and every one of King David’s sons too, promised to be loyal to King Solomon.{m}"
+     "text": "All the officials, the warriors, and all King David’s sons pledged their allegiance to King Solomon."
     },
     {
      "v": 25,
-     "text": "Yahweh raised Solomon to great honor while all Israel watched. He gave him royal glory beyond that of any king of Israel before him."
+     "text": "Yahweh made Solomon very great in the sight of all Israel and gave him royal majesty unlike that of any king before him over Israel."
     },
     {
      "v": 26,
-     "text": "That is how Jesse’s son David came to rule the whole nation of Israel."
+     "text": "David son of Jesse reigned over all Israel."
     },
     {
      "v": 27,
-     "text": "For forty years he reigned over Israel. He ruled seven years in Hebron and thirty-three years in Jerusalem.{n}"
+     "text": "His reign over Israel lasted forty years. He ruled seven years in Hebron and thirty-three in Jerusalem."
     },
     {
      "v": 28,
-     "text": "He died at a ripe old age after a long life, rich and honored. His son Solomon took the throne after him."
+     "text": "He died at a good old age, full of years, riches, and honor. His son Solomon became king in his place."
     },
     {
      "v": 29,
-     "text": "King David’s acts, from first to last, are recorded in the writings of three men: the seer Samuel, the prophet Nathan, and Gad, who was also a seer.{o}"
+     "text": "The deeds of King David, first and last, are recorded in the accounts of Samuel the seer, Nathan the prophet, and Gad the seer,"
     },
     {
      "v": 30,
-     "text": "These records describe his reign and his mighty deeds. They describe the events that swept over him and over Israel, and over the kingdoms of every land around them."
+     "text": "along with his entire reign, his might, and the events that overtook him, Israel, and all the kingdoms of the lands."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "29:1",
-     "text": "The Hebrew word for “great building,” birah, can mean “fortress” or “palace.” Here it is used for the temple."
+     "ref": "29:2",
+     "text": "The exact identification of several stones is uncertain. The list distinguishes stone for settings, dark stone, varied stone, other precious stones, and abundant marble."
     },
     {
      "m": "b",
-     "ref": "29:2",
-     "text": "The names of some of these stones are not certain. “Shiny black stones” translates a word used for black eye paint. It may mean a dark stone for decoration."
+     "ref": "29:5",
+     "text": "The Hebrew expression is ‘fill his hand,’ an idiom used of dedicating oneself to service."
     },
     {
      "m": "c",
-     "ref": "29:4",
-     "text": "The Hebrew says “3,000 talents of gold” and “7,000 talents of pure silver.” Ophir was a land famous for its gold, perhaps in southern Arabia or east Africa."
+     "ref": "29:7",
+     "text": "The text names darics in addition to talents. They are kept distinct rather than converted to a modern value."
     },
     {
      "m": "d",
-     "ref": "29:5",
-     "text": "The Hebrew says “to fill his hand,” a way of saying “to set himself apart.”"
-    },
-    {
-     "m": "e",
-     "ref": "29:7",
-     "text": "The Hebrew says “10,000 darics.” A daric was a Persian gold coin first made around 515 B.C. The writer is giving the value in the money used in his own day. Some think it means drachmas."
-    },
-    {
-     "m": "f",
-     "ref": "29:7",
-     "text": "The Hebrew says “5,000 talents” of gold, “10,000 talents” of silver, “18,000 talents” of bronze and “100,000 talents” of iron."
-    },
-    {
-     "m": "g",
-     "ref": "29:8",
-     "text": "Jehiel is named in 23:8."
-    },
-    {
-     "m": "h",
-     "ref": "29:10",
-     "text": "Verses 10-13 are often called David’s prayer. The words of praise added to the Lord’s Prayer in some later copies of Matthew 6:13 sound like verse 11."
-    },
-    {
-     "m": "i",
-     "ref": "29:11",
-     "text": "Or “You are lifted high as head over all.”"
-    },
-    {
-     "m": "j",
      "ref": "29:15",
-     "text": "Or “and there is no hope.”"
-    },
-    {
-     "m": "k",
-     "ref": "29:20",
-     "text": "Bowing before the king was a way of showing respect, not worship. The same Hebrew word is used for both."
-    },
-    {
-     "m": "l",
-     "ref": "29:22",
-     "text": "“The second time” points back to 23:1. Compare 1 Kings 1:32-40, where Zadok and Nathan anoint Solomon."
-    },
-    {
-     "m": "m",
-     "ref": "29:24",
-     "text": "The Hebrew says “gave a hand under Solomon.”"
-    },
-    {
-     "m": "n",
-     "ref": "29:27",
-     "text": "2 Samuel 5:4-5 and 1 Kings 2:11 say he ruled seven years and six months in Hebron."
-    },
-    {
-     "m": "o",
-     "ref": "29:29",
-     "text": "The Hebrew says “the words of Samuel the seer.” These may be the books of Samuel or other records kept by prophets."
+     "text": "The last Hebrew phrase denies hope or expectation in the image of fleeting earthly days."
     }
    ],
    "subheads": {
-    "1": "Gifts for Building the Temple",
-    "10": "David Praises God",
-    "20": "Solomon Becomes King",
-    "26": "The End of David’s Rule"
+    "1": "Gifts for Yahweh’s House",
+    "10": "David’s Prayer",
+    "20": "Solomon Is Made King",
+    "26": "David’s Reign and Death"
    }
   }
  ]
