@@ -15,3 +15,9 @@ Status: NOT APPROVED. Leave `audio/reviews.json` unchanged until all required wh
 The owner attested that GrokBot's completed books had undergone copyright review. That attestation does not identify the edition witnesses or establish voice-asset rights for this render. The approved serpent audition is a performance reference for cunning delivery and a restrained hiss. The revised audition for God uses an older, commanding delivery and strong thunder ducked under the speech. Auditions use fictional lines and are shared privately.
 
 The named script roles still need approved production voice assignments in `audio/cast.json`. Keep each script's casting review pending until those assignments and performance choices are reviewed. The Scripture release ledger remains empty.
+
+## Owner attestation and controlling casting — 2026-12-16
+
+Jose Santiago's December 9, 2026 attestation states that prior copyright review by GrokBot is complete through Matthew inclusive. This is owner-supplied evidence, not independent verification or a source-bound release approval. Reconcile prior evidence against current book revisions before release; do not repeat routine review absent a discrepancy or missing evidence. Keep the formal approval ledger unchanged until its requirements are satisfied.
+
+The controlling solo selections are Oak (am_oak) and Mica (af_mica); Slate and Amber are rejected for production. Granite (am_granite) remains the divine base. Exact production recipes, hashes and original-synthetic provenance must be verified before updating renderer pins. No automatic substitutions, Speechify reuse, or public storage of private auditions. Full-cast approval is separate from solo approval.
