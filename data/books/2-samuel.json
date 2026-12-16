@@ -2,7 +2,7 @@
  "id": "2-samuel",
  "name": "2 Samuel",
  "division": "Old Testament",
- "sourceNote": "2 Samuel 1–20: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Samuel transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 e7793e141ed94eadbd2dfb23936abbb4062e81a7dcd41114a6e36644f50b8333). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Sam.xml. Source and established reader verse coordinates agree in chapters 1–17 and 20; the sourceVerseMap documents the preserved reader boundary at 18:33–19:1. This verified attribution applies to 2 Samuel 1–20 only. The source workflow for 2 Samuel 21–24 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "2 Samuel 1–24: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Samuel transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 e7793e141ed94eadbd2dfb23936abbb4062e81a7dcd41114a6e36644f50b8333). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Sam.xml. Source and established reader verse coordinates agree in chapters 1–17 and 20–24; the sourceVerseMap documents the preserved reader boundary at 18:33–19:1. This verified source attribution applies to the entire book. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -3047,167 +3047,125 @@
    "n": 21,
    "paras": [
     1,
+    3,
     7,
     10,
+    12,
     15,
     18
    ],
    "verses": [
     {
      "v": 1,
-     "text": "During David’s reign, three years of famine struck, one after another. David sought an answer from Yahweh. Yahweh said, “Saul and his murderous household are to blame. He killed the Gibeonites.”"
+     "text": "In David’s time there was a famine for three years in a row. David sought Yahweh, and Yahweh said, “It is on account of Saul and his bloodstained house, because he killed the Gibeonites.”"
     },
     {
      "v": 2,
-     "text": "The king summoned the Gibeonites. (They were not Israelites. They were survivors of the Amorites. Israel had sworn an oath to spare them,{a} but Saul, burning with zeal for Israel and Judah, had tried to exterminate them.) David spoke with them."
+     "text": "The king summoned the Gibeonites and spoke to them. They were not Israelites, but a surviving group of Amorites. The Israelites had sworn an oath to them, but Saul had tried to wipe them out in his zeal for Israel and Judah."
     },
     {
      "v": 3,
-     "text": "David said, “What should I do for you? How can I make amends so that you will bless Yahweh’s people?”"
+     "text": "David asked the Gibeonites, “What can I do for you? How can I make amends so that you will bless Yahweh’s inheritance?”"
     },
     {
      "v": 4,
-     "text": "They answered, “Silver and gold cannot settle this between us and Saul’s family. And we have no right to execute anyone in Israel.” “Then what do you want?” David asked. “I will do it.”"
+     "text": "The Gibeonites answered, “Our dispute with Saul and his family is not about silver or gold. It is not for us to put anyone in Israel to death.” David said, “Whatever you ask, I’ll do for you.”"
     },
     {
      "v": 5,
-     "text": "They told the king, “Saul was the man who destroyed us and schemed to remove us from every part of Israel."
+     "text": "They told the king, “The man who decimated us planned to destroy us so that we would have no place anywhere in Israel."
     },
     {
      "v": 6,
-     "text": "Give us seven of his sons, and we will hang them{b} before Yahweh at Gibeah, Saul’s town, the man Yahweh chose.”{c} “I will hand them over,” the king said."
+     "text": "Let seven of his descendants be handed over to us. We will put them to death and expose their bodies before Yahweh at Gibeah of Saul, Yahweh’s chosen one.” The king answered, “I will hand them over.”{a}"
     },
     {
      "v": 7,
-     "text": "The king did protect Mephibosheth, the son of Jonathan and grandson of Saul, because of the promise before Yahweh between David and Jonathan, Saul’s son."
+     "text": "But the king spared Mephibosheth son of Jonathan, son of Saul, because of the oath sworn before Yahweh between David and Jonathan son of Saul."
     },
     {
      "v": 8,
-     "text": "But he took two sons Rizpah, Aiah’s daughter, had borne to Saul, Armoni and Mephibosheth, and the five sons of Saul’s daughter Merab.{d} Merab had borne them to Adriel, the son of Barzillai from Meholah."
+     "text": "The king took Armoni and Mephibosheth, the two sons Rizpah daughter of Aiah had borne to Saul, and the five sons Michal daughter of Saul had borne to Adriel son of Barzillai the Meholathite.{b}"
     },
     {
      "v": 9,
-     "text": "David gave these seven into the hands of the Gibeonites, who hanged them on the hill before Yahweh. All seven died together. They were put to death in the first days of the harvest, when the barley harvest was beginning.{e}"
+     "text": "He handed them over to the Gibeonites, who put them to death and exposed their bodies on the hill before Yahweh. All seven died together at the start of the harvest, in the first days of the barley harvest."
     },
     {
      "v": 10,
-     "text": "Rizpah, Aiah’s daughter, laid out sackcloth for herself on the rock face. From the beginning of the harvest until the rains came down on the bodies, she kept watch. She would not allow birds of the sky to perch on them in the day, or wild animals to approach at night."
+     "text": "Rizpah daughter of Aiah took sackcloth and spread it out for herself on the rock. From the beginning of the harvest until rain fell on the bodies from the sky, she kept the birds away by day and the wild animals away by night."
     },
     {
      "v": 11,
-     "text": "Someone reported to David what Rizpah, Aiah’s daughter and Saul’s concubine, was doing."
+     "text": "David was told what Rizpah daughter of Aiah, Saul’s concubine, had done."
     },
     {
      "v": 12,
-     "text": "David then went to the leaders of Jabesh-gilead and collected the bones of Saul and his son Jonathan. Those people had stolen them from the public square of Beth-shan, where the Philistines had displayed the bodies after killing Saul on Gilboa."
+     "text": "David went and took the bones of Saul and his son Jonathan from the leaders of Jabesh Gilead. They had taken them in secret from the public square at Beth Shan, where the Philistines had hung the bodies on the day they defeated Saul at Gilboa."
     },
     {
      "v": 13,
-     "text": "From there David carried away the remains of Saul and Jonathan. The bones of the seven who were hanged were gathered up as well."
+     "text": "David brought up the bones of Saul and his son Jonathan from there, and the bones of the men who had been put to death were gathered as well."
     },
     {
      "v": 14,
-     "text": "The bones of Saul and Jonathan were buried in Zela,{f} in Benjamin’s land, in the family tomb of Saul’s father, Kish. All the king’s orders were completed. After this, God responded to the prayers on behalf of the land."
+     "text": "They buried the bones of Saul and his son Jonathan in Benjamin, at Zela, in the tomb of Saul’s father Kish. They did everything the king had ordered. Afterward God answered the prayers for the land."
     },
     {
      "v": 15,
-     "text": "The Philistines fought Israel once more. David led his men down to battle, but he grew faint."
+     "text": "The Philistines were at war with Israel again. David and his servants went down to fight them, and David grew weary."
     },
     {
      "v": 16,
-     "text": "Ishbi-benob,{g} one of the descendants of the giants,{h} had a bronze spearhead weighing about 7½ pounds,{i} and he wore a new belt or weapon.{j} He planned to kill David."
+     "text": "Ishbi-benob, a descendant of Rapha, thought he would strike David down. His bronze spearhead weighed three hundred shekels, and he was wearing new equipment.{c}"
     },
     {
      "v": 17,
-     "text": "But Abishai, Zeruiah’s son, came to David’s rescue and struck the Philistine dead. Then David’s men made him swear: “You will never again go out to battle with us. You must not let the lamp of Israel go out.”"
+     "text": "But Abishai son of Zeruiah came to David’s aid, struck the Philistine, and killed him. Then David’s men swore to him, “You must not go out to battle with us again, or you may put out Israel’s lamp.”"
     },
     {
      "v": 18,
-     "text": "Later there was a second clash with the Philistines, at Gob. Sibbecai of Hushah struck down Saph, who was also of the giants’ line."
+     "text": "Later there was another battle with the Philistines at Gob. There Sibbecai the Hushathite struck down Saph, a descendant of Rapha."
     },
     {
      "v": 19,
-     "text": "A third clash with the Philistines happened at Gob. Elhanan, the son of Jaare-oregim of Bethlehem, killed Goliath of Gath,{k} a man whose spear had a shaft like a weaver’s beam."
+     "text": "There was yet another battle with the Philistines at Gob. Elhanan son of Jaare-oregim, the Bethlehemite, struck down Goliath the Gittite, whose spear shaft was like a weaver’s beam.{d}"
     },
     {
      "v": 20,
-     "text": "A fourth fight broke out at Gath. A giant of a man lived there with six fingers on each hand and six toes on each foot, twenty-four in total. He was another of the giants’ line."
+     "text": "There was another battle at Gath. A man of great size had six fingers on each hand and six toes on each foot, twenty-four in all. He too was descended from Rapha."
     },
     {
      "v": 21,
-     "text": "He mocked Israel, and Jonathan, the son of David’s brother Shimei,{l} killed him."
+     "text": "When he taunted Israel, Jonathan son of Shimeah, David’s brother, struck him down."
     },
     {
      "v": 22,
-     "text": "These four men were descendants of the giants of Gath, and they died at the hands of David and his men."
+     "text": "These four were descendants of Rapha in Gath. They fell at the hands of David and his men."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "21:2",
-     "text": "See Joshua 9:3-27."
+     "ref": "21:6",
+     "text": "The Hebrew verb is uncommon and describes the public treatment of the bodies. This translation states the killing and exposure without supplying a precise method."
     },
     {
      "m": "b",
-     "ref": "21:6",
-     "text": "It is not clear how they were executed. Perhaps “impaled” or “left exposed.” The same applies to verses 9 and 13."
+     "ref": "21:8",
+     "text": "The pinned WLC names Michal, not Merab. Compare 1 Samuel 18:19, which names Merab as Adriel’s wife, and 2 Samuel 6:23, which says Michal had no child. The wording of the witnesses has not been harmonized."
     },
     {
      "m": "c",
-     "ref": "21:6",
-     "text": "So the Hebrew. Some scholars change it to “on the mountain of Yahweh” (compare verse 9). The Greek Old Testament reads “in Gibeon of Saul, as chosen for the Lord.”"
+     "ref": "21:16",
+     "text": "Ishbi follows the WLC’s traditional reading. The Hebrew says he was girded with something ‘new’ without stating the object. ‘Shekels’ identifies the implied weight unit."
     },
     {
      "m": "d",
-     "ref": "21:8",
-     "text": "So two Hebrew copies and some Greek copies (compare 1 Samuel 18:19). Most Hebrew copies read “Michal.” Armoni probably means “of the palace” (uncertain)."
-    },
-    {
-     "m": "e",
-     "ref": "21:9",
-     "text": "Barley harvest came in April and May."
-    },
-    {
-     "m": "f",
-     "ref": "21:14",
-     "text": "Zela probably means “rib” or “side” (uncertain)."
-    },
-    {
-     "m": "g",
-     "ref": "21:16",
-     "text": "Ishbi-benob probably means “his dwelling is in Nob” (uncertain)."
-    },
-    {
-     "m": "h",
-     "ref": "21:16",
-     "text": "Hebrew “the Rapha,” the ancestor of a race of giants (Deuteronomy 2:11). The same applies to verses 18, 20, and 22."
-    },
-    {
-     "m": "i",
-     "ref": "21:16",
-     "text": "Hebrew “three hundred shekels,” about 7½ pounds (3.4 kilograms)."
-    },
-    {
-     "m": "j",
-     "ref": "21:16",
-     "text": "The Hebrew says “he was belted with new,” and the noun is missing. The Greek Old Testament reads “with a club.”"
-    },
-    {
-     "m": "k",
      "ref": "21:19",
-     "text": "First Chronicles 20:5 says Elhanan son of Jair killed Lahmi, the brother of Goliath of Gath. Compare 1 Samuel 17, where David kills Goliath. The word “Oregim” means “weavers” and may have been copied by mistake from the end of the verse. Scholars still debate this."
-    },
-    {
-     "m": "l",
-     "ref": "21:21",
-     "text": "So the traditional reading (qere). The written text reads “Shimei.” Elsewhere he is called Shimeah (13:3) or Shammah (1 Samuel 16:9)."
+     "text": "This WLC passage names Goliath as the one Elhanan struck. First Chronicles 20:5 names Lahmi, Goliath’s brother. The English preserves the reading of Samuel."
     }
-   ],
-   "subheads": {
-    "1": "The Gibeonites Take Revenge",
-    "15": "Wars with the Giants"
-   }
+   ]
   },
   {
    "n": 22,
@@ -3216,285 +3174,265 @@
     2,
     5,
     8,
+    12,
+    14,
     17,
     21,
     26,
-    32,
+    29,
+    31,
+    33,
+    38,
+    42,
     44,
-    47
+    47,
+    50
    ],
    "verses": [
     {
      "v": 1,
-     "text": "David sang this song to Yahweh after Yahweh had freed him from every enemy, and from Saul.{a}"
+     "text": "David spoke the words of this song to Yahweh when Yahweh had rescued him from all his enemies and from Saul."
     },
     {
      "v": 2,
-     "text": "He sang: “Yahweh is a mountain crag to me, a stronghold, and the one who sets me free."
+     "text": "He said: Yahweh is my crag and my fortress,\nthe one who delivers me."
     },
     {
      "v": 3,
-     "text": "My God is my rock, and I hide in him.\nHe is my shield, my mighty horn,{b}\nmy tower on the heights, my place to run.\nMy savior, you keep me safe from violent people."
+     "text": "My God is my rock, where I take refuge,\nmy shield and the horn of my deliverance,\nmy stronghold and my refuge.\nMy savior, you rescue me from violence.{a}"
     },
     {
      "v": 4,
-     "text": "I call to Yahweh, who deserves all praise,\nand I am saved from those who hate me."
+     "text": "I call to Yahweh, who is worthy of praise,\nand I am saved from my enemies."
     },
     {
      "v": 5,
-     "text": "Waves of death crashed around me.\nFloods of destruction{c} terrified me."
+     "text": "Breakers of death surrounded me;\ntorrents of destruction terrified me."
     },
     {
      "v": 6,
-     "text": "The ropes of the grave{d} wound around me.\nDeath set traps right in my path."
+     "text": "The cords of Sheol closed around me;\ndeath’s snares lay in my path."
     },
     {
      "v": 7,
-     "text": "In my distress I cried out to Yahweh.\nI shouted for help to my God.\nIn his temple he listened to me,\nand my plea came to his ears."
+     "text": "In my distress I called to Yahweh;\nI called to my God.\nFrom his temple he heard my voice;\nmy cry reached his ears."
     },
     {
      "v": 8,
-     "text": "The earth shook and swayed.\nThe foundations of the sky trembled and rocked,\nbecause he was burning with anger."
+     "text": "Then the earth reeled and rocked.\nThe foundations of the heavens shook;\nthey trembled because he was angry."
     },
     {
      "v": 9,
-     "text": "Smoke poured from his nose,\nand a devouring fire from his mouth.\nGlowing coals flew out from him."
+     "text": "Smoke rose from his nostrils,\nand fire poured from his mouth, devouring;\ncoals blazed from him."
     },
     {
      "v": 10,
-     "text": "He split the sky and came down.\nHeavy darkness lay under his feet."
+     "text": "He parted the heavens and came down,\nwith thick cloud beneath his feet."
     },
     {
      "v": 11,
-     "text": "He rode on a winged guardian{e} and flew.\nHe swooped down upon the wind’s wings."
+     "text": "He rode on a cherub and flew;\nhe appeared on the wings of the wind.{b}"
     },
     {
      "v": 12,
-     "text": "He wrapped darkness around himself like a tent,\nwith dark water and thick storm clouds."
+     "text": "He made darkness a shelter around himself,\na mass of water in thick clouds."
     },
     {
      "v": 13,
-     "text": "From the glow in front of him,\nflames of fire blazed up."
+     "text": "From the brightness before him,\ncoals caught fire."
     },
     {
      "v": 14,
-     "text": "Yahweh thundered from the sky.\nThe Most High raised his voice."
+     "text": "Yahweh thundered from heaven;\nthe Most High gave voice."
     },
     {
      "v": 15,
-     "text": "He shot arrows and scattered his enemies.\nHe flashed lightning and threw them into a panic."
+     "text": "He sent out his arrows and scattered them;\nlightning flashed and threw them into confusion."
     },
     {
      "v": 16,
-     "text": "The deep sea floor came into view.\nThe base of the world was uncovered\nwhen Yahweh roared,\nwhen the wind blasted from his nose."
+     "text": "The channels of the sea came into view,\nand the foundations of the world lay bare\nat Yahweh’s rebuke,\nat the blast from his nostrils."
     },
     {
      "v": 17,
-     "text": "“He stretched out his hand from on high and took hold of me.\nHe drew me up from the deep waters."
+     "text": "He reached down from above and took hold of me;\nhe drew me out of deep waters."
     },
     {
      "v": 18,
-     "text": "He saved me from a powerful enemy,\nfrom haters who were stronger than I was."
+     "text": "He rescued me from my powerful enemy,\nfrom those who hated me and were stronger than I was."
     },
     {
      "v": 19,
-     "text": "They attacked me on my day of disaster,\nbut Yahweh held me up."
+     "text": "They came at me on the day of my ruin,\nbut Yahweh held me up."
     },
     {
      "v": 20,
-     "text": "He brought me out into open space.\nHe saved me because I please him."
+     "text": "He brought me out into a wide, open place;\nhe rescued me because he delighted in me."
     },
     {
      "v": 21,
-     "text": "“Yahweh rewarded me for doing right.\nHe paid me back for my clean hands."
+     "text": "Yahweh rewarded me for doing what was right;\nhe repaid me for the cleanness of my hands."
     },
     {
      "v": 22,
-     "text": "I have followed Yahweh’s paths.\nI never turned against my God to do evil."
+     "text": "For I have kept to Yahweh’s ways;\nI have not turned in wickedness from my God."
     },
     {
      "v": 23,
-     "text": "All his laws were before my eyes.\nI never pushed his commands aside."
+     "text": "All his judgments are before me;\nI haven’t turned away from his statutes."
     },
     {
      "v": 24,
-     "text": "I lived without fault in his presence\nand kept myself from sin."
+     "text": "I have lived with integrity before him;\nI have guarded myself against wrongdoing."
     },
     {
      "v": 25,
-     "text": "So Yahweh has rewarded my righteousness,\nand my innocence in his sight."
+     "text": "So Yahweh has repaid me according to my righteousness,\naccording to the cleanness he saw in me."
     },
     {
      "v": 26,
-     "text": "“You are loyal to the loyal.\nYou are honest with the honest."
+     "text": "To the faithful you show yourself faithful;\nto the person of integrity you show your integrity."
     },
     {
      "v": 27,
-     "text": "You are pure toward the pure,\nbut you outwit the crooked."
+     "text": "To the pure you show yourself pure,\nbut with the crooked you show yourself shrewd."
     },
     {
      "v": 28,
-     "text": "You rescue the humble,\nbut you look at the proud and bring them down."
+     "text": "You rescue an afflicted people,\nbut your eyes are on the proud, to bring them low."
     },
     {
      "v": 29,
-     "text": "Yahweh, you are my lamp.\nYou turn my darkness into light."
+     "text": "For you are my lamp, Yahweh;\nYahweh lights up my darkness."
     },
     {
      "v": 30,
-     "text": "With your help I can charge an army.\nWith my God I can jump a wall."
+     "text": "With you I can rush a troop;\nwith my God I can leap a wall."
     },
     {
      "v": 31,
-     "text": "God’s way is flawless.\nYahweh’s promise is tested and true.\nHe is a shield for everyone who hides in him."
+     "text": "God’s way is perfect;\nYahweh’s word has been proved true.\nHe shields all who take refuge in him."
     },
     {
      "v": 32,
-     "text": "“Who is God except Yahweh?\nWho is a rock besides us? Only our God!"
+     "text": "Who is God apart from Yahweh?\nWho is a rock besides our God?"
     },
     {
      "v": 33,
-     "text": "This God is my powerful stronghold,{f}\nand he makes my path safe.{g}"
+     "text": "God is my strong fortress;\nhe makes my way blameless.{c}"
     },
     {
      "v": 34,
-     "text": "He gives me feet as quick as a deer’s.\nHe sets me on the high places."
+     "text": "He makes my feet like a deer’s\nand sets me securely on my heights."
     },
     {
      "v": 35,
-     "text": "He teaches my fingers to fight,\nuntil my arms can stretch a bronze bow."
+     "text": "He trains my hands for battle,\nso my arms can bend a bow of bronze."
     },
     {
      "v": 36,
-     "text": "You gave me your saving shield,\nand your care{h} has made me great."
+     "text": "You give me the shield of your deliverance;\nyour gentleness makes me great.{d}"
     },
     {
      "v": 37,
-     "text": "You cleared a wide path for my steps,\nso my ankles never gave way."
+     "text": "You give my feet room to stride,\nand my ankles do not give way."
     },
     {
      "v": 38,
-     "text": "I hunted my enemies and destroyed them.\nI turned back only when they were gone."
+     "text": "I pursue my enemies and destroy them;\nI do not turn back until they are finished."
     },
     {
      "v": 39,
-     "text": "I wiped them out. I crushed them, and they could not get up.\nThey lay beneath my feet."
+     "text": "I put an end to them and strike them down;\nthey cannot rise and fall beneath my feet."
     },
     {
      "v": 40,
-     "text": "You clothed me with strength for the fight.\nYou forced my attackers to kneel before me."
+     "text": "You equip me with strength for battle;\nyou bring those who rise against me down beneath me."
     },
     {
      "v": 41,
-     "text": "You made my enemies run from me,\nand I ended those who hated me."
+     "text": "You make my enemies turn their backs;\nI destroy those who hate me."
     },
     {
      "v": 42,
-     "text": "They looked around, but no one came to help.\nThey cried to Yahweh, but he gave no reply."
+     "text": "They cry for help, but there is no one to save them;\nthey cry to Yahweh, but he does not answer."
     },
     {
      "v": 43,
-     "text": "I ground them down to powder like the dust of the ground.\nI trampled them like mud in the street."
+     "text": "I grind them like the dust of the earth;\nI crush them and tread them down like mud in the streets."
     },
     {
      "v": 44,
-     "text": "“You rescued me from the quarrels of my own people.{i}\nYou kept me as ruler over nations.\nStrangers I never knew now serve me."
+     "text": "You rescue me from the quarrels of my people;\nyou preserve me as head of nations.\nPeople I did not know now serve me."
     },
     {
      "v": 45,
-     "text": "Foreigners crawl before me.\nAs soon as they hear about me, they do as I say."
+     "text": "Foreigners come cringing to me;\nat the first report they obey me."
     },
     {
      "v": 46,
-     "text": "Foreigners lose heart.\nThey come trembling{j} out of their forts."
+     "text": "Foreigners lose their strength;\nthey come from their strongholds trembling.{e}"
     },
     {
      "v": 47,
-     "text": "“Yahweh lives! Praise my rock!\nLift high the God who is the rock of my rescue."
+     "text": "Yahweh lives! Blessed be my rock!\nMay God be exalted, the rock who saves me!"
     },
     {
      "v": 48,
-     "text": "He is the God who pays back my enemies\nand puts nations under my rule."
+     "text": "God grants me vindication\nand brings peoples under me."
     },
     {
      "v": 49,
-     "text": "He sets me free from those who hate me.\nYou raise me high above those who attack me.\nYou save me from the violent man."
+     "text": "You bring me out from among my enemies.\nYou lift me above those who rise against me;\nyou deliver me from violent men."
     },
     {
      "v": 50,
-     "text": "So, Yahweh, I will thank you among the nations.\nI will sing to your name."
+     "text": "So I thank you among the nations, Yahweh,\nand sing praise to your name."
     },
     {
      "v": 51,
-     "text": "He gives his king great victories{k}\nand stays loyal to his chosen one,\nto David and his family forever.”"
+     "text": "He is a tower of deliverance for his king;\nhe shows steadfast love to his anointed,\nto David and his descendants forever.{f}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "22:1",
-     "text": "This song is nearly the same as Psalm 18, with many small differences in wording."
+     "ref": "22:3",
+     "text": "A ‘horn’ is an image of strength. Here it is paired with shield and stronghold as an image of saving power."
     },
     {
      "m": "b",
-     "ref": "22:3",
-     "text": "“Horn” stands for strength."
+     "ref": "22:11",
+     "text": "The WLC says Yahweh ‘appeared’ or ‘was seen’ on the wind’s wings. The parallel song in Psalm 18 uses a different verb in the corresponding line."
     },
     {
      "m": "c",
-     "ref": "22:5",
-     "text": "Hebrew “belial,” meaning worthlessness or destruction."
+     "ref": "22:33",
+     "text": "The translation follows the traditional WLC reading ‘my way’; the written form has ‘his way.’"
     },
     {
      "m": "d",
-     "ref": "22:6",
-     "text": "Hebrew “Sheol,” the realm of the dead."
+     "ref": "22:36",
+     "text": "The expression translated ‘your gentleness’ is unusual. It can also be understood as God’s stooping to help or as his response to the speaker."
     },
     {
      "m": "e",
-     "ref": "22:11",
-     "text": "Hebrew “cherub,” a winged heavenly being."
+     "ref": "22:46",
+     "text": "The Hebrew second verb is difficult; the movement from hidden strongholds is clear in the context, but ‘trembling’ is interpretive."
     },
     {
      "m": "f",
-     "ref": "22:33",
-     "text": "So the Hebrew. Psalm 18:32 reads “who wraps me in strength,” and the Greek Old Testament here reads “who strengthens me with power.”"
-    },
-    {
-     "m": "g",
-     "ref": "22:33",
-     "text": "The Hebrew is uncertain. Perhaps “and made my way blameless” (compare Psalm 18:32), as in the Greek Old Testament."
-    },
-    {
-     "m": "h",
-     "ref": "22:36",
-     "text": "Or “your humility” or “your gentleness.” Psalm 18:35 reads “your gentleness.”"
-    },
-    {
-     "m": "i",
-     "ref": "22:44",
-     "text": "So the Hebrew. The Greek Old Testament and Psalm 18:43 read “the people.”"
-    },
-    {
-     "m": "j",
-     "ref": "22:46",
-     "text": "So Psalm 18:45. The Hebrew here reads “girded themselves” (uncertain)."
-    },
-    {
-     "m": "k",
      "ref": "22:51",
-     "text": "So the traditional reading (qere), matching Psalm 18:50, “great salvation.” The written text reads “tower.”"
+     "text": "‘Tower’ follows the WLC’s traditional reading; the written form is a verb meaning ‘makes great’ or ‘gives great deliverance.’"
     }
-   ],
-   "subheads": {
-    "1": "David’s Song of Thanks"
-   }
+   ]
   },
   {
    "n": 23,
    "paras": [
     1,
-    5,
+    2,
+    6,
     8,
     9,
     11,
@@ -3506,411 +3444,338 @@
    "verses": [
     {
      "v": 1,
-     "text": "These are the final words of David: “Here is the declaration of David, Jesse’s son,\nthe declaration of the man God set on high,\nthe king chosen by Jacob’s God,\nthe sweet poet of Israel’s songs.{a}"
+     "text": "These are David’s last words:\nThe declaration of David son of Jesse,\nthe declaration of the man raised on high,\nthe anointed of the God of Jacob,\nthe singer loved in Israel.{a}"
     },
     {
      "v": 2,
-     "text": "The Spirit of Yahweh spoke through me.\nHis word was on my tongue."
+     "text": "Yahweh’s Spirit spoke through me;\nhis word was on my tongue."
     },
     {
      "v": 3,
-     "text": "The God of Israel spoke.\nThe Rock of Israel told me:\n‘A ruler who governs people with fairness,\nwho governs with respect for God,"
+     "text": "The God of Israel spoke;\nthe Rock of Israel said to me:\nOne who rules people justly,\nwho rules in the fear of God,"
     },
     {
      "v": 4,
-     "text": "is like the light at sunrise,\nlike a cloudless morning,\nlike fresh green grass that sprouts from the ground\nafter the sun comes out following the rain.’"
+     "text": "is like the light of morning when the sun rises,\na morning without clouds,\nwhen sunlight after rain brings grass from the earth."
     },
     {
      "v": 5,
-     "text": "“Is that not how God sees my family?\nHe made a lasting agreement with me,\ncomplete in every part and firmly guarded.\nWill he not make all my rescue and all my hopes flourish?{b}"
+     "text": "Is not my house like this before God?\nHe has made an everlasting covenant with me,\nordered in every detail and secure.\nWill he not make all my deliverance\nand all my desire grow?{b}"
     },
     {
      "v": 6,
-     "text": "But the worthless people{c} are like thorns that are thrown away,\nbecause no one can pick them up with bare hands."
+     "text": "But worthless people are all like thorns cast aside;\nno one picks them up in a bare hand."
     },
     {
      "v": 7,
-     "text": "Whoever has to touch them arms himself with an iron tool or a spear shaft,\nand the thorns are burned up right where they lie.”{d}"
+     "text": "Whoever touches them arms himself with iron and a spear shaft;\nthey are burned up right where they lie."
     },
     {
      "v": 8,
-     "text": "Here are the names of David’s champions. Josheb-basshebeth the Tahchemonite{e} headed the three.{f} He was Adino the Eznite. In a single fight he lifted his spear{g} against eight hundred enemies and cut them down."
+     "text": "These are the names of David’s mighty men. Josheb-basshebeth the Tahchemonite was chief of the Three. He was Adino the Eznite, associated with eight hundred slain on one occasion.{c}"
     },
     {
      "v": 9,
-     "text": "Next came Eleazar, son of Dodo, descendant of Ahoah. He was one of the three warriors with David when they taunted the Philistines who had gathered for battle. The other Israelites had pulled back."
+     "text": "Next was Eleazar son of Dodo, son of an Ahohite, one of the Three with David when they defied the Philistines gathered for battle. The men of Israel withdrew,"
     },
     {
      "v": 10,
-     "text": "Eleazar held his ground and killed Philistines until his arm was exhausted and his hand was stuck to his sword. Yahweh gave a great victory that day. The army returned to him only to strip the dead."
+     "text": "but he rose and struck down Philistines until his hand grew tired and clung to his sword. Yahweh brought about a great victory that day. The troops returned behind Eleazar only to collect the spoils."
     },
     {
      "v": 11,
-     "text": "After him came Shammah, Agee’s son, from Harar. Once the Philistines massed at Lehi,{h} where a lentil field lay. The Israelite troops fled from the Philistines."
+     "text": "Next was Shammah son of Agee the Hararite. The Philistines gathered in force where there was a plot full of lentils. The people fled from them,"
     },
     {
      "v": 12,
-     "text": "But Shammah took a stand in the center of the plot and protected it. He struck down the Philistines, and Yahweh won a great victory."
+     "text": "but Shammah took his stand in the middle of the plot, defended it, and defeated the Philistines. Yahweh brought about a great victory."
     },
     {
      "v": 13,
-     "text": "At harvest time, three of the thirty leading soldiers went down to meet David at the cave of Adullam. A Philistine unit had set up camp in the Valley of Rephaim."
+     "text": "At harvest time, three of the Thirty leaders went down to David at the cave of Adullam, while a Philistine force was camped in the Valley of Rephaim.{d}"
     },
     {
      "v": 14,
-     "text": "David himself was in the hideout then, and a Philistine garrison held Bethlehem."
+     "text": "David was then in the stronghold, and the Philistine garrison was at Bethlehem."
     },
     {
      "v": 15,
-     "text": "David became very thirsty and sighed, “I wish someone would fetch me a drink from the well beside Bethlehem’s gate!”"
+     "text": "David longed for water and said, “If only someone would bring me a drink from the well by the gate of Bethlehem!”"
     },
     {
      "v": 16,
-     "text": "So the three champions burst through the Philistine camp, drew water from the well beside Bethlehem’s gate, and took it to David. He refused to drink. Instead he poured it out on the ground in honor of Yahweh"
+     "text": "The three warriors broke through the Philistine camp and drew water from that well. They carried it back to David, but he refused to drink it and poured it out before Yahweh."
     },
     {
      "v": 17,
-     "text": "and said, “Yahweh, I cannot possibly drink this! These men risked their lives, so this is like drinking their blood.” So he would not drink it. Such were the feats of the three champions."
+     "text": "“Far be it from me, Yahweh, to do such a thing,” he said. “Wouldn’t this be the blood of the men who went at the risk of their lives?” He refused to drink it. These are things the three warriors did."
     },
     {
      "v": 18,
-     "text": "Abishai, Joab’s brother, the son of Zeruiah, commanded the thirty.{i} Once he raised his spear against three hundred and killed every one. That made him as famous as the three."
+     "text": "Abishai son of Zeruiah, Joab’s brother, was chief of the three. He raised his spear against three hundred men he struck down and made a name among the three.{e}"
     },
     {
      "v": 19,
-     "text": "Among the thirty he was the best regarded.{j} He became their commander, but he was never one of the three."
+     "text": "He was the most honored of the three and became their commander, but he did not attain to the Three."
     },
     {
      "v": 20,
-     "text": "Next, Benaiah, the son of Jehoiada, came from Kabzeel and was a courageous man{k} with a record of great deeds. He killed two top fighters of Moab.{l} One snowy day he went down into a pit and killed a lion in it."
+     "text": "Benaiah son of Jehoiada was the son of a valiant man from Kabzeel who had done great deeds. Benaiah struck down the two Ariels of Moab. He also went down into a pit and killed a lion on a snowy day.{f}"
     },
     {
      "v": 21,
-     "text": "He also struck down an Egyptian of enormous size.{m} The Egyptian held a spear, while Benaiah had only a staff. He yanked the spear out of the Egyptian’s hand and ran him through with it."
+     "text": "He also struck down a striking-looking Egyptian. The Egyptian held a spear, but Benaiah went down to him with a staff, seized the spear from him, and killed him with his own weapon."
     },
     {
      "v": 22,
-     "text": "Such were the achievements of Benaiah, Jehoiada’s son. He won fame alongside the three champions."
+     "text": "These are things Benaiah son of Jehoiada did. He made a name among the three warriors."
     },
     {
      "v": 23,
-     "text": "He was held in higher honor than the thirty, but he never joined the three. David made him head of his royal guard.{n}"
+     "text": "He was honored above the Thirty, but did not attain to the Three. David put him in charge of his guard."
     },
     {
      "v": 24,
-     "text": "The thirty included Joab’s brother Asahel, Elhanan son of Dodo of Bethlehem,"
+     "text": "Among the Thirty were Asahel, Joab’s brother, and Elhanan son of Dodo from Bethlehem;"
     },
     {
      "v": 25,
-     "text": "Shammah from Harod, Elika from Harod,"
+     "text": "Shammah the Harodite and Elika the Harodite;"
     },
     {
      "v": 26,
-     "text": "Helez from Palti, Ira, son of Ikkesh from Tekoa,"
+     "text": "Helez the Paltite and Ira son of Ikkesh of Tekoa;"
     },
     {
      "v": 27,
-     "text": "Abiezer from Anathoth, Mebunnai from Hushah,"
+     "text": "Abiezer of Anathoth and Mebunnai the Hushathite;"
     },
     {
      "v": 28,
-     "text": "Zalmon from Ahoah, Maharai from Netophah,"
+     "text": "Zalmon the Ahohite and Maharai of Netophah;"
     },
     {
      "v": 29,
-     "text": "Heleb son of Baanah of Netophah, Ittai son of Ribai of Gibeah in Benjamin’s land,"
+     "text": "Heleb son of Baanah of Netophah and Ittai son of Ribai from Gibeah of Benjamin;"
     },
     {
      "v": 30,
-     "text": "Benaiah from Pirathon, Hiddai from the valleys of Gaash,"
+     "text": "Benaiah of Pirathon and Hiddai from the ravines of Gaash;"
     },
     {
      "v": 31,
-     "text": "Abi-albon from Arabah, Azmaveth from Bahurim,"
+     "text": "Abi-albon the Arbathite and Azmaveth the Barhumite;"
     },
     {
      "v": 32,
-     "text": "Eliahba from Shaalbon, the sons of Jashen, Jonathan,{o}"
+     "text": "Eliahba the Shaalbonite; the sons of Jashen; Jonathan;{g}"
     },
     {
      "v": 33,
-     "text": "Shammah from Harar, Ahiam, son of Sharar from Harar,"
+     "text": "Shammah the Hararite and Ahiam son of Sharar the Hararite;"
     },
     {
      "v": 34,
-     "text": "Eliphelet, son of Ahasbai from Maacah, Eliam, son of Ahithophel from Giloh,"
+     "text": "Eliphelet son of Ahasbai, a Maacathite’s son, and Eliam son of Ahithophel of Giloh;"
     },
     {
      "v": 35,
-     "text": "Hezro from Carmel, Paarai from Arab,"
+     "text": "Hezro of Carmel and Paarai the Arbite;"
     },
     {
      "v": 36,
-     "text": "Igal, son of Nathan from Zobah, Bani from Gad,"
+     "text": "Igal son of Nathan from Zobah and Bani the Gadite;"
     },
     {
      "v": 37,
-     "text": "Zelek from Ammon, Naharai from Beeroth, who carried the armor of Joab, son of Zeruiah,"
+     "text": "Zelek the Ammonite and Naharai of Beeroth, armor-bearer to Joab son of Zeruiah;"
     },
     {
      "v": 38,
-     "text": "Ira from Jattir, Gareb from Jattir,"
+     "text": "Ira the Ithrite and Gareb the Ithrite;"
     },
     {
      "v": 39,
-     "text": "and Uriah the Hittite. In all there were thirty-seven.{p}"
+     "text": "and Uriah the Hittite. There were thirty-seven in all."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "23:1",
-     "text": "Or “the favorite of Israel’s songs,” or “the joy of the Strong One of Israel” (uncertain). The Greek Old Testament reads “and beautiful are the psalms of Israel.”"
+     "text": "The last phrase may describe David as the beloved singer of Israel or the one associated with Israel’s pleasing songs."
     },
     {
      "m": "b",
      "ref": "23:5",
-     "text": "Or as a statement: “For he will make all my rescue and all my hopes sprout.”"
+     "text": "The Hebrew poem can be understood as questions affirming the covenant and the speaker’s hope, or as statements. The English preserves the link between the covenant and growing things in verse 4."
     },
     {
      "m": "c",
-     "ref": "23:6",
-     "text": "Hebrew “sons of Belial,” meaning worthless people."
+     "ref": "23:8",
+     "text": "The names and title are difficult in the WLC; the number here is eight hundred. The verse does not explicitly name a weapon or say how the deaths occurred."
     },
     {
      "m": "d",
-     "ref": "23:7",
-     "text": "Hebrew “in the sitting” (uncertain). Perhaps “on the spot.”"
+     "ref": "23:13",
+     "text": "‘Three of the Thirty’ follows the WLC’s traditional reading of the first number; its written form reads ‘thirty.’"
     },
     {
      "m": "e",
-     "ref": "23:8",
-     "text": "Josheb-basshebeth probably means “one who sits in the seat” (uncertain). First Chronicles 11:11 reads “Jashobeam, a Hachmonite.” The Greek Old Testament reads “Jebosthe the Canaanite,” which may reflect Ishbosheth or Ishbaal (compare 2:8)."
+     "ref": "23:18",
+     "text": "The first ‘three’ in this verse follows the traditional WLC reading. The relationships among the groups called the Three and the Thirty, especially in verses 18–23, are difficult."
     },
     {
      "m": "f",
-     "ref": "23:8",
-     "text": "So the traditional reading (qere). The written text reads “the captain” or “of the third ones.”"
+     "ref": "23:20",
+     "text": "The traditional reading gives ‘valiant man.’ The two ‘Ariels of Moab’ are left with the Hebrew designation because the precise name, title, or image is uncertain."
     },
     {
      "m": "g",
-     "ref": "23:8",
-     "text": "The Hebrew phrase “He was Adino the Eznite” is uncertain. First Chronicles 11:11 has “He raised his spear against three hundred men,” and the Greek Old Testament reads “he drew his sword against eight hundred.”"
-    },
-    {
-     "m": "h",
-     "ref": "23:11",
-     "text": "Lehi means “jawbone” (compare Judges 15:9). It may also mean “in a troop.”"
-    },
-    {
-     "m": "i",
-     "ref": "23:18",
-     "text": "So the Hebrew. Two Hebrew copies and the Syriac version read “of the thirty.”"
-    },
-    {
-     "m": "j",
-     "ref": "23:19",
-     "text": "Or “more honored than the three” (uncertain). Compare 1 Chronicles 11:21."
-    },
-    {
-     "m": "k",
-     "ref": "23:20",
-     "text": "So the traditional reading (qere). The written text reads “a living man.”"
-    },
-    {
-     "m": "l",
-     "ref": "23:20",
-     "text": "Ariel probably means “lion of God” (uncertain). The Hebrew reads only “the two Ariel of Moab,” which may mean “two champions of Moab.” The Greek Old Testament reads “the two sons of Ariel of Moab.”"
-    },
-    {
-     "m": "m",
-     "ref": "23:21",
-     "text": "Hebrew “a man of appearance.” First Chronicles 11:23 says he was about 7½ feet (2.3 meters) tall, “five cubits.”"
-    },
-    {
-     "m": "n",
-     "ref": "23:23",
-     "text": "Hebrew “those who listen to him.” They may have been a private council."
-    },
-    {
-     "m": "o",
      "ref": "23:32",
-     "text": "The Hebrew is uncertain. First Chronicles 11:34 reads “the sons of Hashem the Gizonite, Jonathan, son of Shagee.”"
-    },
-    {
-     "m": "p",
-     "ref": "23:39",
-     "text": "The list names fewer than thirty-seven. The total probably includes the leaders in verses 8-23 and Joab (uncertain)."
+     "text": "The Hebrew list is compressed; the placement of ‘Jonathan’ after ‘sons of Jashen’ is retained without assigning additional family relationships."
     }
-   ],
-   "subheads": {
-    "1": "David’s Last Words",
-    "8": "David’s Mighty Men",
-    "24": "The Thirty"
-   }
+   ]
   },
   {
    "n": 24,
    "paras": [
     1,
+    4,
+    8,
     10,
+    11,
+    13,
     15,
-    18
+    17,
+    18,
+    20,
+    24
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Again Yahweh was angry with Israel. He urged David to turn against them: “Take a census of Israel and Judah.”{a}"
+     "text": "Yahweh’s anger burned against Israel again. He incited David against them, saying, “Go, count Israel and Judah.”{a}"
     },
     {
      "v": 2,
-     "text": "The king instructed Joab, his army commander, who was at his side, “Travel through every tribe of Israel, from Dan in the far north down to Beersheba, and enroll the population. I want to know their total.”"
+     "text": "The king told Joab, the army commander with him, “Go through all the tribes of Israel from Dan to Beer-sheba and register the people, so I’ll know how many there are.”"
     },
     {
      "v": 3,
-     "text": "Joab said to the king, “May Yahweh your God make the nation a hundred times bigger than it is, and may your own eyes see it, my lord the king. Yet why does my lord want this?”"
+     "text": "Joab answered the king, “May Yahweh your God make the people a hundred times as many, and may my lord the king live to see it. But why does my lord the king want to do this?”"
     },
     {
      "v": 4,
-     "text": "But the king’s command prevailed over Joab and the officers. They left the king to take the census of Israel."
+     "text": "The king’s order prevailed over Joab and the army commanders. So Joab and the army commanders left the king’s presence to register the people of Israel."
     },
     {
      "v": 5,
-     "text": "They crossed the Jordan and set up camp at Aroer, south of the town in the center of the Gad valley. From there they continued toward Jazer."
+     "text": "They crossed the Jordan and camped at Aroer, south of the town in the Gad ravine, and then went on toward Jazer."
     },
     {
      "v": 6,
-     "text": "Next they visited Gilead and the area of Tahtim-hodshi,{b} then Dan-jaan, and they circled around toward Sidon."
+     "text": "They came to Gilead and the land of Tahtim Hodshi. Then they came to Dan Jaan and went around toward Sidon.{b}"
     },
     {
      "v": 7,
-     "text": "They also reached the fortified city of Tyre and every town of the Hivites and Canaanites. Last, they came to Beersheba, in Judah’s southern desert."
+     "text": "They reached the fortress of Tyre and all the towns of the Hivites and Canaanites. From there they went out to Beer-sheba in the Negev of Judah."
     },
     {
      "v": 8,
-     "text": "They toured the entire land and returned to Jerusalem after nine months and twenty days."
+     "text": "After traveling through the whole land, they came back to Jerusalem at the end of nine months and twenty days."
     },
     {
      "v": 9,
-     "text": "Joab handed the king the census figures: 800,000 trained swordsmen in Israel and 500,000 men in Judah.{c}"
+     "text": "Joab handed the king the result of the census. In Israel there were eight hundred thousand fighting men who could wield a sword, and in Judah five hundred thousand men."
     },
     {
      "v": 10,
-     "text": "David felt guilty after he had counted the fighting men. He said to Yahweh, “I have committed a terrible sin by doing this. Now, Yahweh, I beg you to forgive my guilt. I was very foolish.”"
+     "text": "After counting the people, David’s conscience struck him. He said to Yahweh, “I have sinned greatly in what I have done. Now, Yahweh, please take away your servant’s guilt, for I have acted very foolishly.”"
     },
     {
      "v": 11,
-     "text": "Before David rose the next morning, Yahweh’s message had reached the prophet Gad, David’s seer."
+     "text": "When David got up in the morning, Yahweh’s word had come to Gad the prophet, David’s seer:"
     },
     {
      "v": 12,
-     "text": "“Go to David and say, ‘This is what Yahweh declares: I offer you three punishments. Select one, and I will bring it on you.’”"
+     "text": "“Go and tell David, ‘Yahweh says: I am laying three choices before you. Pick one of them, and I will do it to you.’”"
     },
     {
      "v": 13,
-     "text": "Gad came to David and reported this. “Which will it be?” he asked. “Seven{d} years of hunger across your land? Three months of fleeing while your enemies hunt you down? Or three days of deadly illness in the land? Consider it, and tell me the answer to take back to the one who sent me.”"
+     "text": "Gad came to David and told him, “Will seven years of famine come upon your land? Or will you spend three months fleeing from your enemy while he pursues you? Or will plague come on your land for three days? Consider what answer I should take back to the one who sent me.”{c}"
     },
     {
      "v": 14,
-     "text": "“This is a painful choice,” David told Gad. “Let Yahweh be the one to punish us, since he is very merciful. Do not let people be the ones.”"
+     "text": "David told Gad, “I’m in terrible distress. Let us fall into Yahweh’s hand, for his mercies are great. But don’t let me fall into human hands.”"
     },
     {
      "v": 15,
-     "text": "Yahweh sent a plague on Israel. It began that morning and lasted for the period he had decided.{e} Seventy thousand people died, from one end of the country to the other."
+     "text": "Yahweh sent a plague on Israel from morning until the appointed time, and seventy thousand people died from Dan to Beer-sheba."
     },
     {
      "v": 16,
-     "text": "The angel raised his arm over Jerusalem to wipe it out. Yahweh felt sorrow over the disaster and told the angel who was destroying the people, “Enough! Lower your hand.” At that moment the angel of Yahweh was beside the threshing floor of Araunah{f} the Jebusite."
+     "text": "When the angel stretched out his hand toward Jerusalem to destroy it, Yahweh relented concerning the calamity. He said to the angel destroying the people, “Enough. Lower your hand.” Yahweh’s angel was beside the threshing floor of Araunah the Jebusite."
     },
     {
      "v": 17,
-     "text": "When David saw the angel killing the people, he cried out to Yahweh, “I am the guilty one! I did the wrong. What have these sheep done? Strike me instead, and strike my father’s family.”"
+     "text": "When David saw the angel striking the people, he said to Yahweh, “I am the one who sinned. I am the one who did wrong. But these sheep, what have they done? Let your hand fall on me and my father’s house.”"
     },
     {
      "v": 18,
-     "text": "That day Gad visited David and said, “Climb up to the threshing floor of Araunah the Jebusite and set up an altar to Yahweh there.”"
+     "text": "That day Gad came to David and told him, “Go up and build an altar to Yahweh on the threshing floor of Araunah the Jebusite.”"
     },
     {
      "v": 19,
-     "text": "David went up, as Gad had told him to do, following Yahweh’s command."
+     "text": "David went up as Gad told him, just as Yahweh had commanded."
     },
     {
      "v": 20,
-     "text": "When Araunah glanced over, he spotted the king and his men walking toward him. He hurried out and bowed low, his face touching the ground."
+     "text": "Araunah looked out and saw the king and his servants coming toward him. He went out and bowed face down before the king."
     },
     {
      "v": 21,
-     "text": "“Why is my lord the king visiting me?” Araunah asked. David said, “I want to purchase your threshing floor and build Yahweh an altar there, so that the plague will end.”"
+     "text": "Araunah asked, “Why has my lord the king come to his servant?” David answered, “To buy the threshing floor from you and build an altar to Yahweh, so that the plague on the people will be stopped.”"
     },
     {
      "v": 22,
-     "text": "Araunah told David, “My lord the king, take it and offer whatever you like. Here are oxen for the burnt offering. The threshing boards and the ox yokes can be the firewood."
+     "text": "Araunah told David, “Let my lord the king take what seems good to him and offer it. Here are the oxen for the burnt offering, and the threshing sledges and oxen’s gear for wood."
     },
     {
      "v": 23,
-     "text": "Your Majesty, Araunah is giving the king all of it.”{g} Then he said, “May Yahweh your God be pleased with you.”"
+     "text": "Araunah the king gives all of this to the king.” Then Araunah said to the king, “May Yahweh your God accept you.”{d}"
     },
     {
      "v": 24,
-     "text": "The king answered, “No, I must pay a price. I refuse to give Yahweh my God offerings that cost me nothing.” So he paid about 20 ounces of silver{h} for the threshing floor and the oxen."
+     "text": "The king said to Araunah, “No. I insist on buying it from you for a price. I won’t offer to Yahweh my God burnt offerings that cost me nothing.” So David bought the threshing floor and the oxen for fifty shekels of silver."
     },
     {
      "v": 25,
-     "text": "There David built Yahweh an altar and presented burnt offerings and fellowship offerings.{i} Yahweh answered the prayer for the land, and the plague on Israel stopped."
+     "text": "David built an altar there to Yahweh and offered burnt offerings and fellowship offerings. Yahweh heard the prayers for the land, and the plague on Israel stopped."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "24:1",
-     "text": "Compare 1 Chronicles 21:1, where Satan stirs David up."
+     "text": "The WLC describes Yahweh’s anger and says he incited David. The parallel in 1 Chronicles 21:1 names Satan as the one who incited David. The passages retain their separate wording."
     },
     {
      "m": "b",
      "ref": "24:6",
-     "text": "The Hebrew is unclear. Tahtim-hodshi may mean “lowlands of Hodshi.” The Greek Old Testament reads “the land of Thabason, which is Adasai.” Some scholars change it to “Kadesh in the land of the Hittites.”"
+     "text": "The WLC’s names Tahtim Hodshi and Dan Jaan are difficult to identify with certainty. Neither place is replaced by an inferred alternative."
     },
     {
      "m": "c",
-     "ref": "24:9",
-     "text": "First Chronicles 21:5 gives 1,100,000 for Israel and 470,000 for Judah. The Greek Old Testament here agrees with the Hebrew of Samuel."
+     "ref": "24:13",
+     "text": "The pinned WLC reads seven years of famine; 1 Chronicles 21:12 reads three. This verse retains the WLC number."
     },
     {
      "m": "d",
-     "ref": "24:13",
-     "text": "So the Hebrew. The Greek Old Testament and 1 Chronicles 21:12 read “three.”"
-    },
-    {
-     "m": "e",
-     "ref": "24:15",
-     "text": "Or “until the time of the assembly” (uncertain). The Greek Old Testament reads “from morning until noon” and adds that it was the time of the wheat harvest."
-    },
-    {
-     "m": "f",
-     "ref": "24:16",
-     "text": "So the traditional reading (qere). The spelling of the name varies in this chapter. First Chronicles 21:15 calls him Ornan, and the Greek Old Testament reads “Orna.” The name may be Hurrian, perhaps a title meaning “lord” (uncertain)."
-    },
-    {
-     "m": "g",
      "ref": "24:23",
-     "text": "Or “All this, O king, Araunah gives to the king.” Some readers take it as “Araunah the king,” which would mean he was once a Jebusite ruler."
-    },
-    {
-     "m": "h",
-     "ref": "24:24",
-     "text": "Hebrew “fifty shekels,” about 20 ounces (575 grams). First Chronicles 21:25 reads “six hundred shekels of gold,” about 15 pounds (6.9 kilograms), for the whole site."
-    },
-    {
-     "m": "i",
-     "ref": "24:25",
-     "text": "Hebrew “peace offerings.” The Greek Old Testament adds, “and Solomon made an addition to the altar afterward, for it was small at first.”"
+     "text": "The WLC supplies the word ‘king’ both after Araunah’s name and again for the recipient. The English retains both, though some understand the first as part of the address rather than a title for Araunah."
     }
-   ],
-   "subheads": {
-    "1": "David Counts the People",
-    "10": "David’s Choice",
-    "18": "David Builds an Altar"
-   }
+   ]
   }
  ]
 }
