@@ -2,7 +2,7 @@
  "id": "1-chronicles",
  "name": "1 Chronicles",
  "division": "Old Testament",
- "sourceNote": "1 Chronicles reader 1–15: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Chr.xml. This verified translation covers WLC chapters 1–15, in 568 existing reader records. WLC 5:1–26 stays at reader 5:1–26; WLC 5:27–41 corresponds to reader 6:1–15, and WLC 6:1–66 to reader 6:16–81. WLC 12:4–5 are retained together at reader 12:4; WLC 12:6–41 maps to reader 12:5–40. Other verified source and reader coordinates agree. The source workflow for reader chapters 16–29 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "1 Chronicles reader 1–20: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Chr.xml. This verified translation covers WLC chapters 1–20, in 682 existing reader records. WLC 5:1–26 stays at reader 5:1–26; WLC 5:27–41 corresponds to reader 6:1–15, and WLC 6:1–66 to reader 6:16–81. WLC 12:4–5 are retained together at reader 12:4; WLC 12:6–41 maps to reader 12:5–40. Other verified source and reader coordinates agree. The source workflow for reader chapters 21–29 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -101,6 +101,31 @@
    {
     "source": "15:1–29",
     "reader": "15:1–29",
+    "verseOffset": 0
+   },
+   {
+    "source": "16:1–43",
+    "reader": "16:1–43",
+    "verseOffset": 0
+   },
+   {
+    "source": "17:1–27",
+    "reader": "17:1–27",
+    "verseOffset": 0
+   },
+   {
+    "source": "18:1–17",
+    "reader": "18:1–17",
+    "verseOffset": 0
+   },
+   {
+    "source": "19:1–19",
+    "reader": "19:1–19",
+    "verseOffset": 0
+   },
+   {
+    "source": "20:1–8",
+    "reader": "20:1–8",
     "verseOffset": 0
    }
   ]
@@ -3134,279 +3159,220 @@
     1,
     4,
     7,
+    8,
+    14,
     23,
-    37
+    28,
+    34,
+    37,
+    39,
+    43
    ],
    "verses": [
     {
      "v": 1,
-     "text": "They carried God’s ark inside and set it down in the tent David had put up for it. Then they brought burnt offerings and peace offerings to God.{a}"
+     "text": "They brought in the ark of God and set it inside the tent David had pitched for it. They presented burnt offerings and fellowship offerings before God."
     },
     {
      "v": 2,
-     "text": "When David was done with all the offerings, he asked Yahweh to bless the people, speaking in Yahweh’s name."
+     "text": "When David finished presenting the burnt offerings and fellowship offerings, he blessed the people in Yahweh’s name."
     },
     {
      "v": 3,
-     "text": "Then he handed out food to every Israelite there, men and women alike. Each person received bread, a share of meat{b} and a cake made of raisins."
+     "text": "To every Israelite, man and woman alike, he gave a loaf of bread, a portion of food, and a raisin cake.{a}"
     },
     {
      "v": 4,
-     "text": "David picked some Levites to serve in front of Yahweh’s ark. Their job was to call on Yahweh, Israel’s God, and to thank him and praise him."
+     "text": "He appointed some of the Levites to serve before Yahweh’s ark, to call to remembrance, give thanks, and praise Yahweh, the God of Israel."
     },
     {
      "v": 5,
-     "text": "Asaph was their leader. Zechariah was next in rank, and then came Jeiel, Shemiramoth, Jehiel, Mattithiah, Eliab, Benaiah, Obed-edom and Jeiel. These men played harps and lyres, and Asaph crashed the cymbals.{c}"
+     "text": "Asaph was chief and Zechariah second. Jeiel, Shemiramoth, Jehiel, Mattithiah, Eliab, Benaiah, Obed-edom, and Jeiel had harps and lyres, while Asaph sounded the cymbals.{b}"
     },
     {
      "v": 6,
-     "text": "The priests Benaiah and Jahaziel blew trumpets regularly in front of the ark of God’s covenant.{d}"
+     "text": "The priests Benaiah and Jahaziel regularly sounded trumpets before the ark of God’s covenant."
     },
     {
      "v": 7,
-     "text": "On that day, for the first time, David put Asaph and his relatives in charge of singing thanks to Yahweh. This was the song:"
+     "text": "That day David first entrusted Asaph and his fellow Levites with giving thanks to Yahweh:"
     },
     {
      "v": 8,
-     "text": "Thank Yahweh! Pray to him by name!\nLet every nation hear what he has done.{e}"
+     "text": "Thank Yahweh; call on his name;\nmake his deeds known among the peoples."
     },
     {
      "v": 9,
-     "text": "Make music for him and sing his praise!\nTalk about all the amazing things he does."
+     "text": "Sing to him, make music to him;\ntell of all his wonders."
     },
     {
      "v": 10,
-     "text": "Be proud of his holy name!\nAll you who look for Yahweh, let your hearts be glad."
+     "text": "Take pride in his holy name;\nlet the hearts of those who seek Yahweh be glad."
     },
     {
      "v": 11,
-     "text": "Turn to Yahweh and lean on his power.\nNever stop seeking to be near him."
+     "text": "Seek Yahweh and his strength;\nseek his presence always."
     },
     {
      "v": 12,
-     "text": "Think back on the wonders he has worked,\nhis miracles, and the rulings he has spoken,"
+     "text": "Remember the wonders he has done,\nhis signs and the judgments he spoke,"
     },
     {
      "v": 13,
-     "text": "you families who come from his servant Israel,\nyou children of Jacob, the people he chose.{f}"
+     "text": "you descendants of Israel his servant,\nchildren of Jacob, his chosen ones."
     },
     {
      "v": 14,
-     "text": "Yahweh is our God.\nWhat he decides holds true in every land."
+     "text": "He is Yahweh our God;\nhis judgments reach across the earth."
     },
     {
      "v": 15,
-     "text": "Keep his covenant in mind forever,{g}\nthe promise he made for a thousand generations."
+     "text": "Remember his covenant forever,\nthe word he commanded for a thousand generations,"
     },
     {
      "v": 16,
-     "text": "He made that covenant with Abraham\nand swore it to Isaac."
+     "text": "the covenant he made with Abraham,\nthe oath he swore to Isaac."
     },
     {
      "v": 17,
-     "text": "He made it a firm law for Jacob,\na covenant with Israel that lasts forever."
+     "text": "He confirmed it to Jacob as a statute,\nto Israel as an everlasting covenant,"
     },
     {
      "v": 18,
-     "text": "He promised, “Canaan’s land I give to you\nas your own lasting share.”"
+     "text": "saying, “To you I will give Canaan\nas the land allotted for your inheritance.”"
     },
     {
      "v": 19,
-     "text": "At that time you were only a handful,{h}\njust a few people, living as strangers there."
+     "text": "When you were few in number,\nonly a handful living there as outsiders,{c}"
     },
     {
      "v": 20,
-     "text": "They wandered from one country to the next,\nfrom one kingdom to another."
+     "text": "they wandered from nation to nation,\nfrom one kingdom to another people."
     },
     {
      "v": 21,
-     "text": "But he let no one mistreat them.\nHe even warned kings to leave them alone, saying,"
+     "text": "He let no one oppress them\nand rebuked kings on their behalf:"
     },
     {
      "v": 22,
-     "text": "“Keep your hands off my chosen ones!\nDon’t hurt my prophets!”"
+     "text": "“Do not lay a hand on my anointed ones;\ndo my prophets no harm.”"
     },
     {
      "v": 23,
-     "text": "Every land on earth, sing to Yahweh!{i}\nTell the good news every day that he saves."
+     "text": "Sing to Yahweh, all the earth;\ntell day after day how he saves."
     },
     {
      "v": 24,
-     "text": "Tell the nations how glorious he is.\nTell all peoples about his wonders."
+     "text": "Declare his glory among the nations,\nhis wonders among all peoples."
     },
     {
      "v": 25,
-     "text": "Yahweh is great and deserves our highest praise.\nFear him more than any god."
+     "text": "For Yahweh is great and deserves abundant praise;\nhe is to be feared above all gods."
     },
     {
      "v": 26,
-     "text": "Every god the nations worship is a useless idol,{j}\nbut the skies were made by Yahweh."
+     "text": "All the gods of the peoples are worthless idols,\nbut Yahweh made the heavens."
     },
     {
      "v": 27,
-     "text": "Splendor and greatness surround him.\nPower and gladness fill his home.{k}"
+     "text": "Splendor and majesty stand before him;\nstrength and joy are where he dwells."
     },
     {
      "v": 28,
-     "text": "All you families of the earth, give Yahweh honor!\nAdmit that he is glorious and strong!"
+     "text": "Give Yahweh, families of peoples,\ngive Yahweh glory and strength."
     },
     {
      "v": 29,
-     "text": "Give Yahweh the honor his name deserves.\nBring a gift and come to him.\nKneel before Yahweh, dressed in holy splendor.{l}"
+     "text": "Give Yahweh the glory due his name;\nbring an offering and come before him.\nBow before Yahweh in holy splendor.{d}"
     },
     {
      "v": 30,
-     "text": "All the earth, shake with fear before him!\nHe set the world firmly in place, and it cannot be shaken."
+     "text": "Tremble before him, all the earth;\nthe world stands firm and will not totter."
     },
     {
      "v": 31,
-     "text": "Let the skies be happy and the earth be glad!\nLet the nations be told, “Yahweh is King!”"
+     "text": "Let the heavens rejoice and the earth be glad;\nlet them say among the nations, “Yahweh reigns!”"
     },
     {
      "v": 32,
-     "text": "Let the sea and all its creatures thunder!\nLet the meadows and all that grows there shout for joy!"
+     "text": "Let the sea and all that fills it thunder;\nlet the fields and all that is in them exult."
     },
     {
      "v": 33,
-     "text": "Then the forest trees will sing happily before Yahweh,\nbecause he is coming to judge the world."
+     "text": "Then the trees of the forest will sing before Yahweh,\nfor he comes to judge the earth."
     },
     {
      "v": 34,
-     "text": "Thank Yahweh, because he is good!{m}\nHis faithful love goes on forever."
+     "text": "Thank Yahweh, for he is good;\nhis faithful love lasts forever."
     },
     {
      "v": 35,
-     "text": "Pray to him, “God, our Rescuer, save us!\nBring us back together and free us from the nations.\nThen we will thank your holy name\nand be proud to praise you.”"
+     "text": "Say, “Save us, God of our salvation.\nGather us and rescue us from the nations,\nso we may thank your holy name\nand glory in praising you.”"
     },
     {
      "v": 36,
-     "text": "Praise Yahweh, the God of Israel,\nnow and for all time, forever and ever!\nThen all the people said, “Amen!” and praised Yahweh.{n}"
+     "text": "Blessed be Yahweh, the God of Israel,\nfrom everlasting to everlasting.\nThen all the people said, “Amen!” and praised Yahweh."
     },
     {
      "v": 37,
-     "text": "Asaph and his fellow Levites stayed on, by David’s order, before the ark of Yahweh’s covenant. They were to serve there regularly, doing each day’s work as it was needed."
+     "text": "David left Asaph and his fellow Levites there before the ark of Yahweh’s covenant to serve before the ark continually, as each day required."
     },
     {
      "v": 38,
-     "text": "Obed-edom and his 68 relatives stayed to serve with them. Obed-edom, Jeduthun’s son, and Hosah kept watch as gatekeepers.{o}"
+     "text": "Obed-edom and their associates numbered sixty-eight. Obed-edom son of Jeduthun and Hosah were gatekeepers.{e}"
     },
     {
      "v": 39,
-     "text": "David left Zadok the priest and his fellow priests in front of Yahweh’s holy tent at Gibeon’s hilltop shrine.{p}"
+     "text": "David left Zadok the priest and his fellow priests before Yahweh’s dwelling at the high place in Gibeon."
     },
     {
      "v": 40,
-     "text": "Every morning and every evening they were to sacrifice burnt offerings to Yahweh on the altar for burnt offerings. They were to do everything written in Yahweh’s Law, which he gave to Israel."
+     "text": "They were to present burnt offerings to Yahweh regularly on the altar of burnt offering, morning and evening, and to do all that was written in Yahweh’s instruction for Israel."
     },
     {
      "v": 41,
-     "text": "Heman and Jeduthun were with them, along with others chosen and named for this job. They were to give thanks to Yahweh, “because his faithful love goes on forever.”{q}"
+     "text": "With them were Heman, Jeduthun, and the rest chosen and named to thank Yahweh, for his faithful love lasts forever."
     },
     {
      "v": 42,
-     "text": "Heman and Jeduthun took charge of the trumpets, the cymbals, and every instrument for the songs sung to God. Jeduthun’s sons guarded the gate."
+     "text": "Heman and Jeduthun had trumpets and cymbals for those who sounded them, and instruments for God’s songs. Jeduthun’s sons were assigned to the gate."
     },
     {
      "v": 43,
-     "text": "Then the crowd broke up, and each person returned home. David, too, went back to his household to bless them.{r}"
+     "text": "Then all the people went home, and David went back to bless his household."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "16:1",
-     "text": "Verses 1-3 are much like 2 Samuel 6:17-19."
+     "ref": "16:3",
+     "text": "The middle food term is obscure; it may denote a portion of meat or another kind of provision. The first and last items can be distinguished as bread and a pressed cake."
     },
     {
      "m": "b",
-     "ref": "16:3",
-     "text": "The meaning of this Hebrew word is not certain. It may mean “a date cake.”"
+     "ref": "16:5",
+     "text": "The Hebrew names Jeiel twice. Both entries are retained without substituting a different name from the earlier list."
     },
     {
      "m": "c",
-     "ref": "16:5",
-     "text": "Some think the second Jeiel should be Jaaziel or Aziel, as in 15:18, 20."
+     "ref": "16:19",
+     "text": "The Hebrew addresses ‘you’ here before switching to ‘they’ in verse 20. The shift is retained."
     },
     {
      "m": "d",
-     "ref": "16:6",
-     "text": "Jahaziel means “God sees.”"
+     "ref": "16:29",
+     "text": "The phrase can describe the splendor of holiness or holy attire. The exact reference is uncertain."
     },
     {
      "m": "e",
-     "ref": "16:8",
-     "text": "Verses 8-22 are much like Psalm 105:1-15."
-    },
-    {
-     "m": "f",
-     "ref": "16:13",
-     "text": "Psalm 105:6 says “you families who come from Abraham.”"
-    },
-    {
-     "m": "g",
-     "ref": "16:15",
-     "text": "Psalm 105:8 says “He has remembered his covenant forever.”"
-    },
-    {
-     "m": "h",
-     "ref": "16:19",
-     "text": "Psalm 105:12 says “when they were.”"
-    },
-    {
-     "m": "i",
-     "ref": "16:23",
-     "text": "Verses 23-33 are much like Psalm 96:1-13."
-    },
-    {
-     "m": "j",
-     "ref": "16:26",
-     "text": "The Hebrew word for “idols” sounds like the word for “gods” and means “worthless things.”"
-    },
-    {
-     "m": "k",
-     "ref": "16:27",
-     "text": "Psalm 96:6 says “Power and beauty are in his holy place.”"
-    },
-    {
-     "m": "l",
-     "ref": "16:29",
-     "text": "Or “in the beauty of holiness.”"
-    },
-    {
-     "m": "m",
-     "ref": "16:34",
-     "text": "Verses 34-36 are much like Psalm 106:1, 47-48."
-    },
-    {
-     "m": "n",
-     "ref": "16:36",
-     "text": "Psalm 106:48 ends, “Let all the people say, ‘Amen!’ Praise Yah!”"
-    },
-    {
-     "m": "o",
      "ref": "16:38",
-     "text": "Jeduthun may mean “praising.” Hosah means “safe place.”"
-    },
-    {
-     "m": "p",
-     "ref": "16:39",
-     "text": "Gibeon means “hill.” Compare 21:29 and 2 Chronicles 1:3."
-    },
-    {
-     "m": "q",
-     "ref": "16:41",
-     "text": "See 2 Chronicles 5:13; 7:3; Psalms 106:1; 136:1."
-    },
-    {
-     "m": "r",
-     "ref": "16:43",
-     "text": "2 Samuel 6:19-23 tells the same event, and also tells how Michal spoke against David."
+     "text": "The Hebrew gives Obed-edom twice, the second time with the father’s name Jeduthun. It does not explicitly identify the two entries as the same person."
     }
    ],
    "subheads": {
-    "1": "The Ark in Its Tent",
-    "7": "David’s Song of Thanks",
-    "37": "Worship Every Day"
+    "1": "The Ark Is Set in Its Tent",
+    "8": "A Song of Thanks and Praise",
+    "37": "Regular Service Before Yahweh"
    }
   },
   {
@@ -3414,185 +3380,146 @@
    "paras": [
     1,
     3,
-    16
+    7,
+    11,
+    15,
+    16,
+    20,
+    23,
+    26
    ],
    "verses": [
     {
      "v": 1,
-     "text": "After David had settled into his palace, he spoke with Nathan the prophet. “Think about this,” he said. “Here I am, living in a home built of cedar wood, while the ark of Yahweh’s covenant sits under tent curtains.”{a}"
+     "text": "When David was settled in his house, he told the prophet Nathan, “Here I am living in a house of cedar, while the ark of Yahweh’s covenant is under curtains.”"
     },
     {
      "v": 2,
-     "text": "Nathan answered, “Go ahead with whatever you have in mind. God is on your side.”"
+     "text": "Nathan told David, “Do everything you have in mind, for God is with you.”"
     },
     {
      "v": 3,
-     "text": "But that very night God gave Nathan a message."
+     "text": "But that night God’s word came to Nathan:"
     },
     {
      "v": 4,
-     "text": "“Go to my servant David,” God said. “Tell him that Yahweh says this: ‘You are not the man who will build me a temple to live in.{b}"
+     "text": "“Go tell David my servant, ‘This is what Yahweh says: You are not the one to build me a house to live in."
     },
     {
      "v": 5,
-     "text": "I have not had a house to live in from the day I brought Israel up out of Egypt until today. My home has been a tent, carried from place to place, set up here and then there.{c}"
+     "text": "I have not lived in a house from the day I brought Israel up until today. I have gone from tent to tent, from one dwelling to another."
     },
     {
      "v": 6,
-     "text": "Wherever I went with the Israelites, did I ever complain to any of their leaders? I told those leaders to care for my people like shepherds. Did I ever ask one of them, “Why haven’t you built me a temple of cedar?”’{d}"
+     "text": "Wherever I traveled among Israel, did I ever say to one of Israel’s judges, whom I commanded to shepherd my people, “Why haven’t you built me a cedar house?”"
     },
     {
      "v": 7,
-     "text": "So now, tell my servant David that Yahweh of Armies says: ‘You were a shepherd boy out in the fields, walking behind the sheep, when I took you. I put you over my people Israel as their leader."
+     "text": "So tell my servant David, “This is what Yahweh of heavenly armies says: I took you from the pasture, from following the flock, to lead my people Israel."
     },
     {
      "v": 8,
-     "text": "Everywhere you went, I was with you. Your enemies fell in front of you, and I swept them away. Now I will give you a great name, like the names of the mightiest men in the world."
+     "text": "I have been with you wherever you went and cut off all your enemies before you. I will give you a name like the names of the great ones of the earth."
     },
     {
      "v": 9,
-     "text": "I am choosing a homeland for my people Israel. I will plant them there like a tree, so they can live in their own place and never again be troubled. Wicked nations will not beat them down anymore, the way they used to"
+     "text": "I will appoint a place for my people Israel and plant them there. They will live in their own place and will no longer be disturbed. The wicked will no longer wear them down as before,"
     },
     {
      "v": 10,
-     "text": "back in the days when I set judges over my people Israel. Every enemy of yours I will humble. And hear this: Yahweh himself will build a royal family for you.{e}"
+     "text": "as they did from the days I appointed judges over my people Israel. I will subdue all your enemies. And I tell you that Yahweh will build a house for you.{a}"
     },
     {
      "v": 11,
-     "text": "When your life is over and you go to rest with your ancestors, I will lift up a child of yours, one of your own sons, to rule after you. I will make his kingdom secure."
+     "text": "When your days are complete and you go to be with your ancestors, I will raise up your descendant after you, one of your own sons, and establish his kingdom."
     },
     {
      "v": 12,
-     "text": "That son will build me a house, and I will keep his throne secure for all time."
+     "text": "He will build a house for me, and I will establish his throne forever."
     },
     {
      "v": 13,
-     "text": "I will be his Father, and he will be my Son.{f} My faithful love will never be pulled away from him, as I pulled it away from Saul, who ruled before you."
+     "text": "I will be his father, and he will be my son. I will not take my faithful love away from him as I took it away from the one before you."
     },
     {
      "v": 14,
-     "text": "He will rule over my house and my kingdom without end. His throne will stand firm forever.’”{g}"
+     "text": "I will establish him in my house and kingdom forever, and his throne will stand forever.”’”"
     },
     {
      "v": 15,
-     "text": "Nathan told David everything God had shown him and said to him."
+     "text": "Nathan reported all these words and this entire vision to David."
     },
     {
      "v": 16,
-     "text": "Then King David went in and sat down in front of Yahweh. He prayed, “Yahweh God, who am I? Why would you bring me and my family this far?"
+     "text": "King David came in and sat before Yahweh. He said, “Who am I, Yahweh God, and what is my family, that you have brought me this far?"
     },
     {
      "v": 17,
-     "text": "And as if that were not enough, God, you have made promises about my family’s future. Yahweh God, you have treated me as if I were a very important person.{h}"
+     "text": "Even this was a small thing to you, God. You have spoken about your servant’s house far into the future, and looked on me as a person of high standing, Yahweh God.{b}"
     },
     {
      "v": 18,
-     "text": "What else can I say about the honor you have given me? You know me, your servant, very well."
+     "text": "What more can David say to you about the honor you have given your servant? You know your servant."
     },
     {
      "v": 19,
-     "text": "Yahweh, out of your own good heart and for my sake, you have done this mighty thing. You have shown me every bit of this greatness.{i}"
+     "text": "Yahweh, for your servant’s sake and according to your own heart, you have done all this great work to make these great things known."
     },
     {
      "v": 20,
-     "text": "Yahweh, no one compares with you! There is no God but you. All that we have ever heard tells us so."
+     "text": "Yahweh, there is no one like you and no God apart from you, in all that we have heard with our own ears."
     },
     {
      "v": 21,
-     "text": "Is there any other nation in the world like your people Israel? You, God, went out to free them so they could belong to you. You made your name famous by doing great and fearsome things. You chased other nations out of the way of your people, whom you rescued from Egypt.{j}"
+     "text": "Who is like your people Israel, the one nation on earth God went to redeem as his own people? You made a name for yourself through great and awe-inspiring deeds, driving nations out before the people you redeemed from Egypt."
     },
     {
      "v": 22,
-     "text": "Israel became your own people for all time, and you, Yahweh, became their God."
+     "text": "You made your people Israel your own forever, and you, Yahweh, became their God."
     },
     {
      "v": 23,
-     "text": "So now, Yahweh, please keep the promise you have made about me and my family. Let it last forever. Do what you said you would do."
+     "text": "Now, Yahweh, let the word you spoke about your servant and his house stand forever. Do as you have said."
     },
     {
      "v": 24,
-     "text": "Then your name will stand firm and be honored forever. People will say, ‘Yahweh of Armies, the God of Israel, really is Israel’s God!’ And David’s dynasty will remain secure in your presence."
+     "text": "Let it stand, and let your name be held great forever, so people say, ‘Yahweh of heavenly armies, the God of Israel, is God over Israel.’ Let the house of your servant David stand before you."
     },
     {
      "v": 25,
-     "text": "My God, you have opened my eyes to see that you will build a family line of kings for me. Because of that, I have dared to bring this prayer to you."
+     "text": "For you, my God, have disclosed to your servant that you will build him a house. That is why your servant has found the courage to pray before you."
     },
     {
      "v": 26,
-     "text": "Yahweh, you alone are God! You have spoken this wonderful promise over the one who serves you."
+     "text": "And now, Yahweh, you are God, and you have promised this good thing to your servant."
     },
     {
      "v": 27,
-     "text": "You have been pleased to bless my family so that it will continue before you forever. When you, Yahweh, bless something, it stays blessed forever.”{k}"
+     "text": "You have chosen to bless your servant’s house so that it may continue before you forever. For you, Yahweh, have blessed it, and it is blessed forever.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "17:1",
-     "text": "Verses 1-27 are much like 2 Samuel 7:1-29. Nathan means “he has given.”"
+     "ref": "17:10",
+     "text": "The promise uses ‘house’ for David’s continuing family, in contrast to the house for Yahweh in verses 4 and 12."
     },
     {
      "m": "b",
-     "ref": "17:4",
-     "text": "2 Samuel 7:5 asks it as a question: “Are you the one to build me a house to live in?”"
-    },
-    {
-     "m": "c",
-     "ref": "17:5",
-     "text": "The Hebrew is shortened here. Compare 2 Samuel 7:6."
-    },
-    {
-     "m": "d",
-     "ref": "17:6",
-     "text": "The Hebrew word here is “judges.” 2 Samuel 7:7 has a similar word meaning “tribes.”"
-    },
-    {
-     "m": "e",
-     "ref": "17:10",
-     "text": "2 Samuel 7:11 says “Yahweh will make you a house.” Here “house” means a family line of kings."
-    },
-    {
-     "m": "f",
-     "ref": "17:13",
-     "text": "Chronicles does not include the warning in 2 Samuel 7:14 about punishing him when he does wrong."
-    },
-    {
-     "m": "g",
-     "ref": "17:14",
-     "text": "2 Samuel 7:16 says “your house and your kingdom.” Here God calls them “my house” and “my kingdom.”"
-    },
-    {
-     "m": "h",
      "ref": "17:17",
-     "text": "The meaning of the Hebrew is not certain. Compare 2 Samuel 7:19."
-    },
-    {
-     "m": "i",
-     "ref": "17:19",
-     "text": "2 Samuel 7:21 says “because of your promise.”"
-    },
-    {
-     "m": "j",
-     "ref": "17:21",
-     "text": "2 Samuel 7:23 adds “the nations and their gods.”"
-    },
-    {
-     "m": "k",
-     "ref": "17:27",
-     "text": "Some copies say “and may it be blessed forever.”"
+     "text": "The Hebrew phrase is difficult and can concern rank, standing, or the way God regarded David. The wording is not harmonized with the parallel in 2 Samuel 7:19."
     }
    ],
    "subheads": {
-    "1": "God’s Promise to David",
-    "16": "David Prays"
+    "1": "David’s Plan and Yahweh’s Promise",
+    "16": "David’s Prayer"
    }
   },
   {
    "n": 18,
    "paras": [
     1,
-    3,
+    5,
     9,
     12,
     14
@@ -3600,137 +3527,93 @@
    "verses": [
     {
      "v": 1,
-     "text": "Later on, David went to war with the Philistines and crushed them. He took control of Gath and the villages around it, pulling them out of Philistine hands.{a}"
+     "text": "After this David defeated and subdued the Philistines. He took Gath and its villages out of Philistine hands."
     },
     {
      "v": 2,
-     "text": "He beat the Moabites too. They came under David’s rule and paid him taxes every year.{b}"
+     "text": "He defeated Moab, and the Moabites became David’s subjects and paid him tribute."
     },
     {
      "v": 3,
-     "text": "Next David fought Hadarezer, king of Zobah, near Hamath. Hadarezer had set out to take control of the land along the Euphrates River.{c}"
+     "text": "David defeated Hadadezer king of Zobah in the direction of Hamath, as Hadadezer went to establish his rule at the Euphrates.{a}"
     },
     {
      "v": 4,
-     "text": "David captured 1,000 of his chariots, 7,000 chariot drivers and 20,000 foot soldiers. He kept enough horses for 100 chariots. All the rest he lamed by cutting the backs of their legs.{d}"
+     "text": "David captured a thousand chariots, seven thousand horsemen, and twenty thousand foot soldiers. He disabled the chariot horses, keeping enough for a hundred chariots."
     },
     {
      "v": 5,
-     "text": "The Arameans from Damascus marched out to help Hadarezer. But David’s army killed 22,000 of them.{e}"
+     "text": "When Aram of Damascus came to help Hadadezer king of Zobah, David struck down twenty-two thousand Arameans."
     },
     {
      "v": 6,
-     "text": "Then David set up camps of soldiers in Aram’s land around Damascus. The Arameans came under his rule and paid him taxes. Yahweh made David win every battle, no matter where he fought."
+     "text": "David stationed men in Aram of Damascus, and the Arameans became his subjects and paid tribute. Yahweh gave David victory wherever he went."
     },
     {
      "v": 7,
-     "text": "Hadarezer’s officers carried gold shields. David took those shields back to Jerusalem."
+     "text": "David took the gold shields that Hadadezer’s officers carried and brought them to Jerusalem."
     },
     {
      "v": 8,
-     "text": "David also took a huge amount of bronze from Tibhath and Cun, two towns Hadarezer ruled. Later Solomon used that bronze to make the big bronze tank called the Sea, the bronze pillars, and many bronze tools for the temple.{f}"
+     "text": "From Tibhath and Cun, towns of Hadadezer, David took a great quantity of bronze. Solomon used it to make the bronze Sea, the pillars, and the bronze utensils."
     },
     {
      "v": 9,
-     "text": "King Tou of Hamath heard how David had wiped out the whole army of Hadarezer, Zobah’s king.{g}"
+     "text": "King Tou of Hamath heard that David had defeated the whole army of Hadadezer king of Zobah."
     },
     {
      "v": 10,
-     "text": "Tou had often fought against Hadarezer. So he sent his son Hadoram to greet King David and to congratulate him on his victory. Hadoram brought gifts of every kind, made from gold, silver and bronze.{h}"
+     "text": "He sent his son Hadoram to King David to greet him and congratulate him for fighting and defeating Hadadezer, who had often made war against Tou. Hadoram brought all kinds of objects of gold, silver, and bronze."
     },
     {
      "v": 11,
-     "text": "King David set these gifts apart as holy, for Yahweh. He did the same with the silver and gold captured from every nation he had conquered: Edom and Moab, the Ammonites and the Philistines, and the Amalekites."
+     "text": "King David dedicated these to Yahweh, along with the silver and gold he had carried off from all the nations: Edom, Moab, the Ammonites, the Philistines, and Amalek."
     },
     {
      "v": 12,
-     "text": "Abishai, Zeruiah’s son, killed 18,000 Edomites in the Salt Valley.{i}"
+     "text": "Abishai son of Zeruiah struck down eighteen thousand Edomites in the Valley of Salt.{b}"
     },
     {
      "v": 13,
-     "text": "He placed troops all over Edom, and the Edomites had to serve David. Wherever David went, Yahweh gave him the win."
+     "text": "He stationed garrisons in Edom, and all Edom became subject to David. Yahweh gave David victory wherever he went."
     },
     {
      "v": 14,
-     "text": "David ruled as king over all Israel. He made sure that every one of his people was treated fairly and rightly."
+     "text": "David ruled over all Israel, administering justice and doing what was right for all his people."
     },
     {
      "v": 15,
-     "text": "Joab, Zeruiah’s son, was commander of the army. Ahilud’s son Jehoshaphat kept the royal records.{j}"
+     "text": "Joab son of Zeruiah commanded the army, and Jehoshaphat son of Ahilud was recorder."
     },
     {
      "v": 16,
-     "text": "Zadok, Ahitub’s son, and Abimelech, Abiathar’s son, served as priests. Shavsha was the royal writer.{k}"
+     "text": "Zadok son of Ahitub and Abimelech son of Abiathar were priests, and Shavsha was secretary.{c}"
     },
     {
      "v": 17,
-     "text": "Benaiah, Jehoiada’s son, commanded the king’s bodyguards, the Cherethites and Pelethites. David’s sons were his chief helpers at the king’s side.{l}"
+     "text": "Benaiah son of Jehoiada commanded the Cherethites and Pelethites, and David’s sons held the chief posts at the king’s side."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "18:1",
-     "text": "Verses 1-17 are much like 2 Samuel 8:1-18. Gath means “winepress.”"
+     "ref": "18:3",
+     "text": "The expression connecting Zobah and Hamath can be taken geographically (‘toward Hamath’) or as a fuller designation of Hadadezer’s realm. This rendering does not join them into a new place name."
     },
     {
      "m": "b",
-     "ref": "18:2",
-     "text": "2 Samuel 8:2 also tells how many Moabite prisoners were put to death."
+     "ref": "18:12",
+     "text": "This account credits Abishai. The related notice in 2 Samuel 8:13 is framed differently; the agency in Chronicles is retained."
     },
     {
      "m": "c",
-     "ref": "18:3",
-     "text": "Hadarezer means “Hadad is help.” 2 Samuel 8:3 calls him Hadadezer. Zobah was a kingdom in Aram (Syria)."
-    },
-    {
-     "m": "d",
-     "ref": "18:4",
-     "text": "2 Samuel 8:4 says “1,700 horsemen.” Laming the horses kept them from being used in war."
-    },
-    {
-     "m": "e",
-     "ref": "18:5",
-     "text": "The Hebrew word for “Arameans” is often translated “Syrians.” Damascus may mean “well-watered.”"
-    },
-    {
-     "m": "f",
-     "ref": "18:8",
-     "text": "2 Samuel 8:8 names the towns Betah and Berothai. Tibhath means “slaughter.” On the bronze Sea, see 2 Chronicles 4:2-5."
-    },
-    {
-     "m": "g",
-     "ref": "18:9",
-     "text": "2 Samuel 8:9 calls him Toi."
-    },
-    {
-     "m": "h",
-     "ref": "18:10",
-     "text": "Hadoram means “Hadad is lifted up.” 2 Samuel 8:10 calls him Joram, “Yahweh is lifted up.”"
-    },
-    {
-     "m": "i",
-     "ref": "18:12",
-     "text": "2 Samuel 8:13 gives David the credit. The heading of Psalm 60 says Joab killed 12,000. Edom means “red.”"
-    },
-    {
-     "m": "j",
-     "ref": "18:15",
-     "text": "Jehoshaphat means “Yahweh has judged.” Ahilud means “a brother is born.”"
-    },
-    {
-     "m": "k",
      "ref": "18:16",
-     "text": "Many copies, and 2 Samuel 8:17, say “Ahimelech son of Abiathar.” 2 Samuel 8:17 also calls the writer Seraiah. Abimelech means “my father is king.”"
-    },
-    {
-     "m": "l",
-     "ref": "18:17",
-     "text": "2 Samuel 8:18 says “David’s sons were priests.” The Cherethites and Pelethites were foreign guards, perhaps from Crete and Philistia."
+     "text": "The Hebrew here names Abimelech son of Abiathar. The similar list in 2 Samuel 8:17 gives a differently formed name; this draft follows Chronicles."
     }
    ],
    "subheads": {
-    "1": "David Wins Many Wars",
+    "1": "David’s Victories",
+    "9": "Gifts Dedicated to Yahweh",
     "14": "David’s Officials"
    }
   },
@@ -3739,131 +3622,98 @@
    "paras": [
     1,
     6,
+    8,
+    13,
     16
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Later, the Ammonite ruler Nahash passed away, and his son Hanun was crowned in his place.{a}"
+     "text": "After this Nahash king of the Ammonites died, and his son succeeded him."
     },
     {
      "v": 2,
-     "text": "David thought, “Nahash treated me kindly. Now I will show the same kindness to Hanun.” So David sent some officials to tell Hanun how sorry he was about his father’s death. They arrived in the land of Ammon to comfort Hanun.{b}"
+     "text": "David said, “I will show kindness to Hanun son of Nahash, just as his father showed kindness to me.” He sent envoys to console Hanun over his father’s death, and David’s servants went to the Ammonite land to offer their condolences."
     },
     {
      "v": 3,
-     "text": "But Hanun’s own princes warned him, “You think David is showing respect for your father by sending comforters? Not at all! These men are spies. He sent them to look over our land so he can attack it and destroy it.”"
+     "text": "But the Ammonite chiefs told Hanun, “Do you think David is honoring your father by sending men to comfort you? Haven’t his servants come to survey the land, overthrow it, and spy on it?”"
     },
     {
      "v": 4,
-     "text": "So Hanun grabbed David’s officials. He shaved their faces bare and chopped their robes short at the waist, so their bodies showed. Then he sent them away."
+     "text": "So Hanun seized David’s servants, shaved them, cut their garments halfway up, to the groin, and sent them away."
     },
     {
      "v": 5,
-     "text": "When David learned how his men had been treated, he sent people to meet them, because they were so ashamed. The king’s message was, “Stay in Jericho until your beards have grown back. Then you may come home.”{c}"
+     "text": "David was told what had happened and sent men to meet them, because they were deeply humiliated. The king told them, “Stay in Jericho until your beards grow back. Then return.”"
     },
     {
      "v": 6,
-     "text": "The Ammonites knew that they had made David their bitter enemy. So Hanun and the Ammonites paid out about 37 tons of silver{d} to rent chariots and chariot drivers from northwest Mesopotamia, from Aram-maacah, and from Zobah.{e}"
+     "text": "When the Ammonites realized that they had made themselves odious to David, Hanun and the Ammonites sent a thousand talents of silver to hire chariots and horsemen from Aram-naharaim, Aram-maacah, and Zobah."
     },
     {
      "v": 7,
-     "text": "With that money they hired 32,000 chariots. The king of Maacah also came with his army, and they set up camp close to Medeba. Meanwhile the Ammonites gathered from their towns and got ready to fight.{f}"
+     "text": "They hired thirty-two thousand chariots, along with the king of Maacah and his men. These came and camped near Medeba. The Ammonites assembled from their towns and went to battle."
     },
     {
      "v": 8,
-     "text": "David heard about it. He sent out Joab with Israel’s whole army of fighting men."
+     "text": "When David heard this, he sent Joab and the whole force of warriors."
     },
     {
      "v": 9,
-     "text": "The Ammonites marched out and lined up for battle by the gate of their city. The kings who had come to help stayed apart from them, out in the open country."
+     "text": "The Ammonites went out and formed their line at the entrance to the city, while the kings who had come remained separately in the open country."
     },
     {
      "v": 10,
-     "text": "Joab saw that enemy lines faced him both in front and behind. So he picked the very best of Israel’s soldiers and sent them to fight the Arameans."
+     "text": "Joab saw that the battle faced him from the front and rear. He chose some of Israel’s best men and drew them up against the Arameans."
     },
     {
      "v": 11,
-     "text": "The remaining soldiers he placed under the command of Abishai, his brother. Abishai lined them up opposite the Ammonites."
+     "text": "He placed the rest under his brother Abishai, and they drew up against the Ammonites."
     },
     {
      "v": 12,
-     "text": "Joab told him, “If the Arameans are beating me, come and rescue me. If the Ammonites are beating you, I’ll come and rescue you."
+     "text": "Joab said, “If the Arameans prove too strong for me, come to my help. If the Ammonites prove too strong for you, I will come to yours."
     },
     {
      "v": 13,
-     "text": "Take heart! Let’s fight bravely for our people and for the cities that belong to our God. May Yahweh do whatever seems good to him.”"
+     "text": "Be strong. Let us show courage for our people and for the cities of our God. May Yahweh do what he sees as good.”"
     },
     {
      "v": 14,
-     "text": "Joab and his troops advanced to attack the Arameans. And the Arameans fled from him."
+     "text": "Joab and his men advanced to fight the Arameans, who fled before him."
     },
     {
      "v": 15,
-     "text": "Seeing the Arameans flee, the Ammonites also ran from Abishai, Joab’s brother, and hurried back inside their city. Then Joab went home to Jerusalem."
+     "text": "When the Ammonites saw that the Arameans had fled, they too fled from Abishai into the city. Joab returned to Jerusalem."
     },
     {
      "v": 16,
-     "text": "The Arameans knew Israel had beaten them. So they sent messengers to bring more Arameans from across the Euphrates River. At their head marched Shophach, who commanded Hadarezer’s forces.{g}"
+     "text": "When the Arameans saw that Israel had defeated them, they sent messengers and brought out the Arameans from across the Euphrates. Shophach, Hadadezer’s army commander, led them."
     },
     {
      "v": 17,
-     "text": "When David got the news, he gathered all Israel’s troops. They crossed the Jordan River and marched straight up to the Arameans. David set his army in position, and the Arameans attacked."
+     "text": "When David heard, he summoned all Israel and crossed the Jordan to meet them. David drew up his forces against the Arameans, and they fought him."
     },
     {
      "v": 18,
-     "text": "But the Arameans were driven back by Israel and ran away. David’s soldiers killed 7,000 of their chariot drivers and 40,000 of their foot soldiers. They also killed Shophach, the army commander.{h}"
+     "text": "The Arameans fled before Israel. David killed seven thousand Aramean chariot troops and forty thousand foot soldiers, and killed Shophach their commander.{a}"
     },
     {
      "v": 19,
-     "text": "Hadarezer’s officers knew they had lost to Israel. They asked David for peace and became his servants. After that, the Arameans refused to help the Ammonites ever again."
+     "text": "When Hadadezer’s subjects saw that Israel had defeated them, they made peace with David and became his subjects. The Arameans would not help the Ammonites again."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "19:1",
-     "text": "Verses 1-19 are much like 2 Samuel 10:1-19. Nahash means “snake.” Ammon means “people.”"
-    },
-    {
-     "m": "b",
-     "ref": "19:2",
-     "text": "Hanun means “favored.”"
-    },
-    {
-     "m": "c",
-     "ref": "19:5",
-     "text": "Jericho may mean “moon city.”"
-    },
-    {
-     "m": "d",
-     "ref": "19:6",
-     "text": "The Hebrew says “1,000 talents.” A talent weighed about 75 pounds."
-    },
-    {
-     "m": "e",
-     "ref": "19:6",
-     "text": "The Hebrew says Aram-naharaim, meaning “Aram of the two rivers.” 2 Samuel 10:6 names Beth-rehob, Zobah, Maacah and Tob."
-    },
-    {
-     "m": "f",
-     "ref": "19:7",
-     "text": "2 Samuel 10:6 says 20,000 foot soldiers and 12,000 men from Tob. Medeba may mean “quiet waters.”"
-    },
-    {
-     "m": "g",
-     "ref": "19:16",
-     "text": "2 Samuel 10:16 calls him Shobach."
-    },
-    {
-     "m": "h",
      "ref": "19:18",
-     "text": "2 Samuel 10:18 says the men of 700 chariots and 40,000 horsemen."
+     "text": "Hebrew counts ‘chariot’ and foot soldiers. ‘Chariot troops’ expresses the personnel implied by the statement without importing the different figures of 2 Samuel 10:18."
     }
    ],
    "subheads": {
-    "1": "The Ammonites Insult David’s Men",
-    "6": "War with Ammon and Aram"
+    "1": "David’s Envoys Are Humiliated",
+    "6": "Ammon and Aram Go to War"
    }
   },
   {
@@ -3875,82 +3725,57 @@
    "verses": [
     {
      "v": 1,
-     "text": "The next spring, at the season when kings usually march off to battle, Joab took the army out and laid waste the Ammonites’ country. He surrounded the city of Rabbah and cut it off, while David remained in Jerusalem. Joab struck Rabbah and left it in ruins.{a}"
+     "text": "At the turn of the year, at the time kings go out to war, Joab led out the army and devastated the Ammonite land. He laid siege to Rabbah, while David stayed in Jerusalem. Joab struck Rabbah and tore it down."
     },
     {
      "v": 2,
-     "text": "David lifted the crown off the head of their king.{b} It was made of gold, weighed about 75 pounds,{c} and held valuable jewels. Then the crown was placed on David’s head. He also carried away a great load of riches from the city."
+     "text": "David took the crown off their king’s head. It weighed a talent of gold and held a precious stone, and it was put on David’s head. He brought a great deal of spoil out of the city.{a}"
     },
     {
      "v": 3,
-     "text": "He made the people of the city come out and set them to hard work with saws, iron picks and axes.{d} Every Ammonite town got the same treatment from David. Afterward he and all his troops went back to Jerusalem."
+     "text": "He brought the people out and subjected them to saws and iron tools. David dealt in the same way with all the Ammonite towns. Then he and all the people returned to Jerusalem.{b}"
     },
     {
      "v": 4,
-     "text": "Later, fighting broke out with the Philistines at Gezer. There Sibbecai the Hushathite struck down Sippai, who came from the race of giants.{e} So the Philistines were beaten down."
+     "text": "After this a battle broke out at Gezer with the Philistines. Sibbecai the Hushathite struck down Sippai, a descendant of the Rephaim, and the Philistines were subdued."
     },
     {
      "v": 5,
-     "text": "War with the Philistines flared up once more. This time Jair’s son Elhanan killed Lahmi, Goliath’s brother. Goliath came from Gath, and his spear handle was as thick as the bar of a weaving loom.{f}"
+     "text": "There was another battle with the Philistines. Elhanan son of Jair struck down Lahmi, the brother of Goliath the Gittite, whose spear shaft was like a weaver’s beam.{c}"
     },
     {
      "v": 6,
-     "text": "Yet another battle took place at Gath. There was a huge man there who had six fingers on each hand and six toes on each foot, twenty-four in all. He too came from the giants’ family line.{g}"
+     "text": "There was another battle at Gath. A man of great size had six fingers or toes on each hand and foot, twenty-four in all. He too was born to Rapha."
     },
     {
      "v": 7,
-     "text": "This man made fun of Israel. So Jonathan, whose father Shimea was David’s brother, killed him.{h}"
+     "text": "He taunted Israel, and Jonathan son of Shimea, David’s brother, struck him down."
     },
     {
      "v": 8,
-     "text": "These giants came from Gath. David and his soldiers killed every one of them."
+     "text": "These were born to Rapha in Gath, and they fell at the hands of David and his servants."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "20:1",
-     "text": "Verses 1-3 are much like 2 Samuel 11:1; 12:26, 30-31. Chronicles does not tell the story of Bathsheba and Uriah (2 Samuel 11:2-12:25). Rabbah means “great city.”"
+     "ref": "20:2",
+     "text": "The name-like Hebrew form can be read as ‘their king’ or as Milcom, the Ammonite deity. The source leaves the precise referent open."
     },
     {
      "m": "b",
-     "ref": "20:2",
-     "text": "Or “the crown of Milcom,” the Ammonite god. The Hebrew letters can be read either way."
+     "ref": "20:3",
+     "text": "The Hebrew wording concerning saws and iron tools is difficult. It can be read as violent punishment or as putting captives to work. The wording does not decide which action is meant."
     },
     {
      "m": "c",
-     "ref": "20:2",
-     "text": "The Hebrew says “a talent.”"
-    },
-    {
-     "m": "d",
-     "ref": "20:3",
-     "text": "The Hebrew word here can mean “he sawed them,” but it is probably a copying mistake for “he set them to work.” Compare 2 Samuel 12:31."
-    },
-    {
-     "m": "e",
-     "ref": "20:4",
-     "text": "The Hebrew says “the Rephaim,” a people known for being very tall. 2 Samuel 21:18 has “Saph” and “at Gob.”"
-    },
-    {
-     "m": "f",
      "ref": "20:5",
-     "text": "2 Samuel 21:19 says “Elhanan son of Jaare-oregim of Bethlehem killed Goliath of Gath.” Chronicles names the giant Lahmi and calls him Goliath’s brother (compare 1 Samuel 17). Jair means “he gives light.”"
-    },
-    {
-     "m": "g",
-     "ref": "20:6",
-     "text": "Verses 6-8 are much like 2 Samuel 21:20-22."
-    },
-    {
-     "m": "h",
-     "ref": "20:7",
-     "text": "Shimea means “heard.”"
+     "text": "The Hebrew identifies Lahmi as Goliath’s brother. The parallel account in 2 Samuel 21:19 is phrased differently; Chronicles’ wording is retained."
     }
    ],
    "subheads": {
-    "1": "David Captures Rabbah",
-    "4": "Wars Against Giant Philistines"
+    "1": "Rabbah Captured",
+    "4": "Battles with the Philistines"
    }
   },
   {
