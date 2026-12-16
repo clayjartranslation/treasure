@@ -2,7 +2,41 @@
  "id": "2-samuel",
  "name": "2 Samuel",
  "division": "Old Testament",
- "sourceNote": "2 Samuel 1–15: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Samuel transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 e7793e141ed94eadbd2dfb23936abbb4062e81a7dcd41114a6e36644f50b8333). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Sam.xml. Source and established reader verse coordinates agree in chapters 1–15. This verified attribution applies to 2 Samuel 1–15 only. The source workflow for 2 Samuel 16–24 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "2 Samuel 1–20: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Samuel transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 e7793e141ed94eadbd2dfb23936abbb4062e81a7dcd41114a6e36644f50b8333). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Sam.xml. Source and established reader verse coordinates agree in chapters 1–17 and 20; the sourceVerseMap documents the preserved reader boundary at 18:33–19:1. This verified attribution applies to 2 Samuel 1–20 only. The source workflow for 2 Samuel 21–24 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "16:1–23",
+    "reader": "16:1–23",
+    "verseOffset": 0
+   },
+   {
+    "source": "17:1–29",
+    "reader": "17:1–29",
+    "verseOffset": 0
+   },
+   {
+    "source": "18:1–32",
+    "reader": "18:1–32",
+    "verseOffset": 0
+   },
+   {
+    "source": "19:1",
+    "reader": "18:33"
+   },
+   {
+    "source": "19:2–44",
+    "reader": "19:1–43",
+    "verseOffset": -1
+   },
+   {
+    "source": "20:1–26",
+    "reader": "20:1–26",
+    "verseOffset": 0
+   }
+  ]
+ },
  "chapters": [
   {
    "n": 1,
@@ -2200,153 +2234,131 @@
     1,
     5,
     9,
+    13,
     15,
     20
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Just beyond the hilltop David met Ziba, Mephibosheth’s servant. He had a pair of saddled donkeys carrying two hundred loaves, a hundred raisin clusters, a hundred summer fruit cakes,{a} and a skin full of wine."
+     "text": "David had gone a little beyond the summit when Ziba, Mephibosheth’s servant, met him with two saddled donkeys. They carried two hundred loaves, a hundred bunches of raisins, a hundred portions of summer fruit, and a skin of wine."
     },
     {
      "v": 2,
-     "text": "The king questioned him: “Why have you brought these things?” Ziba explained, “The donkeys are so your household can ride. The bread and fruit will feed your young men. The wine will refresh anyone who grows faint in the desert.”"
+     "text": "The king asked Ziba, “What are these for?” Ziba answered, “The donkeys are for the royal household to ride, the bread and fruit are for the young men to eat, and the wine is for anyone who grows faint in the wilderness.”"
     },
     {
      "v": 3,
-     "text": "“And where is your master’s grandson?” the king asked. Ziba told him, “He stayed in Jerusalem. He said, ‘Today Israel will hand my grandfather’s kingdom back to me.’”"
+     "text": "The king asked, “Where is your master’s grandson?” Ziba told him, “He’s still in Jerusalem. He said, ‘Today the house of Israel will give me back my father’s kingdom.’”{a}"
     },
     {
      "v": 4,
-     "text": "The king declared, “Then all of Mephibosheth’s property now belongs to you.” Ziba said, “I bow before you. Let me stay in your good graces, my lord the king.”"
+     "text": "The king told Ziba, “All that belonged to Mephibosheth is yours now.” Ziba answered, “I bow before you. May I find favor with my lord the king.”"
     },
     {
      "v": 5,
-     "text": "King David was nearing Bahurim{b} when a man from Saul’s clan stepped out of the village. He was Shimei,{c} Gera’s son, and he cursed at every step."
+     "text": "When King David reached Bahurim, a man from Saul’s family came out. His name was Shimei son of Gera, and he kept cursing as he came."
     },
     {
      "v": 6,
-     "text": "He pelted David and all his officials with stones, even though the troops and the royal guard were walking on both sides of the king."
+     "text": "He threw stones at David and all King David’s servants, even though the troops and the fighting men were on the king’s right and left."
     },
     {
      "v": 7,
-     "text": "Shimei yelled as he cursed, “Get out, get out, you murderer, you worthless man!{d}"
+     "text": "Shimei shouted his curses: “Get out! Get out, you man of bloodshed, you worthless man!"
     },
     {
      "v": 8,
-     "text": "Yahweh has repaid you for the blood of Saul’s family, whose throne you seized. Yahweh has put the kingdom in Absalom’s hands, your own son! Look at you, ruined by your own wicked deeds. You are a bloodthirsty man!”"
+     "text": "Yahweh has brought back on you all the bloodshed of Saul’s family. You took his place as king, and now Yahweh has handed the kingdom to your son Absalom. Your own evil has caught up with you because you are a man of bloodshed.”"
     },
     {
      "v": 9,
-     "text": "Abishai, Zeruiah’s son, said to the king, “Why should this dead dog curse my lord the king? Give me permission to cross over and take off his head.”"
+     "text": "Abishai son of Zeruiah said to the king, “Why should this dead dog curse my lord the king? Let me go across and cut off his head.”"
     },
     {
      "v": 10,
-     "text": "The king replied, “What do the two of you sons of Zeruiah have to do with this? If Yahweh really told him to curse me,{e} who could demand, ‘Why did you do it?’”"
+     "text": "The king answered, “What is this to you, sons of Zeruiah? If he is cursing because Yahweh told him to curse David, who can ask him, ‘Why are you doing this?’”"
     },
     {
      "v": 11,
-     "text": "David turned to Abishai and all his officials. “Think about it. My own son, born from my body, wants me dead. This Benjamite has even more reason! Leave him be and let him curse, for Yahweh has ordered it."
+     "text": "David said to Abishai and all his servants, “My own son wants to take my life. How much more this Benjaminite! Leave him alone and let him curse, for Yahweh has told him to."
     },
     {
      "v": 12,
-     "text": "Maybe Yahweh will see my suffering{f} and repay me with something good for today’s curses.”"
+     "text": "Perhaps Yahweh will see my distress and repay me with good in place of today’s curse.”{b}"
     },
     {
      "v": 13,
-     "text": "David and his men kept going down the road. Shimei kept pace on the hillside opposite, cursing and hurling stones and clods of dirt as he went."
+     "text": "David and his men kept going down the road. Shimei went along the hillside opposite him, cursing, throwing stones, and making dust fly."
     },
     {
      "v": 14,
-     "text": "The king and all his people reached their stopping place exhausted,{g} and there he rested."
+     "text": "The king and everyone with him arrived worn out, and he rested there."
     },
     {
      "v": 15,
-     "text": "In the meantime Absalom and all the Israelite men had arrived in Jerusalem, and Ahithophel was with them."
+     "text": "Absalom and all his men of Israel came to Jerusalem, and Ahithophel was with him."
     },
     {
      "v": 16,
-     "text": "David’s friend Hushai the Archite came to Absalom and called out, “Long live the king! Long live the king!”"
+     "text": "When Hushai the Archite, David’s friend, came to Absalom, he cried, “Long live the king! Long live the king!”"
     },
     {
      "v": 17,
-     "text": "“Is this how you treat your friend?” Absalom asked Hushai. “Why did you not go with him?”"
+     "text": "Absalom asked Hushai, “Is this your loyalty to your friend? Why didn’t you go with him?”"
     },
     {
      "v": 18,
-     "text": "Hushai answered, “No. I belong to the man chosen by Yahweh, by these people, and by every man of Israel. I will remain at his side."
+     "text": "Hushai answered Absalom, “No. I belong to the one Yahweh and this people and all Israel have chosen. I will stay with him."
     },
     {
      "v": 19,
-     "text": "Besides, who else should I serve? His own son, surely! I served your father, and I will serve you just as I did him.”"
+     "text": "Besides, whom should I serve if not his son? Just as I served your father, I will serve you.”"
     },
     {
      "v": 20,
-     "text": "Absalom said to Ahithophel, “Advise us. What is our next step?”"
+     "text": "Absalom said to Ahithophel, “Give us your advice. What should we do?”"
     },
     {
      "v": 21,
-     "text": "Ahithophel said, “Go to your father’s concubines, the ones he left to keep the palace. When Israel learns that your father now finds you repulsive, your followers will find new courage.”"
+     "text": "Ahithophel told Absalom, “Sleep with your father’s concubines, the women he left to look after the palace. Then all Israel will hear that you’ve made yourself hateful to your father, and everyone supporting you will be emboldened.”"
     },
     {
      "v": 22,
-     "text": "A tent was set up for Absalom on the palace roof. There, where all Israel could see, he went in to his father’s concubines."
+     "text": "They pitched a tent for Absalom on the roof, and Absalom slept with his father’s concubines in the sight of all Israel.{c}"
     },
     {
      "v": 23,
-     "text": "In those days people treated Ahithophel’s advice as though it were a message from God. David and Absalom both valued everything he said."
+     "text": "In those days people regarded advice from Ahithophel the way they regarded a word sought from God. That was true of his advice to David and to Absalom alike."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "16:1",
-     "text": "Probably cakes of dried summer fruit, such as figs. The Greek Old Testament reads “a hundred cakes of dates.”"
+     "ref": "16:3",
+     "text": "Ziba is reporting a claim about Mephibosheth. The narrative later records Mephibosheth’s different account at reader 19:26–28."
     },
     {
      "m": "b",
-     "ref": "16:5",
-     "text": "Bahurim means “young men.” It was a village east of Jerusalem near the Mount of Olives."
+     "ref": "16:12",
+     "text": "‘My distress’ takes the WLC’s written form (ketiv) as affliction; its traditional reading (qere) gives ‘my eye,’ and the written consonants have also been understood as ‘my guilt.’"
     },
     {
      "m": "c",
-     "ref": "16:5",
-     "text": "Shimei means “heard” (short for “Yahweh has heard”). Gera means “grain” (uncertain)."
-    },
-    {
-     "m": "d",
-     "ref": "16:7",
-     "text": "Hebrew “man of Belial.”"
-    },
-    {
-     "m": "e",
-     "ref": "16:10",
-     "text": "The traditional Hebrew reading is “because.” The written text reads “if he curses, and if.”"
-    },
-    {
-     "m": "f",
-     "ref": "16:12",
-     "text": "So the Greek Old Testament and other ancient versions. The written Hebrew text reads “on my iniquity,” and the traditional reading says “on my eye,” perhaps meaning “my tears.”"
-    },
-    {
-     "m": "g",
-     "ref": "16:14",
-     "text": "The Hebrew says they “arrived weary” without naming a place. A place name, perhaps Ayephim, may have dropped out (compare 17:22, “the Jordan”)."
+     "ref": "16:22",
+     "text": "The narrative presents the action as Absalom’s public assertion against his father after Ahithophel’s advice. It does not describe the women as consenting."
     }
-   ],
-   "subheads": {
-    "1": "Ziba’s Gifts",
-    "5": "Shimei Curses David",
-    "15": "Hushai Joins Absalom",
-    "20": "Ahithophel’s Advice"
-   }
+   ]
   },
   {
    "n": 17,
    "paras": [
     1,
     5,
+    7,
+    14,
     15,
+    17,
     21,
     23,
     24,
@@ -2355,618 +2367,533 @@
    "verses": [
     {
      "v": 1,
-     "text": "Ahithophel also told Absalom, “Give me twelve thousand soldiers. I will chase David down tonight."
+     "text": "Ahithophel told Absalom, “Let me choose twelve thousand men and set out after David tonight."
     },
     {
      "v": 2,
-     "text": "He will be worn out and weak when I reach him. I will terrify him, and everyone with him will scatter. Only the king will be struck down."
+     "text": "I’ll come upon him while he is tired and weak, and terrify him. Everyone with him will flee. I’ll strike down the king alone"
     },
     {
      "v": 3,
-     "text": "Then I will bring the whole nation back to you. You are after one man. When he is gone,{a} all the rest will be at peace.”"
+     "text": "and bring all the people back to you. The man you are after is the key to everyone’s return. Then all the people will be at peace.”{a}"
     },
     {
      "v": 4,
-     "text": "Absalom and all the leaders of Israel liked this plan."
+     "text": "This pleased Absalom and all the elders of Israel."
     },
     {
      "v": 5,
-     "text": "Absalom said, “Send for Hushai the Archite too. We should listen to him as well.”"
+     "text": "Then Absalom said, “Call Hushai the Archite too. Let’s hear what he has to say.”"
     },
     {
      "v": 6,
-     "text": "Hushai came, and Absalom said, “Ahithophel has suggested a plan. Should we carry it out? If not, you tell us.”"
+     "text": "When Hushai came, Absalom told him what Ahithophel had said and asked, “Should we do what he says? If not, speak up.”"
     },
     {
      "v": 7,
-     "text": "Hushai said, “This time Ahithophel’s advice is poor."
+     "text": "Hushai answered Absalom, “This time Ahithophel’s advice isn’t good."
     },
     {
      "v": 8,
-     "text": "You know what your father and his men are like. They are warriors, and at this moment they are in a rage, like a mother bear robbed of her cubs. Your father has fought many wars. He will not spend the night among his troops."
+     "text": "You know your father and his men,” Hushai said. “They’re fierce fighters, as fierce as a bear in the wild robbed of her cubs. Your father is an experienced fighter. He won’t spend the night among his troops."
     },
     {
      "v": 9,
-     "text": "Right now he is hiding in a pit or another hidden place. If he strikes first and kills some of your men, the news will spread: ‘Absalom’s army has been cut down!’"
+     "text": "By now he is hidden in a hollow or somewhere else. If some of our people fall at the outset, anyone who hears will say, ‘Absalom’s followers have been defeated.’"
     },
     {
      "v": 10,
-     "text": "Then even the bravest soldier, with a heart like a lion’s, will lose his courage. All Israel knows your father is a great fighter and that his men are brave."
+     "text": "Then even a brave man with the heart of a lion will lose his nerve. All Israel knows your father is a mighty warrior and that his men are brave."
     },
     {
      "v": 11,
-     "text": "Here is what I suggest. Gather all Israel to you, from Dan to Beersheba, as many as the grains of sand by the sea. Then lead them into battle yourself.{b}"
+     "text": "My advice is to gather all Israel to you, from Dan to Beer-sheba, as numerous as sand on the shore. Then go into battle yourself."
     },
     {
      "v": 12,
-     "text": "We will find him wherever he is and fall on him like dew covering the ground. Not a single man of his, including David, will be left alive."
+     "text": "We will come at him wherever we find him and fall upon him like dew falling on the ground. Not one of his men will be left, and neither will he."
     },
     {
      "v": 13,
-     "text": "If he pulls back into a town, all Israel will carry ropes to it. We will pull the whole town down into the ravine until no stone remains.”"
+     "text": "If he takes refuge in a city, all Israel will bring ropes to it, and we will drag it into the ravine until there isn’t even a pebble left.”{b}"
     },
     {
      "v": 14,
-     "text": "Absalom and every man of Israel said, “Hushai the Archite’s plan is better than Ahithophel’s.” Yahweh had determined to defeat Ahithophel’s sound advice, because he intended to bring disaster on Absalom."
+     "text": "Absalom and all the men of Israel said that Hushai the Archite’s advice was better than Ahithophel’s. Yahweh had decreed that Ahithophel’s good advice would be defeated, so that Yahweh might bring disaster on Absalom."
     },
     {
      "v": 15,
-     "text": "Afterward Hushai described to the priests Zadok and Abiathar the plan Ahithophel had given Absalom and the leaders, and his own plan."
+     "text": "Hushai told the priests Zadok and Abiathar what Ahithophel had advised Absalom and Israel’s elders, and what he himself had advised."
     },
     {
      "v": 16,
-     "text": "“Send word to David right away,” he said. “Tell him not to spend tonight at the desert crossing places. He must cross the river, or the king and everyone with him will be wiped out.”"
+     "text": "“Now send word to David at once: ‘Don’t spend tonight on the wilderness plains. Be sure to cross over, or the king and everyone with him could be wiped out.’”"
     },
     {
      "v": 17,
-     "text": "Jonathan and Ahimaaz were staying at En-rogel,{c} too afraid to be seen going into the city. A servant girl brought them news, and they carried it to King David."
+     "text": "Jonathan and Ahimaaz were waiting at En Rogel. A servant woman would bring them the news, and they would take it to King David, since they couldn’t risk being seen entering the city."
     },
     {
      "v": 18,
-     "text": "But a boy spotted them and told Absalom. The two hurried away to a house in Bahurim. Its owner had a well in the courtyard, and they lowered themselves inside."
+     "text": "A young man saw them and told Absalom. They hurried away to a man’s house at Bahurim, where there was a well in his courtyard. They climbed down into it."
     },
     {
      "v": 19,
-     "text": "His wife spread a cloth across the opening and covered it with grain, so no one suspected a thing."
+     "text": "The woman put a covering over the mouth of the well and spread crushed grain on it. No one found out."
     },
     {
      "v": 20,
-     "text": "Absalom’s servants arrived and asked the woman, “Have you seen Ahimaaz and Jonathan?” “They crossed the stream,”{d} she answered. The servants hunted for them, found nobody, and returned to Jerusalem."
+     "text": "Absalom’s servants came to the woman at the house and asked, “Where are Ahimaaz and Jonathan?” She answered, “They’ve gone beyond the water.” They searched but didn’t find them, and returned to Jerusalem.{c}"
     },
     {
      "v": 21,
-     "text": "After they left, the two men came up out of the well. They hurried to King David and said, “Cross the river at once! Ahithophel has planned this against you.”"
+     "text": "After they left, the two climbed out of the well and went to tell King David. “Get up and cross the water quickly,” they said, “because this is what Ahithophel has advised against you.”"
     },
     {
      "v": 22,
-     "text": "David and all his people got up and crossed the Jordan. By dawn, every one of them was across."
+     "text": "David and all his people got up and crossed the Jordan. By daybreak not one of them was left on the other side."
     },
     {
      "v": 23,
-     "text": "When Ahithophel realized no one was following his advice, he put a saddle on his donkey and went to his own town. After arranging his household, he hanged himself and died. They buried him in his father’s grave."
+     "text": "When Ahithophel saw that his advice hadn’t been followed, he saddled his donkey and went home to his own town. He put his household in order and took his own life. He died and was buried in his father’s tomb."
     },
     {
      "v": 24,
-     "text": "David arrived at Mahanaim, and Absalom crossed the Jordan with all the men of Israel."
+     "text": "David came to Mahanaim, and Absalom crossed the Jordan with all his men of Israel."
     },
     {
      "v": 25,
-     "text": "Absalom had appointed Amasa{e} to lead the army, replacing Joab. Amasa’s father was Ithra the Israelite,{f} who had married Abigal, Nahash’s daughter. Her sister was Zeruiah, the mother of Joab."
+     "text": "Absalom put Amasa in command of the army instead of Joab. Amasa was the son of Ithra the Israelite, who had slept with Abigail daughter of Nahash and sister of Zeruiah, Joab’s mother.{d}"
     },
     {
      "v": 26,
-     "text": "The Israelites under Absalom camped in the region of Gilead."
+     "text": "Israel and Absalom camped in Gilead."
     },
     {
      "v": 27,
-     "text": "When David reached Mahanaim, three men came to him: Shobi son of Nahash from the Ammonite city of Rabbah, Machir son of Ammiel from Lo-debar, and Barzillai{g} the Gileadite from Rogelim."
+     "text": "When David reached Mahanaim, Shobi son of Nahash from Rabbah of the Ammonites, Machir son of Ammiel from Lo-debar, and Barzillai the Gileadite from Rogelim"
     },
     {
      "v": 28,
-     "text": "They brought beds, bowls, and clay pots. They also brought wheat, barley, flour, roasted grain, beans, lentils, and roasted seeds,{h}"
+     "text": "brought bedding, bowls, clay pots, wheat, barley, flour, roasted grain, beans, lentils, more roasted grain,{e}"
     },
     {
      "v": 29,
-     "text": "plus honey, curds, sheep, and cheese made from cow’s milk. They brought all of it for David and his people to eat, since they said, “The people must be hungry, tired, and thirsty in the desert.”"
+     "text": "honey, curds, sheep, and cow’s-milk cheese for David and the people with him to eat. They said, “The people must be hungry, tired, and thirsty in the wilderness.”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "17:3",
-     "text": "The Hebrew is uncertain. The Greek Old Testament reads “as a bride returns to her husband; you seek the life of only one man.”"
+     "text": "The Hebrew wording about the return of all the people and the man sought is compressed. This translation takes David’s removal as the condition Ahithophel claims would secure everyone else’s return."
     },
     {
      "m": "b",
-     "ref": "17:11",
-     "text": "Hebrew “your face going into battle.” Some ancient versions reportedly read “in their midst.”"
+     "ref": "17:13",
+     "text": "Dragging the city away with ropes until not a pebble remained is Hushai’s deliberately sweeping image of total destruction."
     },
     {
      "m": "c",
-     "ref": "17:17",
-     "text": "En-rogel means “spring of the fuller” (uncertain). It was just south of Jerusalem."
+     "ref": "17:20",
+     "text": "The Hebrew expression translated ‘beyond the water’ is unusual; it gives no certain identification of the crossing or watercourse."
     },
     {
      "m": "d",
-     "ref": "17:20",
-     "text": "The meaning of the Hebrew word mikhal is uncertain. The Greek Old Testament reads “gone a little way beyond the water.”"
+     "ref": "17:25",
+     "text": "The WLC names Ithra ‘the Israelite.’ Amasa’s parentage is reported as written here, rather than adjusting it to the different description in 1 Chronicles 2:17."
     },
     {
      "m": "e",
-     "ref": "17:25",
-     "text": "Amasa means “burden” (uncertain)."
-    },
-    {
-     "m": "f",
-     "ref": "17:25",
-     "text": "So the Hebrew. First Chronicles 2:17 reads “Jether the Ishmaelite,” and the Greek Old Testament reads “Jether of Jezreel.” Abigal is a form of Abigail."
-    },
-    {
-     "m": "g",
-     "ref": "17:27",
-     "text": "Shobi perhaps means “captor” (uncertain). Barzillai means “man of iron.” Rogelim means “fullers.”"
-    },
-    {
-     "m": "h",
      "ref": "17:28",
-     "text": "The Hebrew repeats “roasted grain.” The Greek Old Testament lacks the repetition (reported)."
+     "text": "The Hebrew repeats its word for roasted grain in this list; the repetition is retained."
     }
-   ],
-   "subheads": {
-    "1": "Two Plans",
-    "5": "Hushai’s Counter-Plan",
-    "15": "A Secret Message",
-    "21": "Ahithophel Takes His Life",
-    "27": "Help at Mahanaim"
-   }
+   ]
   },
   {
    "n": 18,
    "paras": [
     1,
+    5,
     6,
     9,
+    14,
     16,
     19,
     24,
+    31,
     33
    ],
    "verses": [
     {
      "v": 1,
-     "text": "David counted the troops who were with him and appointed officers over groups of a thousand and groups of a hundred."
+     "text": "David counted the people with him and put commanders in charge of thousands and of hundreds."
     },
     {
      "v": 2,
-     "text": "He divided the army into three parts. Joab led one, Joab’s brother Abishai, son of Zeruiah, led another, and Ittai of Gath led the third. The king announced, “I am going to march out with you myself.”"
+     "text": "David sent the troops out in three groups: one under Joab, another under Joab’s brother Abishai son of Zeruiah, and the third under Ittai the Gittite. The king told the people, “I will go out with you myself.”"
     },
     {
      "v": 3,
-     "text": "The men answered, “You should not come. When we run away, the enemy will not bother chasing us. Even if half of us fall, they will not care. You, though, equal ten thousand of us.{a} So it is more helpful if you remain in the city and back us up from there.”"
+     "text": "But they said, “You must not go. If we flee, they won’t care about us. Even if half of us die, they won’t care. But you are worth ten thousand of us. It’s better for you to support us from the city.”{a}"
     },
     {
      "v": 4,
-     "text": "“I will do as you see fit,” replied the king. He stood by the gate while the whole army marched past in companies of hundreds and thousands."
+     "text": "The king answered, “I’ll do what you think best.” He stood at the side of the gate while the people marched out in hundreds and thousands."
     },
     {
      "v": 5,
-     "text": "The king gave Joab, Abishai, and Ittai a command in the hearing of all the soldiers: “Treat young Absalom kindly, for my sake.”"
+     "text": "The king commanded Joab, Abishai, and Ittai, “For my sake, deal gently with the young man Absalom.” Everyone heard the king give the commanders this order about Absalom."
     },
     {
      "v": 6,
-     "text": "David’s army went out into open country to meet Israel, and the fighting took place in the forest of Ephraim.{b}"
+     "text": "The army went out into the open to meet Israel. The battle was fought in the forest of Ephraim."
     },
     {
      "v": 7,
-     "text": "David’s men defeated the Israelites there. That day twenty thousand men were killed."
+     "text": "David’s men defeated the army of Israel there. The losses that day were heavy: twenty thousand men."
     },
     {
      "v": 8,
-     "text": "The fighting spread over the whole countryside, and the forest killed more men that day than the sword did."
+     "text": "The fighting spread all over the countryside. That day the forest claimed more lives than the sword."
     },
     {
      "v": 9,
-     "text": "Absalom came upon some of David’s soldiers. He was seated on his mule, and the animal ran beneath the heavy branches of a great oak. Absalom’s head wedged into the branches. The mule ran out from under him, and he dangled{c} high above the ground."
+     "text": "Absalom came across David’s men while riding his mule. The mule went under the thick branches of a great oak, and Absalom’s head got caught in it. The mule went on, and Absalom was left hanging between earth and sky."
     },
     {
      "v": 10,
-     "text": "One man noticed and reported to Joab: “Absalom is hanging from an oak tree. I saw him.”"
+     "text": "A man saw him and reported to Joab, “I saw Absalom hanging in an oak.”"
     },
     {
      "v": 11,
-     "text": "“You saw him?” Joab said. “Then why did you not kill him on the spot? I would have rewarded you with four ounces of silver{d} and a warrior’s belt.”"
+     "text": "Joab asked the man who told him, “You saw him? Why didn’t you strike him to the ground right there? I would have given you ten pieces of silver and a belt.”"
     },
     {
      "v": 12,
-     "text": "The man replied, “Even if a thousand pieces of silver, a full 25 pounds,{e} were weighed out into my palms, I would never harm the king’s son. Our ears heard the king order you, Abishai, and Ittai: ‘Whoever you are, protect the young man Absalom for me.’{f}"
+     "text": "The man told Joab, “Even if you weighed out a thousand pieces of silver into my hands, I wouldn’t raise a hand against the king’s son. We heard the king command you, Abishai, and Ittai, ‘Protect the young man Absalom.’"
     },
     {
      "v": 13,
-     "text": "And if I had done something treacherous that cost him his life,{g} the king would learn of it, because nothing escapes him. You would have abandoned me.”"
+     "text": "If I had betrayed him and taken his life, nothing would have been hidden from the king, and you would have stood against me.”{b}"
     },
     {
      "v": 14,
-     "text": "“I cannot stand here arguing with you,” said Joab. Taking three spears{h} in hand, he plunged them into Absalom’s heart as Absalom hung alive in the oak."
+     "text": "Joab said, “I’m not waiting here with you.” He took three shafts and struck Absalom while he was still alive in the oak."
     },
     {
      "v": 15,
-     "text": "Then Joab’s ten armor-bearers closed in around Absalom, struck him, and finished him off."
+     "text": "Ten young men who carried Joab’s armor surrounded Absalom and struck him, killing him."
     },
     {
      "v": 16,
-     "text": "Joab sounded the ram’s horn, and the troops turned back from chasing Israel, since Joab called them off."
+     "text": "Joab blew the ram’s horn. The troops stopped pursuing Israel, because Joab held them back."
     },
     {
      "v": 17,
-     "text": "They lifted Absalom’s body, tossed it into a large hole in the forest, and heaped a huge pile of rocks over it. All the Israelites fled to their homes."
+     "text": "They took Absalom and threw him into a large pit in the forest. They heaped a great pile of stones over him. All Israel fled, each man to his own home."
     },
     {
      "v": 18,
-     "text": "While still alive, Absalom had built a stone pillar for himself in the King’s Valley. He explained, “I have no son to keep my name alive.”{i} So he gave the pillar his own name. To this day people call it Absalom’s Monument."
+     "text": "In his lifetime Absalom had set up a pillar for himself in the King’s Valley, saying, “I have no son to keep my name alive.” He named the pillar after himself, and it is still called Absalom’s Monument.{c}"
     },
     {
      "v": 19,
-     "text": "Ahimaaz, the son of Zadok, said, “Let me run to the king with the news that Yahweh has saved him from his enemies.”"
+     "text": "Ahimaaz son of Zadok said, “Let me run with the news that Yahweh has granted the king justice against his enemies.”"
     },
     {
      "v": 20,
-     "text": "“Not today,” Joab told him. “You can carry news another day, but not this one, because the king’s son is dead.”"
+     "text": "Joab answered, “You aren’t to bring news today. You can bring news another day, but not today, because the king’s son is dead.”"
     },
     {
      "v": 21,
-     "text": "Then Joab told a Cushite,{j} “Report to the king what you have seen.” The Cushite bowed to Joab and took off running."
+     "text": "Joab told the man from Cush, “Go tell the king what you have seen.” The Cushite bowed to Joab and ran."
     },
     {
      "v": 22,
-     "text": "Ahimaaz, Zadok’s son, begged Joab again, “No matter what happens, let me run after the Cushite.” Joab said, “Why do you want to, son? You will get no reward for this news.”"
+     "text": "Ahimaaz son of Zadok asked Joab again, “Whatever happens, let me run after the Cushite.” Joab asked, “Why run, my son? There’s nothing in this news for you.”{d}"
     },
     {
      "v": 23,
-     "text": "“I want to run, whatever happens,” he said. “Go on, then,” said Joab. Ahimaaz sped along the valley road{k} and overtook the Cushite."
+     "text": "“Whatever happens, I will run,” he said. “Run, then,” said Joab. Ahimaaz ran along the plain and overtook the Cushite."
     },
     {
      "v": 24,
-     "text": "David was seated in the passage between the two gates. The lookout climbed to the roof of the gateway, near the wall. Gazing out, he spotted one man, alone, running."
+     "text": "David was sitting between the two gates. The watchman went up on the gate roof by the city wall. He looked up and saw a man running alone."
     },
     {
      "v": 25,
-     "text": "The lookout shouted down to the king. The king said, “A man by himself must carry news.” The runner drew nearer."
+     "text": "The watchman called out and told the king. The king said, “If he’s alone, he has news.” The man kept coming closer."
     },
     {
      "v": 26,
-     "text": "Then the lookout saw a second runner. He yelled to the doorkeeper, “There is another man running alone!” “This one brings news as well,” said the king."
+     "text": "The watchman saw another man running and called toward the gate, “Look, another man running alone!” The king said, “He too is bringing news.”"
     },
     {
      "v": 27,
-     "text": "“The way the first man runs, he looks like Ahimaaz, Zadok’s son,” the lookout said. “He is a good man,” said the king. “His news will be good.”"
+     "text": "The watchman said, “The first one runs like Ahimaaz son of Zadok.” “He’s a good man,” said the king. “He must be coming with good news.”"
     },
     {
      "v": 28,
-     "text": "Ahimaaz called to the king, “Peace!”{l} He knelt, touching his forehead to the ground. “Blessed be Yahweh your God,” he said. “He has delivered to you the men who lifted their fists against my lord the king.”"
+     "text": "Ahimaaz called out to the king, “All is well!” He bowed face down before the king and said, “Blessed be Yahweh your God, who has handed over those who raised a hand against my lord the king.”"
     },
     {
      "v": 29,
-     "text": "“And is young Absalom safe?” the king asked. Ahimaaz said, “When Joab sent me, there was a great commotion, but I did not find out what it meant.”"
+     "text": "The king asked, “Is the young man Absalom safe?” Ahimaaz answered, “I saw a great commotion as Joab was sending your servant and me, but I didn’t know what it was about.”"
     },
     {
      "v": 30,
-     "text": "“Step aside and wait here,” the king said. So Ahimaaz stepped aside and stood there."
+     "text": "The king said, “Step aside and wait here.” So he stepped aside and stood there."
     },
     {
      "v": 31,
-     "text": "Then the man from Cush arrived. “Good news for my lord the king!” he said. “Today Yahweh has given you justice against everyone who fought you.”"
+     "text": "Then the Cushite arrived. “Good news for my lord the king,” he said. “Today Yahweh has granted you justice against all who rose up against you.”"
     },
     {
      "v": 32,
-     "text": "The king questioned the Cushite, “What about young Absalom? Is he safe?” The Cushite said, “Let every enemy of my lord the king, and everyone who rises to harm you, share that young man’s fate.”"
+     "text": "The king asked him, “Is the young man Absalom safe?” The Cushite said, “May my lord the king’s enemies and all who rise up to harm you come to the same end as that young man.”"
     },
     {
      "v": 33,
-     "text": "The king was shaken to the core. He climbed to the room over the gateway and sobbed. As he went, he moaned, “My son Absalom! Absalom, my son, my son! Why was it not me who died instead of you? Absalom, my son, my son!”{m}"
+     "text": "The king was shaken. As he went up to the room above the gate, he wept and cried, “My son Absalom! My son, my son Absalom! If only I had died instead of you! Absalom, my son, my son!”{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "18:3",
-     "text": "So two Hebrew copies, the Greek Old Testament, and the Latin Vulgate (reported). The traditional Hebrew text reads “for now there are ten thousand like us.”"
+     "text": "The WLC wording is compressed at ‘you are worth ten thousand of us’; the English understands the troops to be explaining why David should remain out of battle."
     },
     {
      "m": "b",
-     "ref": "18:6",
-     "text": "The forest of Ephraim was east of the Jordan, in Gilead, in spite of its name."
+     "ref": "18:13",
+     "text": "The WLC written form has ‘his life’; the traditional reading has ‘my life.’ The English expresses the possible betrayal of Absalom in context."
     },
     {
      "m": "c",
-     "ref": "18:9",
-     "text": "So the Greek Old Testament and other ancient versions (reported). The Hebrew reads “he was set.”"
+     "ref": "18:18",
+     "text": "Absalom’s statement is retained as reported; 14:27 says three sons were born to him and does not say what became of them."
     },
     {
      "m": "d",
-     "ref": "18:11",
-     "text": "Hebrew “ten of silver,” that is, ten shekels, about 4 ounces (115 grams)."
+     "ref": "18:22",
+     "text": "The last Hebrew phrase is uncertain. It may refer to a message that would bring the runner a reward, or to news worth carrying."
     },
     {
      "m": "e",
-     "ref": "18:12",
-     "text": "Hebrew “a thousand of silver,” that is, a thousand shekels, about 25 pounds (11.5 kilograms)."
-    },
-    {
-     "m": "f",
-     "ref": "18:12",
-     "text": "So some Hebrew copies and ancient versions (reported), which read “for me.” The traditional text reads “whoever you are.”"
-    },
-    {
-     "m": "g",
-     "ref": "18:13",
-     "text": "So the written Hebrew text. The traditional reading is “my life.”"
-    },
-    {
-     "m": "h",
-     "ref": "18:14",
-     "text": "Hebrew “three sticks” or “three rods,” perhaps spears or javelins."
-    },
-    {
-     "m": "i",
-     "ref": "18:18",
-     "text": "Compare 14:27, which says Absalom had three sons. Perhaps they died young."
-    },
-    {
-     "m": "j",
-     "ref": "18:21",
-     "text": "Cush was the region south of Egypt (Nubia)."
-    },
-    {
-     "m": "k",
-     "ref": "18:23",
-     "text": "That is, the plain of the Jordan Valley."
-    },
-    {
-     "m": "l",
-     "ref": "18:28",
-     "text": "Hebrew “Shalom,” meaning “Peace” or “All is well.”"
-    },
-    {
-     "m": "m",
      "ref": "18:33",
-     "text": "In Hebrew this verse is 19:1, so English 19:1-43 is Hebrew 19:2-44. The Greek Old Testament follows the Hebrew numbering."
+     "text": "This verse is numbered 19:1 in the WLC. The reader retains its established reference 18:33; the rest of WLC chapter 19 is numbered one verse earlier in the reader."
     }
-   ],
-   "subheads": {
-    "1": "David Sends Out His Army",
-    "9": "Absalom in the Oak",
-    "19": "Two Runners",
-    "33": "“My Son, My Son”"
-   }
+   ]
   },
   {
    "n": 19,
    "paras": [
     1,
-    5,
+    4,
+    8,
+    9,
     11,
+    15,
     16,
+    19,
     24,
+    26,
     31,
-    40
+    39,
+    41
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Someone informed Joab that the king was weeping and grieving over Absalom.{a}"
+     "text": "Joab was told, “The king is weeping and grieving for Absalom.”"
     },
     {
      "v": 2,
-     "text": "So the joy of that victory turned into sorrow for the whole army, because the soldiers kept hearing that the king was heartbroken over his son."
+     "text": "That day the victory turned into mourning for all the people, because they heard that the king was grieving for his son."
     },
     {
      "v": 3,
-     "text": "That day the men slipped quietly into the city, like soldiers sneaking home in shame after running from a battle."
+     "text": "They slipped into the city that day the way people slink back in shame after fleeing a battle."
     },
     {
      "v": 4,
-     "text": "The king had covered his face. He kept wailing, “My son Absalom! Absalom, my son, my son!”"
+     "text": "The king covered his face and cried aloud, “My son Absalom! Absalom, my son, my son!”"
     },
     {
      "v": 5,
-     "text": "Joab entered the house where the king was and told him, “You have humiliated your entire staff today. These are the very men who kept you alive, along with your sons and daughters, your wives, and your concubines."
+     "text": "Joab came into the house and told the king, “Today you’ve shamed all the people who saved your life and the lives of your sons, your daughters, your wives, and your concubines."
     },
     {
      "v": 6,
-     "text": "You care for those who despise you and despise those who care for you! Today you have shown that commanders and common soldiers are nothing to you. It is clear to me that Absalom’s survival would please you, even if all of us lay dead."
+     "text": "You love those who hate you and hate those who love you. Today you’ve made it clear that your commanders and servants mean nothing to you. I can see that if Absalom were alive and all of us were dead today, you’d be satisfied."
     },
     {
      "v": 7,
-     "text": "Now stand up, go out, and speak warmly to your men. I promise by Yahweh that if you stay in here, not one man will remain at your side by nightfall. That disaster would be worse than every one you have suffered from your youth until now.”"
+     "text": "Now get up, go out, and speak to the hearts of your servants. I swear by Yahweh, if you don’t go out, not one man will stay with you tonight. That would be worse for you than any trouble you’ve suffered from your youth until now.”"
     },
     {
      "v": 8,
-     "text": "The king stood up and sat down in the gateway. When the news went around, “The king is at the gate,” everyone came before him. The Israelites, for their part, had fled, each man to his own home."
+     "text": "The king got up and sat in the gate. The people were told that the king was sitting there, and they all came before him. Meanwhile, the men of Israel had fled, each to his own home."
     },
     {
      "v": 9,
-     "text": "All over the tribes of Israel, people debated. “The king saved us from our enemies and delivered us from the Philistines,” they said. “Yet now he has left the country because of Absalom."
+     "text": "All the people throughout Israel’s tribes were arguing. “The king rescued us from our enemies,” they said. “He saved us from the Philistines, and now he’s fled the country because of Absalom."
     },
     {
      "v": 10,
-     "text": "Absalom, the one we anointed as our ruler, is dead from the fighting. So what is holding you back from welcoming the king home?”"
+     "text": "Absalom, whom we anointed over us, died in battle. Why aren’t you saying anything about bringing the king back?”"
     },
     {
      "v": 11,
-     "text": "Through Zadok and Abiathar the priests, David sent this word: “Speak to the leaders of Judah. Say, ‘Will you be the last tribe to escort your king to his palace? What all Israel is saying has already come to the king in his quarters.{b}"
+     "text": "King David sent this message through the priests Zadok and Abiathar: “Ask the elders of Judah, ‘Why should you be the last to bring the king home? The talk of all Israel has already reached the king where he’s staying."
     },
     {
      "v": 12,
-     "text": "You are my kin, my bones and my body. So why would you be the final ones to bring me back?’"
+     "text": "You’re my brothers, my own flesh and bone. Why should you be the last to bring me back?’"
     },
     {
      "v": 13,
-     "text": "Say to Amasa also, ‘You are my own flesh and blood. May God strike me down, and worse, if I fail to make you commander of my army permanently in Joab’s place.’”"
+     "text": "And tell Amasa, ‘Aren’t you my own flesh and bone? May God punish me, and more besides, if you don’t serve as my army commander from now on in place of Joab.’”"
     },
     {
      "v": 14,
-     "text": "In this way David moved the hearts of all the men of Judah so that they agreed together. They sent the king this word: “Return, you and all those who serve you.”"
+     "text": "He won over all the men of Judah as one. They sent word to the king: “Come back, you and all your servants.”"
     },
     {
      "v": 15,
-     "text": "So the king set out for home and reached the Jordan. Judah’s men had assembled at Gilgal to go out and meet him and bring him across the river."
+     "text": "The king returned as far as the Jordan. Judah came to Gilgal to meet him and escort him across the river."
     },
     {
      "v": 16,
-     "text": "Shimei, Gera’s son, the Benjamite from Bahurim, hurried down with the men of Judah to meet King David."
+     "text": "Shimei son of Gera, the Benjaminite from Bahurim, hurried down with the men of Judah to meet King David."
     },
     {
      "v": 17,
-     "text": "A thousand Benjamites came with him. Ziba, the servant of Saul’s household, came too, with his fifteen sons and twenty servants. They splashed into the Jordan before the king arrived."
+     "text": "A thousand Benjaminites were with him. Ziba, the servant of Saul’s family, came with his fifteen sons and twenty servants. They hurried across the Jordan ahead of the king."
     },
     {
      "v": 18,
-     "text": "They crossed at the ford,{c} ready to ferry the royal household over and to serve the king however he wished. As the king was about to cross, Shimei fell flat on the ground in front of him."
+     "text": "They crossed at the ford to bring the king’s household over and do whatever he wanted. Shimei son of Gera fell before the king as he was crossing the Jordan.{a}"
     },
     {
      "v": 19,
-     "text": "He pleaded, “My lord, please do not hold my guilt against me. Forget the shameful thing I did the day you left Jerusalem. Do not let it weigh on you."
+     "text": "Shimei said, “My lord, please don’t hold my wrongdoing against me or remember what your servant did on the day my lord the king left Jerusalem. Please don’t take it to heart."
     },
     {
      "v": 20,
-     "text": "I know I have sinned. That is why I came today. I am the first from all the tribes descended from Joseph to come down and welcome my lord the king.”"
+     "text": "Your servant knows that I sinned. That’s why I’ve come down today, the first from the whole house of Joseph to meet my lord the king.”"
     },
     {
      "v": 21,
-     "text": "Abishai, Zeruiah’s son, spoke up: “Should Shimei not die for this? He cursed Yahweh’s anointed king!”"
+     "text": "Abishai son of Zeruiah asked, “Shouldn’t Shimei be put to death for cursing Yahweh’s anointed?”"
     },
     {
      "v": 22,
-     "text": "David said, “Sons of Zeruiah, what business do you have with me? Why are you working against me{d} today? Is anyone going to be put to death in Israel today? I know very well that I am Israel’s king again.”"
+     "text": "David replied, “What is this to you, sons of Zeruiah? Are you set on opposing me today? Should anyone be put to death in Israel today? Don’t I know that today I am king over Israel?”"
     },
     {
      "v": 23,
-     "text": "Then the king said to Shimei, “You will not die.” He made a solemn promise to him."
+     "text": "The king told Shimei, “You will not die,” and swore it to him."
     },
     {
      "v": 24,
-     "text": "Mephibosheth, the grandson of Saul, also went down to meet the king. Since the king’s departure, and all the way to his safe return, Mephibosheth had neglected his feet, left his mustache untrimmed, and never laundered his clothes."
+     "text": "Mephibosheth, Saul’s grandson, also came down to meet the king. He hadn’t cared for his feet, trimmed his mustache, or washed his clothes from the day the king left until the day he returned safely."
     },
     {
      "v": 25,
-     "text": "When he came from Jerusalem{e} to see the king, the king asked him, “Mephibosheth, what kept you from going with me?”"
+     "text": "When he came from Jerusalem to meet the king, the king asked, “Why didn’t you come with me, Mephibosheth?”{b}"
     },
     {
      "v": 26,
-     "text": "He answered, “My lord the king, my servant tricked me. I had told him, ‘Saddle my donkey so I can ride and go with the king,’ because I cannot walk well."
+     "text": "He answered, “My lord the king, my servant deceived me. I said I would have the donkey saddled so I could ride and go with the king, because your servant can’t walk unaided."
     },
     {
      "v": 27,
-     "text": "He has also slandered me to my lord the king. But my lord has the wisdom of an angel of God. Do what you think best."
+     "text": "He slandered your servant to my lord the king. My lord the king is like God’s messenger. Do whatever seems right to you."
     },
     {
      "v": 28,
-     "text": "My whole family deserved death from my lord the king, yet you gave me a seat among those who eat at your table. What more can I claim? Why should I make any further appeal to the king?”"
+     "text": "My whole family could have expected death from my lord the king, but you gave your servant a place among those who eat at your table. What right do I have to cry out to the king for more?”"
     },
     {
      "v": 29,
-     "text": "The king said, “You do not need to say any more. Here is my decision: you and Ziba will split the property.”"
+     "text": "The king told him, “Why say any more? I have decided that you and Ziba will divide the land.”"
     },
     {
      "v": 30,
-     "text": "Mephibosheth said, “Let him have it all. The only thing that matters is that my lord the king has come home safe.”"
+     "text": "Mephibosheth said to the king, “He can take it all, now that my lord the king has come home safely.”"
     },
     {
      "v": 31,
-     "text": "Barzillai the Gileadite had traveled down from Rogelim. He accompanied the king as far as the Jordan, to bid him farewell at the crossing."
+     "text": "Barzillai the Gileadite came down from Rogelim to cross the Jordan with the king and see him safely over the river."
     },
     {
      "v": 32,
-     "text": "Barzillai was elderly, a man of eighty. He was also very rich, and he had supplied the king with food during his time at Mahanaim."
+     "text": "Barzillai was very old, eighty years of age. He had provided for the king while he was staying at Mahanaim, because he was very wealthy."
     },
     {
      "v": 33,
-     "text": "The king invited Barzillai, “Cross with me, and I will look after you while you live in Jerusalem.”"
+     "text": "The king told Barzillai, “Cross over with me. I will provide for you in Jerusalem.”"
     },
     {
      "v": 34,
-     "text": "Barzillai answered the king, “How much longer will I live? Is it worth going up to Jerusalem with the king?"
+     "text": "Barzillai answered, “How many years do I have left that I should go up to Jerusalem with the king?"
     },
     {
      "v": 35,
-     "text": "I am eighty years old now. Can I judge between good and bad anymore? Can my tongue savor food and drink? Can my ears still enjoy the voices of singers, both men and women? Why should your servant become a weight on my lord the king?"
+     "text": "I am eighty years old today. Can I still tell pleasant from unpleasant? Can I taste what I eat and drink, or still hear men and women sing? Why should your servant become a burden to my lord the king?"
     },
     {
      "v": 36,
-     "text": "I would go only a short way across the Jordan with the king. Why should the king reward me like that?"
+     "text": "Your servant will go only a little way across the Jordan with you. Why should the king give me such a reward?"
     },
     {
      "v": 37,
-     "text": "Let me turn back, so I may die in my hometown and be laid next to my father and mother. But Chimham,{f} your servant, is here. Let him cross with my lord the king, and do for him whatever you think is good.”"
+     "text": "Please let your servant go back and die in my own town, near my father’s and mother’s grave. Here is your servant Chimham. Let him cross with my lord the king, and do for him what seems good to you.”{c}"
     },
     {
      "v": 38,
-     "text": "The king agreed: “Chimham will go with me, and I will treat him the way you would like. I will also do for you anything you ask.”"
+     "text": "The king replied, “Chimham will cross with me. I will do for him whatever seems good to you, and I will do for you whatever you ask of me.”"
     },
     {
      "v": 39,
-     "text": "So all the people crossed the Jordan, and then the king crossed. He kissed Barzillai and blessed him, and Barzillai went back home."
+     "text": "All the people crossed the Jordan, and the king crossed too. He kissed Barzillai and blessed him, and Barzillai went home."
     },
     {
      "v": 40,
-     "text": "The king went on to Gilgal, with Chimham beside him. The entire army of Judah and half the army of Israel took the king across."
+     "text": "The king crossed over to Gilgal with Chimham at his side. All the people of Judah and half the people of Israel escorted the king across."
     },
     {
      "v": 41,
-     "text": "Before long, all the men of Israel approached the king and protested, “Why did our brothers, the men of Judah, steal you away? They escorted the king, his household, and all David’s men over the Jordan!”"
+     "text": "Then all the men of Israel came to the king and asked, “Why did our brothers in Judah steal you away? They brought the king, his household, and all his men across the Jordan.”"
     },
     {
      "v": 42,
-     "text": "The men of Judah shot back, “We are the king’s close kin! Why are you so upset? Have we lived off the king? Did he hand us any presents?”"
+     "text": "All the men of Judah answered the men of Israel, “The king is our close relative. Why are you angry about that? Have we eaten anything at the king’s expense? Has he given us a gift?”"
     },
     {
      "v": 43,
-     "text": "The men of Israel retorted, “We hold ten parts of the king, so David is more ours than yours.{g} Why did you look down on us? Were we not the ones who first proposed returning our king?” But the men of Judah answered even more sharply than the men of Israel had."
+     "text": "The men of Israel answered Judah, “We have ten shares in the king, and we have a greater claim to David than you do. Why did you treat us with contempt? Weren’t we the first to speak of bringing back our king?” But the words of the men of Judah were harsher than those of the men of Israel."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "19:1",
-     "text": "This is Hebrew 19:2. English 18:33 is Hebrew 19:1, so English 19:1-43 is Hebrew 19:2-44. The Greek Old Testament follows the Hebrew numbering."
+     "ref": "19:18",
+     "text": "The Hebrew about the crossing may refer to the act of fording or to a means of taking the household over. The identity of the party crossing is implicit."
     },
     {
      "m": "b",
-     "ref": "19:11",
-     "text": "The Hebrew puts “what all Israel is saying has reached the king” at the end of the verse. The sentence is hard to follow and is reordered here."
+     "ref": "19:25",
+     "text": "Jerusalem is named without an explicit directional preposition in the Hebrew. This rendering understands Mephibosheth to have come from Jerusalem to meet the returning king."
     },
     {
      "m": "c",
-     "ref": "19:18",
-     "text": "The Hebrew is unclear. Perhaps “the ferryboat crossed over.”"
-    },
-    {
-     "m": "d",
-     "ref": "19:22",
-     "text": "Or “a satan,” that is, an accuser or opponent."
-    },
-    {
-     "m": "e",
-     "ref": "19:25",
-     "text": "Or “came to Jerusalem.”"
-    },
-    {
-     "m": "f",
      "ref": "19:37",
-     "text": "Chimham probably means “longing” (uncertain). He seems to have been Barzillai’s son (compare 1 Kings 2:7)."
-    },
-    {
-     "m": "g",
-     "ref": "19:43",
-     "text": "The Greek Old Testament reads “we are older than you.” Some scholars prefer “we are the firstborn rather than you.”"
+     "text": "The passage introduces Chimham as Barzillai’s servant without spelling out a family relationship."
     }
-   ],
-   "subheads": {
-    "1": "Joab Confronts David",
-    "11": "David Returns to Jerusalem",
-    "31": "Barzillai",
-    "40": "Judah and Israel Quarrel"
-   }
+   ]
   },
   {
    "n": 20,
@@ -2974,162 +2901,147 @@
     1,
     3,
     4,
+    6,
+    8,
+    11,
     14,
+    16,
+    20,
     23
    ],
    "verses": [
     {
      "v": 1,
-     "text": "A troublemaker{a} named Sheba,{b} the son of Bichri, a man of Benjamin, was standing nearby. He sounded a ram’s horn and yelled, “We have no share in David! We get nothing from the son of Jesse! Every man go home, Israel!”"
+     "text": "A worthless man happened to be there, a Benjaminite named Sheba son of Bichri. He blew the ram’s horn and shouted, “We have no share in David, no inheritance in Jesse’s son. Go home, Israel, every one of you!”"
     },
     {
      "v": 2,
-     "text": "So all the Israelite men abandoned David and followed Sheba, Bichri’s son. The men of Judah, however, stayed close to their king all the way from the Jordan to Jerusalem."
+     "text": "All the men of Israel turned from David to follow Sheba son of Bichri. But the men of Judah stayed with their king from the Jordan to Jerusalem."
     },
     {
      "v": 3,
-     "text": "David arrived at his palace in Jerusalem. The ten concubines he had left in charge of the house were moved by his order into a guarded house. He provided for them, but he never visited their beds again. They stayed locked up until the day they died, living as if their husband were dead."
+     "text": "David went to his palace in Jerusalem and took the ten concubines he had left to look after it. He put them in a guarded house and provided for them, but did not sleep with them. They were kept apart until they died, living as widows while their husband was still alive.{a}"
     },
     {
      "v": 4,
-     "text": "The king ordered Amasa, “Call up the men of Judah to assemble in three days, and be here yourself.”"
+     "text": "The king told Amasa, “Call the men of Judah together for me within three days, and be here yourself.”"
     },
     {
      "v": 5,
-     "text": "Amasa set out to gather Judah, but he took longer than the time David had set."
+     "text": "Amasa went to gather Judah, but he stayed away longer than the time David had set."
     },
     {
      "v": 6,
-     "text": "David told Abishai, “Sheba, Bichri’s son, will now be more dangerous to us than Absalom was. Take my officers and chase him, or he may reach fortified cities and slip out of our reach.”{c}"
+     "text": "David told Abishai, “Sheba son of Bichri will do us more harm now than Absalom did. Take your lord’s troops and pursue him before he finds fortified cities and slips away from us.”{b}"
     },
     {
      "v": 7,
-     "text": "Joab’s men went out after Abishai, along with the Cherethites, the Pelethites, and all the other fighters. They marched from Jerusalem to hunt down Sheba, Bichri’s son."
+     "text": "So Joab’s men, the Cherethites and Pelethites, and all the warriors went out from Jerusalem under Abishai to pursue Sheba son of Bichri."
     },
     {
      "v": 8,
-     "text": "They were at the great rock in Gibeon when Amasa approached them. Joab had on his soldier’s tunic, and strapped around it was a belt with a sheathed sword. As he walked forward, the blade fell out."
+     "text": "When they reached the great stone at Gibeon, Amasa came to meet them. Joab was dressed for battle, with a sword strapped at his waist in its sheath. As he stepped forward, it fell out.{c}"
     },
     {
      "v": 9,
-     "text": "Joab asked Amasa, “How are you, brother?” He reached out with his right hand and grabbed Amasa’s beard, pretending to greet him with a kiss."
+     "text": "Joab asked Amasa, “Are you well, my brother?” He took Amasa by the beard with his right hand as if to kiss him."
     },
     {
      "v": 10,
-     "text": "Amasa did not watch the sword in Joab’s other hand. Joab plunged it into Amasa’s stomach, and his insides poured onto the ground. No second stroke was needed. Amasa was dead. Joab and his brother Abishai then kept on after Sheba, Bichri’s son."
+     "text": "Amasa was not on his guard against the sword in Joab’s hand. Joab struck him once and killed him. Then Joab and his brother Abishai pursued Sheba son of Bichri."
     },
     {
      "v": 11,
-     "text": "A young soldier of Joab’s stood beside Amasa’s body and shouted, “Anyone who favors Joab, anyone who is on David’s side, follow Joab!”"
+     "text": "One of Joab’s young men stood by Amasa and called, “Whoever is for Joab and for David, follow Joab!”"
     },
     {
      "v": 12,
-     "text": "Amasa was writhing in his own blood on the highway. The young man noticed that everyone who came along stopped to look. So he pulled the body into a field and threw a cloak over it."
+     "text": "Amasa lay in his blood in the middle of the road. When the man saw that everyone was stopping, he moved Amasa off the road into a field and covered him with a garment."
     },
     {
      "v": 13,
-     "text": "Once the body was off the road, everyone moved on behind Joab to chase Sheba, Bichri’s son."
+     "text": "Once Amasa had been removed from the road, the men followed Joab in pursuit of Sheba son of Bichri."
     },
     {
      "v": 14,
-     "text": "Sheba traveled through all the tribes of Israel until he reached Abel Beth-maacah.{d} All the Bichrites{e} came together and followed him into the town."
+     "text": "Sheba passed through all the tribes of Israel to Abel Beth Maacah, and the Berites assembled and followed him there.{d}"
     },
     {
      "v": 15,
-     "text": "Joab’s forces came and trapped Sheba in Abel Beth-maacah. They built a ramp of earth against the city, level with its outer wall, and the whole army with Joab battered the wall to knock it down."
+     "text": "Joab’s men came and besieged him in Abel Beth Maacah. They built a siege ramp against the city’s outer defenses, and began battering the wall to bring it down."
     },
     {
      "v": 16,
-     "text": "A clever woman called out from the city, “Hear me, hear me! Ask Joab to step over here. I want to speak with him.”"
+     "text": "A wise woman called out from the city, “Listen! Please tell Joab to come near so I can speak to him.”"
     },
     {
      "v": 17,
-     "text": "He came up to her, and she asked, “Are you Joab?” “Yes,” he said. “Hear your servant’s words,” she said. “Go ahead,” he replied."
+     "text": "He came near, and the woman asked, “Are you Joab?” He said, “I am.” She said, “Listen to your servant’s words.” “I’m listening,” he answered."
     },
     {
      "v": 18,
-     "text": "She said, “People used to say long ago, ‘Get your answer at Abel.’ And that was how disputes ended.{f}"
+     "text": "She said, “People used to say, ‘Go and ask at Abel,’ and that would settle the matter."
     },
     {
      "v": 19,
-     "text": "I am from the quiet, faithful families of Israel. You want to wipe out a city that is a mother to Israel’s towns. Why would you gulp down Yahweh’s own possession?”"
+     "text": "I am one of the peaceable and faithful in Israel. You are trying to destroy a city that is a mother in Israel. Why swallow up Yahweh’s inheritance?”"
     },
     {
      "v": 20,
-     "text": "“Never!” Joab answered. “I have no wish to swallow up or destroy anything!"
+     "text": "Joab replied, “Far be it from me to swallow up or destroy!"
     },
     {
      "v": 21,
-     "text": "No, that is not it. Sheba son of Bichri, from the hills of Ephraim, has turned against King David. Hand over that single man, and I will withdraw from the city.” “Understood,” the woman said. “His head will come flying to you over the wall.”"
+     "text": "That isn’t what I’m after. A man from the hill country of Ephraim named Sheba son of Bichri has raised his hand against King David. Give him up alone and I’ll withdraw from the city.” The woman told Joab, “His head will be thrown to you over the wall.”"
     },
     {
      "v": 22,
-     "text": "The woman went to all the people with her wise plan. They beheaded Sheba son of Bichri and flung the head to Joab. He blew the ram’s horn, and the troops scattered from the city to their homes. Joab returned to the king at Jerusalem."
+     "text": "The woman took her wise counsel to all the people. They cut off Sheba son of Bichri’s head and threw it to Joab. He blew the ram’s horn, and his men dispersed from the city, each to his own home. Joab returned to the king in Jerusalem."
     },
     {
      "v": 23,
-     "text": "Joab was commander of all Israel’s army. Benaiah, Jehoiada’s son, was in charge of the Cherethites and Pelethites."
+     "text": "Joab commanded the whole army of Israel, and Benaiah son of Jehoiada commanded the Cherethites and Pelethites."
     },
     {
      "v": 24,
-     "text": "Adoram{g} supervised the forced labor, and Jehoshaphat, Ahilud’s son, was the royal historian."
+     "text": "Adoram was over forced labor, and Jehoshaphat son of Ahilud was the recorder."
     },
     {
      "v": 25,
-     "text": "Sheva was the secretary, and Zadok and Abiathar were priests."
+     "text": "Sheva was secretary, and Zadok and Abiathar were priests."
     },
     {
      "v": 26,
-     "text": "Ira from the clan of Jair{h} also served David as a priest."
+     "text": "Ira the Jairite was also a priest to David.{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "20:1",
-     "text": "Hebrew “a man of Belial,” meaning a worthless person."
+     "ref": "20:3",
+     "text": "‘Living as widows’ describes their confinement while David was still living. The narrative distinguishes providing for them from restoring their freedom."
     },
     {
      "m": "b",
-     "ref": "20:1",
-     "text": "Sheba probably means “seven” or “oath” (uncertain). Bichri probably means “youthful” or “firstborn” (uncertain)."
+     "ref": "20:6",
+     "text": "The final Hebrew expression is literally ‘escape our eyes’; that is, get out of reach or out of sight."
     },
     {
      "m": "c",
-     "ref": "20:6",
-     "text": "The Hebrew is unclear. Literally, “and snatch away our eye.” The Greek Old Testament reads “so he will blind our eyes.”"
+     "ref": "20:8",
+     "text": "The Hebrew account of the sword falling is brief and does not establish whether this happened intentionally."
     },
     {
      "m": "d",
      "ref": "20:14",
-     "text": "Abel Beth-maacah means “meadow of the house of Maacah.” It was in the far north."
+     "text": "The name ‘Berites’ is obscure. The translation follows the WLC traditional reading of the following verb as ‘they assembled.’"
     },
     {
      "m": "e",
-     "ref": "20:14",
-     "text": "So the Hebrew. Some ancient versions read “Berites” or “all the choice men.”"
-    },
-    {
-     "m": "f",
-     "ref": "20:18",
-     "text": "The Greek Old Testament has a longer saying about asking in Abel and in Dan whether the faithful in Israel had come to an end. Some scholars think “and in Dan” is original."
-    },
-    {
-     "m": "g",
-     "ref": "20:24",
-     "text": "Adoram is a short form of Adoniram (1 Kings 4:6), which is what the Greek Old Testament reads."
-    },
-    {
-     "m": "h",
      "ref": "20:26",
-     "text": "Hebrew “the Jairite.” The Greek Old Testament reads “Iras, son of Iarin.” Jair was a leader in the tribe of Manasseh (Numbers 32:41)."
+     "text": "The WLC calls Ira a ‘priest’ to David; the precise nature of this role is not specified."
     }
-   ],
-   "subheads": {
-    "1": "Sheba’s Revolt",
-    "14": "The Wise Woman of Abel",
-    "23": "David’s Officials"
-   }
+   ]
   },
   {
    "n": 21,
