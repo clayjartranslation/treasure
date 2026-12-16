@@ -2,7 +2,7 @@
  "id": "1-kings",
  "name": "1 Kings",
  "division": "Old Testament",
- "sourceNote": "1 Kings 1–20: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Kings transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 832ba10f605dce34c4888ee0a795d91edc2b293391d6ae9c36c36c6350761a3e). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Kgs.xml. The sourceVerseMap documents the retained public reader chapter boundary at 4:21–5:1. This verified attribution applies to 1 Kings 1–20 only. The source workflow for 1 Kings 21–22 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "1 Kings 1–22: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Kings transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 832ba10f605dce34c4888ee0a795d91edc2b293391d6ae9c36c36c6350761a3e). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Kgs.xml. The sourceVerseMap covers the complete book and preserves established reader IDs. It documents the chapter boundary at 4:21–5:1 and the combined Hebrew verses at reader 22:43. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -35,6 +35,108 @@
     "source": "5:15–32",
     "reader": "5:1–18",
     "verseOffset": -14
+   },
+   {
+    "source": "6:1–38",
+    "reader": "6:1–38",
+    "verseOffset": 0
+   },
+   {
+    "source": "7:1–51",
+    "reader": "7:1–51",
+    "verseOffset": 0
+   },
+   {
+    "source": "8:1–66",
+    "reader": "8:1–66",
+    "verseOffset": 0
+   },
+   {
+    "source": "9:1–28",
+    "reader": "9:1–28",
+    "verseOffset": 0
+   },
+   {
+    "source": "10:1–29",
+    "reader": "10:1–29",
+    "verseOffset": 0
+   },
+   {
+    "source": "11:1–43",
+    "reader": "11:1–43",
+    "verseOffset": 0
+   },
+   {
+    "source": "12:1–33",
+    "reader": "12:1–33",
+    "verseOffset": 0
+   },
+   {
+    "source": "13:1–34",
+    "reader": "13:1–34",
+    "verseOffset": 0
+   },
+   {
+    "source": "14:1–31",
+    "reader": "14:1–31",
+    "verseOffset": 0
+   },
+   {
+    "source": "15:1–34",
+    "reader": "15:1–34",
+    "verseOffset": 0
+   },
+   {
+    "source": "16:1–34",
+    "reader": "16:1–34",
+    "verseOffset": 0
+   },
+   {
+    "source": "17:1–24",
+    "reader": "17:1–24",
+    "verseOffset": 0
+   },
+   {
+    "source": "18:1–46",
+    "reader": "18:1–46",
+    "verseOffset": 0
+   },
+   {
+    "source": "19:1–21",
+    "reader": "19:1–21",
+    "verseOffset": 0
+   },
+   {
+    "source": "20:1–43",
+    "reader": "20:1–43",
+    "verseOffset": 0
+   },
+   {
+    "source": "21:1–29",
+    "reader": "21:1–29",
+    "verseOffset": 0
+   },
+   {
+    "source": "22:1–42",
+    "reader": "22:1–42",
+    "verseOffset": 0
+   },
+   {
+    "source": "22:43",
+    "reader": "22:43",
+    "verseOffset": 0,
+    "readerPart": 1
+   },
+   {
+    "source": "22:44",
+    "reader": "22:43",
+    "verseOffset": -1,
+    "readerPart": 2
+   },
+   {
+    "source": "22:45–54",
+    "reader": "22:44–53",
+    "verseOffset": -1
    }
   ]
  },
@@ -3772,189 +3874,164 @@
     1,
     5,
     8,
+    11,
     15,
     17,
-    25
+    20,
+    25,
+    27,
+    28
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Not long afterward, a vineyard became the subject of a dispute. It belonged to Naboth,{a} who lived in Jezreel, and it lay beside the palace of Ahab, the king of Samaria.{b}"
+     "text": "Sometime later, Naboth of Jezreel had a vineyard in Jezreel beside the palace of Ahab, king of Samaria."
     },
     {
      "v": 2,
-     "text": "“Your vineyard is near my palace,” Ahab told Naboth. “Let me turn it into a vegetable garden. For it I will hand you a vineyard of higher quality. Or, if you would rather, I will name a price in silver and pay it.”"
+     "text": "Ahab said to Naboth, “Give me your vineyard for a vegetable garden. It is right beside my house. I’ll give you a better vineyard in its place, or pay you what it is worth if you prefer.”"
     },
     {
      "v": 3,
-     "text": "Naboth answered, “Yahweh would never let me hand over the land I got from my ancestors.”"
+     "text": "Naboth answered Ahab, “Yahweh forbid that I hand over my family’s inheritance to you.”"
     },
     {
      "v": 4,
-     "text": "Ahab went home gloomy and angry, because Naboth had told him, “My family’s land is not for sale to you.” The king stretched out on his bed with his face toward the wall and would not touch his food."
+     "text": "Ahab went home resentful and dejected because Naboth of Jezreel had told him, “I won’t give you my family’s inheritance.” He lay down on his bed, turned his face away, and refused to eat."
     },
     {
      "v": 5,
-     "text": "Jezebel, his wife, came to him. “What is eating at you?” she asked. “Why will you not have a meal?”"
+     "text": "His wife Jezebel came in and asked, “What’s made you so miserable that you won’t eat?”"
     },
     {
      "v": 6,
-     "text": "Ahab told her, “I made Naboth of Jezreel an offer. I asked him to sell me his vineyard, or to trade it for a different one if he liked. His reply was no. He would not part with it.”"
+     "text": "He answered, “I spoke to Naboth of Jezreel and said, ‘Sell me your vineyard, or if you’d rather, I’ll give you another vineyard in exchange.’ But he told me, ‘I won’t give you my vineyard.’”"
     },
     {
      "v": 7,
-     "text": "“You are the king of Israel, are you not?” his wife Jezebel asked. “Get up, eat, and be happy. I will get you the vineyard of Naboth of Jezreel myself.”"
+     "text": "His wife Jezebel said, “Aren’t you the one ruling Israel now? Get up, have something to eat, and cheer up. I’ll get you the vineyard of Naboth of Jezreel.”"
     },
     {
      "v": 8,
-     "text": "She wrote letters in Ahab’s name and pressed his seal into them. She sent the letters to the elders and leading men who lived in Naboth’s town."
+     "text": "She wrote letters in Ahab’s name, sealed them with his seal, and sent them to the elders and leading citizens who lived in Naboth’s town."
     },
     {
      "v": 9,
-     "text": "This is what she wrote: “Announce a day without food. Seat Naboth in front of everyone, in a place of honor."
+     "text": "In the letters she wrote, “Announce a fast and seat Naboth prominently among the people."
     },
     {
      "v": 10,
-     "text": "Find two scoundrels{c} to sit across from him. Have them swear that he insulted{d} God and the king. After that, take him out of town and throw stones at him until he is dead.”"
+     "text": "Seat two scoundrels opposite him and have them testify against him: ‘You cursed God and the king.’{a} Then take him out and stone him to death.”"
     },
     {
      "v": 11,
-     "text": "The elders and leading men in Naboth’s town did just what Jezebel’s letters ordered."
+     "text": "The elders and leading citizens of Naboth’s town did what Jezebel had ordered in the letters she sent them."
     },
     {
      "v": 12,
-     "text": "They announced a day without food and seated Naboth in front of all the people."
+     "text": "They announced a fast and gave Naboth a prominent seat among the people."
     },
     {
      "v": 13,
-     "text": "The two scoundrels came in and sat across from him. In front of the people they said, “Naboth insulted God and the king.” So the people dragged Naboth out of town and stoned him to death."
+     "text": "The two scoundrels came and sat across from Naboth. In front of the people, they testified against him, saying, “Naboth cursed God and the king.” They took him outside the town and stoned him to death."
     },
     {
      "v": 14,
-     "text": "Then the leaders sent word to Jezebel: “Naboth has been stoned. He is dead.”"
+     "text": "Then they sent Jezebel word: “Naboth has been stoned to death.”"
     },
     {
      "v": 15,
-     "text": "When Jezebel heard that Naboth was dead, she told Ahab, “Go and take the vineyard of Naboth of Jezreel. He refused to sell it for silver, but he is no longer alive. He is dead.”"
+     "text": "When Jezebel heard that Naboth had been stoned to death, she said to Ahab, “Go take possession of the vineyard of Naboth of Jezreel, the one he refused to sell you. Naboth is no longer alive; he is dead.”"
     },
     {
      "v": 16,
-     "text": "Ahab heard that Naboth was dead, and he started down to Naboth’s vineyard to claim it for himself.{e}"
+     "text": "As soon as Ahab heard that Naboth was dead, he went down to the vineyard of Naboth of Jezreel to take possession of it."
     },
     {
      "v": 17,
-     "text": "Then Yahweh spoke to Elijah from Tishbe:"
+     "text": "Then Yahweh’s word came to Elijah the Tishbite:"
     },
     {
      "v": 18,
-     "text": "“Go down and meet Ahab, the king of Israel, who rules in Samaria. He is in Naboth’s vineyard right now, because he went there to take it."
+     "text": "“Go down to meet Ahab, king of Israel, who rules from Samaria. He’s at Naboth’s vineyard, where he has gone to take possession of it."
     },
     {
      "v": 19,
-     "text": "Give him this message from me: ‘You killed a man, and then you took his land.’ Tell him also what Yahweh says: ‘Dogs licked up Naboth’s blood in a certain place. In that very place, dogs will lick up your blood too.’”{f}"
+     "text": "Tell him, ‘This is what Yahweh says: Have you murdered someone and taken his property as well?’ Then tell him, ‘This is what Yahweh says: In the place where dogs licked up Naboth’s blood, dogs will lick up yours too.’”{b}"
     },
     {
      "v": 20,
-     "text": "“So you have found me, my enemy!” Ahab said to Elijah. “I have,” Elijah answered. “You have sold yourself to do what Yahweh calls evil."
+     "text": "Ahab said to Elijah, “So you’ve found me, my enemy?” Elijah answered, “I have, because you sold yourself to do what Yahweh sees as evil."
     },
     {
      "v": 21,
-     "text": "This is Yahweh’s word to you: ‘Disaster is coming. I will wipe you out. I will remove every male{g} in Ahab’s family, from the lowest to the highest,{h} throughout Israel."
+     "text": "‘I am bringing disaster on you. I will sweep away your descendants and cut off every male belonging to Ahab in Israel, without exception.{c}"
     },
     {
      "v": 22,
-     "text": "Your family will end up like the family of Jeroboam son of Nebat, and like Baasha’s, the son of Ahijah. You have made me angry, and you have made Israel sin.’"
+     "text": "I will make your household like those of Jeroboam son of Nebat and Baasha son of Ahijah, because you provoked me and led Israel into sin.’"
     },
     {
      "v": 23,
-     "text": "Yahweh also says this about Jezebel: ‘Dogs will eat Jezebel beside the city wall{i} of Jezreel.’"
+     "text": "Yahweh also spoke about Jezebel: ‘Dogs will devour Jezebel by the rampart of Jezreel.’{d}"
     },
     {
      "v": 24,
-     "text": "Whoever in Ahab’s family dies inside the city will be food for dogs. Whoever dies in the open country will be food for birds.”"
+     "text": "Dogs will eat anyone belonging to Ahab who dies in town, and the birds will eat anyone who dies in the open country.”"
     },
     {
      "v": 25,
-     "text": "No one had ever sold himself to do evil in Yahweh’s sight as Ahab had. His wife Jezebel pushed him into it."
+     "text": "There truly was no one like Ahab, who sold himself to do what Yahweh sees as evil, egged on by his wife Jezebel."
     },
     {
      "v": 26,
-     "text": "Ahab did disgusting things by worshiping idols.{j} The Amorites had done the same, and Yahweh had driven them out of the land to make room for Israel."
+     "text": "He did utterly detestable things by following idols, as the Amorites had done before Yahweh dispossessed them to make way for Israel."
     },
     {
      "v": 27,
-     "text": "When Ahab heard Elijah’s words, he tore his clothes and put on sackcloth. He went without food. He slept in the sackcloth and walked around in a gentle, quiet way.{k}"
+     "text": "When Ahab heard those words, he tore his clothes, put sackcloth next to his skin, and fasted. He slept in sackcloth and walked about subdued.{e}"
     },
     {
      "v": 28,
-     "text": "Yahweh spoke to Elijah from Tishbe again:"
+     "text": "Then Yahweh’s word came to Elijah the Tishbite:"
     },
     {
      "v": 29,
-     "text": "“Have you seen how Ahab has humbled himself in front of me? Because he has, I will not bring this disaster during his lifetime. His son will be king when I destroy Ahab’s family.”"
+     "text": "“Have you seen how Ahab has humbled himself before me? Because he has done so, I won’t bring this disaster during his lifetime. I will bring it on his household in his son’s day.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "21:1",
-     "text": "Naboth may mean “sprout” or “fruit.”"
+     "ref": "21:10",
+     "text": "The Hebrew verb normally means “bless.” In this accusation and its repetition in verse 13, it is a euphemism for cursing."
     },
     {
      "m": "b",
-     "ref": "21:1",
-     "text": "The Septuagint places this chapter before the war stories in chapter 20, as its chapter 20. It says “near the threshing floor of Ahab king of Samaria,” without “in Jezreel.”"
+     "ref": "21:19",
+     "text": "The place in this warning is tied to Naboth’s death. The later narrative reports the dogs at a pool in Samaria (reader 22:38); it does not explain the difference in location."
     },
     {
      "m": "c",
-     "ref": "21:10",
-     "text": "The Hebrew says “sons of Belial,” meaning worthless people. It is the same in verse 13."
+     "ref": "21:21",
+     "text": "Hebrew uses a blunt idiom for males, followed by a pair whose precise contrast is uncertain. The pair extends the declaration to all."
     },
     {
      "m": "d",
-     "ref": "21:10",
-     "text": "The Hebrew says “blessed.” Scribes used this gentle word in place of “cursed.” It is the same in verse 13."
+     "ref": "21:23",
+     "text": "The Hebrew locates this at Jezreel’s rampart or outer wall; the precise feature is uncertain."
     },
     {
      "m": "e",
-     "ref": "21:16",
-     "text": "The Septuagint adds that Ahab tore his clothes and put on sackcloth, and only then got up and went down."
-    },
-    {
-     "m": "f",
-     "ref": "21:19",
-     "text": "The Septuagint says “In every place where the pigs and dogs licked Naboth’s blood, the dogs will lick your blood too.” It adds “and the prostitutes will bathe in your blood” (compare 22:38)."
-    },
-    {
-     "m": "g",
-     "ref": "21:21",
-     "text": "The Hebrew says “everyone who urinates against a wall.”"
-    },
-    {
-     "m": "h",
-     "ref": "21:21",
-     "text": "The meaning of the Hebrew words ‘atsur we’azub is uncertain. They may mean “slave or free,” or “ruler or helper.”"
-    },
-    {
-     "m": "i",
-     "ref": "21:23",
-     "text": "The Hebrew word chel means “rampart” or “outer wall.” Compare 2 Kings 9:36, which says “the plot of ground at Jezreel.”"
-    },
-    {
-     "m": "j",
-     "ref": "21:26",
-     "text": "The Hebrew word is gillulim, a word of contempt for idols. It may mean “dung pellets.”"
-    },
-    {
-     "m": "k",
      "ref": "21:27",
-     "text": "The Hebrew says “softly” or “quietly.” The Septuagint says “weeping.”"
+     "text": "The Hebrew adverb can describe walking softly or slowly; here it follows Ahab’s visible acts of mourning."
     }
    ],
    "subheads": {
     "1": "Ahab Wants Naboth’s Vineyard",
-    "5": "Jezebel’s Plot",
-    "17": "Elijah Confronts Ahab"
+    "5": "Jezebel’s False Accusation",
+    "17": "Elijah Confronts Ahab",
+    "27": "Ahab Humbles Himself"
    }
   },
   {
@@ -3964,317 +4041,281 @@
     5,
     10,
     13,
+    15,
     19,
     24,
+    26,
     29,
+    34,
+    39,
     41,
     51
    ],
    "verses": [
     {
      "v": 1,
-     "text": "For three years Aram and Israel were at peace."
+     "text": "For three years there was no war between Aram and Israel."
     },
     {
      "v": 2,
-     "text": "During the third year, Jehoshaphat{a} of Judah paid a visit to Israel’s king."
+     "text": "In the third year, King Jehoshaphat of Judah went down to visit the king of Israel."
     },
     {
      "v": 3,
-     "text": "Israel’s king said to his officials, “Ramoth-gilead{b} is ours, and you know it! Why are we sitting still instead of taking it back from Aram’s king?”"
+     "text": "The king of Israel asked his officials, “Don’t you know Ramoth-gilead is ours? Yet here we are, doing nothing to take it back from the king of Aram.”"
     },
     {
      "v": 4,
-     "text": "Turning to Jehoshaphat, he asked, “Would you go with me and fight for Ramoth-gilead?” Jehoshaphat answered, “Whatever you are, I am. Take my soldiers, and take my horses.”"
+     "text": "He asked Jehoshaphat, “Will you go with me to fight at Ramoth-gilead?” Jehoshaphat answered the king of Israel, “I stand with you. My people are yours, and so are my horses.”"
     },
     {
      "v": 5,
-     "text": "Jehoshaphat added, “But first, please find out what Yahweh says.”"
+     "text": "Then Jehoshaphat said to the king of Israel, “Please ask today what Yahweh has to say.”"
     },
     {
      "v": 6,
-     "text": "The king of Israel brought in about 400 prophets and asked, “Should I go to war against Ramoth-gilead, or should I stay home?” They said, “Go! The Lord{c} will give it to you.”"
+     "text": "So the king of Israel assembled the prophets, about four hundred men. He asked them, “Should I go to war against Ramoth-gilead, or hold back?” They answered, “Go up. The Lord will hand it over to the king.”{a}"
     },
     {
      "v": 7,
-     "text": "Jehoshaphat asked, “Is there not one more prophet of Yahweh here? Let us ask him.”"
+     "text": "Jehoshaphat asked, “Is there another prophet of Yahweh here we can consult?”"
     },
     {
      "v": 8,
-     "text": "The king of Israel said, “There is one man we could ask to find out what Yahweh says. He is Micaiah{d} son of Imlah. I hate him, because he never has a good word for me. He only has bad news.” Jehoshaphat said, “A king should not talk like that.”"
+     "text": "The king of Israel told Jehoshaphat, “There’s one more man through whom we could ask Yahweh, Micaiah son of Imlah. But I hate him. He never prophesies anything good about me, only disaster.” Jehoshaphat answered, “The king shouldn’t talk like that.”"
     },
     {
      "v": 9,
-     "text": "So the king of Israel called one of his officers. “Hurry and bring Micaiah son of Imlah,” he said."
+     "text": "The king of Israel called an official and told him, “Bring Micaiah son of Imlah at once.”"
     },
     {
      "v": 10,
-     "text": "Israel’s king and King Jehoshaphat of Judah wore royal robes. They sat on thrones in an open space beside the entrance of Samaria’s gate, where grain was threshed. All the prophets stood in front of them, speaking their messages."
+     "text": "The king of Israel and King Jehoshaphat of Judah, both in robes, sat on their thrones at the threshing floor by the entrance to Samaria’s gate. All the prophets were prophesying before them."
     },
     {
      "v": 11,
-     "text": "Among them was Zedekiah,{e} the son of Chenaanah. He had made himself some horns of iron. “This is what Yahweh says,” he announced. “With these, you will gore the Arameans until none are left.”"
+     "text": "Zedekiah son of Chenaanah made iron horns for himself and declared, “This is what Yahweh says: With these you will gore Aram until you finish them off.”"
     },
     {
      "v": 12,
-     "text": "Every other prophet agreed. “Attack Ramoth-gilead,” they said, “and victory is yours! Yahweh will place the city in the king’s power.”"
+     "text": "All the other prophets made the same prediction: “Go up to Ramoth-gilead and succeed! Yahweh will hand it over to the king.”"
     },
     {
      "v": 13,
-     "text": "The man sent to bring Micaiah told him, “Look, every one of the prophets is telling the king he will succeed, all in agreement. I hope you will join them and speak a good word too.”"
+     "text": "The messenger who went to call Micaiah told him, “Look, the prophets are speaking with one voice in the king’s favor. Please agree with them and give him a favorable answer.”"
     },
     {
      "v": 14,
-     "text": "Micaiah answered, “By the life of Yahweh, I will say only what Yahweh tells me.”"
+     "text": "But Micaiah said, “As surely as Yahweh lives, I will say exactly what Yahweh tells me.”"
     },
     {
      "v": 15,
-     "text": "When Micaiah stood before the king, the king asked, “Micaiah, should we go to war against Ramoth-gilead, or should we stay home?” Micaiah replied, “Go and win! Yahweh will give it to you.”"
+     "text": "When he came before the king, the king asked him, “Micaiah, should we go to war at Ramoth-gilead, or hold back?” He answered, “Go up and succeed! Yahweh will hand it over to the king.”{b}"
     },
     {
      "v": 16,
-     "text": "The king said, “How many times must I make you swear to tell me only the truth in Yahweh’s name?”"
+     "text": "But the king told him, “How many times must I put you under oath to tell me nothing but the truth in Yahweh’s name?”"
     },
     {
      "v": 17,
-     "text": "Micaiah said, “I saw all of Israel spread out on the hills like a flock with no shepherd. Yahweh said, ‘These people have no master. Let each go home in peace.’”"
+     "text": "Micaiah answered, “I saw all Israel scattered across the mountains like a flock without a shepherd. And Yahweh said, ‘These have no master. Let each go home in peace.’”"
     },
     {
      "v": 18,
-     "text": "The king of Israel told Jehoshaphat, “Did I not say it? He never prophesies anything good for me. He only has bad news.”"
+     "text": "The king of Israel turned to Jehoshaphat. “Didn’t I tell you? He never prophesies anything good about me, only disaster.”"
     },
     {
      "v": 19,
-     "text": "Micaiah said, “Then listen to the word of Yahweh. I saw Yahweh sitting on his throne. All the armies of heaven were standing next to him, some on his right and some on his left."
+     "text": "Micaiah went on, “Then hear Yahweh’s word. I saw Yahweh on his throne, with all the heavenly host standing around him, on his right and on his left."
     },
     {
      "v": 20,
-     "text": "Yahweh asked, ‘Who will trick Ahab into attacking Ramoth-gilead, so he is killed there?’ One said one thing, and another said something else."
+     "text": "Yahweh asked, ‘Who will entice Ahab to go up and fall at Ramoth-gilead?’ One suggested this, and another suggested that."
     },
     {
      "v": 21,
-     "text": "Then one spirit came forward, stood in front of Yahweh, and said, ‘I will trick him.’"
+     "text": "Then a spirit came forward and stood before Yahweh. ‘I’ll entice him,’ it said. Yahweh asked, ‘How?’"
     },
     {
      "v": 22,
-     "text": "‘How?’ asked Yahweh. The spirit said, ‘I will go and put lies in the mouths of all his prophets.’ Yahweh said, ‘You will fool him. Go and do it.’"
+     "text": "The spirit said, ‘I’ll go out and be a lying spirit in the mouths of all his prophets.’ Yahweh answered, ‘You will entice him, and you will succeed. Go and do it.’"
     },
     {
      "v": 23,
-     "text": "So now Yahweh has put a lying spirit in the mouths of all these prophets of yours. Yahweh has announced disaster for you.”"
+     "text": "So you see, Yahweh has put a lying spirit in the mouths of all these prophets of yours. Yahweh has spoken disaster against you.”"
     },
     {
      "v": 24,
-     "text": "Zedekiah son of Chenaanah stepped up and slapped Micaiah on the cheek. “Which way did Yahweh’s Spirit go,” he demanded, “when he left me to speak with you?”"
+     "text": "Zedekiah son of Chenaanah stepped forward and slapped Micaiah on the cheek. “Which way did Yahweh’s spirit go,” he asked, “when it left me to speak to you?”"
     },
     {
      "v": 25,
-     "text": "Micaiah said, “You will learn that on the day you dive into the farthest room to hide.”"
+     "text": "Micaiah answered, “You’ll see on the day you go into an inner room to hide.”"
     },
     {
      "v": 26,
-     "text": "The king of Israel ordered, “Seize Micaiah. Take him to Amon, the governor of the city, and to Joash, the king’s son."
+     "text": "The king of Israel said, “Take Micaiah and send him back to Amon, the city governor, and to Joash, the king’s son."
     },
     {
      "v": 27,
-     "text": "Tell them: ‘The king’s order is to put this man in prison. His food will be a small ration of bread and water,{f} until I return safe and sound.’”"
+     "text": "Tell them, ‘By order of the king, put this man in prison and give him only meager rations of bread and water until I return safely.’”{c}"
     },
     {
      "v": 28,
-     "text": "Micaiah said, “If you come home safe, Yahweh has not spoken through me.” Then he added, “Listen to this, all of you!”{g}"
+     "text": "Micaiah replied, “If you come back safely, Yahweh has not spoken through me.” Then he said, “Hear this, all you peoples!”{d}"
     },
     {
      "v": 29,
-     "text": "So Israel’s king and Jehoshaphat, who ruled Judah, marched up to Ramoth-gilead."
+     "text": "The king of Israel and King Jehoshaphat of Judah went up to Ramoth-gilead."
     },
     {
      "v": 30,
-     "text": "The king of Israel told Jehoshaphat, “I will wear a disguise in the battle, but you wear your royal robes.” So Israel’s king put on a disguise and went to the fight."
+     "text": "The king of Israel told Jehoshaphat, “I’ll disguise myself and go into battle, but you wear your own robes.” So the king of Israel disguised himself and entered the battle."
     },
     {
      "v": 31,
-     "text": "Aram’s king had given orders to the thirty-two commanders of his chariots: “Do not attack anyone, whether important or not, except the king of Israel.”"
+     "text": "Now the king of Aram had ordered his thirty-two chariot commanders not to fight anyone, high or low, except the king of Israel."
     },
     {
      "v": 32,
-     "text": "When the commanders spotted Jehoshaphat, they said, “That must be Israel’s king.” They swung around to attack him, and Jehoshaphat cried out."
+     "text": "When the chariot commanders saw Jehoshaphat, they said, “That must be the king of Israel!” They turned toward him to fight, and Jehoshaphat cried out."
     },
     {
      "v": 33,
-     "text": "The commanders could now see that he was not Israel’s king, so they gave up the chase."
+     "text": "When the commanders saw he was not the king of Israel, they stopped pursuing him."
     },
     {
      "v": 34,
-     "text": "But some soldier shot an arrow without aiming at anyone in particular.{h} It hit the king of Israel in the narrow space between two parts of his armor. He told his chariot driver, “Turn around! Get me out of the battle.{i} I am wounded.”"
+     "text": "Meanwhile, someone shot an arrow without aiming at the king, but it struck the king of Israel between parts of his armor.{e} He told his chariot driver, “Turn around and get me out of the camp. I’m wounded.”"
     },
     {
      "v": 35,
-     "text": "The fighting was fierce all day long. The king stayed propped up in his chariot, facing the Arameans. His blood flowed down onto the floor of the chariot, and he died that evening."
+     "text": "The battle grew fiercer that day. The king was kept upright in his chariot facing the Arameans, but he died that evening. Blood from his wound ran into the chariot."
     },
     {
      "v": 36,
-     "text": "As the sun set, a cry went through the army: “Everyone go back to your own city and land!”"
+     "text": "As the sun went down, a cry went through the camp: “Everyone back to his own town, back to his own land!”"
     },
     {
      "v": 37,
-     "text": "So the king died. His body was taken to Samaria, and he was buried there."
+     "text": "And so the king died. He was brought to Samaria, where they buried him."
     },
     {
      "v": 38,
-     "text": "The chariot was rinsed at the pool of Samaria. Dogs licked up the blood there, and prostitutes bathed in the water.{j} It all happened as Yahweh had said it would."
+     "text": "They washed his chariot at the pool of Samaria. The dogs licked up his blood, and the prostitutes bathed, just as Yahweh had said.{f}"
     },
     {
      "v": 39,
-     "text": "Everything else about Ahab is written in the Book of the Chronicles of the Kings of Israel, including his palace with ivory inlays and the cities he built."
+     "text": "The rest of Ahab’s deeds, all that he did, the ivory palace he built, and all the towns he built are recorded in the royal annals of Israel, aren’t they?"
     },
     {
      "v": 40,
-     "text": "Ahab lay down with his ancestors. Ahaziah,{k} his son, became the next king."
+     "text": "Ahab was laid to rest with his ancestors, and his son Ahaziah became king in his place."
     },
     {
      "v": 41,
-     "text": "In the fourth year that Ahab ruled Israel, Asa’s son Jehoshaphat began his rule over Judah."
+     "text": "Asa’s son Jehoshaphat became king over Judah in the fourth year of Ahab king of Israel."
     },
     {
      "v": 42,
-     "text": "Jehoshaphat was thirty-five when his reign began, and it lasted twenty-five years, all of them in Jerusalem. His mother was Shilhi’s daughter. Her name was Azubah.{l}"
+     "text": "Jehoshaphat was thirty-five years old when he became king, and he ruled twenty-five years in Jerusalem. His mother was Azubah, daughter of Shilhi."
     },
     {
      "v": 43,
-     "text": "In everything, he followed his father Asa’s example and did what Yahweh saw as right. But the high places were not removed. The people kept offering sacrifices and burning incense there.{m}"
+     "text": "He followed his father Asa’s example in everything, never turning from it, doing what Yahweh saw as right. But the high places were not removed. The people still sacrificed and burned incense at those places.{g}"
     },
     {
      "v": 44,
-     "text": "Jehoshaphat also stayed at peace with the king of Israel."
+     "text": "Jehoshaphat made peace with the king of Israel."
     },
     {
      "v": 45,
-     "text": "All that Jehoshaphat did, the power he showed, and the wars he fought are written in the Book of the Chronicles of the Kings of Judah."
+     "text": "The rest of Jehoshaphat’s deeds, the power he showed and the wars he fought, are recorded in the royal annals of Judah, aren’t they?"
     },
     {
      "v": 46,
-     "text": "He swept out of the country the male shrine prostitutes{n} who remained from the time of his father Asa.{o}"
+     "text": "He cleared out the remaining male cult personnel who had remained from the days of his father Asa.{h}"
     },
     {
      "v": 47,
-     "text": "In those days Edom had no king. A governor ruled in his place."
+     "text": "There was no king in Edom. A deputy served as king."
     },
     {
      "v": 48,
-     "text": "Jehoshaphat had large trading ships{p} built for a voyage to Ophir to get gold. They did not make the trip, because they were wrecked at Ezion-geber."
+     "text": "Jehoshaphat built ships of Tarshish for a voyage to Ophir for gold, but the voyage never happened: the ships broke up at Ezion-geber.{i}"
     },
     {
      "v": 49,
-     "text": "Ahaziah son of Ahab offered, “Let my sailors go with yours on the ships.” Jehoshaphat said no."
+     "text": "Then Ahaziah son of Ahab said to Jehoshaphat, “Let my servants sail with yours on the ships.” But Jehoshaphat refused."
     },
     {
      "v": 50,
-     "text": "When Jehoshaphat died, he was laid with his ancestors in the city of David, his forefather. Jehoram,{q} his son, took the throne after him."
+     "text": "Jehoshaphat was laid to rest with his ancestors, buried with them in the city of his ancestor David. His son Jehoram became king in his place."
     },
     {
      "v": 51,
-     "text": "Ahaziah son of Ahab began ruling Israel from Samaria when Jehoshaphat of Judah was in year seventeen. He ruled for two years."
+     "text": "Ahaziah son of Ahab became king over Israel in Samaria in the seventeenth year of King Jehoshaphat of Judah. He ruled Israel for two years."
     },
     {
      "v": 52,
-     "text": "Ahaziah did evil in Yahweh’s sight. He followed his father and mother, and he followed Jeroboam son of Nebat, who led Israel into sin."
+     "text": "He did what Yahweh saw as evil. He followed the ways of his father, his mother, and Jeroboam son of Nebat, who had brought Israel into sin."
     },
     {
      "v": 53,
-     "text": "He served Baal and bowed down to him. Like his father, he made Yahweh, the God of Israel, angry."
+     "text": "He served Baal and bowed in worship before him. Like his father, he provoked Yahweh, the God of Israel."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "22:2",
-     "text": "Jehoshaphat means “Yahweh has judged.”"
+     "ref": "22:6",
+     "text": "The assembled prophets say “the Lord” (Hebrew Adonai) here; in verse 12 they use the name Yahweh."
     },
     {
      "m": "b",
-     "ref": "22:3",
-     "text": "Ramoth-gilead means “heights of Gilead.”"
+     "ref": "22:15",
+     "text": "Micaiah initially echoes the favorable prediction heard in verse 12. The text records the reply without separately describing his tone."
     },
     {
      "m": "c",
-     "ref": "22:6",
-     "text": "The Hebrew word is Adonai."
+     "ref": "22:27",
+     "text": "Hebrew describes the rations as “bread of distress and water of distress.”"
     },
     {
      "m": "d",
-     "ref": "22:8",
-     "text": "Micaiah means “Who is like Yahweh?”"
+     "ref": "22:28",
+     "text": "The final call to all the peoples is in the pinned Hebrew; the same summons also opens the book of Micah."
     },
     {
      "m": "e",
-     "ref": "22:11",
-     "text": "Zedekiah means “Yahweh is right.”"
+     "ref": "22:34",
+     "text": "Hebrew can mean that the archer shot without intending to strike the king. The precise terms for the armor pieces are uncertain."
     },
     {
      "m": "f",
-     "ref": "22:27",
-     "text": "The Hebrew says “bread of affliction and water of affliction.”"
+     "ref": "22:38",
+     "text": "Hebrew supplies no explicit location after “the prostitutes bathed”; the verse places the chariot washing at the pool of Samaria. See also reader 21:19."
     },
     {
      "m": "g",
-     "ref": "22:28",
-     "text": "These words are the same as the opening of Micah 1:2. They may link the two prophets, Micaiah and Micah. The Septuagint does not have them."
+     "ref": "22:43",
+     "text": "This reader verse preserves both Westminster Hebrew verses 22:43 and 22:44. Hebrew 22:45–54 equals reader 22:44–53."
     },
     {
      "m": "h",
-     "ref": "22:34",
-     "text": "The Hebrew says “in his innocence,” that is, without aiming."
+     "ref": "22:46",
+     "text": "Hebrew uses a masculine cult title, often rendered “male shrine prostitutes”; the wording does not describe the people’s particular duties."
     },
     {
      "m": "i",
-     "ref": "22:34",
-     "text": "The Hebrew says “the camp.” The Septuagint says “the battle.”"
-    },
-    {
-     "m": "j",
-     "ref": "22:38",
-     "text": "Or “they washed the armor.” The Septuagint says “the pigs and the dogs licked up the blood, and the prostitutes washed themselves in the blood.”"
-    },
-    {
-     "m": "k",
-     "ref": "22:40",
-     "text": "Ahaziah means “Yahweh has grasped.”"
-    },
-    {
-     "m": "l",
-     "ref": "22:42",
-     "text": "Azubah means “forsaken.”"
-    },
-    {
-     "m": "m",
-     "ref": "22:43",
-     "text": "The Hebrew text splits this verse into two (verses 43 and 44), so for the rest of the chapter the Hebrew numbers are one higher than the English."
-    },
-    {
-     "m": "n",
-     "ref": "22:46",
-     "text": "The Hebrew word is qadesh. See the note at 14:24."
-    },
-    {
-     "m": "o",
-     "ref": "22:46",
-     "text": "The Septuagint does not have verses 46-49. Some of this material is in its addition after 16:28."
-    },
-    {
-     "m": "p",
      "ref": "22:48",
-     "text": "Ships of Tarshish were large seagoing trading ships. One reading in the Hebrew says “ten ships.”"
-    },
-    {
-     "m": "q",
-     "ref": "22:50",
-     "text": "Jehoram means “Yahweh is lifted up.”"
+     "text": "“Ships of Tarshish” describes the vessels; this verse explicitly names Ophir as their intended destination. The Hebrew reading tradition gives “made” and the plural “the ships broke up.”"
     }
    ],
    "subheads": {
-    "1": "Ahab and Jehoshaphat Plan a War",
-    "10": "Micaiah Tells the Truth",
-    "29": "Ahab Dies in Battle",
+    "1": "Ahab and Jehoshaphat Consult the Prophets",
+    "13": "Micaiah Speaks Yahweh’s Word",
+    "29": "Ahab Dies at Ramoth-gilead",
     "41": "Jehoshaphat Rules Judah",
     "51": "Ahaziah Rules Israel"
    }
