@@ -2,7 +2,7 @@
  "id": "2-chronicles",
  "name": "2 Chronicles",
  "division": "Old Testament",
- "sourceNote": "2 Chronicles reader 1–10: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. Other source and reader coordinates agree within this batch. This verified translation covers 220 existing reader records. The source workflow for reader chapters 11–36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "2 Chronicles reader 1–15: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. WLC 13:23 is reader 14:1, and WLC 14:1–14 is reader 14:2–15. Other source and reader coordinates agree within this batch. This verified translation covers 315 existing reader records. The source workflow for reader chapters 16–36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -34,6 +34,41 @@
    {
     "source": "5:1–14",
     "reader": "5:1–14",
+    "verseOffset": 0
+   },
+   {
+    "source": "6:1–10:19",
+    "reader": "6:1–10:19",
+    "verseOffset": 0
+   },
+   {
+    "source": "11:1–23",
+    "reader": "11:1–23",
+    "verseOffset": 0
+   },
+   {
+    "source": "12:1–16",
+    "reader": "12:1–16",
+    "verseOffset": 0
+   },
+   {
+    "source": "13:1–22",
+    "reader": "13:1–22",
+    "verseOffset": 0
+   },
+   {
+    "source": "13:23",
+    "reader": "14:1",
+    "verseOffset": -22
+   },
+   {
+    "source": "14:1–14",
+    "reader": "14:2–15",
+    "verseOffset": 1
+   },
+   {
+    "source": "15:1–19",
+    "reader": "15:1–19",
     "verseOffset": 0
    }
   ]
@@ -1233,175 +1268,122 @@
    "paras": [
     1,
     5,
+    11,
     13,
-    18
+    18,
+    22
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Back in Jerusalem, Rehoboam called up the best fighting men from the families of Judah and Benjamin, 180,000 in all. He planned to go to war against Israel and win back his kingdom.{a}"
+     "text": "When Rehoboam reached Jerusalem, he called together the house of Judah and Benjamin, one hundred eighty thousand selected fighting men, to fight Israel and restore the kingdom to him."
     },
     {
      "v": 2,
-     "text": "But Yahweh gave a message to Shemaiah, the man of God.{b}"
+     "text": "But Yahweh’s word came to Shemaiah, the man of God:"
     },
     {
      "v": 3,
-     "text": "“Speak to Rehoboam, Solomon’s son, the king of Judah,” Yahweh said. “Speak as well to every Israelite who lives in the lands of Judah and Benjamin. Tell them,"
+     "text": "“Speak to Rehoboam son of Solomon, king of Judah, and to all Israel in Judah and Benjamin."
     },
     {
      "v": 4,
-     "text": "‘Yahweh says: Do not march out to fight your own relatives. All of you, go home! I have made this happen.’” So they obeyed Yahweh’s message and gave up their plan to attack Jeroboam."
+     "text": "Tell them, ‘This is what Yahweh says: Do not go to war against your own brothers. Go home, every one of you, because what has happened came from me.’” They obeyed Yahweh’s words and turned back instead of marching against Jeroboam."
     },
     {
      "v": 5,
-     "text": "Rehoboam stayed in Jerusalem. He built up towns in Judah to defend the land.{c}"
+     "text": "Rehoboam lived in Jerusalem and built up fortified towns in Judah:"
     },
     {
      "v": 6,
-     "text": "He strengthened Bethlehem, Etam and Tekoa,{d}"
+     "text": "Bethlehem, Etam, Tekoa,"
     },
     {
      "v": 7,
-     "text": "then Beth-zur, Soco and Adullam,{e}"
+     "text": "Beth-zur, Soco, Adullam,"
     },
     {
      "v": 8,
-     "text": "then Gath, Mareshah and Ziph,{f}"
+     "text": "Gath, Mareshah, Ziph,"
     },
     {
      "v": 9,
-     "text": "then Adoraim, Lachish and Azekah,{g}"
+     "text": "Adoraim, Lachish, Azekah,"
     },
     {
      "v": 10,
-     "text": "and finally Zorah, Aijalon and Hebron. These became walled fortress towns in Judah and Benjamin.{h}"
+     "text": "Zorah, Aijalon, and Hebron. These were fortified towns in Judah and Benjamin."
     },
     {
      "v": 11,
-     "text": "He made their defenses strong and put army officers in charge of them. He filled their storerooms with grain, oil and wine."
+     "text": "He strengthened the fortresses, stationed commanders in them, and stocked them with food, oil, and wine."
     },
     {
      "v": 12,
-     "text": "He put shields and spears in every one of these towns and made them very strong. So Judah and Benjamin stayed under his control."
+     "text": "He supplied every town with large shields and spears and made the towns very strong. Judah and Benjamin remained his."
     },
     {
      "v": 13,
-     "text": "Priests and Levites from all over Israel came from their districts to side with Rehoboam."
+     "text": "Priests and Levites from all over Israel took his side, coming from every district."
     },
     {
      "v": 14,
-     "text": "The Levites even left their grasslands and their property and moved to Judah and Jerusalem. Jeroboam and his sons had rejected them and would not let them serve as Yahweh’s priests."
+     "text": "The Levites left their pasturelands and holdings and went to Judah and Jerusalem because Jeroboam and his sons had barred them from serving as priests to Yahweh."
     },
     {
      "v": 15,
-     "text": "Jeroboam had set up priests of his own choosing for the hilltop shrines, to serve goat idols and the calf idols he had made.{i}"
+     "text": "Jeroboam appointed his own priests for the high places, the goat figures, and the calves he had made.{a}"
     },
     {
      "v": 16,
-     "text": "After the Levites came others from every tribe in Israel, people whose hearts were set on following Yahweh, Israel’s God. They traveled to Jerusalem to sacrifice to Yahweh, whom their fathers had worshiped."
+     "text": "People from all the tribes of Israel who set their hearts on seeking Yahweh, Israel’s God, followed them to Jerusalem to sacrifice to Yahweh, the God of their ancestors."
     },
     {
      "v": 17,
-     "text": "They made the kingdom of Judah strong. For three years they kept Rehoboam, Solomon’s son, secure, because for three years they walked in the path David and Solomon had walked."
+     "text": "They strengthened the kingdom of Judah and supported Rehoboam son of Solomon for three years, because for three years they followed the way of David and Solomon."
     },
     {
      "v": 18,
-     "text": "Rehoboam’s wife Mahalath was the daughter of Jerimoth, David’s son. Her mother was Abihail, the daughter of Eliab, Jesse’s son.{j}"
+     "text": "Rehoboam married Mahalath, whose parents were Jerimoth son of David and Abihail daughter of Eliab son of Jesse.{b}"
     },
     {
      "v": 19,
-     "text": "Mahalath had three sons with him: Jeush, Shemariah and Zaham.{k}"
+     "text": "She bore him three sons: Jeush, Shemariah, and Zaham."
     },
     {
      "v": 20,
-     "text": "After Mahalath, Rehoboam married Maacah, Absalom’s daughter. Four children came from her: Abijah and Attai, Ziza and Shelomith.{l}"
+     "text": "After her he married Maacah daughter of Absalom. She bore him Abijah, Attai, Ziza, and Shelomith."
     },
     {
      "v": 21,
-     "text": "Of all Rehoboam’s wives and concubines, Maacah was the one he loved best. In all he had eighteen wives and sixty concubines. Twenty-eight sons were born to him, and sixty daughters."
+     "text": "Rehoboam loved Maacah daughter of Absalom more than any of his other wives or concubines. He had eighteen wives and sixty concubines, and was the father of twenty-eight sons and sixty daughters."
     },
     {
      "v": 22,
-     "text": "Rehoboam made Maacah’s son Abijah the leader over his brothers, because he planned to make him the next king."
+     "text": "Rehoboam made Abijah son of Maacah chief among his brothers, intending to make him king."
     },
     {
      "v": 23,
-     "text": "Rehoboam acted wisely. He sent some of his sons out to every walled town in the lands of Judah and Benjamin. He gave them plenty of supplies and found many wives for them.{m}"
+     "text": "He acted shrewdly, distributing sons throughout Judah and Benjamin, in all the fortified towns. He gave them ample provisions and sought many wives.{c}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "11:1",
-     "text": "Verses 1-4 are much like 1 Kings 12:21-24. Benjamin means “son of the right hand.”"
+     "ref": "11:15",
+     "text": "The Hebrew term for the goat figures can also mean hairy beings or goat-like spirits."
     },
     {
      "m": "b",
-     "ref": "11:2",
-     "text": "Shemaiah means “Yahweh has heard.”"
+     "ref": "11:18",
+     "text": "The Hebrew wording around Abihail is compressed; the verse is read here as naming both parents of Mahalath."
     },
     {
      "m": "c",
-     "ref": "11:5",
-     "text": "Verses 5-23 are not found in Kings."
-    },
-    {
-     "m": "d",
-     "ref": "11:6",
-     "text": "Bethlehem means “house of bread.” Tekoa may mean “trumpet blast.”"
-    },
-    {
-     "m": "e",
-     "ref": "11:7",
-     "text": "Beth-zur means “house of rock.” Adullam may mean “hiding place.”"
-    },
-    {
-     "m": "f",
-     "ref": "11:8",
-     "text": "Gath means “winepress.” Mareshah means “hilltop.”"
-    },
-    {
-     "m": "g",
-     "ref": "11:9",
-     "text": "Adoraim may mean “two hills.” Azekah may mean “dug-up ground.”"
-    },
-    {
-     "m": "h",
-     "ref": "11:10",
-     "text": "Zorah may mean “hornet.” Aijalon means “place of deer.” Hebron means “partnership.”"
-    },
-    {
-     "m": "i",
-     "ref": "11:15",
-     "text": "The Hebrew word for “goat idols” means “hairy ones.” Compare Leviticus 17:7. On the calves, see 1 Kings 12:28-33."
-    },
-    {
-     "m": "j",
-     "ref": "11:18",
-     "text": "Some Hebrew copies say “son of Jerimoth.” Mahalath may mean “lyre.” Abihail means “my father is strength.” Jerimoth is not named among David’s sons in 1 Chronicles 3."
-    },
-    {
-     "m": "k",
-     "ref": "11:19",
-     "text": "Jeush means “he comes to help.” Shemariah means “Yahweh guards.”"
-    },
-    {
-     "m": "l",
-     "ref": "11:20",
-     "text": "“Daughter” may mean “granddaughter.” In 13:2 Abijah’s mother is called Micaiah, Uriel’s daughter. 1 Kings 15:1-2 calls Abijah “Abijam” and Absalom “Abishalom.” Abijah means “Yahweh is my father.”"
-    },
-    {
-     "m": "m",
      "ref": "11:23",
-     "text": "The Hebrew says “and he asked for many wives.”"
+     "text": "The Hebrew does not explicitly say for whom he sought wives."
     }
-   ],
-   "subheads": {
-    "1": "Rehoboam Strengthens Judah",
-    "13": "Priests and Levites Move to Judah",
-    "18": "Rehoboam’s Family"
-   }
+   ]
   },
   {
    "n": 12,
@@ -1415,522 +1397,382 @@
    "verses": [
     {
      "v": 1,
-     "text": "Once Rehoboam’s kingdom was secure and he felt strong, he turned away from Yahweh’s law. All the people of Israel followed him in doing this.{a}"
+     "text": "Once Rehoboam’s rule was established and he had grown strong, he abandoned Yahweh’s instruction, and all Israel went along with him."
     },
     {
      "v": 2,
-     "text": "Because they had been unfaithful to Yahweh, Shishak, king of Egypt, attacked Jerusalem. This happened in the fifth year Rehoboam was king.{b}"
+     "text": "In the fifth year of Rehoboam’s reign, Shishak king of Egypt came against Jerusalem because they had been unfaithful to Yahweh."
     },
     {
      "v": 3,
-     "text": "Shishak brought 1,200 chariots and 60,000 horsemen. With him came more soldiers from Egypt than anyone could count. There were Libyans, Sukkites and Cushites.{c}"
+     "text": "He brought twelve hundred chariots, sixty thousand horsemen, and an innumerable force from Egypt, including Libyans, Sukkites, and Cushites."
     },
     {
      "v": 4,
-     "text": "He captured the fortress towns of Judah and pushed on as far as Jerusalem."
+     "text": "He captured Judah’s fortified towns and reached Jerusalem."
     },
     {
      "v": 5,
-     "text": "The leaders of Judah had gathered in Jerusalem out of fear of Shishak. Then the prophet Shemaiah came to them and to Rehoboam with this message: “Yahweh says, ‘You walked away from me. Now I am leaving you in Shishak’s hands.’”"
+     "text": "Shemaiah the prophet came to Rehoboam and the leaders of Judah, who had gathered in Jerusalem because of Shishak. He told them, “This is what Yahweh says: ‘You abandoned me, so I have abandoned you to Shishak.’”"
     },
     {
      "v": 6,
-     "text": "Then Israel’s leaders and the king humbled themselves. “Yahweh is right,” they said."
+     "text": "Israel’s leaders and the king humbled themselves and said, “Yahweh is in the right.”"
     },
     {
      "v": 7,
-     "text": "Yahweh saw that they had humbled themselves. So he gave Shemaiah another message: “Since they have humbled themselves, I will not wipe them out. Soon I will rescue them. Shishak will not be the tool that pours my fury on Jerusalem.{d}"
+     "text": "When Yahweh saw that they had humbled themselves, his word came to Shemaiah: “They have humbled themselves. I will not destroy them. I will grant them some measure of deliverance, and my anger will not pour out on Jerusalem through Shishak.{a}"
     },
     {
      "v": 8,
-     "text": "Even so, he will make them his servants. They will find out how much harder it is to work for earthly kings than to work for me.”"
+     "text": "But they will become his servants, so they will know the difference between serving me and serving the kingdoms of other lands.”"
     },
     {
      "v": 9,
-     "text": "Shishak, Egypt’s king, came against Jerusalem. He carried off the riches stored in Yahweh’s house and in the royal palace, stripping both clean. He even took the golden shields from Solomon’s time.{e}"
+     "text": "Shishak king of Egypt came against Jerusalem and took the treasures of Yahweh’s house and of the royal palace. He took it all, including the gold shields Solomon had made."
     },
     {
      "v": 10,
-     "text": "To replace them, Rehoboam had shields made of bronze. These he handed over to the officers who guarded the palace door.{f}"
+     "text": "King Rehoboam made bronze shields to replace them and entrusted them to the commanders of the guards who watched the entrance to the royal palace."
     },
     {
      "v": 11,
-     "text": "Every time the king entered Yahweh’s house, out came the guards with the shields. When he was done, the shields went back to the guardroom."
+     "text": "Whenever the king went into Yahweh’s house, the guards came and carried the shields, then returned them to the guardroom."
     },
     {
      "v": 12,
-     "text": "Because Rehoboam humbled himself, Yahweh’s anger turned away from him, and he was not completely destroyed. Some good things were still found in Judah.{g}"
+     "text": "When Rehoboam humbled himself, Yahweh’s anger turned away and did not destroy him completely. There were also good things in Judah."
     },
     {
      "v": 13,
-     "text": "King Rehoboam made his rule strong in Jerusalem and went on being king. He was 41 years old when he started to rule. For seventeen years he reigned from Jerusalem, the city Yahweh had chosen out of all the tribes of Israel as the place for his name. Rehoboam’s mother was Naamah, an Ammonite woman.{h}"
+     "text": "King Rehoboam strengthened his position in Jerusalem and continued to reign. He was forty-one when he became king and ruled seventeen years in Jerusalem, the city Yahweh chose from all Israel’s tribes to put his name there. His mother was Naamah the Ammonite."
     },
     {
      "v": 14,
-     "text": "Rehoboam did evil, because he did not set his heart on following Yahweh."
+     "text": "He did evil because he did not set his heart on seeking Yahweh."
     },
     {
      "v": 15,
-     "text": "Everything Rehoboam did, from start to finish, is written down in the records of Shemaiah the prophet and of Iddo the seer, in the family lists. Rehoboam and Jeroboam were at war with each other the whole time.{i}"
+     "text": "Rehoboam’s deeds from first to last are recorded in the genealogical records of Shemaiah the prophet and Iddo the seer. Rehoboam and Jeroboam were at war throughout their days."
     },
     {
      "v": 16,
-     "text": "Rehoboam then died and was laid to rest beside his ancestors in David’s City. Abijah, his son, followed him as king."
+     "text": "Rehoboam died and was buried in David’s city. His son Abijah succeeded him as king."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "12:1",
-     "text": "Verses 1-16 tell more than 1 Kings 14:21-31."
-    },
-    {
-     "m": "b",
-     "ref": "12:2",
-     "text": "Shishak (in Egyptian, Sheshonq I) started a new line of kings in Egypt. A carving he made in Egypt lists towns he captured in Judah and Israel, around 925 B.C."
-    },
-    {
-     "m": "c",
-     "ref": "12:3",
-     "text": "Sukkites may be soldiers from Libya, or “people who live in tents.” Cush was the land along the upper Nile River, south of Egypt."
-    },
-    {
-     "m": "d",
      "ref": "12:7",
-     "text": "Or “some rescue.” The Hebrew says “like a little, rescue.”"
-    },
-    {
-     "m": "e",
-     "ref": "12:9",
-     "text": "1 Kings 14:26 adds “all the gold shields.”"
-    },
-    {
-     "m": "f",
-     "ref": "12:10",
-     "text": "The Hebrew says “the runners,” meaning the king’s guards."
-    },
-    {
-     "m": "g",
-     "ref": "12:12",
-     "text": "Or “There were good things in Judah.” Compare 19:3."
-    },
-    {
-     "m": "h",
-     "ref": "12:13",
-     "text": "Naamah means “pleasant.” Verses 13-14 are much like 1 Kings 14:21-22."
-    },
-    {
-     "m": "i",
-     "ref": "12:15",
-     "text": "The Hebrew says “to be listed by family.” The meaning is not certain."
+     "text": "The Hebrew expression can be read as a small measure of deliverance or deliverance in a little while."
     }
-   ],
-   "subheads": {
-    "1": "Shishak Attacks Jerusalem",
-    "13": "The End of Rehoboam’s Rule"
-   }
+   ]
   },
   {
    "n": 13,
    "paras": [
     1,
+    3,
     4,
+    8,
+    10,
     13,
+    17,
     21
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Abijah became king of Judah in the eighteenth year that Jeroboam ruled Israel.{a}"
+     "text": "Abijah became king over Judah in the eighteenth year of King Jeroboam’s reign."
     },
     {
      "v": 2,
-     "text": "For three years Jerusalem was his royal city. His mother, Micaiah, was Uriel’s daughter, a woman of Gibeah. Fighting went on between Abijah and Jeroboam.{b}"
+     "text": "He reigned three years in Jerusalem. His mother was Micaiah daughter of Uriel of Gibeah. Abijah and Jeroboam were at war.{a}"
     },
     {
      "v": 3,
-     "text": "Abijah went into battle with 400,000 brave, hand-picked soldiers. Jeroboam lined up against him with 800,000 hand-picked, powerful fighters.{c}"
+     "text": "Abijah went into battle with four hundred thousand chosen fighting men, and Jeroboam drew up eight hundred thousand chosen warriors against him."
     },
     {
      "v": 4,
-     "text": "Abijah climbed up on Mount Zemaraim in the hills of Ephraim and shouted, “Jeroboam and all you people of Israel, listen to me!{d}"
+     "text": "Abijah stood on Mount Zemaraim in the hill country of Ephraim and said, “Listen to me, Jeroboam and all Israel!"
     },
     {
      "v": 5,
-     "text": "Don’t you know that Yahweh, God of Israel, handed the throne of Israel to David and to his descendants for all time? He made a covenant with them that can never be broken, a covenant of salt.{e}"
+     "text": "Surely you know that Yahweh, Israel’s God, gave the kingship over Israel to David and his descendants forever by a covenant of salt.{b}"
     },
     {
      "v": 6,
-     "text": "But Jeroboam son of Nebat, who was only a servant of Solomon, David’s son, rose up against his own master."
+     "text": "Yet Jeroboam son of Nebat, a servant of Solomon son of David, rose up and rebelled against his master."
     },
     {
      "v": 7,
-     "text": "Worthless troublemakers gathered around him. They stood up against Rehoboam, Solomon’s son, when he was young and unsure of himself and too weak to resist them.{f}"
+     "text": "Worthless, lawless men gathered around him and prevailed over Rehoboam son of Solomon. Rehoboam was young and irresolute and did not stand up to them."
     },
     {
      "v": 8,
-     "text": "Now you think you can stand against Yahweh’s kingdom, which he has placed in the hands of David’s sons. You have a huge army, and you have brought along the gold calves Jeroboam made to be your gods."
+     "text": "And now you think you can stand against Yahweh’s kingdom in the hands of David’s descendants. You are a vast multitude, and you have the gold calves Jeroboam made as gods for you."
     },
     {
      "v": 9,
-     "text": "You chased out Yahweh’s priests, the sons of Aaron, and the Levites. You made your own priests, just as other nations do! Bring a young bull and seven rams, and any man at all can be made a priest of your so-called gods.{g}"
+     "text": "Did you not drive out Yahweh’s priests, the sons of Aaron, and the Levites, and appoint priests for yourselves as the peoples of other lands do? Anyone who comes for ordination with a young bull and seven rams can become a priest of things that are not gods."
     },
     {
      "v": 10,
-     "text": "But for us, Yahweh is our God. We have not left him. Aaron’s descendants serve Yahweh as our priests, with Levites at their side doing their tasks."
+     "text": "As for us, Yahweh is our God, and we have not abandoned him. The sons of Aaron serve Yahweh as priests, and the Levites carry out their work."
     },
     {
      "v": 11,
-     "text": "Every morning and every evening they burn offerings and sweet incense to Yahweh. They set out the holy bread on the pure gold table. As night falls, they keep the lamps of the golden lampstand burning. We keep the duties Yahweh our God gave us, but you have left him."
+     "text": "Each morning and evening they present burnt offerings and fragrant incense to Yahweh. The bread is arranged on the pure table, and the lamps on the gold lampstand are lit each evening. We are keeping the charge of Yahweh our God, but you have abandoned him."
     },
     {
      "v": 12,
-     "text": "Look! God himself is with us, leading us. His priests are here with trumpets, ready to sound the call to battle against you. People of Israel, do not battle against Yahweh, whom your fathers served. You cannot win!”"
+     "text": "Look! God is with us at our head, and his priests have trumpets to sound the alarm against you. Israelites, do not fight against Yahweh, the God of your ancestors. You will not succeed.”"
     },
     {
      "v": 13,
-     "text": "But Jeroboam had sent some troops around to hide behind Judah’s army. So while his main army faced Judah, the hidden troops were behind them."
+     "text": "But Jeroboam sent an ambush behind them. His men were in front of Judah, and the ambush was behind them."
     },
     {
      "v": 14,
-     "text": "Judah’s soldiers looked around and found enemies before them and behind them. They cried out to Yahweh, and the priests blew their trumpets."
+     "text": "When Judah turned, they saw that battle faced them from front and rear. They cried out to Yahweh, and the priests blew the trumpets."
     },
     {
      "v": 15,
-     "text": "Then Judah’s army raised a mighty war cry. As they shouted, God struck down Jeroboam and all Israel in front of Abijah and the army of Judah."
+     "text": "The men of Judah raised a shout. As they shouted, God defeated Jeroboam and all Israel before Abijah and Judah."
     },
     {
      "v": 16,
-     "text": "Israel’s troops fled before Judah, and God gave them into Judah’s power."
+     "text": "The Israelites fled from Judah, and God gave them into Judah’s hands."
     },
     {
      "v": 17,
-     "text": "Abijah and his troops dealt them a crushing defeat. Half a million of Israel’s finest fighters fell dead.{h}"
+     "text": "Abijah and his people inflicted a heavy defeat on Israel; five hundred thousand of Israel’s chosen men fell."
     },
     {
      "v": 18,
-     "text": "That day Israel was humbled. The men of Judah won because they relied on Yahweh, the God of their ancestors."
+     "text": "The Israelites were subdued at that time, and the people of Judah prevailed because they relied on Yahweh, the God of their ancestors."
     },
     {
      "v": 19,
-     "text": "Abijah chased Jeroboam and captured some of his towns. He took Bethel and Jeshanah and Ephron, along with the small villages that belonged to each.{i}"
+     "text": "Abijah pursued Jeroboam and took cities from him: Bethel, Jeshanah, and Ephron, each with its surrounding villages.{c}"
     },
     {
      "v": 20,
-     "text": "Jeroboam never got back his power while Abijah lived. Yahweh struck him, and he died.{j}"
+     "text": "Jeroboam never recovered his strength in Abijah’s days. Yahweh struck him, and he died."
     },
     {
      "v": 21,
-     "text": "But Abijah’s power kept growing. Fourteen women became his wives, and they gave him twenty-two sons and sixteen daughters."
+     "text": "Abijah grew strong. He took fourteen wives and fathered twenty-two sons and sixteen daughters."
     },
     {
      "v": 22,
-     "text": "Iddo the prophet’s writings tell the rest of Abijah’s story, including his deeds and his words.{k}"
+     "text": "The rest of Abijah’s deeds, his conduct, and his words are recorded in the account of Iddo the prophet."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "13:1",
-     "text": "Verses 1-2 are much like 1 Kings 15:1-2, 6-7. Kings calls him Abijam and says he did wrong (15:3). Chronicles tells of his speech and victory."
+     "ref": "13:2",
+     "text": "This verse names Micaiah daughter of Uriel; 11:20–22 calls Abijah’s mother Maacah daughter of Absalom. Both descriptions are retained."
     },
     {
      "m": "b",
-     "ref": "13:2",
-     "text": "Micaiah means “who is like Yahweh?” Uriel means “God is my light.” The Septuagint and 1 Kings 15:2 call her Maacah, as in 11:20."
+     "ref": "13:5",
+     "text": "Salt marks the covenant in the Hebrew wording. A possible association is permanence, but this verse does not explain the expression."
     },
     {
      "m": "c",
-     "ref": "13:3",
-     "text": "These numbers, and the one in verse 17, are very large. The Hebrew word for “thousand” may sometimes mean an army unit."
-    },
-    {
-     "m": "d",
-     "ref": "13:4",
-     "text": "Zemaraim may mean “two piles of wool.” Ephraim means “twice fruitful.”"
-    },
-    {
-     "m": "e",
-     "ref": "13:5",
-     "text": "Salt does not spoil, so a covenant of salt was one that would last forever. Compare Numbers 18:19."
-    },
-    {
-     "m": "f",
-     "ref": "13:7",
-     "text": "The Hebrew says “young and tender of heart.”"
-    },
-    {
-     "m": "g",
-     "ref": "13:9",
-     "text": "The Hebrew says “to fill his hand,” a way of saying “to make someone a priest.”"
-    },
-    {
-     "m": "h",
-     "ref": "13:17",
-     "text": "See the note on verse 3."
-    },
-    {
-     "m": "i",
      "ref": "13:19",
-     "text": "Bethel means “house of God.” Jeshanah means “old.” Some Hebrew copies say Ephrain."
-    },
-    {
-     "m": "j",
-     "ref": "13:20",
-     "text": "1 Kings 14:20 says Jeroboam ruled for twenty-two years. He lived longer than Abijah (1 Kings 15:9). “He died” here may look ahead to his death later."
-    },
-    {
-     "m": "k",
-     "ref": "13:22",
-     "text": "The Hebrew word here, midrash, can mean “study” or “record.”"
+     "text": "Ephron follows the written Hebrew form; the traditional reading gives Ephrain."
     }
-   ],
-   "subheads": {
-    "1": "Abijah Becomes King of Judah",
-    "4": "Abijah Speaks to Israel",
-    "13": "Judah Wins the Battle"
-   }
+   ]
   },
   {
    "n": 14,
    "paras": [
     1,
-    8
+    2,
+    8,
+    10,
+    11
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Abijah died and joined his ancestors, and they laid him to rest in David’s City. His son Asa took the throne. Under Asa, the land enjoyed ten years without war.{a}"
+     "text": "Abijah died and was buried in David’s city. His son Asa succeeded him as king. In Asa’s days the land was quiet for ten years."
     },
     {
      "v": 2,
-     "text": "In the sight of Yahweh his God, Asa did what was good and upright.{b}"
+     "text": "Asa did what was good and right in the eyes of Yahweh his God."
     },
     {
      "v": 3,
-     "text": "He tore down the altars to foreign gods and the hilltop shrines. He broke apart the stone pillars used in worship and chopped down the poles for the goddess Asherah.{c}"
+     "text": "He removed foreign altars and high places, broke the sacred pillars, and cut down the Asherah poles."
     },
     {
      "v": 4,
-     "text": "He ordered the people of Judah to turn to Yahweh, whom their forefathers had served, and to keep his law and commands."
+     "text": "He told Judah to seek Yahweh, the God of their ancestors, and to follow his instruction and commands."
     },
     {
      "v": 5,
-     "text": "In every town of Judah he got rid of the hilltop shrines and the incense altars. While he was king, the kingdom had peace.{d}"
+     "text": "He removed the high places and incense stands from all of Judah’s towns, and the kingdom had peace under him.{a}"
     },
     {
      "v": 6,
-     "text": "During those quiet years he built strong, walled towns in Judah. Nobody made war against him then, because Yahweh gave him peace."
+     "text": "He built fortified towns in Judah because the land was at peace. No one made war on him during those years, for Yahweh gave him rest."
     },
     {
      "v": 7,
-     "text": "Asa told the people of Judah, “Let’s build up these towns. Let’s put walls around them, with towers and gates that can be locked with bars. The land is still ours because we have looked to Yahweh our God. We sought him, and on every side he has kept our enemies quiet.” So the building went on, and the work prospered."
+     "text": "He told Judah, “Let us build up these towns and surround them with walls, towers, gates, and bars. The land is still ours to use because we have sought Yahweh our God. We sought him, and he gave us rest on every side.” So they built and prospered."
     },
     {
      "v": 8,
-     "text": "Asa’s troops from Judah numbered three hundred thousand, armed with spears and big body shields. Benjamin supplied two hundred eighty thousand more, archers with light shields. All of them were brave fighters."
+     "text": "Asa had three hundred thousand men from Judah armed with large shields and spears, and two hundred eighty thousand from Benjamin carrying shields and drawing bows. All were capable warriors."
     },
     {
      "v": 9,
-     "text": "Then Zerah, a Cushite, came to attack them. He led an army of a million soldiers, with three hundred chariots, and reached Mareshah.{e}"
+     "text": "Zerah the Cushite came against them with a force of a million and three hundred chariots and reached Mareshah."
     },
     {
      "v": 10,
-     "text": "Asa marched out to meet him. In the Valley of Zephathah, close to Mareshah, the two forces lined up for war.{f}"
+     "text": "Asa went out to meet him, and they drew up for battle in the valley of Zephathah near Mareshah."
     },
     {
      "v": 11,
-     "text": "Asa prayed aloud to Yahweh his God. “Yahweh,” he prayed, “only you can help the weak against the strong. Help us, Yahweh our God! We are counting on you. We have come out in your name to face this enormous army. Yahweh, you are our God. Don’t let any human being win against you!”"
+     "text": "Asa called out to Yahweh his God: “Yahweh, you can help whether people are many or have no strength. Help us, Yahweh our God, because we rely on you. In your name we have come against this host. Yahweh, you are our God. Do not let mortals prevail against you.”{b}"
     },
     {
      "v": 12,
-     "text": "So Yahweh struck down the Cushites as Asa and Judah watched, and the Cushites fled."
+     "text": "Yahweh defeated the Cushites before Asa and Judah, and the Cushites fled."
     },
     {
      "v": 13,
-     "text": "Asa’s troops chased after them as far as Gerar. So many Cushites were killed that their army could not recover. Yahweh and his army had shattered them. Judah’s men hauled away great heaps of plunder.{g}"
+     "text": "Asa and the people with him pursued them as far as Gerar. So many Cushites fell that they could not recover, for they were broken before Yahweh and his army. Judah’s men carried off a great deal of plunder."
     },
     {
      "v": 14,
-     "text": "They attacked all the towns around Gerar, because Yahweh had filled the people there with terror. Judah’s soldiers took everything of value from those towns, and there was a great deal to take."
+     "text": "They struck all the towns around Gerar because the terror of Yahweh had fallen on them. They looted all the towns, which held much plunder."
     },
     {
      "v": 15,
-     "text": "They also raided the camps where herders lived and took large numbers of sheep, goats and camels. After that they returned home to Jerusalem."
+     "text": "They also attacked the tents of the livestock herders and took many sheep and camels. Then they returned to Jerusalem."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "14:1",
-     "text": "In Hebrew, 14:1 is 13:23, and verses 2-15 are 14:1-14. Asa may mean “healer.” Verses 1-3 are much like 1 Kings 15:8-11."
+     "ref": "14:5",
+     "text": "The Hebrew term here denotes cultic objects often understood as incense stands; their exact form is uncertain."
     },
     {
      "m": "b",
-     "ref": "14:2",
-     "text": "The Hebrew says “in the eyes of Yahweh his God.”"
-    },
-    {
-     "m": "c",
-     "ref": "14:3",
-     "text": "The Hebrew word is Asherim. These were wooden poles or trees set up to honor Asherah, a goddess."
-    },
-    {
-     "m": "d",
-     "ref": "14:5",
-     "text": "The Hebrew word for “incense altars” may also mean “sun images.” 1 Kings 15:14 and 2 Chronicles 15:17 say the hilltop shrines were not removed. Perhaps some shrines were used for idols and others for Yahweh."
-    },
-    {
-     "m": "e",
-     "ref": "14:9",
-     "text": "Zerah means “rising.” The Hebrew says “a thousand thousands.” See the note on 13:3."
-    },
-    {
-     "m": "f",
-     "ref": "14:10",
-     "text": "Zephathah means “watchtower.” The Septuagint says “in the valley north of Mareshah.”"
-    },
-    {
-     "m": "g",
-     "ref": "14:13",
-     "text": "Gerar means “place to stay.” Or “so that none were left alive.”"
+     "ref": "14:11",
+     "text": "The compact Hebrew contrasts ‘many’ with ‘one without strength’ in speaking of God’s help."
     }
-   ],
-   "subheads": {
-    "1": "Asa Becomes King of Judah",
-    "8": "Asa Defeats Zerah"
-   }
+   ]
   },
   {
    "n": 15,
    "paras": [
     1,
+    3,
+    7,
     8,
+    10,
+    12,
     16
    ],
    "verses": [
     {
      "v": 1,
-     "text": "God’s Spirit came over Azariah, Oded’s son.{a}"
+     "text": "God’s Spirit came upon Azariah son of Oded."
     },
     {
      "v": 2,
-     "text": "He went out to meet Asa. “Asa, and all you people of Judah and Benjamin, pay attention to me!” he said. “As long as you stay with Yahweh, he will stay with you. Go looking for him, and he will let you find him. Walk away from him, and he will walk away from you."
+     "text": "He went out to meet Asa and said, “Listen to me, Asa and all Judah and Benjamin. Yahweh is with you when you are with him. If you seek him, he will let you find him. If you abandon him, he will abandon you."
     },
     {
      "v": 3,
-     "text": "For many years Israel lived without the true God. They had no priest to teach them, and they had no law.{b}"
+     "text": "For many days Israel was without the true God, without a priest to teach, and without instruction."
     },
     {
      "v": 4,
-     "text": "Yet whenever hard times pressed on them, they came back to Israel’s God, Yahweh. They sought him out, and he showed himself to them."
+     "text": "But in their trouble they turned back to Yahweh, Israel’s God, and sought him, and he let them find him."
     },
     {
      "v": 5,
-     "text": "In those days no one was safe going out or coming in. People in every land were in great turmoil."
+     "text": "In those days it was not safe to go out or come in, because great turmoil beset everyone living in the lands."
     },
     {
      "v": 6,
-     "text": "One nation crushed another, and one town crushed another, because God troubled them with all kinds of hardship."
+     "text": "Nation clashed with nation and city with city, because God threw them into turmoil with all kinds of distress."
     },
     {
      "v": 7,
-     "text": "But as for you, be strong! Don’t let your hands go limp, because your work will be rewarded.”"
+     "text": "But be strong, and do not give up, for there is a reward for what you do.”"
     },
     {
      "v": 8,
-     "text": "Asa heard this message from the prophet, Oded’s son. It gave him courage. He swept away the hateful idols throughout Judah’s and Benjamin’s territory, and from the Ephraim hill towns he had conquered. He repaired Yahweh’s altar that stood in front of the porch of Yahweh’s house.{c}"
+     "text": "When Asa heard these words and the prophecy associated with Oded the prophet, he took courage. He removed the detestable objects from all Judah and Benjamin and from the towns he had captured in the hill country of Ephraim. He restored Yahweh’s altar in front of Yahweh’s porch.{a}"
     },
     {
      "v": 9,
-     "text": "Next he summoned everyone in Judah and Benjamin, as well as the newcomers living with them who had moved there from Ephraim, Manasseh and Simeon. Crowds of them had deserted Israel to join Asa, when they saw that Yahweh his God was with him.{d}"
+     "text": "He assembled all Judah and Benjamin, along with the people from Ephraim, Manasseh, and Simeon who were living among them. Many had come over to him from Israel when they saw that Yahweh his God was with him."
     },
     {
      "v": 10,
-     "text": "This assembly met in Jerusalem during the third month, May to June, in Asa’s fifteenth year as king.{e}"
+     "text": "They gathered in Jerusalem in the third month of the fifteenth year of Asa’s reign."
     },
     {
      "v": 11,
-     "text": "On that day they sacrificed to Yahweh 700 cattle and 7,000 sheep and goats, taken from the goods they had captured."
+     "text": "That day they sacrificed to Yahweh seven hundred cattle and seven thousand sheep and goats from the plunder they had brought."
     },
     {
      "v": 12,
-     "text": "They made a solemn agreement to seek Yahweh, the God of their forefathers, with every bit of heart and soul they had."
+     "text": "They entered into a covenant to seek Yahweh, the God of their ancestors, with all their heart and soul."
     },
     {
      "v": 13,
-     "text": "Anyone who would not seek Yahweh, Israel’s God, was to die, they agreed. It would not matter if the person was young or old, man or woman."
+     "text": "Anyone who refused to seek Yahweh, Israel’s God, was to be put to death, young or old, man or woman."
     },
     {
      "v": 14,
-     "text": "With a loud voice they made their promise to Yahweh. They shouted and blew trumpets and rams’ horns."
+     "text": "They swore the oath to Yahweh with loud voices, shouts, trumpets, and horns."
     },
     {
      "v": 15,
-     "text": "Judah was filled with joy over this promise, because they had made it with all their hearts. They had looked for Yahweh eagerly, and he had let them find him. So Yahweh surrounded them with peace."
+     "text": "All Judah rejoiced over the oath because they had sworn it wholeheartedly and sought Yahweh with all their desire. He let them find him and gave them rest on every side."
     },
     {
      "v": 16,
-     "text": "King Asa even took away the title of queen mother from Maacah, his grandmother, because she had made a disgusting pole for worshiping Asherah. Asa cut the pole down, smashed it to pieces, and burned it in the Kidron Valley.{f}"
+     "text": "King Asa also removed Maacah, his mother, from her position as queen mother because she had made an offensive image for Asherah. Asa cut down her image, crushed it, and burned it in the Kidron Valley.{b}"
     },
     {
      "v": 17,
-     "text": "The hilltop shrines were not removed from Israel. Even so, Asa stayed faithful with his whole heart all his life.{g}"
+     "text": "The high places were not removed from Israel, but Asa’s heart was fully devoted throughout his life."
     },
     {
      "v": 18,
-     "text": "He brought into God’s house the silver and gold and other objects that he and his father had set apart for God."
+     "text": "He brought the gifts his father and he had dedicated into God’s house: silver, gold, and vessels."
     },
     {
      "v": 19,
-     "text": "There were no more wars until the thirty-fifth year Asa was king.{h}"
+     "text": "There was no war until the thirty-fifth year of Asa’s reign."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "15:1",
-     "text": "Azariah means “Yahweh has helped.” Oded may mean “one who restores.”"
+     "ref": "15:8",
+     "text": "The pinned Hebrew is compressed, naming Oded here but naming Azariah son of Oded at the start of the chapter. The text does not explain the change."
     },
     {
      "m": "b",
-     "ref": "15:3",
-     "text": "This may speak of the time of the judges. Compare Hosea 3:4."
-    },
-    {
-     "m": "c",
-     "ref": "15:8",
-     "text": "The Hebrew says “the prophecy, Oded the prophet.” The words “Azariah, son of” may have been lost (compare verse 1)."
-    },
-    {
-     "m": "d",
-     "ref": "15:9",
-     "text": "Manasseh means “making forget.” Simeon means “hearing.”"
-    },
-    {
-     "m": "e",
-     "ref": "15:10",
-     "text": "The Festival of Weeks came in the third month. The Hebrew word for “promise” in verses 14-15 sounds like the word for “Weeks.”"
-    },
-    {
-     "m": "f",
      "ref": "15:16",
-     "text": "Verses 16-18 are much like 1 Kings 15:13-15. The Hebrew says “his mother.” Maacah was his grandmother (1 Kings 15:2, 10). Kidron may mean “dark.”"
-    },
-    {
-     "m": "g",
-     "ref": "15:17",
-     "text": "Compare the note on 14:5."
-    },
-    {
-     "m": "h",
-     "ref": "15:19",
-     "text": "1 Kings 16:8 puts the death of Baasha (16:1) in Asa’s twenty-sixth year. The years here and in 16:1 may be counted from when the kingdom split, or the numbers may have been copied wrong."
+     "text": "Hebrew calls Maacah Asa’s mother here; the family notices in chapters 11–14 place her in the preceding generation."
     }
-   ],
-   "subheads": {
-    "1": "Asa Makes Changes"
-   }
+   ]
   },
   {
    "n": 16,
