@@ -2,7 +2,42 @@
  "id": "1-kings",
  "name": "1 Kings",
  "division": "Old Testament",
- "sourceNote": "Written freshly, thought for thought, from the oldest Hebrew, Greek, and Aramaic witnesses (the Masoretic Text with the Dead Sea Scrolls, the Septuagint, and the Samaritan Pentateuch). © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "1 Kings 1–5: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Kings transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 832ba10f605dce34c4888ee0a795d91edc2b293391d6ae9c36c36c6350761a3e). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Kgs.xml. The sourceVerseMap documents the retained public reader chapter boundary at 4:21–5:1. This verified attribution applies to 1 Kings 1–5 only. The source workflow for 1 Kings 6–22 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "1:1–53",
+    "reader": "1:1–53",
+    "verseOffset": 0
+   },
+   {
+    "source": "2:1–46",
+    "reader": "2:1–46",
+    "verseOffset": 0
+   },
+   {
+    "source": "3:1–28",
+    "reader": "3:1–28",
+    "verseOffset": 0
+   },
+   {
+    "source": "4:1–20",
+    "reader": "4:1–20",
+    "verseOffset": 0
+   },
+   {
+    "source": "5:1–14",
+    "reader": "4:21–34",
+    "verseOffset": 20
+   },
+   {
+    "source": "5:15–32",
+    "reader": "5:1–18",
+    "verseOffset": -14
+   }
+  ]
+ },
  "chapters": [
   {
    "n": 1,
@@ -22,183 +57,183 @@
    "verses": [
     {
      "v": 1,
-     "text": "By now King David was very old. Even under a pile of blankets he could not get warm."
+     "text": "King David was very old. Though they covered him with blankets, he could not get warm."
     },
     {
      "v": 2,
-     "text": "His officials suggested a plan. “We should find a young woman who has never been married,” they said. “She can stay near you, Your Majesty, and care for you. When she lies beside you, you will be warm.”"
+     "text": "His servants told him, “Let a young virgin be found for my lord the king. She can attend the king and care for him, and lie close to him to keep my lord the king warm.”"
     },
     {
      "v": 3,
-     "text": "The search went through every part of Israel for a lovely girl. In Shunem{b} they found Abishag,{a} and they brought her back to the king."
+     "text": "They looked for a beautiful young woman throughout Israel and found Abishag the Shunammite. They brought her to the king."
     },
     {
      "v": 4,
-     "text": "She was a very lovely young woman. She looked after the king and served him, but he never had marital relations with her."
+     "text": "She was very beautiful. She cared for the king and served him, but the king did not sleep with her."
     },
     {
      "v": 5,
-     "text": "Meanwhile Haggith’s son Adonijah{c} started bragging, “I will be the next king!”{d} He bought chariots and horses, and he hired fifty men to run in front of him."
+     "text": "Now Adonijah son of Haggith put himself forward, saying, “I will be king.” He got chariots and horsemen for himself, with fifty men to run ahead of him."
     },
     {
      "v": 6,
-     "text": "David had never scolded him or asked, “Why do you act like this?” Adonijah was also a handsome man, the next son in line after Absalom.{e}"
+     "text": "His father had never challenged him by asking, “Why do you act this way?” Adonijah was very handsome, and he was born after Absalom."
     },
     {
      "v": 7,
-     "text": "Adonijah talked it over with Joab, Zeruiah’s son, and with Abiathar{f} the priest. Both men decided to back him."
+     "text": "He conferred with Joab son of Zeruiah and Abiathar the priest, and they agreed to support him."
     },
     {
      "v": 8,
-     "text": "Others stayed loyal to David and refused to join. They were Zadok{g} the priest, Benaiah{h} the son of Jehoiada, Nathan{i} the prophet, Shimei, Rei,{j} and David’s own champion soldiers."
+     "text": "But Zadok the priest, Benaiah son of Jehoiada, Nathan the prophet, Shimei, Rei, and David’s warriors did not side with Adonijah."
     },
     {
      "v": 9,
-     "text": "One day Adonijah held a feast beside En-rogel,{k} at the rock called Zoheleth.{l} He killed sheep, bulls, and fat calves for it. All of his brothers, the sons of the king, were invited, along with every official from Judah."
+     "text": "Adonijah sacrificed sheep, cattle, and fattened animals beside the Stone of Zoheleth near En Rogel. He invited all his brothers, the king’s sons, and all the king’s servants from Judah."
     },
     {
      "v": 10,
-     "text": "He did not ask Nathan the prophet, Benaiah, the champion soldiers, or his brother Solomon.{m}"
+     "text": "But he did not invite Nathan the prophet, Benaiah, the warriors, or his brother Solomon."
     },
     {
      "v": 11,
-     "text": "So Nathan went to Solomon’s mother, Bathsheba,{n} and asked her, “Haven’t you heard? Haggith’s son Adonijah has made himself king, and our master David has no idea."
+     "text": "Nathan asked Bathsheba, Solomon’s mother, “Haven’t you heard that Adonijah son of Haggith has become king without our lord David knowing?"
     },
     {
      "v": 12,
-     "text": "Here is how you can keep yourself and your boy Solomon alive."
+     "text": "Let me give you some advice so you can save your life and the life of your son Solomon."
     },
     {
      "v": 13,
-     "text": "Hurry to King David and remind him of his vow: ‘Master, did you not swear to me, your servant, that my son Solomon would reign after you, seated on your throne? Then how did Adonijah come to be king?’"
+     "text": "Go in to King David and say, ‘My lord the king, didn’t you swear to your servant that my son Solomon would reign after you and sit on your throne? Why, then, has Adonijah become king?’"
     },
     {
      "v": 14,
-     "text": "While you are still there speaking with him, I will walk in behind you and add my voice to yours.”"
+     "text": "While you’re still speaking to the king, I’ll come in after you and back up what you say.”"
     },
     {
      "v": 15,
-     "text": "Bathsheba entered the king’s bedroom. He was extremely old, and Abishag from Shunem was waiting on him."
+     "text": "Bathsheba went in to the king’s room. The king was very old, and Abishag the Shunammite was attending him."
     },
     {
      "v": 16,
-     "text": "Bathsheba knelt and bowed low. “What do you want?” the king asked."
+     "text": "Bathsheba bowed low before the king. He asked, “What is it?”"
     },
     {
      "v": 17,
-     "text": "She replied, “Master, you yourself vowed to me by Yahweh your God: ‘Solomon, your son, will reign when I am gone, and the throne will be his.’"
+     "text": "She answered, “My lord, you swore to your servant by Yahweh your God that my son Solomon would reign after you and sit on your throne."
     },
     {
      "v": 18,
-     "text": "Yet look what has happened! Adonijah is now king, and you, Your Majesty, know nothing about it."
+     "text": "But now Adonijah has become king without my lord the king knowing."
     },
     {
      "v": 19,
-     "text": "He has killed huge numbers of bulls, fat calves, and sheep. He asked all the king’s sons, plus Abiathar the priest and Joab the army commander. He did not ask your servant Solomon."
+     "text": "He has sacrificed many cattle, fattened animals, and sheep. He invited all the king’s sons, Abiathar the priest, and Joab the army commander, but he didn’t invite your servant Solomon."
     },
     {
      "v": 20,
-     "text": "Your Majesty, all Israel is watching you. They are waiting for you to say who will take your throne after you."
+     "text": "All Israel is looking to you, my lord the king, to tell them who will sit on your throne after you."
     },
     {
      "v": 21,
-     "text": "If you do nothing, then on the day you rest with your ancestors, my son Solomon and I will be called guilty of treason.”"
+     "text": "Otherwise, when my lord the king rests with his ancestors, my son Solomon and I will be treated as offenders.”{a}"
     },
     {
      "v": 22,
-     "text": "She was still speaking when Nathan the prophet came to the door."
+     "text": "While she was still speaking to the king, Nathan the prophet arrived."
     },
     {
      "v": 23,
-     "text": "The king’s servants announced, “Nathan the prophet is here.” Nathan walked in and bowed with his face to the floor."
+     "text": "The king was told, “Nathan the prophet is here.” Nathan came before the king and bowed with his face to the ground."
     },
     {
      "v": 24,
-     "text": "He said, “Your Majesty, have you declared that Adonijah will be king after you and sit on your throne?"
+     "text": "Nathan said, “Did you say, my lord the king, that Adonijah would reign after you and sit on your throne?"
     },
     {
      "v": 25,
-     "text": "This very day he went down and slaughtered oxen, fat calves, and sheep by the dozens. His guests are the king’s other sons, the army commanders, and Abiathar the priest. Right now they are feasting and drinking in front of him, and they keep chanting, ‘Long live King Adonijah!’"
+     "text": "He went down today and sacrificed many cattle, fattened animals, and sheep. He invited all the king’s sons, the army commanders, and Abiathar the priest. They’re eating and drinking with him and shouting, ‘Long live King Adonijah!’"
     },
     {
      "v": 26,
-     "text": "Yet I am a servant of yours, and he left me off the list. He also left off Zadok the priest, Benaiah son of Jehoiada, and your servant Solomon."
+     "text": "But he did not invite me, your servant, or Zadok the priest, Benaiah son of Jehoiada, or your servant Solomon."
     },
     {
      "v": 27,
-     "text": "Did you let this happen without telling us, your servants,{o} who should take your throne?”"
+     "text": "Did my lord the king order this without telling your servant who is to sit on the throne after you?”{b}"
     },
     {
      "v": 28,
-     "text": "David replied, “Call Bathsheba back in.” She returned and took her place before him."
+     "text": "King David answered, “Call Bathsheba to me.” She came in and stood before him."
     },
     {
      "v": 29,
-     "text": "The king made this promise: “As surely as Yahweh lives, the one who has rescued me from every trouble,"
+     "text": "The king swore, “As surely as Yahweh lives, who has rescued me from every trouble,"
     },
     {
      "v": 30,
-     "text": "Just as I vowed to you in the name of Yahweh, Israel’s God, your son Solomon will be the king after me, and he will take my place on the throne. Today I make that happen.”"
+     "text": "I will do today what I swore to you by Yahweh, the God of Israel: your son Solomon will reign after me and sit on my throne in my place.”"
     },
     {
      "v": 31,
-     "text": "Bathsheba bowed with her face on the floor. “May my master, King David, live forever!” she said."
+     "text": "Bathsheba bowed with her face to the ground before the king and said, “May my lord King David live forever!”"
     },
     {
      "v": 32,
-     "text": "Then David ordered, “Send for Zadok the priest, Nathan the prophet, and Benaiah son of Jehoiada.” They came to him."
+     "text": "King David said, “Call Zadok the priest, Nathan the prophet, and Benaiah son of Jehoiada.” They came before the king."
     },
     {
      "v": 33,
-     "text": "He said to them, “Gather my own servants and go. Seat my son Solomon on my royal mule and take him down to Gihon.{p}"
+     "text": "He told them, “Take your lord’s servants with you. Put my son Solomon on my own mule and bring him down to Gihon."
     },
     {
      "v": 34,
-     "text": "At that spot Zadok and Nathan are to anoint him king of Israel with oil. Then sound the ram’s horn and call out, ‘Long live King Solomon!’"
+     "text": "There Zadok the priest and Nathan the prophet will anoint him king over Israel. Blow the ram’s horn and say, ‘Long live King Solomon!’"
     },
     {
      "v": 35,
-     "text": "After that, come back up with him. He is to sit on my throne, since he will rule in my place. I have chosen him as the leader of Israel and of Judah.”"
+     "text": "Then come up after him. He is to come in and sit on my throne and reign in my place. I have appointed him ruler over Israel and Judah.”"
     },
     {
      "v": 36,
-     "text": "Benaiah son of Jehoiada replied, “Amen! May Yahweh, my king’s God, make it so."
+     "text": "Benaiah son of Jehoiada answered the king, “Amen! May Yahweh, the God of my lord the king, say so too."
     },
     {
      "v": 37,
-     "text": "Yahweh has stood by you, my master the king. Let him stand by Solomon in the same way, and let Solomon’s throne become even more splendid than yours.”"
+     "text": "As Yahweh has been with my lord the king, may he be with Solomon and make his throne greater than the throne of my lord King David.”"
     },
     {
      "v": 38,
-     "text": "So Zadok, Nathan, Benaiah, and the royal guard, the Cherethites and Pelethites,{q} went down. They sat Solomon on King David’s mule and brought him to Gihon."
+     "text": "Zadok the priest, Nathan the prophet, Benaiah son of Jehoiada, and the Cherethites and Pelethites went down. They mounted Solomon on King David’s mule and escorted him to Gihon."
     },
     {
      "v": 39,
-     "text": "From the sacred tent Zadok brought the horn filled with oil and anointed Solomon with it. The ram’s horn blasted, and all the people cried out, “Long live King Solomon!”"
+     "text": "Zadok the priest took the horn of oil from the tent and anointed Solomon. They blew the ram’s horn, and all the people cried, “Long live King Solomon!”"
     },
     {
      "v": 40,
-     "text": "The crowd followed him up the hill, playing flutes and cheering so loudly that the ground seemed to split.{r}"
+     "text": "Everyone went up after him, playing flutes and rejoicing so loudly the earth seemed to split at the sound."
     },
     {
      "v": 41,
-     "text": "Adonijah and his guests had just finished their meal when they heard the sound. Joab caught the trumpet blast and asked, “Why is the city so noisy?”"
+     "text": "Adonijah and all his guests heard it as they finished eating. When Joab heard the ram’s horn, he asked, “Why is the city in such an uproar?”"
     },
     {
      "v": 42,
-     "text": "He was still talking when Jonathan, Abiathar the priest’s son, arrived. “Come on in!” said Adonijah. “You are an honest man, so I expect you carry good news.”"
+     "text": "While he was still speaking, Jonathan son of Abiathar the priest arrived. Adonijah told him, “Come in. You are a worthy man and must be bringing good news.”"
     },
     {
      "v": 43,
-     "text": "“No, the news is bad,” Jonathan said. “Our master King David has just crowned Solomon."
+     "text": "Jonathan answered Adonijah, “No. Our lord King David has made Solomon king."
     },
     {
      "v": 44,
-     "text": "David has sent along Zadok, Nathan, Benaiah, and the Cherethites and Pelethites. They set Solomon on the royal mule."
+     "text": "The king sent Zadok the priest, Nathan the prophet, Benaiah son of Jehoiada, and the Cherethites and Pelethites with him. They put him on the king’s mule."
     },
     {
      "v": 45,
-     "text": "Zadok and Nathan poured oil on him at Gihon. They have come back up cheering, and the whole city is buzzing. That is the noise you heard."
+     "text": "Zadok the priest and Nathan the prophet anointed him king at Gihon, and they came back up rejoicing. The city is in an uproar. That’s what you heard."
     },
     {
      "v": 46,
@@ -206,969 +241,683 @@
     },
     {
      "v": 47,
-     "text": "What is more, the royal officials have gone in to wish our master King David well. They prayed, ‘May your God give Solomon an even greater name than yours, and an even greater throne.’ Then the king bent over in worship while lying in bed."
+     "text": "The king’s servants came to congratulate our lord King David. They said, ‘May your God make Solomon’s name better than yours and his throne greater than yours.’ Then the king bowed on his bed."
     },
     {
      "v": 48,
-     "text": "This is what he said: ‘Blessed be Yahweh, Israel’s God! He has let me see, today, a son of mine sitting on my throne.’{s}”"
+     "text": "He also said, ‘Blessed be Yahweh, the God of Israel! He has given me someone to sit on my throne today, and my own eyes have seen it.’”"
     },
     {
      "v": 49,
-     "text": "All Adonijah’s guests were terrified. They jumped up and scattered."
+     "text": "All Adonijah’s guests jumped up in alarm and went their separate ways."
     },
     {
      "v": 50,
-     "text": "Adonijah was so afraid of Solomon that he ran to the altar and held on to its horns."
+     "text": "Adonijah was afraid of Solomon, so he went and took hold of the horns of the altar."
     },
     {
      "v": 51,
-     "text": "Someone told Solomon, “Adonijah is afraid of you, Your Majesty. He is holding the horns of the altar. He says, ‘First let King Solomon promise me that he will not kill me with a sword.’”"
+     "text": "Solomon was told, “Adonijah is afraid of King Solomon. He is holding the horns of the altar, saying, ‘Let King Solomon swear to me today that he will not put his servant to death by the sword.’”"
     },
     {
      "v": 52,
-     "text": "Solomon said, “If he shows he is a good man, he will not lose a single hair. But if he is caught doing evil, he must die.”"
+     "text": "Solomon said, “If he proves to be an honorable man, not one hair of his head will fall to the ground. But if he is found doing wrong, he will die.”"
     },
     {
      "v": 53,
-     "text": "Then King Solomon had men fetch him from the altar. Adonijah came and bowed down to Solomon, who told him, “Go back to your own house.”"
+     "text": "King Solomon sent for him, and they brought him down from the altar. Adonijah came and bowed before King Solomon, who told him, “Go home.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "1:3",
-     "text": "Abishag may mean “my father wanders.” The meaning is uncertain."
+     "ref": "1:21",
+     "text": "Literally, ‘my son Solomon and I will be sinners.’ Bathsheba fears being treated as offenders under a rival king."
     },
     {
      "m": "b",
-     "ref": "1:3",
-     "text": "Shunem was a town in the land of Issachar (Joshua 19:18). The name may mean “resting place.” The meaning is uncertain."
-    },
-    {
-     "m": "c",
-     "ref": "1:5",
-     "text": "Adonijah means “Yahweh is my Lord.”"
-    },
-    {
-     "m": "d",
-     "ref": "1:5",
-     "text": "The Hebrew says he lifted himself up, saying “I will reign.”"
-    },
-    {
-     "m": "e",
-     "ref": "1:6",
-     "text": "Absalom was an older brother whom David’s army had killed."
-    },
-    {
-     "m": "f",
-     "ref": "1:7",
-     "text": "Abiathar means “the father is plentiful.”"
-    },
-    {
-     "m": "g",
-     "ref": "1:8",
-     "text": "Zadok means “righteous.”"
-    },
-    {
-     "m": "h",
-     "ref": "1:8",
-     "text": "Benaiah means “Yahweh has built.”"
-    },
-    {
-     "m": "i",
-     "ref": "1:8",
-     "text": "Nathan means “he has given.”"
-    },
-    {
-     "m": "j",
-     "ref": "1:8",
-     "text": "Some ancient copies read “Shimei and his friends.” The Hebrew names Shimei and Rei, who are not known from other places. The meaning is uncertain."
-    },
-    {
-     "m": "k",
-     "ref": "1:9",
-     "text": "En-rogel means “spring of the washer of clothes.” It was just south of Jerusalem."
-    },
-    {
-     "m": "l",
-     "ref": "1:9",
-     "text": "Zoheleth may mean “snake” or “crawler,” so the “Snake Rock.” The meaning is uncertain."
-    },
-    {
-     "m": "m",
-     "ref": "1:10",
-     "text": "Solomon is related to the Hebrew word shalom, “peace,” and may mean “his peace.”"
-    },
-    {
-     "m": "n",
-     "ref": "1:11",
-     "text": "Bathsheba means “daughter of an oath” or “daughter of plenty.”"
-    },
-    {
-     "m": "o",
      "ref": "1:27",
-     "text": "The written Hebrew has “servants.” The traditional reading has “servant.”"
-    },
-    {
-     "m": "p",
-     "ref": "1:33",
-     "text": "Gihon means “gushing.” It was a spring in the Kidron Valley that gave Jerusalem its water."
-    },
-    {
-     "m": "q",
-     "ref": "1:38",
-     "text": "The Cherethites and Pelethites were the king’s bodyguards. They were probably soldiers from Crete and Philistia."
-    },
-    {
-     "m": "r",
-     "ref": "1:40",
-     "text": "Or “burst.” Some ancient copies say “they danced in groups,” and “the earth shook.”"
-    },
-    {
-     "m": "s",
-     "ref": "1:48",
-     "text": "Some ancient copies add “from my own children.”"
+     "text": "‘Your servant’ follows the WLC’s traditional reading. The written form is plural."
     }
-   ],
-   "subheads": {
-    "1": "David Grows Old",
-    "5": "Adonijah Grabs for the Crown",
-    "11": "Nathan and Bathsheba Act",
-    "22": "Nathan Speaks to David",
-    "28": "David Chooses Solomon",
-    "38": "Solomon Is Anointed",
-    "41": "Adonijah’s Party Falls Apart"
-   }
+   ]
   },
   {
    "n": 2,
    "paras": [
     1,
-    5,
     10,
     13,
     19,
+    23,
     26,
     28,
+    35,
     36,
     39
    ],
    "verses": [
     {
      "v": 1,
-     "text": "When David’s life was almost over, he called his son Solomon and gave him these instructions:"
+     "text": "When David’s death was near, he gave his son Solomon these instructions:"
     },
     {
      "v": 2,
-     "text": "“I am about to die, as everyone must. Be strong and act like a grown man."
+     "text": "“I am going the way everyone on earth goes. Be strong and show yourself a man."
     },
     {
      "v": 3,
-     "text": "Do what Yahweh your God asks of you. Walk the way he has shown, and keep his laws, rules, commands, and warnings exactly as the Law of Moses records them. That way you will succeed at every task and in every place you go."
+     "text": "Keep the charge of Yahweh your God. Walk in his ways and keep his statutes, commands, judgments, and testimonies, as written in the instruction of Moses. Then you will act wisely in all you do and wherever you turn."
     },
     {
      "v": 4,
-     "text": "Yahweh also gave me a promise, and he will keep it if you obey. He said, ‘Suppose your descendants watch their steps and follow me loyally, giving me their whole heart and soul. Then Israel will never be without a king from your family.’"
+     "text": "That way Yahweh will fulfill what he told me: ‘If your sons watch how they live, walking faithfully before me with their whole heart and their whole being, you will never lack a descendant on Israel’s throne.’"
     },
     {
      "v": 5,
-     "text": "You also remember what Joab, Zeruiah’s son, did to me. He murdered two of Israel’s army leaders, Abner son of Ner and Amasa son of Jether. It was peacetime, yet he shed blood as in battle, and the stain landed on his belt and his sandals.{a}"
+     "text": "You know what Joab son of Zeruiah did to me. He killed two commanders of Israel’s armies, Abner son of Ner and Amasa son of Jether. He spilled the blood of war in peacetime, staining the belt at his waist and the sandals on his feet."
     },
     {
      "v": 6,
-     "text": "Use your good judgment with him. Do not let him grow old and die peacefully in the place of the dead.{b}"
+     "text": "Act according to your wisdom, and don’t let his gray head go down to Sheol in peace."
     },
     {
      "v": 7,
-     "text": "Treat the sons of Barzillai{c} of Gilead with kindness. Let them always eat at your table. When I was fleeing from your brother Absalom, they came to my aid."
+     "text": "But show kindness to the sons of Barzillai the Gileadite. Let them eat at your table, because they stood by me when I fled from your brother Absalom."
     },
     {
      "v": 8,
-     "text": "Remember Shimei{d} too, the son of Gera from Bahurim in Benjamin. He shouted terrible curses at me the day I went to Mahanaim.{e} Later he met me at the Jordan River, and I promised him in Yahweh’s name, ‘I will not kill you with the sword.’"
+     "text": "You also have with you Shimei son of Gera, a Benjaminite from Bahurim. He cursed me bitterly on the day I went to Mahanaim. When he came down to meet me at the Jordan, I swore to him by Yahweh that I would not kill him by the sword."
     },
     {
      "v": 9,
-     "text": "But do not let him go unpunished. You are wise and will know how to handle him. Bring his gray head down to the place of the dead with blood on it.”"
+     "text": "Now don’t treat him as innocent. You are a wise man, and you will know what to do with him. Bring his gray head down to Sheol in blood.”"
     },
     {
      "v": 10,
-     "text": "David joined his ancestors in death and was buried in the City of David."
+     "text": "Then David rested with his ancestors and was buried in the City of David."
     },
     {
      "v": 11,
-     "text": "He had ruled Israel for forty years: seven years from Hebron and thirty-three from Jerusalem."
+     "text": "David reigned over Israel for forty years, seven years in Hebron and thirty-three in Jerusalem."
     },
     {
      "v": 12,
-     "text": "Solomon took his father’s throne, and his hold on the kingdom grew strong."
+     "text": "Solomon took the throne of his father David, and his kingdom was firmly established."
     },
     {
      "v": 13,
-     "text": "Some time later Adonijah, Haggith’s son, came to Bathsheba, Solomon’s mother. “Have you come in peace?” she asked. “Yes,” he said."
+     "text": "Adonijah son of Haggith came to Bathsheba, Solomon’s mother. She asked, “Do you come in peace?” He answered, “In peace.”"
     },
     {
      "v": 14,
-     "text": "“I have something to tell you.” “Go ahead,” she said."
+     "text": "“I have something to say to you,” he said. She answered, “Speak.”"
     },
     {
      "v": 15,
-     "text": "He said, “You know that the kingdom was supposed to be mine. All Israel expected me to be king. But things changed, and it went to my brother, because Yahweh gave it to him."
+     "text": "He said, “You know the kingdom was mine, and all Israel looked to me to become king. But the kingdom turned and went to my brother, because Yahweh gave it to him.”"
     },
     {
      "v": 16,
-     "text": "I have just one request. Please do not turn me away.” “Say it,” she replied."
+     "text": "“Now I have one request to make. Please don’t turn me away.” She said, “Speak.”"
     },
     {
      "v": 17,
-     "text": "He said, “Ask King Solomon, because he will never turn you down. Ask him to let me marry Abishag from Shunem.”"
+     "text": "He said, “Please ask King Solomon to give me Abishag the Shunammite as my wife. He won’t turn you down.”"
     },
     {
      "v": 18,
-     "text": "“All right,” Bathsheba said. “I will put in a word with the king for you.”"
+     "text": "Bathsheba answered, “Very well. I will speak to the king for you.”"
     },
     {
      "v": 19,
-     "text": "So off she went to King Solomon with Adonijah’s request. The king rose from the throne and bowed to her. Then he sat down, and a second throne was set up for his mother at his right side."
+     "text": "Bathsheba went to King Solomon to speak for Adonijah. The king rose to meet her and bowed to her. He sat on his throne and had a throne brought for the king’s mother, who sat at his right hand."
     },
     {
      "v": 20,
-     "text": "“There is one small favor I want from you,” she said. “Please do not refuse.” “Ask it, Mother,” said the king. “I will not say no.”"
+     "text": "She said, “I have one small request. Please don’t turn me down.” The king answered, “Ask, Mother. I won’t turn you down.”"
     },
     {
      "v": 21,
-     "text": "She said, “Let your brother Adonijah marry Abishag from Shunem.”"
+     "text": "She said, “Let Abishag the Shunammite be given to your brother Adonijah as his wife.”"
     },
     {
      "v": 22,
-     "text": "Solomon said to her, “Why do you ask only for Abishag the Shunammite? You might as well ask for the kingdom! After all, Adonijah is my older brother, and he has Abiathar the priest on his team, along with Joab, Zeruiah’s son.”{f}"
+     "text": "King Solomon answered his mother, “Why ask for Abishag the Shunammite for Adonijah? Ask for the kingdom for him as well! He is my older brother, and he has Abiathar the priest and Joab son of Zeruiah on his side!”{a}"
     },
     {
      "v": 23,
-     "text": "Solomon then swore in Yahweh’s name: “God, strike me down again and again if Adonijah’s request does not cost him his life!"
+     "text": "King Solomon swore by Yahweh, “May God punish me, and more besides, if Adonijah has not spoken these words at the cost of his life."
     },
     {
      "v": 24,
-     "text": "Yahweh has set me on the throne of my father David and made a royal house for me, as he promised. I swear by his life that Adonijah will be put to death this very day.”"
+     "text": "As surely as Yahweh lives, who established me, seated me on the throne of my father David, and gave me a royal house as he promised, Adonijah will be put to death today.”"
     },
     {
      "v": 25,
-     "text": "King Solomon gave the order to Benaiah son of Jehoiada, and Benaiah went out and killed Adonijah."
+     "text": "King Solomon sent Benaiah son of Jehoiada, who struck Adonijah down and killed him."
     },
     {
      "v": 26,
-     "text": "To Abiathar the priest the king said, “Go back to your own land at Anathoth.{g} Death is what you have earned. Even so, I will spare you now, because you carried the chest of the Lord Yahweh in front of my father David and suffered through everything he suffered.”"
+     "text": "The king told Abiathar the priest, “Go to your fields at Anathoth. You deserve to die, but I will not put you to death today because you carried the ark of Lord Yahweh before my father David and shared his hardships.”"
     },
     {
      "v": 27,
-     "text": "So Solomon removed Abiathar from the work of a priest to Yahweh. This made true what Yahweh had said at Shiloh{h} about Eli’s family."
+     "text": "Solomon removed Abiathar from serving as Yahweh’s priest. In this way Yahweh’s word about Eli’s house at Shiloh was fulfilled."
     },
     {
      "v": 28,
-     "text": "When Joab heard the news, he ran to Yahweh’s tent and held on to the horns of the altar. He had sided with Adonijah, though he had never sided with Absalom.{i}"
+     "text": "When the news reached Joab, he fled to Yahweh’s tent and took hold of the horns of the altar. Joab had backed Adonijah, though he had not backed Absalom.{b}"
     },
     {
      "v": 29,
-     "text": "Solomon was told that Joab had run to Yahweh’s tent and was standing next to the altar. Solomon sent Benaiah son of Jehoiada with the order, “Go and kill him.”{j}"
+     "text": "King Solomon was told that Joab had fled to Yahweh’s tent and was beside the altar. Solomon sent Benaiah son of Jehoiada, saying, “Go, strike him down.”"
     },
     {
      "v": 30,
-     "text": "Benaiah went to Yahweh’s tent and said to Joab, “The king commands you to come out.” “No,” Joab said. “I will die right here.” Benaiah took Joab’s answer back to the king."
+     "text": "Benaiah went to Yahweh’s tent and told Joab, “The king says, ‘Come out!’” Joab answered, “No. I’ll die here.” Benaiah reported back to the king exactly what Joab had said."
     },
     {
      "v": 31,
-     "text": "The king said, “Do what he says. Kill him and bury him. That will clear me and my father’s family of the guilt for the innocent blood Joab shed."
+     "text": "The king told him, “Do as he said. Strike him down and bury him. Take away from me and my father’s house the guilt for the innocent blood Joab shed."
     },
     {
      "v": 32,
-     "text": "Yahweh will make Joab pay for his own bloodshed. Without my father David knowing, Joab attacked two men who were better and more honest than he was, and killed them with a sword: Abner son of Ner, commander of Israel’s army, and Amasa son of Jether, commander of Judah’s army."
+     "text": "Yahweh will bring his bloodshed back on his own head, because he killed two men more righteous and better than he was without my father David knowing: Abner son of Ner, commander of Israel’s army, and Amasa son of Jether, commander of Judah’s army."
     },
     {
      "v": 33,
-     "text": "Joab and all his descendants will carry the guilt of their blood forever. But David, his family, his line, and his throne will have Yahweh’s peace for all time.”"
+     "text": "The guilt for their blood will rest on Joab and his descendants forever. But may David and his descendants, his house and his throne, have peace from Yahweh forever.”"
     },
     {
      "v": 34,
-     "text": "So Benaiah son of Jehoiada went up to the tent, struck Joab down, and killed him. Joab was buried at his own estate in the countryside."
+     "text": "Benaiah son of Jehoiada went up, struck Joab, and killed him. Joab was buried at his home in the wilderness."
     },
     {
      "v": 35,
-     "text": "The king put Benaiah in Joab’s place over the army, and he put Zadok in Abiathar’s place as priest.{k}"
+     "text": "The king put Benaiah son of Jehoiada in charge of the army in Joab’s place and appointed Zadok the priest in place of Abiathar."
     },
     {
      "v": 36,
-     "text": "Next the king called for Shimei. He told him, “Build a house in Jerusalem and live there. You must never leave the city for any reason."
+     "text": "The king summoned Shimei and said, “Build yourself a house in Jerusalem and live there. Don’t leave it to go anywhere else."
     },
     {
      "v": 37,
-     "text": "The moment you step out and cross the Kidron Valley,{l} you will die. Be certain of this. Your death will be your own fault.”"
+     "text": "On the day you leave and cross the Kidron Valley, be certain of this: you will die, and your blood will be on your own head.”"
     },
     {
      "v": 38,
-     "text": "“Your word is fair,” Shimei told the king. “I will do exactly what you say, Your Majesty.” For many days he stayed in Jerusalem."
+     "text": "Shimei told the king, “What you’ve said is fair. Your servant will do as my lord the king has said.” So Shimei stayed in Jerusalem for a long time."
     },
     {
      "v": 39,
-     "text": "After three years, two of his slaves escaped to Achish, king of Gath, a son of Maacah. Shimei heard, “Your slaves are in Gath.”"
+     "text": "Three years later two of Shimei’s servants ran away to Achish son of Maacah, king of Gath. Shimei was told, “Your servants are in Gath.”"
     },
     {
      "v": 40,
-     "text": "He saddled his donkey and rode to Gath to find them. He came back from Gath with the slaves."
+     "text": "Shimei saddled his donkey and went to Achish at Gath to look for them. He brought his servants back from Gath."
     },
     {
      "v": 41,
-     "text": "Solomon heard that Shimei had gone out of Jerusalem to Gath and returned."
+     "text": "Solomon was told that Shimei had gone from Jerusalem to Gath and returned."
     },
     {
      "v": 42,
-     "text": "He called Shimei in and said, “I made you swear in Yahweh’s name, and I warned you that on the day you left the city for anywhere at all, you would die. You answered, ‘That sounds fair, and I will obey.’"
+     "text": "The king summoned Shimei and said, “Didn’t I make you swear by Yahweh and warn you that on the day you left to go anywhere, you would surely die? You answered, ‘Fair enough. I have heard you.’"
     },
     {
      "v": 43,
-     "text": "So why did you not keep your promise to Yahweh and my command?”"
+     "text": "Why didn’t you keep the oath before Yahweh and the order I gave you?”"
     },
     {
      "v": 44,
-     "text": "He said to Shimei, “In your own heart you remember all the harm you did my father David. Yahweh is now giving it back to you."
+     "text": "The king told Shimei, “You know all the evil you did to my father David. Yahweh will bring your evil back on your own head."
     },
     {
      "v": 45,
-     "text": "But Yahweh will bless King Solomon, and David’s throne will stand firm in Yahweh’s presence forever.”"
+     "text": "But King Solomon will be blessed, and David’s throne will stand secure before Yahweh forever.”"
     },
     {
      "v": 46,
-     "text": "The king commanded Benaiah son of Jehoiada, and Benaiah went out and killed Shimei. And so the kingdom became securely Solomon’s.{m}"
+     "text": "The king gave the order to Benaiah son of Jehoiada, who went out and struck Shimei down. Shimei died, and the kingdom was firmly in Solomon’s hands."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "2:5",
-     "text": "Some ancient copies say “my belt” and “my sandals.” The Septuagint says Joab put innocent blood “on his belt and on his sandals.”"
+     "ref": "2:22",
+     "text": "This clause is compressed in Hebrew. The English understands it as linking Adonijah’s claim with the support of Abiathar and Joab, already described in 1:7."
     },
     {
      "m": "b",
-     "ref": "2:6",
-     "text": "Hebrew Sheol, the place where the dead go."
-    },
-    {
-     "m": "c",
-     "ref": "2:7",
-     "text": "Barzillai means “man of iron.”"
-    },
-    {
-     "m": "d",
-     "ref": "2:8",
-     "text": "Shimei is a short form of a name meaning “Yahweh has heard.”"
-    },
-    {
-     "m": "e",
-     "ref": "2:8",
-     "text": "Mahanaim means “two camps” (Genesis 32:2)."
-    },
-    {
-     "m": "f",
-     "ref": "2:22",
-     "text": "The Hebrew wording is hard. The Septuagint says Abiathar and Joab are his companions. This follows the general sense."
-    },
-    {
-     "m": "g",
-     "ref": "2:26",
-     "text": "Anathoth was a town for Levites in Benjamin, about 3 miles northeast of Jerusalem. Jeremiah later lived there."
-    },
-    {
-     "m": "h",
-     "ref": "2:27",
-     "text": "Shiloh may mean “place of rest.” The meaning is uncertain. See 1 Samuel 2:27-36."
-    },
-    {
-     "m": "i",
      "ref": "2:28",
-     "text": "The Septuagint says “he had not followed Solomon.”"
-    },
-    {
-     "m": "j",
-     "ref": "2:29",
-     "text": "The Septuagint adds a short exchange in which Solomon asks Joab why he ran to the altar, and Joab says he was afraid and ran to Yahweh."
-    },
-    {
-     "m": "k",
-     "ref": "2:35",
-     "text": "The Septuagint adds a long passage after this verse about Solomon’s wisdom, his marriages, his workers, and his buildings. Most of it appears later in the Hebrew text."
-    },
-    {
-     "m": "l",
-     "ref": "2:37",
-     "text": "The Kidron Valley ran along the east side of Jerusalem. Kidron may mean “dark.”"
-    },
-    {
-     "m": "m",
-     "ref": "2:46",
-     "text": "The Septuagint adds another passage after this verse about Solomon’s wisdom, wealth, and officials. Much of it appears in chapter 4 of the Hebrew text."
+     "text": "The WLC says Absalom here; the name has not been replaced with another claimant."
     }
-   ],
-   "subheads": {
-    "1": "David’s Last Words to Solomon",
-    "5": "Orders About Joab, Barzillai, and Shimei",
-    "10": "David Dies",
-    "13": "Adonijah’s Dangerous Request",
-    "26": "Abiathar and Joab Are Dealt With",
-    "36": "Shimei Breaks His Promise"
-   }
+   ]
   },
   {
    "n": 3,
    "paras": [
     1,
-    3,
+    4,
+    6,
     10,
+    15,
     16,
-    23
+    22,
+    24,
+    28
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Solomon made peace with Egypt by marrying the daughter of Pharaoh, its king. He moved her into the City of David and kept her there while he finished building his palace, Yahweh’s house, and the wall around Jerusalem."
+     "text": "Solomon made a marriage alliance with Pharaoh king of Egypt. He married Pharaoh’s daughter and brought her into the City of David until he finished building his own house, Yahweh’s house, and the wall around Jerusalem."
     },
     {
      "v": 2,
-     "text": "The people were offering sacrifices at hilltop altars, because no house had yet been built for Yahweh’s name."
+     "text": "The people were still sacrificing at the high places, because no house for Yahweh’s name had yet been built."
     },
     {
      "v": 3,
-     "text": "Solomon loved Yahweh and followed the rules of his father David. The one exception was that he too offered sacrifices and burned incense on the hilltops."
+     "text": "Solomon loved Yahweh and followed the statutes of his father David, though he sacrificed and burned offerings at the high places."
     },
     {
      "v": 4,
-     "text": "The king went to Gibeon{a} to sacrifice, because the largest hilltop altar was there. On that altar Solomon burned a thousand animals as offerings."
+     "text": "The king went to Gibeon to sacrifice there, since it was the great high place. Solomon offered a thousand burnt offerings on that altar."
     },
     {
      "v": 5,
-     "text": "At Gibeon that night Yahweh came to Solomon in a dream. God said, “Ask for anything you would like me to give you.”"
+     "text": "At Gibeon Yahweh appeared to Solomon in a dream that night. God said, “Ask what I should give you.”"
     },
     {
      "v": 6,
-     "text": "Solomon answered, “My father David, your servant, lived in front of you with honesty, fairness, and a faithful heart, and you showed him great, steady love. You are still showing it, since you gave him a son who now sits on his throne."
+     "text": "Solomon said, “You showed great steadfast love to my father David, your servant, because he walked before you in faithfulness, righteousness, and uprightness of heart. You kept that great love for him and gave him a son to sit on his throne, as he does today."
     },
     {
      "v": 7,
-     "text": "And so, Yahweh my God, you have put your servant on the throne in place of David my father. Yet I am hardly more than a child, and I do not know the way to lead.{b}"
+     "text": "Now, Yahweh my God, you have made your servant king in place of my father David. I am only a young man and don’t know how to carry out the duties before me.{a}"
     },
     {
      "v": 8,
-     "text": "Here I am in the middle of your chosen people. There are so many of them that no one can count them."
+     "text": "Your servant is among your people whom you chose, a great people, too many to number or count."
     },
     {
      "v": 9,
-     "text": "Please give me a listening heart,{c} so that I can rule your people and tell right from wrong. Who could possibly rule such a huge nation without your help?”"
+     "text": "Give your servant a listening heart to govern your people and discern good from evil. Who could govern this great people of yours?”{b}"
     },
     {
      "v": 10,
-     "text": "This request made the Lord{d} glad."
+     "text": "The Lord was pleased that Solomon had asked for this."
     },
     {
      "v": 11,
-     "text": "God said, “You asked for wisdom to do justice. You did not ask for a long life, or for riches, or for your enemies to die."
+     "text": "God told him, “Because you asked for this, not for long life or riches for yourself or for the lives of your enemies, but for understanding to judge rightly,"
     },
     {
      "v": 12,
-     "text": "Therefore your wish is granted. Your mind will be wise and sharp beyond anyone before you, and beyond anyone who comes after."
+     "text": "I have done what you asked. I have given you a wise and discerning heart, so that there has been no one like you before and no one like you will rise after you."
     },
     {
      "v": 13,
-     "text": "I will add something more that you never requested, namely wealth and fame. In your lifetime, no king will compare with you."
+     "text": "I have also given you what you didn’t ask for, riches and honor, so that no other king will compare with you as long as you live."
     },
     {
      "v": 14,
-     "text": "And if you follow my ways and keep my laws and commands the way your father David did, then I will add many years to your life.”"
+     "text": "If you walk in my ways and keep my statutes and commands, as your father David did, I will give you a long life.”"
     },
     {
      "v": 15,
-     "text": "Solomon woke up and saw that it had been a dream. In Jerusalem he went and stood in front of the chest that holds the Lord’s agreement.{e} There he gave burnt offerings and peace offerings, and he held a banquet for everyone who served him."
+     "text": "Solomon woke and realized it had been a dream. He returned to Jerusalem and stood before the ark of the Lord’s covenant, offered burnt offerings and fellowship offerings, and gave a feast for all his servants."
     },
     {
      "v": 16,
-     "text": "Soon after that, two women who worked as prostitutes appeared before the king."
+     "text": "Then two women who were prostitutes came before the king."
     },
     {
      "v": 17,
-     "text": "One of them began: “Please listen, my master. This woman and I live in the same house. While she was in the house, I had a baby."
+     "text": "One of them said, “Please, my lord. This woman and I live in the same house. I gave birth there while she was with me."
     },
     {
      "v": 18,
-     "text": "Three days later she had her baby too. No one else lived there with us, and no visitor came. The house held just the two of us."
+     "text": "Three days after I gave birth, she gave birth too. We were alone together in the house. No one else was there."
     },
     {
      "v": 19,
-     "text": "During the night this woman’s baby died, because she rolled over on him."
+     "text": "During the night this woman’s son died because she lay on him."
     },
     {
      "v": 20,
-     "text": "At midnight, while I slept, she crept up, took my son from my side, and laid him in her own arms. Her dead son she placed in my arms."
+     "text": "She got up in the middle of the night while your servant was asleep, took my son from beside me, laid him against her chest, and placed her dead son against mine."
     },
     {
      "v": 21,
-     "text": "At dawn I got up to nurse my baby, and he was dead! Then I studied him in the morning light, and I saw he was not the child I had given birth to.”"
+     "text": "When I got up in the morning to nurse my son, he was dead. But when I looked at him carefully in the morning light, I saw that he wasn’t the child I had given birth to.”"
     },
     {
      "v": 22,
-     "text": "“No!” the other woman said. “The living son is mine, and yours is the dead one.” The first woman shot back, “You are wrong. Yours is dead, and mine is alive.” So they quarreled in the presence of the king."
+     "text": "The other woman said, “No! The living child is mine and the dead one is yours.” But the first insisted, “No, the dead one is yours and the living one is mine.” So they argued before the king."
     },
     {
      "v": 23,
-     "text": "The king repeated what each had claimed. “This woman says her son lives and the other’s is dead. That woman says the very same thing in reverse.”"
+     "text": "The king said, “This woman says, ‘This is my living son, and your son is dead.’ The other says, ‘No, your son is dead, and the living child is mine.’”"
     },
     {
      "v": 24,
-     "text": "Then he said, “Bring me a sword.” A sword was brought to him."
+     "text": "Then the king said, “Bring me a sword,” and a sword was brought before him."
     },
     {
      "v": 25,
-     "text": "He gave this command: “Divide the living boy into two pieces. Give a piece to each woman.”"
+     "text": "The king said, “Divide the living child in two, and give half to each woman.”"
     },
     {
      "v": 26,
-     "text": "The living child’s mother, aching with love for him, begged the king, “Oh, my master, give her the baby alive! Please do not kill him!” The other woman said, “Let him belong to neither of us. Go ahead and divide him!”"
+     "text": "The woman whose son was alive was overcome with compassion for him. “Please, my lord, give her the living child,” she said. “Whatever you do, don’t kill him.” But the other said, “He will be neither mine nor yours. Divide him.”"
     },
     {
      "v": 27,
-     "text": "The king gave his decision: “Hand the baby over to the first woman, and do not harm him. She is his mother.”"
+     "text": "The king answered, “Give the living child to the first woman. Do not kill him. She is his mother.”"
     },
     {
      "v": 28,
-     "text": "All Israel heard how the king had decided the case, and they held him in awe. They saw that God’s wisdom was in him to bring justice."
+     "text": "All Israel heard the king’s ruling. They held him in awe because they saw that God’s wisdom was in him to give justice."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "3:4",
-     "text": "Gibeon was a city in Benjamin about 6 miles northwest of Jerusalem. The name means “hill.”"
+     "ref": "3:7",
+     "text": "Literally, ‘I do not know going out or coming in,’ an expression for lacking experience in carrying out one’s responsibilities."
     },
     {
      "m": "b",
-     "ref": "3:7",
-     "text": "That is, how to lead, especially in war (compare Numbers 27:17)."
-    },
-    {
-     "m": "c",
      "ref": "3:9",
-     "text": "Or “a hearing heart,” meaning a mind that listens and obeys."
-    },
-    {
-     "m": "d",
-     "ref": "3:10",
-     "text": "The Hebrew here has Adonai, “Lord,” not Yahweh."
-    },
-    {
-     "m": "e",
-     "ref": "3:15",
-     "text": "The Hebrew here has Adonai, “Lord,” not Yahweh. “Agreement” is also called a “covenant.”"
+     "text": "‘Listening heart’ preserves the Hebrew image of an inner capacity to hear, understand, and judge."
     }
-   ],
-   "subheads": {
-    "1": "Solomon Marries and Worships",
-    "3": "God Meets Solomon at Gibeon",
-    "16": "Two Women and One Baby"
-   }
+   ]
   },
   {
    "n": 4,
    "paras": [
     1,
+    2,
     7,
+    8,
+    19,
     20,
-    22,
+    21,
+    26,
     29
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Solomon ruled the whole nation of Israel."
+     "text": "King Solomon ruled all Israel."
     },
     {
      "v": 2,
-     "text": "These were his senior officials: Azariah{a} son of Zadok, priest."
+     "text": "These were his officials: Azariah son of Zadok the priest;{a}"
     },
     {
      "v": 3,
-     "text": "The royal secretaries were Elihoreph and Ahijah, both sons of Shisha. The keeper of the records was Jehoshaphat{b} son of Ahilud."
+     "text": "Elihoreph and Ahijah, sons of Shisha, served as secretaries; Jehoshaphat son of Ahilud was the recorder."
     },
     {
      "v": 4,
-     "text": "Benaiah son of Jehoiada led the army. Zadok and Abiathar were priests."
+     "text": "Benaiah son of Jehoiada commanded the army. Zadok and Abiathar were priests."
     },
     {
      "v": 5,
-     "text": "Azariah son of Nathan supervised the district officers. Zabud son of Nathan was a priest and the king’s close adviser.{c}"
+     "text": "Azariah son of Nathan was over the district governors. Zabud son of Nathan was a priest and the king’s friend."
     },
     {
      "v": 6,
-     "text": "Ahishar ran the palace household, and Adoniram{d} son of Abda directed the work crews."
+     "text": "Ahishar was over the palace, and Adoniram son of Abda was over the forced labor."
     },
     {
      "v": 7,
-     "text": "Across Israel Solomon appointed twelve district officers. Each took a turn of one month per year supplying food for the king and his household."
+     "text": "Solomon had twelve governors over all Israel. They supplied food for the king and his household, each taking responsibility for one month of the year."
     },
     {
      "v": 8,
-     "text": "Their names and districts follow. Ben-hur{e} had the hills of Ephraim."
+     "text": "These were their names: Ben-hur, in the hill country of Ephraim;"
     },
     {
      "v": 9,
-     "text": "Ben-deker’s district held Makaz, Shaalbim,{f} Beth-shemesh,{g} and also Elon-beth-hanan."
+     "text": "Ben-deker, in Makaz, Shaalbim, Beth Shemesh, and Elon Beth Hanan;"
     },
     {
      "v": 10,
-     "text": "Ben-hesed had Arubboth, including Socoh and all of the region of Hepher."
+     "text": "Ben-hesed, in Arubboth, with Socoh and all the land of Hepher;"
     },
     {
      "v": 11,
-     "text": "Ben-abinadab’s district covered the high lands near Dor.{h} Taphath, a daughter of Solomon, was his wife."
+     "text": "Ben-abinadab, in the whole district of Dor. Solomon’s daughter Taphath was his wife."
     },
     {
      "v": 12,
-     "text": "Baana son of Ahilud took charge of Taanach, Megiddo,{i} and all of Beth-shean.{j} That area is next to Zarethan, below Jezreel,{k} and reaches from Beth-shean to Abel-meholah{l} and on past Jokmeam."
+     "text": "Baana son of Ahilud was over Taanach, Megiddo, and all Beth Shan by Zarethan below Jezreel, from Beth Shan to Abel Meholah and as far as the other side of Jokmeam."
     },
     {
      "v": 13,
-     "text": "Ben-geber had Ramoth-gilead.{m} He also held the villages of Jair son of Manasseh in Gilead, and the Argob region in Bashan, sixty large walled towns with bronze gate bars."
+     "text": "Ben-geber, in Ramoth Gilead, was over Jair son of Manasseh’s settlements in Gilead and the district of Argob in Bashan, sixty large towns with walls and bronze gate bars."
     },
     {
      "v": 14,
-     "text": "Ahinadab son of Iddo had Mahanaim."
+     "text": "Ahinadab son of Iddo was in Mahanaim."
     },
     {
      "v": 15,
-     "text": "Ahimaaz had Naphtali. He too had married a daughter of Solomon, whose name was Basemath."
+     "text": "Ahimaaz was in Naphtali. He too had married a daughter of Solomon, Basemath."
     },
     {
      "v": 16,
-     "text": "In Asher and Bealoth the officer was Baana, Hushai’s son."
+     "text": "Baana son of Hushai was in Asher and Bealoth."
     },
     {
      "v": 17,
-     "text": "Jehoshaphat son of Paruah had Issachar."
+     "text": "Jehoshaphat son of Paruah was in Issachar."
     },
     {
      "v": 18,
-     "text": "Shimei son of Ela had Benjamin."
+     "text": "Shimei son of Ela was in Benjamin."
     },
     {
      "v": 19,
-     "text": "Geber son of Uri governed Gilead, the earlier homeland of Sihon, the Amorite king, and of Og, who had been king of Bashan. One more officer governed the land itself.{n}"
+     "text": "Geber son of Uri was in Gilead, the land of Sihon king of the Amorites and Og king of Bashan. One governor was over that land.{b}"
     },
     {
      "v": 20,
-     "text": "The people of Judah and Israel were as many as the grains of sand on a beach. They ate, drank, and enjoyed life."
+     "text": "The people of Judah and Israel were as numerous as the sand on the seashore. They ate and drank and were joyful."
     },
     {
      "v": 21,
-     "text": "{o}Solomon’s rule reached over every kingdom from the Euphrates River{p} to the Philistine land and down to Egypt’s border. These kings paid him taxes and served him as long as he lived."
+     "text": "Solomon ruled all the kingdoms from the Euphrates River to the land of the Philistines and as far as the border of Egypt. They brought tribute and served Solomon all his life.{c}"
     },
     {
      "v": 22,
-     "text": "Each day Solomon’s kitchen used about 180 bushels of fine flour and about 360 bushels of ordinary flour.{q}"
+     "text": "Solomon’s provisions for one day were thirty cors of fine flour and sixty cors of meal,{d}"
     },
     {
      "v": 23,
-     "text": "It also used ten fattened bulls, twenty bulls from open fields, and one hundred sheep. On top of this came deer, gazelles, roebucks, and fattened birds.{r}"
+     "text": "ten fattened cattle, twenty pasture-fed cattle, and a hundred sheep and goats, besides deer, gazelles, roebucks, and fattened birds.{e}"
     },
     {
      "v": 24,
-     "text": "He ruled everything west of the Euphrates, stretching from Tiphsah{s} down to Gaza,{t} along with all the kings there. Peace reigned between him and every neighbor."
+     "text": "He ruled all the region west of the Euphrates, from Tiphsah to Gaza, and all its kings. He had peace on every side."
     },
     {
      "v": 25,
-     "text": "While Solomon reigned, everyone in Judah and Israel lived without fear, from Dan to Beersheba.{u} Each family sat under its own grapevine and fig tree."
+     "text": "Judah and Israel lived in safety, each under his own vine and fig tree, from Dan to Beer-sheba throughout Solomon’s lifetime."
     },
     {
      "v": 26,
-     "text": "In Solomon’s stables were forty thousand stalls for chariot horses,{v} and he kept twelve thousand horsemen."
+     "text": "Solomon had forty thousand stalls for his chariot horses and twelve thousand horsemen.{f}"
     },
     {
      "v": 27,
-     "text": "The district officers each took their own month to provide food for King Solomon and everyone who ate at his table. They made sure nothing ran short."
+     "text": "The governors supplied King Solomon and everyone who came to his table. Each served in his assigned month, and they let nothing be lacking."
     },
     {
      "v": 28,
-     "text": "They also delivered barley and straw for the chariot horses and the fast horses, taking it to whichever place it was needed."
+     "text": "They brought barley and straw for the horses and the fleet steeds to the place they were needed, each according to his assignment."
     },
     {
      "v": 29,
-     "text": "God gave Solomon wisdom, remarkable understanding, and a mind{w} as broad as the sand along the sea."
+     "text": "God gave Solomon wisdom, very great insight, and a breadth of understanding as vast as the sand on the seashore."
     },
     {
      "v": 30,
-     "text": "He was wiser than all the wise men of the east and all those of Egypt."
+     "text": "Solomon’s wisdom surpassed the wisdom of all the people of the east and all the wisdom of Egypt."
     },
     {
      "v": 31,
-     "text": "No one was his equal. That included Ethan the Ezrahite, and also Heman, Calcol, and Darda, the sons of Mahol. News of him traveled to every nearby nation."
+     "text": "He was wiser than anyone else, wiser than Ethan the Ezrahite, Heman, Calcol, and Darda, the sons of Mahol. His reputation spread to all the surrounding nations."
     },
     {
      "v": 32,
-     "text": "He composed three thousand proverbs and 1,005 songs.{x}"
+     "text": "He spoke three thousand proverbs, and his songs numbered one thousand and five."
     },
     {
      "v": 33,
-     "text": "He taught about trees, from the great cedar of Lebanon to the little hyssop plant that grows from cracks in walls. He also taught about animals, birds, crawling creatures, and fish."
+     "text": "He spoke about plants, from the cedar in Lebanon to the hyssop growing in a wall. He also spoke about animals, birds, creatures that move along the ground, and fish."
     },
     {
      "v": 34,
-     "text": "Word of his wisdom spread among kings across the earth, and each nation sent men to hear it for themselves."
+     "text": "People from every nation came to hear Solomon’s wisdom, sent by kings across the earth who had heard of it."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "4:2",
-     "text": "Azariah means “Yahweh has helped.”"
+     "text": "In the Hebrew, ‘the priest’ can be attached to Zadok or read as Azariah’s office."
     },
     {
      "m": "b",
-     "ref": "4:3",
-     "text": "Jehoshaphat means “Yahweh has judged.”"
+     "ref": "4:19",
+     "text": "The clause about a single governor is unusually phrased. The English takes ‘that land’ as the district just described."
     },
     {
      "m": "c",
-     "ref": "4:5",
-     "text": "“The king’s close adviser” was an official title, literally “the king’s friend” (compare 2 Samuel 15:37)."
+     "ref": "4:21",
+     "text": "The WLC begins chapter 5 here. WLC 5:1–14 correspond to reader 4:21–34; the reader follows its established chapter numbering."
     },
     {
      "m": "d",
-     "ref": "4:6",
-     "text": "Adoniram means “my Lord is lifted up.” He is also called Adoram (2 Samuel 20:24)."
+     "ref": "4:22",
+     "text": "A cor is an ancient measure of dry goods. The two Hebrew flour terms distinguish a finer grade from ordinary ground meal."
     },
     {
      "m": "e",
-     "ref": "4:8",
-     "text": "Names in verses 8-13 that start with Ben- mean “son of.” So Ben-hur means “son of Hur.” These officers are named for their fathers."
+     "ref": "4:23",
+     "text": "The animal and bird names are not all identifiable with certainty, especially the final term, rendered here ‘fattened birds.’"
     },
     {
      "m": "f",
-     "ref": "4:9",
-     "text": "Shaalbim means “place of foxes.”"
-    },
-    {
-     "m": "g",
-     "ref": "4:9",
-     "text": "Beth-shemesh means “house of the sun.”"
-    },
-    {
-     "m": "h",
-     "ref": "4:11",
-     "text": "The Hebrew says Naphath-dor. Dor was a coastal city south of Mount Carmel."
-    },
-    {
-     "m": "i",
-     "ref": "4:12",
-     "text": "Megiddo guarded the main road through the hills into the Jezreel Valley. The meaning of the name is uncertain."
-    },
-    {
-     "m": "j",
-     "ref": "4:12",
-     "text": "Beth-shean may mean “house of quiet.” The meaning is uncertain."
-    },
-    {
-     "m": "k",
-     "ref": "4:12",
-     "text": "Jezreel means “God sows.”"
-    },
-    {
-     "m": "l",
-     "ref": "4:12",
-     "text": "Abel-meholah means “meadow of dancing.”"
-    },
-    {
-     "m": "m",
-     "ref": "4:13",
-     "text": "Ramoth-gilead means “heights of Gilead.”"
-    },
-    {
-     "m": "n",
-     "ref": "4:19",
-     "text": "The Hebrew is unclear. It may mean Geber was the only officer over that large area, or it may point to an officer over Judah, which the list does not name. The Septuagint says “one officer in the land of Judah.”"
-    },
-    {
-     "m": "o",
-     "ref": "4:21",
-     "text": "Hebrew Bibles number verses 21-34 as 5:1-14, and then 5:1-18 as 5:15-32. In the Septuagint, much of verses 20-21 and 25-26 appears instead in the long addition after 2:46."
-    },
-    {
-     "m": "p",
-     "ref": "4:21",
-     "text": "Hebrew “the River,” meaning the Euphrates."
-    },
-    {
-     "m": "q",
-     "ref": "4:22",
-     "text": "Hebrew “thirty cors” and “sixty cors.” A cor is about 6 bushels (220 liters), so these are about 6,600 liters and 13,200 liters. The size of a cor is not certain."
-    },
-    {
-     "m": "r",
-     "ref": "4:23",
-     "text": "The kind of bird is uncertain. It may be geese or cuckoos."
-    },
-    {
-     "m": "s",
-     "ref": "4:24",
-     "text": "Tiphsah, on the Euphrates River, means “crossing.”"
-    },
-    {
-     "m": "t",
-     "ref": "4:24",
-     "text": "Gaza was the southernmost Philistine city on the coast."
-    },
-    {
-     "m": "u",
-     "ref": "4:25",
-     "text": "Dan, in the far north, means “judge.” Beersheba, in the far south, means “well of seven” or “well of the oath” (Genesis 21:31)."
-    },
-    {
-     "m": "v",
      "ref": "4:26",
-     "text": "Some Hebrew copies and 2 Chronicles 9:25 say “four thousand.” The Septuagint addition says “forty thousand mares.”"
-    },
-    {
-     "m": "w",
-     "ref": "4:29",
-     "text": "Hebrew “breadth of heart.”"
-    },
-    {
-     "m": "x",
-     "ref": "4:32",
-     "text": "The Septuagint says “five thousand.”"
+     "text": "The WLC gives forty thousand stalls here; the parallel in 2 Chronicles 9:25 gives four thousand. The wording of Kings is retained."
     }
-   ],
-   "subheads": {
-    "1": "Solomon’s Officials",
-    "7": "The Twelve Food Officers",
-    "20": "Solomon’s Kingdom Thrives",
-    "29": "Solomon’s Great Wisdom"
-   }
+   ]
   },
   {
    "n": 5,
    "paras": [
     1,
-    7,
-    13
+    2,
+    9,
+    14,
+    17
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Hiram{a} was the king of Tyre,{b} and he had loved David all his life. Hearing that Solomon had been anointed to rule after his father, he sent messengers to him."
+     "text": "Hiram king of Tyre sent his servants to Solomon when he heard that Solomon had been anointed king in his father’s place. Hiram had always been a friend to David.{a}"
     },
     {
      "v": 2,
-     "text": "Solomon sent this message back to Hiram:"
+     "text": "Solomon sent word to Hiram:"
     },
     {
      "v": 3,
-     "text": "“My father David wanted to build a house for Yahweh his God, but he never could. Wars on every side kept him busy, until Yahweh made his enemies his footstool."
+     "text": "“You know that my father David couldn’t build a house for the name of Yahweh his God because war surrounded him, until Yahweh put his enemies under my feet.{b}"
     },
     {
      "v": 4,
-     "text": "But now Yahweh my God has given me peace all around. I have no opponents and no disasters to face."
+     "text": "But now Yahweh my God has given me rest on all sides. I have neither an adversary nor a disaster to face."
     },
     {
      "v": 5,
-     "text": "So I plan to build a house for the name of Yahweh my God, which is what Yahweh told my father David. He said, ‘Your son, whom I will place on your throne to follow you, is the one who will build a house for my name.’"
+     "text": "So I intend to build a house for the name of Yahweh my God, as Yahweh told my father David: ‘Your son, whom I will put on your throne in your place, will build the house for my name.’"
     },
     {
      "v": 6,
-     "text": "Please give the order, then, to have cedar trees cut for me in Lebanon. My workers will join yours, and I will pay your workers whatever wages you set. You know well that no one among my people can cut timber as skillfully as the Sidonians.”"
+     "text": "Now give orders to cut cedars from Lebanon for me. My servants will work with yours, and I will pay your servants whatever wages you name. You know we have no one who can cut timber like the Sidonians.”"
     },
     {
      "v": 7,
-     "text": "Hiram was overjoyed when Solomon’s message reached him. “Praise Yahweh today!” he said. “To rule this great nation, he has given David a son with wisdom.”"
+     "text": "When Hiram heard Solomon’s words, he was overjoyed. He said, “Blessed be Yahweh today, who has given David a wise son to rule this great people!”"
     },
     {
      "v": 8,
-     "text": "He sent this answer to Solomon: “I received your request. I will supply all the cedar and cypress logs you want."
+     "text": "Hiram sent word to Solomon: “I have heard your message. I will supply all the cedar and cypress timber you want."
     },
     {
      "v": 9,
-     "text": "My men will carry the logs from Lebanon to the coast. I will tie them together as rafts and float them along the sea to any shore you pick. There they will be untied, and your men can pick them up. In return, please provide food for my royal household.”"
+     "text": "My servants will bring it down from Lebanon to the sea. I will have it made into rafts and floated by sea to the place you name. I will have it taken apart there, and you can collect it. In return you can supply food for my household.”"
     },
     {
      "v": 10,
-     "text": "So Hiram kept Solomon supplied with all the cedar and cypress he wanted."
+     "text": "Hiram gave Solomon all the cedar and cypress timber he wanted."
     },
     {
      "v": 11,
-     "text": "In return, Solomon sent Hiram about 120,000 bushels{c} of wheat to feed his household, plus about 1,200 gallons{d} of pure olive oil. Solomon did this every year."
+     "text": "Solomon gave Hiram twenty thousand cors of wheat to feed his household and twenty cors of oil from beaten olives. Solomon gave him this year after year.{c}"
     },
     {
      "v": 12,
-     "text": "Just as Yahweh had promised, he made Solomon wise. Hiram and Solomon stayed at peace and signed a treaty together."
+     "text": "Yahweh gave Solomon wisdom, as he had promised. There was peace between Hiram and Solomon, and the two made a treaty."
     },
     {
      "v": 13,
-     "text": "King Solomon drafted thirty thousand workers from all over Israel."
+     "text": "King Solomon levied forced labor from all Israel. The levy numbered thirty thousand men."
     },
     {
      "v": 14,
-     "text": "They went to Lebanon in shifts of ten thousand each month, then spent two months back home before the next trip. Adoniram was the manager of the crews."
+     "text": "He sent them to Lebanon in shifts of ten thousand a month. They spent one month in Lebanon and two months at home. Adoniram supervised the levy."
     },
     {
      "v": 15,
-     "text": "Solomon also had seventy thousand men who carried loads and eighty thousand who cut stone in the hills."
+     "text": "Solomon had seventy thousand laborers to carry loads and eighty thousand stonecutters in the hills,"
     },
     {
      "v": 16,
-     "text": "In addition he had 3,300 foremen over the project, who supervised the workers.{e}"
+     "text": "besides the officials who supervised Solomon’s work, thirty-three hundred men in charge of those doing the work."
     },
     {
      "v": 17,
-     "text": "The king ordered the workers to cut huge, costly blocks of stone, so that the foundation of the house could be laid with shaped stone."
+     "text": "At the king’s command they quarried large, fine stones, cut stones for the house’s foundation."
     },
     {
      "v": 18,
-     "text": "Solomon’s builders, Hiram’s builders, and men from Gebal{f} cut the stones and prepared the timber. In this way they got the materials ready to build the house.{g}"
+     "text": "Solomon’s builders, Hiram’s builders, and men from Gebal cut them and prepared the timber and stone for building the house."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "5:1",
-     "text": "Hiram is a short form of Ahiram, “my brother is lifted up.” Hebrew Bibles number 5:1-18 as 5:15-32."
+     "text": "Reader 5:1 is WLC 5:15. The remaining verses in the chapter follow the same offset. Tyre was a Phoenician coastal city; Hiram also appears in 2 Samuel 5:11."
     },
     {
      "m": "b",
-     "ref": "5:1",
-     "text": "Tyre means “rock.” It was an island fortress off the coast of Phoenicia."
+     "ref": "5:3",
+     "text": "The WLC’s traditional reading is ‘my feet’; the written form is ‘his feet.’ The change of speaker reference is retained rather than harmonized."
     },
     {
      "m": "c",
      "ref": "5:11",
-     "text": "Hebrew “twenty thousand cors.” A cor is about 6 bushels (220 liters), so about 4,400,000 liters. The size of a cor is not certain."
-    },
-    {
-     "m": "d",
-     "ref": "5:11",
-     "text": "Hebrew “twenty cors.” For liquids a cor was about 60 gallons (220 liters), so about 4,400 liters. The Septuagint says “twenty thousand baths” (compare 2 Chronicles 2:10), which is about 120,000 gallons."
-    },
-    {
-     "m": "e",
-     "ref": "5:16",
-     "text": "The Septuagint says “three thousand six hundred,” as 2 Chronicles 2:18 does."
-    },
-    {
-     "m": "f",
-     "ref": "5:18",
-     "text": "Gebal (also called Byblos) was a Phoenician city north of Sidon. The name means “border” or “mountain.”"
-    },
-    {
-     "m": "g",
-     "ref": "5:18",
-     "text": "The Septuagint adds “for three years.” It also moves verse 17 to the start of chapter 6."
+     "text": "A cor is a large ancient measure. Here the WLC uses the same unit for the oil as for the wheat. It describes the oil as produced by beating olives."
     }
-   ],
-   "subheads": {
-    "1": "Solomon Asks Hiram for Timber",
-    "13": "Solomon’s Work Crews"
-   }
+   ]
   },
   {
    "n": 6,
