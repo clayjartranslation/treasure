@@ -2,7 +2,7 @@
  "id": "1-chronicles",
  "name": "1 Chronicles",
  "division": "Old Testament",
- "sourceNote": "1 Chronicles reader 1–20: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Chr.xml. This verified translation covers WLC chapters 1–20, in 682 existing reader records. WLC 5:1–26 stays at reader 5:1–26; WLC 5:27–41 corresponds to reader 6:1–15, and WLC 6:1–66 to reader 6:16–81. WLC 12:4–5 are retained together at reader 12:4; WLC 12:6–41 maps to reader 12:5–40. Other verified source and reader coordinates agree. The source workflow for reader chapters 21–29 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "1 Chronicles reader 1–25: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Chr.xml. This verified translation covers WLC chapters 1–25, in 825 existing reader records. WLC 5:1–26 stays at reader 5:1–26; WLC 5:27–41 corresponds to reader 6:1–15, and WLC 6:1–66 to reader 6:16–81. WLC 12:4–5 are retained together at reader 12:4; WLC 12:6–41 maps to reader 12:5–40. Other verified source and reader coordinates agree. The source workflow for reader chapters 26–29 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -126,6 +126,31 @@
    {
     "source": "20:1–8",
     "reader": "20:1–8",
+    "verseOffset": 0
+   },
+   {
+    "source": "21:1–30",
+    "reader": "21:1–30",
+    "verseOffset": 0
+   },
+   {
+    "source": "22:1–19",
+    "reader": "22:1–19",
+    "verseOffset": 0
+   },
+   {
+    "source": "23:1–32",
+    "reader": "23:1–32",
+    "verseOffset": 0
+   },
+   {
+    "source": "24:1–31",
+    "reader": "24:1–31",
+    "verseOffset": 0
+   },
+   {
+    "source": "25:1–31",
+    "reader": "25:1–31",
     "verseOffset": 0
    }
   ]
@@ -3784,193 +3809,157 @@
     1,
     7,
     9,
-    14,
+    13,
+    15,
     18,
+    21,
+    25,
     28
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Satan rose up to attack Israel. He stirred up David to take a count of the Israelites.{a}"
+     "text": "An adversary rose against Israel and incited David to count the people of Israel.{a}"
     },
     {
      "v": 2,
-     "text": "So David gave an order to Joab and the army leaders. “Travel the whole land, from Beersheba up to Dan, and number Israel,” he said. “Bring the total back to me. I want to learn how large it is.”{b}"
+     "text": "David told Joab and the leaders of the people, “Go count Israel from Beersheba to Dan. Bring me the results so I know how many people there are.”"
     },
     {
      "v": 3,
-     "text": "Joab objected. “May Yahweh make his people grow a hundred times larger than they are now! Your Majesty, every one of them already serves you. What is your reason for this? It will only make Israel guilty.”"
+     "text": "Joab replied, “May Yahweh add a hundred times as many to his people! My lord the king, aren’t they all your servants? Why do you want this? Why bring guilt on Israel?”"
     },
     {
      "v": 4,
-     "text": "Still, the king would not change his mind, and Joab had to give in. So Joab left and traveled all over Israel. Then he came back to Jerusalem."
+     "text": "But the king’s order prevailed over Joab. He went throughout Israel and returned to Jerusalem."
     },
     {
      "v": 5,
-     "text": "He gave David the totals. In all Israel there were 1,100,000 men who could fight with swords. In Judah there were 470,000.{c}"
+     "text": "Joab gave David the census totals: one million one hundred thousand men in Israel who could draw the sword, and four hundred seventy thousand in Judah who could draw the sword."
     },
     {
      "v": 6,
-     "text": "But Joab left out the tribes of Levi and Benjamin, because he hated the king’s order.{d}"
+     "text": "He did not count Levi and Benjamin among them, because the king’s order was abhorrent to him."
     },
     {
      "v": 7,
-     "text": "God was not pleased with what David had done, so he punished Israel."
+     "text": "God saw this as wrong and struck Israel."
     },
     {
      "v": 8,
-     "text": "Then David prayed to God, “What I did was a great sin. Please forgive me, your servant. I have been a complete fool.”"
+     "text": "David said to God, “I have sinned greatly by doing this. Please take away your servant’s guilt, for I have acted very foolishly.”"
     },
     {
      "v": 9,
-     "text": "Yahweh gave a message to Gad, the prophet who served David.{e}"
+     "text": "Yahweh spoke to Gad, David’s seer:"
     },
     {
      "v": 10,
-     "text": "“Go and tell David that Yahweh says this,” God said. “‘I am giving you three choices. Pick one, and I will do it to you.’”"
+     "text": "“Go speak to David. Tell him, ‘This is what Yahweh says: I lay three choices before you. Choose one, and I will do it to you.’”"
     },
     {
      "v": 11,
-     "text": "Gad went to David and told him, “Yahweh says, ‘Make your choice."
+     "text": "Gad came to David and told him, “This is what Yahweh says: Make your choice."
     },
     {
      "v": 12,
-     "text": "You may have three years without enough food. Or you may run from your enemies for three months, while their swords catch up with you. Or you may have three days of Yahweh’s own sword. That would be a terrible sickness spreading through the land, with Yahweh’s angel bringing death everywhere in Israel.’ Now think it over. What answer should I take back to the One who sent me?”{f}"
+     "text": "Three years of famine, or three months of being swept away before your enemies while their sword overtakes you, or three days of Yahweh’s sword, with plague in the land and Yahweh’s messenger bringing destruction throughout Israel. Now decide what answer I should take back to the one who sent me.”"
     },
     {
      "v": 13,
-     "text": "“I am in deep trouble,” David answered. “Let me fall into Yahweh’s hands, because his mercy is very great. Don’t let me fall into human hands.”"
+     "text": "David told Gad, “I am in great distress. Please let me fall into Yahweh’s hand, because his compassion is very great. Do not let me fall into human hands.”"
     },
     {
      "v": 14,
-     "text": "So Yahweh sent a deadly sickness on Israel, and 70,000 Israelite men died."
+     "text": "Yahweh sent a plague upon Israel, and seventy thousand people of Israel fell."
     },
     {
      "v": 15,
-     "text": "God also sent an angel toward Jerusalem to wipe it out. But the moment the angel began, Yahweh saw it and felt sorry about the suffering. “Stop! It is enough,” he told the destroying angel. “Lower your hand.” At that moment the angel of Yahweh stood beside the threshing floor of Ornan, a Jebusite man.{g}"
+     "text": "God sent a messenger to Jerusalem to destroy it. As destruction was underway, Yahweh saw it and relented concerning the disaster. He said to the destroying messenger, “Enough. Stay your hand now.” Yahweh’s messenger was standing by the threshing floor of Ornan the Jebusite."
     },
     {
      "v": 16,
-     "text": "David looked up and saw the angel of Yahweh standing in the air between the earth and the sky. The angel held a sword in his hand, reaching out over Jerusalem. Then David and the leaders, all dressed in rough cloth to show their sorrow, bowed with their faces to the ground.{h}"
+     "text": "David looked up and saw Yahweh’s messenger standing between earth and heaven, his drawn sword extended over Jerusalem. David and the elders, clad in sackcloth, fell facedown."
     },
     {
      "v": 17,
-     "text": "David cried out to God, “I’m the one who gave the order to count the people! I’m the one who sinned and did evil. These people are like innocent sheep. What did they ever do? Yahweh my God, punish me and my family, not your people. Stop this sickness from killing them.”"
+     "text": "David said to God, “Wasn’t I the one who ordered the people counted? I sinned; I did this wrong. But these sheep, what have they done? Yahweh my God, lay your hand on me and on my father’s household, not upon your people with the plague.”"
     },
     {
      "v": 18,
-     "text": "Then the angel of Yahweh told Gad to give David a message. David was to go up to Ornan’s threshing floor and build an altar to Yahweh there."
+     "text": "Yahweh’s messenger told Gad to tell David to go up and build an altar to Yahweh on the threshing floor of Ornan the Jebusite."
     },
     {
      "v": 19,
-     "text": "So David went, just as Gad had told him to do in Yahweh’s name."
+     "text": "David went up as Gad had told him in Yahweh’s name."
     },
     {
      "v": 20,
-     "text": "Ornan was busy threshing wheat. He turned and saw the angel, and his four sons who were with him ran and hid.{i}"
+     "text": "Ornan turned and saw the messenger. His four sons, who were with him, hid. Ornan had been threshing wheat.{b}"
     },
     {
      "v": 21,
-     "text": "Then David came toward Ornan. When Ornan saw him, he left the threshing floor and bowed down low in front of David with his face touching the ground."
+     "text": "When David approached, Ornan looked out and saw him. He left the threshing floor and bowed to David with his face to the ground."
     },
     {
      "v": 22,
-     "text": "“Sell me this spot where you thresh grain,” David told him, “so that I may put up an altar for Yahweh here. I will pay you everything it is worth. Then the sickness that is killing the people will stop.”"
+     "text": "David told Ornan, “Give me the threshing-floor site so I can build an altar to Yahweh here. Give it to me for the full price, so the plague on the people may stop.”"
     },
     {
      "v": 23,
-     "text": "Ornan told David, “It’s yours, my lord the king! Do whatever you think is best. Look, I’ll give you the oxen for the burnt offerings. Here are the wooden threshing boards to burn, and the wheat for the grain offering. I’m giving you all of it.”"
+     "text": "Ornan told David, “Take it. Let my lord the king do what seems best. I give the oxen for burnt offerings, the threshing sledges for wood, and the wheat for a grain offering. I give it all.”"
     },
     {
      "v": 24,
-     "text": "King David refused. “No, I must pay you all that it’s worth. I won’t take something that belongs to you and give it to Yahweh. I won’t offer him a burnt offering that cost me nothing.”"
+     "text": "King David replied, “No. I will buy it at full price. I will not take what is yours for Yahweh or present a burnt offering that costs me nothing.”"
     },
     {
      "v": 25,
-     "text": "For the site, David handed Ornan gold weighing about 15 pounds.{j}"
+     "text": "David paid Ornan six hundred shekels of gold by weight for the site.{c}"
     },
     {
      "v": 26,
-     "text": "David built an altar to Yahweh there. He sacrificed burnt offerings and peace offerings and called on Yahweh. Yahweh answered him by sending fire down from heaven onto the altar for burnt offerings.{k}"
+     "text": "David built an altar to Yahweh there and offered burnt offerings and fellowship offerings. He called on Yahweh, who answered him with fire from heaven upon the altar of burnt offering."
     },
     {
      "v": 27,
-     "text": "Then Yahweh gave the angel an order, and the angel slid his sword back into its holder."
+     "text": "Then Yahweh spoke to the messenger, and the messenger returned his sword to its sheath."
     },
     {
      "v": 28,
-     "text": "David saw that Yahweh had answered his prayer at the threshing floor of Ornan the Jebusite. So from then on he offered sacrifices there."
+     "text": "When David saw that Yahweh had answered him at the threshing floor of Ornan the Jebusite, he sacrificed there."
     },
     {
      "v": 29,
-     "text": "At that time Yahweh’s holy tent, which Moses had made in the desert, stood on the hilltop shrine at Gibeon, along with the altar for burnt offerings."
+     "text": "At that time Yahweh’s dwelling that Moses had made in the wilderness and the altar of burnt offering were at the high place in Gibeon."
     },
     {
      "v": 30,
-     "text": "But David could not go there to ask God what to do. He was too frightened of the sword of Yahweh’s angel."
+     "text": "But David could not go before it to seek God, because Yahweh’s messenger’s sword had terrified him."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "21:1",
-     "text": "Verses 1-27 are much like 2 Samuel 24:1-25. 2 Samuel 24:1 says Yahweh was angry with Israel and stirred David against them. The Hebrew word satan can be a name or can mean “an enemy.”"
+     "text": "The Hebrew satan means an adversary and appears here without the article. It may be read as a designation or as the name Satan; this draft retains the ordinary sense."
     },
     {
      "m": "b",
-     "ref": "21:2",
-     "text": "Beersheba means “well of seven” or “well of the promise.” Dan means “judge.”"
+     "ref": "21:20",
+     "text": "The Hebrew has ‘the messenger’ in this verse. It is not silently replaced with David, who appears in the next verse."
     },
     {
      "m": "c",
-     "ref": "21:5",
-     "text": "2 Samuel 24:9 gives 800,000 for Israel and 500,000 for Judah. The two counts may have been taken in different ways."
-    },
-    {
-     "m": "d",
-     "ref": "21:6",
-     "text": "Compare Numbers 1:47-49."
-    },
-    {
-     "m": "e",
-     "ref": "21:9",
-     "text": "Gad means “good fortune.”"
-    },
-    {
-     "m": "f",
-     "ref": "21:12",
-     "text": "2 Samuel 24:13 says “seven years.” The Septuagint of Samuel says “three years,” as here."
-    },
-    {
-     "m": "g",
-     "ref": "21:15",
-     "text": "Ornan is called Araunah in 2 Samuel 24:16. The name may mean “lord.”"
-    },
-    {
-     "m": "h",
-     "ref": "21:16",
-     "text": "An old Dead Sea Scroll copy of 2 Samuel has a verse like this at 2 Samuel 24:16. Rough cloth here is sackcloth, worn when people mourned."
-    },
-    {
-     "m": "i",
-     "ref": "21:20",
-     "text": "2 Samuel 24:20 says only that Araunah saw the king and his officials coming."
-    },
-    {
-     "m": "j",
      "ref": "21:25",
-     "text": "The Hebrew says “600 shekels of gold.” 2 Samuel 24:24 says David paid 50 shekels of silver, about 1 1/4 pounds, for the threshing floor and the oxen. Chronicles speaks of the whole site where the temple would later stand."
-    },
-    {
-     "m": "k",
-     "ref": "21:26",
-     "text": "See Leviticus 9:24 and 1 Kings 18:38."
+     "text": "Chronicles names six hundred shekels of gold for the site. The related account in 2 Samuel 24:24 describes a different sum and identifies the threshing floor and oxen."
     }
    ],
    "subheads": {
-    "1": "David Counts His Fighting Men",
-    "7": "God Punishes Israel",
-    "18": "David Buys Ornan’s Threshing Floor"
+    "1": "David Orders a Census",
+    "7": "David Confesses His Sin",
+    "14": "The Plague and the Threshing Floor",
+    "22": "David Buys the Site"
    }
   },
   {
@@ -3979,789 +3968,587 @@
     1,
     2,
     6,
+    11,
     17
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then David announced, “Right here is where the house of Yahweh God will stand. Here is where Israel’s altar for burnt offerings will be.”{a}"
+     "text": "David said, “Here is the house of Yahweh God, and here is the altar of burnt offering for Israel.”"
     },
     {
      "v": 2,
-     "text": "David gave orders to bring together all the foreigners living in Israel. He put some of them to work as stonecutters, shaping blocks of stone for building God’s house."
+     "text": "David ordered the resident foreigners in Israel gathered and assigned stonecutters to prepare dressed stones for building God’s house."
     },
     {
      "v": 3,
-     "text": "He stored up large amounts of iron to make nails and hinges for the gate doors. He also stored up so much bronze that no one could weigh it all,"
+     "text": "He provided plenty of iron for nails for the gate doors and for fittings, and more bronze than could be weighed."
     },
     {
      "v": 4,
-     "text": "and cedar beams past counting, since boatloads of cedar kept arriving for David from Sidon and Tyre.{b}"
+     "text": "He provided cedar logs beyond counting, for the Sidonians and Tyrians had brought a great quantity of cedar to David."
     },
     {
      "v": 5,
-     "text": "David said to himself, “My son Solomon is young and has little experience. But the house we build for Yahweh must be wonderful beyond words. It must be famous and admired in every land. So I will get everything ready for it now.” That is why David made such huge preparations before he died."
+     "text": "David said, “My son Solomon is young and inexperienced, and the house to be built for Yahweh must be magnificent, known and honored throughout the lands. I will make preparations for it.” So he made extensive preparations before he died."
     },
     {
      "v": 6,
-     "text": "Then David sent for his son Solomon. He gave him the job of building a house for Yahweh, Israel’s God."
+     "text": "He summoned his son Solomon and charged him to build a house for Yahweh, the God of Israel."
     },
     {
      "v": 7,
-     "text": "“My son,” David told Solomon, “I wanted with all my heart to build a temple to honor the name of Yahweh my God."
+     "text": "David told Solomon, “My son, I had intended to build a house for the name of Yahweh my God."
     },
     {
      "v": 8,
-     "text": "But Yahweh told me, ‘You have killed many people and fought many great wars. Because of all the blood I have watched you spill on the earth, the house for my name will not be built by you."
+     "text": "But Yahweh’s word came to me: ‘You have shed much blood and fought great wars. You will not build a house for my name, because you have shed much blood on the earth before me."
     },
     {
      "v": 9,
-     "text": "Instead, a son will be born to you who will live in calm and rest. I will keep his enemies around him from troubling him. Solomon will be his name, and during his reign I will grant Israel peace and quiet.{c}"
+     "text": "A son will be born to you. He will be a man of rest, and I will give him rest from all the enemies around him. His name will be Solomon, and in his days I will give Israel peace and quiet.{a}"
     },
     {
      "v": 10,
-     "text": "That son will build a house for my name. I will treat him as my own child, and he will have me as his Father. I will make his royal throne over Israel last forever.’"
+     "text": "He will build a house for my name. He will be my son and I will be his father, and I will establish his royal throne over Israel forever.’"
     },
     {
      "v": 11,
-     "text": "Now, my son, I pray that Yahweh will be with you. I pray that you will succeed and build the house of Yahweh your God, just as he said you would."
+     "text": "Now, my son, may Yahweh be with you, and may you succeed in building the house of Yahweh your God, as he has spoken concerning you."
     },
     {
      "v": 12,
-     "text": "May Yahweh give you good sense and understanding when he puts you in charge of Israel. Then you will obey the teaching of Yahweh your God."
+     "text": "May Yahweh give you discretion and understanding when he puts you in charge of Israel, so that you keep the instruction of Yahweh your God."
     },
     {
      "v": 13,
-     "text": "If you carefully follow the rules and laws Yahweh gave Moses for Israel, you will succeed. Be brave and strong! Don’t be afraid, and don’t lose heart."
+     "text": "Then you will succeed if you are careful to carry out the statutes and ordinances Yahweh gave Moses for Israel. Be strong and courageous. Don’t be afraid or dismayed."
     },
     {
      "v": 14,
-     "text": "Look, I have worked hard to get things ready for Yahweh’s house. I have put aside gold, about 3,750 tons of it, and silver, about 37,500 tons.{d} The bronze and iron are too heavy to weigh. I have stored up wood and stone too, and you can add more."
+     "text": "With great effort I have prepared for Yahweh’s house a hundred thousand talents of gold and a million talents of silver, with bronze and iron beyond weighing because there is so much. I have provided timber and stone, and you can add to them.{b}"
     },
     {
      "v": 15,
-     "text": "You have plenty of workers: men who cut stone, men who build with stone and wood, and experts in every kind of skill."
+     "text": "You have many workers, quarrymen, stoneworkers, carpenters, and people skilled in every kind of work."
     },
     {
      "v": 16,
-     "text": "You have more gold, silver, bronze and iron than anyone can count. So get started, and may Yahweh be with you!”"
+     "text": "There is no counting those skilled in gold, silver, bronze, and iron. Get up and get to work, and may Yahweh be with you.”"
     },
     {
      "v": 17,
-     "text": "Next, David commanded every leader in Israel to give Solomon their help."
+     "text": "David ordered all Israel’s leaders to help his son Solomon:"
     },
     {
      "v": 18,
-     "text": "“Isn’t Yahweh your God beside you?” he asked. “All around you, he has brought rest from war. He let me defeat the people who lived in this land. Now the land lies conquered before Yahweh and his people."
+     "text": "“Isn’t Yahweh your God with you? Hasn’t he given you rest on every side? He handed over the inhabitants of the land to me, and the land has been subdued before Yahweh and his people."
     },
     {
      "v": 19,
-     "text": "So now, give your whole heart and soul to following Yahweh your God. Get to work and build the holy place of Yahweh God. Then bring in the ark of Yahweh’s covenant and the holy objects that belong to God. Put them in the house built to honor Yahweh’s name.”"
+     "text": "Now set your heart and your whole being on seeking Yahweh your God. Get up and build the sanctuary of Yahweh God, so you can bring the ark of Yahweh’s covenant and God’s sacred vessels into the house built for Yahweh’s name.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "22:1",
-     "text": "This verse names Ornan’s threshing floor as the place for the temple. Compare 2 Chronicles 3:1."
+     "ref": "22:9",
+     "text": "The name Solomon echoes the Hebrew word for peace. The promise separately speaks of rest and quiet."
     },
     {
      "m": "b",
-     "ref": "22:4",
-     "text": "Sidon means “fishing.” Tyre means “rock.”"
-    },
-    {
-     "m": "c",
-     "ref": "22:9",
-     "text": "The Hebrew name Solomon, Shelomoh, sounds like shalom, the word for “peace.”"
-    },
-    {
-     "m": "d",
      "ref": "22:14",
-     "text": "The Hebrew says “100,000 talents of gold and 1,000,000 talents of silver.” These numbers are huge and may be meant to show how much there was. Compare 29:4, 7."
+     "text": "The Hebrew describes David’s effort or hardship and gives the large figures as written. A talent was a unit of weight."
     }
    ],
    "subheads": {
-    "2": "David Prepares to Build the Temple",
-    "6": "David’s Charge to Solomon",
-    "17": "David’s Charge to the Leaders"
+    "1": "David Prepares for Yahweh’s House",
+    "6": "David Charges Solomon",
+    "17": "David Charges Israel’s Leaders"
    }
   },
   {
    "n": 23,
    "paras": [
     1,
-    7,
+    6,
     12,
     21,
-    24
+    24,
+    28
    ],
    "verses": [
     {
      "v": 1,
-     "text": "When David had grown very old and had lived a long, full life, he put his son Solomon on the throne as Israel’s king.{a}"
+     "text": "David had grown old and was full of years. He made his son Solomon king over Israel."
     },
     {
      "v": 2,
-     "text": "He called together all of Israel’s leaders, along with the priests and the Levites."
+     "text": "He gathered all Israel’s leaders, the priests, and the Levites."
     },
     {
      "v": 3,
-     "text": "Every Levite man aged thirty or more was counted one by one. There were 38,000 in all.{b}"
+     "text": "The Levites thirty years old and above were counted. The total, man by man, was thirty-eight thousand."
     },
     {
      "v": 4,
-     "text": "David said, “Out of these, 24,000 will direct the work at Yahweh’s house. Six thousand more will act as officers and as judges for the people."
+     "text": "Of these, twenty-four thousand were to supervise the work of Yahweh’s house, and six thousand were to be officers and judges."
     },
     {
      "v": 5,
-     "text": "Gate duty will go to 4,000 of them. The last 4,000 will praise Yahweh, playing the instruments I have made for worship.”{c}"
+     "text": "Four thousand were to be gatekeepers, and four thousand were to praise Yahweh with the instruments David said he had made for praise."
     },
     {
      "v": 6,
-     "text": "David split the Levites into groups following the families of Levi’s three sons, Gershon, Kohath and Merari."
+     "text": "David divided them into groups by the sons of Levi: Gershon, Kohath, and Merari."
     },
     {
      "v": 7,
-     "text": "From Gershon came the families of Ladan and Shimei.{d}"
+     "text": "The Gershonites were Ladan and Shimei."
     },
     {
      "v": 8,
-     "text": "Ladan had three sons. Jehiel was the oldest, then came Zetham and Joel.{e}"
+     "text": "Ladan’s sons were Jehiel the chief, Zetham, and Joel, three in all."
     },
     {
      "v": 9,
-     "text": "From Shimei came three sons, Shelomoth, Haziel and Haran. Each of these men led one of Ladan’s family groups.{f}"
+     "text": "Shimei’s sons were Shelomith, Haziel, and Haran, three in all. These were the heads of Ladan’s ancestral houses.{a}"
     },
     {
      "v": 10,
-     "text": "Shimei also had four other sons: Jahath, Zina, Jeush and Beriah.{g}"
+     "text": "Shimei’s sons were Jahath, Zina, Jeush, and Beriah, four in all."
     },
     {
      "v": 11,
-     "text": "Jahath was first, and Zizah was second. Since Jeush and Beriah had only a few sons, their two families were joined and given a single task.{h}"
+     "text": "Jahath was the chief and Zizah the second. Jeush and Beriah did not have many sons, so they were counted together as one ancestral house.{b}"
     },
     {
      "v": 12,
-     "text": "Born to Kohath were four boys: Amram, Izhar, Hebron and Uzziel."
+     "text": "Kohath’s sons were Amram, Izhar, Hebron, and Uzziel, four in all."
     },
     {
      "v": 13,
-     "text": "Two sons were born to Amram, Aaron and Moses. Aaron and his descendants were set apart for all time to care for the most holy things. They were to burn incense to Yahweh, to serve him, and to speak blessings in his name forever."
+     "text": "Amram’s sons were Aaron and Moses. Aaron was set apart to consecrate the most holy things, he and his sons forever, to burn offerings before Yahweh, minister to him, and bless in his name forever.{c}"
     },
     {
      "v": 14,
-     "text": "Moses was a man of God, yet his sons were simply listed with the rest of Levi’s tribe."
+     "text": "The sons of Moses, the man of God, were registered with the tribe of Levi."
     },
     {
      "v": 15,
-     "text": "Moses had two sons, Gershom and Eliezer."
+     "text": "Moses’ sons were Gershom and Eliezer."
     },
     {
      "v": 16,
-     "text": "Shebuel was the leader of Gershom’s descendants.{i}"
+     "text": "Of Gershom’s sons, Shebuel was the chief."
     },
     {
      "v": 17,
-     "text": "Rehabiah was the leader of Eliezer’s descendants. Eliezer had no other sons, but Rehabiah had a great many.{j}"
+     "text": "Of Eliezer’s sons, Rehabiah was the chief. Eliezer had no other sons, but Rehabiah’s descendants became very numerous."
     },
     {
      "v": 18,
-     "text": "Shelomith led the family of Izhar.{k}"
+     "text": "Of Izhar’s sons, Shelomith was the chief."
     },
     {
      "v": 19,
-     "text": "In Hebron’s family, Jeriah was the head. After him came Amariah, then Jahaziel, then Jekameam.{l}"
+     "text": "Hebron’s sons were Jeriah the chief, Amariah second, Jahaziel third, and Jekameam fourth."
     },
     {
      "v": 20,
-     "text": "In Uzziel’s family, Micah was first and Isshiah was second.{m}"
+     "text": "Uzziel’s sons were Micah the chief and Isshiah second."
     },
     {
      "v": 21,
-     "text": "Merari had two sons, Mahli and Mushi. Mahli’s two sons were Eleazar and Kish."
+     "text": "Merari’s sons were Mahli and Mushi. Mahli’s sons were Eleazar and Kish."
     },
     {
      "v": 22,
-     "text": "When Eleazar died, he left only daughters and no sons. They married their cousins, Kish’s sons."
+     "text": "Eleazar died without sons, leaving only daughters. Their kinsmen, the sons of Kish, married them."
     },
     {
      "v": 23,
-     "text": "Mushi had three sons: Mahli, Eder and Jeremoth.{n}"
+     "text": "Mushi’s sons were Mahli, Eder, and Jeremoth, three in all."
     },
     {
      "v": 24,
-     "text": "Those were the descendants of Levi, listed by families. They were the family leaders, with each name counted and written down. Every one of them, aged twenty and up, worked to serve at Yahweh’s house.{o}"
+     "text": "These were Levi’s descendants by their ancestral houses, the family heads and those registered by name, one by one. They did the work of serving in Yahweh’s house from twenty years old and above.{d}"
     },
     {
      "v": 25,
-     "text": "David had said, “Yahweh, Israel’s God, has given his people rest. Jerusalem will be his home for all time."
+     "text": "For David had said, “Yahweh, the God of Israel, has given rest to his people, and he dwells in Jerusalem forever."
     },
     {
      "v": 26,
-     "text": "So the Levites won’t have to carry the holy tent or the things used in its worship anymore.”"
+     "text": "The Levites no longer need to carry the dwelling and all its utensils for service.”"
     },
     {
      "v": 27,
-     "text": "Following David’s final instructions, the Levites aged twenty and older were counted."
+     "text": "According to David’s final instructions, the Levites counted were those twenty years old and older."
     },
     {
      "v": 28,
-     "text": "Their job was to help Aaron’s descendants as they served at Yahweh’s house. They took care of the courtyards and side rooms, kept all the holy things clean, and did any other work needed at God’s house."
+     "text": "Their duty was to assist Aaron’s descendants in serving at Yahweh’s house, looking after the courts, the rooms, the purification of all sacred things, and the work of service in God’s house."
     },
     {
      "v": 29,
-     "text": "They were in charge of the holy bread set out in rows, the fine flour for grain offerings, and the thin bread made without yeast. They took care of the baked offerings and the offerings mixed with oil. They also checked every measure of amount and size."
+     "text": "They cared for the bread laid in rows, the fine flour for the grain offering, the unleavened wafers, the food prepared on a griddle or mixed for offerings, and every measure of capacity and size."
     },
     {
      "v": 30,
-     "text": "Each morning they stood up to thank and praise Yahweh, and they did the same again each evening."
+     "text": "They stood every morning to thank and praise Yahweh, and did the same in the evening."
     },
     {
      "v": 31,
-     "text": "They helped whenever burnt offerings were brought to Yahweh on Sabbath days, at the new moon celebrations, and at the other feasts. A set number of them served before Yahweh at all times."
+     "text": "They also served when burnt offerings were made to Yahweh on Sabbaths, new moons, and appointed festivals, in the prescribed numbers, regularly before Yahweh."
     },
     {
      "v": 32,
-     "text": "So they took care of the tent where God met his people and the holy place. They also assisted Aaron’s family, their own relatives, in the work of Yahweh’s house."
+     "text": "So they kept charge of the Tent of Meeting and the sanctuary and attended to their kin, Aaron’s descendants, in the service of Yahweh’s house."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "23:1",
-     "text": "Compare 1 Kings 1:1-40, which tells about a struggle over who would be king. Chronicles does not tell that story."
+     "ref": "23:9",
+     "text": "The Hebrew lists Shimei’s sons here but calls them heads of Ladan’s houses; it lists a different set of Shimei’s sons next. Both notices are retained."
     },
     {
      "m": "b",
-     "ref": "23:3",
-     "text": "Numbers 4:3 sets the starting age at thirty, and Numbers 8:24 at twenty-five. Verses 24 and 27 say twenty, as in 2 Chronicles 31:17 and Ezra 3:8. Verse 27 explains that David made this change near the end of his life."
+     "ref": "23:11",
+     "text": "The Hebrew spells the second son Zina in verse 10 and Zizah here."
     },
     {
      "m": "c",
-     "ref": "23:5",
-     "text": "The Septuagint says “that he made.”"
+     "ref": "23:13",
+     "text": "The Hebrew can refer either to Aaron being consecrated as most holy or to his being set apart to consecrate the most holy things."
     },
     {
      "m": "d",
-     "ref": "23:7",
-     "text": "Ladan is called Libni in 6:17 and Exodus 6:17."
-    },
-    {
-     "m": "e",
-     "ref": "23:8",
-     "text": "Zetham means “olive tree.”"
-    },
-    {
-     "m": "f",
-     "ref": "23:9",
-     "text": "Some think this Shimei should be Jehiel, since Shimei’s sons are listed in verse 10. Shelomoth means “peaceful.” Haziel means “God sees.”"
-    },
-    {
-     "m": "g",
-     "ref": "23:10",
-     "text": "Zina is called Zizah in verse 11."
-    },
-    {
-     "m": "h",
-     "ref": "23:11",
-     "text": "Or “one group for duty.”"
-    },
-    {
-     "m": "i",
-     "ref": "23:16",
-     "text": "Shebuel, called Shubael in 24:20, may mean “come back, O God.”"
-    },
-    {
-     "m": "j",
-     "ref": "23:17",
-     "text": "Rehabiah means “Yahweh has made room.”"
-    },
-    {
-     "m": "k",
-     "ref": "23:18",
-     "text": "Shelomith is called Shelomoth in 24:22."
-    },
-    {
-     "m": "l",
-     "ref": "23:19",
-     "text": "Jeriah means “Yahweh sees.” Jekameam means “may the people rise.”"
-    },
-    {
-     "m": "m",
-     "ref": "23:20",
-     "text": "Isshiah means “Yahweh lends.”"
-    },
-    {
-     "m": "n",
-     "ref": "23:23",
-     "text": "Eder means “flock.”"
-    },
-    {
-     "m": "o",
      "ref": "23:24",
-     "text": "See the note on verse 3."
+     "text": "Verse 3 counts Levites thirty and older; verses 24 and 27 use twenty and older. The different stated ages are kept."
     }
    ],
    "subheads": {
-    "1": "The Levites’ Work",
-    "7": "Gershon’s Family",
-    "12": "Kohath’s Family",
-    "21": "Merari’s Family",
-    "24": "The Levites’ Duties"
+    "1": "David Organizes the Levites",
+    "6": "The Levitical Families",
+    "24": "Duties of the Levites"
    }
   },
   {
    "n": 24,
    "paras": [
     1,
+    5,
     7,
-    20
+    19,
+    20,
+    26,
+    31
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Aaron’s descendants were sorted into work groups in this way. Four sons were born to Aaron: Nadab, Abihu, Eleazar and Ithamar.{a}"
+     "text": "These were the divisions of Aaron’s descendants. Aaron’s sons were Nadab, Abihu, Eleazar, and Ithamar."
     },
     {
      "v": 2,
-     "text": "The first two sons died before their father did, leaving no children behind. That left Eleazar and Ithamar to serve as priests.{b}"
+     "text": "Nadab and Abihu died before their father and had no sons, so Eleazar and Ithamar served as priests."
     },
     {
      "v": 3,
-     "text": "David divided the priests into groups for their turns of duty. Zadok, from Eleazar’s line, and Ahimelech, from Ithamar’s line, helped him.{c}"
+     "text": "David, Zadok from Eleazar’s descendants, and Ahimelech from Ithamar’s descendants divided them according to their assigned duties."
     },
     {
      "v": 4,
-     "text": "Eleazar’s family had more leaders than Ithamar’s. So they were divided like this: sixteen family leaders from Eleazar’s side and eight from Ithamar’s side."
+     "text": "More family heads were found among Eleazar’s descendants than among Ithamar’s. They were divided into sixteen ancestral heads for Eleazar and eight for Ithamar."
     },
     {
      "v": 5,
-     "text": "They used lots to divide both families fairly. That was because officials of the holy place and officials of God came from both Eleazar’s and Ithamar’s descendants."
+     "text": "They divided both groups by lot, because there were sanctuary officials and officials of God among the descendants of both Eleazar and Ithamar."
     },
     {
      "v": 6,
-     "text": "The Levite Shemaiah, son of Nethanel, was the writer who wrote down their names. The king and his officials watched, along with Zadok the priest, Ahimelech son of Abiathar, and the heads of the priest and Levite families. One family was picked from Eleazar’s side, then one from Ithamar’s side, taking turns.{d}"
+     "text": "Shemaiah son of Nethanel, a Levite and the secretary, recorded them before the king, the officials, Zadok the priest, Ahimelech son of Abiathar, and the ancestral heads of priests and Levites. An ancestral house was drawn for Eleazar, and one was drawn for Ithamar.{a}"
     },
     {
      "v": 7,
-     "text": "The first lot fell to Jehoiarib. The second fell to Jedaiah,{e}"
+     "text": "The first lot fell to Jehoiarib, the second to Jedaiah,"
     },
     {
      "v": 8,
-     "text": "the third to Harim, and the fourth to Seorim.{f}"
+     "text": "the third to Harim, the fourth to Seorim,"
     },
     {
      "v": 9,
-     "text": "Fifth came Malchijah, and sixth Mijamin.{g}"
+     "text": "the fifth to Malchijah, the sixth to Mijamin,"
     },
     {
      "v": 10,
-     "text": "Seventh came Hakkoz, and eighth Abijah.{h}"
+     "text": "the seventh to Hakkoz, the eighth to Abijah,"
     },
     {
      "v": 11,
-     "text": "Ninth came Jeshua, and tenth Shecaniah.{i}"
+     "text": "the ninth to Jeshua, the tenth to Shecaniah,"
     },
     {
      "v": 12,
-     "text": "Eleventh came Eliashib, and twelfth Jakim.{j}"
+     "text": "the eleventh to Eliashib, the twelfth to Jakim,"
     },
     {
      "v": 13,
-     "text": "Thirteenth came Huppah, and fourteenth Jeshebeab.{k}"
+     "text": "the thirteenth to Huppah, the fourteenth to Jeshebeab,"
     },
     {
      "v": 14,
-     "text": "Fifteenth came Bilgah, and sixteenth Immer.{l}"
+     "text": "the fifteenth to Bilgah, the sixteenth to Immer,"
     },
     {
      "v": 15,
-     "text": "Seventeenth came Hezir, and eighteenth Happizzez.{m}"
+     "text": "the seventeenth to Hezir, the eighteenth to Happizzez,"
     },
     {
      "v": 16,
-     "text": "Nineteenth came Pethahiah, and twentieth Jehezkel.{n}"
+     "text": "the nineteenth to Pethahiah, the twentieth to Jehezkel,"
     },
     {
      "v": 17,
-     "text": "Twenty-first came Jachin, and twenty-second Gamul.{o}"
+     "text": "the twenty-first to Jachin, the twenty-second to Gamul,"
     },
     {
      "v": 18,
-     "text": "Twenty-third came Delaiah, and twenty-fourth Maaziah.{p}"
+     "text": "the twenty-third to Delaiah, and the twenty-fourth to Maaziah."
     },
     {
      "v": 19,
-     "text": "This was the order in which they took turns going into Yahweh’s house to serve. They followed the rules their ancestor Aaron had given them, just as Yahweh, Israel’s God, had told him."
+     "text": "These were their service assignments for entering Yahweh’s house according to the rules handed down through their ancestor Aaron, as Yahweh, the God of Israel, had commanded him."
     },
     {
      "v": 20,
-     "text": "Here are the rest of Levi’s descendants. From Amram’s line came Shubael, and from Shubael’s line, Jehdeiah.{q}"
+     "text": "The remaining Levites included, from Amram’s descendants, Shubael, and from Shubael’s descendants, Jehdeiah."
     },
     {
      "v": 21,
-     "text": "Rehabiah’s line was led by Isshiah, the oldest."
+     "text": "From Rehabiah’s descendants, Isshiah was chief."
     },
     {
      "v": 22,
-     "text": "From Izhar’s line came Shelomoth, and from Shelomoth’s line, Jahath."
+     "text": "From the Izharites came Shelomoth, and from Shelomoth’s descendants, Jahath."
     },
     {
      "v": 23,
-     "text": "Hebron’s line:{r} Jeriah was the head, then Amariah, then Jahaziel, and then Jekameam."
+     "text": "The line of Jeriah is listed with Amariah the second, Jahaziel the third, and Jekameam the fourth.{b}"
     },
     {
      "v": 24,
-     "text": "From Uzziel’s line came Micah, and from Micah’s line, Shamir.{s}"
+     "text": "Uzziel’s line included Micah, and Micah’s descendants included Shamir."
     },
     {
      "v": 25,
-     "text": "Micah had a brother, Isshiah, and from Isshiah’s line came Zechariah."
+     "text": "Isshiah was Micah’s brother, and Zechariah was among Isshiah’s descendants."
     },
     {
      "v": 26,
-     "text": "Merari’s descendants were Mahli and Mushi. From Jaaziah came Beno.{t}"
+     "text": "Merari’s sons were Mahli and Mushi. From Jaaziah’s line came Beno.{c}"
     },
     {
      "v": 27,
-     "text": "Merari’s descendants through Jaaziah were Beno, Shoham, Zaccur and Ibri.{u}"
+     "text": "The Merarites in Jaaziah’s line were Beno, Shoham, Zaccur, and Ibri."
     },
     {
      "v": 28,
-     "text": "From Mahli came Eleazar, who had no sons."
+     "text": "In Mahli’s line was Eleazar, who had no sons."
     },
     {
      "v": 29,
-     "text": "From Kish came Jerahmeel.{v}"
+     "text": "In Kish’s line was Jerahmeel."
     },
     {
      "v": 30,
-     "text": "Born to Mushi were Mahli, Eder and Jerimoth. All of these were Levites, listed by families."
+     "text": "Mushi’s sons were Mahli, Eder, and Jerimoth. These were the Levites by their ancestral houses."
     },
     {
      "v": 31,
-     "text": "Just like their relatives, Aaron’s descendants, these Levites also drew lots to assign their duties. King David watched, along with Zadok, Ahimelech, and the heads of the priest and Levite families. The oldest brother’s family was treated the same as the youngest brother’s."
+     "text": "They also cast lots as their relatives, Aaron’s descendants, did, before King David, Zadok, Ahimelech, and the ancestral heads of priests and Levites. The leading house drew on the same terms as its youngest kin."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "24:1",
-     "text": "Abihu means “he is my father.” Ithamar may mean “island of palms.”"
+     "ref": "24:6",
+     "text": "The Hebrew repeats the word ‘drawn’ in the clause about Ithamar. It is not clear whether this establishes a fixed alternation or another sequence."
     },
     {
      "m": "b",
-     "ref": "24:2",
-     "text": "See Leviticus 10:1-2."
+     "ref": "24:23",
+     "text": "The Hebrew genealogy is compressed around Jeriah and calls Amariah ‘the second.’ See 23:19 for the separate, fuller list."
     },
     {
      "m": "c",
-     "ref": "24:3",
-     "text": "Ahimelech means “my brother is king.”"
-    },
-    {
-     "m": "d",
-     "ref": "24:6",
-     "text": "The Hebrew here is hard to read. The Septuagint says “one for Eleazar, and one for Ithamar.” Nethanel means “God has given.”"
-    },
-    {
-     "m": "e",
-     "ref": "24:7",
-     "text": "Jehoiarib means “Yahweh argues the case.” Many years later, the Maccabee family belonged to this group (1 Maccabees 2:1)."
-    },
-    {
-     "m": "f",
-     "ref": "24:8",
-     "text": "Harim means “set apart.” Seorim means “barley.”"
-    },
-    {
-     "m": "g",
-     "ref": "24:9",
-     "text": "Mijamin means “from the right hand.”"
-    },
-    {
-     "m": "h",
-     "ref": "24:10",
-     "text": "Hakkoz means “the thorn.” Abijah means “Yahweh is father.” Zechariah, the father of John the Baptist, belonged to Abijah’s group (Luke 1:5)."
-    },
-    {
-     "m": "i",
-     "ref": "24:11",
-     "text": "Jeshua means “Yahweh saves.” Shecaniah means “Yahweh has lived among us.”"
-    },
-    {
-     "m": "j",
-     "ref": "24:12",
-     "text": "Eliashib means “God brings back.”"
-    },
-    {
-     "m": "k",
-     "ref": "24:13",
-     "text": "Huppah means “canopy.” Jeshebeab may mean “father’s home.”"
-    },
-    {
-     "m": "l",
-     "ref": "24:14",
-     "text": "Bilgah means “cheerful.”"
-    },
-    {
-     "m": "m",
-     "ref": "24:15",
-     "text": "Hezir means “pig.” Happizzez means “the breaking.”"
-    },
-    {
-     "m": "n",
-     "ref": "24:16",
-     "text": "Pethahiah means “Yahweh opens.” Jehezkel, the same name as Ezekiel, means “God makes strong.”"
-    },
-    {
-     "m": "o",
-     "ref": "24:17",
-     "text": "Gamul means “weaned.”"
-    },
-    {
-     "m": "p",
-     "ref": "24:18",
-     "text": "Delaiah means “Yahweh has drawn up.” Maaziah means “Yahweh is a safe place.”"
-    },
-    {
-     "m": "q",
-     "ref": "24:20",
-     "text": "Jehdeiah means “Yahweh is glad.”"
-    },
-    {
-     "m": "r",
-     "ref": "24:23",
-     "text": "The words “Hebron’s line” come from 23:19. The Hebrew says “And my sons.”"
-    },
-    {
-     "m": "s",
-     "ref": "24:24",
-     "text": "Some Hebrew copies say Shamur. Shamir means “thorn.”"
-    },
-    {
-     "m": "t",
      "ref": "24:26",
-     "text": "The Hebrew of verses 26-27 is unclear. Beno may be a name, or it may mean “his son.” Jaaziah means “Yahweh makes strong.”"
-    },
-    {
-     "m": "u",
-     "ref": "24:27",
-     "text": "Shoham means “onyx.” Zaccur means “remembered.” Ibri means “Hebrew.”"
-    },
-    {
-     "m": "v",
-     "ref": "24:29",
-     "text": "Jerahmeel means “God shows mercy.”"
+     "text": "The Hebrew form Beno can be read as a name or understood as ‘his son.’ It occurs again in the next verse."
     }
    ],
    "subheads": {
-    "1": "The Priests’ Groups",
-    "20": "The Other Levites"
+    "1": "The Priestly Divisions",
+    "7": "The Order of Service",
+    "20": "The Other Levitical Families"
    }
   },
   {
    "n": 25,
    "paras": [
     1,
+    6,
+    8,
     9
    ],
    "verses": [
     {
      "v": 1,
-     "text": "David and the army leaders also chose some of the descendants of Asaph, Heman and Jeduthun for special service. They were to speak God’s messages as they played lyres, harps and cymbals. Here are the men who did this work:{a}"
+     "text": "David and the army chiefs set apart some descendants of Asaph, Heman, and Jeduthun for the work of prophesying with lyres, harps, and cymbals. This is the record of those assigned to that service."
     },
     {
      "v": 2,
-     "text": "From Asaph’s family came Zaccur, Joseph, Nethaniah and Asharelah. Their father Asaph directed them, and he spoke God’s messages whenever the king ordered.{b}"
+     "text": "Asaph’s sons were Zaccur, Joseph, Nethaniah, and Asharelah. They were under Asaph, who prophesied at the king’s direction."
     },
     {
      "v": 3,
-     "text": "From Jeduthun’s family came six sons: Gedaliah, Zeri, Jeshaiah, Shimei,{c} Hashabiah and Mattithiah. Their father Jeduthun directed them. He played the lyre and spoke God’s messages as he thanked and praised Yahweh.{d}"
+     "text": "Jeduthun’s sons were Gedaliah, Zeri, Jeshaiah, Hashabiah, and Mattithiah. The record counts six under their father Jeduthun, who prophesied with the lyre in thanksgiving and praise to Yahweh.{a}"
     },
     {
      "v": 4,
-     "text": "From Heman’s family came Bukkiah, Mattaniah, Uzziel, Shebuel and Jerimoth, as well as Hananiah, Hanani, Eliathah, Giddalti and Romamti-ezer, and also Joshbekashah, Mallothi, Hothir and Mahazioth.{e}"
+     "text": "Heman’s sons were Bukkiah, Mattaniah, Uzziel, Shebuel, Jerimoth, Hananiah, Hanani, Eliathah, Giddalti, Romamti-ezer, Joshbekashah, Mallothi, Hothir, and Mahazioth."
     },
     {
      "v": 5,
-     "text": "Every one of these was a son of Heman, who served the king as a seer. Through God’s promises, Heman was to be lifted high in honor.{f} So God blessed him with a family of fourteen boys and three girls."
+     "text": "All these were sons of Heman, the king’s seer in matters concerning God, to raise his horn. God gave Heman fourteen sons and three daughters.{b}"
     },
     {
      "v": 6,
-     "text": "Their fathers directed all of them as they made music at Yahweh’s house. They played cymbals, harps and lyres as part of the worship at God’s house. The king himself was in charge of Asaph, Jeduthun and Heman."
+     "text": "All these served under their respective fathers in the music of Yahweh’s house, with cymbals, harps, and lyres for the service of God’s house, under the king’s direction through Asaph, Jeduthun, and Heman."
     },
     {
      "v": 7,
-     "text": "Together with their relatives, these men were trained and skilled at making music for Yahweh. There were 288 of them in all."
+     "text": "They and their fellow musicians, all trained and skilled in singing to Yahweh, numbered two hundred eighty-eight."
     },
     {
      "v": 8,
-     "text": "Young and old, teachers and students, all drew lots to decide their turns of duty."
+     "text": "They cast lots for their duties on equal terms, young and old, skilled musicians and pupils alike."
     },
     {
      "v": 9,
-     "text": "Lot one, for Asaph’s family, went to Joseph.{g} Lot two went to Gedaliah. His group of sons and relatives numbered 12."
+     "text": "The first lot, for Asaph, fell to Joseph. The second fell to Gedaliah, who with his kin and sons made twelve.{c}"
     },
     {
      "v": 10,
-     "text": "Lot three went to Zaccur. His group of sons and relatives numbered 12."
+     "text": "The third fell to Zaccur; with his sons and kin, twelve."
     },
     {
      "v": 11,
-     "text": "Lot four went to Izri.{h} His group of sons and relatives numbered 12."
+     "text": "The fourth fell to Izri; with his sons and kin, twelve."
     },
     {
      "v": 12,
-     "text": "Lot five went to Nethaniah. His group of sons and relatives numbered 12."
+     "text": "The fifth fell to Nethaniah; with his sons and kin, twelve."
     },
     {
      "v": 13,
-     "text": "Lot six went to Bukkiah. His group of sons and relatives numbered 12."
+     "text": "The sixth fell to Bukkiah; with his sons and kin, twelve."
     },
     {
      "v": 14,
-     "text": "Lot seven went to Jesharelah.{i} His group of sons and relatives numbered 12."
+     "text": "The seventh fell to Jesharelah; with his sons and kin, twelve."
     },
     {
      "v": 15,
-     "text": "Lot eight went to Jeshaiah. His group of sons and relatives numbered 12."
+     "text": "The eighth fell to Jeshaiah; with his sons and kin, twelve."
     },
     {
      "v": 16,
-     "text": "Lot nine went to Mattaniah. His group of sons and relatives numbered 12."
+     "text": "The ninth fell to Mattaniah; with his sons and kin, twelve."
     },
     {
      "v": 17,
-     "text": "Lot ten went to Shimei. His group of sons and relatives numbered 12."
+     "text": "The tenth fell to Shimei; with his sons and kin, twelve."
     },
     {
      "v": 18,
-     "text": "Lot eleven went to Azarel.{j} His group of sons and relatives numbered 12."
+     "text": "The eleventh fell to Azarel; with his sons and kin, twelve."
     },
     {
      "v": 19,
-     "text": "Lot twelve went to Hashabiah. His group of sons and relatives numbered 12."
+     "text": "The twelfth fell to Hashabiah; with his sons and kin, twelve."
     },
     {
      "v": 20,
-     "text": "Lot thirteen went to Shubael.{k} His group of sons and relatives numbered 12."
+     "text": "The thirteenth fell to Shubael; with his sons and kin, twelve."
     },
     {
      "v": 21,
-     "text": "Lot fourteen went to Mattithiah. His group of sons and relatives numbered 12."
+     "text": "The fourteenth fell to Mattithiah; with his sons and kin, twelve."
     },
     {
      "v": 22,
-     "text": "Lot fifteen went to Jeremoth.{l} His group of sons and relatives numbered 12."
+     "text": "The fifteenth fell to Jeremoth; with his sons and kin, twelve."
     },
     {
      "v": 23,
-     "text": "Lot sixteen went to Hananiah. His group of sons and relatives numbered 12."
+     "text": "The sixteenth fell to Hananiah; with his sons and kin, twelve."
     },
     {
      "v": 24,
-     "text": "Lot seventeen went to Joshbekashah. His group of sons and relatives numbered 12."
+     "text": "The seventeenth fell to Joshbekashah; with his sons and kin, twelve."
     },
     {
      "v": 25,
-     "text": "Lot eighteen went to Hanani. His group of sons and relatives numbered 12."
+     "text": "The eighteenth fell to Hanani; with his sons and kin, twelve."
     },
     {
      "v": 26,
-     "text": "Lot nineteen went to Mallothi. His group of sons and relatives numbered 12."
+     "text": "The nineteenth fell to Mallothi; with his sons and kin, twelve."
     },
     {
      "v": 27,
-     "text": "Lot twenty went to Eliathah. His group of sons and relatives numbered 12."
+     "text": "The twentieth fell to Eliathah; with his sons and kin, twelve."
     },
     {
      "v": 28,
-     "text": "Lot twenty-one went to Hothir. His group of sons and relatives numbered 12."
+     "text": "The twenty-first fell to Hothir; with his sons and kin, twelve."
     },
     {
      "v": 29,
-     "text": "Lot twenty-two went to Giddalti. His group of sons and relatives numbered 12."
+     "text": "The twenty-second fell to Giddalti; with his sons and kin, twelve."
     },
     {
      "v": 30,
-     "text": "Lot twenty-three went to Mahazioth. His group of sons and relatives numbered 12."
+     "text": "The twenty-third fell to Mahazioth; with his sons and kin, twelve."
     },
     {
      "v": 31,
-     "text": "Lot twenty-four went to Romamti-ezer.{m} His group of sons and relatives numbered 12."
+     "text": "The twenty-fourth fell to Romamti-ezer; with his sons and kin, twelve."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "25:1",
-     "text": "On Asaph, Heman and Jeduthun, see 6:33, 39 and 16:41. Here their music is called prophecy (compare 2 Kings 3:15)."
+     "ref": "25:3",
+     "text": "The Hebrew names five sons but gives the total six. Shimei appears in verse 17, but no name has been added here."
     },
     {
      "m": "b",
-     "ref": "25:2",
-     "text": "Joseph means “may he add.” Nethaniah means “Yahweh has given.” Asharelah, called Jesharelah in verse 14, may mean “honest toward God.”"
+     "ref": "25:5",
+     "text": "‘Raise his horn’ is a Hebrew image of exaltation or strength. The pronoun’s exact reference is not made explicit."
     },
     {
      "m": "c",
-     "ref": "25:3",
-     "text": "The name Shimei comes from verse 17. The Hebrew lists only five names but says “six.”"
-    },
-    {
-     "m": "d",
-     "ref": "25:3",
-     "text": "Gedaliah means “Yahweh is great.” Zeri, called Izri in verse 11, may mean “healing oil.” Jeshaiah means “Yahweh saves.”"
-    },
-    {
-     "m": "e",
-     "ref": "25:4",
-     "text": "Bukkiah means “Yahweh’s jar.” Shebuel is called Shubael in verse 20, and Jerimoth is called Jeremoth in verse 22. Hananiah means “Yahweh is kind.” Read together, the last names in this verse sound like a short prayer in Hebrew: “Be kind to me, Yah, be kind to me. You are my God. I have made great and lifted high your help. Sitting in trouble, I have spoken. He has given many visions.”"
-    },
-    {
-     "m": "f",
-     "ref": "25:5",
-     "text": "The Hebrew says “to lift up his horn,” a way of saying “to give strength or honor.”"
-    },
-    {
-     "m": "g",
      "ref": "25:9",
-     "text": "The Hebrew gives no number for Joseph’s group. The total of 288 (verse 7) means each of the 24 groups had 12."
-    },
-    {
-     "m": "h",
-     "ref": "25:11",
-     "text": "Izri is called Zeri in verse 3."
-    },
-    {
-     "m": "i",
-     "ref": "25:14",
-     "text": "Jesharelah is called Asharelah in verse 2."
-    },
-    {
-     "m": "j",
-     "ref": "25:18",
-     "text": "Azarel is called Uzziel in verse 4. Azarel means “God helps.”"
-    },
-    {
-     "m": "k",
-     "ref": "25:20",
-     "text": "Shubael is called Shebuel in verse 4."
-    },
-    {
-     "m": "l",
-     "ref": "25:22",
-     "text": "Jeremoth is called Jerimoth in verse 4."
-    },
-    {
-     "m": "m",
-     "ref": "25:31",
-     "text": "The 24 groups of musicians match the 24 groups of priests in chapter 24."
+     "text": "The Hebrew does not state Joseph’s group size here, unlike the groups that follow. The count of twelve in this verse is attached to Gedaliah."
     }
    ],
    "subheads": {
-    "1": "The Musicians"
+    "1": "Musicians Set Apart",
+    "8": "The Lots for Musical Service"
    }
   },
   {
