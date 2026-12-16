@@ -2,7 +2,7 @@
  "id": "2-chronicles",
  "name": "2 Chronicles",
  "division": "Old Testament",
- "sourceNote": "2 Chronicles reader 1–5: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. Other source and reader coordinates agree within this batch. This verified translation covers 88 existing reader records. The source workflow for reader chapters 6–36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "2 Chronicles reader 1–10: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. Other source and reader coordinates agree within this batch. This verified translation covers 220 existing reader records. The source workflow for reader chapters 11–36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -560,7 +560,9 @@
    "paras": [
     1,
     3,
+    7,
     12,
+    14,
     18,
     22,
     24,
@@ -569,401 +571,304 @@
     32,
     34,
     36,
-    41
+    40
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then Solomon said, “Yahweh told us he would live in a thick, dark cloud.{a}"
+     "text": "Solomon then said, “Yahweh said he would dwell in thick darkness."
     },
     {
      "v": 2,
-     "text": "But I have built you a splendid home, a lasting place for you to dwell in for all time.”{b}"
+     "text": "I have built you a stately house, a place for you to dwell forever.”"
     },
     {
      "v": 3,
-     "text": "Then the king swung around toward the whole gathering of Israel. As they stood there, he blessed them."
+     "text": "The king turned around and blessed the whole assembly of Israel, which was standing before him."
     },
     {
      "v": 4,
-     "text": "“Blessed be Yahweh, Israel’s God!” he said. “With his own mouth he made a promise to my father David, and with his own hands he has kept it. He said,"
+     "text": "He said, “Blessed be Yahweh, Israel’s God! He spoke the promise to my father David and fulfilled it by his own hand. He said,"
     },
     {
      "v": 5,
-     "text": "‘Ever since I led my people out of Egypt, I never picked a town in any of Israel’s tribes as the place to build a house for my name. Nor did I name any man as ruler of Israel, my people.{c}"
+     "text": "‘From the day I brought my people out of Egypt, I did not choose a city from any of Israel’s tribes where a house would be built for my name. Nor did I choose anyone to lead my people Israel."
     },
     {
      "v": 6,
-     "text": "But now I have picked Jerusalem as the place for my name, and David as the one to govern Israel for me.’"
+     "text": "But I chose Jerusalem as the place for my name, and I chose David to rule my people Israel.’"
     },
     {
      "v": 7,
-     "text": "“It was my father David’s deep wish to put up a house that would honor the name of Yahweh, Israel’s God."
+     "text": "My father David intended to build a house for the name of Yahweh, Israel’s God."
     },
     {
      "v": 8,
-     "text": "But Yahweh told him, ‘You wanted to build a house for my name. It was good that you wanted to do this."
+     "text": "But Yahweh told my father David, ‘You meant to build a house for my name, and you did well to have that desire."
     },
     {
      "v": 9,
-     "text": "But the temple will not be built by you. A son who comes from your own body will be the one to build it for my name.’"
+     "text": "Still, you will not build it. Your own son will build the house for my name.’"
     },
     {
      "v": 10,
-     "text": "“Yahweh has done just what he said. I have taken my father David’s place on Israel’s throne, as Yahweh promised. And I have built the house to honor the name of Yahweh, Israel’s God."
+     "text": "Yahweh has now kept that promise. I succeeded my father David and took Israel’s throne as Yahweh had said, and I built the house for the name of Yahweh, Israel’s God."
     },
     {
      "v": 11,
-     "text": "I have put the ark there. Inside it is the covenant that Yahweh made with the people of Israel.”"
+     "text": "I put the ark there. It holds the covenant Yahweh made with the Israelites.”"
     },
     {
      "v": 12,
-     "text": "Then, in front of all the Israelites gathered there, Solomon stood facing Yahweh’s altar and raised his hands."
+     "text": "Solomon stood before Yahweh’s altar in sight of the whole assembly of Israel and spread out his hands."
     },
     {
      "v": 13,
-     "text": "He had built a bronze stand, square, 7 1/2 feet on each side and 4 1/2 feet tall, and set it in the center of the courtyard. Now he climbed onto it. Then, with all Israel watching, he knelt down and stretched his hands up toward heaven.{d}"
+     "text": "He had made a bronze platform five cubits long, five cubits wide, and three cubits high and set it in the middle of the courtyard. He stood on it, knelt before the whole assembly of Israel, and stretched his hands toward heaven."
     },
     {
      "v": 14,
-     "text": "He prayed: “Yahweh, God of Israel, no god in the skies above or on the earth below is like you. You keep your covenant. You show your faithful love to your servants who follow you with all their hearts."
+     "text": "He prayed, “Yahweh, Israel’s God, there is no god like you in heaven or on earth. You keep your covenant and show faithful love to your servants who walk before you wholeheartedly."
     },
     {
      "v": 15,
-     "text": "You have kept your promise to your servant, my father David. You spoke it with your mouth, and today your hand has made it happen."
+     "text": "You have kept the promise you made to my father David, your servant. Your own mouth spoke it, and your hand has brought it to pass, as we see today."
     },
     {
      "v": 16,
-     "text": "Yahweh, Israel’s God, now also make good your word to David my father, your servant. You told him, ‘If your sons are careful to live by my law as you have, there will always be one of your descendants sitting before me on Israel’s throne.’{e}"
+     "text": "Now, Yahweh, Israel’s God, keep the promise you made my father David: ‘You will always have a descendant sitting before me on Israel’s throne, provided your sons watch how they live and follow my instruction as you walked before me.’"
     },
     {
      "v": 17,
-     "text": "Yahweh, God of Israel, please make that promise to your servant David come true."
+     "text": "Now let your promise to your servant David prove true, Yahweh, Israel’s God."
     },
     {
      "v": 18,
-     "text": "“Yet can God truly make his home with human beings here on earth? Even the sky, and all the heavens above the sky, are too small to hold you. This house I have built is far too small!{f}"
+     "text": "But will God really dwell with human beings on earth? The heavens, even the highest heavens, cannot contain you, much less this house I have built."
     },
     {
      "v": 19,
-     "text": "Still, Yahweh my God, please listen to me, your servant, as I pray and ask for help. Hear my cry and my prayer to you."
+     "text": "Yet turn to your servant’s prayer and plea, Yahweh my God. Hear the cry and prayer your servant brings before you."
     },
     {
      "v": 20,
-     "text": "Watch over this temple with open eyes, by day and by night. You said this is where your name would be. Listen whenever I, your servant, pray facing this place."
+     "text": "Keep your eyes open toward this house day and night, toward the place where you said you would put your name. Hear your servant when he prays toward this place."
     },
     {
      "v": 21,
-     "text": "Listen when I, and your people Israel, pray toward this place and beg for your help. From your heavenly home, hear us, and having heard, forgive."
+     "text": "Hear the pleas your servant and your people Israel make toward this place. Hear from heaven, where you dwell. Hear and forgive."
     },
     {
      "v": 22,
-     "text": "“Suppose someone is accused of wronging his neighbor and is made to take an oath. Suppose he comes and swears that oath before your altar here in this house.{g}"
+     "text": "If someone wrongs a neighbor and is required to swear an oath, and the oath comes before your altar in this house,{a}"
     },
     {
      "v": 23,
-     "text": "Then from heaven, hear and take action. Judge between your servants. Punish the guilty one as he deserves. Declare the innocent one not guilty, and reward him for doing right."
+     "text": "hear from heaven and act. Judge between your servants. Repay the guilty by bringing their conduct down on their own heads, and vindicate the innocent by treating them as their innocence deserves."
     },
     {
      "v": 24,
-     "text": "“Suppose your people Israel lose a battle to an enemy because they have sinned against you. Then suppose they come back to you, praise your name, and pray to you in this temple, begging for mercy."
+     "text": "If your people Israel are defeated by an enemy because they have sinned against you, and they turn back, acknowledge your name, pray and plead with you in this house,"
     },
     {
      "v": 25,
-     "text": "Then, from up in heaven, hear them. Pardon Israel’s sin, and lead your people home again to the land you handed to them and to their forefathers."
+     "text": "hear from heaven. Forgive the sin of your people Israel and bring them back to the land you gave them and their ancestors."
     },
     {
      "v": 26,
-     "text": "“Suppose the sky is locked up and no rain falls because your people have sinned against you. Suppose that, because you have brought hardship on them, they pray facing this place, honor your name, and leave their sin behind."
+     "text": "If the sky is shut and rain does not fall because they have sinned against you, and they pray toward this place, acknowledge your name, and turn from their sin when you humble them,"
     },
     {
      "v": 27,
-     "text": "Then hear them in heaven, and pardon the wrongs of Israel, your servants and your people. Show them the good way to live. Then send rain on your land, the land you gave your people to own."
+     "text": "hear from heaven and forgive the sin of your servants, your people Israel. Teach them the good path they should follow and send rain on the land you have given your people as their inheritance."
     },
     {
      "v": 28,
-     "text": "“Suppose the land has no food, or a deadly sickness spreads. Suppose the crops are struck by scorching wind or mold, or by swarms of locusts and grasshoppers. Suppose an enemy surrounds one of their towns. Whatever trouble or disease comes,{h}"
+     "text": "If famine or plague comes to the land, if crops wither or grow moldy, if locusts or other crop-eating insects come, if enemies besiege them in their own towns, or if any affliction or disease occurs,"
     },
     {
      "v": 29,
-     "text": "listen to every prayer and every plea, whether from one person or from all your people Israel. Each of them knows his own pain and sorrow. So when anyone lifts his hands in prayer toward this temple,"
+     "text": "hear whatever prayer or plea comes from anyone among your people Israel, each aware of their own trouble and pain, spreading out their hands toward this house."
     },
     {
      "v": 30,
-     "text": "Then from heaven, where you live, hear and forgive. Give each person what his ways deserve, because you know his heart. You alone can see inside every human heart."
+     "text": "Hear from heaven, where you dwell. Forgive and deal with each person according to all their ways, for you know their heart. You alone know the human heart."
     },
     {
      "v": 31,
-     "text": "That way they will honor you with awe and walk in your ways all their lives, while they live in the country you gave to our forefathers."
+     "text": "Then they will revere you and walk in your ways as long as they live on the land you gave our ancestors."
     },
     {
      "v": 32,
-     "text": "“Suppose a foreigner who does not belong to your people Israel comes from a land far away. He comes because he has heard of your great name, your mighty hand and your powerful arm. Suppose this stranger turns toward this house and prays."
+     "text": "Hear also the foreigner who does not belong to your people Israel but comes from a distant land because of your great name, your mighty hand, and your outstretched arm. When foreigners come and pray toward this house,"
     },
     {
      "v": 33,
-     "text": "Then listen from heaven, your home, and do whatever the foreigner asks. Then every nation on earth will know your name. They will hold you in awe, as Israel, your people, does. And they will learn that this house I built carries your name."
+     "text": "hear from heaven, where you dwell, and do whatever the foreigner asks of you. Then all the peoples of the earth will know your name and revere you as Israel does, and they will know this house I built bears your name."
     },
     {
      "v": 34,
-     "text": "“Suppose you send your people out to war against an enemy, whatever road they take. Suppose they pray to you while facing this chosen city and this house I have raised for your name."
+     "text": "When your people go out to fight their enemies wherever you send them, and they pray to you facing the city you chose and the house I built for your name,"
     },
     {
      "v": 35,
-     "text": "Then from heaven, hear their prayers and their cries for help, and give them victory."
+     "text": "hear their prayer and plea from heaven and uphold their cause."
     },
     {
      "v": 36,
-     "text": "“Suppose they sin against you. After all, everyone sins. Suppose you become angry and let an enemy defeat them and carry them off as prisoners to a land far away or close by."
+     "text": "When they sin against you, for there is no one who does not sin, you may become angry and hand them over to an enemy. Their captors may take them to a country far or near."
     },
     {
      "v": 37,
-     "text": "Then suppose they come to their senses in the land where they are prisoners. Suppose they turn back to you and beg you there, saying, ‘We have sinned. We are guilty. We have done evil.’"
+     "text": "If they come to their senses in the country where they are held, turn back, and plead with you there, saying, ‘We have sinned, done wrong, and acted wickedly,’"
     },
     {
      "v": 38,
-     "text": "Suppose they come back to you with all their heart and soul in that land where they were taken. Suppose they pray facing their own land, the land you gave their ancestors, and facing your chosen city and the house I raised for your name."
+     "text": "if they turn back to you with all their heart and soul in the land where their captors took them, and pray facing the land you gave their ancestors, the city you chose, and the house I built for your name,"
     },
     {
      "v": 39,
-     "text": "Then from heaven, your home, hear their prayers and pleas. Stand up for them, and pardon the people who sinned against you."
+     "text": "hear their prayer and their pleas from heaven, where you dwell. Uphold their cause and forgive your people for sinning against you."
     },
     {
      "v": 40,
-     "text": "“Now, my God, please keep your eyes open and your ears ready to hear the prayers people pray in this place.{i}"
+     "text": "Now, my God, please keep your eyes open and your ears attentive to the prayers offered in this place."
     },
     {
      "v": 41,
-     "text": "“Now rise, Yahweh God! Come to the place where you will rest, together with the ark of your strength. Yahweh God, dress your priests in salvation. Let your faithful people be glad because of your goodness.{j}"
+     "text": "Rise now, Yahweh God, and come to your resting place,\n  you and the ark of your might.\nMay your priests, Yahweh God, be clothed with salvation,\n  and may your faithful people rejoice in goodness."
     },
     {
      "v": 42,
-     "text": "Yahweh God, do not turn away from the king you have anointed. Remember your faithful love for your servant David.”{k}"
+     "text": "Yahweh God, do not turn away your anointed one.\n  Remember the acts of faithful love associated with your servant David.”{b}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "6:1",
-     "text": "Verses 1-39 are much like 1 Kings 8:12-50."
+     "ref": "6:22",
+     "text": "The Hebrew oath formula invokes a curse; it is part of the proceeding brought before the altar."
     },
     {
      "m": "b",
-     "ref": "6:2",
-     "text": "The Hebrew word here means “high home” or “royal house.”"
-    },
-    {
-     "m": "c",
-     "ref": "6:5",
-     "text": "1 Kings 8:16 does not have the words “And I never picked any man … picked Jerusalem as the place for my name.”"
-    },
-    {
-     "m": "d",
-     "ref": "6:13",
-     "text": "The Hebrew says “5 cubits long, 5 cubits wide and 3 cubits high.” This verse is not in 1 Kings 8."
-    },
-    {
-     "m": "e",
-     "ref": "6:16",
-     "text": "1 Kings 8:25 says “to walk before me.” Chronicles puts weight on the law."
-    },
-    {
-     "m": "f",
-     "ref": "6:18",
-     "text": "Or “the heavens and the heavens of heavens.” Compare 1 Kings 8:27."
-    },
-    {
-     "m": "g",
-     "ref": "6:22",
-     "text": "The Hebrew says “and he puts an oath on him to make him swear.”"
-    },
-    {
-     "m": "h",
-     "ref": "6:28",
-     "text": "The Hebrew says “in the land of their gates.” It may mean “in any of their towns.”"
-    },
-    {
-     "m": "i",
-     "ref": "6:40",
-     "text": "Verses 40-42 are different from the end of Solomon’s prayer in 1 Kings 8:50-53. Verses 41-42 come from Psalm 132:8-10, 1."
-    },
-    {
-     "m": "j",
-     "ref": "6:41",
-     "text": "The Hebrew word for “faithful people” is hasidim, meaning “those who are loyal” or “godly ones.”"
-    },
-    {
-     "m": "k",
      "ref": "6:42",
-     "text": "Or “Remember the faithful deeds of your servant David.” Compare Isaiah 55:3 and Psalm 132:1."
+     "text": "Hebrew can point to the acts of faithful love shown to David or associated with him. The wording leaves the relationship open."
     }
-   ],
-   "subheads": {
-    "1": "Solomon Speaks to the People",
-    "12": "Solomon’s Prayer"
-   }
+   ]
   },
   {
    "n": 7,
    "paras": [
     1,
     4,
-    8,
+    7,
     11,
-    12
+    12,
+    17,
+    19
    ],
    "verses": [
     {
      "v": 1,
-     "text": "As soon as Solomon’s prayer ended, fire fell from the sky and devoured the offerings laid on the altar. Yahweh’s glory filled the temple.{a}"
+     "text": "As soon as Solomon finished praying, fire came down from heaven and consumed the burnt offering and the sacrifices. Yahweh’s glory filled the house."
     },
     {
      "v": 2,
-     "text": "The priests were unable to step inside Yahweh’s house, since his glory filled it completely."
+     "text": "The priests could not enter Yahweh’s house, because his glory filled it."
     },
     {
      "v": 3,
-     "text": "All the Israelites watched the fire come down and saw Yahweh’s glory over the temple. They dropped to their knees on the stone pavement and bowed with their faces to the ground. They worshiped Yahweh and thanked him, singing, “He is good! His faithful love goes on forever!”"
+     "text": "All Israel saw the fire come down and Yahweh’s glory above the house. They bowed with their faces to the pavement, worshiped, and thanked Yahweh:\n“He is good,\n  and his faithful love lasts forever.”"
     },
     {
      "v": 4,
-     "text": "Then the king and all the people brought sacrifices to Yahweh.{b}"
+     "text": "The king and all the people offered sacrifices before Yahweh."
     },
     {
      "v": 5,
-     "text": "King Solomon’s sacrifice was huge: twenty-two thousand head of cattle and a hundred twenty thousand sheep. That was how the king and the nation dedicated God’s temple."
+     "text": "King Solomon sacrificed twenty-two thousand cattle and one hundred twenty thousand sheep and goats. In this way the king and all the people dedicated God’s house."
     },
     {
      "v": 6,
-     "text": "The priests stood ready in their places. The Levites stood with the instruments King David had made to praise Yahweh, singing, “His faithful love goes on forever!” David had used them to lead the praise. Across from the Levites, the priests blew trumpets, and all the people of Israel stood up."
+     "text": "The priests stood at their stations. The Levites had the instruments King David made for music to Yahweh, to give him thanks because his faithful love lasts forever, with David’s praise offered through them. Across from the Levites the priests sounded their trumpets, and all Israel stood."
     },
     {
      "v": 7,
-     "text": "Solomon declared the central area of the courtyard before Yahweh’s house to be holy ground. There he offered the burnt offerings and the fat from the peace offerings. His bronze altar could not hold so many burnt offerings, grain offerings and pieces of fat."
+     "text": "Solomon consecrated the middle of the courtyard in front of Yahweh’s house and offered the burnt offerings and the fat of the fellowship sacrifices there. The bronze altar he had made could not hold the burnt offerings, the grain offerings, and the fat."
     },
     {
      "v": 8,
-     "text": "For a full week Solomon held the festival, joined by all Israel. A huge crowd came from every corner of the land, from Lebo-hamath in the north all the way to the stream on Egypt’s border.{c}"
+     "text": "Solomon kept the festival for seven days with all Israel, a very large assembly from Lebo-hamath to the Brook of Egypt."
     },
     {
      "v": 9,
-     "text": "They closed with a solemn assembly on day eight. They had spent seven days dedicating the altar and seven more days keeping the festival.{d}"
+     "text": "They held a solemn gathering on the eighth day. They had spent seven days dedicating the altar and seven days keeping the festival."
     },
     {
      "v": 10,
-     "text": "On the twenty-third day of the seventh month, September to October, Solomon let the people go back to their homes. Their hearts overflowed with gladness because of all the good things Yahweh had done for David, for Solomon and for his people Israel.{e}"
+     "text": "On the twenty-third day of the seventh month, Solomon sent the people home. They were joyful and glad at heart for the good Yahweh had done for David, Solomon, and his people Israel."
     },
     {
      "v": 11,
-     "text": "So Solomon completed Yahweh’s house and the royal palace. He succeeded in doing everything he had planned for Yahweh’s house and for his own palace.{f}"
+     "text": "Solomon finished Yahweh’s house and the royal palace. Everything he had intended to do in Yahweh’s house and his own palace succeeded."
     },
     {
      "v": 12,
-     "text": "Then one night Yahweh appeared to Solomon. “Your prayer has reached me,” he said. “This place is my choice. It will be my house, where sacrifices will be offered to me."
+     "text": "Yahweh appeared to Solomon at night and said, “I heard your prayer and chose this place for myself as a house of sacrifice."
     },
     {
      "v": 13,
-     "text": "There may be times when I lock up the sky so no rain falls, or tell locusts to devour the land, or send a deadly sickness among my people.{g} At such times,"
+     "text": "If I shut the sky so that no rain falls, order locusts to devour the land, or send a plague among my people,"
     },
     {
      "v": 14,
-     "text": "if the people who carry my name bow low in humility and pray, if they search for my face and leave their wicked paths, then from heaven I will listen. I will pardon what they did wrong and bring healing to their land."
+     "text": "and if my people who bear my name humble themselves, pray, seek my face, and turn from their evil ways, I will hear from heaven, forgive their sin, and heal their land."
     },
     {
      "v": 15,
-     "text": "From this day on, my eyes will stay open and my ears will stay tuned to the prayers offered here."
+     "text": "My eyes will now be open and my ears attentive to prayers offered in this place."
     },
     {
      "v": 16,
-     "text": "I have chosen this house and made it holy so that my name will be here forever. My eyes will watch it and my heart will be with it always."
+     "text": "I have now chosen and consecrated this house so that my name will be there forever. My eyes and my heart will always be there."
     },
     {
      "v": 17,
-     "text": "“As for you, if you live your life before me as your father David did, obeying all my commands and keeping my rules and laws,"
+     "text": "As for you, if you walk before me as your father David did, doing all I have commanded and keeping my statutes and rulings,"
     },
     {
      "v": 18,
-     "text": "then your royal throne will stand firm. That is what I promised your father David when I said, ‘One of your sons will always rule over Israel.’{h}"
+     "text": "I will establish your royal throne, as I pledged to your father David: ‘You will always have a descendant ruling Israel.’"
     },
     {
      "v": 19,
-     "text": "“But you people may turn away from me. You may leave behind the laws and orders I set before you and start bowing down to other gods and serving them.{i}"
+     "text": "But if you all turn away, abandon the statutes and commands I gave you, go and serve other gods, and bow before them,{a}"
     },
     {
      "v": 20,
-     "text": "Then I will pull Israel up by the roots from the land I gave them. I will throw this temple away from me, even though I made it holy for my name. I will make it a joke and a thing to laugh at among all the nations."
+     "text": "I will uproot them from my land that I gave them. I will cast out of my sight this house that I consecrated for my name and make it a byword and a mockery among all peoples."
     },
     {
      "v": 21,
-     "text": "This temple is so grand now. But then everyone who walks past it will be shocked. ‘What made Yahweh treat this land and this house so harshly?’ they will ask.{j}"
+     "text": "This house, which once stood high, will appall everyone who passes by. They will ask, ‘Why did Yahweh do this to this land and this house?’"
     },
     {
      "v": 22,
-     "text": "And the answer will be, ‘These people abandoned Yahweh, the God their fathers worshiped, the one who led them out of Egypt’s land. They grabbed hold of other gods, bowed down to them and served them. That is why Yahweh brought all this trouble on them.’”"
+     "text": "People will answer, ‘They abandoned Yahweh, the God of their ancestors, who brought them out of Egypt. They clung to other gods, bowed to them, and served them. That is why he brought all this disaster on them.’”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "7:1",
-     "text": "1 Kings 8:54 does not mention the fire. Compare 1 Chronicles 21:26 and Leviticus 9:24."
-    },
-    {
-     "m": "b",
-     "ref": "7:4",
-     "text": "Verses 4-10 are much like 1 Kings 8:62-66."
-    },
-    {
-     "m": "c",
-     "ref": "7:8",
-     "text": "Lebo-hamath means “the entrance to Hamath.” It marked the northern edge of the land. The stream on Egypt’s border, probably Wadi el-Arish, marked the southern edge."
-    },
-    {
-     "m": "d",
-     "ref": "7:9",
-     "text": "The festival was the Festival of Shelters, which began on the fifteenth day of the seventh month (Leviticus 23:34-36). The altar was dedicated the week before."
-    },
-    {
-     "m": "e",
-     "ref": "7:10",
-     "text": "The seventh month was called Ethanim (1 Kings 8:2). 1 Kings 8:66 says he sent them home “on the eighth day.”"
-    },
-    {
-     "m": "f",
-     "ref": "7:11",
-     "text": "Verses 11-22 are much like 1 Kings 9:1-9."
-    },
-    {
-     "m": "g",
-     "ref": "7:13",
-     "text": "Verses 13-15 are not found in 1 Kings 9."
-    },
-    {
-     "m": "h",
-     "ref": "7:18",
-     "text": "1 Kings 9:5 says “a man on Israel’s throne.” Compare Micah 5:2."
-    },
-    {
-     "m": "i",
      "ref": "7:19",
-     "text": "In Hebrew, “you” in verses 19-20 is plural. God is speaking to Solomon and the people."
-    },
-    {
-     "m": "j",
-     "ref": "7:21",
-     "text": "The Hebrew says “which was high.” Some think it should read “will become a pile of ruins” (compare 1 Kings 9:8)."
+     "text": "The address shifts from Solomon in the singular to a plural ‘you.’ In verse 20 the people are referred to in the third person."
     }
-   ],
-   "subheads": {
-    "1": "The Temple Is Dedicated",
-    "11": "Yahweh Answers Solomon"
-   }
+   ]
   },
   {
    "n": 8,
    "paras": [
     1,
-    3,
     7,
     11,
     12,
@@ -972,381 +877,256 @@
    "verses": [
     {
      "v": 1,
-     "text": "It took Solomon twenty years to build Yahweh’s house and his own palace.{a}"
+     "text": "Twenty years passed while Solomon built Yahweh’s house and his own palace."
     },
     {
      "v": 2,
-     "text": "After that, he rebuilt the towns Huram had given him and moved Israelite families into them to live.{b}"
+     "text": "Solomon rebuilt the towns Huram had given him and settled Israelites in them."
     },
     {
      "v": 3,
-     "text": "Solomon marched against Hamath-zobah and captured it.{c}"
+     "text": "Solomon went to Hamath-zobah and took control of it."
     },
     {
      "v": 4,
-     "text": "He built up Tadmor in the desert, along with all the towns in Hamath where supplies were kept.{d}"
+     "text": "He built Tadmor in the wilderness and built all the storage towns in Hamath."
     },
     {
      "v": 5,
-     "text": "Both Upper and Lower Beth-horon were turned into fortress towns, with walls, gates and heavy bars to lock them.{e}"
+     "text": "He built up Upper Beth-horon and Lower Beth-horon as fortified towns with walls, gates, and bars."
     },
     {
      "v": 6,
-     "text": "He did the same with Baalath and with every town where he stored supplies or kept chariots and horses. He built whatever he wished in Jerusalem, in Lebanon and in every land he ruled.{f}"
+     "text": "He also built up Baalath, all his storage towns, all his chariot towns and towns for horsemen, and everything he wanted to build in Jerusalem, Lebanon, and throughout his realm."
     },
     {
      "v": 7,
-     "text": "Some people were still left from the nations that had lived in the land before Israel: Amorites and Hittites, Hivites and Perizzites, and Jebusites too.{g}"
+     "text": "There were survivors of the Hittites, Amorites, Perizzites, Hivites, and Jebusites, peoples who did not belong to Israel."
     },
     {
      "v": 8,
-     "text": "Israel had never wiped out these families. So Solomon made their descendants work as forced laborers, and they still do today."
+     "text": "Solomon conscripted their descendants, whom the Israelites had not wiped out and who remained in the land, for forced labor. It continued to the time of this account."
     },
     {
      "v": 9,
-     "text": "But Solomon did not make slaves of any Israelites. They served as his soldiers, his top officers, and the commanders of his chariots and chariot drivers."
+     "text": "Solomon did not make Israelites slaves for his work. They served as soldiers, commanders of his officers, and commanders of his chariots and horsemen."
     },
     {
      "v": 10,
-     "text": "King Solomon had 250 chief officials to oversee the people.{h}"
+     "text": "King Solomon had two hundred fifty chief overseers in charge of the people."
     },
     {
      "v": 11,
-     "text": "Pharaoh’s daughter, Solomon’s wife, was moved out of David’s City and into a palace Solomon had built just for her. “No wife of mine may live in the house of David, Israel’s king,” he explained. “Wherever Yahweh’s ark has been, that place is holy.”{i}"
+     "text": "Solomon moved Pharaoh’s daughter from David’s city to the house he had built for her. He said, “No wife of mine is to live in the house of David, king of Israel, because the places where Yahweh’s ark has been are holy.”"
     },
     {
      "v": 12,
-     "text": "Then Solomon sacrificed burnt offerings to Yahweh on the altar he had built for Yahweh facing the temple’s front porch."
+     "text": "Then Solomon offered burnt offerings to Yahweh on the altar of Yahweh he had built in front of the porch."
     },
     {
      "v": 13,
-     "text": "He followed what Moses had commanded for each day. He brought offerings on Sabbath days, on the first day of each month, and three times a year at the great feasts: the Festival of Bread Without Yeast, the Festival of Weeks and the Festival of Shelters.{j}"
+     "text": "He offered them as each day required under Moses’ command, for Sabbaths, new moons, and the three annual festivals: Unleavened Bread, Weeks, and Shelters."
     },
     {
      "v": 14,
-     "text": "He kept to the plan laid out by his father David. He put the groups of priests in charge of their duties. He gave the Levites their jobs of leading praise and helping the priests with each day’s work. He also placed the gatekeepers, group by group, at each gate. David, the man of God, had ordered all this."
+     "text": "Following his father David’s arrangements, he assigned the divisions of priests their duties, the Levites their posts to lead praise and serve alongside the priests as each day required, and the gatekeepers their divisions at each gate. This was what David, the man of God, had commanded."
     },
     {
      "v": 15,
-     "text": "The priests and Levites did everything the king commanded, down to the smallest detail, including the care of the treasure rooms."
+     "text": "They did not depart from the king’s orders concerning the priests and the Levites in any matter, including the treasuries."
     },
     {
      "v": 16,
-     "text": "Every task Solomon had planned was completed, from the day the foundation of Yahweh’s house was laid until the day it was finished. So the temple of Yahweh was completed.{k}"
+     "text": "All Solomon’s work was prepared, from the day the foundation of Yahweh’s house was laid to the day it was finished. Yahweh’s house was complete.{a}"
     },
     {
      "v": 17,
-     "text": "Then Solomon went to Ezion-geber and Eloth, on the seacoast in the land of Edom.{l}"
+     "text": "Then Solomon went to Ezion-geber and Eloth on the seacoast in Edom."
     },
     {
      "v": 18,
-     "text": "Huram’s men brought him ships and sailors who knew the sea well. Together with Solomon’s crews they voyaged to Ophir. They came back with about 17 tons of gold and gave it to King Solomon.{m}"
+     "text": "Huram sent him ships through his servants, along with men who knew the sea. They went to Ophir with Solomon’s servants, got four hundred fifty talents of gold there, and brought it to King Solomon."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "8:1",
-     "text": "Verses 1-18 are much like 1 Kings 9:10-28."
-    },
-    {
-     "m": "b",
-     "ref": "8:2",
-     "text": "1 Kings 9:10-14 says Solomon gave Hiram twenty towns in Galilee. Perhaps Hiram later gave them back."
-    },
-    {
-     "m": "c",
-     "ref": "8:3",
-     "text": "Hamath-zobah means Hamath in the area of Zobah. Kings does not tell of this battle."
-    },
-    {
-     "m": "d",
-     "ref": "8:4",
-     "text": "Tadmor, meaning “palm tree,” was later called Palmyra. It was in the Syrian desert. 1 Kings 9:18 has Tamar."
-    },
-    {
-     "m": "e",
-     "ref": "8:5",
-     "text": "Beth-horon means “house of the hollow.”"
-    },
-    {
-     "m": "f",
-     "ref": "8:6",
-     "text": "Baalath means “lady.” It was a town in Dan (Joshua 19:44)."
-    },
-    {
-     "m": "g",
-     "ref": "8:7",
-     "text": "Amorites may mean “westerners.” Perizzites means “village people.”"
-    },
-    {
-     "m": "h",
-     "ref": "8:10",
-     "text": "1 Kings 9:23 says 550. See the note on 2:2."
-    },
-    {
-     "m": "i",
-     "ref": "8:11",
-     "text": "Pharaoh was the title of Egypt’s king. It means “great house.” 1 Kings 9:24 does not give this reason."
-    },
-    {
-     "m": "j",
-     "ref": "8:13",
-     "text": "Compare Exodus 23:14-17 and Deuteronomy 16:16."
-    },
-    {
-     "m": "k",
      "ref": "8:16",
-     "text": "The Septuagint says “until Solomon finished Yahweh’s house.”"
-    },
-    {
-     "m": "l",
-     "ref": "8:17",
-     "text": "Ezion-geber may mean “backbone of a strong man.” Eloth, also called Elath, means “big trees.” Edom means “red.”"
-    },
-    {
-     "m": "m",
-     "ref": "8:18",
-     "text": "The Hebrew says “450 talents.” 1 Kings 9:28 says 420 talents. Ophir was a land famous for gold."
+     "text": "The compressed Hebrew describes the work as prepared through the foundation and completion of the temple; the precise relation of the first time phrase to the preparations is not explicit."
     }
-   ],
-   "subheads": {
-    "1": "Solomon’s Other Projects",
-    "12": "Worship at the Temple",
-    "17": "Solomon’s Ships"
-   }
+   ]
   },
   {
    "n": 9,
    "paras": [
     1,
+    5,
+    9,
     13,
+    17,
+    20,
     22,
+    25,
     29
    ],
    "verses": [
     {
      "v": 1,
-     "text": "News of how famous Solomon had become reached the queen of Sheba. So she traveled to Jerusalem to try him out with puzzling questions. She came with a long line of servants and camels loaded with spices, piles of gold and valuable jewels. When she met Solomon, she talked with him about everything she had been wondering about.{a}"
+     "text": "The queen of Sheba heard of Solomon’s reputation and came to Jerusalem to test him with riddles. She arrived with a very large entourage and camels carrying spices, great quantities of gold, and precious stones. When she met Solomon, she spoke with him about everything on her mind."
     },
     {
      "v": 2,
-     "text": "Solomon had an answer for every question she asked. No puzzle was hidden so deep that he could not solve it for her."
+     "text": "Solomon answered everything she put to him. There was no matter so hidden that he could not explain it to her."
     },
     {
      "v": 3,
-     "text": "With her own eyes the queen of Sheba took in Solomon’s wisdom. She looked at the palace he had built."
+     "text": "The queen of Sheba saw Solomon’s wisdom and the palace he had built,"
     },
     {
      "v": 4,
-     "text": "She saw the food served at his table and the way his officials were seated. She watched his servants at work in their fine uniforms. She saw the men who served his wine, dressed in their uniforms too, and the stairway he climbed to go up to Yahweh’s house. It left her breathless.{b}"
+     "text": "the food at his table, how his officials were seated, how his attendants stood and what they wore, his cupbearers and their clothes, and the way he went up to Yahweh’s house. It took her breath away.{a}"
     },
     {
      "v": 5,
-     "text": "She said to the king, “Back home I heard stories about what you have done and how wise you are. Everything was true!"
+     "text": "She told the king, “The account I heard back home about your words and your wisdom was true."
     },
     {
      "v": 6,
-     "text": "I refused to believe those reports until I traveled here and saw for myself. Why, they didn’t tell me even half of how wise you are! You go far beyond the stories I was told."
+     "text": "I did not believe what people said until I came and saw with my own eyes. They had not told me half of how great your wisdom is. You surpass what I heard."
     },
     {
      "v": 7,
-     "text": "What a blessing for your people! What a blessing for these officials, who stand by you every day and listen to your wisdom!{c}"
+     "text": "How fortunate your men are! How fortunate these servants of yours are to stand before you continually and hear your wisdom!"
     },
     {
      "v": 8,
-     "text": "Praise Yahweh your God! He was so pleased with you that he put you on his own throne to rule as king for Yahweh your God. Your God loves Israel and wants to keep them strong forever. That is why he made you their king, so you would do what is fair and right.”{d}"
+     "text": "Blessed be Yahweh your God, who delighted in you and set you on his own throne as king for Yahweh your God. Because your God loved Israel and meant to establish it forever, he made you their king to uphold justice and do what is right.”"
     },
     {
      "v": 9,
-     "text": "Then she presented the king with gold, about 4 1/2 tons, plus spices in enormous amounts and many valuable jewels. Never again were there spices like the ones the queen of Sheba gave King Solomon.{e}"
+     "text": "She gave the king one hundred twenty talents of gold, a great quantity of spices, and precious stones. There had never been spices like those the queen of Sheba gave King Solomon."
     },
     {
      "v": 10,
-     "text": "Huram’s men and Solomon’s men also brought gold from Ophir. They brought algum wood and precious stones as well."
+     "text": "The servants of Hiram and Solomon who brought gold from Ophir also brought algum wood and precious stones.{b}"
     },
     {
      "v": 11,
-     "text": "Out of the algum timber the king built stairs for Yahweh’s house and for his palace. He also made harps and lyres from it for the musicians. Judah had never before seen instruments so fine.{f}"
+     "text": "The king used the algum wood to make walkways for Yahweh’s house and the palace, as well as lyres and harps for the singers. Nothing like them had been seen before in Judah.{c}"
     },
     {
      "v": 12,
-     "text": "King Solomon gave the queen of Sheba whatever she wished for and asked him for. His gifts to her were worth more than the ones she had carried to him. After that, she set out with her attendants and returned to her homeland.{g}"
+     "text": "King Solomon gave the queen of Sheba everything she wanted and asked for, apart from what she had brought to the king. She then went back to her country with her servants.{d}"
     },
     {
      "v": 13,
-     "text": "Each year about 25 tons of gold flowed into Solomon’s treasury.{h}"
+     "text": "The gold that came to Solomon in one year weighed six hundred sixty-six talents,"
     },
     {
      "v": 14,
-     "text": "That did not include the gold brought in by traders and merchants. All the kings of Arabia and the governors of the land brought him gold and silver too.{i}"
+     "text": "apart from what traders and merchants brought. All the kings of Arabia and the governors of the land also brought Solomon gold and silver."
     },
     {
      "v": 15,
-     "text": "King Solomon had 200 large shields made of hammered gold. Each one took about 15 pounds of gold.{j}"
+     "text": "King Solomon made two hundred large shields of hammered gold. He used six hundred units of hammered gold for each large shield.{e}"
     },
     {
      "v": 16,
-     "text": "Three hundred smaller shields were also hammered out of gold, with about 7 1/2 pounds in each. These he hung in the hall called the Palace of the Lebanon Forest.{k}"
+     "text": "He also made three hundred smaller shields of hammered gold, using three hundred units of gold for each shield. The king put them in the House of the Forest of Lebanon."
     },
     {
      "v": 17,
-     "text": "The king also made a large throne decorated with ivory and covered it with pure gold."
+     "text": "The king made a great ivory throne and covered it with pure gold."
     },
     {
      "v": 18,
-     "text": "Six steps rose to the throne, and fixed to it was a footstool of gold. Beside the seat, left and right, were places to rest the arms, and next to each stood a lion.{l}"
+     "text": "Six steps led to the throne, and a gold footrest was attached to it. There were armrests on both sides of the seat, with two lions standing beside the armrests."
     },
     {
      "v": 19,
-     "text": "Twelve more lions stood on the six steps, one at each end of every step. No other kingdom had anything like it."
+     "text": "Twelve lions stood on the six steps, one on each side of each step. Nothing like it had been made for any kingdom."
     },
     {
      "v": 20,
-     "text": "Every drinking cup King Solomon owned was gold. In the Palace of the Lebanon Forest, every dish was pure gold too. In Solomon’s time, silver was not thought to be worth much at all."
+     "text": "All King Solomon’s drinking vessels were gold, and all the vessels in the House of the Forest of Lebanon were pure gold. Silver was regarded as worthless in Solomon’s day."
     },
     {
      "v": 21,
-     "text": "The king had ships that sailed to Tarshish with Huram’s sailors. Once every three years they would return, carrying gold and silver, ivory, apes and peacocks.{m}"
+     "text": "The king had ships that went to Tarshish with Huram’s servants. Once every three years the Tarshish ships returned carrying gold, silver, ivory, apes, and exotic birds.{f}"
     },
     {
      "v": 22,
-     "text": "No king anywhere on earth matched King Solomon in wealth or in wisdom."
+     "text": "King Solomon surpassed all the kings of the earth in wealth and wisdom."
     },
     {
      "v": 23,
-     "text": "Kings from every land longed to meet him and listen to the wisdom God had placed in his heart."
+     "text": "All the kings of the earth sought an audience with Solomon to hear the wisdom God had placed in his heart."
     },
     {
      "v": 24,
-     "text": "Every year each of them came bringing gifts: silver and gold objects, clothing, weapons and spices, and horses and mules too.{n}"
+     "text": "Year after year, each brought a gift: silver vessels, gold vessels, garments, weapons, spices, horses, or mules."
     },
     {
      "v": 25,
-     "text": "Solomon kept 4,000 stalls for horses and chariots, and 12,000 horsemen. Some he stationed in the chariot towns and some close to him in Jerusalem.{o}"
+     "text": "Solomon had four thousand stalls for horses and chariots and twelve thousand horsemen. He stationed them in the chariot towns and with the king in Jerusalem."
     },
     {
      "v": 26,
-     "text": "Every king between the Euphrates and Philistine country, down to Egypt’s border, was under his rule.{p}"
+     "text": "He ruled all the kings from the Euphrates River to the land of the Philistines and as far as Egypt’s border."
     },
     {
      "v": 27,
-     "text": "While he was king, silver was as common in Jerusalem as stones. Cedar was as plentiful as the fig trees in the western foothills."
+     "text": "The king made silver as common in Jerusalem as stones, and cedar as abundant as the sycamore figs in the foothills."
     },
     {
      "v": 28,
-     "text": "Horses for Solomon were imported from Egypt and many other lands."
+     "text": "Horses were brought for Solomon from Egypt and from all the other lands."
     },
     {
      "v": 29,
-     "text": "Everything else Solomon did, from start to finish, is written down in the records of Nathan the prophet. It is also in the words of Ahijah, the prophet from Shiloh, and in what Iddo the seer saw in visions concerning Jeroboam, Nebat’s son.{q}"
+     "text": "The rest of Solomon’s deeds, from first to last, are recorded in the writings of Nathan the prophet, in the prophecy of Ahijah of Shiloh, and in the visions of Iddo the seer concerning Jeroboam son of Nebat."
     },
     {
      "v": 30,
-     "text": "For forty years Solomon reigned from Jerusalem as king of all Israel."
+     "text": "Solomon reigned over all Israel from Jerusalem for forty years."
     },
     {
      "v": 31,
-     "text": "Then Solomon died and joined his ancestors. They buried him in the city of David, his father, and Rehoboam, his son, took the throne.{r}"
+     "text": "Solomon died and was buried in the city of David his father. His son Rehoboam succeeded him as king."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "9:1",
-     "text": "Verses 1-12 are much like 1 Kings 10:1-13. Sheba was probably in the southwest corner of Arabia, in what is now Yemen."
+     "ref": "9:4",
+     "text": "The Hebrew can refer to Solomon’s ascent or the way he went up. Another interpretation relates the phrase to his burnt offering."
     },
     {
      "m": "b",
-     "ref": "9:4",
-     "text": "Or “the burnt offerings he sacrificed at Yahweh’s house.” The Hebrew word here can mean “his going up” or “his upper room.”"
+     "ref": "9:10",
+     "text": "The Hebrew name of the wood does not securely identify a modern species."
     },
     {
      "m": "c",
-     "ref": "9:7",
-     "text": "The Septuagint of 1 Kings 10:8 says “your wives.” The Hebrew words look alike."
+     "ref": "9:11",
+     "text": "The Hebrew term can mean raised ways or access structures; their exact form is unknown."
     },
     {
      "m": "d",
-     "ref": "9:8",
-     "text": "1 Kings 10:9 says “on Israel’s throne.” Chronicles speaks of the throne as God’s own."
+     "ref": "9:12",
+     "text": "Hebrew says ‘apart from what she brought to the king.’ How her gift relates to Solomon’s return gifts is not specified."
     },
     {
      "m": "e",
-     "ref": "9:9",
-     "text": "The Hebrew says “120 talents.”"
+     "ref": "9:15",
+     "text": "Verses 15–16 give quantities of gold without naming the weight unit."
     },
     {
      "m": "f",
-     "ref": "9:11",
-     "text": "The meaning of the Hebrew word for “steps” is not certain. It may mean “paths” or “railings.”"
-    },
-    {
-     "m": "g",
-     "ref": "9:12",
-     "text": "The Hebrew is hard to understand. It may mean “besides what she had brought to trade.”"
-    },
-    {
-     "m": "h",
-     "ref": "9:13",
-     "text": "Verses 13-28 are much like 1 Kings 10:14-29. The Hebrew says “666 talents.”"
-    },
-    {
-     "m": "i",
-     "ref": "9:14",
-     "text": "Arabia means “dry land” or “desert.”"
-    },
-    {
-     "m": "j",
-     "ref": "9:15",
-     "text": "The Hebrew says “600 of hammered gold,” probably shekels."
-    },
-    {
-     "m": "k",
-     "ref": "9:16",
-     "text": "The Hebrew says “300 of gold,” probably shekels. The Palace of the Lebanon Forest got its name from its many cedar columns (1 Kings 7:2-5)."
-    },
-    {
-     "m": "l",
-     "ref": "9:18",
-     "text": "1 Kings 10:19 tells about a rounded top on the throne instead of a footstool."
-    },
-    {
-     "m": "m",
      "ref": "9:21",
-     "text": "1 Kings 10:22 speaks of “Tarshish ships,” which were probably large ships for long trips. Tarshish may have been in Spain. The Hebrew word for “peacocks” may mean “baboons.”"
-    },
-    {
-     "m": "n",
-     "ref": "9:24",
-     "text": "The Hebrew word for “weapons” may mean “sweet-smelling oil.”"
-    },
-    {
-     "m": "o",
-     "ref": "9:25",
-     "text": "1 Kings 4:26 says 40,000 stalls. Many think 4,000 is correct. Compare 1:14."
-    },
-    {
-     "m": "p",
-     "ref": "9:26",
-     "text": "The Hebrew says “the River,” meaning the Euphrates."
-    },
-    {
-     "m": "q",
-     "ref": "9:29",
-     "text": "Compare 1 Kings 11:41, which names “the book of Solomon’s acts.” Ahijah means “Yahweh’s brother.” Iddo may mean “on time.” Jeroboam may mean “the people grow many.” Chronicles does not tell about Solomon’s foreign wives or the revolts in 1 Kings 11."
-    },
-    {
-     "m": "r",
-     "ref": "9:31",
-     "text": "Rehoboam means “the people grow larger.”"
+     "text": "The Hebrew name for these creatures is uncertain; they are often understood as exotic birds."
     }
-   ],
-   "subheads": {
-    "1": "The Queen of Sheba Visits",
-    "13": "Solomon’s Great Wealth",
-    "29": "Solomon Dies"
-   }
+   ]
   },
   {
    "n": 10,
@@ -1354,126 +1134,99 @@
     1,
     6,
     12,
-    16
+    16,
+    18
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Rehoboam traveled to Shechem, where all the Israelites had gathered to crown him king.{a}"
+     "text": "Rehoboam went to Shechem, where all Israel had gathered to make him king."
     },
     {
      "v": 2,
-     "text": "Jeroboam, Nebat’s son, was living in Egypt at the time. He had run away there to escape from King Solomon. When he got word of what was happening, he came home from Egypt.{b}"
+     "text": "Jeroboam son of Nebat heard about it in Egypt, where he had fled from King Solomon. Jeroboam returned from Egypt."
     },
     {
      "v": 3,
-     "text": "The people sent for him, and he and the whole crowd of Israelites went to Rehoboam. They told him,"
+     "text": "They sent for him, and he came with all Israel. They spoke to Rehoboam:"
     },
     {
      "v": 4,
-     "text": "“Your father loaded us down with a hard burden. Make our work easier and lighten the heavy load he put on our backs. If you do, we will serve you.”"
+     "text": "“Your father put us under a harsh yoke. Lighten the hard labor and heavy yoke your father imposed on us, and we will serve you.”"
     },
     {
      "v": 5,
-     "text": "Rehoboam replied, “Give me three days. Then come back.” So the crowd went away."
+     "text": "He replied, “Come back to me in three days.” So the people left."
     },
     {
      "v": 6,
-     "text": "The king turned for advice to the old men who had served at his father Solomon’s side while he lived. “What answer should I give these people?” he asked them."
+     "text": "King Rehoboam consulted the elders who had served his father Solomon while he was alive. He asked, “What answer do you advise me to give these people?”"
     },
     {
      "v": 7,
-     "text": "They said, “Be good to these people. Please them and speak kindly to them. Then they will serve you all your life.”"
+     "text": "They said, “Be good to these people, please them, and speak kindly to them, and they will always be your servants.”"
     },
     {
      "v": 8,
-     "text": "But Rehoboam brushed aside what the older men told him. Instead he went to the young men he had grown up with, who now served him."
+     "text": "But he rejected the elders’ advice and turned to the young men who had grown up with him and now served him."
     },
     {
      "v": 9,
-     "text": "“What do you say?” he asked them. “How should we answer these people? They want me to make their load lighter than the one my father gave them.”"
+     "text": "He asked them, “What answer do you advise us to give these people who say to me, ‘Lighten the yoke your father put on us’?”"
     },
     {
      "v": 10,
-     "text": "The young men he had grown up with told him, “Here is what to say to these people who want a lighter load. Tell them, ‘My little finger is thicker than my father’s waist!{c}"
+     "text": "The younger men who had grown up with him said, “Those people told you, ‘Your father made our yoke heavy; make it lighter.’ Here is what you should say to them: ‘My little finger is thicker than my father’s waist!{a}"
     },
     {
      "v": 11,
-     "text": "Your load was heavy under my father? I will pile on more! He used whips to punish you, but I will use scorpions!’”{d}"
+     "text": "My father loaded you with a heavy yoke; I will add to it. My father disciplined you with whips; I will use scorpions.’”{b}"
     },
     {
      "v": 12,
-     "text": "Three days later, just as Rehoboam had instructed, Jeroboam and the whole nation returned to hear his answer."
+     "text": "Jeroboam and all the people came to Rehoboam on the third day, just as the king had told them to do."
     },
     {
      "v": 13,
-     "text": "The king spoke to them roughly. He turned his back on the wise counsel of the old men"
+     "text": "The king answered harshly. Rehoboam had rejected the elders’ advice."
     },
     {
      "v": 14,
-     "text": "and followed what the young men said. “My father made your load heavy,” he told them, “but I’ll make it heavier still. He lashed you with whips, but my lash will sting like a scorpion!”"
+     "text": "Following the advice of the younger men, he told the people, “I will make your yoke heavy and add to it. My father disciplined you with whips; I will use scorpions.”"
     },
     {
      "v": 15,
-     "text": "So the king would not listen to the people. God made things turn out this way so that Yahweh’s promise would come true. He had spoken it through Ahijah of Shiloh to Jeroboam son of Nebat.{e}"
+     "text": "The king refused to listen to the people. God had brought about this turn of events so Yahweh’s word through Ahijah of Shiloh to Jeroboam son of Nebat would come true."
     },
     {
      "v": 16,
-     "text": "Seeing that the king would not hear them, the Israelites shouted back at him, “What share do we have in David’s family? We have nothing to gain from Jesse’s son! Go home, Israel, every one of you! David’s family, from now on take care of yourselves!” Then the Israelites all went home.{f}"
+     "text": "When all Israel saw that the king would not listen, the people answered him:\n“What share do we have in David?\n  We have no inheritance in Jesse’s son.\nTo your tents, Israel!\n  Look to your own house, David!”\nSo all Israel went home."
     },
     {
      "v": 17,
-     "text": "Only the Israelites living in Judah’s towns stayed under Rehoboam’s rule."
+     "text": "But Rehoboam continued to reign over the Israelites who lived in Judah’s towns."
     },
     {
      "v": 18,
-     "text": "Then King Rehoboam sent Hadoram, the officer over the forced workers, to the Israelites. But the crowd stoned him to death. King Rehoboam rushed to climb into his chariot and got away to Jerusalem.{g}"
+     "text": "King Rehoboam sent out Hadoram, who was in charge of forced labor, but the Israelites stoned him to death. Rehoboam managed to get into his chariot and escape to Jerusalem."
     },
     {
      "v": 19,
-     "text": "From then until now, Israel has refused to be ruled by David’s family."
+     "text": "Israel has been in rebellion against David’s house to the time of this account."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "10:1",
-     "text": "Verses 1-19 are much like 1 Kings 12:1-19. Shechem means “shoulder” or “ridge.”"
+     "ref": "10:10",
+     "text": "Hebrew says ‘my small one’ without naming a body part. ‘Little finger’ is one traditional interpretation of the boast."
     },
     {
      "m": "b",
-     "ref": "10:2",
-     "text": "1 Kings 12:2 says “Jeroboam stayed in Egypt.” The Hebrew words for “came home” and “stayed” look alike. The story of Jeroboam’s escape is in 1 Kings 11:26-40."
-    },
-    {
-     "m": "c",
-     "ref": "10:10",
-     "text": "The Hebrew says “than my father’s hips.”"
-    },
-    {
-     "m": "d",
      "ref": "10:11",
-     "text": "Scorpions here may mean whips with sharp metal tips."
-    },
-    {
-     "m": "e",
-     "ref": "10:15",
-     "text": "See 1 Kings 11:29-39."
-    },
-    {
-     "m": "f",
-     "ref": "10:16",
-     "text": "Jesse may mean “Yahweh exists” or “gift.”"
-    },
-    {
-     "m": "g",
-     "ref": "10:18",
-     "text": "1 Kings 12:18 calls him Adoram, and 1 Kings 4:6 calls him Adoniram. Hadoram may mean “Hadad is lifted up.”"
+     "text": "Hebrew says ‘scorpions,’ probably a figure for a harsher kind of punishment."
     }
-   ],
-   "subheads": {
-    "1": "The Northern Tribes Turn Against Rehoboam"
-   }
+   ]
   },
   {
    "n": 11,
