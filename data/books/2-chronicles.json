@@ -2,7 +2,7 @@
  "id": "2-chronicles",
  "name": "2 Chronicles",
  "division": "Old Testament",
- "sourceNote": "2 Chronicles reader 1–30: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. WLC 13:23 is reader 14:1, and WLC 14:1–14 is reader 14:2–15. Other source and reader coordinates agree within this batch. This verified translation covers 660 existing reader records. The source workflow for reader chapters 31–36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "2 Chronicles reader 1–35: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. WLC 13:23 is reader 14:1, and WLC 14:1–14 is reader 14:2–15. Other source and reader coordinates agree within this batch. This verified translation covers 799 existing reader records. The source workflow for reader chapter 36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -84,6 +84,11 @@
    {
     "source": "26:1–30:27",
     "reader": "26:1–30:27",
+    "verseOffset": 0
+   },
+   {
+    "source": "31:1–35:27",
+    "reader": "31:1–35:27",
     "verseOffset": 0
    }
   ]
@@ -3592,149 +3597,117 @@
    "paras": [
     1,
     2,
+    5,
+    8,
     11,
+    14,
+    19,
     20
    ],
    "verses": [
     {
      "v": 1,
-     "text": "When the festival was over, the Israelites who had come went out into the towns of Judah. They smashed the sacred stone pillars and chopped down the Asherah poles. They pulled down the hilltop shrines and the altars all over Judah and Benjamin, and in Ephraim and Manasseh too, until nothing was left of them. After that, every Israelite went home to his own town and land."
+     "text": "When all this was over, the Israelites who had gathered went out to Judah’s towns. They smashed the sacred pillars, cut down the Asherah poles, and tore down the high places and altars throughout Judah, Benjamin, Ephraim, and Manasseh, until they had finished. Then they returned to their own towns and holdings."
     },
     {
      "v": 2,
-     "text": "Hezekiah set up the work groups of priests and Levites again. Each man had his own task. Some offered the burnt offerings and the peace offerings. Others served, gave thanks, and sang praise at the gates of Yahweh’s camp.{a}"
+     "text": "Hezekiah assigned the priests and Levites to their divisions, each with its own duties: presenting burnt offerings and fellowship offerings, serving, giving thanks, and praising at the gates of Yahweh’s camps."
     },
     {
      "v": 3,
-     "text": "From his own herds and flocks, the king gave animals for the burnt offerings. These were for the morning and evening offerings, for Sabbath days, for each new moon, and for the yearly festivals, just as Yahweh’s Law required."
+     "text": "The king provided for the burnt offerings from his own property: the morning and evening offerings and those for the Sabbaths, new moons, and appointed festivals, as written in Yahweh’s instruction."
     },
     {
      "v": 4,
-     "text": "He also told the people living in Jerusalem to bring the share that belonged to the priests and Levites. Then those men would be free to give all their time to Yahweh’s Law."
+     "text": "He told the people living in Jerusalem to give the priests and Levites their allotted portions so they could devote themselves to Yahweh’s instruction."
     },
     {
      "v": 5,
-     "text": "The order spread, and right away the Israelites gave with open hands. They carried in grain, new wine, olive oil, and honey from the first of their harvest, along with everything else their fields grew. A tenth of all they had was brought, and the amount was enormous."
+     "text": "As soon as the order went out, the Israelites supplied generous first portions of grain, new wine, oil, honey, and every kind of field produce. They also brought a large tithe of everything."
     },
     {
      "v": 6,
-     "text": "Judah’s towns had people from both Israel and Judah living in them. They, too, gave a tenth of their cattle and sheep, plus a tenth of the holy things set apart for Yahweh their God. All of it they stacked into heaps."
+     "text": "The people of Israel and Judah living in Judah’s towns also brought a tithe of cattle and sheep and a tithe of the sacred things dedicated to Yahweh their God. They laid them in heaps."
     },
     {
      "v": 7,
-     "text": "They started making the piles in the third month (in May–June). They finished in the seventh month (in September–October).{b}"
+     "text": "They began laying the foundations of the heaps in the third month and finished in the seventh."
     },
     {
      "v": 8,
-     "text": "When the king and his officials came to look at the heaps, they gave praise to Yahweh. They spoke blessings on Israel, his people."
+     "text": "When Hezekiah and the officials came and saw the heaps, they blessed Yahweh and his people Israel."
     },
     {
      "v": 9,
-     "text": "Then Hezekiah wanted to know from the priests and Levites why the heaps were there."
+     "text": "Hezekiah asked the priests and Levites about the heaps."
     },
     {
      "v": 10,
-     "text": "Azariah the head priest, from Zadok’s family, gave the answer. “Ever since the people started bringing their gifts to Yahweh’s temple,” he said, “we have had plenty to eat, with lots left over. Yahweh has blessed his people. That is why so much is still here.”{c}"
+     "text": "Azariah, the chief priest from Zadok’s house, answered, “Since people began bringing the contribution to Yahweh’s house, we have eaten our fill and had plenty left. Yahweh has blessed his people, and this great supply is what remains.”"
     },
     {
      "v": 11,
-     "text": "So Hezekiah ordered storerooms to be made ready in Yahweh’s temple, and the work was done."
+     "text": "Hezekiah ordered storerooms to be prepared in Yahweh’s house, and they prepared them."
     },
     {
      "v": 12,
-     "text": "The people faithfully carried in the gifts, the tenths, and the holy things. Conaniah the Levite was put in charge of all of it, and his brother Shimei was next under him.{d}"
+     "text": "They faithfully brought in the contributions, the tithes, and the sacred things. Conaniah the Levite supervised them, and his brother Shimei was second in charge."
     },
     {
      "v": 13,
-     "text": "Under Conaniah and Shimei his brother, ten men served as supervisors: Jehiel and Azaziah, Nahath and Asahel, Jerimoth and Jozabad, Eliel and Ismachiah, Mahath and Benaiah. King Hezekiah had picked them, together with Azariah, the man in charge of God’s temple.{e}"
+     "text": "Jehiel, Azaziah, Nahath, Asahel, Jerimoth, Jozabad, Eliel, Ismachiah, Mahath, and Benaiah were officers under Conaniah and his brother Shimei, appointed by King Hezekiah and Azariah, the official in charge of God’s house."
     },
     {
      "v": 14,
-     "text": "The East Gate was kept by Kore, a Levite whose father was Imnah. He took care of the gifts people chose to give God. It was his job to hand out what was offered to Yahweh, and the most holy gifts as well.{f}"
+     "text": "Kore son of Imnah, a Levite who guarded the eastern gate, oversaw the gifts freely offered to God and distributed Yahweh’s contribution and the most sacred things."
     },
     {
      "v": 15,
-     "text": "Helping him in the priests’ towns were Eden, Miniamin, Jeshua, Shemaiah, Amariah, and Shecaniah. They were trusted to share the food fairly with the other priests by their work groups, the old and the young alike.{g}"
+     "text": "Under him in the priests’ towns were Eden, Miniamin, Jeshua, Shemaiah, Amariah, and Shecaniah. They faithfully distributed portions to their fellow priests by division, to the great and the small alike."
     },
     {
      "v": 16,
-     "text": "They also gave to the males listed in the family records who were three years old or older. This covered everyone who came into Yahweh’s temple to do his daily work by his group and duty.{h}"
+     "text": "This was apart from those registered by family, males three years old and over, who entered Yahweh’s house for the duties assigned each day according to their responsibilities and divisions.{a}"
     },
     {
      "v": 17,
-     "text": "The priests were listed by their family lines. The Levites twenty years old and older were listed by their duties and groups."
+     "text": "The priests were registered by ancestral house, and the Levites twenty years old and over by their responsibilities and divisions."
     },
     {
      "v": 18,
-     "text": "The records included all the little children, the wives, the sons, and the daughters of the whole community. The workers were faithful in keeping themselves holy for this task."
+     "text": "The registration included their little ones, wives, sons, and daughters, the entire community, for they faithfully kept themselves consecrated."
     },
     {
      "v": 19,
-     "text": "Some of Aaron’s descendants, the priests, lived on the farm land around their towns. In each of those towns, men were named to hand out shares to every male priest and to every Levite listed in the records."
+     "text": "In every town where priests descended from Aaron lived in the surrounding pasturelands, men were designated by name to give portions to every male among the priests and everyone registered among the Levites."
     },
     {
      "v": 20,
-     "text": "This is how Hezekiah acted all through Judah. He did what was good and right and true in the eyes of Yahweh his God."
+     "text": "Hezekiah did this throughout Judah. What he did was good, right, and faithful before Yahweh his God."
     },
     {
      "v": 21,
-     "text": "Everything he started for the service of God’s temple, and everything he did to obey God’s Law and commands, he did with all his heart to seek his God. And it all went well for him."
+     "text": "In everything he undertook for the service of God’s house, and in keeping the instruction and the commands while seeking his God, he worked wholeheartedly and succeeded."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "31:2",
-     "text": "“Yahweh’s camp” means the temple area. The name recalls Israel’s camp in the desert."
-    },
-    {
-     "m": "b",
-     "ref": "31:7",
-     "text": "The third month was later called Sivan, the time of the grain harvest. The seventh month was later called Tishri, the time of the fruit harvest."
-    },
-    {
-     "m": "c",
-     "ref": "31:10",
-     "text": "Zadok means “right” or “fair.”"
-    },
-    {
-     "m": "d",
-     "ref": "31:12",
-     "text": "Conaniah means “Yahweh has made firm.”"
-    },
-    {
-     "m": "e",
-     "ref": "31:13",
-     "text": "Azaziah means “Yahweh is strong.” Nahath means “rest.” Jozabad means “Yahweh has given.” Ismachiah means “Yahweh holds up.”"
-    },
-    {
-     "m": "f",
-     "ref": "31:14",
-     "text": "Kore means “one who calls” or “partridge.” Imnah means “good luck.”"
-    },
-    {
-     "m": "g",
-     "ref": "31:15",
-     "text": "Miniamin means “from the right hand.” Jeshua means “Yahweh saves.” Shecaniah means “Yahweh lives here.”"
-    },
-    {
-     "m": "h",
      "ref": "31:16",
-     "text": "The Hebrew says “three years.” Some think it should be “thirty years” (see 1 Chronicles 23:3), but it may mean the families who were fed."
+     "text": "The Hebrew linkage between registration, the three-year threshold, and those entering the temple for daily service is compressed. Verse 17 separately gives twenty as the threshold for Levites registered by duties and divisions."
     }
-   ],
-   "subheads": {
-    "1": "Gifts Pour In",
-    "11": "Storerooms and Their Keepers",
-    "20": "Hezekiah’s Faithful Work"
-   }
+   ]
   },
   {
    "n": 32,
    "paras": [
     1,
+    3,
+    6,
     9,
+    16,
     20,
+    23,
     24,
     27,
     32
@@ -3742,398 +3715,285 @@
    "verses": [
     {
      "v": 1,
-     "text": "Hezekiah had served God faithfully. After all of that, Sennacherib, Assyria’s king, marched into Judah. He camped outside its walled towns, planning to break in and take them for himself.{a}"
+     "text": "After these acts of faithfulness, King Sennacherib of Assyria invaded Judah. He camped against the fortified towns, intending to break into them and take them."
     },
     {
      "v": 2,
-     "text": "Hezekiah saw that Sennacherib had arrived and meant to attack Jerusalem."
+     "text": "Hezekiah saw that Sennacherib had come and was bent on making war against Jerusalem."
     },
     {
      "v": 3,
-     "text": "He met with his officials and his best fighters to plan. Together they decided to stop up the springs outside the city so no water flowed from them. The men helped him with this."
+     "text": "He consulted his officials and warriors about blocking the springs outside the city, and they helped him."
     },
     {
      "v": 4,
-     "text": "A big crowd came together. They stopped up all the springs and the stream that ran through the land. “Why let Assyria’s kings come here and find plenty of water?” they asked.{b}"
+     "text": "Many people gathered and blocked the springs and the stream flowing through the land. They said, “Why should the kings of Assyria come and find abundant water?”"
     },
     {
      "v": 5,
-     "text": "Hezekiah worked hard to make the city strong. He repaired every broken part of the wall and built towers on it. Outside it he built a second wall. He made the Millo in David’s City stronger, too, and he had large numbers of spears and shields made.{c}"
+     "text": "Hezekiah took courage and rebuilt all the breached wall, raised it to the towers, built another wall outside it, strengthened the Millo in David’s city, and made many weapons and shields.{a}"
     },
     {
      "v": 6,
-     "text": "He put army officers over the people. Then he called them together in the open square by the city gate. He spoke to them to encourage them."
+     "text": "He appointed military commanders over the people, gathered them in the square by the city gate, and encouraged them:"
     },
     {
      "v": 7,
-     "text": "“Be strong and brave!” he said. “Don’t let the king of Assyria or his huge army scare you or make you lose heart. The One on our side is greater than anyone on his side.{d}"
+     "text": "“Be strong and courageous. Do not fear or lose heart because of the king of Assyria and the multitude with him. There is more with us than with him."
     },
     {
      "v": 8,
-     "text": "The Assyrian has nothing but the strength of men. On our side stands Yahweh our God. He will help us, and he will do our fighting!” The people trusted these words from Hezekiah, Judah’s king."
+     "text": "With him is an arm of flesh, but with us is Yahweh our God, to help us and fight our battles.” The people took heart from the words of King Hezekiah of Judah."
     },
     {
      "v": 9,
-     "text": "Later Sennacherib, Assyria’s king, was attacking Lachish with all his troops. From there he sent officers to Jerusalem with a message for Hezekiah, Judah’s king, and for all the Judeans in the city.{e}"
+     "text": "After this King Sennacherib of Assyria, who was at Lachish with all his forces, sent his servants to Jerusalem with a message for King Hezekiah of Judah and all Judah in Jerusalem:"
     },
     {
      "v": 10,
-     "text": "They brought word from Sennacherib, king of Assyria: ‘What are you relying on, that you sit tight in Jerusalem while my army surrounds it?"
+     "text": "“This is what King Sennacherib of Assyria says: What are you relying on as you remain in besieged Jerusalem?"
     },
     {
      "v": 11,
-     "text": "Hezekiah is leading you astray! He tells you that Yahweh your God will snatch you out of my hands. All he is doing is getting you ready to die of hunger and thirst."
+     "text": "Is not Hezekiah misleading you, leaving you to die of hunger and thirst by saying, ‘Yahweh our God will rescue us from the king of Assyria’?"
     },
     {
      "v": 12,
-     "text": "Wasn’t it this same Hezekiah who got rid of Yahweh’s hilltop shrines and altars? He told Judah and Jerusalem, “You must worship at just one altar and burn incense on it alone.”{f}"
+     "text": "Was it not this same Hezekiah who removed his high places and altars and told Judah and Jerusalem, ‘You must bow before one altar and burn offerings on it’?"
     },
     {
      "v": 13,
-     "text": "You have heard what I and the kings before me did to nation after nation. Did their gods have the power to save their countries from my hand? No!"
+     "text": "Do you not know what my ancestors and I have done to all the peoples of the lands? Were any of the nations’ gods able to rescue their land from my hand?"
     },
     {
      "v": 14,
-     "text": "My ancestors wiped out those nations. Not one of their gods could save its people from me. So how could your God save you from me?"
+     "text": "Which of the gods of these nations my ancestors destroyed was able to rescue its people from my hand? How then could your God rescue you from my hand?"
     },
     {
      "v": 15,
-     "text": "So do not let Hezekiah fool you. Do not let him talk you into this. Do not trust him! Never has a god of any people or kingdom rescued its nation from me or the kings before me. Your God will surely fail as well!’”"
+     "text": "So do not let Hezekiah deceive or mislead you like this. Do not believe him. No god of any nation or kingdom has been able to rescue its people from my hand or my ancestors’ hand. How much less will your God rescue you from mine!”"
     },
     {
      "v": 16,
-     "text": "The king’s officers said even more against Yahweh God and against Hezekiah, who served him."
+     "text": "His servants said still more against Yahweh God and against his servant Hezekiah."
     },
     {
      "v": 17,
-     "text": "Sennacherib sent letters as well, letters that made fun of Yahweh, the God of Israel. They said, “Other lands had gods, but those gods could not rescue their people from my hand. Hezekiah’s God won’t rescue his people from me either.”"
+     "text": "Sennacherib also wrote letters insulting Yahweh, Israel’s God, saying, “Just as the gods of the other nations did not rescue their peoples from my hand, so Hezekiah’s God will not rescue his people from my hand.”"
     },
     {
      "v": 18,
-     "text": "The officers shouted in the Judeans’ own language to the people standing on Jerusalem’s wall. They wanted to frighten them and make them panic so the city would be easy to capture."
+     "text": "They shouted loudly in the language of Judah to the people of Jerusalem who were on the wall, to frighten and unnerve them so they could capture the city."
     },
     {
      "v": 19,
-     "text": "The officers spoke of Jerusalem’s God the same way they spoke of the gods of the world’s other peoples, which are only things that human hands have made."
+     "text": "They spoke of Jerusalem’s God as they did of the gods of the nations, which were made by human hands."
     },
     {
      "v": 20,
-     "text": "King Hezekiah and the prophet Isaiah son of Amoz cried out to heaven in prayer about this.{g}"
+     "text": "King Hezekiah and the prophet Isaiah son of Amoz prayed about this and cried out to heaven."
     },
     {
      "v": 21,
-     "text": "So Yahweh sent an angel. The angel wiped out every brave soldier, commander, and officer in Assyria’s camp. Sennacherib went back to his own country with his face covered in shame. Later, while he was in the temple of his god, sons who were his own children struck him down with the sword.{h}"
+     "text": "Yahweh sent an angel who cut off the warriors, leaders, and officers in the Assyrian king’s camp. The king returned to his own land in disgrace. When he entered his god’s temple, some of his own children killed him there."
     },
     {
      "v": 22,
-     "text": "In this way Yahweh rescued Hezekiah and the people living in Jerusalem from Sennacherib, Assyria’s king, and from all their enemies. He guarded them on all sides.{i}"
+     "text": "Yahweh saved Hezekiah and the people of Jerusalem from King Sennacherib of Assyria and from all others, and cared for them on every side.{b}"
     },
     {
      "v": 23,
-     "text": "People came to Jerusalem carrying gifts for Yahweh, and many brought valuable presents for Hezekiah, Judah’s king. After that, every nation looked up to him."
+     "text": "Many brought offerings for Yahweh to Jerusalem and costly gifts for King Hezekiah of Judah. Afterward he was held in honor by all the nations."
     },
     {
      "v": 24,
-     "text": "About then Hezekiah fell sick and came close to death. He prayed to Yahweh, who spoke to him and gave him a sign of wonder.{j}"
+     "text": "In those days Hezekiah fell ill and was near death. He prayed to Yahweh, who answered him and gave him a sign."
     },
     {
      "v": 25,
-     "text": "But Hezekiah grew proud and did not show thanks for the kindness he had been shown. So God was angry with him and with Judah and Jerusalem."
+     "text": "But Hezekiah did not respond as the kindness shown him deserved, because his heart became proud. Anger came upon him and upon Judah and Jerusalem."
     },
     {
      "v": 26,
-     "text": "Then Hezekiah stopped being proud and humbled himself, and so did the people of Jerusalem. Because of that, Yahweh’s anger did not fall on them while Hezekiah was alive."
+     "text": "Then Hezekiah humbled himself for his pride, as did the people of Jerusalem, and Yahweh’s anger did not come upon them in Hezekiah’s lifetime."
     },
     {
      "v": 27,
-     "text": "Hezekiah became very rich and greatly honored. He made treasure rooms to hold his silver and gold, his jewels and spices, his shields, and all sorts of valuable things."
+     "text": "Hezekiah had very great wealth and honor. He made treasuries for silver, gold, precious stones, spices, shields, and every kind of valuable article."
     },
     {
      "v": 28,
-     "text": "He built storehouses for the grain, new wine, and olive oil his land produced. He made stalls for all kinds of cattle and pens for his flocks.{k}"
+     "text": "He built storehouses for grain, new wine, and oil, stalls for all kinds of livestock, and enclosures for his flocks."
     },
     {
      "v": 29,
-     "text": "He built towns for himself, and he owned huge numbers of sheep and cattle. God had made him extremely rich."
+     "text": "He established towns for himself and acquired large flocks and herds, because God had given him great wealth."
     },
     {
      "v": 30,
-     "text": "Hezekiah is the king who closed off the upper opening where the Gihon spring flowed out. He made the water run down to the west side of David’s City. Everything Hezekiah did went well.{l}"
+     "text": "This was the Hezekiah who blocked the upper outlet of Gihon’s waters and directed them down westward toward David’s city. Hezekiah succeeded in all he did."
     },
     {
      "v": 31,
-     "text": "Once, though, the rulers of Babylon sent messengers to ask him about the amazing sign that had happened in the land. At that time God left Hezekiah alone to test him. God did this so that all that was in his heart would come out.{m}"
+     "text": "But when the officials of Babylon sent envoys to inquire about the sign that had taken place in the land, God left Hezekiah to test him and find out all that was in his heart."
     },
     {
      "v": 32,
-     "text": "More about Hezekiah’s rule and the good he did can be found in writing. It is in the vision of the prophet Isaiah son of Amoz, part of the book of the kings of Judah and Israel."
+     "text": "The rest of Hezekiah’s deeds and his acts of faithfulness are recorded in the vision of the prophet Isaiah son of Amoz in the Book of the Kings of Judah and Israel."
     },
     {
      "v": 33,
-     "text": "Hezekiah died and joined his ancestors. They buried him high on the slope with the graves of David’s family. When he died, the whole of Judah and all Jerusalem’s people gave him honor. Manasseh, his son, then ruled in his place.{n}"
+     "text": "Hezekiah died and was buried on the ascent to the tombs of David’s descendants. All Judah and the people of Jerusalem honored him at his death. His son Manasseh became king in his place.{c}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "32:1",
-     "text": "Sennacherib means “the god Sin has replaced the brothers.” He was king of Assyria about 705-681 BC and invaded Judah in 701 BC. This chapter is a shorter form of 2 Kings 18:13-20:21 (see Isaiah 36-39)."
+     "ref": "32:5",
+     "text": "Millo is the name of a structure or defensive earthwork in David’s city. The wording about the towers is compressed."
     },
     {
      "m": "b",
-     "ref": "32:4",
-     "text": "The Septuagint says “the king of Assyria.”"
+     "ref": "32:22",
+     "text": "The pinned Hebrew reads that Yahweh guided or cared for them on all sides."
     },
     {
      "m": "c",
-     "ref": "32:5",
-     "text": "Millo means “filling.” It was probably a raised earth platform or fortress (see 1 Chronicles 11:8)."
-    },
-    {
-     "m": "d",
-     "ref": "32:7",
-     "text": "See 2 Kings 6:16."
-    },
-    {
-     "m": "e",
-     "ref": "32:9",
-     "text": "For Lachish, see 25:27."
-    },
-    {
-     "m": "f",
-     "ref": "32:12",
-     "text": "Sennacherib thought Hezekiah’s changes (31:1) had made Yahweh angry. See 2 Kings 18:22."
-    },
-    {
-     "m": "g",
-     "ref": "32:20",
-     "text": "For Isaiah, see 26:22. See 2 Kings 19:14-19."
-    },
-    {
-     "m": "h",
-     "ref": "32:21",
-     "text": "Second Kings 19:35 says 185,000 soldiers died. Sennacherib was killed in 681 BC, about twenty years later (2 Kings 19:37)."
-    },
-    {
-     "m": "i",
-     "ref": "32:22",
-     "text": "The Hebrew says “he guided them.” The Septuagint says “he gave them rest.”"
-    },
-    {
-     "m": "j",
-     "ref": "32:24",
-     "text": "See 2 Kings 20:1-11 and Isaiah 38. There the sign was a shadow moving back on the steps."
-    },
-    {
-     "m": "k",
-     "ref": "32:28",
-     "text": "The Hebrew may also mean “folds for flocks.”"
-    },
-    {
-     "m": "l",
-     "ref": "32:30",
-     "text": "Gihon means “gushing.” This is the tunnel now called Hezekiah’s Tunnel, about 1,750 feet (533 meters) long. See 2 Kings 20:20."
-    },
-    {
-     "m": "m",
-     "ref": "32:31",
-     "text": "See 2 Kings 20:12-19 and Isaiah 39. The sign was the one in verse 24."
-    },
-    {
-     "m": "n",
      "ref": "32:33",
-     "text": "Or “in the upper part of the tombs.”"
+     "text": "The Hebrew can denote the ascent to the tombs or their upper part."
     }
-   ],
-   "subheads": {
-    "1": "Assyria Invades Judah",
-    "9": "Sennacherib’s Threats",
-    "20": "Yahweh Saves Jerusalem",
-    "24": "Hezekiah’s Illness and Pride",
-    "27": "Hezekiah’s Wealth",
-    "32": "The End of Hezekiah’s Reign"
-   }
+   ]
   },
   {
    "n": 33,
    "paras": [
     1,
+    7,
     10,
     14,
     18,
-    21
+    21,
+    24
    ],
    "verses": [
     {
      "v": 1,
-     "text": "At age twelve Manasseh took the throne. His rule from Jerusalem lasted fifty-five years.{a}"
+     "text": "Manasseh was twelve years old when he became king and reigned fifty-five years in Jerusalem."
     },
     {
      "v": 2,
-     "text": "Yahweh saw Manasseh doing evil. He copied the disgusting practices of the nations that Yahweh had driven out to make room for the Israelites."
+     "text": "He did what was evil in Yahweh’s eyes, following the detestable practices of the nations Yahweh had driven out before the Israelites."
     },
     {
      "v": 3,
-     "text": "The hilltop shrines that his father Hezekiah had pulled down, Manasseh built back up. He put up altars to the Baal gods and made Asherah poles. The whole army of stars overhead became his gods; he knelt to them and gave them his service."
+     "text": "He rebuilt the high places his father Hezekiah had demolished, put up altars to the Baals, made Asherah poles, and bowed to all the host of heaven and served them."
     },
     {
      "v": 4,
-     "text": "He even built altars inside Yahweh’s temple. Yet Yahweh had said of that place, “Jerusalem is where my Name will stay forever.”"
+     "text": "He built altars in Yahweh’s house, though Yahweh had said, “My name will remain in Jerusalem forever.”"
     },
     {
      "v": 5,
-     "text": "In both courtyards of Yahweh’s temple he built altars to honor the stars."
+     "text": "In both courtyards of Yahweh’s house, he built altars to all the host of heaven."
     },
     {
      "v": 6,
-     "text": "In Hinnom’s Son Valley he burned his own sons as offerings. He used magic, looked for signs to tell the future, and practiced witchcraft. He went to people who talked with the spirits of the dead, and to fortune-tellers. Again and again he did what Yahweh saw as evil, and he made Yahweh angry.{b}"
+     "text": "He made his sons pass through the fire in the Valley of Ben-hinnom. He practiced divination, read omens, used sorcery, and dealt with mediums and spiritists. He did much that was evil in Yahweh’s eyes, provoking him to anger.{a}"
     },
     {
      "v": 7,
-     "text": "Manasseh carved an idol and set it up inside God’s temple. That was the very place God had spoken of to David and his son Solomon. God had said, “Out of all Israel’s tribes I chose Jerusalem. My Name will stay in this temple, in that city, forever.{c}"
+     "text": "He put the carved idol he had made in God’s house. God had told David and his son Solomon, “I will put my name forever in this house and in Jerusalem, which I have chosen out of all Israel’s tribes."
     },
     {
      "v": 8,
-     "text": "Israel’s feet will not be forced off the land I gave their ancestors ever again, if only they will be careful to obey me. They must do everything I commanded them in all the teachings, rules, and laws I gave through Moses.”"
+     "text": "I will not again remove Israel’s feet from the land I established for your ancestors, provided they take care to do everything I commanded them, all the instruction, statutes, and rulings given through Moses.”"
     },
     {
      "v": 9,
-     "text": "But Manasseh led Judah and Jerusalem’s people off the right path. They did worse evil than the nations Yahweh had wiped out ahead of the Israelites."
+     "text": "Manasseh led Judah and the people of Jerusalem astray, to do more evil than the nations Yahweh had destroyed before the Israelites."
     },
     {
      "v": 10,
-     "text": "Yahweh warned Manasseh and the people, yet they paid no attention."
+     "text": "Yahweh spoke to Manasseh and his people, but they paid no attention."
     },
     {
      "v": 11,
-     "text": "So Yahweh sent the army commanders of Assyria’s king to attack them. They caught Manasseh, put hooks in him, chained him with bronze chains, and dragged him off to Babylon.{d}"
+     "text": "So Yahweh brought the Assyrian king’s commanders against them. They captured Manasseh with hooks, bound him with bronze shackles, and took him to Babylon.{b}"
     },
     {
      "v": 12,
-     "text": "In his trouble Manasseh begged Yahweh his God for mercy. He made himself very low before the God of his ancestors."
+     "text": "In his distress he pleaded with Yahweh his God and humbled himself deeply before the God of his ancestors."
     },
     {
      "v": 13,
-     "text": "When he prayed, God was moved by his begging and listened to his cry. He brought him home to Jerusalem and gave him back his kingdom. Then Manasseh knew for certain that Yahweh is God.{e}"
+     "text": "He prayed, and God was moved by his plea. God heard him and brought him back to Jerusalem and to his kingdom. Then Manasseh knew that Yahweh is God."
     },
     {
      "v": 14,
-     "text": "Afterward Manasseh built a high outer wall for David’s City. Starting in the valley on the western side of Gihon spring, it stretched to the entrance by the Fish Gate and went around Ophel hill. He made it very tall. In every walled town of Judah he stationed army commanders.{f}"
+     "text": "Afterward he built an outer wall for David’s city, west of Gihon in the valley, as far as the entrance to the Fish Gate and around the Ophel. He made it very high. He also put military commanders in all the fortified towns of Judah."
     },
     {
      "v": 15,
-     "text": "He cleared the foreign gods out of Yahweh’s temple, along with the idol. On the temple hill and in Jerusalem he had built altars. He took them all down and threw them outside the city."
+     "text": "He removed the foreign gods and the idol from Yahweh’s house, and all the altars he had built on the hill of Yahweh’s house and in Jerusalem, and threw them outside the city."
     },
     {
      "v": 16,
-     "text": "He rebuilt Yahweh’s altar and offered peace offerings and thank offerings on it. He gave Judah orders to serve Yahweh, Israel’s God.{g}"
+     "text": "He restored Yahweh’s altar, offered fellowship and thanksgiving sacrifices on it, and told Judah to serve Yahweh, Israel’s God."
     },
     {
      "v": 17,
-     "text": "The people kept making sacrifices at the hilltop shrines, but now only to Yahweh their God."
+     "text": "Still, the people continued sacrificing at the high places, though only to Yahweh their God."
     },
     {
      "v": 18,
-     "text": "More about Manasseh is written in the records of Israel’s kings. That includes his prayer to his God and the messages the seers gave him in the name of Yahweh, Israel’s God.{h}"
+     "text": "The rest of Manasseh’s deeds, his prayer to his God, and the words the seers spoke to him in the name of Yahweh, Israel’s God, are in the records of Israel’s kings."
     },
     {
      "v": 19,
-     "text": "The records of Hozai tell about his prayer and how God answered his plea. They tell of all his sins and unfaithfulness. They list the places where he built hilltop shrines and set up Asherah poles and idols before he humbled himself.{i}"
+     "text": "His prayer and how God answered him, all his sin and unfaithfulness, and the places where he built high places and set up Asherah poles and carved images before he humbled himself, are recorded in the account of Hozai.{c}"
     },
     {
      "v": 20,
-     "text": "Manasseh died and joined his ancestors, and he was buried at his palace. His son Amon became the next king.{j}"
+     "text": "Manasseh died and was buried at his house. His son Amon became king in his place."
     },
     {
      "v": 21,
-     "text": "Amon took the throne when he was twenty-two. He ruled from Jerusalem for two years.{k}"
+     "text": "Amon was twenty-two years old when he became king and reigned two years in Jerusalem."
     },
     {
      "v": 22,
-     "text": "Amon did evil in Yahweh’s eyes, as his father Manasseh had. Every carved image Manasseh had made received sacrifices and worship from Amon."
+     "text": "He did what was evil in Yahweh’s eyes as his father Manasseh had done. Amon sacrificed to all the carved images his father had made and served them."
     },
     {
      "v": 23,
-     "text": "His father Manasseh had humbled himself before Yahweh, but Amon never did. Instead, he kept piling up more and more guilt."
+     "text": "He did not humble himself before Yahweh as his father Manasseh had humbled himself. Instead Amon added to his guilt."
     },
     {
      "v": 24,
-     "text": "Amon’s own officials made a secret plan against him and killed him inside his palace."
+     "text": "His servants conspired against him and killed him in his own house."
     },
     {
      "v": 25,
-     "text": "Then the people of the land put to death all who had plotted against King Amon. They made Josiah, his son, king to take his place.{l}"
+     "text": "The people of the land struck down everyone who had conspired against King Amon and made his son Josiah king in his place."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "33:1",
-     "text": "Verses 1-10 are much like 2 Kings 21:1-10. Verses 18-25 are much like 2 Kings 21:17-24."
+     "ref": "33:6",
+     "text": "The Hebrew wording here is ‘made his sons pass through the fire.’ Compare the related practice in 28:3."
     },
     {
      "m": "b",
-     "ref": "33:6",
-     "text": "The Hebrew says “made his sons pass through the fire.” Second Kings 21:6 says “his son.” See Deuteronomy 18:10-11."
+     "ref": "33:11",
+     "text": "The Hebrew names hooks but does not indicate where they were placed."
     },
     {
      "m": "c",
-     "ref": "33:7",
-     "text": "Second Kings 21:7 says it was an idol of Asherah."
-    },
-    {
-     "m": "d",
-     "ref": "33:11",
-     "text": "Or “with nose hooks.” Old Assyrian carvings show prisoners led this way. Kings does not tell about Manasseh being taken away and turning back (verses 11-17). At that time Babylon was ruled by Assyria."
-    },
-    {
-     "m": "e",
-     "ref": "33:13",
-     "text": "A later Jewish writing called the Prayer of Manasseh says it is this prayer. It is found in some Greek Bibles."
-    },
-    {
-     "m": "f",
-     "ref": "33:14",
-     "text": "For Gihon, see 32:30. For Ophel, see 27:3."
-    },
-    {
-     "m": "g",
-     "ref": "33:16",
-     "text": "Some Hebrew copies say “he prepared.” Others say “he built.”"
-    },
-    {
-     "m": "h",
-     "ref": "33:18",
-     "text": "The Hebrew says “the words of the kings of Israel,” meaning their records."
-    },
-    {
-     "m": "i",
      "ref": "33:19",
-     "text": "Hozai means “my seers.” The Septuagint says “the seers.”"
-    },
-    {
-     "m": "j",
-     "ref": "33:20",
-     "text": "Second Kings 21:18 says he was buried in his palace garden, the garden of Uzza."
-    },
-    {
-     "m": "k",
-     "ref": "33:21",
-     "text": "See 2 Kings 21:19-26."
-    },
-    {
-     "m": "l",
-     "ref": "33:25",
-     "text": "Josiah means “Yahweh holds up” or “Yahweh heals.”"
+     "text": "The pinned vocalization can be read as the name Hozai; the consonants have also been understood as ‘seers.’"
     }
-   ],
-   "subheads": {
-    "1": "Manasseh’s Evil Reign",
-    "10": "Manasseh Is Humbled",
-    "14": "Manasseh Rebuilds",
-    "18": "Manasseh’s Death",
-    "21": "Amon King of Judah"
-   }
+   ]
   },
   {
    "n": 34,
@@ -4142,223 +4002,153 @@
     3,
     8,
     14,
+    19,
     22,
-    29
+    26,
+    29,
+    31
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Josiah was only eight when he was crowned. From Jerusalem he ruled thirty-one years.{a}"
+     "text": "Josiah was eight years old when he became king and reigned thirty-one years in Jerusalem."
     },
     {
      "v": 2,
-     "text": "Josiah did right in Yahweh’s eyes. He lived the way his ancestor David had lived, and he kept to that path without turning aside either way."
+     "text": "He did what was right in Yahweh’s eyes and followed the ways of his ancestor David, turning neither to the right nor to the left."
     },
     {
      "v": 3,
-     "text": "In the eighth year he was king, while still a boy, Josiah started to seek the God of his ancestor David. By his twelfth year he began to clean up Judah and Jerusalem. He removed the hilltop shrines, the Asherah poles, the carved idols, and the metal statues.{b}"
+     "text": "In the eighth year of his reign, while still a boy, he began to seek the God of his ancestor David. In his twelfth year he began to purge Judah and Jerusalem of the high places, Asherah poles, carved images, and cast idols."
     },
     {
      "v": 4,
-     "text": "While Josiah watched, his men broke apart the Baal altars. He chopped down the incense altars that stood over them. He smashed the Asherah poles and every idol, carved or cast, and beat them into dust. That dust he sprinkled on the tombs of those who had once offered sacrifices to these idols.{c}"
+     "text": "The altars of the Baals were torn down before him. He cut down the incense stands above them, smashed the Asherah poles, carved images, and cast idols, ground them to dust, and scattered it over the graves of the people who had sacrificed to them."
     },
     {
      "v": 5,
-     "text": "The priests of those idols were long dead, but Josiah had their bones burned on the very altars where they had served. So he cleansed Judah and Jerusalem.{d}"
+     "text": "He burned priests’ bones on their altars. In this way he purified Judah and Jerusalem."
     },
     {
      "v": 6,
-     "text": "Manasseh’s towns, Ephraim’s, and Simeon’s got the same treatment, and so did towns all the way to Naphtali, in the ruins all around them.{e}"
+     "text": "He did the same in the towns of Manasseh, Ephraim, and Simeon, as far as Naphtali, in their surrounding ruins.{a}"
     },
     {
      "v": 7,
-     "text": "All over the land of Israel he tore down altars and crushed Asherah poles and idols to powder. He cut down every incense altar. After that he came back to Jerusalem."
+     "text": "He tore down the altars and Asherah poles, crushed the carved images to powder, and cut down all the incense stands throughout Israel. Then he returned to Jerusalem."
     },
     {
      "v": 8,
-     "text": "In Josiah’s eighteenth year, once the land and the temple were clean, he sent three men to fix up the temple of Yahweh his God. They were Shaphan son of Azaliah, Maaseiah the city’s governor, and Joah son of Joahaz, who kept the royal records.{f}"
+     "text": "In the eighteenth year of his reign, as he purified the land and the temple, he sent Shaphan son of Azaliah, Maaseiah the city governor, and Joah son of Joahaz, the recorder, to repair the house of Yahweh his God."
     },
     {
      "v": 9,
-     "text": "They went to Hilkiah the high priest. They handed him the money that had come into God’s temple. The Levites who guarded the doors had collected it from the people of Manasseh and Ephraim, from everyone left in Israel, from all Judah and Benjamin, and from those who lived in Jerusalem.{g}"
+     "text": "They went to Hilkiah the high priest and handed over the money brought to God’s house. The Levites who guarded the thresholds had collected it from Manasseh, Ephraim, and all the rest of Israel, as well as from Judah, Benjamin, and the inhabitants of Jerusalem."
     },
     {
      "v": 10,
-     "text": "Then they gave the money to the men in charge of the work on Yahweh’s temple. Those men paid the workers who were fixing and restoring it."
+     "text": "They entrusted it to the supervisors of the work at Yahweh’s house. Those working at Yahweh’s house used it to repair and strengthen the building."
     },
     {
      "v": 11,
-     "text": "They paid the carpenters and builders, who bought cut stone and wood. The wood was for braces and beams in the buildings that Judah’s kings had let fall apart."
+     "text": "They paid the carpenters and builders to buy quarried stones and timber for braces and beams for the structures that the kings of Judah had let fall into ruin."
     },
     {
      "v": 12,
-     "text": "The workers were honest and faithful. Levites led the work and kept it moving. Two came from Merari’s family, Jahath and Obadiah. Two came from Kohath’s family, Zechariah and Meshullam. Other Levites, all skilled musicians,"
+     "text": "The men did their work faithfully. Their supervisors were Jahath and Obadiah, Levites descended from Merari, and Zechariah and Meshullam, descended from Kohath. Levites skilled with musical instruments"
     },
     {
      "v": 13,
-     "text": "were in charge of the men who carried loads, and they directed every worker at every job. Some Levites served as writers, some as officials, and some as gatekeepers.{h}"
+     "text": "were over the burden bearers and directed the workers in every kind of task. Other Levites served as scribes, officers, and gatekeepers."
     },
     {
      "v": 14,
-     "text": "They were taking out the money brought into Yahweh’s temple, when Hilkiah the priest came upon a book. It was the book of Yahweh’s Law that had been given through Moses.{i}"
+     "text": "When they took out the money brought to Yahweh’s house, Hilkiah the priest found the book of Yahweh’s instruction given through Moses."
     },
     {
      "v": 15,
-     "text": "Hilkiah told Shaphan the royal secretary, “In Yahweh’s temple I have found the Law book!” He put the book into Shaphan’s hands."
+     "text": "Hilkiah told Shaphan the secretary, “I have found the book of instruction in Yahweh’s house.” Then Hilkiah gave the book to Shaphan."
     },
     {
      "v": 16,
-     "text": "Shaphan brought it to the king. He also reported, “Your officials are carrying out all the jobs you gave them."
+     "text": "Shaphan took the book to the king and reported, “Your servants are carrying out everything entrusted to them."
     },
     {
      "v": 17,
-     "text": "They emptied out the money that was in Yahweh’s temple. Now the supervisors and workmen have it.”"
+     "text": "They have emptied out the money found in Yahweh’s house and handed it over to the supervisors and the workers.”"
     },
     {
      "v": 18,
-     "text": "Then Shaphan the secretary added, “Hilkiah the priest gave me a book.” And he read from it to the king."
+     "text": "Shaphan the secretary also told the king, “Hilkiah the priest gave me a book.” And Shaphan read from it before the king."
     },
     {
      "v": 19,
-     "text": "As the king listened to the words of the Law, he ripped his robes in grief."
+     "text": "When the king heard the words of the instruction, he tore his clothes."
     },
     {
      "v": 20,
-     "text": "The king then commanded five men: Hilkiah; Ahikam, whose father was Shaphan; Abdon, whose father was Micah; Shaphan, the secretary; and Asaiah, who served the king.{j}"
+     "text": "He gave orders to Hilkiah, Ahikam son of Shaphan, Abdon son of Micah, Shaphan the secretary, and Asaiah the king’s servant:"
     },
     {
      "v": 21,
-     "text": "“Go and ask Yahweh what this means,” he said. “Ask on my behalf, and on behalf of those still left of Israel and Judah. Ask about what is written in this book we found. Yahweh’s anger is pouring down on us like a flood. Our ancestors did not keep Yahweh’s word. They failed to do what this book says.”"
+     "text": "“Go and inquire of Yahweh for me and for those who remain in Israel and Judah about the words of the book that has been found. Great is Yahweh’s anger poured out on us, because our ancestors did not keep Yahweh’s word by doing everything written in this book.”"
     },
     {
      "v": 22,
-     "text": "So Hilkiah and the others the king had sent went to see Huldah, a woman prophet. She lived in Jerusalem’s Second District. Her husband was Shallum, who looked after the royal clothes. He was the son of Tokhath and grandson of Hasrah. They told her what had happened.{k}"
+     "text": "Hilkiah and the king’s men went to Huldah the prophet. She was the wife of Shallum son of Tokhath, son of Hasrah, who kept the garments. She lived in Jerusalem’s Second District, and they spoke to her about this."
     },
     {
      "v": 23,
-     "text": "Huldah said to them, “Yahweh, Israel’s God, has this to say. Give this message to the man who sent you here:"
+     "text": "She answered, “This is what Yahweh, Israel’s God, says: Tell the man who sent you to me,"
     },
     {
      "v": 24,
-     "text": "‘Yahweh says, Look, disaster is coming from me. It will strike this place and all who live in it. Every curse written in the book read aloud to Judah’s king will happen."
+     "text": "‘This is what Yahweh says: I am bringing disaster upon this place and its inhabitants, all the curses written in the book that was read before the king of Judah."
     },
     {
      "v": 25,
-     "text": "They walked away from me and burned incense to other gods. Everything they have made has stirred up my anger. So my anger will pour out on this place, and no one will be able to put it out.’{l}"
+     "text": "They abandoned me and burned offerings to other gods, provoking me to anger with all they made. So my anger will pour out on this place and will not be quenched.’"
     },
     {
      "v": 26,
-     "text": "Judah’s king sent you to ask Yahweh what to do. Tell him, ‘Yahweh, Israel’s God, speaks to you about the words you heard."
+     "text": "But tell the king of Judah who sent you to inquire of Yahweh: ‘This is what Yahweh, Israel’s God, says about the words you heard."
     },
     {
      "v": 27,
-     "text": "When you heard what I said against this place and its people, your heart was soft. You humbled yourself in front of God. You bowed low before me, tore your robes, and cried in my presence. So I have heard you, says Yahweh."
+     "text": "Because your heart was tender and you humbled yourself before God when you heard what he said about this place and its inhabitants, because you humbled yourself before me, tore your clothes, and wept before me, I too have heard you, declares Yahweh."
     },
     {
      "v": 28,
-     "text": "I will let you die and join your ancestors. When you go to your grave, it will be in peace. You will not live to see the disaster I am bringing on this place and its people.’” The men went back and told the king her answer.{m}"
+     "text": "I will gather you to your ancestors, and you will be gathered to your grave in peace. You will not see all the disaster I am bringing on this place and its inhabitants.’” They brought this answer back to the king."
     },
     {
      "v": 29,
-     "text": "Then the king called for all the leaders of Judah and Jerusalem to meet together."
+     "text": "The king sent for all the elders of Judah and Jerusalem and gathered them together."
     },
     {
      "v": 30,
-     "text": "He went up to Yahweh’s temple. With him went everyone from Judah and Jerusalem, priests and Levites too, the great and the small alike. There, while they listened, he read out the whole book of the agreement that had been found in Yahweh’s temple."
+     "text": "He went up to Yahweh’s house with all the men of Judah, the inhabitants of Jerusalem, the priests, the Levites, and everyone else, great and small. He read aloud to them every word of the book of the covenant found in Yahweh’s house."
     },
     {
      "v": 31,
-     "text": "The king stood at his place. In Yahweh’s presence he made a solemn agreement to follow Yahweh. He promised to obey his commands, his warnings, and his rules with all his heart and soul. He would carry out everything written in this book.{n}"
+     "text": "The king stood in his place and made a covenant before Yahweh to follow Yahweh and keep his commands, testimonies, and statutes with all his heart and soul, putting into practice the words of the covenant written in this book."
     },
     {
      "v": 32,
-     "text": "He had everyone in Jerusalem and Benjamin promise to keep the agreement too. So Jerusalem’s people lived by the agreement they had made with God, whom their ancestors had served."
+     "text": "He made all who were present in Jerusalem and Benjamin take their stand in the covenant. The people of Jerusalem acted according to the covenant of God, the God of their ancestors."
     },
     {
      "v": 33,
-     "text": "Josiah removed every disgusting idol from all the lands that belonged to the Israelites. He made everyone in Israel worship Yahweh their God. As long as Josiah lived, they did not stop following Yahweh, the God of their ancestors."
+     "text": "Josiah removed the detestable things from all the territories belonging to the Israelites and made everyone in Israel serve Yahweh their God. Throughout his lifetime they did not turn away from Yahweh, the God of their ancestors."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "34:1",
-     "text": "Chapters 34-35 are much like 2 Kings 22:1-23:30. But Chronicles tells about removing the idols (verses 3-7) before the book was found. Kings tells it after (2 Kings 23:4-20)."
-    },
-    {
-     "m": "b",
-     "ref": "34:3",
-     "text": "In the eighth year Josiah was about sixteen. The twelfth year was about 628 BC."
-    },
-    {
-     "m": "c",
-     "ref": "34:4",
-     "text": "These were incense altars or sun pillars (see 14:5)."
-    },
-    {
-     "m": "d",
-     "ref": "34:5",
-     "text": "See 1 Kings 13:2 and 2 Kings 23:16, 20."
-    },
-    {
-     "m": "e",
      "ref": "34:6",
-     "text": "The Hebrew here is hard to understand. The meaning is not certain."
-    },
-    {
-     "m": "f",
-     "ref": "34:8",
-     "text": "Shaphan means “rock badger.” Azaliah means “Yahweh has kept back.” Joahaz means “Yahweh has taken hold.” The eighteenth year was about 622 BC."
-    },
-    {
-     "m": "g",
-     "ref": "34:9",
-     "text": "Hilkiah means “Yahweh is my share.” Some Hebrew copies say “they went back to Jerusalem.”"
-    },
-    {
-     "m": "h",
-     "ref": "34:13",
-     "text": "Verses 12-13 can also be divided differently. Jahath may mean “he will snatch up.” Meshullam means “paid back” or “friend.”"
-    },
-    {
-     "m": "i",
-     "ref": "34:14",
-     "text": "The Hebrew says “by the hand of Moses.” This was probably all or part of Deuteronomy."
-    },
-    {
-     "m": "j",
-     "ref": "34:20",
-     "text": "Ahikam means “my brother has stood up.” Abdon means “servant.” Second Kings 22:12 calls him Achbor. Asaiah means “Yahweh has made.”"
-    },
-    {
-     "m": "k",
-     "ref": "34:22",
-     "text": "Huldah means “weasel” or “mole.” The meaning of Tokhath is uncertain. Second Kings 22:14 calls him Tikvah and calls Hasrah “Harhas.” The Second District was a newer part of Jerusalem."
-    },
-    {
-     "m": "l",
-     "ref": "34:25",
-     "text": "The Hebrew word for “anger” here is a strong word for rage."
-    },
-    {
-     "m": "m",
-     "ref": "34:28",
-     "text": "Josiah died in battle (35:23-24). But he died before the disaster came on Jerusalem, and he was buried in his own tomb."
-    },
-    {
-     "m": "n",
-     "ref": "34:31",
-     "text": "The word for agreement is covenant."
+     "text": "The Hebrew phrase describing the surrounding places is difficult; ‘ruins’ is a possible reading, not a certain description."
     }
-   ],
-   "subheads": {
-    "1": "Josiah Seeks God",
-    "3": "Josiah Clears Out the Idols",
-    "8": "Repairing the Temple",
-    "14": "The Lost Book Is Found",
-    "22": "Huldah’s Message",
-    "29": "Josiah Renews the Agreement"
-   }
+   ]
   },
   {
    "n": 35,
@@ -4366,186 +4156,129 @@
     1,
     7,
     10,
-    20
+    14,
+    16,
+    20,
+    23,
+    25
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Josiah held a Passover for Yahweh in Jerusalem. On the fourteenth day of the first month (in March–April) the Passover lambs were killed.{a}"
+     "text": "Josiah celebrated Passover to Yahweh in Jerusalem. They slaughtered the Passover animals on the fourteenth day of the first month."
     },
     {
      "v": 2,
-     "text": "He gave the priests their duties and cheered them on as they served in Yahweh’s temple."
+     "text": "He assigned the priests their duties and encouraged them in the service of Yahweh’s house."
     },
     {
      "v": 3,
-     "text": "The Levites taught all Israel and were set apart for Yahweh. Josiah told them, “Place the holy ark in the temple built by Solomon, David’s son, who was king of Israel. Your shoulders are free of that load from now on. So serve Yahweh your God, and serve Israel, his people.{b}"
+     "text": "He told the Levites, who instructed all Israel and were consecrated to Yahweh, “Put the holy ark in the house built by Solomon son of David, king of Israel. You no longer have to carry it on your shoulders. Now serve Yahweh your God and his people Israel."
     },
     {
      "v": 4,
-     "text": "Get ready to serve by your family groups and work teams. Follow what David, king of Israel, wrote down, and what his son Solomon wrote."
+     "text": "Prepare yourselves by ancestral houses and divisions, according to the written directions of King David of Israel and his son Solomon."
     },
     {
      "v": 5,
-     "text": "Take your places in the holy area. Let a group of Levites stand ready to help each family group of the ordinary people, your relatives."
+     "text": "Stand in the sanctuary by the subdivisions of the ancestral houses of your fellow Israelites, with a division of Levites corresponding to each ancestral house."
     },
     {
      "v": 6,
-     "text": "Kill the Passover lambs. Make yourselves holy. Get everything ready for your relatives, so they can do what Yahweh told them through Moses.”"
+     "text": "Slaughter the Passover animals, consecrate yourselves, and make preparations for your fellow Israelites to do what Yahweh spoke through Moses.”"
     },
     {
      "v": 7,
-     "text": "For the ordinary people who came, Josiah gave thirty thousand lambs and young goats for Passover offerings. He also gave three thousand bulls. All of these came from the king’s own herds and flocks."
+     "text": "For everyone present Josiah supplied Passover animals from the flock, lambs and young goats, thirty thousand of them, as well as three thousand cattle. All came from the king’s own property."
     },
     {
      "v": 8,
-     "text": "His officials gave freely, too, to the people, the priests, and the Levites. God’s temple had three chief officers: Hilkiah, Zechariah, and Jehiel. For the priests’ Passover they supplied 2,600 lambs and goats and 300 bulls.{c}"
+     "text": "His officials also gave freely to the people, priests, and Levites. Hilkiah, Zechariah, and Jehiel, who were in charge of God’s house, gave the priests twenty-six hundred Passover animals and three hundred cattle."
     },
     {
      "v": 9,
-     "text": "The Levite leaders also gave gifts. Conaniah and his brothers Shemaiah and Nethanel joined with Hashabiah, Jeiel, and Jozabad. Together they gave 5,000 lambs and goats and 500 bulls for the Levites’ Passover offerings.{d}"
+     "text": "Conaniah, his brothers Shemaiah and Nethanel, and the Levite officials Hashabiah, Jeiel, and Jozabad gave the Levites five thousand Passover animals and five hundred cattle."
     },
     {
      "v": 10,
-     "text": "When all was ready, the priests stood in their places. The Levites lined up by their teams, following the king’s command."
+     "text": "With the service arranged, the priests took their stations and the Levites stood in their divisions, in keeping with the king’s command."
     },
     {
      "v": 11,
-     "text": "Next came the killing of the Passover animals. The Levites skinned them, and the priests took the blood from them and sprinkled it."
+     "text": "They slaughtered the Passover animals. The priests dashed the blood they received, and the Levites skinned the animals."
     },
     {
      "v": 12,
-     "text": "The Levites set aside the parts for burnt offerings to give to each family group of the people. That way the people could offer them to Yahweh, as the book of Moses says. They did the same with the bulls."
+     "text": "They set aside the burnt offerings for distribution among the subdivisions of the people’s ancestral houses, to be offered to Yahweh as written in the Book of Moses. They did the same with the cattle."
     },
     {
      "v": 13,
-     "text": "Following the rules, they roasted the Passover animals over the fire. They cooked the other holy offerings in pots, kettles, and pans, and hurried to serve them to all the people.{e}"
+     "text": "They roasted the Passover animals over the fire as required, cooked the sacred offerings in pots, kettles, and pans, and carried the food quickly to all the people."
     },
     {
      "v": 14,
-     "text": "Once that was done, the Levites made a meal ready for their own group and for the priests. The priests, Aaron’s descendants, were busy until dark offering the burnt offerings and the fat. That is why the Levites cooked for both groups."
+     "text": "Afterward the Levites prepared portions for themselves and for the priests, because the priests, Aaron’s descendants, were busy offering the burnt offerings and the fatty portions until night. So the Levites prepared portions for themselves and for the priests."
     },
     {
      "v": 15,
-     "text": "The singers, Asaph’s descendants, stayed at their posts, as David had ordered, along with Asaph, Heman, and Jeduthun, the king’s seer. The gatekeepers stayed at each gate. None of them had to leave their work, because their fellow Levites prepared their food.{f}"
+     "text": "The singers, Asaph’s descendants, were at their stations as directed by David, Asaph, Heman, and Jeduthun the king’s seer. The gatekeepers stayed at their gates. They did not need to leave their posts because their fellow Levites prepared portions for them."
     },
     {
      "v": 16,
-     "text": "So on that one day, all the work for Yahweh’s service was done. The Passover was kept, and burnt offerings were made on Yahweh’s altar, just as King Josiah had commanded."
+     "text": "All Yahweh’s service was put in order that day so the Passover could be celebrated and burnt offerings presented on Yahweh’s altar, in keeping with King Josiah’s command."
     },
     {
      "v": 17,
-     "text": "Every Israelite present celebrated the Passover then. For seven days after it they also held the Festival of Bread Without Yeast."
+     "text": "The Israelites who were there celebrated Passover then, followed by seven days of the Festival of Unleavened Bread."
     },
     {
      "v": 18,
-     "text": "Israel had not seen a Passover like this one since the days of the prophet Samuel. None of Israel’s kings had ever held a Passover to match what Josiah held with the priests, the Levites, all of Judah and Israel who came, and the people of Jerusalem.{g}"
+     "text": "No Passover like it had been celebrated in Israel since the days of the prophet Samuel. None of Israel’s kings held a Passover like the one celebrated by Josiah, the priests and Levites, all Judah and Israel who were present, and the inhabitants of Jerusalem."
     },
     {
      "v": 19,
-     "text": "It happened in the eighteenth year of Josiah’s reign.{h}"
+     "text": "This Passover was celebrated in the eighteenth year of Josiah’s reign."
     },
     {
      "v": 20,
-     "text": "Some time after Josiah had set the temple in order, Neco, Egypt’s king, marched north to fight at Carchemish beside the Euphrates River. Josiah led his army out to stop him.{i}"
+     "text": "After all this, when Josiah had put the temple in order, King Neco of Egypt went up to fight at Carchemish on the Euphrates, and Josiah went out to meet him."
     },
     {
      "v": 21,
-     "text": "Neco sent messengers with this word: “King of Judah, this is no quarrel of yours. I am not here to fight you today. I am at war with another kingdom. God wants me to move quickly. He is with me. Stop opposing God, or he will destroy you.”"
+     "text": "Neco sent messengers to tell him, “What quarrel is there between us, king of Judah? I am not coming against you today but against the house with which I am at war. God told me to hurry. Stop opposing God, who is with me, or he will destroy you.”{a}"
     },
     {
      "v": 22,
-     "text": "Josiah would not turn back, though. He put on a disguise so he could go into battle. He did not listen to what Neco said, even though it came from God. He went to fight on the plain at Megiddo.{j}"
+     "text": "But Josiah did not turn away. He disguised himself to fight against Neco, refusing to listen to Neco’s words that came from God, and went to fight in the plain of Megiddo."
     },
     {
      "v": 23,
-     "text": "Enemy archers hit King Josiah with arrows. “Get me out of here,” he told his servants. “I am badly hurt.”"
+     "text": "Archers shot King Josiah. He told his servants, “Take me away; I am badly wounded.”"
     },
     {
      "v": 24,
-     "text": "His servants lifted the wounded king from his chariot into a second one that belonged to him. On the way to Jerusalem he died. They laid him in the family tombs where his ancestors lay. Across Judah and in Jerusalem, everyone grieved over Josiah’s death.{k}"
+     "text": "His servants took him from his chariot, put him in another of his chariots, and brought him to Jerusalem. He died and was buried in his ancestors’ tombs. All Judah and Jerusalem mourned Josiah."
     },
     {
      "v": 25,
-     "text": "Jeremiah wrote sad songs for Josiah. Even now, singers, both men and women, still name Josiah when they sing songs of mourning. Singing them became a custom in Israel. You can find them in the book called the Laments.{l}"
+     "text": "Jeremiah composed a lament for Josiah. All the male and female singers still speak of Josiah in their laments to this day. These became an established practice in Israel and are written in the Laments."
     },
     {
      "v": 26,
-     "text": "The rest of what Josiah did, and the faithful deeds he did in keeping Yahweh’s Law,"
+     "text": "The rest of Josiah’s deeds and his acts of faithfulness in keeping what is written in Yahweh’s instruction,"
     },
     {
      "v": 27,
-     "text": "everything from beginning to end, is written down in the book of the kings of Israel and Judah."
+     "text": "his deeds from first to last, are recorded in the Book of the Kings of Israel and Judah."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "35:1",
-     "text": "The first month was Nisan, also called Abib. Second Kings 23:21-23 tells about this Passover in only three verses."
-    },
-    {
-     "m": "b",
-     "ref": "35:3",
-     "text": "The ark seems to have been taken out of the temple, maybe under Manasseh or Amon. We are not told why."
-    },
-    {
-     "m": "c",
-     "ref": "35:8",
-     "text": "Jehiel means “God lives.” The Hebrew says “small cattle,” meaning sheep and goats."
-    },
-    {
-     "m": "d",
-     "ref": "35:9",
-     "text": "Nethanel means “God has given.” Hashabiah means “Yahweh has counted.” Jeiel may mean “God has treasured.” See 31:12-15."
-    },
-    {
-     "m": "e",
-     "ref": "35:13",
-     "text": "The Hebrew word means “cooked.” See Exodus 12:8-9 and Deuteronomy 16:7."
-    },
-    {
-     "m": "f",
-     "ref": "35:15",
-     "text": "Asaph means “he has gathered.” Heman means “faithful.” Jeduthun may mean “praising.”"
-    },
-    {
-     "m": "g",
-     "ref": "35:18",
-     "text": "Second Kings 23:22 says “since the days of the judges.”"
-    },
-    {
-     "m": "h",
-     "ref": "35:19",
-     "text": "This was about 622 BC, the same year the book was found (34:8)."
-    },
-    {
-     "m": "i",
-     "ref": "35:20",
-     "text": "Neco ruled Egypt about 610-595 BC. Carchemish was a city on the Euphrates in northern Syria. In 609 BC Neco went to help the last king of Assyria against Babylon (2 Kings 23:29)."
-    },
-    {
-     "m": "j",
-     "ref": "35:22",
-     "text": "Megiddo was a city that guarded the pass into the Jezreel plain."
-    },
-    {
-     "m": "k",
-     "ref": "35:24",
-     "text": "Second Kings 23:29-30 says he died at Megiddo and was carried dead to Jerusalem."
-    },
-    {
-     "m": "l",
-     "ref": "35:25",
-     "text": "Jeremiah may mean “Yahweh lifts up.” These laments are not the book of Lamentations."
+     "ref": "35:21",
+     "text": "The Hebrew ‘house of my war’ does not identify the opposing dynasty or nation. Neco’s statement is quoted; verse 22 gives the narrator’s assessment."
     }
-   ],
-   "subheads": {
-    "1": "Josiah’s Great Passover",
-    "7": "Gifts for the Feast",
-    "10": "The Feast Is Kept",
-    "20": "Josiah Dies in Battle"
-   }
+   ]
   },
   {
    "n": 36,
