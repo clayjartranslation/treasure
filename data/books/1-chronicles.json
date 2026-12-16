@@ -2,7 +2,7 @@
  "id": "1-chronicles",
  "name": "1 Chronicles",
  "division": "Old Testament",
- "sourceNote": "1 Chronicles reader 1–5: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Chr.xml. This verified translation covers WLC chapters 1–4 and WLC 5:1–26 with matching reader IDs. WLC 5:27–41 corresponds to reader 6:1–15 and WLC 6:1–66 corresponds to reader 6:16–81, outside this verified coverage. The source workflow for reader chapters 6–29 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "1 Chronicles reader 1–10: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Chr.xml. This verified translation covers WLC chapters 1–10, in 421 existing reader records. WLC 5:1–26 stays at reader 5:1–26; WLC 5:27–41 corresponds to reader 6:1–15, and WLC 6:1–66 to reader 6:16–81. Other verified source and reader coordinates agree. The source workflow for reader chapters 11–29 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -29,6 +29,36 @@
    {
     "source": "5:1–26",
     "reader": "5:1–26",
+    "verseOffset": 0
+   },
+   {
+    "source": "5:27–41",
+    "reader": "6:1–15",
+    "verseOffset": -26
+   },
+   {
+    "source": "6:1–66",
+    "reader": "6:16–81",
+    "verseOffset": 15
+   },
+   {
+    "source": "7:1–40",
+    "reader": "7:1–40",
+    "verseOffset": 0
+   },
+   {
+    "source": "8:1–40",
+    "reader": "8:1–40",
+    "verseOffset": 0
+   },
+   {
+    "source": "9:1–44",
+    "reader": "9:1–44",
+    "verseOffset": 0
+   },
+   {
+    "source": "10:1–14",
+    "reader": "10:1–14",
     "verseOffset": 0
    }
   ]
@@ -1120,9 +1150,18 @@
    "n": 6,
    "paras": [
     1,
+    4,
+    11,
     16,
+    20,
+    25,
+    29,
     31,
-    49,
+    33,
+    39,
+    44,
+    48,
+    50,
     54,
     61,
     66,
@@ -1132,637 +1171,367 @@
    "verses": [
     {
      "v": 1,
-     "text": "Three sons were born to Levi. Their names were Gershon, Kohath and Merari.{a}"
+     "text": "Levi’s sons were Gershon, Kohath, and Merari.{a}"
     },
     {
      "v": 2,
-     "text": "Born to Kohath were Amram, Izhar, Hebron and Uzziel, four sons in all.{b}"
+     "text": "Kohath’s sons were Amram, Izhar, Hebron, and Uzziel."
     },
     {
      "v": 3,
-     "text": "Amram became the father of Aaron and Moses, and of their sister Miriam. Born to Aaron were Nadab, Abihu, Eleazar and Ithamar.{c}"
+     "text": "Amram’s children were Aaron, Moses, and Miriam. Aaron’s sons were Nadab, Abihu, Eleazar, and Ithamar."
     },
     {
      "v": 4,
-     "text": "From Eleazar came Phinehas, and from Phinehas came Abishua.{d}"
+     "text": "Eleazar fathered Phinehas, and Phinehas fathered Abishua."
     },
     {
      "v": 5,
-     "text": "From Abishua came Bukki, and from Bukki came Uzzi.{e}"
+     "text": "Abishua fathered Bukki, and Bukki fathered Uzzi."
     },
     {
      "v": 6,
-     "text": "From Uzzi came Zerahiah, and from Zerahiah came Meraioth.{f}"
+     "text": "Uzzi fathered Zerahiah, and Zerahiah fathered Meraioth."
     },
     {
      "v": 7,
-     "text": "From Meraioth came Amariah, and from Amariah came Ahitub.{g}"
+     "text": "Meraioth fathered Amariah, and Amariah fathered Ahitub."
     },
     {
      "v": 8,
-     "text": "From Ahitub came Zadok, and from Zadok came Ahimaaz.{h}"
+     "text": "Ahitub fathered Zadok, and Zadok fathered Ahimaaz."
     },
     {
      "v": 9,
-     "text": "From Ahimaaz came Azariah, and from Azariah came Johanan."
+     "text": "Ahimaaz fathered Azariah, and Azariah fathered Johanan."
     },
     {
      "v": 10,
-     "text": "From Johanan came Azariah. He was the priest who served in the temple Solomon built in Jerusalem.{i}"
+     "text": "Johanan fathered Azariah, the one who served as priest in the house Solomon built in Jerusalem."
     },
     {
      "v": 11,
-     "text": "From Azariah came Amariah, and from Amariah came Ahitub."
+     "text": "Azariah fathered Amariah, and Amariah fathered Ahitub."
     },
     {
      "v": 12,
-     "text": "From Ahitub came Zadok, and from Zadok came Shallum."
+     "text": "Ahitub fathered Zadok, and Zadok fathered Shallum."
     },
     {
      "v": 13,
-     "text": "From Shallum came Hilkiah, and from Hilkiah came Azariah.{j}"
+     "text": "Shallum fathered Hilkiah, and Hilkiah fathered Azariah."
     },
     {
      "v": 14,
-     "text": "From Azariah came Seraiah, and from Seraiah came Jehozadak.{k}"
+     "text": "Azariah fathered Seraiah, and Seraiah fathered Jehozadak."
     },
     {
      "v": 15,
-     "text": "Jehozadak was taken away as a captive when Yahweh used Nebuchadnezzar to carry off the people of Judah and Jerusalem.{l}"
+     "text": "Jehozadak went into exile when Yahweh deported Judah and Jerusalem through Nebuchadnezzar."
     },
     {
      "v": 16,
-     "text": "Levi’s three sons, once again, were Gershom, Kohath and Merari.{m}"
+     "text": "Levi’s sons were Gershom, Kohath, and Merari.{b}"
     },
     {
      "v": 17,
-     "text": "Gershom was the father of two boys, named Libni and Shimei.{n}"
+     "text": "These were the names of Gershom’s sons: Libni and Shimei."
     },
     {
      "v": 18,
-     "text": "Born to Kohath were four boys: Amram, Izhar, Hebron and Uzziel."
+     "text": "Kohath’s sons were Amram, Izhar, Hebron, and Uzziel."
     },
     {
      "v": 19,
-     "text": "Merari had two sons, Mahli and Mushi. These were the Levite clans, listed by their ancestors.{o}"
+     "text": "Merari’s sons were Mahli and Mushi. These were the Levitical clans by ancestral house."
     },
     {
      "v": 20,
-     "text": "Gershom’s line went through Libni, then Jahath, then Zimmah,{p}"
+     "text": "Gershom’s line was his son Libni, his son Jahath, and his son Zimmah,"
     },
     {
      "v": 21,
-     "text": "then Joah, Iddo, Zerah and Jeatherai.{q}"
+     "text": "then his son Joah, his son Iddo, his son Zerah, and his son Jeatherai."
     },
     {
      "v": 22,
-     "text": "Kohath’s line went through Amminadab, then Korah, then Assir,{r}"
+     "text": "Kohath’s line was his son Amminadab, his son Korah, and his son Assir,"
     },
     {
      "v": 23,
-     "text": "then Elkanah, Ebiasaph and Assir,{s}"
+     "text": "then his son Elkanah, his son Ebiasaph, and his son Assir,"
     },
     {
      "v": 24,
-     "text": "then Tahath, Uriel, Uzziah and Shaul.{t}"
+     "text": "then his son Tahath, his son Uriel, his son Uzziah, and his son Shaul.{c}"
     },
     {
      "v": 25,
-     "text": "Elkanah’s sons were Amasai and Ahimoth.{u}"
+     "text": "Elkanah’s sons were Amasai and Ahimoth."
     },
     {
      "v": 26,
-     "text": "Next in Elkanah’s line{v} came Zophai, then Nahath,{w}"
+     "text": "The list continues with his son Elkanah. Elkanah’s line includes his son Zophai and his son Nahath,"
     },
     {
      "v": 27,
-     "text": "then Eliab, Jeroham and Elkanah.{x}"
+     "text": "then his son Eliab, his son Jeroham, and his son Elkanah."
     },
     {
      "v": 28,
-     "text": "Joel{y} was Samuel’s oldest son, and Abijah was born after him.{z}"
+     "text": "Samuel’s sons were the firstborn and the second, Abijah.{d}"
     },
     {
      "v": 29,
-     "text": "Merari’s line went through Mahli, then Libni, Shimei and Uzzah,{aa}"
+     "text": "Merari’s line was Mahli, his son Libni, his son Shimei, and his son Uzzah,"
     },
     {
      "v": 30,
-     "text": "then Shimea, Haggiah and Asaiah.{ab}"
+     "text": "then his son Shimea, his son Haggiah, and his son Asaiah."
     },
     {
      "v": 31,
-     "text": "After the ark came to rest in Yahweh’s house, David put certain men in charge of the music there.{ac}"
+     "text": "These are the men David appointed to oversee music in Yahweh’s house after the ark came to rest."
     },
     {
      "v": 32,
-     "text": "They led the singing before the sacred tent where God met with his people, until Solomon built Yahweh’s temple in Jerusalem. They did their work following the rules set for them."
+     "text": "They served with song before the dwelling, the Tent of Meeting, until Solomon built Yahweh’s house in Jerusalem. They carried out their duties according to their assigned order."
     },
     {
      "v": 33,
-     "text": "These are the men who served, each with his sons. Heman the singer belonged to the Kohathite clan. Heman’s father was Joel, and Joel’s father was Samuel.{ad}"
+     "text": "The men who served with their sons were these: From Kohath’s line came Heman the singer, son of Joel, son of Samuel,"
     },
     {
      "v": 34,
-     "text": "Before them came Elkanah, Jeroham, Eliel and Toah,{ae}"
+     "text": "son of Elkanah, son of Jeroham, son of Eliel, son of Toah,"
     },
     {
      "v": 35,
-     "text": "Zuph, Elkanah, Mahath and Amasai,{af}"
+     "text": "son of Zuph, son of Elkanah, son of Mahath, son of Amasai,"
     },
     {
      "v": 36,
-     "text": "Elkanah, Joel, Azariah and Zephaniah,{ag}"
+     "text": "son of Elkanah, son of Joel, son of Azariah, son of Zephaniah,"
     },
     {
      "v": 37,
-     "text": "Tahath, Assir, Ebiasaph and Korah,"
+     "text": "son of Tahath, son of Assir, son of Ebiasaph, son of Korah,"
     },
     {
      "v": 38,
-     "text": "Izhar, Kohath, Levi and Israel. Each was the father of the one listed before him."
+     "text": "son of Izhar, son of Kohath, son of Levi, son of Israel."
     },
     {
      "v": 39,
-     "text": "Heman’s relative Asaph stood at his right side. Asaph’s father was Berechiah, and before him came Shimea, then{ah}"
+     "text": "His fellow Levite Asaph stood at his right: Asaph son of Berechiah, son of Shimea,"
     },
     {
      "v": 40,
-     "text": "Michael, then Baaseiah, then Malchijah,{ai}"
+     "text": "son of Michael, son of Baaseiah, son of Malchijah,"
     },
     {
      "v": 41,
-     "text": "then Ethni, Zerah and Adaiah,{aj}"
+     "text": "son of Ethni, son of Zerah, son of Adaiah,"
     },
     {
      "v": 42,
-     "text": "then Ethan, then Zimmah and Shimei,"
+     "text": "son of Ethan, son of Zimmah, son of Shimei,"
     },
     {
      "v": 43,
-     "text": "then Jahath, then Gershom, and at the start, Levi."
+     "text": "son of Jahath, son of Gershom, son of Levi."
     },
     {
      "v": 44,
-     "text": "At Heman’s left side stood their relatives from Merari’s clan. Their leader was Ethan. Ethan’s father was Kishi. Before Kishi came Abdi, then Malluch,{ak}"
+     "text": "On their left stood their fellow Levites from Merari’s line: Ethan son of Kishi, son of Abdi, son of Malluch,"
     },
     {
      "v": 45,
-     "text": "then Hashabiah, then Amaziah and Hilkiah,{al}"
+     "text": "son of Hashabiah, son of Amaziah, son of Hilkiah,"
     },
     {
      "v": 46,
-     "text": "then Amzi, then Bani and Shemer,{am}"
+     "text": "son of Amzi, son of Bani, son of Shemer,"
     },
     {
      "v": 47,
-     "text": "then Mahli and Mushi, then Merari, and at the start, Levi."
+     "text": "son of Mahli, son of Mushi, son of Merari, son of Levi."
     },
     {
      "v": 48,
-     "text": "All the other tasks at the holy tent, God’s house, were handed to the rest of the Levites."
+     "text": "Their fellow Levites were assigned all the other work of the dwelling of God’s house."
     },
     {
      "v": 49,
-     "text": "Aaron and his descendants were the ones who burned offerings on the altar for burnt offerings and burned incense on the incense altar. They handled every duty in the Most Holy Place. Through their offerings, Israel’s sins were taken away. They did everything just as Moses, God’s servant, had commanded."
+     "text": "Aaron and his sons made the offerings on the altar of burnt offering and the altar of incense. They performed all the work of the Most Holy Place and made atonement for Israel, as Moses, God’s servant, had commanded."
     },
     {
      "v": 50,
-     "text": "Here is Aaron’s line: Eleazar, then Phinehas, then Abishua,"
+     "text": "This was Aaron’s line: his son Eleazar, his son Phinehas, and his son Abishua,"
     },
     {
      "v": 51,
-     "text": "then Bukki, Uzzi and Zerahiah,"
+     "text": "then his son Bukki, his son Uzzi, and his son Zerahiah,"
     },
     {
      "v": 52,
-     "text": "then Meraioth, Amariah and Ahitub,"
+     "text": "then his son Meraioth, his son Amariah, and his son Ahitub,"
     },
     {
      "v": 53,
-     "text": "then Zadok and Ahimaaz."
+     "text": "then his son Zadok and his son Ahimaaz."
     },
     {
      "v": 54,
-     "text": "Here are the places where Aaron’s descendants lived, inside the borders of their land.{an} The Kohathite clan received the first share, chosen by lot."
+     "text": "These were the places where they settled, in their encampments within their territories. The lot fell to Aaron’s descendants of the Kohathite clan."
     },
     {
      "v": 55,
-     "text": "They were given Hebron in Judah, with the grasslands around it."
+     "text": "They were given Hebron in the land of Judah and the pasture around it,"
     },
     {
      "v": 56,
-     "text": "But the fields and villages around the city went to Caleb son of Jephunneh."
+     "text": "but the town’s fields and outlying villages were given to Caleb son of Jephunneh."
     },
     {
      "v": 57,
-     "text": "So Aaron’s descendants received Hebron, a city of safety. They also received Libnah, Jattir and Eshtemoa,{ao}"
+     "text": "Aaron’s descendants were given the towns of refuge: Hebron; Libnah and its pasture; Jattir; Eshtemoa and its pasture;{e}"
     },
     {
      "v": 58,
-     "text": "Hilen and Debir,{ap}"
+     "text": "Hilez and its pasture; Debir and its pasture;"
     },
     {
      "v": 59,
-     "text": "Ashan and Beth-shemesh. Each town came with its grasslands.{aq}"
+     "text": "Ashan and its pasture; and Beth-shemesh and its pasture."
     },
     {
      "v": 60,
-     "text": "From Benjamin’s tribe they received Geba, Alemeth and Anathoth, each with its grasslands. In all, thirteen towns went to their clans.{ar}"
+     "text": "From Benjamin’s tribe they received Geba and its pasture, Alemeth and its pasture, and Anathoth and its pasture. Their towns totaled thirteen for all their clans."
     },
     {
      "v": 61,
-     "text": "The rest of Kohath’s descendants were given ten towns, chosen by lot, from the clans of half the tribe of Manasseh.{as}"
+     "text": "The remaining descendants of Kohath received by lot ten towns from the families of the half-tribe of Manasseh.{f}"
     },
     {
      "v": 62,
-     "text": "Gershom’s descendants, clan by clan, received thirteen towns. These came from Issachar, Asher and Naphtali, and from Manasseh’s land in Bashan."
+     "text": "Gershom’s descendants by clan received thirteen towns from Issachar, Asher, Naphtali, and the tribe of Manasseh in Bashan."
     },
     {
      "v": 63,
-     "text": "Merari’s descendants, clan by clan, received twelve towns by lot. These came from the tribes of Reuben, Gad and Zebulun."
+     "text": "Merari’s descendants by clan received by lot twelve towns from Reuben, Gad, and Zebulun."
     },
     {
      "v": 64,
-     "text": "So the people of Israel handed over these towns, with the grasslands around them, to the Levite clans."
+     "text": "So the Israelites gave the Levites the towns and their surrounding pasture."
     },
     {
      "v": 65,
-     "text": "The towns named here were given out by lot from the tribes of Judah, Simeon and Benjamin."
+     "text": "They assigned by lot from the tribes of Judah, Simeon, and Benjamin the towns named in this record."
     },
     {
      "v": 66,
-     "text": "Some of Kohath’s clans received towns from Ephraim’s tribe."
+     "text": "Some of the Kohathite clans received towns in the territory of Ephraim."
     },
     {
      "v": 67,
-     "text": "They were given Shechem, a city of safety in the hills of Ephraim, and also Gezer,{at}"
+     "text": "They were given the towns of refuge: Shechem and its pasture in the hill country of Ephraim, and Gezer and its pasture,"
     },
     {
      "v": 68,
-     "text": "Jokmeam, Beth-horon,{au}"
+     "text": "Jokmeam and its pasture, and Beth-horon and its pasture,"
     },
     {
      "v": 69,
-     "text": "Aijalon and Gath-rimmon. Each town came with its grasslands.{av}"
+     "text": "Aijalon and its pasture, and Gath-rimmon and its pasture."
     },
     {
      "v": 70,
-     "text": "From half the tribe of Manasseh, the other Kohathite clans received Aner and Bileam, with their grasslands.{aw}"
+     "text": "From the half-tribe of Manasseh, the remaining Kohathite clan received Aner and its pasture and Bileam and its pasture."
     },
     {
      "v": 71,
-     "text": "From half of Manasseh’s tribe, Gershom’s descendants received Golan in Bashan and Ashtaroth, with their grasslands.{ax}"
+     "text": "Gershom’s descendants received from the families of the half-tribe of Manasseh Golan in Bashan and its pasture and Ashtaroth and its pasture;"
     },
     {
      "v": 72,
-     "text": "From Issachar’s tribe they received Kedesh, Daberath,{ay}"
+     "text": "from Issachar’s tribe, Kedesh and its pasture and Daberath and its pasture,"
     },
     {
      "v": 73,
-     "text": "Ramoth and Anem, with their grasslands.{az}"
+     "text": "Ramoth and its pasture and Anem and its pasture;"
     },
     {
      "v": 74,
-     "text": "From Asher’s tribe they received Mashal, Abdon,{ba}"
+     "text": "from Asher’s tribe, Mashal and its pasture and Abdon and its pasture,"
     },
     {
      "v": 75,
-     "text": "Hukok and Rehob, with their grasslands.{bb}"
+     "text": "Hukok and its pasture and Rehob and its pasture;"
     },
     {
      "v": 76,
-     "text": "Naphtali’s tribe gave them Kedesh in Galilee, Hammon and Kiriathaim, each with grasslands.{bc}"
+     "text": "and from Naphtali’s tribe, Kedesh in Galilee and its pasture, Hammon and its pasture, and Kiriathaim and its pasture."
     },
     {
      "v": 77,
-     "text": "The rest of Merari’s descendants received towns from Zebulun’s tribe: Rimmono and Tabor, with their grasslands.{bd}"
+     "text": "The remaining descendants of Merari received from Zebulun Rimmono and its pasture and Tabor and its pasture."
     },
     {
      "v": 78,
-     "text": "From Reuben’s tribe, on the east side of the Jordan River across from Jericho, they received Bezer in the desert, and Jahzah,{be}"
+     "text": "Across the Jordan east of Jericho, they received from Reuben Bezer in the wilderness and its pasture and Jahzah and its pasture,"
     },
     {
      "v": 79,
-     "text": "Kedemoth and Mephaath, with their grasslands.{bf}"
+     "text": "Kedemoth and its pasture and Mephaath and its pasture;"
     },
     {
      "v": 80,
-     "text": "From Gad’s tribe they received Ramoth in Gilead, Mahanaim,{bg}"
+     "text": "and from Gad, Ramoth in Gilead and its pasture and Mahanaim and its pasture,"
     },
     {
      "v": 81,
-     "text": "Heshbon and Jazer, with their grasslands.{bh}"
+     "text": "Heshbon and its pasture and Jazer and its pasture."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "6:1",
-     "text": "In Hebrew, verses 1-15 are 5:27-41, and verses 16-81 are 6:1-66. Gershon, also spelled Gershom (verse 16), may mean “a foreigner there” (Exodus 2:22). Kohath may mean “gathering.” Merari means “bitter.”"
+     "text": "The opening fifteen reader verses are WLC 5:27–41. Reader 6:16–81 is WLC 6:1–66. The traditional reader chapter and all existing verse coordinates are unchanged."
     },
     {
      "m": "b",
-     "ref": "6:2",
-     "text": "Amram means “honored people.” Izhar means “shining oil.”"
+     "ref": "6:16",
+     "text": "The Hebrew uses Gershom here and Gershon at reader 6:1. Both forms are retained, rather than imposing one spelling throughout."
     },
     {
      "m": "c",
-     "ref": "6:3",
-     "text": "The meaning of Aaron is uncertain. Moses means “pulled out” (Exodus 2:10), and it is probably also an Egyptian word for “son.” Abihu means “he is my father.” Eleazar means “God has helped.” Ithamar may mean “island of palms.”"
+     "ref": "6:24",
+     "text": "This branch names Amminadab at reader 6:22 and includes two men named Assir. The later singing line names Izhar at reader 6:38. The two presentations have not been combined."
     },
     {
      "m": "d",
-     "ref": "6:4",
-     "text": "Phinehas is an Egyptian name meaning “the Nubian.” Abishua means “my father is salvation.”"
+     "ref": "6:28",
+     "text": "The Hebrew gives no distinct name after “the firstborn” if the next word is read as “and the second.” That word can alternatively be read as the name Vashni. This verse does not supply Joel from another passage."
     },
     {
      "m": "e",
-     "ref": "6:5",
-     "text": "Uzzi means “my strength.”"
+     "ref": "6:57",
+     "text": "The Hebrew designation “towns of refuge” introduces a list that includes other assigned towns. It does not repeat “its pasture” after Jattir as it does after several other names, and gives the total in verse 60."
     },
     {
      "m": "f",
-     "ref": "6:6",
-     "text": "Zerahiah means “Yahweh has dawned.” Meraioth means “rebellious.”"
-    },
-    {
-     "m": "g",
-     "ref": "6:7",
-     "text": "Amariah means “Yahweh has spoken.” Ahitub means “my brother is good.”"
-    },
-    {
-     "m": "h",
-     "ref": "6:8",
-     "text": "Zadok means “righteous.” The meaning of Ahimaaz is uncertain."
-    },
-    {
-     "m": "i",
-     "ref": "6:10",
-     "text": "This note may belong to the Azariah of verse 9, who was Solomon’s priest (1 Kings 4:2). This list also leaves out some known priests, such as Jehoiada (2 Kings 11) and Uriah (2 Kings 16:10)."
-    },
-    {
-     "m": "j",
-     "ref": "6:13",
-     "text": "Hilkiah means “Yahweh is my share” (2 Kings 22)."
-    },
-    {
-     "m": "k",
-     "ref": "6:14",
-     "text": "Jehozadak means “Yahweh is righteous.” See 2 Kings 25:18 for Seraiah."
-    },
-    {
-     "m": "l",
-     "ref": "6:15",
-     "text": "This happened in 586 B.C."
-    },
-    {
-     "m": "m",
-     "ref": "6:16",
-     "text": "This is 6:1 in Hebrew."
-    },
-    {
-     "m": "n",
-     "ref": "6:17",
-     "text": "Libni means “white.”"
-    },
-    {
-     "m": "o",
-     "ref": "6:19",
-     "text": "Mahli may mean “sick” or “clever.” Mushi may mean “giving way.”"
-    },
-    {
-     "m": "p",
-     "ref": "6:20",
-     "text": "Zimmah means “plan.”"
-    },
-    {
-     "m": "q",
-     "ref": "6:21",
-     "text": "Joah means “Yahweh is brother.” Iddo may mean “on time.” The meaning of Jeatherai is uncertain."
-    },
-    {
-     "m": "r",
-     "ref": "6:22",
-     "text": "Amminadab here seems to be another name for Izhar (verses 2, 38). Assir means “prisoner.” Compare Exodus 6:21-24, where Assir, Elkanah and Abiasaph are Korah’s sons."
-    },
-    {
-     "m": "s",
-     "ref": "6:23",
-     "text": "Elkanah means “God has created.” Exodus 6:24 spells Ebiasaph as Abiasaph, “my father has gathered.”"
-    },
-    {
-     "m": "t",
-     "ref": "6:24",
-     "text": "Tahath means “below.” Uriel means “God is my light.”"
-    },
-    {
-     "m": "u",
-     "ref": "6:25",
-     "text": "Amasai means “load carrier.” Ahimoth means “my brother is death” (compare Mahath, verse 35)."
-    },
-    {
-     "m": "v",
-     "ref": "6:26",
-     "text": "The Hebrew at the start of this verse is hard to understand. Compare verses 34-35."
-    },
-    {
-     "m": "w",
-     "ref": "6:26",
-     "text": "Zophai, called Zuph in verse 35, means “honeycomb.” Nahath is called Toah in verse 34."
-    },
-    {
-     "m": "x",
-     "ref": "6:27",
-     "text": "Eliab is called Eliel in verse 34. Jeroham means “he is shown mercy.” The text may have lost the words “Samuel his son” (compare verse 28 and 1 Samuel 1:1, 20)."
-    },
-    {
-     "m": "y",
-     "ref": "6:28",
-     "text": "The name Joel is added from verse 33 and 1 Samuel 8:2, as in some ancient versions. The Hebrew says “the firstborn Vashni,” which may be read “and the second.” Samuel may mean “name of God” or “heard by God” (1 Samuel 1:20)."
-    },
-    {
-     "m": "z",
-     "ref": "6:28",
-     "text": "The main Septuagint copy says “Sani the firstborn, and Abia.”"
-    },
-    {
-     "m": "aa",
-     "ref": "6:29",
-     "text": "Uzzah means “strength.”"
-    },
-    {
-     "m": "ab",
-     "ref": "6:30",
-     "text": "Haggiah means “Yahweh’s festival.”"
-    },
-    {
-     "m": "ac",
-     "ref": "6:31",
-     "text": "See 2 Samuel 6:17."
-    },
-    {
-     "m": "ad",
-     "ref": "6:33",
-     "text": "This is 6:18 in Hebrew. This Heman is a different man from the one in 2:6."
-    },
-    {
-     "m": "ae",
-     "ref": "6:34",
-     "text": "Toah means “humble.” Compare verses 26-27."
-    },
-    {
-     "m": "af",
-     "ref": "6:35",
-     "text": "Mahath means “grabbing.”"
-    },
-    {
-     "m": "ag",
-     "ref": "6:36",
-     "text": "Zephaniah means “Yahweh has hidden.”"
-    },
-    {
-     "m": "ah",
-     "ref": "6:39",
-     "text": "Asaph means “he gathers.”"
-    },
-    {
-     "m": "ai",
-     "ref": "6:40",
-     "text": "Baaseiah may mean “work of Yahweh.” Malchijah means “my king is Yahweh.”"
-    },
-    {
-     "m": "aj",
-     "ref": "6:41",
-     "text": "Ethni means “gift.” Adaiah means “Yahweh has made beautiful.”"
-    },
-    {
-     "m": "ak",
-     "ref": "6:44",
-     "text": "This Ethan is also called Jeduthun (16:41; 25:1). Kishi, called Kushaiah in 15:17, means “trapper.” Abdi means “my servant.” Malluch means “adviser.”"
-    },
-    {
-     "m": "al",
-     "ref": "6:45",
-     "text": "Hashabiah means “Yahweh has counted.”"
-    },
-    {
-     "m": "am",
-     "ref": "6:46",
-     "text": "Amzi means “my strength.” Bani means “built.” Shemer means “guard.”"
-    },
-    {
-     "m": "an",
-     "ref": "6:54",
-     "text": "Verses 54-81 match Joshua 21:10-39, but many names are different. The Hebrew word for “places” can also mean “camps.”"
-    },
-    {
-     "m": "ao",
-     "ref": "6:57",
-     "text": "Libnah means “whiteness.” Jattir means “plenty.” In Joshua 21:13 only Hebron among these is a city of safety. The Hebrew here says “cities of safety,” which may be a general way of speaking."
-    },
-    {
-     "m": "ap",
-     "ref": "6:58",
-     "text": "Joshua 21:15 calls Hilen “Holon,” meaning “sand.” Debir means “back room.”"
-    },
-    {
-     "m": "aq",
-     "ref": "6:59",
-     "text": "Joshua 21:16 calls Ashan “Ain.” Beth-shemesh means “house of the sun.” Joshua 21:16 also lists Juttah."
-    },
-    {
-     "m": "ar",
-     "ref": "6:60",
-     "text": "Joshua 21:17-18 includes Gibeon and calls Alemeth “Almon.” Geba means “hill.” Alemeth means “covering.” Anathoth comes from the name of the goddess Anath. The number thirteen means two towns are missing from this list."
-    },
-    {
-     "m": "as",
      "ref": "6:61",
-     "text": "Joshua 21:5 says “from the clans of the tribe of Ephraim, from the tribe of Dan, and from half the tribe of Manasseh.” The Hebrew here seems to be missing the first part."
-    },
-    {
-     "m": "at",
-     "ref": "6:67",
-     "text": "Joshua 21:21 names only Shechem as a city of safety. Shechem means “shoulder.” Ephraim means “doubly fruitful.” Gezer means “share.”"
-    },
-    {
-     "m": "au",
-     "ref": "6:68",
-     "text": "Joshua 21:22 calls Jokmeam “Kibzaim.” Beth-horon means “house of the hollow.”"
-    },
-    {
-     "m": "av",
-     "ref": "6:69",
-     "text": "Joshua 21:23-24 adds Eltekeh and Gibbethon from Dan. Aijalon means “place of deer.” Gath-rimmon means “pomegranate winepress.”"
-    },
-    {
-     "m": "aw",
-     "ref": "6:70",
-     "text": "Joshua 21:25 has Taanach for Aner and Gath-rimmon for Bileam. Bileam may be a form of Ibleam."
-    },
-    {
-     "m": "ax",
-     "ref": "6:71",
-     "text": "Golan may mean “circle.” Ashtaroth (Joshua 21:27 Be-eshterah) is named after the goddess Astarte."
-    },
-    {
-     "m": "ay",
-     "ref": "6:72",
-     "text": "Joshua 21:28 has Kishion for Kedesh. Kedesh means “holy place.” Daberath means “pasture.”"
-    },
-    {
-     "m": "az",
-     "ref": "6:73",
-     "text": "Joshua 21:29 has Jarmuth for Ramoth, which means “heights,” and En-gannim for Anem."
-    },
-    {
-     "m": "ba",
-     "ref": "6:74",
-     "text": "Joshua 21:30 spells Mashal as Mishal. Abdon means “servant.”"
-    },
-    {
-     "m": "bb",
-     "ref": "6:75",
-     "text": "Joshua 21:31 has Helkath for Hukok. Rehob means “open place.”"
-    },
-    {
-     "m": "bc",
-     "ref": "6:76",
-     "text": "Galilee means “circle” or “district.” Joshua 21:32 has Hammoth-dor for Hammon and Kartan for Kiriathaim, which means “two cities.”"
-    },
-    {
-     "m": "bd",
-     "ref": "6:77",
-     "text": "Joshua 21:34-35 lists Jokneam, Kartah, Dimnah and Nahalal. Joshua 19:13 spells Rimmono as Rimmon. Tabor means “height.”"
-    },
-    {
-     "m": "be",
-     "ref": "6:78",
-     "text": "Some Hebrew copies of Joshua do not have these verses (Joshua 21:36-37). Jericho may mean “moon city.” Jordan means “flowing down.” Bezer means “fortress.”"
-    },
-    {
-     "m": "bf",
-     "ref": "6:79",
-     "text": "Kedemoth means “eastern places.” Mephaath means “brightness.”"
-    },
-    {
-     "m": "bg",
-     "ref": "6:80",
-     "text": "Mahanaim means “two camps” (Genesis 32:2)."
-    },
-    {
-     "m": "bh",
-     "ref": "6:81",
-     "text": "Heshbon means “counting.” Jazer means “he helps.”"
+     "text": "The Hebrew compresses the relationship of the tribal clans and the half-tribe of Manasseh. The ten-town total is retained without adding other tribal allotments at this point."
     }
    ],
    "subheads": {
-    "1": "The High Priests",
-    "16": "Levi’s Family",
-    "31": "The Temple Singers",
-    "49": "Aaron’s Descendants",
-    "54": "Towns for the Levites"
+    "1": "Levi and the Priestly Line",
+    "16": "Levi’s Clans",
+    "31": "The Musicians David Appointed",
+    "49": "Aaron’s Priestly Line",
+    "54": "Towns Assigned to the Levites"
    }
   },
   {
@@ -1770,1149 +1539,748 @@
    "paras": [
     1,
     6,
+    10,
     13,
     14,
+    19,
     20,
-    30
+    22,
+    25,
+    28,
+    30,
+    34,
+    39
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Four sons were born to Issachar: Tola, Puah, Jashub and Shimron.{a}"
+     "text": "Issachar’s sons were Tola, Puah, Jashub, and Shimron, four in all."
     },
     {
      "v": 2,
-     "text": "From Tola came six sons: Uzzi, Rephaiah, Jeriel, Jahmai, Ibsam and Shemuel. Each led a family in Tola’s clan, and they were strong fighters. In David’s day, Tola’s people counted 22,600 men.{b}"
+     "text": "Tola’s sons were Uzzi, Rephaiah, Jeriel, Jahmai, Ibsam, and Samuel. They headed their ancestral houses in Tola’s line. They were capable warriors, and in David’s days their family records numbered twenty-two thousand six hundred."
     },
     {
      "v": 3,
-     "text": "Uzzi had a son named Izrahiah. Born to Izrahiah were four boys: Michael, Obadiah, Joel and Isshiah. Counting their father, all five were leaders.{c}"
+     "text": "Uzzi’s son was Izrahiah. Izrahiah’s sons were Michael, Obadiah, Joel, and Isshiah, five leaders in all.{a}"
     },
     {
      "v": 4,
-     "text": "Because these men had many wives and children, their families could send 36,000 soldiers into war."
+     "text": "Their family units, by ancestral house, could muster thirty-six thousand men for war, because they had many wives and sons."
     },
     {
      "v": 5,
-     "text": "Counting every clan in Issachar, the family records listed 87,000 strong fighters."
+     "text": "Their relatives throughout Issachar’s clans were capable warriors, eighty-seven thousand in all according to the register."
     },
     {
      "v": 6,
-     "text": "Three sons were born to Benjamin: Bela, Becher and Jediael.{d}"
+     "text": "Benjamin’s sons listed here were Bela, Becher, and Jediael, three in all."
     },
     {
      "v": 7,
-     "text": "From Bela came five sons: Ezbon, Uzzi, Uzziel, Jerimoth and Iri. They led their families and were brave in battle. Their records counted 22,034 fighting men.{e}"
+     "text": "Bela’s sons were Ezbon, Uzzi, Uzziel, Jerimoth, and Iri. These five were ancestral heads and capable warriors; their genealogical register numbered twenty-two thousand thirty-four."
     },
     {
      "v": 8,
-     "text": "Becher’s family included Zemirah, Joash, Eliezer, Elioenai, Omri, Jeremoth, Abijah, Anathoth and Alemeth. All of them were his sons.{f}"
+     "text": "Becher’s sons were Zemirah, Joash, Eliezer, Elioenai, Omri, Jeremoth, Abijah, Anathoth, and Alemeth. All these were sons of Becher."
     },
     {
      "v": 9,
-     "text": "Their records, family by family, listed 20,200 brave fighters along with their leaders."
+     "text": "Their genealogical register, by ancestral heads and generations, counted twenty thousand two hundred capable warriors."
     },
     {
      "v": 10,
-     "text": "Jediael had a son named Bilhan. Born to Bilhan were Jeush, Benjamin, Ehud, Chenaanah, Zethan, Tarshish and Ahishahar.{g}"
+     "text": "Jediael’s son was Bilhan. Bilhan’s sons were Jeush, Benjamin, Ehud, Chenaanah, Zethan, Tarshish, and Ahishahar."
     },
     {
      "v": 11,
-     "text": "These descendants of Jediael led their families. They had 17,200 strong men ready to march out to war."
+     "text": "All these were descendants of Jediael, listed by ancestral heads, and counted seventeen thousand two hundred capable warriors fit for service."
     },
     {
      "v": 12,
-     "text": "Shuppim and Huppim came from Ir, and Hushim came from Aher.{h}"
+     "text": "Shuppim and Huppim were sons of Ir, and Hushim belonged to the line of Aher.{b}"
     },
     {
      "v": 13,
-     "text": "Jahziel, Guni, Jezer and Shallum were born to Naphtali. Their family came through Bilhah.{i}"
+     "text": "Naphtali’s sons were Jahziel, Guni, Jezer, and Shallum. These were descendants of Bilhah."
     },
     {
      "v": 14,
-     "text": "Manasseh’s family: His concubine from Aram gave birth to Asriel. She also gave birth to Machir, who became Gilead’s father.{j}"
+     "text": "Manasseh’s son was Asriel, whom his Aramean concubine bore. She also bore Machir, father of Gilead.{c}"
     },
     {
      "v": 15,
-     "text": "Machir took wives for Huppim and Shuppim. Machir’s sister was named Maacah. Another of Manasseh’s descendants, Zelophehad, had only daughters.{k}"
+     "text": "Machir took a wife in connection with Huppim and Shuppim. His sister was named Maacah. The second was named Zelophehad. Zelophehad had daughters.{d}"
     },
     {
      "v": 16,
-     "text": "Machir’s wife Maacah had a baby boy and named him Peresh. Peresh had a brother named Sheresh. Sheresh’s sons were Ulam and Rakem.{l}"
+     "text": "Maacah, Machir’s wife, bore a son and named him Peresh. His brother was Sheresh. His sons were Ulam and Rekem."
     },
     {
      "v": 17,
-     "text": "Ulam had a son named Bedan. These all belonged to the family of Gilead, Machir’s son and Manasseh’s grandson.{m}"
+     "text": "Ulam’s son was Bedan. These were descendants of Gilead son of Machir, son of Manasseh."
     },
     {
      "v": 18,
-     "text": "Gilead’s sister Hammolecheth gave birth to Ishhod, Abiezer and Mahlah.{n}"
+     "text": "His sister Hammolecheth bore Ishhod, Abiezer, and Mahlah."
     },
     {
      "v": 19,
-     "text": "Ahian, Shechem, Likhi and Aniam were the four boys born to Shemida.{o}"
+     "text": "Shemida’s sons were Ahian, Shechem, Likhi, and Aniam."
     },
     {
      "v": 20,
-     "text": "Ephraim’s line went from Shuthelah to Bered, then to Tahath, then Eleadah, then another Tahath,{p}"
+     "text": "Ephraim’s line included Shuthelah, his son Bered, his son Tahath, his son Eleadah, and his son Tahath,"
     },
     {
      "v": 21,
-     "text": "then Zabad, then another Shuthelah. Ephraim also had sons named Ezer and Elead. They went down to steal cattle from the men of Gath, who had been born in that land, and the men of Gath killed them.{q}"
+     "text": "then his son Zabad and his son Shuthelah, as well as Ezer and Elead. The native-born men of Gath killed Ezer and Elead when they went down to take their livestock.{e}"
     },
     {
      "v": 22,
-     "text": "Ephraim mourned for them many days. His relatives came to help him through his sorrow."
+     "text": "Their father Ephraim mourned for many days, and his brothers came to comfort him."
     },
     {
      "v": 23,
-     "text": "Afterward Ephraim lay with his wife again, and she gave birth to a baby boy. He called the boy Beriah, because disaster had fallen on his family.{r}"
+     "text": "Then he slept with his wife. She conceived and bore a son. Ephraim named him Beriah because disaster had come upon his house.{f}"
     },
     {
      "v": 24,
-     "text": "Sheerah, a daughter of Ephraim, founded Lower Beth-horon and Upper Beth-horon, as well as Uzzen-sheerah.{s}"
+     "text": "His daughter was Sheerah. She built Lower and Upper Beth-horon and Uzzen-sheerah."
     },
     {
      "v": 25,
-     "text": "Ephraim’s line also went through Rephah and Resheph, then Telah and Tahan,{t}"
+     "text": "Then came his son Rephah, and Resheph, and his son Telah and his son Tahan;"
     },
     {
      "v": 26,
-     "text": "then Ladan, Ammihud and Elishama,{u}"
+     "text": "then his son Ladan, his son Ammihud, and his son Elishama,"
     },
     {
      "v": 27,
-     "text": "then Nun, and then Nun’s son Joshua.{v}"
+     "text": "his son Nun, and his son Joshua."
     },
     {
      "v": 28,
-     "text": "The land and towns where they lived included Bethel with the villages near it. On the east side was Naaran, and on the west was Gezer with its villages. They also had Shechem and Ayyah, each with the villages around it.{w}"
+     "text": "Their holdings and settlements were Bethel and its villages, Naaran on the east, Gezer and its villages on the west, and Shechem and its villages as far as Ayyah and its villages."
     },
     {
      "v": 29,
-     "text": "Along the edge of Manasseh’s land were Beth-shean, Taanach, Megiddo and Dor, with their villages. Joseph’s descendants lived in these towns. Joseph was a son of Israel.{x}"
+     "text": "Alongside Manasseh’s descendants were Beth-shean, Taanach, Megiddo, and Dor, all with their outlying villages. In these places lived the descendants of Joseph son of Israel."
     },
     {
      "v": 30,
-     "text": "Imnah, Ishvah, Ishvi and Beriah were born to Asher, along with a girl named Serah.{y}"
+     "text": "Asher’s sons were Imnah, Ishvah, Ishvi, and Beriah. Their sister was Serah."
     },
     {
      "v": 31,
-     "text": "From Beriah came Heber and Malchiel. Malchiel founded the town of Birzaith.{z}"
+     "text": "Beriah’s sons were Heber and Malchiel, the father of Birzaith."
     },
     {
      "v": 32,
-     "text": "Heber became the father of Japhlet, Shomer and Hotham, and of a girl, Shua.{aa}"
+     "text": "Heber fathered Japhlet, Shomer, and Hotham; their sister was Shua."
     },
     {
      "v": 33,
-     "text": "Japhlet had three boys: Pasach, Bimhal and Ashvath.{ab}"
+     "text": "Japhlet’s sons were Pasach, Bimhal, and Ashvath. These were Japhlet’s sons."
     },
     {
      "v": 34,
-     "text": "Born to Shemer were Ahi, Rohgah, Jehubbah and Aram.{ac}"
+     "text": "Shemer’s sons were Ahi, Rohgah, Jehubbah, and Aram."
     },
     {
      "v": 35,
-     "text": "His brother Helem had four sons: Zophah, Imna, Shelesh and Amal.{ad}"
+     "text": "His brother Helem’s sons were Zophah, Imna, Shelesh, and Amal."
     },
     {
      "v": 36,
-     "text": "From Zophah came Suah, Harnepher and Shual, then Beri and Imrah,{ae}"
+     "text": "Zophah’s sons were Suah, Harnepher, Shual, Beri, Imrah,"
     },
     {
      "v": 37,
-     "text": "then Bezer, Hod and Shamma, then Shilshah, Ithran and Beera.{af}"
+     "text": "Bezer, Hod, Shamma, Shilshah, Ithran, and Beera."
     },
     {
      "v": 38,
-     "text": "Jether had three sons: Jephunneh, Pispa and Ara.{ag}"
+     "text": "Jether’s sons were Jephunneh, Pispa, and Ara."
     },
     {
      "v": 39,
-     "text": "Ulla had three sons: Arah, Hanniel and Rizia.{ah}"
+     "text": "Ulla’s sons were Arah, Hanniel, and Rizia."
     },
     {
      "v": 40,
-     "text": "Every one of these came from Asher. They were family leaders, the finest soldiers, and top commanders. Their records counted 26,000 men ready for battle."
+     "text": "All these were Asher’s descendants, ancestral heads, chosen men, capable warriors, and leaders among the chiefs. Their military register counted twenty-six thousand men."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "7:1",
-     "text": "Tola means “worm,” a source of red dye. Puah may mean “red dye plant.” Jashub means “he returns.” Shimron means “watch.”"
+     "ref": "7:3",
+     "text": "The Hebrew names Izrahiah and then his four sons, and supplies a total of five leaders. This rendering does not add a fifth son."
     },
     {
      "m": "b",
-     "ref": "7:2",
-     "text": "Jeriel means “God founded.” Ibsam means “sweet smell.” Shemuel is the same name as Samuel."
+     "ref": "7:12",
+     "text": "The Hebrew uses Aher as the name here, though its form can mean “another.” It has not been expanded to identify his tribe."
     },
     {
      "m": "c",
-     "ref": "7:3",
-     "text": "The Hebrew says “sons” of Uzzi. Izrahiah means “Yahweh shines.” Isshiah means “Yahweh lends.”"
+     "ref": "7:14",
+     "text": "The placement of “his Aramean concubine” can be read with the two consecutive birth clauses. The Hebrew does not explain how this list relates to other notices about Asriel and Machir."
     },
     {
      "m": "d",
-     "ref": "7:6",
-     "text": "Lists of Benjamin’s sons are not the same in Genesis 46:21, Numbers 26:38-41 and 8:1-5. Becher means “young camel.” Jediael means “known by God.”"
+     "ref": "7:15",
+     "text": "The Hebrew names Huppim, Shuppim, Maacah and Zelophehad, but does not clearly identify the connection of the wife to the first pair or the referent of “the second.”"
     },
     {
      "m": "e",
-     "ref": "7:7",
-     "text": "Jerimoth means “heights.” Iri may mean “my city.”"
+     "ref": "7:21",
+     "text": "The Hebrew has plural participants with terse pronouns. The translation takes Ezer and Elead as the ones who went down; the text itself does not explicitly name the raiding party in that clause."
     },
     {
      "m": "f",
-     "ref": "7:8",
-     "text": "Zemirah means “song.” Eliezer means “my God is help.”"
-    },
-    {
-     "m": "g",
-     "ref": "7:10",
-     "text": "The Hebrew says “sons” of Jediael. Ehud may mean “united.” Zethan means “olive tree.” Ahishahar means “brother of the dawn.”"
-    },
-    {
-     "m": "h",
-     "ref": "7:12",
-     "text": "The Hebrew says “sons” of Aher. Shuppim and Huppim may mean “snakes” and “coverings.” Hushim means “quick ones.” Aher means “another.” Some think this verse once listed Dan’s family (compare Genesis 46:23)."
-    },
-    {
-     "m": "i",
-     "ref": "7:13",
-     "text": "Genesis 46:24 has Jahzeel and Shillem. Jahziel means “God divides.” Jezer means “plan.” Bilhah was Rachel’s servant (Genesis 30:3-8)."
-    },
-    {
-     "m": "j",
-     "ref": "7:14",
-     "text": "The Hebrew of verses 14-15 is hard to follow. Asriel means “God has bound.” Aram is Syria."
-    },
-    {
-     "m": "k",
-     "ref": "7:15",
-     "text": "Numbers 26:33 makes Zelophehad Machir’s great-grandson. The Hebrew here also mentions “the second,” with no clear link."
-    },
-    {
-     "m": "l",
-     "ref": "7:16",
-     "text": "Peresh may mean “separation.” Sheresh means “root.” Ulam may mean “first.”"
-    },
-    {
-     "m": "m",
-     "ref": "7:17",
-     "text": "The Hebrew says “sons” of Ulam. Bedan may mean “son of judgment.”"
-    },
-    {
-     "m": "n",
-     "ref": "7:18",
-     "text": "Hammolecheth means “the queen.” Ishhod means “man of glory.” Abiezer means “my father is help.” Mahlah may mean “dancer.”"
-    },
-    {
-     "m": "o",
-     "ref": "7:19",
-     "text": "Shemida means “the name knows.” Ahian means “brotherly.” Likhi means “learned.” Aniam means “I am a people.”"
-    },
-    {
-     "m": "p",
-     "ref": "7:20",
-     "text": "Bered means “hail.” Eleadah means “God has decorated.”"
-    },
-    {
-     "m": "q",
-     "ref": "7:21",
-     "text": "Gath, meaning “winepress,” was a Philistine city. Elead means “God has given witness.” This raid seems to happen while Ephraim was alive (verse 22)."
-    },
-    {
-     "m": "r",
      "ref": "7:23",
-     "text": "The name Beriah sounds like the Hebrew words for “in trouble.”"
-    },
-    {
-     "m": "s",
-     "ref": "7:24",
-     "text": "Sheerah means “relative.” Uzzen-sheerah means “Sheerah’s point of land.”"
-    },
-    {
-     "m": "t",
-     "ref": "7:25",
-     "text": "Rephah means “riches.” Resheph means “flame.” Telah means “break.” Tahan means “camp.”"
-    },
-    {
-     "m": "u",
-     "ref": "7:26",
-     "text": "Ammihud means “my relative is glory.” Elishama means “my God has heard.”"
-    },
-    {
-     "m": "v",
-     "ref": "7:27",
-     "text": "The Hebrew spells Nun as “Non.” Nun may mean “fish.” Joshua means “Yahweh saves.”"
-    },
-    {
-     "m": "w",
-     "ref": "7:28",
-     "text": "Bethel means “house of God.” Naaran means “young.” Ayyah means “ruin” and may be the town of Ai. Some Hebrew copies read “Gaza.”"
-    },
-    {
-     "m": "x",
-     "ref": "7:29",
-     "text": "Beth-shean means “house of quiet.” Megiddo may mean “place of troops.” Dor means “home.”"
-    },
-    {
-     "m": "y",
-     "ref": "7:30",
-     "text": "Compare Genesis 46:17. Imnah may mean “good luck.” Serah means “plenty.”"
-    },
-    {
-     "m": "z",
-     "ref": "7:31",
-     "text": "Malchiel means “my king is God.” Birzaith may mean “olive well.”"
-    },
-    {
-     "m": "aa",
-     "ref": "7:32",
-     "text": "Japhlet means “he rescues.” Shomer, called Shemer in verse 34, means “guard.” Hotham, called Helem in verse 35, means “seal.”"
-    },
-    {
-     "m": "ab",
-     "ref": "7:33",
-     "text": "Pasach means “divider.” Bimhal may mean “son of circumcision.”"
-    },
-    {
-     "m": "ac",
-     "ref": "7:34",
-     "text": "The Hebrew spells Shemer as “Shamer.” Rohgah means “outcry.” Jehubbah means “hidden.” Some Hebrew copies say “Hubbah.”"
-    },
-    {
-     "m": "ad",
-     "ref": "7:35",
-     "text": "Helem may mean “hammer.” Shelesh means “group of three.” Amal means “hard work.”"
-    },
-    {
-     "m": "ae",
-     "ref": "7:36",
-     "text": "Harnepher is an Egyptian name that may mean “Horus is good.” Shual means “fox.” Beri means “my well.”"
-    },
-    {
-     "m": "af",
-     "ref": "7:37",
-     "text": "Hod means “glory.” Beera means “well.” Ithran may be the Jether of verse 38."
-    },
-    {
-     "m": "ag",
-     "ref": "7:38",
-     "text": "The meanings of Pispa and Ara are uncertain."
-    },
-    {
-     "m": "ah",
-     "ref": "7:39",
-     "text": "Ulla means “yoke.” Arah means “traveler.” Hanniel means “God’s grace.” Rizia means “delight.”"
+     "text": "Hebrew links the name Beriah with the expression for the disaster in the family."
     }
    ],
    "subheads": {
-    "1": "Issachar’s Family",
-    "6": "Benjamin’s Family",
+    "1": "Issachar’s Families",
+    "6": "Benjamin’s Families",
     "13": "Naphtali’s Family",
     "14": "Manasseh’s Family",
     "20": "Ephraim’s Family",
-    "30": "Asher’s Family"
+    "30": "Asher’s Families"
    }
   },
   {
    "n": 8,
    "paras": [
     1,
+    6,
+    8,
+    12,
+    13,
+    17,
+    19,
+    22,
+    26,
+    28,
     29,
-    33
+    33,
+    39
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Benjamin’s first son was Bela. Ashbel was born second and Aharah third,{a}"
+     "text": "Benjamin fathered Bela his firstborn, Ashbel the second, Aharah the third,"
     },
     {
      "v": 2,
-     "text": "then came Nohah, the fourth, and Rapha, the fifth.{b}"
+     "text": "Nohah the fourth, and Rapha the fifth."
     },
     {
      "v": 3,
-     "text": "Born to Bela were Addar, Gera and Abihud,{c}"
+     "text": "Bela’s sons were Addar, Gera, Abihud,"
     },
     {
      "v": 4,
-     "text": "as well as Abishua, Naaman and Ahoah,{d}"
+     "text": "Abishua, Naaman, Ahoah,"
     },
     {
      "v": 5,
-     "text": "and another Gera, along with Shephuphan and Huram.{e}"
+     "text": "Gera, Shephuphan, and Huram.{a}"
     },
     {
      "v": 6,
-     "text": "The following were from Ehud’s family. They led the families living in Geba, but later they were forced to move to Manahath.{f}"
+     "text": "These were Ehud’s sons, the ancestral heads of the inhabitants of Geba who were moved into exile to Manahath:"
     },
     {
      "v": 7,
-     "text": "They were Naaman, Ahijah and Gera. Gera was the one who led them away.{g} He became the father of Uzza and Ahihud.{h}"
+     "text": "Naaman, Ahijah, and Gera. Gera led them into exile and fathered Uzza and Ahihud.{b}"
     },
     {
      "v": 8,
-     "text": "Shaharaim had sent away Hushim and Baara, who had been his wives. Afterward, while living in Moab’s country, he fathered more children.{i}"
+     "text": "Shaharaim had children in the country of Moab after he sent away his wives Hushim and Baara."
     },
     {
      "v": 9,
-     "text": "With his wife Hodesh he had Jobab, Zibia, Mesha and Malcam,{j}"
+     "text": "By his wife Hodesh he fathered Jobab, Zibia, Mesha, Malcam,"
     },
     {
      "v": 10,
-     "text": "and also Jeuz, Sachia and Mirmah. These sons of his became family leaders.{k}"
+     "text": "Jeuz, Sachia, and Mirmah. These sons became ancestral heads."
     },
     {
      "v": 11,
-     "text": "Earlier, Hushim had given him two boys, Abitub and Elpaal.{l}"
+     "text": "By Hushim he fathered Abitub and Elpaal."
     },
     {
      "v": 12,
-     "text": "From Elpaal came Eber, Misham and Shemed. Shemed built the towns of Ono and Lod, along with the villages near them.{m}"
+     "text": "Elpaal’s sons were Eber, Misham, and Shemed, who built Ono and Lod and its outlying villages."
     },
     {
      "v": 13,
-     "text": "Beriah and Shema were leaders of the families settled in Aijalon. They chased away the people living in Gath.{n}"
+     "text": "Beriah and Shema headed ancestral houses of people living in Aijalon. They drove out the inhabitants of Gath."
     },
     {
      "v": 14,
-     "text": "Beriah’s brothers were Ahio, Shashak and Jeremoth.{o}"
+     "text": "Ahio, Shashak, and Jeremoth,"
     },
     {
      "v": 15,
-     "text": "Beriah’s family included Zebadiah, Arad and Eder,{p}"
+     "text": "Zebadiah, Arad, and Eder,"
     },
     {
      "v": 16,
-     "text": "and also Michael, Ishpah and Joha.{q}"
+     "text": "Michael, Ishpah, and Joha were Beriah’s sons."
     },
     {
      "v": 17,
-     "text": "Elpaal’s family included Zebadiah, Meshullam, Hizki and Heber,{r}"
+     "text": "Zebadiah, Meshullam, Hizki, Heber,"
     },
     {
      "v": 18,
-     "text": "and also Ishmerai, Izliah and Jobab.{s}"
+     "text": "Ishmerai, Izliah, and Jobab were Elpaal’s sons."
     },
     {
      "v": 19,
-     "text": "Shimei’s family included Jakim, Zichri and Zabdi,{t}"
+     "text": "Jakim, Zichri, Zabdi,"
     },
     {
      "v": 20,
-     "text": "Elienai, Zillethai and Eliel,{u}"
+     "text": "Elienai, Zillethai, Eliel,"
     },
     {
      "v": 21,
-     "text": "and also Adaiah, Beraiah and Shimrath.{v}"
+     "text": "Adaiah, Beraiah, and Shimrath were Shimei’s sons."
     },
     {
      "v": 22,
-     "text": "Shashak’s family included Ishpan, Eber and Eliel,{w}"
+     "text": "Ishpan, Eber, Eliel,"
     },
     {
      "v": 23,
-     "text": "Abdon, Zichri and Hanan,{x}"
+     "text": "Abdon, Zichri, Hanan,"
     },
     {
      "v": 24,
-     "text": "Hananiah, Elam and Anthothijah,{y}"
+     "text": "Hananiah, Elam, Anthothijah,"
     },
     {
      "v": 25,
-     "text": "and also Iphdeiah and Penuel.{z}"
+     "text": "Iphdeiah and Penuel were Shashak’s sons."
     },
     {
      "v": 26,
-     "text": "Jeroham’s family included Shamsherai, Shehariah and Athaliah,{aa}"
+     "text": "Shamsherai, Shehariah, Athaliah,"
     },
     {
      "v": 27,
-     "text": "and also Jaareshiah, Elijah and Zichri.{ab}"
+     "text": "Jaareshiah, Elijah, and Zichri were Jeroham’s sons."
     },
     {
      "v": 28,
-     "text": "All of these were family heads, named as leaders in their family records. They made their homes in Jerusalem."
+     "text": "These were the ancestral heads by their generations, the chiefs who lived in Jerusalem."
     },
     {
      "v": 29,
-     "text": "Jeiel, who founded Gibeon, lived in Gibeon. His wife’s name was Maacah.{ac}"
+     "text": "The father of Gibeon lived in Gibeon. His wife was named Maacah.{c}"
     },
     {
      "v": 30,
-     "text": "Abdon was his oldest son. After him came Zur, Kish, Baal and Nadab,{ad}"
+     "text": "His firstborn was Abdon, followed by Zur, Kish, Baal, and Nadab,"
     },
     {
      "v": 31,
-     "text": "then Gedor, Ahio and Zecher.{ae}"
+     "text": "Gedor, Ahio, and Zeker."
     },
     {
      "v": 32,
-     "text": "Mikloth became the father of Shimeah. These families also made their homes in Jerusalem, close to their relatives.{af}"
+     "text": "Mikloth fathered Shimeah. They too lived near their relatives in Jerusalem, alongside their kin."
     },
     {
      "v": 33,
-     "text": "Kish was Ner’s son, and Saul was Kish’s son. Saul’s sons were Jonathan, Malchi-shua, Abinadab and Esh-baal.{ag}"
+     "text": "Ner fathered Kish, Kish fathered Saul, and Saul fathered Jonathan, Malchi-shua, Abinadab, and Eshbaal."
     },
     {
      "v": 34,
-     "text": "Jonathan had a son named Merib-baal, and Merib-baal had a son named Micah.{ah}"
+     "text": "Jonathan’s son was Merib-baal, and Merib-baal fathered Micah.{d}"
     },
     {
      "v": 35,
-     "text": "Born to Micah were Pithon, Melech, Tarea and Ahaz.{ai}"
+     "text": "Micah’s sons were Pithon, Melech, Tarea, and Ahaz."
     },
     {
      "v": 36,
-     "text": "Ahaz had a son, Jehoaddah. Jehoaddah had Alemeth, Azmaveth and Zimri. Zimri had a son named Moza.{aj}"
+     "text": "Ahaz fathered Jehoaddah, and Jehoaddah fathered Alemeth, Azmaveth, and Zimri. Zimri fathered Moza."
     },
     {
      "v": 37,
-     "text": "Moza had a son, Binea. Next came Raphah, then Eleasah, and then Azel.{ak}"
+     "text": "Moza fathered Binea, then came his son Raphah, his son Eleasah, and his son Azel."
     },
     {
      "v": 38,
-     "text": "Six sons were born to Azel: Azrikam, Bocheru, Ishmael, Sheariah, Obadiah and Hanan.{al}"
+     "text": "Azel had six sons. Their names were Azrikam, Bokeru, Ishmael, Sheariah, Obadiah, and Hanan, all sons of Azel.{e}"
     },
     {
      "v": 39,
-     "text": "Eshek, a brother of Azel, had three boys. Ulam came first, Jeush second, and Eliphelet third.{am}"
+     "text": "The sons of his brother Eshek were Ulam his firstborn, Jeush his second, and Eliphelet his third."
     },
     {
      "v": 40,
-     "text": "Ulam’s sons were strong soldiers who could shoot well with bows. They had a great many sons and grandsons, 150 in all. Every one of these came from Benjamin."
+     "text": "Ulam’s sons were capable warriors and archers. They had many sons and grandsons, a hundred fifty in all. All these were descended from Benjamin."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "8:1",
-     "text": "Compare 7:6-12. Ashbel may mean “man of Baal.” Aharah is called Ehi in Genesis 46:21 and Ahiram in Numbers 26:38."
+     "ref": "8:5",
+     "text": "The name Gera occurs in both verses 3 and 5. The text does not indicate whether these entries should be combined."
     },
     {
      "m": "b",
-     "ref": "8:2",
-     "text": "Nohah means “rest.” Rapha means “he has healed.”"
+     "ref": "8:7",
+     "text": "The singular “he” follows Gera in Hebrew, so this rendering associates the action with him. The list briefly interrupts the account of the forced removal."
     },
     {
      "m": "c",
-     "ref": "8:3",
-     "text": "Numbers 26:40 calls Addar “Ard.” Gera means “grain.” Abihud means “my father is glory.” This might also be read “Gera, the father of Ehud” (compare verse 6 and Judges 3:15)."
+     "ref": "8:29",
+     "text": "The Hebrew calls him the father of Gibeon without giving the name found in the related list at reader 9:35."
     },
     {
      "m": "d",
-     "ref": "8:4",
-     "text": "Naaman means “pleasant.” Ahoah means “brotherly.”"
+     "ref": "8:34",
+     "text": "This list reads Merib-baal and, at verse 33, Eshbaal. The names are retained instead of substituting differently formed names from Samuel."
     },
     {
      "m": "e",
-     "ref": "8:5",
-     "text": "Shephuphan means “snake.” Huram means “noble.”"
-    },
-    {
-     "m": "f",
-     "ref": "8:6",
-     "text": "Geba means “hill.” Manahath means “resting place.”"
-    },
-    {
-     "m": "g",
-     "ref": "8:7",
-     "text": "The Hebrew word here can mean “he led them away into exile,” or it can be a name, “Heglam.”"
-    },
-    {
-     "m": "h",
-     "ref": "8:7",
-     "text": "Uzza means “strength.” Ahihud means “brother of glory.”"
-    },
-    {
-     "m": "i",
-     "ref": "8:8",
-     "text": "Shaharaim means “two dawns.” Baara may mean “burning.”"
-    },
-    {
-     "m": "j",
-     "ref": "8:9",
-     "text": "Hodesh means “new moon.” Zibia means “gazelle.” Malcam means “their king.”"
-    },
-    {
-     "m": "k",
-     "ref": "8:10",
-     "text": "Jeuz means “adviser.” Mirmah means “trickery.”"
-    },
-    {
-     "m": "l",
-     "ref": "8:11",
-     "text": "Abitub means “my father is good.” Elpaal means “God is maker.”"
-    },
-    {
-     "m": "m",
-     "ref": "8:12",
-     "text": "Misham means “their cleansing.” Shemed means “destruction.” Lod was later called Lydda (Acts 9:32)."
-    },
-    {
-     "m": "n",
-     "ref": "8:13",
-     "text": "Aijalon means “place of deer.” Gath was a Philistine city."
-    },
-    {
-     "m": "o",
-     "ref": "8:14",
-     "text": "The Hebrew can be read as names, “Ahio, Shashak,” or as “his brother Shashak.” The Septuagint says “his brothers.”"
-    },
-    {
-     "m": "p",
-     "ref": "8:15",
-     "text": "Zebadiah means “Yahweh has given.” Arad means “wild donkey.” Eder means “flock.”"
-    },
-    {
-     "m": "q",
-     "ref": "8:16",
-     "text": "Ishpah means “bald.” Joha may mean “Yahweh lives.”"
-    },
-    {
-     "m": "r",
-     "ref": "8:17",
-     "text": "Hizki is a short form of Hezekiah."
-    },
-    {
-     "m": "s",
-     "ref": "8:18",
-     "text": "Ishmerai means “Yahweh guards.” Izliah means “Yahweh pulls out.”"
-    },
-    {
-     "m": "t",
-     "ref": "8:19",
-     "text": "Jakim means “he raises up.” Zichri means “my memory.” Zabdi means “my gift.”"
-    },
-    {
-     "m": "u",
-     "ref": "8:20",
-     "text": "Zillethai means “shadow.”"
-    },
-    {
-     "m": "v",
-     "ref": "8:21",
-     "text": "Beraiah means “Yahweh created.” Shimrath means “guarding.”"
-    },
-    {
-     "m": "w",
-     "ref": "8:22",
-     "text": "Ishpan means “he hides.”"
-    },
-    {
-     "m": "x",
-     "ref": "8:23",
-     "text": "Hanan means “kind.”"
-    },
-    {
-     "m": "y",
-     "ref": "8:24",
-     "text": "Anthothijah means “from Anathoth.”"
-    },
-    {
-     "m": "z",
-     "ref": "8:25",
-     "text": "Iphdeiah means “Yahweh rescues.” Penuel means “face of God.”"
-    },
-    {
-     "m": "aa",
-     "ref": "8:26",
-     "text": "Shehariah means “Yahweh is the dawn.” Athaliah means “Yahweh is raised high.”"
-    },
-    {
-     "m": "ab",
-     "ref": "8:27",
-     "text": "Elijah means “my God is Yahweh.”"
-    },
-    {
-     "m": "ac",
-     "ref": "8:29",
-     "text": "The Hebrew says “the father of Gibeon.” His name, Jeiel, comes from 9:35, where verses 29-38 are repeated. Gibeon means “hill city.”"
-    },
-    {
-     "m": "ad",
-     "ref": "8:30",
-     "text": "Kish may mean “bow” or “gift.” The Septuagint and 9:36 add “Ner” after Nadab."
-    },
-    {
-     "m": "ae",
-     "ref": "8:31",
-     "text": "Zecher means “memory.” He is called Zechariah in 9:37."
-    },
-    {
-     "m": "af",
-     "ref": "8:32",
-     "text": "Mikloth means “staffs.” Shimeah is called Shimeam in 9:38."
-    },
-    {
-     "m": "ag",
-     "ref": "8:33",
-     "text": "Ner means “lamp.” Esh-baal means “man of Baal,” and Baal means “lord” or “master.” In 2 Samuel 2:8 he is called Ish-bosheth, “man of shame.” Writers later put “shame” in place of Baal. 1 Samuel 14:49 lists Ishvi instead."
-    },
-    {
-     "m": "ah",
-     "ref": "8:34",
-     "text": "Merib-baal may mean “Baal fights.” In 2 Samuel 4:4 and 9:6 he is called Mephibosheth."
-    },
-    {
-     "m": "ai",
-     "ref": "8:35",
-     "text": "Melech means “king.” Tarea is called Tahrea in 9:41."
-    },
-    {
-     "m": "aj",
-     "ref": "8:36",
-     "text": "Jehoaddah is called Jarah in 9:42. Azmaveth means “death is strong.”"
-    },
-    {
-     "m": "ak",
-     "ref": "8:37",
-     "text": "Raphah is called Rephaiah in 9:43. Azel means “noble.”"
-    },
-    {
-     "m": "al",
      "ref": "8:38",
-     "text": "Bocheru may mean “his firstborn.” Sheariah means “Yahweh has valued.”"
-    },
-    {
-     "m": "am",
-     "ref": "8:39",
-     "text": "Eshek means “harsh treatment.”"
+     "text": "The Hebrew gives six and vocalizes Bokeru as a name. Reading it as “his firstborn” instead would leave only five named sons."
     }
    ],
    "subheads": {
-    "1": "More About Benjamin’s Family",
-    "29": "Saul’s Family Line"
+    "1": "Benjamin’s Descendants",
+    "6": "The Families of Ehud and Shaharaim",
+    "13": "Benjamin’s Clan Heads",
+    "29": "The Gibeon Family",
+    "33": "Saul’s Family"
    }
   },
   {
    "n": 9,
    "paras": [
     1,
-    2,
+    3,
+    7,
     10,
     14,
     17,
+    22,
+    26,
     28,
-    35
+    33,
+    35,
+    39
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Every family in Israel was recorded in the family lists. These lists are written down in the book about the kings of Israel. The people of Judah were taken away as prisoners to Babylon because they had not been faithful to God.{a}"
+     "text": "All Israel was enrolled in genealogical registers, as recorded in the book of the kings of Israel. Judah went into exile in Babylon because of its unfaithfulness."
     },
     {
      "v": 2,
-     "text": "The first ones to move back to their own land and towns were ordinary Israelites, priests, Levites and temple helpers.{b}"
+     "text": "The first to settle again on their property in their towns were Israelites, priests, Levites, and temple servants."
     },
     {
      "v": 3,
-     "text": "Jerusalem became home to some people from Judah and Benjamin, and to some from Ephraim and Manasseh too.{c}"
+     "text": "People from the tribes of Judah, Benjamin, Ephraim, and Manasseh lived in Jerusalem."
     },
     {
      "v": 4,
-     "text": "From Judah came Uthai. His father was Ammihud, and before him came Omri, Imri and Bani. They belonged to the family of Perez, Judah’s son.{d}"
+     "text": "From Judah came Uthai son of Ammihud, son of Omri, son of Imri, son of Bani, a descendant of Perez son of Judah."
     },
     {
      "v": 5,
-     "text": "From the Shilonite clan came Asaiah, the oldest son, together with his sons.{e}"
+     "text": "From the Shilonites came Asaiah the firstborn and his sons.{a}"
     },
     {
      "v": 6,
-     "text": "From Zerah’s family came Jeuel. Including his relatives, there were 690 people.{f}"
+     "text": "From Zerah’s descendants came Jeuel and their relatives, six hundred ninety."
     },
     {
      "v": 7,
-     "text": "From Benjamin’s tribe came Sallu. His father was Meshullam, and before him came Hodaviah and Hassenuah.{g}"
+     "text": "From Benjamin came Sallu son of Meshullam, son of Hodaviah, son of Hassenuah,"
     },
     {
      "v": 8,
-     "text": "Also from Benjamin came Ibneiah, whose father was Jeroham. There was Elah, whose father was Uzzi and grandfather Michri. And there was Meshullam. His father was Shephatiah, and before him came Reuel and Ibnijah.{h}"
+     "text": "Ibneiah son of Jeroham, Elah son of Uzzi, son of Michri, and Meshullam son of Shephatiah, son of Reuel, son of Ibnijah."
     },
     {
      "v": 9,
-     "text": "The family records listed 956 of their relatives. Each of these men led his own family."
+     "text": "Their relatives, by family lines, numbered nine hundred fifty-six. All these men headed their ancestral houses."
     },
     {
      "v": 10,
-     "text": "Among the priests were Jedaiah, Jehoiarib and Jachin.{i}"
+     "text": "The priests included Jedaiah, Jehoiarib, Jachin,"
     },
     {
      "v": 11,
-     "text": "There was also Azariah, the chief officer over God’s house. His father was Hilkiah, and before him came Meshullam, Zadok, Meraioth and Ahitub.{j}"
+     "text": "and Azariah son of Hilkiah, son of Meshullam, son of Zadok, son of Meraioth, son of Ahitub, the leader of God’s house."
     },
     {
      "v": 12,
-     "text": "There was Adaiah, whose father was Jeroham. Before Jeroham came Pashhur and Malchijah. There was also Maasai, whose father was Adiel. Before Adiel came Jahzerah, Meshullam, Meshillemith and Immer.{k}"
+     "text": "There were also Adaiah son of Jeroham, son of Pashhur, son of Malchijah, and Maasai son of Adiel, son of Jahzerah, son of Meshullam, son of Meshillemith, son of Immer."
     },
     {
      "v": 13,
-     "text": "Along with their relatives, these priests led families numbering 1,760 men. They were very skilled at the work of serving in God’s house."
+     "text": "Their relatives who headed ancestral houses numbered one thousand seven hundred sixty, capable men for the work of service in God’s house."
     },
     {
      "v": 14,
-     "text": "Among the Levites was Shemaiah, from Merari’s family. His father was Hasshub, and before him came Azrikam and Hashabiah.{l}"
+     "text": "Of the Levites came Shemaiah son of Hasshub, son of Azrikam, son of Hashabiah, of Merari’s descendants;"
     },
     {
      "v": 15,
-     "text": "There were Bakbakkar, Heresh and Galal. There was also Mattaniah, whose father was Mica. Mica’s father was Zichri, and Zichri’s father was Asaph.{m}"
+     "text": "Bakbakkar, Heresh, Galal, and Mattaniah son of Mica, son of Zichri, son of Asaph;"
     },
     {
      "v": 16,
-     "text": "There was Obadiah, whose father was Shemaiah. Before Shemaiah came Galal and Jeduthun. There was also Berechiah, whose father was Asa and grandfather Elkanah. His home was among the Netophathite villages.{n}"
+     "text": "and Obadiah son of Shemaiah, son of Galal, son of Jeduthun, and Berechiah son of Asa, son of Elkanah, who lived in the Netophathites’ villages."
     },
     {
      "v": 17,
-     "text": "Gate duty belonged to Shallum, Akkub, Talmon and Ahiman, along with men from their families. Shallum was their leader.{o}"
+     "text": "The gatekeepers were Shallum, Akkub, Talmon, Ahiman, and their relatives. Shallum was their chief."
     },
     {
      "v": 18,
-     "text": "Up to that time, these men stood guard at the King’s Gate on the east side. They had been the gatekeepers for the Levite camp."
+     "text": "They had served up to that time at the King’s Gate on the east. These were the gatekeepers for the Levite camps."
     },
     {
      "v": 19,
-     "text": "Shallum was the son of Kore, and before Kore came Ebiasaph and Korah. Shallum and the other men of his family, the Korahites, were in charge of guarding the doorways of the sacred tent. Their ancestors had guarded the entrance to Yahweh’s camp.{p}"
+     "text": "Shallum son of Kore, son of Ebiasaph, son of Korah, and his fellow Korahites from his ancestral house were responsible for the service of guarding the entrances to the tent, as their ancestors had guarded the entrance to Yahweh’s camp."
     },
     {
      "v": 20,
-     "text": "In earlier days their leader had been Phinehas son of Eleazar. Yahweh stood with him."
+     "text": "Phinehas son of Eleazar had formerly been their leader, and Yahweh was with him."
     },
     {
      "v": 21,
-     "text": "Zechariah son of Meshelemiah guarded the doorway of the tent where God met with his people.{q}"
+     "text": "Zechariah son of Meshelemiah kept watch at the entrance of the Tent of Meeting."
     },
     {
      "v": 22,
-     "text": "In all, 212 men were picked to guard the doorways. Their names were written in the family lists of their villages. David and Samuel, the prophet who saw visions, had trusted them with this job."
+     "text": "Two hundred twelve men in all were chosen as gatekeepers at the entrances. They were registered by their villages. David and Samuel the seer had established them in positions of trust."
     },
     {
      "v": 23,
-     "text": "So these men and their descendants watched over the gates of Yahweh’s house, which was the sacred tent. They took turns on guard."
+     "text": "They and their descendants took turns guarding the gates of Yahweh’s house, the house of the tent."
     },
     {
      "v": 24,
-     "text": "There were guards on all four sides of the building, facing east, west, north and south."
+     "text": "There were gatekeepers on all four sides: east, west, north, and south."
     },
     {
      "v": 25,
-     "text": "Their relatives who lived in the villages took turns coming in to help them for a week at a time."
+     "text": "Their relatives from the villages were to join them for seven-day shifts from time to time."
     },
     {
      "v": 26,
-     "text": "But the four head gatekeepers, who were Levites, always stayed on duty. They were trusted to care for the rooms and storerooms of God’s house."
+     "text": "The four chief gatekeepers, who were Levites, held permanent positions of trust and oversaw the rooms and treasuries of God’s house."
     },
     {
      "v": 27,
-     "text": "They spent the night stationed around God’s house, because it was their job to guard it. They also held the key and unlocked the doors every morning."
+     "text": "They spent the night around God’s house, because it was their duty to guard it and they were in charge of opening it every morning."
     },
     {
      "v": 28,
-     "text": "Some Levites took care of the things used in the worship. They counted each item when it was brought in and counted it again when it was taken out."
+     "text": "Some were responsible for the implements used in worship. They counted them when they brought them in and counted them when they took them out."
     },
     {
      "v": 29,
-     "text": "Others were put in charge of the furniture and the other holy objects. They also looked after the supplies of flour, wine, olive oil, incense and spices."
+     "text": "Others were assigned to the furnishings, all the sacred implements, the fine flour, wine, oil, frankincense, and spices."
     },
     {
      "v": 30,
-     "text": "But only some of the priests blended the spices into perfumed oil."
+     "text": "Some of the priests’ sons mixed the spices into ointment."
     },
     {
      "v": 31,
-     "text": "A Levite named Mattithiah was trusted with baking the flat bread. He was Shallum the Korahite’s oldest son.{r}"
+     "text": "Mattithiah, a Levite and the firstborn of Shallum the Korahite, held the position of trust over the food baked on griddles."
     },
     {
      "v": 32,
-     "text": "Some of their relatives from Kohath’s clan had the job of getting the holy bread ready for each Sabbath day.{s}"
+     "text": "Some of their Kohathite relatives prepared the bread laid out in rows, Sabbath after Sabbath."
     },
     {
      "v": 33,
-     "text": "Some Levite family heads were singers. They lived in rooms at the temple and were free from other work, because they had to be ready to serve at any hour, day or night."
+     "text": "The singers, ancestral heads among the Levites, stayed in the rooms free of other duties because their work occupied them day and night."
     },
     {
      "v": 34,
-     "text": "All of these Levites were family leaders, listed by their family lines. They made their homes in Jerusalem."
+     "text": "These Levites were ancestral heads listed by their generations. They lived in Jerusalem."
     },
     {
      "v": 35,
-     "text": "Jeiel,{t} who started the town of Gibeon, lived there. Maacah was his wife."
+     "text": "Jeiel the father of Gibeon lived there in Gibeon. His wife was Maacah.{b}"
     },
     {
      "v": 36,
-     "text": "Abdon was his oldest son. After him came Zur, Kish, Baal, Ner and Nadab,"
+     "text": "His firstborn was Abdon, followed by Zur, Kish, Baal, Ner, and Nadab,"
     },
     {
      "v": 37,
-     "text": "then Gedor, Ahio, Zechariah and Mikloth."
+     "text": "Gedor, Ahio, Zechariah, and Mikloth."
     },
     {
      "v": 38,
-     "text": "Shimeam was born to Mikloth. These families lived next to their relatives in Jerusalem."
+     "text": "Mikloth fathered Shimeam. They too lived near their relatives in Jerusalem, alongside their kin."
     },
     {
      "v": 39,
-     "text": "Ner’s son was Kish, and Kish’s son was Saul. Born to Saul were Jonathan, Malchi-shua, Abinadab and Esh-baal."
+     "text": "Ner fathered Kish, Kish fathered Saul, and Saul fathered Jonathan, Malchi-shua, Abinadab, and Eshbaal."
     },
     {
      "v": 40,
-     "text": "Merib-baal was Jonathan’s son, and Micah was the son of Merib-baal.{u}"
+     "text": "Jonathan’s son was Merib-baal. Merib-baal fathered Micah."
     },
     {
      "v": 41,
-     "text": "Micah had four sons: Pithon, Melech, Tahrea and Ahaz.{v}"
+     "text": "Micah’s sons were Pithon, Melech, and Tahrea.{c}"
     },
     {
      "v": 42,
-     "text": "Ahaz had a son, Jarah. Jarah’s sons were Alemeth, Azmaveth and Zimri. Moza was born to Zimri.{w}"
+     "text": "Ahaz fathered Jarah, and Jarah fathered Alemeth, Azmaveth, and Zimri. Zimri fathered Moza."
     },
     {
      "v": 43,
-     "text": "After Moza came Binea, and after Binea came Rephaiah, Eleasah and Azel, one after the other."
+     "text": "Moza fathered Binea, then came his son Rephaiah, his son Eleasah, and his son Azel."
     },
     {
      "v": 44,
-     "text": "Azel was the father of six boys: Azrikam and Bocheru, Ishmael and Sheariah, and Obadiah and Hanan.{x}"
+     "text": "Azel had six sons. Their names were Azrikam, Bokeru, Ishmael, Sheariah, Obadiah, and Hanan. These were Azel’s sons.{d}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "9:1",
-     "text": "The Hebrew can also be read “the book about the kings of Israel and Judah. They were taken away as prisoners.” The Hebrew name for Babylon is Babel."
+     "ref": "9:5",
+     "text": "The Hebrew clan label is Shiloni. It can be associated with Shiloh or taken as a clan designation connected to Shelah; this draft retains the label without resolving it."
     },
     {
      "m": "b",
-     "ref": "9:2",
-     "text": "The Hebrew word for “temple helpers” is Nethinim, meaning “those who are given.” Verses 2-17 are much like Nehemiah 11:3-19."
+     "ref": "9:35",
+     "text": "The traditional read-aloud form is Jeiel. Unlike reader 8:29, this notice gives the founder’s name."
     },
     {
      "m": "c",
-     "ref": "9:3",
-     "text": "Jerusalem may mean “foundation of peace.”"
+     "ref": "9:41",
+     "text": "This list ends here with Tahrea. The similar list at reader 8:35 spells the name Tarea and includes Ahaz; here Ahaz appears in the next verse."
     },
     {
      "m": "d",
-     "ref": "9:4",
-     "text": "Uthai may mean “Yahweh has helped.” Imri means “well spoken.” Perez means “breaking out.”"
-    },
-    {
-     "m": "e",
-     "ref": "9:5",
-     "text": "The Shilonites probably came from Shelah (2:3), not from the town of Shiloh. Asaiah means “Yahweh has made.”"
-    },
-    {
-     "m": "f",
-     "ref": "9:6",
-     "text": "Jeuel may mean “God sweeps away.”"
-    },
-    {
-     "m": "g",
-     "ref": "9:7",
-     "text": "Sallu may mean “weighed.” Hassenuah means “the hated one.”"
-    },
-    {
-     "m": "h",
-     "ref": "9:8",
-     "text": "Ibneiah and Ibnijah both mean “Yahweh builds.” Michri may mean “price paid.” Reuel means “friend of God.”"
-    },
-    {
-     "m": "i",
-     "ref": "9:10",
-     "text": "Jehoiarib means “Yahweh argues the case.” Jachin means “he makes firm.” Compare 24:7, 17."
-    },
-    {
-     "m": "j",
-     "ref": "9:11",
-     "text": "Nehemiah 11:11 has Seraiah instead of Azariah."
-    },
-    {
-     "m": "k",
-     "ref": "9:12",
-     "text": "Pashhur may be an Egyptian name. Maasai means “work of Yahweh.” Meshillemith means “payment.” Immer means “lamb.”"
-    },
-    {
-     "m": "l",
-     "ref": "9:14",
-     "text": "Hasshub means “thoughtful.”"
-    },
-    {
-     "m": "m",
-     "ref": "9:15",
-     "text": "Heresh means “craftsman.” Galal means “rolling.” Mattaniah means “gift of Yahweh.”"
-    },
-    {
-     "m": "n",
-     "ref": "9:16",
-     "text": "Jeduthun may mean “praising” (see 16:41). The Netophathites came from Netophah, near Bethlehem."
-    },
-    {
-     "m": "o",
-     "ref": "9:17",
-     "text": "Talmon may mean “bright.” Ahiman means “my brother is a gift.”"
-    },
-    {
-     "m": "p",
-     "ref": "9:19",
-     "text": "Kore may mean “partridge” or “one who calls.”"
-    },
-    {
-     "m": "q",
-     "ref": "9:21",
-     "text": "Meshelemiah means “Yahweh pays back.”"
-    },
-    {
-     "m": "r",
-     "ref": "9:31",
-     "text": "Mattithiah means “gift of Yahweh.” The flat bread was baked on a griddle (Leviticus 2:5)."
-    },
-    {
-     "m": "s",
-     "ref": "9:32",
-     "text": "The Hebrew says “bread of the rows.” It was the bread set out in rows before Yahweh (Leviticus 24:5-9). Sabbath means “rest.”"
-    },
-    {
-     "m": "t",
-     "ref": "9:35",
-     "text": "This follows the Hebrew note in the margin. The written text has “Jeuel.” Verses 35-44 repeat 8:29-38."
-    },
-    {
-     "m": "u",
-     "ref": "9:40",
-     "text": "The second time, the Hebrew spells the name “Meri-baal.”"
-    },
-    {
-     "m": "v",
-     "ref": "9:41",
-     "text": "The words “and Ahaz” come from 8:35. They are missing here in the Hebrew."
-    },
-    {
-     "m": "w",
-     "ref": "9:42",
-     "text": "Jarah means “honeycomb.” He is called Jehoaddah in 8:36."
-    },
-    {
-     "m": "x",
      "ref": "9:44",
-     "text": "Compare 8:38."
+     "text": "As at reader 8:38, the vocalized Hebrew name Bokeru is retained and gives six listed sons."
     }
    ],
    "subheads": {
-    "2": "People Who Came Back to Jerusalem",
+    "1": "Registers and Settlement After Exile",
     "10": "The Priests",
     "14": "The Levites",
-    "17": "The Gatekeepers",
-    "28": "Other Temple Work",
-    "35": "Saul’s Family Again"
+    "17": "The Gatekeepers and Their Duties",
+    "35": "Saul’s Family Record"
    }
   },
   {
    "n": 10,
    "paras": [
     1,
+    4,
+    6,
     8,
+    11,
     13
    ],
    "verses": [
     {
      "v": 1,
-     "text": "The Philistines went to war against Israel. Israel’s soldiers ran from them, and many were killed on Mount Gilboa.{a}"
+     "text": "The Philistines fought Israel. The Israelites fled before them, and many fell dead on Mount Gilboa."
     },
     {
      "v": 2,
-     "text": "The Philistine troops pressed in close around Saul and his boys. They cut down Jonathan, Abinadab and Malchi-shua, the sons of Saul."
+     "text": "The Philistines pressed close behind Saul and his sons and struck down Saul’s sons Jonathan, Abinadab, and Malchi-shua."
     },
     {
      "v": 3,
-     "text": "The battle turned heavily against Saul. Enemy archers found him with their arrows, and he was badly hurt."
+     "text": "The fighting grew fierce around Saul. The archers found him, and he was in distress because of them.{a}"
     },
     {
      "v": 4,
-     "text": "Saul told the young man who carried his weapons, “Take out your sword and kill me. Otherwise these men who don’t know God will come and have fun hurting me.” But the young man was too frightened, and he refused. So Saul took his own sword and threw himself on its point."
+     "text": "Saul said to his armor-bearer, “Kill me before these uncircumcised men come and abuse me.” But his armor-bearer was terrified and would not do it. So Saul took his own life."
     },
     {
      "v": 5,
-     "text": "When the young man saw that his master had died, he did the same thing. He fell on his own sword and died beside him."
+     "text": "When his armor-bearer saw that Saul was dead, he too took his own life and died."
     },
     {
      "v": 6,
-     "text": "That is how Saul and his three sons died. His whole royal family came to an end together.{b}"
+     "text": "So Saul and his three sons died, and his whole house died together with them.{b}"
     },
     {
      "v": 7,
-     "text": "Down in the valley, the Israelites learned that their army had scattered and that their king and his sons had fallen. So they deserted their towns and escaped. Then the Philistines came and moved into those towns."
+     "text": "When the Israelites in the valley saw that their army had fled and that Saul and his sons were dead, they abandoned their towns and fled. The Philistines came and settled in those towns."
     },
     {
      "v": 8,
-     "text": "The next morning the Philistines came out to rob the dead. On the slopes of Gilboa they came upon the bodies of Saul and his three sons."
+     "text": "The next day the Philistines came to strip the dead. They found Saul and his sons fallen on Mount Gilboa."
     },
     {
      "v": 9,
-     "text": "They stripped the armor from Saul’s body and cut off his head. Runners were sent all over their country to carry the news of victory to their idols and their people."
+     "text": "They stripped Saul and took his head and armor. They sent messengers throughout the land of the Philistines to announce the news to their idols and to their people."
     },
     {
      "v": 10,
-     "text": "Saul’s armor was put on display in their gods’ temple, and his head was nailed up in Dagon’s temple.{c}"
+     "text": "They put his armor in the house of their gods and fastened his skull in Dagon’s temple."
     },
     {
      "v": 11,
-     "text": "The people of Jabesh in Gilead heard about everything the Philistines had done to Saul.{d}"
+     "text": "When all Jabesh-gilead heard what the Philistines had done to Saul,"
     },
     {
      "v": 12,
-     "text": "So all their bravest men went and brought back the bodies of Saul and his sons to Jabesh. They buried the bones beneath the big tree{e} at Jabesh. For a week afterward they fasted and ate nothing."
+     "text": "their brave men went to get the bodies of Saul and his sons. They brought them to Jabesh, buried their bones under the great tree there, and fasted seven days.{c}"
     },
     {
      "v": 13,
-     "text": "Saul lost his life because he turned away from Yahweh. He ignored Yahweh’s commands. He even asked a woman who called up the spirits of the dead to guide him,{f}"
+     "text": "Saul died for the unfaithfulness he had shown Yahweh. He did not keep Yahweh’s word and even consulted a medium for guidance."
     },
     {
      "v": 14,
-     "text": "instead of asking Yahweh. So Yahweh had him killed, and he gave the kingdom to David, Jesse’s son.{g}"
+     "text": "He did not seek guidance from Yahweh. So Yahweh put him to death and turned the kingdom over to David son of Jesse."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "10:1",
-     "text": "Verses 1-12 are much like 1 Samuel 31:1-13. Gilboa may mean “bubbling spring.”"
+     "ref": "10:3",
+     "text": "The Hebrew verb can be understood of severe distress or of being wounded. This rendering leaves the precise action of the archers unstated."
     },
     {
      "m": "b",
      "ref": "10:6",
-     "text": "1 Samuel 31:6 says his armor carrier and all his men died that day. One son, Esh-baal (also called Ish-bosheth), lived on for a while (8:33; 2 Samuel 2:8)."
+     "text": "The expression “his whole house” is retained in contrast with the specific notice of three sons. The narrative does not name additional members in this sentence."
     },
     {
      "m": "c",
-     "ref": "10:10",
-     "text": "1 Samuel 31:10 says they put his armor in the temple of the goddess Ashtaroth and fastened his body to the wall of Beth-shan. Dagon was a Philistine god of grain."
-    },
-    {
-     "m": "d",
-     "ref": "10:11",
-     "text": "Jabesh means “dry place.” Gilead means “rocky land.”"
-    },
-    {
-     "m": "e",
      "ref": "10:12",
-     "text": "The Hebrew word means “oak” or another large tree. 1 Samuel 31:13 says “tamarisk tree.”"
-    },
-    {
-     "m": "f",
-     "ref": "10:13",
-     "text": "See 1 Samuel 13:13-14; 15:22-23; 28:6-19."
-    },
-    {
-     "m": "g",
-     "ref": "10:14",
-     "text": "Jesse means “Yahweh exists” or “gift.”"
+     "text": "The Hebrew word for the burial tree can be rendered terebinth or oak. The account identifies its location as Jabesh."
     }
    ],
    "subheads": {
-    "1": "Saul’s Death"
+    "1": "Saul’s Defeat and Death",
+    "11": "Saul’s Burial",
+    "13": "Why the Kingdom Passed to David"
    }
   },
   {
