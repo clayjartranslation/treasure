@@ -2,7 +2,7 @@
  "id": "1-samuel",
  "name": "1 Samuel",
  "division": "Old Testament",
- "sourceNote": "1 Samuel 1–25: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Samuel transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 960432732c22286b82d80b6b25af8d10dc5f2e82a4e5e48b2e3a1b1eea17f3cb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Sam.xml. This verified source attribution applies to 1 Samuel 1–25 only; the source workflow for 1 Samuel 26–31 has not been independently verified. The sourceVerseMap records where the reader keeps established reference numbers in chapters 21–25, including the exact Hebrew 21:1 as a preface. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "1 Samuel 1–30: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Samuel transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 960432732c22286b82d80b6b25af8d10dc5f2e82a4e5e48b2e3a1b1eea17f3cb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Sam.xml. This verified source attribution applies to 1 Samuel 1–30 only; the source workflow for 1 Samuel 31 has not been independently verified. The sourceVerseMap records where the reader keeps established reference numbers in chapters 21–30, including the exact Hebrew 21:1 as a preface. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -39,6 +39,31 @@
    {
     "source": "25:1–44",
     "reader": "25:1–44",
+    "verseOffset": 0
+   },
+   {
+    "source": "26:1–25",
+    "reader": "26:1–25",
+    "verseOffset": 0
+   },
+   {
+    "source": "27:1–12",
+    "reader": "27:1–12",
+    "verseOffset": 0
+   },
+   {
+    "source": "28:1–25",
+    "reader": "28:1–25",
+    "verseOffset": 0
+   },
+   {
+    "source": "29:1–11",
+    "reader": "29:1–11",
+    "verseOffset": 0
+   },
+   {
+    "source": "30:1–31",
+    "reader": "30:1–31",
     "verseOffset": 0
    }
   ]
@@ -3728,6 +3753,8 @@
    "paras": [
     1,
     5,
+    6,
+    8,
     13,
     17,
     21
@@ -3735,669 +3762,539 @@
    "verses": [
     {
      "v": 1,
-     "text": "Some Ziphites came to Saul at Gibeah with a report: “David is hiding on Hachilah hill, which looks toward Jeshimon.”"
+     "text": "People from Ziph came to Saul at Gibeah and said, “David is hiding on the hill of Hachilah, overlooking Jeshimon.”{a}"
     },
     {
      "v": 2,
-     "text": "Saul set out for the wilderness of Ziph, taking along three thousand of Israel’s best men to look for David there."
+     "text": "Saul went down to the wilderness of Ziph with three thousand of Israel’s picked men to look for David there."
     },
     {
      "v": 3,
-     "text": "Saul made camp by the road on Hachilah hill, across from Jeshimon. David was living out in the wilderness, and he noticed that Saul had followed him there."
+     "text": "Saul camped beside the road on the hill of Hachilah, overlooking Jeshimon. David, who was staying in the wilderness, realized Saul had followed him into it."
     },
     {
      "v": 4,
-     "text": "He sent out spies, who confirmed that Saul really had come.{a}"
+     "text": "David sent scouts and learned for certain that Saul had come."
     },
     {
      "v": 5,
-     "text": "David walked to the place where Saul’s camp stood. He could see where Saul slept, and Abner son of Ner,{b} the army commander. Saul slept in the middle of the camp,{c} and the soldiers were bedded down around him."
+     "text": "David went to the place where Saul was camped. He saw where Saul and Abner son of Ner, the commander of his army, were lying down. Saul was lying inside the camp circle, with the troops camped around him."
     },
     {
      "v": 6,
-     "text": "David put a question to Ahimelech the Hittite and to Abishai{d} the son of Zeruiah, who was Joab’s brother: “Which of you will come with me into Saul’s camp?” “I will,” said Abishai."
+     "text": "David asked Ahimelech the Hittite and Abishai son of Zeruiah, Joab’s brother, “Who will go down with me to Saul in the camp?” “I’ll go with you,” Abishai answered."
     },
     {
      "v": 7,
-     "text": "David and Abishai entered the camp at night. There lay Saul, fast asleep in the middle of it, his spear driven into the earth beside his head. Abner and the soldiers lay sleeping in a circle around him."
+     "text": "David and Abishai went among the troops at night. Saul was asleep inside the camp circle, with his spear stuck in the ground beside his head. Abner and the troops lay around him."
     },
     {
      "v": 8,
-     "text": "Abishai whispered to David, “Your enemy is God’s gift to you today. With this spear I can fix him to the ground with a single blow. A second one will not be needed.”"
+     "text": "Abishai said to David, “God has handed your enemy over to you today. Let me pin him to the ground with one thrust of the spear. I won’t strike twice.”"
     },
     {
      "v": 9,
-     "text": "“Do not harm him,” David said. “Who could strike Yahweh’s anointed and go unpunished?"
+     "text": "David said to Abishai, “Don’t kill him. Who can lay a hand on Yahweh’s anointed and go unpunished?”"
     },
     {
      "v": 10,
-     "text": "By the life of Yahweh,” David went on, “Yahweh himself will deal with him. Perhaps his day will come and he will die, or perhaps he will go into battle and be killed."
+     "text": "“As surely as Yahweh lives,” David continued, “Yahweh himself will strike him down, or his day will come and he’ll die, or he’ll go into battle and perish."
     },
     {
      "v": 11,
-     "text": "Yahweh forbid that I lift a hand against his anointed. Pick up the spear beside his head and the water jug, and we will go.”"
+     "text": "May Yahweh keep me from laying a hand on his anointed. Now take the spear beside his head and the water jug, and let’s go.”"
     },
     {
      "v": 12,
-     "text": "So David picked up the spear and water jug beside Saul’s head, and the two slipped away. Nobody saw it, nobody knew, and nobody stirred. Yahweh had made them all sink into a heavy sleep."
+     "text": "David took the spear and water jug from beside Saul’s head, and they left. No one saw, no one knew, and no one woke up. They were all asleep because Yahweh had sent a deep sleep over them."
     },
     {
      "v": 13,
-     "text": "David crossed to the far side and took his stand on a hilltop some distance off, with a wide gap between them."
+     "text": "David crossed to the other side and stood on a hilltop far away, with a wide space between them."
     },
     {
      "v": 14,
-     "text": "He shouted toward the soldiers and Abner son of Ner: “Do you hear me, Abner?” “Who is it that is calling out to the king?” Abner answered."
+     "text": "He called to the troops and to Abner son of Ner, “Abner, won’t you answer?” Abner answered, “Who are you, calling out to the king?”"
     },
     {
      "v": 15,
-     "text": "David said to Abner, “You are a man, are you not? Who in Israel can match you? So why did you fail to protect the king, your lord? A soldier entered the camp to destroy him."
+     "text": "David said to Abner, “Aren’t you a man of courage? Who in Israel is your equal? Then why didn’t you guard your lord the king? Someone came to kill him."
     },
     {
      "v": 16,
-     "text": "What you have done is wrong. By the life of Yahweh, you all deserve death,{e} since you failed to protect your master, Yahweh’s anointed. Now look around. The king’s spear is missing, and so is the water jug that stood by his head!”"
+     "text": "You have failed in what you did. As surely as Yahweh lives, you deserve to die because you didn’t guard your lord, Yahweh’s anointed. Now look: where are the king’s spear and the water jug that were beside his head?”"
     },
     {
      "v": 17,
-     "text": "Saul knew the voice. “Is that you, David my son?” “Yes, my lord the king, it is,” David said."
+     "text": "Saul recognized David’s voice and asked, “Is that your voice, my son David?” “It’s my voice, my lord the king,” David said."
     },
     {
      "v": 18,
-     "text": "“Why does my lord keep chasing his servant? What have I done? What wrong have I committed?"
+     "text": "“Why is my lord pursuing his servant? What have I done? What wrong can you lay at my door?"
     },
     {
      "v": 19,
-     "text": "My lord the king, please hear your servant out. If Yahweh set you against me, let an offering soothe him.{f} But if men did it, may Yahweh curse them! They have chased me away today from my share of Yahweh’s land, telling me, ‘Go and worship other gods.’"
+     "text": "My lord the king, please hear your servant. If Yahweh has stirred you up against me, may he accept an offering. But if people have done it, may they be cursed before Yahweh. Today they’ve driven me from sharing in Yahweh’s inheritance, as if to say, ‘Go serve other gods.’{b}"
     },
     {
      "v": 20,
-     "text": "Let my blood not spill on the ground, far from where Yahweh is. The king of Israel has set out to hunt a single flea,{g} the way someone hunts a partridge on the hills.”"
+     "text": "Now don’t let my blood fall to the ground far from Yahweh’s presence. The king of Israel has come out to look for a single flea, as though he were hunting a partridge in the hills.”"
     },
     {
      "v": 21,
-     "text": "“I have sinned,” Saul said. “Come home, David my son. Never again will I harm you, because my life mattered to you today. I have acted like a fool and gone badly wrong.”"
+     "text": "Saul said, “I’ve sinned. Come back, my son David. I won’t hurt you again, since my life mattered to you today. I’ve acted like a fool and gone terribly wrong.”"
     },
     {
      "v": 22,
-     "text": "“Here is the king’s spear,” David replied.{h} “Have one of your young men cross over and fetch it."
+     "text": "David answered, “Here’s the king’s spear. Let one of the young men come across and get it."
     },
     {
      "v": 23,
-     "text": "Yahweh rewards every man for his goodness and loyalty. Today Yahweh gave you to me, yet I refused to harm Yahweh’s anointed."
+     "text": "May Yahweh repay everyone for doing right and staying faithful. Yahweh handed you over to me today, but I wouldn’t lay a hand on his anointed."
     },
     {
      "v": 24,
-     "text": "Just as I held your life dear today, may Yahweh hold mine dear and save me from all trouble.”"
+     "text": "Just as I valued your life today, may Yahweh value mine and rescue me from every trouble.”"
     },
     {
      "v": 25,
-     "text": "“May you be blessed, David my son,” said Saul. “You will accomplish great things and come out the winner.” David went on his way, and Saul returned home."
+     "text": "Saul said to David, “Blessed are you, my son David. You will do great things, and you will surely succeed.” Then David went his way, and Saul went back home."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "26:4",
-     "text": "Or “had come to Nacon.” It is uncertain. The Hebrew word can be read as a place name."
+     "ref": "26:1",
+     "text": "Jeshimon can be a place name or mean ‘the wasteland’; compare 23:19."
     },
     {
      "m": "b",
-     "ref": "26:5",
-     "text": "Abner may mean “my father is a lamp.” It is uncertain. Ner means “lamp.”"
-    },
-    {
-     "m": "c",
-     "ref": "26:5",
-     "text": "Or “inside the circle of wagons.” Same in verse 7."
-    },
-    {
-     "m": "d",
-     "ref": "26:6",
-     "text": "Ahimelech means “my brother is king.” Abishai may mean “my father is a gift.” It is uncertain. Zeruiah, David’s sister (1 Chronicles 2:16), was the mother of Abishai, Joab, and Asahel."
-    },
-    {
-     "m": "e",
-     "ref": "26:16",
-     "text": "Hebrew “you are sons of death.”"
-    },
-    {
-     "m": "f",
      "ref": "26:19",
-     "text": "Word for word “let him smell an offering,” that is, let a sacrifice calm him."
-    },
-    {
-     "m": "g",
-     "ref": "26:20",
-     "text": "The Greek Old Testament reads “to seek your life” instead of “one flea” (compare 24:14)."
-    },
-    {
-     "m": "h",
-     "ref": "26:22",
-     "text": "So the traditional Hebrew reading (qere). The written text (ketiv) reads “Here is the king’s spear.”"
+     "text": "Literally, ‘may he smell an offering,’ an idiom for receiving it. Exclusion from Yahweh’s inheritance is described as banishment that would press David toward worshiping other gods."
     }
-   ],
-   "subheads": {
-    "1": "David Spares Saul Again",
-    "5": "In Saul’s Camp",
-    "13": "David Calls to Abner",
-    "17": "Saul Admits His Sin"
-   }
+   ]
   },
   {
    "n": 27,
    "paras": [
     1,
     5,
-    8
+    8,
+    10
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Inwardly David reasoned, “Someday Saul is going to finish me. Nothing is wiser than slipping off to the Philistines’ country. Saul will tire of combing Israel’s borders for me, and I will have escaped his grasp.”"
+     "text": "David thought, “One of these days Saul will kill me. My best hope is to escape to Philistine territory. Then Saul will stop looking for me throughout Israel, and I’ll be out of his reach.”"
     },
     {
      "v": 2,
-     "text": "So David crossed over with the six hundred men who followed him, and came to Maoch’s son Achish, who ruled Gath."
+     "text": "David and the six hundred men with him crossed over to Achish son of Maoch, king of Gath."
     },
     {
      "v": 3,
-     "text": "At Gath, David stayed under Achish’s protection. His men came too, each one bringing his household. David brought both his wives, Ahinoam from Jezreel, and Nabal’s widow Abigail, from Carmel."
+     "text": "David and his men stayed with Achish in Gath, each man with his household. David had his two wives with him, Ahinoam of Jezreel and Abigail of Carmel, who had been Nabal’s wife."
     },
     {
      "v": 4,
-     "text": "Saul heard that David had escaped to Gath, and he gave up the chase."
+     "text": "When Saul was told that David had fled to Gath, he stopped looking for him."
     },
     {
      "v": 5,
-     "text": "Then David spoke to Achish: “If I have earned your good opinion, let me have a spot in some town out in the countryside, where I can settle. A servant like me has no business sharing the royal city with you.”"
+     "text": "David told Achish, “If I have found favor with you, give me a place in one of the outlying towns where I can live. Why should your servant live with you in the royal city?”"
     },
     {
      "v": 6,
-     "text": "On that very day Achish handed Ziklag{a} to him. So to this day Ziklag is held by Judah’s kings."
+     "text": "Achish gave him Ziklag that day. That is why Ziklag has belonged to the kings of Judah to this day."
     },
     {
      "v": 7,
-     "text": "In all, David spent one year and four months{b} on Philistine soil."
+     "text": "David lived in Philistine territory for one year and four months.{a}"
     },
     {
      "v": 8,
-     "text": "During that time David and his men went on raids against the Geshurites, the Girzites,{c} and the Amalekites. Those tribes had been living in the land since ancient days, from Shur stretching to Egypt."
+     "text": "David and his men went out and raided the Geshurites, the Gizrites, and the Amalekites. These peoples were longtime inhabitants of the land toward Shur and as far as Egypt.{b}"
     },
     {
      "v": 9,
-     "text": "Whenever David struck a region, nobody survived there, man or woman. He carried off flocks, herds, donkeys, camels, and garments, and came back to Achish."
+     "text": "When David struck a district, he left neither man nor woman alive. He took sheep, cattle, donkeys, camels, and clothing, and then went back to Achish."
     },
     {
      "v": 10,
-     "text": "Achish would ask, “Whom did you raid this time?” David’s replies were: “The Negeb of Judah,” or “The Negeb of the Jerahmeelites,” or “The Negeb of the Kenites.”{d}"
+     "text": "When Achish asked, “Where did you raid today?” David would answer, “Against the Negev of Judah,” or “Against the Negev of the Jerahmeelites,” or “Against the Negev of the Kenites.”"
     },
     {
      "v": 11,
-     "text": "David spared no man or woman, so none could be taken to Gath. His reasoning was, “They could tell on us, saying, ‘David did this.’” That was how he behaved all the months he lived in the Philistine country."
+     "text": "David didn’t bring a man or woman back alive to Gath. He thought, “They might tell on us and say, ‘This is what David did.’” This was his practice the whole time he lived in Philistine territory."
     },
     {
      "v": 12,
-     "text": "Achish believed in David. He told himself, “His own people Israel must hate him by now. He will serve me for the rest of his days.”"
+     "text": "Achish trusted David. He said to himself, “David has made himself hateful to his own people Israel, so he’ll be my servant for life.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "27:6",
-     "text": "Ziklag was a town in the Negeb, in southern Judah. Its exact location is uncertain."
+     "ref": "27:7",
+     "text": "The Hebrew duration reads ‘days and four months’; ‘days’ in this construction is commonly understood to mean a year."
     },
     {
      "m": "b",
-     "ref": "27:7",
-     "text": "Hebrew “days and four months”; “days” here means a year. The Greek Old Testament reads “four months.”"
-    },
-    {
-     "m": "c",
      "ref": "27:8",
-     "text": "So the standard written Hebrew text (ketiv). The margin reads “Gezrites.” Some Greek manuscripts lack this name."
-    },
-    {
-     "m": "d",
-     "ref": "27:10",
-     "text": "Hebrew “the Negeb,” meaning “dry land,” the southern region of Judah."
+     "text": "The second people’s name follows the WLC’s traditional reading (qere), Gizrites; its written form differs."
     }
-   ],
-   "subheads": {
-    "1": "David Goes to the Philistines",
-    "5": "David Lives in Ziklag",
-    "8": "David’s Raids"
-   }
+   ]
   },
   {
    "n": 28,
    "paras": [
     1,
     3,
-    8,
+    5,
+    7,
+    9,
+    11,
     15,
-    20
+    16,
+    20,
+    24
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Around that time the Philistines gathered their armies to fight Israel. “You must know that you and your men will march out with me in the army,” Achish told David."
+     "text": "At that time the Philistines assembled their forces to fight Israel. Achish told David, “Make no mistake: you and your men will go out with me in the army.”"
     },
     {
      "v": 2,
-     "text": "David replied, “Then you will find out what your servant can do.” Achish said, “Good. I appoint you as my permanent guard.{a}”"
+     "text": "David answered Achish, “Then you’ll see what your servant can do.” Achish said, “Then I’ll make you my bodyguard permanently.”"
     },
     {
      "v": 3,
-     "text": "By now Samuel had died. All of Israel had grieved for him and laid him to rest at Ramah, the town where he lived. Saul had also banished from the land every person who called up the dead or consulted spirits.{b}"
+     "text": "Samuel had died, and all Israel had mourned him and buried him in Ramah, his own town. Saul had driven the mediums and spirit consultants out of the land."
     },
     {
      "v": 4,
-     "text": "The Philistines came together and camped at Shunem.{c} Saul gathered all Israel and camped at Gilboa.{d}"
+     "text": "The Philistines gathered and camped at Shunem. Saul gathered all Israel, and they camped at Gilboa."
     },
     {
      "v": 5,
-     "text": "Saul looked at the Philistine army and was terrified. His heart pounded."
+     "text": "When Saul saw the Philistine camp, terror gripped him, and his heart shook."
     },
     {
      "v": 6,
-     "text": "Saul asked Yahweh what to do, but Yahweh gave no answer, whether by dreams, by the Urim, or by prophets."
+     "text": "Saul asked Yahweh for guidance, but Yahweh didn’t answer, whether through dreams, through the Urim, or through prophets.{a}"
     },
     {
      "v": 7,
-     "text": "“Find me a woman who talks to spirits,{e}” Saul told his servants. “I will go and ask her.” “There is one at En-dor,{f}” they said."
+     "text": "Saul told his servants, “Find me a woman who is a medium, so I can go to her and ask for guidance.” His servants said, “There’s a medium at En Dor.”"
     },
     {
      "v": 8,
-     "text": "Disguising himself in other garments, Saul set out at night with two men and came to the woman. “Please call up a spirit for me,” he said, “and bring up whoever I tell you.”"
+     "text": "Saul put on different clothes to disguise himself and went with two men. They came to the woman at night. He said, “Use your spirit to tell me what I need to know, and bring up the person I name.”"
     },
     {
      "v": 9,
-     "text": "The woman said, “Surely you have heard what Saul did. He cut off the mediums and spirit-seekers from the land. Are you trying to catch me in a snare so I will be put to death?”"
+     "text": "The woman said, “You know what Saul did. He got rid of the mediums and spirit consultants in the land. Why are you setting a trap that will cost me my life?”"
     },
     {
      "v": 10,
-     "text": "Saul gave her his oath in Yahweh’s name: “By the living Yahweh, no harm will come to you over this.”"
+     "text": "Saul swore to her by Yahweh, “As surely as Yahweh lives, you won’t incur any guilt for this.”"
     },
     {
      "v": 11,
-     "text": "“Whom should I bring up?” the woman asked. “Samuel,” he said. “Bring him up for me.”"
+     "text": "The woman asked, “Whom should I bring up for you?” He said, “Bring up Samuel.”"
     },
     {
      "v": 12,
-     "text": "The woman saw Samuel and screamed. “Why did you trick me?” she said to Saul. “You are Saul!”"
+     "text": "When the woman saw Samuel, she cried out loudly. She said to Saul, “Why did you deceive me? You’re Saul!”"
     },
     {
      "v": 13,
-     "text": "“Do not be afraid,” the king said. “What do you see?” “A god-like being{g} is coming up from the ground,” she told Saul."
+     "text": "The king told her, “Don’t be afraid. What did you see?” The woman said to Saul, “I saw divine beings coming up from the ground.”{b}"
     },
     {
      "v": 14,
-     "text": "“What is his shape?” he asked. She said, “It is an old man rising, and he wears a robe.” Saul understood that this was Samuel. He knelt, face on the ground, and bowed."
+     "text": "“What does he look like?” Saul asked. She said, “An old man is coming up, wrapped in a robe.” Saul knew it was Samuel. He bowed with his face to the ground."
     },
     {
      "v": 15,
-     "text": "Samuel said to Saul, “Why did you disturb my rest by summoning me?” “I am in desperate trouble,” Saul replied. “Philistines are attacking me, and God has turned away. Neither prophets nor dreams bring me an answer now. That is why I summoned you, so you could tell me what to do.”"
+     "text": "Samuel said to Saul, “Why did you disturb me by bringing me up?” Saul answered, “I’m in great trouble. The Philistines are fighting against me, and God has turned away from me. He no longer answers me through prophets or through dreams. So I called you to tell me what to do.”"
     },
     {
      "v": 16,
-     "text": "“Why ask me,” Samuel said, “when Yahweh has left you and become your enemy?{h}"
+     "text": "Samuel said, “Why ask me, when Yahweh has turned away from you and become your adversary?"
     },
     {
      "v": 17,
-     "text": "Yahweh is doing to you{i} exactly what he announced through me. He has taken the kingdom from your grasp and handed it to someone close to you, David."
+     "text": "Yahweh has done for himself what he said through me: he has torn the kingdom from your hand and given it to your fellow Israelite, David.{c}"
     },
     {
      "v": 18,
-     "text": "You did not listen to Yahweh. You never carried out his burning anger on the Amalekites. For that reason Yahweh brings this on you today."
+     "text": "You didn’t obey Yahweh or carry out his fierce anger against Amalek. That’s why Yahweh has done this to you today."
     },
     {
      "v": 19,
-     "text": "Yahweh will also give both Israel and you into Philistine power. By this time tomorrow you and your sons will be at my side. Israel’s army, too, Yahweh will turn over to the Philistines.”"
+     "text": "Yahweh will hand you and Israel over to the Philistines, and tomorrow you and your sons will be with me. Yahweh will put Israel’s army in the hands of the Philistines too.”"
     },
     {
      "v": 20,
-     "text": "At once Saul collapsed, stretched flat on the ground, filled with dread at what Samuel had said. His strength was gone, since he had taken no food that day or that night."
+     "text": "Saul fell flat on the ground at once, terrified by what Samuel had said. He had no strength left, since he had eaten nothing all day or all night."
     },
     {
      "v": 21,
-     "text": "The woman walked up to Saul and saw him badly frightened. “Sir, your maidservant obeyed you,” she said. “I put my own life at risk and did what you asked of me."
+     "text": "The woman came over to Saul and saw how badly shaken he was. “Your servant listened to you,” she said. “I took my life in my hands and did as you asked."
     },
     {
      "v": 22,
-     "text": "Now you listen to me, too. Allow me to put some food before you. Eat, so you can get your strength back before you go on your way.”"
+     "text": "Now please listen to me too. Let me give you something to eat so you’ll have enough strength for the journey.”"
     },
     {
      "v": 23,
-     "text": "He said no: “I won’t eat.” But his men, along with the woman, kept pressing him. At last he listened. He rose off the ground and sat on the bed."
+     "text": "But he refused. “I won’t eat,” he said. His servants and the woman urged him until he listened. He got up from the ground and sat on the bed."
     },
     {
      "v": 24,
-     "text": "In her house the woman kept a well-fed calf. She hurried to butcher it. She also took flour, worked it into dough, and baked it without yeast."
+     "text": "The woman had a stall-fed calf at the house. She quickly slaughtered it, took flour, kneaded it, and baked unleavened bread."
     },
     {
      "v": 25,
-     "text": "She brought it all to Saul and his men, and they ate. Before dawn they rose and went off into the night."
+     "text": "She set the food in front of Saul and his servants, and they ate. Then they got up and left that night."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "28:2",
-     "text": "That is, “my bodyguard.”"
+     "ref": "28:6",
+     "text": "The Urim were a means of seeking divine decisions; the verse does not describe how they were used."
     },
     {
      "m": "b",
-     "ref": "28:3",
-     "text": "Hebrew ovot and yidde’onim, those who claimed to consult the spirits of the dead. Same in verse 9."
+     "ref": "28:13",
+     "text": "The woman describes what she sees with elohim and a plural participle (‘coming up’). Saul’s next question is singular, and her answer in verse 14 describes one old man. The text does not explain the shift."
     },
     {
      "m": "c",
-     "ref": "28:4",
-     "text": "Shunem was a town in the land of Issachar, on the slope of the hill of Moreh."
-    },
-    {
-     "m": "d",
-     "ref": "28:4",
-     "text": "Gilboa was a mountain ridge south of the Jezreel Valley."
-    },
-    {
-     "m": "e",
-     "ref": "28:7",
-     "text": "Hebrew “a woman who is mistress of a spirit” (ba’alat ov)."
-    },
-    {
-     "m": "f",
-     "ref": "28:7",
-     "text": "En-dor means “spring of the dwelling” (uncertain), a town north of the hill of Moreh."
-    },
-    {
-     "m": "g",
-     "ref": "28:13",
-     "text": "Or “a godlike being” or “divine beings” (Hebrew elohim, with a plural verb). The Greek Old Testament reads “gods coming up out of the earth.”"
-    },
-    {
-     "m": "h",
-     "ref": "28:16",
-     "text": "The Hebrew word ar is uncertain. It may mean “adversary” (an Aramaic sense). The Greek Old Testament reads “is with your neighbor.”"
-    },
-    {
-     "m": "i",
      "ref": "28:17",
-     "text": "So many Hebrew manuscripts and the Greek Old Testament. The standard text reads “to him,” meaning David."
+     "text": "The WLC reads ‘for him’ (understood here as ‘for himself’), not ‘to you’; the next clause explains what Yahweh did with the kingdom."
     }
-   ],
-   "subheads": {
-    "1": "The Philistines Gather",
-    "3": "Saul and the Medium at En-dor",
-    "15": "Samuel Speaks to Saul",
-    "20": "The Woman Feeds Saul"
-   }
+   ]
   },
   {
    "n": 29,
    "paras": [
     1,
-    6
+    3,
+    6,
+    8,
+    11
    ],
    "verses": [
     {
      "v": 1,
-     "text": "The Philistines massed all their troops at Aphek.{a} The Israelites had pitched their tents beside the spring at Jezreel."
+     "text": "The Philistines gathered their forces at Aphek. Israel was camped beside the spring in Jezreel."
     },
     {
      "v": 2,
-     "text": "The Philistine chiefs were filing past in companies of a hundred and a thousand. At the very back, next to Achish, walked David and his men."
+     "text": "The Philistine rulers marched past with their units of hundreds and thousands, while David and his men marched in the rear with Achish."
     },
     {
      "v": 3,
-     "text": "The Philistine officers asked, “Why are these Hebrews here?” Achish told them, “That is David, an official of Saul, Israel’s king. He has stayed with me over a year now, and since he deserted to me I have seen no flaw in him.”"
+     "text": "The Philistine commanders asked, “What are these Hebrews doing here?” Achish answered them, “Isn’t this David, the servant of Saul king of Israel? He’s been with me for these days, or these years, and I’ve found no fault in him from the day he came over to me until now.”{a}"
     },
     {
      "v": 4,
-     "text": "The Philistine officers grew furious with Achish. “Make that man go back to the town you assigned him,” they said. “He is not marching into battle with us. He might change sides{b} during the fight. What would win his master back faster than our soldiers’ heads?"
+     "text": "The Philistine commanders were angry with Achish. “Send the man back to the place you assigned him,” they told him. “He must not go into battle with us and turn against us there. How else could he win back his master’s favor, if not with our men’s heads?"
     },
     {
      "v": 5,
-     "text": "Is he not the David they sang of while they danced: ‘Saul has killed his thousands, and David has killed his ten thousands’?”"
+     "text": "Isn’t this David, the one they sang about in their dances? ‘Saul struck down his thousands, and David his tens of thousands.’”"
     },
     {
      "v": 6,
-     "text": "Achish summoned David. “By the living Yahweh,{c} you have been upright,” he said. “I would gladly have you march with my army. In all your time with me I have seen no fault in you. Yet the other lords will not accept you."
+     "text": "Achish called David and said, “As surely as Yahweh lives, you’ve been upright, and I’m satisfied with your service in my army. I’ve found no wrong in you from the day you came to me until now. But the rulers don’t approve of you."
     },
     {
      "v": 7,
-     "text": "Turn around and go home quietly. Do nothing that offends the Philistine lords.”"
+     "text": "Go back in peace, then, and do nothing to offend the Philistine rulers.”"
     },
     {
      "v": 8,
-     "text": "David protested, “What wrong did I do? What have you seen in your servant since I entered your service that stops me from fighting my lord the king’s enemies?”"
+     "text": "David asked Achish, “But what have I done? What have you found against your servant in all the time I’ve been with you? Why can’t I go and fight the enemies of my lord the king?”"
     },
     {
      "v": 9,
-     "text": "Achish answered, “I admit that in my eyes you are as pure as an angel{d} of God. Still, the Philistine officers insist: ‘He must not go up to the battle with us.’"
+     "text": "Achish answered David, “I know you’ve been as good to me as a messenger of God. But the Philistine commanders have said, ‘He must not go into battle with us.’"
     },
     {
      "v": 10,
-     "text": "So get up at dawn, you and your master’s servants who came with you,{e} and leave when it gets light.”"
+     "text": "So get up early in the morning, you and your master’s servants who came with you. Be up at first light and leave.”"
     },
     {
      "v": 11,
-     "text": "At dawn David and his men set out on the road back to Philistine country. The Philistines marched up to Jezreel."
+     "text": "David and his men rose early in the morning to return to Philistine territory. Meanwhile the Philistines went up to Jezreel."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "29:1",
-     "text": "Aphek was a town in the Sharon plain, the gathering place before the battle of 4:1."
-    },
-    {
-     "m": "b",
-     "ref": "29:4",
-     "text": "Hebrew satan, “adversary.”"
-    },
-    {
-     "m": "c",
-     "ref": "29:6",
-     "text": "A Philistine king swearing by Yahweh may be a courtesy toward David."
-    },
-    {
-     "m": "d",
-     "ref": "29:9",
-     "text": "Or “messenger.”"
-    },
-    {
-     "m": "e",
-     "ref": "29:10",
-     "text": "The Greek Old Testament adds “and go to the place where I put you, and do not think evil in your heart, for you are good in my sight.”"
+     "ref": "29:3",
+     "text": "The Hebrew describes the time imprecisely as ‘these days or these years.’"
     }
-   ],
-   "subheads": {
-    "1": "The Philistine Commanders Reject David",
-    "6": "David Sent Back"
-   }
+   ]
   },
   {
    "n": 30,
    "paras": [
     1,
+    4,
     7,
+    9,
     11,
+    13,
     16,
+    18,
     21,
+    23,
     26
    ],
    "verses": [
     {
      "v": 1,
-     "text": "David and his men got to Ziklag after three days. Amalekites had struck the Negeb. They had hit Ziklag and set it on fire."
+     "text": "On the third day David and his men reached Ziklag. The Amalekites had raided the Negev and attacked Ziklag, burning it down."
     },
     {
      "v": 2,
-     "text": "Every woman there, and everybody else, high and low, had been captured. No one had been killed. The raiders simply drove them off."
+     "text": "They had taken the women and everyone there, young and old. They didn’t kill anyone, but took them away when they left."
     },
     {
      "v": 3,
-     "text": "David and his men came to the town and found it burned. Their wives, sons, and daughters were gone, taken as captives."
+     "text": "David and his men came to the town and found it burned and their wives, sons, and daughters taken captive."
     },
     {
      "v": 4,
-     "text": "David and the men with him cried out loud and wept until they had no strength left to weep."
+     "text": "David and the men with him wept aloud until they had no strength to weep anymore."
     },
     {
      "v": 5,
-     "text": "David’s two wives had been taken too: Ahinoam of Jezreel and Abigail, the widow of Nabal of Carmel."
+     "text": "David’s two wives had been captured: Ahinoam of Jezreel and Abigail, who had been the wife of Nabal of Carmel."
     },
     {
      "v": 6,
-     "text": "David was in deep trouble, because the men talked of stoning him. They were all bitter over their sons and daughters. But David found strength in Yahweh his God."
+     "text": "David was in great distress because his men were talking about stoning him. Each man was bitter with grief over his sons and daughters. But David found strength in Yahweh his God."
     },
     {
      "v": 7,
-     "text": "“Bring me the ephod, please,” David told Abiathar the priest, son of Ahimelech. Abiathar brought it to him."
+     "text": "David told Abiathar son of Ahimelech, the priest, “Please bring me the ephod.” Abiathar brought it to David."
     },
     {
      "v": 8,
-     "text": "David asked Yahweh, “Should I go after this raiding band? Will I overtake them?” “Go after them,” Yahweh answered. “You will overtake them and rescue the captives.”"
+     "text": "David asked Yahweh, “Should I pursue this raiding party? Will I catch them?” Yahweh answered, “Pursue them. You will overtake them and rescue the captives.”"
     },
     {
      "v": 9,
-     "text": "David set out with his six hundred men. They reached the Besor ravine,{a} and there the stragglers halted."
+     "text": "David set out with his six hundred men. When they came to the Besor stream, some stayed behind."
     },
     {
      "v": 10,
-     "text": "David kept on with four hundred men. Two hundred stayed, too worn out to cross the Besor ravine."
+     "text": "David continued the pursuit with four hundred men. Two hundred were too exhausted to cross the Besor stream and stayed there."
     },
     {
      "v": 11,
-     "text": "Out in a field they came upon an Egyptian man and took him to David. They fed him some bread and let him drink water."
+     "text": "They found an Egyptian in a field and brought him to David. They gave him bread to eat and water to drink."
     },
     {
      "v": 12,
-     "text": "They also offered him a lump of pressed figs and two clusters of raisins. He ate and revived. For three days and three nights he had had nothing to eat or drink."
+     "text": "They also gave him a piece of fig cake and two raisin clusters. He ate and regained his strength, for he hadn’t eaten bread or drunk water in three days and three nights."
     },
     {
      "v": 13,
-     "text": "“Who is your master, and what place are you from?” David asked. “I am a young Egyptian, servant to an Amalekite,” he answered. “My owner dropped me three days back, since I took ill."
+     "text": "David asked him, “Who do you belong to, and where are you from?” He said, “I’m an Egyptian, the servant of an Amalekite. My master abandoned me when I fell ill three days ago."
     },
     {
      "v": 14,
-     "text": "Our raid hit the southern Cherethites,{b} some of Judah’s territory, and the southern part of Caleb’s land. Ziklag we set on fire.”"
+     "text": "We raided the Negev of the Cherethites, the territory belonging to Judah, and the Negev of Caleb. We burned Ziklag down.”"
     },
     {
      "v": 15,
-     "text": "David asked, “Will you take me down to that gang?” He answered, “Promise me before God that you won’t put me to death or hand me back to my owner, and I will take you to them.”"
+     "text": "David asked him, “Will you lead me down to this raiding party?” He answered, “Swear to me by God that you won’t kill me or hand me over to my master, and I’ll take you down to them.”"
     },
     {
      "v": 16,
-     "text": "He guided David down, and there lay the Amalekites, sprawled across the countryside, feasting and drinking and dancing for joy over the enormous haul from the Philistine and Judean territories."
+     "text": "He led David down, and there were the raiders spread across the countryside, eating, drinking, and celebrating over the great plunder they had taken from Philistine territory and Judah."
     },
     {
      "v": 17,
-     "text": "David struck them from dusk to the evening of the following day.{c} Only four hundred young men escaped, mounted on camels."
+     "text": "David struck them from twilight until the evening of the following day. No one got away except four hundred young men who fled on camels.{a}"
     },
     {
      "v": 18,
-     "text": "Everything the Amalekites had seized, David recovered, and his two wives as well."
+     "text": "David rescued everyone and recovered everything the Amalekites had taken, including his two wives."
     },
     {
      "v": 19,
-     "text": "None of it was lost, whether small or large, sons or daughters, spoil or other captured items. David returned with all of it."
+     "text": "Nothing of theirs was missing, whether small or great. Sons, daughters, plunder, and everything the raiders had taken: David brought it all back."
     },
     {
      "v": 20,
-     "text": "David gathered the flocks and herds too. The men led them ahead of the rest of the animals, calling out, “This is David’s spoil!”{d}"
+     "text": "David took all the sheep and cattle. The men drove them ahead of the other livestock and said, “This is David’s plunder.”{b}"
     },
     {
      "v": 21,
-     "text": "When David reached the two hundred, those who had been too exhausted to go along and were left at the Besor ravine, they came forward to welcome him and the men with him. David walked up and asked how they were."
+     "text": "David came to the two hundred men who had been too exhausted to follow him and whom he had left at the Besor stream. They came out to meet David and his men. When David met them, he greeted them."
     },
     {
      "v": 22,
-     "text": "Every nasty, worthless man{e} among David’s companions objected: “Those two hundred did not march with us. They get none of the goods we recovered. Let them each take wife and children and go.”"
+     "text": "But the troublemakers among those who had gone with David said, “They didn’t go with us, so we won’t give them any of the plunder we recovered. Let each one take his wife and children and go.”"
     },
     {
      "v": 23,
-     "text": "“No, my brothers,” David said. “Do not do this with what Yahweh has given us. He kept us safe and handed over the raiders who attacked us."
+     "text": "David replied, “My brothers, you must not treat that way what Yahweh has given us. He protected us and handed over the raiders who attacked us."
     },
     {
      "v": 24,
-     "text": "Nobody will agree with you here. The one who waits with the supplies gets what the one who fights gets. Everyone divides equally.”"
+     "text": "Who would agree with this proposal? The one who goes into battle and the one who stays with the supplies are to receive the same share. They will divide it equally.”"
     },
     {
      "v": 25,
-     "text": "From that day on David made this a rule and law for Israel, and it is still so."
+     "text": "From that day on, David made this a rule and an ordinance for Israel, as it remains to this day."
     },
     {
      "v": 26,
-     "text": "When David reached Ziklag, he sent some of the loot to his friends, the elders of Judah. “Here is a gift{f} for you from the plunder of Yahweh’s enemies,” he said."
+     "text": "When David came to Ziklag, he sent part of the plunder to his friends, the elders of Judah. “Here is a gift for you,” he said, “from the plunder taken from Yahweh’s enemies.”"
     },
     {
      "v": 27,
-     "text": "He sent it to those in Bethel, Ramoth in the Negeb, and Jattir;"
+     "text": "He sent gifts to those at Bethel, Ramoth of the Negev, Jattir,"
     },
     {
      "v": 28,
-     "text": "to the people in Aroer, Siphmoth, and Eshtemoa,"
+     "text": "Aroer, Siphmoth, Eshtemoa,"
     },
     {
      "v": 29,
-     "text": "to the people in Racal and the Jerahmeelite towns, and to the Kenite towns,"
+     "text": "Racal, the towns of the Jerahmeelites, the towns of the Kenites,"
     },
     {
      "v": 30,
-     "text": "to those in Hormah, Bor-ashan,{g} and Athach;"
+     "text": "Hormah, Bor Ashan, Athach,"
     },
     {
      "v": 31,
-     "text": "and to those in Hebron, and everywhere David and his men had gone."
+     "text": "Hebron, and all the places where David and his men had gone."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "30:9",
-     "text": "Besor was a stream (a wadi) south of Ziklag, flowing west to the Mediterranean Sea."
+     "ref": "30:17",
+     "text": "The Hebrew word rendered ‘twilight’ can refer to dawn or dusk; the narration specifies the following evening as the end."
     },
     {
      "m": "b",
-     "ref": "30:14",
-     "text": "The Cherethites were a people related to the Philistines, perhaps from Crete. Some of them later served in David’s bodyguard (2 Samuel 8:18)."
-    },
-    {
-     "m": "c",
-     "ref": "30:17",
-     "text": "The Hebrew is uncertain, word for word “from the twilight until the evening of their next day.”"
-    },
-    {
-     "m": "d",
      "ref": "30:20",
-     "text": "The Hebrew of this verse is hard."
-    },
-    {
-     "m": "e",
-     "ref": "30:22",
-     "text": "Hebrew “men of Belial.”"
-    },
-    {
-     "m": "f",
-     "ref": "30:26",
-     "text": "Hebrew “blessing.”"
-    },
-    {
-     "m": "g",
-     "ref": "30:30",
-     "text": "So many Hebrew manuscripts. Others read “Cor-ashan.” Bor-ashan means “smoking pit.”"
+     "text": "The Hebrew wording is compressed; it distinguishes livestock driven in front from ‘the other livestock’ and labels the former David’s plunder."
     }
-   ],
-   "subheads": {
-    "1": "Ziklag Burned",
-    "7": "David Chases the Amalekites",
-    "11": "The Egyptian Slave",
-    "16": "David Defeats the Raiders",
-    "21": "Sharing the Plunder",
-    "26": "Gifts to Judah’s Leaders"
-   }
+   ]
   },
   {
    "n": 31,
