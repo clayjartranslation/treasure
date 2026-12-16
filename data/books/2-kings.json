@@ -2,7 +2,7 @@
  "id": "2-kings",
  "name": "2 Kings",
  "division": "Old Testament",
- "sourceNote": "2 Kings 1–20: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Kings transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 056db5393beaef0a1159d9bcaac7dfd865df9bab2eb240ea90e9fa3f0c0e7449). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Kgs.xml. All 586 reviewed Hebrew verses map one-to-one to existing reader records. WLC 12:1 is retained at reader 11:21; WLC 12:2–22 correspond to reader 12:1–21. Other reviewed coordinates agree. This verified attribution applies only to 2 Kings 1–20. The source workflow for 2 Kings 21–25 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "2 Kings 1–25: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Kings transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 056db5393beaef0a1159d9bcaac7dfd865df9bab2eb240ea90e9fa3f0c0e7449). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Kgs.xml. All 719 reviewed Hebrew verses map one-to-one to existing reader records. WLC 12:1 is retained at reader 11:21; WLC 12:2–22 correspond to reader 12:1–21. Other reviewed coordinates agree. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -109,6 +109,31 @@
    {
     "source": "20:1–21",
     "reader": "20:1–21",
+    "verseOffset": 0
+   },
+   {
+    "source": "21:1–26",
+    "reader": "21:1–26",
+    "verseOffset": 0
+   },
+   {
+    "source": "22:1–20",
+    "reader": "22:1–20",
+    "verseOffset": 0
+   },
+   {
+    "source": "23:1–37",
+    "reader": "23:1–37",
+    "verseOffset": 0
+   },
+   {
+    "source": "24:1–20",
+    "reader": "24:1–20",
+    "verseOffset": 0
+   },
+   {
+    "source": "25:1–30",
+    "reader": "25:1–30",
     "verseOffset": 0
    }
   ]
@@ -3406,162 +3431,137 @@
    "n": 21,
    "paras": [
     1,
+    3,
+    6,
+    9,
     10,
+    13,
     16,
     19,
-    23
+    23,
+    25
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Manasseh was a boy of twelve when he was crowned. His reign in Jerusalem lasted fifty-five years. Hephzibah{a} was his mother."
+     "text": "Manasseh was twelve years old when he became king. He ruled fifty-five years in Jerusalem. His mother was Hephzibah."
     },
     {
      "v": 2,
-     "text": "Manasseh did what Yahweh saw as evil. He copied the disgusting ways of the nations that Yahweh had pushed out of the land ahead of Israel."
+     "text": "He did what Yahweh considered evil, following the detestable practices of the nations Yahweh had driven out ahead of the Israelites."
     },
     {
      "v": 3,
-     "text": "His father Hezekiah had wrecked the hilltop shrines, but Manasseh built them again. He set up altars for Baal and made an Asherah pole,{b} the same as Ahab, Israel’s king, had done. He bowed in worship to the sun, moon and stars and served them."
+     "text": "He rebuilt the high places his father Hezekiah had destroyed. He put up altars for Baal and made an Asherah pole as King Ahab of Israel had done. He bowed down to all the heavenly host and served them."
     },
     {
      "v": 4,
-     "text": "He even built altars inside Yahweh’s temple. Yet this was the place Yahweh had chosen when he said, “Jerusalem is where I will put my name.”"
+     "text": "He built altars in Yahweh’s house, though Yahweh had said, “It is in Jerusalem that I will place my name.”"
     },
     {
      "v": 5,
-     "text": "In the two courtyards of Yahweh’s temple he built altars to worship the stars of the sky."
+     "text": "He built altars for all the heavenly host in both courtyards of Yahweh’s house."
     },
     {
      "v": 6,
-     "text": "Even his own son he offered up in the fire.{c} He used magic and looked for signs to learn the future. He went to people who talked with the spirits of the dead. Again and again he did what Yahweh hated, stirring up his anger."
+     "text": "He made his son pass through the fire, practiced divination and read omens, and consulted mediums and spiritists. He did a great deal that Yahweh saw as evil and made him angry.{a}"
     },
     {
      "v": 7,
-     "text": "Manasseh carved an image of Asherah. He put it in Yahweh’s temple. Yet Yahweh had told David and his son Solomon about this temple. He had said, “This house, and Jerusalem, is where my name will stay forever. I picked this city out of all Israel’s tribes."
+     "text": "He put the carved Asherah image he had made in the house where Yahweh had told David and his son Solomon, “In this house and in Jerusalem, which I chose from all Israel’s tribes, I will place my name forever."
     },
     {
      "v": 8,
-     "text": "If the Israelites will be careful to do all I have commanded them, I will not make them leave this land again. I gave it to their ancestors. They must keep the whole Law my servant Moses gave them.”"
+     "text": "I will not again make Israel wander from the land I gave their ancestors, provided they are careful to do everything I commanded them and follow all the instruction my servant Moses gave them.”"
     },
     {
      "v": 9,
-     "text": "But the people refused to listen. Manasseh led them astray. They did more evil than the nations Yahweh had destroyed as the Israelites came in."
+     "text": "But they did not listen. Manasseh led them astray to do worse evil than the nations Yahweh had destroyed ahead of the Israelites."
     },
     {
      "v": 10,
-     "text": "So Yahweh gave this message through his servants the prophets:"
+     "text": "Yahweh spoke through his servants the prophets:"
     },
     {
      "v": 11,
-     "text": "“Manasseh, Judah’s king, has done these disgusting things. He has done worse than the Amorites who lived here before him. His idols{d} have pulled Judah into sin along with him."
+     "text": "“King Manasseh of Judah has done these detestable things. He has done more evil than the Amorites who were there before him, and with his idols he has led Judah into sin too."
     },
     {
      "v": 12,
-     "text": "So Yahweh, Israel’s God, says this: ‘Listen! I am sending a disaster on Jerusalem and Judah so terrible that anyone who hears the news will be shocked, as if both ears were ringing."
+     "text": "Therefore this is what Yahweh, the God of Israel, says: I am bringing such disaster on Jerusalem and Judah that both ears of anyone who hears about it will ring."
     },
     {
      "v": 13,
-     "text": "I will judge Jerusalem by the same measuring line I used on Samaria. I will test it with the plumb line I used on Ahab’s family.{e} I will wipe Jerusalem out the way someone wipes a bowl clean and then turns it upside down."
+     "text": "I will stretch over Jerusalem the measuring line of Samaria and use the plumb weight of Ahab’s household. I will wipe Jerusalem the way someone wipes a bowl clean and turns it upside down.{b}"
     },
     {
      "v": 14,
-     "text": "I will give up the people who are left of my own nation. Their enemies will take them, and every foe will loot and plunder them."
+     "text": "I will abandon what remains of my inheritance and hand them over to their enemies. All their enemies will seize and plunder them."
     },
     {
      "v": 15,
-     "text": "They have done what I see as evil. Ever since their ancestors left Egypt, right up to this day, they have kept on making me angry.’”"
+     "text": "This is because they have done what I consider evil and have kept provoking me from the day their ancestors left Egypt until this very day.”"
     },
     {
      "v": 16,
-     "text": "Manasseh also killed so many innocent people that their blood filled Jerusalem from one end to the other. On top of that, he caused Judah to sin and do what Yahweh saw as evil."
+     "text": "Manasseh also shed so much innocent blood that he filled Jerusalem from end to end. This was besides the sin he led Judah into, doing what Yahweh saw as evil."
     },
     {
      "v": 17,
-     "text": "The other events of Manasseh’s rule, everything he did, including his sin, are written down in the official history of Judah’s kings."
+     "text": "The rest of Manasseh’s deeds, everything he did, and the sin he committed are recorded in the royal annals of Judah, aren’t they?"
     },
     {
      "v": 18,
-     "text": "Manasseh was laid to rest with his ancestors. They buried him in Uzza’s garden, which belonged to his palace. His son Amon{f} took the throne after him."
+     "text": "Manasseh was laid to rest with his ancestors and buried in the garden of his palace, the Garden of Uzza. His son Amon succeeded him."
     },
     {
      "v": 19,
-     "text": "Amon was crowned at twenty-two. He ruled from Jerusalem for only two years. Meshullemeth,{g} Haruz’s daughter, was his mother. She came from Jotbah."
+     "text": "Amon was twenty-two when he became king and ruled two years in Jerusalem. His mother was Meshullemeth daughter of Haruz, from Jotbah."
     },
     {
      "v": 20,
-     "text": "Amon did what Yahweh saw as evil, the same as his father Manasseh."
+     "text": "He did what Yahweh considered evil, as his father Manasseh had done."
     },
     {
      "v": 21,
-     "text": "He lived just like his father in every way. The idols his father served, Amon served too, and he bowed low before them."
+     "text": "He followed his father’s ways in everything, serving and bowing down to the idols his father had served."
     },
     {
      "v": 22,
-     "text": "He walked away from Yahweh, the God of his ancestors. He would not live the way Yahweh wanted."
+     "text": "He abandoned Yahweh, the God of his ancestors, and did not walk in Yahweh’s way."
     },
     {
      "v": 23,
-     "text": "Some of Amon’s officials made a plot against him. Inside his own house they took his life."
+     "text": "Amon’s officials conspired against him and killed him in his palace."
     },
     {
      "v": 24,
-     "text": "The people of the land then executed everyone who had taken part in the plot against King Amon. Then they made his son Josiah{h} king in his place."
+     "text": "But the people of the land killed everyone who had conspired against King Amon and made his son Josiah king in his place."
     },
     {
      "v": 25,
-     "text": "The other things Amon did are recorded in the official history of Judah’s kings."
+     "text": "The rest of what Amon did is recorded in the royal annals of Judah, isn’t it?"
     },
     {
      "v": 26,
-     "text": "Amon was laid in his tomb in the garden of Uzza. Josiah, his son, then ruled."
+     "text": "He was buried in his own grave in the Garden of Uzza, and his son Josiah became king in his place."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "21:1",
-     "text": "Hephzibah means “my delight is in her.”"
+     "ref": "21:6",
+     "text": "“Pass through the fire” is the Hebrew expression. This verse does not specify what happened to the son afterward."
     },
     {
      "m": "b",
-     "ref": "21:3",
-     "text": "This was a wooden object used in the worship of the goddess Asherah."
-    },
-    {
-     "m": "c",
-     "ref": "21:6",
-     "text": "Some ancient copies, including the Septuagint, say “his sons.” The Hebrew says “made his son pass through the fire,” which probably means child sacrifice."
-    },
-    {
-     "m": "d",
-     "ref": "21:11",
-     "text": "The Hebrew word gillulim is an insulting word for idols, perhaps meaning “dung balls.”"
-    },
-    {
-     "m": "e",
      "ref": "21:13",
-     "text": "The measuring line and plumb line are builders’ tools. They are a picture of judging Jerusalem by the same standard used for Samaria and Ahab’s family."
-    },
-    {
-     "m": "f",
-     "ref": "21:18",
-     "text": "Amon means “faithful” or “master builder.”"
-    },
-    {
-     "m": "g",
-     "ref": "21:19",
-     "text": "Meshullemeth means “one repaid” or “one at peace.”"
-    },
-    {
-     "m": "h",
-     "ref": "21:24",
-     "text": "Josiah means “Yahweh supports.”"
+     "text": "The line and plumb weight are images of measured judgment. Samaria and Ahab’s household supply the precedents."
     }
    ],
    "subheads": {
     "1": "Manasseh Rules Judah",
-    "10": "Yahweh Warns of Disaster",
+    "10": "Yahweh Announces Judgment",
     "19": "Amon Rules Judah"
    }
   },
@@ -3571,132 +3571,110 @@
     1,
     3,
     8,
+    9,
     11,
-    14
+    14,
+    15,
+    18
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Josiah was eight years old when he was crowned, and he reigned thirty-one years in Jerusalem. His mother was Jedidah,{a} whose father was Adaiah from Bozkath."
+     "text": "Josiah was eight years old when he became king. He ruled thirty-one years in Jerusalem. His mother was Jedidah daughter of Adaiah, from Bozkath."
     },
     {
      "v": 2,
-     "text": "Josiah did what pleased Yahweh. He followed in his ancestor David’s footsteps. He never turned off that path, to one side or the other."
+     "text": "He did what Yahweh saw as right and followed the ways of his ancestor David in everything. He did not turn to the right or to the left."
     },
     {
      "v": 3,
-     "text": "When Josiah had been king for eighteen years,{b} he sent Shaphan{c} to Yahweh’s temple. Shaphan was the royal secretary. His father was Azaliah, and his grandfather was Meshullam. The king told him,"
+     "text": "In his eighteenth year, King Josiah sent Shaphan the secretary, son of Azaliah and grandson of Meshullam, to Yahweh’s house with these orders:"
     },
     {
      "v": 4,
-     "text": "“Go see Hilkiah{d} the high priest. Have him add up all the silver that people have given at Yahweh’s temple. The doorkeepers have been taking it in from the worshipers."
+     "text": "“Go up to Hilkiah the high priest and have him count up the silver brought into Yahweh’s house, the money the doorkeepers collected from the people."
     },
     {
      "v": 5,
-     "text": "Then the silver must go to the men who oversee the repair work. They are to pay it out to the workers who are fixing Yahweh’s temple."
+     "text": "Have it handed over to the supervisors of the work on Yahweh’s house. They are to give it to the workers there to repair the damage to the house:"
     },
     {
      "v": 6,
-     "text": "That means the woodworkers, the builders and the stone workers. Also have them buy wood and cut stones to repair the temple."
+     "text": "to the carpenters, builders and masons, and for buying timber and quarried stone to make the repairs."
     },
     {
      "v": 7,
-     "text": "The men in charge do not have to report how they spend the silver. They are honest men.”"
+     "text": "But do not require an account of the silver entrusted to them, because they work honestly.”"
     },
     {
      "v": 8,
-     "text": "Hilkiah the high priest told Shaphan the secretary, “In Yahweh’s temple I came across the Book of the Law!” He passed it to Shaphan, who read it through."
+     "text": "Hilkiah the high priest told Shaphan the secretary, “I found the book of instruction in Yahweh’s house.” Hilkiah gave Shaphan the book, and Shaphan read it.{a}"
     },
     {
      "v": 9,
-     "text": "Next Shaphan went to the king with news. “Your servants have taken the silver out of the temple,” he said. “They have turned it over to the men who are in charge of the work on Yahweh’s temple.”"
+     "text": "Shaphan then went to the king and reported, “Your servants emptied out the silver they found in the house and turned it over to the supervisors of the work on Yahweh’s house.”"
     },
     {
      "v": 10,
-     "text": "Shaphan went on, “And Hilkiah the priest handed me a book.” Then Shaphan read it out loud in front of the king."
+     "text": "Then Shaphan the secretary told the king, “Hilkiah the priest gave me a book.” Shaphan read it aloud before the king."
     },
     {
      "v": 11,
-     "text": "The king heard what the Book of the Law said. When he heard it, he tore his clothes."
+     "text": "When the king heard the words of the book of instruction, he tore his clothes."
     },
     {
      "v": 12,
-     "text": "Then the king called in Hilkiah the priest and Shaphan the secretary, along with Ahikam, Achbor{e} and Asaiah. (Ahikam’s father was Shaphan, Achbor’s father was Micaiah, and Asaiah was the king’s servant.) He told them,"
+     "text": "He gave orders to Hilkiah the priest, Ahikam son of Shaphan, Achbor son of Micaiah, Shaphan the secretary, and Asaiah the king’s attendant:"
     },
     {
      "v": 13,
-     "text": "“Go to Yahweh and ask him about the words in this book that was found. Ask on my behalf and on behalf of the people of Judah. Yahweh is very angry with us. Those who came before us paid no attention to what this book says. They failed to keep its commands, which were written for us.”"
+     "text": "“Go ask Yahweh for me, for the people, and for all Judah about the words of this book that was found. Yahweh’s anger against us is great; it has flared up because our ancestors did not listen to the words of this book and do everything it says we must do.”"
     },
     {
      "v": 14,
-     "text": "Off went Hilkiah, Ahikam, Achbor, Shaphan and Asaiah to see a woman named Huldah,{f} who was a prophet. Her husband was Shallum son of Tikvah and grandson of Harhas. Shallum looked after the royal robes. Her home was in Jerusalem’s newer section.{g} The men went and spoke with her there."
+     "text": "So Hilkiah the priest, Ahikam, Achbor, Shaphan and Asaiah went to the prophet Huldah. She was the wife of Shallum son of Tikvah and grandson of Harhas, the keeper of the wardrobe. She lived in Jerusalem’s Second Quarter, and they spoke with her there."
     },
     {
      "v": 15,
-     "text": "She said to them, “Yahweh, Israel’s God, says this: Go back to the man who sent you here. Tell him,"
+     "text": "She told them, “This is what Yahweh, the God of Israel, says. Tell the man who sent you to me:"
     },
     {
      "v": 16,
-     "text": "‘Yahweh says: Disaster is coming on this place and all who live in it. Everything written in the book that Judah’s king has read will happen."
+     "text": "Yahweh says, ‘I am about to bring disaster on this place and its inhabitants, all that the king of Judah read in the book."
     },
     {
      "v": 17,
-     "text": "They have left me behind. They have burned incense to other gods. All the idols they have made have stirred up my anger. So my anger will burn against this place like a fire that no one can put out.’"
+     "text": "They abandoned me and burned offerings to other gods. Everything they made with their hands provoked me. My anger will flare against this place and will not be put out.’"
     },
     {
      "v": 18,
-     "text": "But the king of Judah sent you here to ask Yahweh what to do. Tell him, ‘Yahweh, Israel’s God, has this to say about the words you heard:"
+     "text": "“But tell the king of Judah who sent you to seek Yahweh: ‘This is what Yahweh, the God of Israel, says about the words you heard."
     },
     {
      "v": 19,
-     "text": "You heard me speak against this place and those living in it. I warned that they would be cursed and become a horror to others. Your heart was soft, and you made yourself humble before Yahweh. In sorrow you tore your robes, and your tears fell in my presence. So I have listened to you. That is what Yahweh says."
+     "text": "Your heart was tender, and you humbled yourself before Yahweh when you heard what I said against this place and its people, that they would become a horror and a curse. You tore your clothes and wept before me. I, in turn, have heard you, declares Yahweh."
     },
     {
      "v": 20,
-     "text": "Because of that, you will join your ancestors in death and be buried in peace. You will not live to see the ruin I am going to bring here.’” So the men took her answer back to the king."
+     "text": "So I will gather you to your ancestors, and you will be laid in your grave in peace. You will not see the disaster I am bringing on this place.’” They took the answer back to the king.{b}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "22:1",
-     "text": "Jedidah means “loved one.”"
+     "ref": "22:8",
+     "text": "The Hebrew calls this the book or scroll of instruction; the narrative here does not identify its full contents."
     },
     {
      "m": "b",
-     "ref": "22:3",
-     "text": "That is, in 622 B.C. The Septuagint adds “in the eighth month.”"
-    },
-    {
-     "m": "c",
-     "ref": "22:3",
-     "text": "Shaphan means “rock badger.”"
-    },
-    {
-     "m": "d",
-     "ref": "22:4",
-     "text": "Hilkiah means “Yahweh is my share.”"
-    },
-    {
-     "m": "e",
-     "ref": "22:12",
-     "text": "Achbor means “mouse.”"
-    },
-    {
-     "m": "f",
-     "ref": "22:14",
-     "text": "Huldah means “mole” or “weasel.”"
-    },
-    {
-     "m": "g",
-     "ref": "22:14",
-     "text": "The Hebrew word is Mishneh. It was a newer part of Jerusalem, probably on the western hill."
+     "ref": "22:20",
+     "text": "The promise links being gathered in peace to not seeing the announced calamity. The later account of Josiah’s death at Megiddo is retained without harmonizing the two statements."
     }
    ],
    "subheads": {
     "1": "Josiah Rules Judah",
-    "3": "The Book of the Law Is Found",
-    "14": "Huldah’s Message"
+    "8": "Hilkiah Finds the Book",
+    "14": "Huldah Delivers Yahweh’s Answer"
    }
   },
   {
@@ -3704,647 +3682,478 @@
    "paras": [
     1,
     4,
+    6,
+    10,
+    12,
     15,
+    19,
     21,
     24,
     26,
     28,
     31,
+    34,
     36
    ],
    "verses": [
     {
      "v": 1,
-     "text": "The king called for all the elders of Judah and Jerusalem to gather with him."
+     "text": "The king sent for all the elders of Judah and Jerusalem, and they assembled before him."
     },
     {
      "v": 2,
-     "text": "Then he went up to Yahweh’s temple. All the people of Judah and Jerusalem went too, with the priests and the prophets. Everyone came, from the least important to the most important. The king read the whole Book of the Agreement to them, the book that had been found in Yahweh’s temple."
+     "text": "He went up to Yahweh’s house with all the men of Judah, all the people of Jerusalem, the priests and prophets, and all the people, from least to greatest. He read aloud to them every word of the book of the covenant that had been found in Yahweh’s house."
     },
     {
      "v": 3,
-     "text": "The king stood beside the pillar. There, in front of Yahweh, he made a solemn promise. He would follow Yahweh. He would keep Yahweh’s commands, rules and laws with his whole heart and his whole being. He promised to do what this book said about the agreement. Every person there said yes to the agreement as well."
+     "text": "Standing by the pillar, the king made a covenant before Yahweh to follow him, to keep his commands, testimonies and statutes with all his heart and being, and to carry out the terms of the covenant written in this book. All the people joined in the covenant."
     },
     {
      "v": 4,
-     "text": "The king gave orders to Hilkiah the high priest, to the priests who served under him, and to the doorkeepers. “Remove from Yahweh’s temple everything made for Baal, for Asherah, and for the stars of the sky,” he said. They did, and he burned it all outside Jerusalem in the Kidron fields. The ashes he carried away to Bethel."
+     "text": "The king commanded Hilkiah the high priest, the priests of the second rank, and the doorkeepers to take out of Yahweh’s temple all the articles made for Baal, for Asherah, and for all the heavenly host. He burned them outside Jerusalem in the fields of the Kidron and carried their ashes to Bethel."
     },
     {
      "v": 5,
-     "text": "He got rid of the priests of false gods.{a} The kings of Judah had chosen these men to burn incense at the hilltop shrines in Judah’s towns and around Jerusalem. Josiah also got rid of the people who burned incense to Baal, to the sun and moon, to the star groups,{b} and to all the stars in the sky."
+     "text": "He dismissed the priests appointed by Judah’s kings to burn offerings at the high places in Judah’s towns and around Jerusalem. He also dismissed those who burned offerings to Baal, the sun, the moon, the constellations, and all the heavenly host."
     },
     {
      "v": 6,
-     "text": "He took the Asherah pole out of Yahweh’s temple. He carried it outside Jerusalem to the Kidron Valley and burned it there. He ground it into dust and threw the dust on the graves of common people."
+     "text": "He took the Asherah pole out of Yahweh’s house to the Kidron Valley outside Jerusalem. There he burned it, ground it to dust, and scattered the dust over the burial ground of the common people."
     },
     {
      "v": 7,
-     "text": "He tore down the rooms in Yahweh’s temple where the male shrine prostitutes{c} lived. Women had woven hangings{d} for Asherah in those rooms."
+     "text": "He tore down the rooms of the male cult personnel in Yahweh’s house, where the women wove coverings for Asherah.{a}"
     },
     {
      "v": 8,
-     "text": "From all over Judah, Josiah had the priests come to Jerusalem. He made the hilltop shrines unfit for worship, the places where those priests had burned incense, from Geba to Beersheba.{e} The gateway shrines{f} were torn down too. There was one at the entrance of the Gate of Joshua, the city governor. It stood on the left as you went through the city gate."
+     "text": "He brought all the priests in from Judah’s towns and defiled the high places where they had burned offerings, from Geba to Beersheba. He tore down the high places at the gates, at the entrance to the gate of Joshua, the city governor, on the left as one entered the city gate."
     },
     {
      "v": 9,
-     "text": "The priests of the hilltop shrines were not allowed to serve at Yahweh’s altar in Jerusalem. But they did eat bread made without yeast with the other priests."
+     "text": "The priests of the high places did not go up to Yahweh’s altar in Jerusalem, but they did eat unleavened bread among their fellow priests."
     },
     {
      "v": 10,
-     "text": "Josiah made Topheth{g} unfit for worship. It lay in Ben-hinnom Valley. He did this so no one could ever again burn a son or daughter there as a sacrifice to Molech."
+     "text": "He defiled Topheth in the Valley of Ben-hinnom so that no one would make a son or daughter pass through the fire to Molech."
     },
     {
      "v": 11,
-     "text": "He took away the horses that Judah’s kings had given to honor the sun. They were kept at the entrance of Yahweh’s temple, in the open court{h} near the room of an official named Nathan-melech. He also burned the chariots used to worship the sun."
+     "text": "He removed the horses Judah’s kings had dedicated to the sun from the entrance of Yahweh’s house, near the room of the official Nathan-melech in the precincts. He burned the chariots of the sun."
     },
     {
      "v": 12,
-     "text": "Judah’s kings had built altars on the roof near the upper room of Ahaz. Manasseh had built altars in the two courtyards of Yahweh’s temple. The king tore down all of them. He broke them up there{i} and dumped the rubble into the Kidron Valley."
+     "text": "The king tore down the altars Judah’s kings had built on the roof over Ahaz’s upper room, and the altars Manasseh had made in the two courtyards of Yahweh’s house. He removed them and threw their dust into the Kidron Valley."
     },
     {
      "v": 13,
-     "text": "Long ago Solomon, Israel’s king, had built hilltop shrines east of Jerusalem, on the south side of the Hill of Ruin.{j} He built them for Ashtoreth, the disgusting goddess of the people of Sidon. He built them for Chemosh, the disgusting god of Moab, and for Milcom, the hateful god of Ammon. Now the king made those shrines unfit for worship."
+     "text": "The king defiled the high places overlooking Jerusalem, south of the Mount of Destruction, which King Solomon of Israel had built for Ashtoreth, the detestable god of the Sidonians, Chemosh of Moab, and Milcom of the Ammonites.{b}"
     },
     {
      "v": 14,
-     "text": "He broke the stone pillars to pieces and cut down the Asherah poles. He covered the places where they had stood with human bones."
+     "text": "He broke the sacred pillars, cut down the Asherah poles, and filled their sites with human bones."
     },
     {
      "v": 15,
-     "text": "Next Josiah tore down the altar at Bethel. Jeroboam son of Nebat had built that hilltop shrine, and he had led Israel into sin. Josiah tore down both the altar and the shrine. He set fire to the shrine and crushed it into powder. He burned the Asherah pole too."
+     "text": "He also tore down the altar at Bethel and the high place built by Jeroboam son of Nebat, who had led Israel into sin. He burned the high place, crushed it to dust, and burned its Asherah pole."
     },
     {
      "v": 16,
-     "text": "Then Josiah turned and noticed tombs on the side of the hill. He sent men to take the bones out of the graves, and he burned them on the altar. That made the altar unfit for worship. This was what Yahweh had said would happen through a man of God long before.{k}"
+     "text": "When Josiah turned, he saw the graves there on the hill. He had bones taken from the graves and burned on the altar, defiling it, as Yahweh had said through the man of God who announced these things."
     },
     {
      "v": 17,
-     "text": "Josiah asked, “What is that stone I see there?” The people of the town said, “It marks the grave of the man of God from Judah. He spoke against the altar at Bethel and told about the very things you have done to it.”"
+     "text": "Josiah asked, “What is that marker I see?” The town’s people told him, “It marks the grave of the man of God who came from Judah and announced what you have done to the altar at Bethel.”"
     },
     {
      "v": 18,
-     "text": "“Let it stay as it is,” Josiah said. “Do not let anyone disturb his bones.” So they did not touch his bones, or the bones of the prophet who had come from Samaria."
+     "text": "“Leave him alone,” he said. “No one is to move his bones.” So they left both his bones and the bones of the prophet who had come from Samaria undisturbed."
     },
     {
      "v": 19,
-     "text": "Israel’s kings had also put up hilltop shrines throughout the towns of Samaria. This had made Yahweh{l} angry. Josiah removed all those shrines too, as he had done at Bethel."
+     "text": "Josiah also removed all the shrines at the high places in Samaria’s towns that Israel’s kings had made, provoking Yahweh. He did to them all that he had done at Bethel."
     },
     {
      "v": 20,
-     "text": "The priests who served at those shrines were put to death on the altars where they had served. Josiah burned dead men’s bones on those altars. Afterward he returned to Jerusalem."
+     "text": "He killed the priests of those high places on their altars, burned human bones on the altars, then returned to Jerusalem."
     },
     {
      "v": 21,
-     "text": "Then the king ordered everyone, “Hold the Passover feast for Yahweh, your God. Do it the way this Book of the Agreement says.”"
+     "text": "The king commanded all the people, “Keep the Passover to Yahweh your God, as written in this book of the covenant.”"
     },
     {
      "v": 22,
-     "text": "Such a Passover had not been held since the days when judges led Israel. None of the kings of Israel or Judah had held one like it."
+     "text": "No Passover like this had been held since the days when the judges led Israel, or during the reigns of the kings of Israel and Judah."
     },
     {
      "v": 23,
-     "text": "But this Passover was held for Yahweh in Jerusalem in the eighteenth year of King Josiah."
+     "text": "It was in the eighteenth year of King Josiah that this Passover was kept to Yahweh in Jerusalem."
     },
     {
      "v": 24,
-     "text": "Josiah also got rid of the people who talked with the dead and those who talked with spirits. He got rid of household gods,{m} idols and all the other disgusting things people worshiped in Judah and Jerusalem. In this way he carried out what the Law required. It was written in the book that Hilkiah the priest had found in Yahweh’s temple."
+     "text": "Josiah also got rid of the mediums and spiritists, the household gods, the idols, and all the detestable objects found in Judah and Jerusalem. He did this to carry out the words of the instruction written in the book Hilkiah the priest had found in Yahweh’s house."
     },
     {
      "v": 25,
-     "text": "No king before Josiah had been like him, and none came after him. He turned to Yahweh with all his heart, all his soul and all his strength. He obeyed the whole Law of Moses."
+     "text": "No king before him had turned to Yahweh as he did, with his whole heart, his whole being, and all his strength, in accordance with all the instruction of Moses. Nor did anyone like him rise after him."
     },
     {
      "v": 26,
-     "text": "Even so, Yahweh’s terrible anger against Judah did not cool. He was still angry because of everything Manasseh had done to stir him up."
+     "text": "Even so, Yahweh did not turn from his fierce anger against Judah, aroused by all the ways Manasseh had provoked him."
     },
     {
      "v": 27,
-     "text": "Yahweh said, “I will remove Judah from my sight, as I removed Israel. I will turn away from Jerusalem, the city I chose. I will turn away from the temple. I said about it, ‘My name will be there.’”"
+     "text": "Yahweh said, “I will remove Judah from my presence as I removed Israel. I will reject Jerusalem, the city I chose, and the house of which I said, ‘My name will be there.’”"
     },
     {
      "v": 28,
-     "text": "The other things Josiah did are recorded in the official history of Judah’s kings."
+     "text": "The rest of Josiah’s deeds and everything he did are recorded in the royal annals of Judah, aren’t they?"
     },
     {
      "v": 29,
-     "text": "While Josiah was king, Pharaoh Neco,{n} Egypt’s king, led his army up to the Euphrates River to meet the king of Assyria.{o} Josiah led his own troops out to block the way. But when Neco saw him at Megiddo, he killed him."
+     "text": "In Josiah’s time Pharaoh Necho king of Egypt went up to the Euphrates in connection with the king of Assyria. King Josiah went to meet him, and when Necho saw him at Megiddo, he killed him.{c}"
     },
     {
      "v": 30,
-     "text": "Josiah’s servants carried his dead body by chariot from Megiddo back to Jerusalem. In his own tomb they laid him to rest. Then the people of the land chose Jehoahaz,{p} a son of Josiah. They anointed him with oil and crowned him as king in Josiah’s place."
+     "text": "Josiah’s servants brought his body from Megiddo to Jerusalem in a chariot and buried him in his own grave. Then the people of the land took Josiah’s son Jehoahaz, anointed him, and made him king in his father’s place."
     },
     {
      "v": 31,
-     "text": "Jehoahaz became king when he was twenty-three, and his rule in Jerusalem lasted three months. Hamutal was his mother. Her father was Jeremiah, and her hometown was Libnah."
+     "text": "Jehoahaz was twenty-three when he became king and ruled three months in Jerusalem. His mother was Hamutal daughter of Jeremiah, from Libnah."
     },
     {
      "v": 32,
-     "text": "Like his ancestors before him, Jehoahaz did evil in Yahweh’s eyes."
+     "text": "He did what Yahweh saw as evil, following his ancestors’ example in everything."
     },
     {
      "v": 33,
-     "text": "Pharaoh Neco locked him up at Riblah in the land of Hamath, so he could not rule in Jerusalem.{q} Neco made Judah pay about 3 3/4 tons of silver and about 75 pounds of gold.{r}"
+     "text": "Pharaoh Necho imprisoned him at Riblah in the land of Hamath so that he could no longer rule in Jerusalem. Necho imposed on the land a payment of a hundred talents of silver and one talent of gold."
     },
     {
      "v": 34,
-     "text": "Then Pharaoh Neco crowned another son of Josiah, named Eliakim, in his father’s place. Neco gave Eliakim a new name, Jehoiakim.{s} As for Jehoahaz, Neco carried him off to Egypt, and he died there."
+     "text": "Pharaoh Necho made Josiah’s son Eliakim king in place of his father Josiah and changed his name to Jehoiakim. He took Jehoahaz to Egypt, where he died."
     },
     {
      "v": 35,
-     "text": "Jehoiakim gave Pharaoh all the silver and gold Pharaoh asked for. To get it, he taxed the land. He made each person pay silver and gold based on what they owned. Then he paid it to Pharaoh Neco."
+     "text": "Jehoiakim gave the silver and gold to Pharaoh, but he taxed the land in order to meet Pharaoh’s demand. He exacted silver and gold from the people of the land, each according to his assessment, to pay Pharaoh Necho."
     },
     {
      "v": 36,
-     "text": "Jehoiakim became king when he was twenty-five, and his rule in Jerusalem lasted eleven years. Zebidah was his mother. Her father was Pedaiah, and her hometown was Rumah."
+     "text": "Jehoiakim was twenty-five when he became king and ruled eleven years in Jerusalem. His mother was Zebudah daughter of Pedaiah, from Rumah.{d}"
     },
     {
      "v": 37,
-     "text": "Like his ancestors before him, Jehoiakim did evil in Yahweh’s eyes."
+     "text": "He did what Yahweh saw as evil, following his ancestors’ example in everything."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "23:5",
-     "text": "The Hebrew word is kemarim, a word used only for priests of foreign or false gods."
+     "ref": "23:7",
+     "text": "The Hebrew uses a masculine cult title. The verse does not spell out the men’s duties. The woven items are literally called “houses”; their exact form is uncertain."
     },
     {
      "m": "b",
-     "ref": "23:5",
-     "text": "Or “the signs of the zodiac.” The meaning of the Hebrew word mazzaloth is uncertain."
+     "ref": "23:13",
+     "text": "The Hebrew says “to the right” of the named mountain; south is the usual direction when facing east."
     },
     {
      "m": "c",
-     "ref": "23:7",
-     "text": "The Hebrew word is qedeshim. Experts do not agree on exactly what these men did."
+     "ref": "23:29",
+     "text": "Hebrew uses a preposition that can indicate going against, toward, or in relation to the Assyrian king. The wording preserves that uncertainty; the subsequent encounter identifies Necho as the ruler who killed Josiah."
     },
     {
      "m": "d",
-     "ref": "23:7",
-     "text": "The Hebrew says “houses.” The meaning is uncertain. It may mean woven curtains or clothing."
-    },
-    {
-     "m": "e",
-     "ref": "23:8",
-     "text": "That is, from the north edge of Judah to its south edge."
-    },
-    {
-     "m": "f",
-     "ref": "23:8",
-     "text": "The Hebrew is uncertain. With a small change it could mean “the shrines of the goat-demons.”"
-    },
-    {
-     "m": "g",
-     "ref": "23:10",
-     "text": "Topheth probably means “fireplace.” Its vowels may have been changed on purpose to sound like boshet, “shame.”"
-    },
-    {
-     "m": "h",
-     "ref": "23:11",
-     "text": "The meaning of the Hebrew word parwarim is uncertain."
-    },
-    {
-     "m": "i",
-     "ref": "23:12",
-     "text": "Or “He hurried from there.” The Hebrew is uncertain."
-    },
-    {
-     "m": "j",
-     "ref": "23:13",
-     "text": "The Hebrew says “Mount of Mashchith,” a play on Mishchah, “Anointing,” meaning the Mount of Olives."
-    },
-    {
-     "m": "k",
-     "ref": "23:16",
-     "text": "The Septuagint adds “when Jeroboam stood by the altar at the festival. And he turned and lifted his eyes to the grave of the man of God,” as in 1 Kings 13."
-    },
-    {
-     "m": "l",
-     "ref": "23:19",
-     "text": "The Septuagint has “Yahweh.” The Hebrew does not."
-    },
-    {
-     "m": "m",
-     "ref": "23:24",
-     "text": "These were small images of family gods."
-    },
-    {
-     "m": "n",
-     "ref": "23:29",
-     "text": "Neco II ruled Egypt from 610 to 595 B.C."
-    },
-    {
-     "m": "o",
-     "ref": "23:29",
-     "text": "Or “against the king of Assyria.” In fact Neco went to help Assyria fight Babylon in 609 B.C."
-    },
-    {
-     "m": "p",
-     "ref": "23:30",
-     "text": "Jehoahaz means “Yahweh has grasped.” He is also called Shallum (Jeremiah 22:11)."
-    },
-    {
-     "m": "q",
-     "ref": "23:33",
-     "text": "The Hebrew read aloud says this. The written Hebrew says “while he ruled in Jerusalem.”"
-    },
-    {
-     "m": "r",
-     "ref": "23:33",
-     "text": "The Hebrew says “100 talents of silver and a talent of gold,” about 3,400 kilograms of silver and 34 kilograms of gold. The Septuagint says “100 talents of gold.”"
-    },
-    {
-     "m": "s",
-     "ref": "23:34",
-     "text": "Jehoiakim means “Yahweh raises up.” Eliakim means “God raises up.”"
+     "ref": "23:36",
+     "text": "The Hebrew written name differs in one vowel reading from the traditional read-aloud form, Zebudah, followed here."
     }
    ],
    "subheads": {
-    "1": "Josiah Renews the Agreement",
-    "4": "Josiah Cleans Up the Land",
-    "15": "The Altar at Bethel",
-    "21": "A Great Passover",
-    "26": "Judah Will Still Be Punished",
-    "28": "Josiah Dies",
-    "31": "Jehoahaz Rules Judah",
-    "36": "Jehoiakim Rules Judah"
+    "1": "Josiah Renews the Covenant",
+    "4": "Josiah Removes the Other Altars",
+    "21": "Josiah Keeps the Passover",
+    "28": "Josiah Dies at Megiddo",
+    "31": "Jehoahaz and Jehoiakim Rule Judah"
    }
   },
   {
    "n": 24,
    "paras": [
     1,
+    3,
     5,
     8,
     10,
-    18
+    13,
+    17
    ],
    "verses": [
     {
      "v": 1,
-     "text": "While Jehoiakim was king, Nebuchadnezzar,{a} Babylon’s king, invaded the land. For three years Jehoiakim had to serve him. Then Jehoiakim turned against him and broke free."
+     "text": "During Jehoiakim’s reign King Nebuchadnezzar of Babylon came up against the land. Jehoiakim served him for three years and then rebelled."
     },
     {
      "v": 2,
-     "text": "So Yahweh sent bands of raiders against Jehoiakim. They came from Babylonia, Aram, Moab and Ammon. Yahweh sent them to wipe out Judah. He had said this would happen through his servants the prophets."
+     "text": "Yahweh sent raiding bands of Babylonians, Arameans, Moabites and Ammonites against Jehoiakim. He sent them against Judah to destroy it, as he had warned through his servants the prophets."
     },
     {
      "v": 3,
-     "text": "Yes, this happened to Judah because Yahweh commanded it. He was removing them from his sight because of all the sins Manasseh had done."
+     "text": "This came upon Judah at Yahweh’s command, to remove it from his presence on account of Manasseh’s sins and all he had done,"
     },
     {
      "v": 4,
-     "text": "Manasseh had also killed innocent people, so many that Jerusalem was flooded with their blood. And Yahweh would not forgive that."
+     "text": "including the innocent blood he had shed. He filled Jerusalem with innocent blood, and Yahweh was unwilling to forgive."
     },
     {
      "v": 5,
-     "text": "The other things Jehoiakim did are recorded in the official history of Judah’s kings."
+     "text": "The rest of Jehoiakim’s deeds and everything he did are recorded in the royal annals of Judah, aren’t they?"
     },
     {
      "v": 6,
-     "text": "Jehoiakim rested with his ancestors. His son Jehoiachin{b} took the throne."
+     "text": "Jehoiakim was laid to rest with his ancestors. His son Jehoiachin became king in his place."
     },
     {
      "v": 7,
-     "text": "After this, Egypt’s king did not lead his army out of his own land again. Babylon’s king had taken over everything that had been his, all the way from the Brook of Egypt{c} to the Euphrates River."
+     "text": "The king of Egypt did not march out of his land again, because the king of Babylon had taken everything that once belonged to the king of Egypt, from the Wadi of Egypt to the Euphrates."
     },
     {
      "v": 8,
-     "text": "Jehoiachin was eighteen when he was crowned, and he lasted only three months as king in Jerusalem. Nehushta{d} was his mother. Her father was Elnathan, and she came from Jerusalem."
+     "text": "Jehoiachin was eighteen when he became king, and he ruled three months in Jerusalem. His mother was Nehushta daughter of Elnathan, from Jerusalem."
     },
     {
      "v": 9,
-     "text": "Jehoiachin did evil in Yahweh’s eyes. He was just like his father in every way."
+     "text": "He did what Yahweh saw as evil, following his father’s example in everything."
     },
     {
      "v": 10,
-     "text": "At that time the soldiers of Nebuchadnezzar, Babylon’s king, marched on Jerusalem and surrounded the city."
+     "text": "At that time the servants of King Nebuchadnezzar of Babylon marched up to Jerusalem, and the city came under siege."
     },
     {
      "v": 11,
-     "text": "While his soldiers had the city closed in, Nebuchadnezzar himself arrived."
+     "text": "King Nebuchadnezzar himself arrived while his servants were besieging the city."
     },
     {
      "v": 12,
-     "text": "Then Jehoiachin, Judah’s king, went out and gave himself up to Babylon’s king. His mother, his servants, his commanders and his palace officials gave themselves up too. Babylon’s king made Jehoiachin his prisoner. This was in Nebuchadnezzar’s eighth year as king.{e}"
+     "text": "King Jehoiachin of Judah went out to the king of Babylon with his mother, his attendants, his officials, and his palace officers. In the eighth year of his reign the king of Babylon took Jehoiachin prisoner.{a}"
     },
     {
      "v": 13,
-     "text": "Yahweh had warned that it would happen, and it did. Nebuchadnezzar carried away all the treasures from Yahweh’s temple and from the palace. He cut apart all the gold objects that Solomon, Israel’s king, had made for Yahweh’s temple."
+     "text": "He carried off all the treasures of Yahweh’s house and of the king’s palace, and cut apart all the gold implements King Solomon of Israel had made for Yahweh’s temple, just as Yahweh had said."
     },
     {
      "v": 14,
-     "text": "He took away the people of Jerusalem as captives: every commander and every brave fighter, 10,000 people. He also took every skilled worker and metalworker.{f} Nobody stayed behind except the poorest of the poor."
+     "text": "He deported all Jerusalem: the officials, the able-bodied fighting men, ten thousand exiles in all, and all the craftsmen and metalworkers. Only the poorest people of the land remained.{b}"
     },
     {
      "v": 15,
-     "text": "Nebuchadnezzar took Jehoiachin away to Babylon. He also took the king’s mother and his wives, his officials, and the most important men of the land. He led them all from Jerusalem into Babylon as captives."
+     "text": "He took Jehoiachin into exile in Babylon. He also deported the king’s mother, wives, and palace officials, and the leading people of the land from Jerusalem to Babylon."
     },
     {
      "v": 16,
-     "text": "The king of Babylon also forced 7,000 strong soldiers to go to Babylon. He took 1,000 skilled workers and metalworkers too. All of them were strong men, able to fight in a war."
+     "text": "The king of Babylon brought seven thousand able-bodied men and a thousand craftsmen and metalworkers to Babylon as exiles, all strong men fit for war."
     },
     {
      "v": 17,
-     "text": "Babylon’s king made Mattaniah, Jehoiachin’s uncle,{g} king in Jehoiachin’s place. He changed Mattaniah’s name to Zedekiah.{h}"
+     "text": "The king of Babylon made Jehoiachin’s uncle Mattaniah king in his place and changed his name to Zedekiah."
     },
     {
      "v": 18,
-     "text": "Zedekiah was crowned at twenty-one and ruled eleven years in Jerusalem. Hamutal{i} was his mother. Her father was Jeremiah, and she came from Libnah."
+     "text": "Zedekiah was twenty-one when he became king and ruled eleven years in Jerusalem. His mother was Hamutal daughter of Jeremiah, from Libnah."
     },
     {
      "v": 19,
-     "text": "Zedekiah did evil in Yahweh’s eyes, just as Jehoiakim had done."
+     "text": "He did what Yahweh saw as evil, following Jehoiakim’s example in everything."
     },
     {
      "v": 20,
-     "text": "All this happened to Jerusalem and Judah because Yahweh was angry. In the end he threw them out of his presence. Then Zedekiah turned against Babylon’s king."
+     "text": "It was because of Yahweh’s anger that these things came upon Jerusalem and Judah, until he cast them out of his presence. Then Zedekiah rebelled against Babylon’s king."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "24:1",
-     "text": "His Babylonian name, Nabu-kudurri-usur, means “Nabu, protect the heir.” He ruled from 605 to 562 B.C."
+     "ref": "24:12",
+     "text": "The eighth regnal year is that of the Babylonian king in this sentence. Jehoiachin’s three-month reign is given in verse 8."
     },
     {
      "m": "b",
-     "ref": "24:6",
-     "text": "Jehoiachin means “Yahweh makes firm.” He is also called Jeconiah and Coniah."
-    },
-    {
-     "m": "c",
-     "ref": "24:7",
-     "text": "That is, Wadi el-Arish, on the border between Egypt and Canaan."
-    },
-    {
-     "m": "d",
-     "ref": "24:8",
-     "text": "Nehushta means “bronze.”"
-    },
-    {
-     "m": "e",
-     "ref": "24:12",
-     "text": "That is, 597 B.C."
-    },
-    {
-     "m": "f",
      "ref": "24:14",
-     "text": "Or “smith.” The meaning of the Hebrew word masger is uncertain. It may mean “locksmith” or “builder of city walls.”"
-    },
-    {
-     "m": "g",
-     "ref": "24:17",
-     "text": "The Hebrew says “his father’s brother.” The Septuagint says “his son.”"
-    },
-    {
-     "m": "h",
-     "ref": "24:17",
-     "text": "Mattaniah means “gift of Yahweh.” Zedekiah means “Yahweh is righteous.”"
-    },
-    {
-     "m": "i",
-     "ref": "24:18",
-     "text": "The Hebrew read aloud says Hamutal. The written Hebrew says “Hamital.”"
+     "text": "“All Jerusalem” is broad language immediately qualified by the residents the account says remained. Verse 16 lists some classes of exiles separately."
     }
    ],
    "subheads": {
-    "1": "Babylon Attacks Judah",
-    "8": "Jehoiachin Rules Judah",
-    "10": "Jehoiachin Is Taken to Babylon",
-    "18": "Zedekiah Rules Judah"
+    "1": "Jehoiakim Rebels Against Babylon",
+    "8": "Jehoiachin and the Exile",
+    "17": "Zedekiah Rules Judah"
    }
   },
   {
    "n": 25,
    "paras": [
     1,
+    4,
     8,
+    11,
     13,
     18,
     22,
+    25,
     27
    ],
    "verses": [
     {
      "v": 1,
-     "text": "So Babylon’s king Nebuchadnezzar came against Jerusalem, bringing all his troops. Zedekiah had been king for nine years. It was the tenth month (December-January),{a} on its tenth day. They set up camp around the city and built ramps all around it for the attack."
+     "text": "On the tenth day of the tenth month in the ninth year of Zedekiah’s reign, King Nebuchadnezzar of Babylon came with his entire army against Jerusalem. They camped against it and built siegeworks around it."
     },
     {
      "v": 2,
-     "text": "The army kept the city shut in until King Zedekiah had ruled eleven years."
+     "text": "The city remained under siege until King Zedekiah’s eleventh year."
     },
     {
      "v": 3,
-     "text": "By the fourth month (June-July),{b} on day nine, the hunger in the city was terrible. The common people had no food at all."
+     "text": "By the ninth day of the month the famine in the city was severe, and the people had no bread.{a}"
     },
     {
      "v": 4,
-     "text": "Then the enemy broke a hole in the city wall. All the soldiers ran away{c} at night, even though the Babylonians had surrounded the city. They slipped out by the gate that stood between the double walls, close to the royal garden. The king{d} fled toward the Jordan Valley.{e}"
+     "text": "A breach was made in the city wall. All the soldiers fled at night through the gate between the two walls beside the king’s garden, while the Babylonians surrounded the city. The king headed toward the Arabah.{b}"
     },
     {
      "v": 5,
-     "text": "But the Babylonian army went after King Zedekiah. He was overtaken on the open plains of Jericho. All his soldiers had left him and scattered."
+     "text": "The Babylonian army pursued the king and caught up with him on the plains of Jericho. All his troops scattered away from him."
     },
     {
      "v": 6,
-     "text": "So they captured the king. They brought him to Babylon’s king at Riblah, and there he was judged and sentenced."
+     "text": "They captured the king and took him up to the king of Babylon at Riblah. There they pronounced judgment on him."
     },
     {
      "v": 7,
-     "text": "They made Zedekiah watch as his sons were put to death. Then they blinded Zedekiah, tied him up with bronze chains, and took him to Babylon."
+     "text": "They killed Zedekiah’s sons before his eyes. Then the king of Babylon blinded Zedekiah, bound him with bronze shackles, and took him to Babylon."
     },
     {
      "v": 8,
-     "text": "Nebuzaradan{g} arrived in Jerusalem on day seven of the fifth month (July-August).{f} He was the commander of the royal guard and an officer of Babylon’s king. That was the nineteenth year of King Nebuchadnezzar’s rule over Babylon."
+     "text": "On the seventh day of the fifth month, in the nineteenth year of King Nebuchadnezzar of Babylon, Nebuzaradan, commander of the guard and servant of Babylon’s king, entered Jerusalem.{c}"
     },
     {
      "v": 9,
-     "text": "Nebuzaradan set Yahweh’s temple on fire. He also burned the palace and the homes of Jerusalem. All the great buildings burned to the ground."
+     "text": "He set fire to Yahweh’s house, the royal palace, and the houses of Jerusalem. He burned down every large building."
     },
     {
      "v": 10,
-     "text": "Then the Babylonian troops who came with the guard commander knocked down the walls that circled Jerusalem."
+     "text": "The Babylonian forces under the commander of the guard tore down the walls around Jerusalem."
     },
     {
      "v": 11,
-     "text": "Nebuzaradan, the guard commander, took away as captives the people still left in the city. He also took those who had gone over to Babylon’s side, along with all the rest of the people.{h}"
+     "text": "Nebuzaradan, the guard commander, deported the people left in the city, those who had gone over to the king of Babylon, and the rest of the population."
     },
     {
      "v": 12,
-     "text": "But he let some of the poorest people stay. Their work would be to look after the grapevines and plow the fields."
+     "text": "But the guard commander left some of the land’s poorest people to tend the vineyards and work the soil."
     },
     {
      "v": 13,
-     "text": "The Babylonians broke the bronze pillars of Yahweh’s temple into pieces. They did the same to the movable stands and the huge bronze bowl called the Sea.{i} They carried the bronze to Babylon."
+     "text": "The Babylonians broke up the bronze pillars in Yahweh’s house, the stands, and the bronze Sea, and carried their bronze to Babylon."
     },
     {
      "v": 14,
-     "text": "They took the bronze tools of temple worship as well: pots and shovels, dishes, and the trimmers for the lamp wicks."
+     "text": "They took the pots, shovels, wick trimmers, bowls, and all the bronze implements used in temple service."
     },
     {
      "v": 15,
-     "text": "The guard commander took the fire pans and the bowls for sprinkling. He took everything made of pure gold or pure silver."
+     "text": "The guard commander took the firepans and basins as well, taking the gold articles as gold and the silver ones as silver."
     },
     {
      "v": 16,
-     "text": "Solomon had made the two pillars, the Sea and the movable stands for Yahweh’s temple. There was so much bronze in them that no one could weigh it."
+     "text": "As for the two pillars, the one Sea, and the stands Solomon made for Yahweh’s house, the bronze in all these furnishings was too much to weigh."
     },
     {
      "v": 17,
-     "text": "Each pillar was 27 feet{j} tall. On top of each was a bronze cap 4 1/2 feet{k} tall. A net of bronze chains with bronze pomegranates went around the cap. The other pillar matched it exactly, net and all."
+     "text": "One pillar was eighteen cubits high, with a bronze capital three cubits high. The capital was surrounded by bronze latticework and pomegranates. The second pillar had the same kind of latticework.{d}"
     },
     {
      "v": 18,
-     "text": "The guard commander also took prisoners. Among them were Seraiah, the chief priest, and Zephaniah, the priest next under him. He also took the three men who guarded the temple doors."
+     "text": "The guard commander took Seraiah the chief priest, Zephaniah the second priest, and the three doorkeepers."
     },
     {
      "v": 19,
-     "text": "Out of the city he also took the officer who led the fighting men, and five of the king’s closest advisers{l} who were found there. Next came the secretary of the army commander,{m} who called up the people of the land for war. Sixty more common men found in the city were added to the group."
+     "text": "From the city he took an officer in charge of the soldiers, five of the king’s close advisers found in the city, the army commander’s secretary who conscripted the people of the land, and sixty men of the land who were found in the city."
     },
     {
      "v": 20,
-     "text": "Nebuzaradan, the guard commander, led them all to Babylon’s king at Riblah."
+     "text": "Nebuzaradan, the guard commander, took them to the king of Babylon at Riblah."
     },
     {
      "v": 21,
-     "text": "There at Riblah, in the land of Hamath, the king ordered them struck down, and they died. That is how Judah was carried away from its own land."
+     "text": "Babylon’s king struck them down and put them to death at Riblah in the land of Hamath. And so Judah went into exile from its land."
     },
     {
      "v": 22,
-     "text": "Nebuchadnezzar, Babylon’s king, had left some people behind in Judah. He chose Gedaliah{n} to rule over them as governor. Gedaliah’s father was Ahikam, and his grandfather was Shaphan."
+     "text": "King Nebuchadnezzar of Babylon appointed Gedaliah son of Ahikam, grandson of Shaphan, over the people he had left in Judah."
     },
     {
      "v": 23,
-     "text": "All the army officers and their men heard that Babylon’s king had made Gedaliah governor. They came with their troops to meet him at Mizpah. Ishmael, Nethaniah’s son, was there. So were Johanan, Kareah’s son, and Seraiah, Tanhumeth’s son, from Netophah. Jaazaniah, the son of the Maacathite, came too."
+     "text": "When all the army commanders and their men heard of the appointment, they went to Gedaliah at Mizpah. They were Ishmael son of Nethaniah, Johanan son of Kareah, Seraiah son of Tanhumeth the Netophathite, and Jaazaniah son of the Maacathite, along with their men."
     },
     {
      "v": 24,
-     "text": "Gedaliah made a promise to the officers and their men. “You do not need to fear the Babylonian officials,” he said. “Stay here and live in this land. Serve Babylon’s king, and life will be good for you.”"
+     "text": "Gedaliah swore an oath to them and their men: “Do not be afraid of the Babylonian officials. Stay in the land and serve the king of Babylon, and it will go well for you.”"
     },
     {
      "v": 25,
-     "text": "The seventh month (September-October){o} brought a new disaster. Ishmael son of Nethaniah came with ten men. He was the grandson of Elishama and came from the royal family. They attacked Gedaliah and killed him. They also murdered everyone at Mizpah with him, both Judeans and Babylonians."
+     "text": "But in the seventh month Ishmael son of Nethaniah, grandson of Elishama and a member of the royal family, came with ten men. They struck down Gedaliah and killed him, along with the Judeans and Babylonians who were with him at Mizpah."
     },
     {
      "v": 26,
-     "text": "Then the whole population, from the least to the greatest, fled to Egypt along with the army officers. They feared the Babylonians and what they might do."
+     "text": "Then all the people, from least to greatest, and the army commanders went to Egypt, because they were afraid of the Babylonians."
     },
     {
      "v": 27,
-     "text": "Jehoiachin, Judah’s king, had been a prisoner for thirty-seven years. In that year Evil-merodach{p} became Babylon’s king. On the twenty-seventh day of the twelfth month (February-March),{r} he set Jehoiachin free{q} from prison."
+     "text": "On the twenty-seventh day of the twelfth month, in the thirty-seventh year of King Jehoiachin of Judah’s exile, King Evil-merodach of Babylon, in the year he came to the throne, released Jehoiachin from prison and restored his standing.{e}"
     },
     {
      "v": 28,
-     "text": "He spoke kindly to Jehoiachin. He set his seat higher than the seats of the other kings who were with him in Babylon."
+     "text": "He spoke kindly to him and gave him a seat above those of the other kings who were with him in Babylon."
     },
     {
      "v": 29,
-     "text": "So Jehoiachin took off his prison clothes. Each day, as long as he lived, he had his meals at the king’s table."
+     "text": "Jehoiachin changed out of his prison clothes and ate regularly at the king’s table for the rest of his life."
     },
     {
      "v": 30,
-     "text": "The king also provided Jehoiachin with a fixed amount of food and supplies, day after day. This went on as long as Jehoiachin lived."
+     "text": "The king provided him with a regular allowance, day by day, for the rest of his life."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "25:1",
-     "text": "The Hebrew says “the tenth month,” later called Tebeth. It came in December-January. The exact modern dates changed from year to year with the moon. The year was 588 B.C."
+     "ref": "25:3",
+     "text": "The verse does not name the month. The parallel in Jeremiah 52:6 identifies it as the fourth month."
     },
     {
      "m": "b",
-     "ref": "25:3",
-     "text": "The Hebrew does not have “fourth.” It is added from Jeremiah 52:6. The fourth month, later called Tammuz, came in June-July. The year was 587 or 586 B.C."
+     "ref": "25:4",
+     "text": "Hebrew does not supply a verb for the soldiers’ movement in this clause. The translation supplies “fled” from the narrative and the following pursuit of the king."
     },
     {
      "m": "c",
-     "ref": "25:4",
-     "text": "The Hebrew does not have “ran away.” Compare Jeremiah 52:7."
+     "ref": "25:8",
+     "text": "This account specifies the seventh day. The parallel record in Jeremiah 52:12 specifies the tenth; the two dates have not been harmonized."
     },
     {
      "m": "d",
-     "ref": "25:4",
-     "text": "The Hebrew says “he.”"
+     "ref": "25:17",
+     "text": "The pinned Hebrew gives three cubits for the height of the capital. The parallel in Jeremiah 52:22 gives five."
     },
     {
      "m": "e",
-     "ref": "25:4",
-     "text": "The Hebrew says “the Arabah,” that is, the Jordan Valley."
-    },
-    {
-     "m": "f",
-     "ref": "25:8",
-     "text": "The Hebrew says “the fifth month,” later called Ab. It came in July-August. Jeremiah 52:12 says “the tenth day.”"
-    },
-    {
-     "m": "g",
-     "ref": "25:8",
-     "text": "Nebuzaradan is the Babylonian name Nabu-zer-iddin, “Nabu has given children.”"
-    },
-    {
-     "m": "h",
-     "ref": "25:11",
-     "text": "Or “the skilled workers,” changing one Hebrew letter (compare Jeremiah 52:15). The Hebrew says “the crowd.”"
-    },
-    {
-     "m": "i",
-     "ref": "25:13",
-     "text": "This was the great bronze basin of 1 Kings 7:23-26."
-    },
-    {
-     "m": "j",
-     "ref": "25:17",
-     "text": "The Hebrew says “18 cubits,” about 8.1 meters."
-    },
-    {
-     "m": "k",
-     "ref": "25:17",
-     "text": "The Hebrew says “3 cubits,” about 1.35 meters. 1 Kings 7:16 and Jeremiah 52:22 say the cap was 5 cubits (7 1/2 feet) tall."
-    },
-    {
-     "m": "l",
-     "ref": "25:19",
-     "text": "The Hebrew says “five men of those who saw the king’s face.” Jeremiah 52:25 says “seven.”"
-    },
-    {
-     "m": "m",
-     "ref": "25:19",
-     "text": "Or “the secretary, the commander of the army.”"
-    },
-    {
-     "m": "n",
-     "ref": "25:22",
-     "text": "Gedaliah means “Yahweh is great.”"
-    },
-    {
-     "m": "o",
-     "ref": "25:25",
-     "text": "The Hebrew says “the seventh month,” later called Tishri (called Ethanim in 1 Kings 8:2). It came in September-October."
-    },
-    {
-     "m": "p",
      "ref": "25:27",
-     "text": "This is the Babylonian name Amel-Marduk, “man of Marduk.” He ruled from 562 to 560 B.C."
-    },
-    {
-     "m": "q",
-     "ref": "25:27",
-     "text": "The Hebrew says “lifted the head of.”"
-    },
-    {
-     "m": "r",
-     "ref": "25:27",
-     "text": "The Hebrew says “the twelfth month,” later called Adar. It came in February-March. Jeremiah 52:31 says “the twenty-fifth day.” The year was 561 B.C."
+     "text": "The Hebrew expression for the king’s action is “lifted the head,” an idiom of favorable notice or restored standing. His release and elevated place are described across this verse and the next."
     }
    ],
    "subheads": {
     "1": "Jerusalem Falls",
     "8": "The Temple Is Burned",
-    "18": "Leaders Are Killed",
-    "22": "Gedaliah Is Made Governor",
-    "27": "Jehoiachin Set Free"
+    "18": "Judah Goes Into Exile",
+    "22": "Gedaliah Governs the Remnant",
+    "27": "Jehoiachin Is Released"
    }
   }
  ]
