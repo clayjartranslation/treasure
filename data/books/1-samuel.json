@@ -2,7 +2,7 @@
  "id": "1-samuel",
  "name": "1 Samuel",
  "division": "Old Testament",
- "sourceNote": "1 Samuel 1–30: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Samuel transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 960432732c22286b82d80b6b25af8d10dc5f2e82a4e5e48b2e3a1b1eea17f3cb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Sam.xml. This verified source attribution applies to 1 Samuel 1–30 only; the source workflow for 1 Samuel 31 has not been independently verified. The sourceVerseMap records where the reader keeps established reference numbers in chapters 21–30, including the exact Hebrew 21:1 as a preface. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "1 Samuel 1–31: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Samuel transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 960432732c22286b82d80b6b25af8d10dc5f2e82a4e5e48b2e3a1b1eea17f3cb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Sam.xml. This verified source attribution applies to the entire book. The sourceVerseMap records where the reader keeps established reference numbers in chapters 21–31, including the exact Hebrew 21:1 as a preface. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -64,6 +64,11 @@
    {
     "source": "30:1–31",
     "reader": "30:1–31",
+    "verseOffset": 0
+   },
+   {
+    "source": "31:1–13",
+    "reader": "31:1–13",
     "verseOffset": 0
    }
   ]
@@ -4300,95 +4305,77 @@
    "n": 31,
    "paras": [
     1,
+    3,
     7,
+    8,
     11
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Meanwhile the Philistines battled Israel. The Israelites turned and ran, and a great number were struck down on Mount Gilboa."
+     "text": "The Philistines were fighting Israel. The Israelites fled before them, and men fell dead on Mount Gilboa."
     },
     {
      "v": 2,
-     "text": "Pressing close to Saul and his sons, the Philistines killed three of the sons: Jonathan, Abinadab, and Malchi-shua.{a}"
+     "text": "The Philistines caught up with Saul and his sons. They killed Saul’s sons Jonathan, Abinadab, and Malki-shua."
     },
     {
      "v": 3,
-     "text": "The fighting grew fierce around Saul. Archers found him and wounded him badly.{b}"
+     "text": "The fighting grew fierce around Saul. Archers found him, and he was in great distress because of them.{a}"
     },
     {
      "v": 4,
-     "text": "“Draw your sword and run me through,” Saul ordered his armor-bearer, “before these uncircumcised brutes get to me and abuse me.” The armor-bearer refused, in terror. Then Saul grabbed the sword himself and threw himself on its point."
+     "text": "Saul told his armor-bearer, “Kill me before these uncircumcised men come and kill me and make sport of me.” But his armor-bearer refused because he was terrified. So Saul took his own life."
     },
     {
      "v": 5,
-     "text": "When the young man understood that Saul had died, he too threw himself on his sword and died beside him."
+     "text": "When the armor-bearer saw that Saul was dead, he too took his own life and died beside him."
     },
     {
      "v": 6,
-     "text": "So Saul, his three sons, his armor-bearer, and all his men died together that same day."
+     "text": "So Saul, his three sons, his armor-bearer, and all his men died together that day."
     },
     {
      "v": 7,
-     "text": "People of Israel on the far side of the valley and beyond the Jordan learned that the troops had fled and that Saul and his sons had died. They deserted their towns and escaped, and Philistines moved in to live there."
+     "text": "The Israelites across the valley and across the Jordan saw that Israel’s troops had fled and that Saul and his sons were dead. They abandoned their towns and ran. The Philistines came and settled in them."
     },
     {
      "v": 8,
-     "text": "The day after, Philistines arrived to rob the dead. On Mount Gilboa they found Saul and his three sons, fallen."
+     "text": "The next day the Philistines came to strip the dead. They found Saul and his three sons lying dead on Mount Gilboa."
     },
     {
      "v": 9,
-     "text": "They cut off his head and took his armor. They sent messengers all over the Philistine land to spread the news in the temples of their idols and among their people."
+     "text": "They cut off Saul’s head and stripped off his armor. Then they sent word throughout Philistine territory to announce the news in the shrines of their idols and to their people."
     },
     {
      "v": 10,
-     "text": "They placed his weapons in the temple of the Ashtoreths{c} and fastened his corpse to Beth-shan’s wall.{d}"
+     "text": "They put his armor in the temple of the Ashtoreths and fastened his body to the wall of Beth Shan.{b}"
     },
     {
      "v": 11,
-     "text": "The people of Jabesh-gilead heard what the Philistines had done to Saul."
+     "text": "The people of Jabesh Gilead heard what the Philistines had done to Saul."
     },
     {
      "v": 12,
-     "text": "Every brave man rose and marched through the night. They lifted down the bodies of Saul and his sons from Beth-shan’s wall, carried them back to Jabesh, and burned them there.{e}"
+     "text": "All their fighting men set out and traveled through the night. They took down the bodies of Saul and his sons from the wall of Beth Shan, brought them to Jabesh, and burned them there."
     },
     {
      "v": 13,
-     "text": "Their bones they buried under the tamarisk at Jabesh, and they went without food for seven days."
+     "text": "They took the bones, buried them under the tamarisk tree at Jabesh, and fasted seven days."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "31:2",
-     "text": "Abinadab means “my father is generous.” Malchi-shua means “my king is salvation.” It is uncertain."
+     "ref": "31:3",
+     "text": "The Hebrew says Saul was in severe distress or pain because of the archers. It does not spell out a particular wound."
     },
     {
      "m": "b",
-     "ref": "31:3",
-     "text": "Or “he was very afraid of the archers.” The Greek Old Testament reads “he was wounded under the ribs.”"
-    },
-    {
-     "m": "c",
      "ref": "31:10",
-     "text": "The plural of Ashtoreth (Astarte), a Canaanite goddess. The Greek Old Testament reads “the temple of Astarte.” First Chronicles 10:10 adds that they fastened his head in the temple of Dagon."
-    },
-    {
-     "m": "d",
-     "ref": "31:10",
-     "text": "Beth-shan means “house of quiet” (uncertain), a city where the Jezreel and Jordan valleys meet."
-    },
-    {
-     "m": "e",
-     "ref": "31:12",
-     "text": "Burning bodies was not the usual Israelite practice. Some think the verb here may mean “anointed with spices” (scholars still discuss this). First Chronicles 10:12 does not mention the burning."
+     "text": "The Hebrew uses the plural Ashtoreths for the deities associated with this Philistine temple."
     }
-   ],
-   "subheads": {
-    "1": "Saul Dies",
-    "7": "The Philistines Take Over",
-    "11": "Jabesh Honors Saul"
-   }
+   ]
   }
  ]
 }
