@@ -2,7 +2,7 @@
  "id": "2-chronicles",
  "name": "2 Chronicles",
  "division": "Old Testament",
- "sourceNote": "2 Chronicles reader 1–25: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. WLC 13:23 is reader 14:1, and WLC 14:1–14 is reader 14:2–15. Other source and reader coordinates agree within this batch. This verified translation covers 538 existing reader records. The source workflow for reader chapters 26–36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "2 Chronicles reader 1–30: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. WLC 13:23 is reader 14:1, and WLC 14:1–14 is reader 14:2–15. Other source and reader coordinates agree within this batch. This verified translation covers 660 existing reader records. The source workflow for reader chapters 31–36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -79,6 +79,11 @@
    {
     "source": "21:1–25:28",
     "reader": "21:1–25:28",
+    "verseOffset": 0
+   },
+   {
+    "source": "26:1–30:27",
+    "reader": "26:1–30:27",
     "verseOffset": 0
    }
   ]
@@ -2960,8 +2965,8 @@
    "n": 26,
    "paras": [
     1,
-    3,
     6,
+    9,
     11,
     16,
     22
@@ -2969,466 +2974,300 @@
    "verses": [
     {
      "v": 1,
-     "text": "Then all the people of Judah took Uzziah, a sixteen-year-old, and crowned him king to follow his father Amaziah.{a}"
+     "text": "All the people of Judah took Uzziah, who was sixteen, and made him king in place of his father Amaziah."
     },
     {
      "v": 2,
-     "text": "After his father the king died and was buried with his forefathers, Uzziah rebuilt Elath and won it back for Judah.{b}"
+     "text": "After the king died, Uzziah rebuilt Eloth and restored it to Judah."
     },
     {
      "v": 3,
-     "text": "Uzziah was sixteen when his rule began, and it lasted fifty-two years in Jerusalem. Jecoliah, a Jerusalem woman, was his mother.{c}"
+     "text": "Uzziah was sixteen years old when he became king and reigned fifty-two years in Jerusalem. His mother was Jecoliah of Jerusalem."
     },
     {
      "v": 4,
-     "text": "Like his father Amaziah, he did what Yahweh saw as right."
+     "text": "He did what was right in Yahweh’s eyes, following the example of his father Amaziah."
     },
     {
      "v": 5,
-     "text": "While Zechariah was alive, Uzziah made a point of seeking God. Zechariah taught him to understand God’s visions. As long as Uzziah looked to Yahweh, God made him successful.{d}"
+     "text": "He set himself to seek God in the days of Zechariah, who instructed him in reverence for God. As long as he sought Yahweh, God gave him success.{a}"
     },
     {
      "v": 6,
-     "text": "Uzziah went to war against the Philistines. He knocked down the walls of Gath, Jabneh and Ashdod. Then he built towns near Ashdod and in other parts of Philistine land.{e}"
+     "text": "He went to war against the Philistines, broke down the walls of Gath, Jabneh, and Ashdod, and built towns around Ashdod and elsewhere among the Philistines."
     },
     {
      "v": 7,
-     "text": "God gave him help in his wars with the Philistines, with the Meunites, and with Arabs who lived at Gur-baal.{f}"
+     "text": "God helped him against the Philistines, against the Arabs living at Gur-baal, and against the Meunites."
     },
     {
      "v": 8,
-     "text": "Ammon sent Uzziah tribute payments. He became so powerful that people heard about him all the way to the border of Egypt."
+     "text": "The Ammonites paid tribute to Uzziah, and his fame spread as far as the border of Egypt, for he had grown exceptionally strong."
     },
     {
      "v": 9,
-     "text": "In Jerusalem, Uzziah built strong towers at three places: by the Corner Gate, by the Valley Gate, and where the wall turns."
+     "text": "Uzziah built towers in Jerusalem at the Corner Gate, the Valley Gate, and the angle in the wall, and fortified them."
     },
     {
      "v": 10,
-     "text": "Out in the desert he also put up towers and dug lots of water pits, for he kept large herds of animals in the western hills and on the flatlands. He loved working the soil, so he had people farming his fields and tending his vineyards in the hills and the rich valleys.{g}"
+     "text": "He built towers in the wilderness and cut many cisterns. He had large herds in the foothills and on the plain, as well as farmers and vineyard workers in the hills and on the fertile land. He loved the soil.{b}"
     },
     {
      "v": 11,
-     "text": "Uzziah kept a well-trained army ready for battle. It went out in units. Jeiel, the royal secretary, and Maaseiah, an officer, mustered and listed the troops, working under Hananiah, a commander for the king.{h}"
+     "text": "Uzziah had an army ready for war, mustered in divisions according to a register prepared by Jeiel the secretary and Maaseiah the officer under Hananiah, one of the king’s commanders."
     },
     {
      "v": 12,
-     "text": "The family leaders in charge of these brave fighters numbered 2,600 in all."
+     "text": "The total number of family heads over these capable warriors was twenty-six hundred."
     },
     {
      "v": 13,
-     "text": "These leaders commanded three hundred seven thousand five hundred soldiers. It was a powerful fighting force, ready to help the king against any enemy."
+     "text": "Under them was an army of three hundred seven thousand five hundred, a strong fighting force ready to help the king against the enemy."
     },
     {
      "v": 14,
-     "text": "Uzziah equipped every soldier with shield and spear, helmet and armor coat, bow and sling stones."
+     "text": "Uzziah supplied the whole army with shields, spears, helmets, armor, bows, and slingstones."
     },
     {
      "v": 15,
-     "text": "In Jerusalem he had clever men design war machines. These were placed on the towers and on the corners of the walls to shoot arrows and hurl big stones. Uzziah became famous far and wide, because God helped him in amazing ways until he grew strong.{i}"
+     "text": "In Jerusalem he set equipment made by skilled inventors on the towers and corners to shoot arrows and large stones. His fame spread far, for he received extraordinary help until he became strong.{c}"
     },
     {
      "v": 16,
-     "text": "But once Uzziah grew strong, he became proud, and his pride ruined him. He sinned against Yahweh his God. He entered Yahweh’s holy house intending to offer incense himself on its altar.{j}"
+     "text": "But when he grew strong, pride became his undoing. He was unfaithful to Yahweh his God by entering Yahweh’s temple to burn incense on the incense altar."
     },
     {
      "v": 17,
-     "text": "Azariah the priest followed him inside. Eighty other brave priests of Yahweh went in with him.{k}"
+     "text": "Azariah the priest followed him in with eighty courageous priests of Yahweh."
     },
     {
      "v": 18,
-     "text": "They stood up to King Uzziah. “It’s not your job, Uzziah, to offer incense to Yahweh!” they told him. “That job belongs only to the priests, Aaron’s descendants, who have been set apart to burn incense. Leave this holy place! You have broken faith, and this will bring you no glory from Yahweh God.”{l}"
+     "text": "They stood against King Uzziah and told him, “Uzziah, it is not your place to burn incense to Yahweh. That belongs to Aaron’s descendants, the priests consecrated for that work. Leave the sanctuary. You have been unfaithful, and this will bring you no honor from Yahweh God.”"
     },
     {
      "v": 19,
-     "text": "Uzziah was holding a pan for burning incense, and he became furious. As he raged at the priests, right there in Yahweh’s temple beside the incense altar, his forehead suddenly broke out with a skin disease while the priests watched.{m}"
+     "text": "Uzziah, holding a censer to burn incense, grew furious. While he raged at the priests beside the incense altar in Yahweh’s house, a defiling skin condition broke out on his forehead in front of them.{d}"
     },
     {
      "v": 20,
-     "text": "Azariah the high priest and the other priests stared at him. They saw the disease on his forehead, and they rushed him out of the temple. In fact, Uzziah himself hurried to get out, for the blow had come from Yahweh."
+     "text": "Azariah the chief priest and all the other priests turned toward him and saw the outbreak on his forehead. They hurried him out, and he himself was eager to leave, because Yahweh had struck him."
     },
     {
      "v": 21,
-     "text": "Uzziah carried that disease to his grave. Because of it, he lived alone in a separate house, and he was not allowed into Yahweh’s temple. Meanwhile his son Jotham ran the royal household and served as judge for the nation.{n}"
+     "text": "King Uzziah had the skin condition until he died. He lived in separate quarters and was excluded from Yahweh’s house. His son Jotham supervised the palace and governed the people of the land."
     },
     {
      "v": 22,
-     "text": "Isaiah the prophet, Amoz’s son, wrote down everything else Uzziah did, from beginning to end.{o}"
+     "text": "The prophet Isaiah son of Amoz recorded the rest of Uzziah’s deeds, from first to last."
     },
     {
      "v": 23,
-     "text": "Uzziah died and joined his forefathers. They buried him near his forefathers in a field of graves that belonged to the kings, but not in the tombs themselves. Their reason was, “His skin was diseased.” The next king was Jotham, Uzziah’s son.{p}"
+     "text": "Uzziah died and was buried with his ancestors in the field belonging to the royal burial grounds. People said, “He had the defiling skin condition.” His son Jotham became king in his place."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "26:1",
-     "text": "Uzziah means “Yahweh is my strength.” In 2 Kings 14:21; 15:1-7 and 1 Chronicles 3:12 he is called Azariah, “Yahweh has helped.” Verses 1-4 are much like 2 Kings 14:21-22 and 15:2-3."
+     "ref": "26:5",
+     "text": "The Hebrew phrase is unusual; the main text understands it in terms of reverence for God. Another reading understands it as visions of God."
     },
     {
      "m": "b",
-     "ref": "26:2",
-     "text": "Elath, also called Eloth, means “large trees” or “palm trees.” It was at the north tip of the Gulf of Aqaba."
+     "ref": "26:10",
+     "text": "The Hebrew word rendered ‘fertile land’ can be a common noun or the place name Carmel."
     },
     {
      "m": "c",
-     "ref": "26:3",
-     "text": "Jecoliah means “Yahweh is able.” Hebrew copies spell this name in two slightly different ways."
+     "ref": "26:15",
+     "text": "The Hebrew describes ingenious equipment and its purpose but does not identify the design."
     },
     {
      "m": "d",
-     "ref": "26:5",
-     "text": "For Zechariah, see 17:7. The Hebrew says “in the seeing of God.” The Greek translation and some Hebrew copies say “in the fear of God,” which differs by one letter."
-    },
-    {
-     "m": "e",
-     "ref": "26:6",
-     "text": "Gath means “winepress.” Jabneh means “he builds,” and it was later called Jamnia. The meaning of Ashdod is not known."
-    },
-    {
-     "m": "f",
-     "ref": "26:7",
-     "text": "Gur-baal may mean “home of Baal.” The Greek translation says “on the rock.” For the Meunites, see the note at 20:1. The Greek translation reads “Minaeans.”"
-    },
-    {
-     "m": "g",
-     "ref": "26:10",
-     "text": "The Hebrew says “the Shephelah,” the low hills west of Judah’s mountains. Or “because he loved the land.”"
-    },
-    {
-     "m": "h",
-     "ref": "26:11",
-     "text": "For Jeiel, see 20:14. For Maaseiah, see 23:1. Hananiah means “Yahweh has been kind.”"
-    },
-    {
-     "m": "i",
-     "ref": "26:15",
-     "text": "These may have been catapults, or covered shelters on the walls where archers and slingers could shoot from."
-    },
-    {
-     "m": "j",
-     "ref": "26:16",
-     "text": "Verses 16-21 tell more than 2 Kings 15:5, which does not say why the disease came."
-    },
-    {
-     "m": "k",
-     "ref": "26:17",
-     "text": "For Azariah, see 15:1."
-    },
-    {
-     "m": "l",
-     "ref": "26:18",
-     "text": "See Numbers 16:40 and 18:1-7."
-    },
-    {
-     "m": "m",
      "ref": "26:19",
-     "text": "The Hebrew word tsaraat is used for many skin diseases, not only the disease called leprosy today. It made a person unclean for worship (Leviticus 13). Older English Bibles say “leprosy.”"
-    },
-    {
-     "m": "n",
-     "ref": "26:21",
-     "text": "The Hebrew says “a house of freedom.” This may mean a house set apart for the sick, or a house where he was freed from his duties. Jotham means “Yahweh is perfect.”"
-    },
-    {
-     "m": "o",
-     "ref": "26:22",
-     "text": "Isaiah means “Yahweh saves.” Amoz means “strong.” See Isaiah 1:1 and 6:1. This writing of Isaiah’s is not known today."
-    },
-    {
-     "m": "p",
-     "ref": "26:23",
-     "text": "See 2 Kings 15:7."
+     "text": "The Hebrew term traditionally translated ‘leprosy’ covers a category of ritually defiling conditions, not a specific modern medical diagnosis."
     }
-   ],
-   "subheads": {
-    "1": "Uzziah Rules Judah",
-    "6": "Uzziah Grows Strong",
-    "16": "Uzziah’s Pride"
-   }
+   ]
   },
   {
    "n": 27,
    "paras": [
     1,
+    3,
+    5,
     7
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Jotham took the throne at age twenty-five and reigned in Jerusalem sixteen years. Jerushah, Zadok’s daughter, was his mother.{a}"
+     "text": "Jotham was twenty-five years old when he became king and reigned sixteen years in Jerusalem. His mother was Jerushah daughter of Zadok."
     },
     {
      "v": 2,
-     "text": "Following Uzziah’s good example, Jotham did right in Yahweh’s eyes. Yet he never copied his father’s sin of entering Yahweh’s temple to burn incense. Still, the people kept on doing wrong.{b}"
+     "text": "He did what was right in Yahweh’s eyes, as his father Uzziah had done, except that he did not enter Yahweh’s temple. The people, however, continued to act corruptly."
     },
     {
      "v": 3,
-     "text": "Jotham rebuilt the Upper Gate of Yahweh’s temple. He also did a great deal of building on the wall at Ophel.{c}"
+     "text": "He built the Upper Gate of Yahweh’s house and did extensive work on the wall of the Ophel."
     },
     {
      "v": 4,
-     "text": "He built towns in Judah’s hill country, and he put up forts and towers in the wooded areas."
+     "text": "He built towns in Judah’s hill country and fortresses and towers in the wooded regions."
     },
     {
      "v": 5,
-     "text": "He fought the king of the Ammonites and beat them. That year the Ammonites paid him about three and three-quarter tons of silver, sixty thousand bushels of wheat and sixty thousand bushels of barley. Year two and year three, they paid that much again.{d}"
+     "text": "He fought the king of the Ammonites and prevailed. That year the Ammonites paid him a hundred talents of silver, ten thousand cors of wheat, and ten thousand cors of barley. They paid him the same in the second and third years."
     },
     {
      "v": 6,
-     "text": "Jotham grew powerful, because he was careful to live in a way that pleased Yahweh his God."
+     "text": "Jotham grew strong because he set his course firmly before Yahweh his God."
     },
     {
      "v": 7,
-     "text": "Everything else about Jotham, all his wars and the things he did, is recorded in the book about the kings of Israel and Judah."
+     "text": "The rest of Jotham’s deeds, including all his wars and his conduct, are recorded in the Book of the Kings of Israel and Judah."
     },
     {
      "v": 8,
-     "text": "He had been twenty-five when he became king, and his reign in Jerusalem lasted sixteen years."
+     "text": "He was twenty-five years old when he became king and reigned sixteen years in Jerusalem."
     },
     {
      "v": 9,
-     "text": "Jotham died and joined his forefathers, and they buried him in David’s City. Ahaz, his son, followed him as king.{e}"
+     "text": "Jotham died and was buried in David’s city. His son Ahaz became king in his place."
     }
-   ],
-   "notes": [
-    {
-     "m": "a",
-     "ref": "27:1",
-     "text": "Jerushah means “owned.” Zadok means “right” or “fair.” Chapter 27 is much like 2 Kings 15:32-38."
-    },
-    {
-     "m": "b",
-     "ref": "27:2",
-     "text": "This means he did not dare to burn incense as Uzziah had done (26:16)."
-    },
-    {
-     "m": "c",
-     "ref": "27:3",
-     "text": "Ophel means “hill” or “swelling.” It was the strong ridge just south of the temple."
-    },
-    {
-     "m": "d",
-     "ref": "27:5",
-     "text": "The Hebrew says “a hundred talents” of silver and “ten thousand cors” each of wheat and barley. A talent weighed about 75 pounds, and a cor held about six bushels."
-    },
-    {
-     "m": "e",
-     "ref": "27:9",
-     "text": "Ahaz means “he has taken hold.”"
-    }
-   ],
-   "subheads": {
-    "1": "Jotham Rules Judah"
-   }
+   ]
   },
   {
    "n": 28,
    "paras": [
     1,
     5,
-    9,
+    8,
+    12,
     16,
-    22
+    22,
+    26
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Ahaz became king when he was twenty years old. He reigned from Jerusalem for sixteen years. Unlike his forefather David, he did not do what was right in Yahweh’s eyes.{a}"
+     "text": "Ahaz was twenty years old when he became king and reigned sixteen years in Jerusalem. Unlike his ancestor David, he did not do what was right in Yahweh’s eyes."
     },
     {
      "v": 2,
-     "text": "Instead he copied the kings of Israel. He even cast metal idols of the Baal gods."
+     "text": "He followed the ways of Israel’s kings and even made cast images for the Baals."
     },
     {
      "v": 3,
-     "text": "He burned incense in Ben-hinnom Valley, and he burned his own sons as sacrifices. He copied the disgusting practices of the nations Yahweh had driven out ahead of the Israelites.{b}"
+     "text": "He burned offerings in the Valley of Ben-hinnom and burned his sons in the fire, following the detestable practices of the nations Yahweh had driven out before the Israelites."
     },
     {
      "v": 4,
-     "text": "On hilltops, on hills of every kind and beneath each spreading green tree, he made sacrifices and sent up incense smoke."
+     "text": "He sacrificed and burned offerings at the high places, on the hills, and under every luxuriant tree."
     },
     {
      "v": 5,
-     "text": "Because of this, Yahweh his God put Ahaz at the mercy of Aram’s king. The Arameans beat him and took a large number of his people away as prisoners to Damascus. Yahweh also let Israel’s king defeat Ahaz, and many of his people were slaughtered.{c}"
+     "text": "Yahweh his God handed him over to the king of Aram. The Arameans defeated him, took many of his people captive, and brought them to Damascus. Ahaz was also handed over to the king of Israel, who inflicted a heavy defeat on him."
     },
     {
      "v": 6,
-     "text": "In a single day, Pekah son of Remaliah killed 120,000 brave soldiers in Judah. It happened because Judah had abandoned Yahweh, the God their forefathers served.{d}"
+     "text": "Pekah son of Remaliah killed one hundred twenty thousand men of Judah in a single day, all capable warriors, because they had abandoned Yahweh, the God of their ancestors."
     },
     {
      "v": 7,
-     "text": "Zichri, a warrior from Ephraim, killed three men close to Ahaz: Maaseiah, the king’s son; Azrikam, who ran the palace; and Elkanah, the king’s second-in-command.{e}"
+     "text": "Zichri, a warrior from Ephraim, killed Maaseiah the king’s son, Azrikam who supervised the palace, and Elkanah who was second to the king."
     },
     {
      "v": 8,
-     "text": "Israel’s soldiers captured 200,000 of their own relatives from Judah, women and children included. They also took huge amounts of loot and brought it back to Samaria."
+     "text": "The Israelites took two hundred thousand captives from their own kin, women, sons, and daughters. They also seized a great deal of plunder and brought it to Samaria."
     },
     {
      "v": 9,
-     "text": "But a prophet of Yahweh named Oded lived there. He went out to meet the army as it came back to Samaria. “Listen!” he told them. “Yahweh, the God of your forefathers, was angry with Judah. That is why he let you defeat them. But you killed them with such fury that it has reached all the way to heaven.{f}"
+     "text": "A prophet of Yahweh named Oded was there. He went out to meet the army coming to Samaria and said, “Yahweh, the God of your ancestors, was furious with Judah and gave them into your hands. But you killed them in a rage that has reached heaven."
     },
     {
      "v": 10,
-     "text": "Now you intend to force Jerusalem’s and Judah’s people into slavery, men and women alike. But aren’t you guilty of sins against Yahweh your God too?"
+     "text": "Now you intend to force the people of Judah and Jerusalem to become your slaves. Are you not yourselves guilty before Yahweh your God?"
     },
     {
      "v": 11,
-     "text": "So listen to me! Send these prisoners home. They are your own relatives. Yahweh’s fierce anger is hanging over you.”"
+     "text": "Listen to me and send back the captives you took from your kin, because Yahweh’s burning anger is upon you.”"
     },
     {
      "v": 12,
-     "text": "Then some of the leaders of Ephraim stood up against the soldiers coming home from the war. Among them were Amasa, whose father was Hadlai; Jehizkiah, whose father was Shallum; Berechiah, whose father was Meshillemoth; and Azariah, whose father was Johanan.{g}"
+     "text": "Some leaders of Ephraim, Azariah son of Jehohanan, Berechiah son of Meshillemoth, Hezekiah son of Shallum, and Amasa son of Hadlai, confronted the returning soldiers."
     },
     {
      "v": 13,
-     "text": "“Don’t bring these captives in here!” they said. “Yahweh would count it as a sin against us. You want to pile more on top of all our sins and guilt. We are already very guilty, and God’s fierce anger is aimed at Israel.”"
+     "text": "They told them, “Do not bring the captives here. You intend to bring guilt upon us before Yahweh and add to our sins and guilt. We are already deeply guilty, and burning anger is upon Israel.”"
     },
     {
      "v": 14,
-     "text": "So with the leaders and the whole assembly watching, the soldiers let go of the captives and handed over the loot."
+     "text": "So the soldiers left the captives and the plunder with the leaders and the whole assembly."
     },
     {
      "v": 15,
-     "text": "Then those four leaders, named above, took charge of the prisoners. Some of them had nothing to wear, so the leaders dressed them from the loot. They handed out clothing, sandals, meals and water, and oil to soothe their skin. They put the weak ones on donkeys. Then they led them all to Jericho, the palm tree city, and handed them back to their own people. After that, they returned to Samaria.{h}"
+     "text": "The men named above took charge of the captives. They used the plunder to give clothing to everyone who lacked it. They gave them clothes, sandals, food, and drink, put oil on them, and carried those who were too weak to walk on donkeys. They brought them to their kin at Jericho, the city of palms, then returned to Samaria."
     },
     {
      "v": 16,
-     "text": "About this time, King Ahaz sent to Assyria’s king asking for help.{i}"
+     "text": "At that time King Ahaz sent to the kings of Assyria for help.{a}"
     },
     {
      "v": 17,
-     "text": "The Edomites had invaded Judah again, attacking the people and carrying off prisoners."
+     "text": "The Edomites had again come against Judah, defeated it, and taken captives."
     },
     {
      "v": 18,
-     "text": "The Philistines had also raided the towns in Judah’s western hills and in the Negev, the dry land in the south. They captured Beth-shemesh, Aijalon and Gederoth. They took Soco, Timnah and Gimzo with their villages, and they moved in to live there.{j}"
+     "text": "The Philistines raided towns in Judah’s foothills and the Negev. They took Beth-shemesh, Aijalon, Gederoth, Soco and its villages, Timnah and its villages, and Gimzo and its villages, and settled in them."
     },
     {
      "v": 19,
-     "text": "Yahweh was humbling Judah because of Ahaz, Israel’s king. Ahaz had let Judah run wild, and he had been terribly unfaithful to Yahweh.{k}"
+     "text": "Yahweh humbled Judah because of Ahaz, king of Israel, for Ahaz had let Judah cast off restraint and had been deeply unfaithful to Yahweh.{b}"
     },
     {
      "v": 20,
-     "text": "Tilgath-pilneser, Assyria’s king, did come to him. But instead of helping Ahaz, he caused him trouble.{l}"
+     "text": "Tiglath-pileser king of Assyria came against him and brought him distress instead of strengthening him."
     },
     {
      "v": 21,
-     "text": "Ahaz took some of the treasures from Yahweh’s temple, from the palace and from the officials’ homes. He gave them to Assyria’s king, but it did him no good.{m}"
+     "text": "Ahaz gave the Assyrian king a share taken from Yahweh’s house, the royal palace, and the officials, but it did him no good."
     },
     {
      "v": 22,
-     "text": "During this time of trouble, King Ahaz grew even more unfaithful to Yahweh."
+     "text": "In his distress King Ahaz became even more unfaithful to Yahweh."
     },
     {
      "v": 23,
-     "text": "He sacrificed to Damascus’s gods, though Damascus had beaten him. He thought, “The gods of Aram’s kings helped them. So I will offer sacrifices to them, and maybe they will help me.” Instead they brought ruin on him and on all Israel.{n}"
+     "text": "He sacrificed to the gods of Damascus, which had defeated him. He said, “The gods of the kings of Aram help them. I will sacrifice to those gods so they will help me.” But they brought him and all Israel to ruin."
     },
     {
      "v": 24,
-     "text": "Ahaz collected the objects used in God’s temple and smashed them. He locked up the doors of Yahweh’s house. Then he set up altars for himself on every street corner in Jerusalem.{o}"
+     "text": "Ahaz gathered the vessels of God’s house and cut them apart. He shut the doors of Yahweh’s house and made altars for himself at every corner of Jerusalem."
     },
     {
      "v": 25,
-     "text": "In each town of Judah he built hilltop shrines for burning incense to other gods. This made Yahweh, his forefathers’ God, very angry."
+     "text": "In every town of Judah he built high places to burn offerings to other gods, provoking Yahweh, the God of his ancestors."
     },
     {
      "v": 26,
-     "text": "For the rest of his story and all his ways, from start to finish, see the book of Judah’s and Israel’s kings."
+     "text": "The rest of his deeds and all his conduct, from first to last, are recorded in the Book of the Kings of Judah and Israel."
     },
     {
      "v": 27,
-     "text": "Ahaz died and joined his forefathers. They buried him inside the city of Jerusalem, but they did not bring him into the tombs of Israel’s kings. Hezekiah, his son, took over as king.{p}"
+     "text": "Ahaz died and was buried in Jerusalem, but they did not put him in the tombs of Israel’s kings. His son Hezekiah became king in his place."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "28:1",
-     "text": "For Ahaz, see 27:9. Verses 1-4 are much like 2 Kings 16:1-4. It is very hard to make his age fit with his son Hezekiah’s age (29:1). See 2 Kings 16:2 and 18:2."
+     "ref": "28:16",
+     "text": "Hebrew reads ‘kings of Assyria’ in the plural; verse 20 names one king."
     },
     {
      "m": "b",
-     "ref": "28:3",
-     "text": "The meaning of Hinnom is not known. This valley was just south of Jerusalem, and later it was called Gehenna. 2 Kings 16:3 says “made his son pass through the fire.”"
-    },
-    {
-     "m": "c",
-     "ref": "28:5",
-     "text": "See 2 Kings 16:5-6 and Isaiah 7:1-9. They tell about Aram and Israel attacking together, but they do not mention a lost battle."
-    },
-    {
-     "m": "d",
-     "ref": "28:6",
-     "text": "Pekah means “open (eyes).” Remaliah may mean “Yahweh has decorated.” Verses 6-15 are not in Kings. For the large numbers, see the note at 13:3."
-    },
-    {
-     "m": "e",
-     "ref": "28:7",
-     "text": "For Zichri, see 17:16. For Maaseiah, see 23:1. Azrikam means “my help has risen.” Elkanah means “God has made” or “God has gained.”"
-    },
-    {
-     "m": "f",
-     "ref": "28:9",
-     "text": "For Oded, see 15:1."
-    },
-    {
-     "m": "g",
-     "ref": "28:12",
-     "text": "For Azariah, see 15:1. Johanan means “Yahweh is kind.” Berechiah means “Yahweh blesses.” Meshillemoth means “payback.” Jehizkiah means “Yahweh makes strong,” another form of Hezekiah. Shallum means “payback.” Amasa means “load.” Hadlai means “resting.”"
-    },
-    {
-     "m": "h",
-     "ref": "28:15",
-     "text": "Jericho may mean “moon city” or “sweet-smelling.” See Luke 10:30-37."
-    },
-    {
-     "m": "i",
-     "ref": "28:16",
-     "text": "The Hebrew says “kings.” The Greek translation says “king.” 2 Kings 16:7 names him as Tiglath-pileser."
-    },
-    {
-     "m": "j",
-     "ref": "28:18",
-     "text": "Negev means “south” or “dry land.” Aijalon means “place of deer.” Gederoth means “walls” or “sheep pens.” Soco means “thorny.” Timnah means “share.” Gimzo may mean “place of fig trees.”"
-    },
-    {
-     "m": "k",
      "ref": "28:19",
-     "text": "“King of Israel” here means king of Judah (see the note at 21:2). The Greek translation says “king of Judah.”"
-    },
-    {
-     "m": "l",
-     "ref": "28:20",
-     "text": "Tilgath-pilneser is how Chronicles spells Tiglath-pileser the Third, king of Assyria from about 745 to 727 BC. His name means “my trust is in the son of Esharra.” 2 Kings 16:9 says he did help Ahaz by capturing Damascus. Chronicles points out that this help did Judah no lasting good."
-    },
-    {
-     "m": "m",
-     "ref": "28:21",
-     "text": "See 2 Kings 16:8, 17-18."
-    },
-    {
-     "m": "n",
-     "ref": "28:23",
-     "text": "2 Kings 16:10-16 says Ahaz copied an altar he saw in Damascus."
-    },
-    {
-     "m": "o",
-     "ref": "28:24",
-     "text": "2 Kings 16:17-18 tells how he took away parts of the temple. Only Chronicles says he shut the temple doors (see 29:3, 7)."
-    },
-    {
-     "m": "p",
-     "ref": "28:27",
-     "text": "2 Kings 16:20 says Ahaz was buried with his forefathers in David’s City. Hezekiah means “Yahweh makes strong.”"
+     "text": "Hebrew calls Ahaz king of Israel here, although he ruled Judah; compare the account from verse 1."
     }
-   ],
-   "subheads": {
-    "1": "Ahaz Rules Judah",
-    "9": "A Prophet Frees the Prisoners",
-    "16": "Ahaz Turns to Assyria"
-   }
+   ]
   },
   {
    "n": 29,
@@ -3436,399 +3275,317 @@
     1,
     3,
     12,
+    15,
     18,
     20,
-    31
+    25,
+    29,
+    31,
+    34
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Hezekiah came to the throne at twenty-five. He reigned twenty-nine years from Jerusalem. Abijah, Zechariah’s daughter, was his mother.{a}"
+     "text": "Hezekiah became king at twenty-five and reigned twenty-nine years in Jerusalem. His mother was Abijah daughter of Zechariah."
     },
     {
      "v": 2,
-     "text": "He did right in Yahweh’s eyes, following the full example of his forefather David."
+     "text": "He did what was right in Yahweh’s eyes, following the example of his ancestor David."
     },
     {
      "v": 3,
-     "text": "In the very first month of his first year as king, in March or April, Hezekiah unlocked the doors of Yahweh’s temple and repaired them.{b}"
+     "text": "In the first month of the first year of his reign, he opened the doors of Yahweh’s house and repaired them."
     },
     {
      "v": 4,
-     "text": "He called in the priests and Levites and met with them in the open square on the east side."
+     "text": "He brought in the priests and Levites and assembled them in the eastern square."
     },
     {
      "v": 5,
-     "text": "“Levites, listen to me!” he said. “Make yourselves holy now. Then make holy the temple of Yahweh, the God your forefathers served. Clear every filthy thing out of the holy place.{c}"
+     "text": "He told them, “Listen to me, Levites. Consecrate yourselves now, consecrate the house of Yahweh, the God of your ancestors, and carry the defilement out of the sanctuary."
     },
     {
      "v": 6,
-     "text": "Our fathers broke faith. In the eyes of Yahweh our God they did wrong, and they walked away from him. They looked away from his home and showed it their backs."
+     "text": "Our ancestors were unfaithful and did what was evil in Yahweh our God’s eyes. They abandoned him, turned their faces away from Yahweh’s dwelling, and turned their backs on him."
     },
     {
      "v": 7,
-     "text": "They closed up the porch doors and let the lamps go out. They stopped burning incense in the holy place, and they stopped bringing burnt offerings to Israel’s God."
+     "text": "They even shut the porch doors and put out the lamps. They stopped burning incense and presenting burnt offerings in the sanctuary to Israel’s God."
     },
     {
      "v": 8,
-     "text": "That is why Yahweh’s anger came down on Judah and Jerusalem. He made them a thing of horror and shock, something people hiss at. You are witnesses of all this.{d}"
+     "text": "So Yahweh’s anger fell on Judah and Jerusalem. He made them an object of horror, astonishment, and scorn, as you can see for yourselves."
     },
     {
      "v": 9,
-     "text": "It is the reason our fathers fell by the sword, and the reason our wives and children are prisoners in foreign lands."
+     "text": "That is why our fathers fell by the sword and our sons, daughters, and wives were taken captive."
     },
     {
      "v": 10,
-     "text": "So I have decided to make a covenant with Yahweh, Israel’s God, hoping his blazing anger will leave us."
+     "text": "Now I intend to make a covenant with Yahweh, Israel’s God, so his burning anger will turn away from us."
     },
     {
      "v": 11,
-     "text": "My sons, don’t be lazy now. You are the ones Yahweh picked to come before him as his servants. You are to lead his worship and burn incense to him.”"
+     "text": "My sons, do not neglect your duties. Yahweh chose you to stand before him, serve him, and burn offerings to him.”"
     },
     {
      "v": 12,
-     "text": "So the Levites got to work. Among the Kohathites, Mahath, Amasai’s son, and Joel, Azariah’s son, stepped forward. Among the Merarites, Kish, Abdi’s son, and Azariah, Jehallelel’s son, did the same. Among the Gershonites, it was Joah, Zimmah’s son, and Eden, Joah’s son.{e}"
+     "text": "Then the Levites rose: from the Kohathites, Mahath son of Amasai and Joel son of Azariah; from Merari’s descendants, Kish son of Abdi and Azariah son of Jehallelel; from the Gershonites, Joah son of Zimmah and Eden son of Joah;"
     },
     {
      "v": 13,
-     "text": "From Elizaphan’s family came Shimri and Jeiel. From Asaph’s family came Zechariah and Mattaniah.{f}"
+     "text": "from Elizaphan’s descendants, Shimri and Jeuel; from Asaph’s descendants, Zechariah and Mattaniah;"
     },
     {
      "v": 14,
-     "text": "From Heman’s family came Jehiel and Shimei. From Jeduthun’s family came Shemaiah and Uzziel.{g}"
+     "text": "from Heman’s descendants, Jehuel and Shimei; and from Jeduthun’s descendants, Shemaiah and Uzziel."
     },
     {
      "v": 15,
-     "text": "These men gathered their fellow Levites, and they all made themselves holy. Then they went in to clean Yahweh’s temple, as the king had ordered. They were following Yahweh’s own words."
+     "text": "They gathered their fellow Levites, consecrated themselves, and came to purify Yahweh’s house at the king’s command, in keeping with Yahweh’s words."
     },
     {
      "v": 16,
-     "text": "The priests went into the inner part of Yahweh’s temple to clean it. They carried out into the temple courtyard every unclean thing they found in there. Then the Levites hauled it all away to the Kidron Valley."
+     "text": "The priests went into Yahweh’s house to purify it. They took everything unclean they found in the temple into its courtyard, and the Levites took it from there out to the Kidron Valley."
     },
     {
      "v": 17,
-     "text": "They started the work of purifying on the first of the first month. By the eighth day they had reached Yahweh’s porch. They spent eight more days making the temple holy. On the sixteenth day of the first month, they finished.{h}"
+     "text": "They began on the first day of the first month. On the eighth day they reached Yahweh’s porch. They spent eight days consecrating Yahweh’s house and finished on the sixteenth day of the first month."
     },
     {
      "v": 18,
-     "text": "Then they went to see King Hezekiah in the palace. “We have cleaned all of Yahweh’s temple,” they reported. “We cleaned the altar for burnt offerings and all its tools. We cleaned the table for the holy bread and everything used with it."
+     "text": "They went in to King Hezekiah and said, “We have purified all of Yahweh’s house, the altar for burnt offerings and all its utensils, and the table for the arranged bread and all its utensils."
     },
     {
      "v": 19,
-     "text": "When King Ahaz was unfaithful during his reign, he threw out many of the temple objects. We have gotten all of them ready again and made them holy. They are now in front of Yahweh’s altar.”"
+     "text": "We have made ready and consecrated all the vessels King Ahaz discarded in his unfaithfulness during his reign. They are now in front of Yahweh’s altar.”"
     },
     {
      "v": 20,
-     "text": "Early the next morning, King Hezekiah gathered the city’s officials and went up to Yahweh’s temple."
+     "text": "Early the next morning King Hezekiah assembled the city officials and went up to Yahweh’s house."
     },
     {
      "v": 21,
-     "text": "They brought seven bulls, seven rams, seven lambs and seven male goats as a sin offering. These were to cover the kingdom, the holy place and Judah’s people. Hezekiah ordered Aaron’s descendants, the priests, to sacrifice them on Yahweh’s altar."
+     "text": "They brought seven bulls, seven rams, seven lambs, and seven male goats as a purification offering for the kingdom, the sanctuary, and Judah. He told the priests, Aaron’s descendants, to offer them on Yahweh’s altar."
     },
     {
      "v": 22,
-     "text": "So the bulls were killed, and the priests caught the blood and splashed it on the altar. Then the rams were killed, and their blood was splashed on the altar. Then the lambs were killed, and their blood was splashed on the altar too."
+     "text": "They slaughtered the cattle, rams, and lambs, and the priests dashed the blood of each group against the altar."
     },
     {
      "v": 23,
-     "text": "Last, the male goats for the sin offering were led up in front of Hezekiah and the crowd. They placed their hands on the goats."
+     "text": "They brought the goats for the purification offering before the king and the assembly, who laid their hands on them."
     },
     {
      "v": 24,
-     "text": "The priests killed the goats and put their blood on the altar as a sin offering. This was to make all Israel right with God. The king had ordered the burnt offering and the sin offering to be given for all Israel.{i}"
+     "text": "The priests slaughtered them and presented their blood at the altar as a purification offering to make atonement for all Israel. The king had specified that the burnt offering and purification offering were for all Israel."
     },
     {
      "v": 25,
-     "text": "Hezekiah placed Levites in Yahweh’s temple with cymbals, harps and lyres. This was what David had commanded, and what Gad, the king’s seer, and Nathan the prophet had commanded. The command really came from Yahweh, through his prophets.{j}"
+     "text": "He stationed the Levites in Yahweh’s house with cymbals, harps, and lyres, following the command given through David, Gad the king’s seer, and Nathan the prophet. The command came from Yahweh through his prophets."
     },
     {
      "v": 26,
-     "text": "The Levites stood ready with the instruments David had made. The priests stood ready with the trumpets."
+     "text": "The Levites stood with David’s instruments, and the priests with trumpets."
     },
     {
      "v": 27,
-     "text": "Hezekiah now commanded that the altar fire receive the burnt offering. At that moment the song to Yahweh started up as well. Trumpets played, along with the instruments of David, Israel’s king."
+     "text": "Hezekiah ordered the burnt offering to be presented on the altar. As it began, so did the song to Yahweh, with trumpets and the instruments of King David of Israel."
     },
     {
      "v": 28,
-     "text": "All the people bowed down in worship. The singers sang and the trumpeters played the whole time, until the burnt offering was finished."
+     "text": "The whole assembly bowed down while the song was sung and the trumpets sounded, until the burnt offering was finished."
     },
     {
      "v": 29,
-     "text": "Once the sacrificing was over, the king and all those around him bowed low and worshiped."
+     "text": "When the offering was complete, the king and everyone with him knelt and worshiped."
     },
     {
      "v": 30,
-     "text": "Next, the king and his officials directed the Levites to praise Yahweh using the words of David and of Asaph the seer. So they sang praises with great joy. Then they bowed down and worshiped."
+     "text": "King Hezekiah and the officials told the Levites to praise Yahweh with the words of David and of Asaph the seer. They sang praises joyfully, bowed, and worshiped."
     },
     {
      "v": 31,
-     "text": "Hezekiah spoke up: “Now that you have set yourselves apart for Yahweh, come forward. Bring sacrifices and thank offerings to Yahweh’s temple.” The crowd did just that, and those whose hearts moved them added burnt offerings as well.{k}"
+     "text": "Hezekiah then said, “Now that you have consecrated yourselves to Yahweh, come forward with sacrifices and thanksgiving offerings for Yahweh’s house.” The assembly brought sacrifices and thanksgiving offerings, and anyone who wished brought burnt offerings.{a}"
     },
     {
      "v": 32,
-     "text": "For burnt offerings to Yahweh the crowd gave two hundred lambs, a hundred rams, and seventy bulls."
+     "text": "The assembly brought seventy cattle, one hundred rams, and two hundred lambs as burnt offerings to Yahweh."
     },
     {
      "v": 33,
-     "text": "They also gave six hundred cattle and three thousand sheep and goats as holy gifts."
+     "text": "They also dedicated six hundred cattle and three thousand sheep and goats."
     },
     {
      "v": 34,
-     "text": "But the priests were too few to strip the hides from so many animals. Their Levite relatives pitched in until the job was finished and until more priests were ready. The Levites had shown more care about purifying themselves than the priests had."
+     "text": "There were too few priests to skin all the burnt offerings, so their fellow Levites helped until the work was finished and more priests had consecrated themselves. The Levites had been more conscientious than the priests about consecrating themselves."
     },
     {
      "v": 35,
-     "text": "Burnt offerings were plentiful, and with them came the fat of the peace offerings and the drink offerings that went with each burnt offering. And so the service in Yahweh’s temple was set up again."
+     "text": "In addition to the many burnt offerings there were the fatty portions of the fellowship offerings and the drink offerings that accompanied the burnt offerings. In this way worship at Yahweh’s house was restored."
     },
     {
      "v": 36,
-     "text": "Hezekiah and all the people were full of joy at what God had done for his people, because it had all happened so quickly."
+     "text": "Hezekiah and all the people rejoiced over what God had made ready for the people, because it had happened so quickly."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "29:1",
-     "text": "For Hezekiah, see 28:27. Abijah means “Yahweh is my father.” 2 Kings 18:2 calls her Abi. For Zechariah, see 17:7. See 2 Kings 18:1-3. Most of chapters 29-31 is not in Kings."
-    },
-    {
-     "m": "b",
-     "ref": "29:3",
-     "text": "This was the month later called Nisan, the first month of the year counting from spring."
-    },
-    {
-     "m": "c",
-     "ref": "29:5",
-     "text": "Or “the uncleanness,” meaning anything that made the temple unclean, such as idols or the things used to worship them."
-    },
-    {
-     "m": "d",
-     "ref": "29:8",
-     "text": "Hebrew copies spell the word for “horror” in two slightly different ways. See Jeremiah 29:18."
-    },
-    {
-     "m": "e",
-     "ref": "29:12",
-     "text": "Mahath means “grabbing.” Amasai means “load carrier.” Joel means “Yahweh is God.” For Azariah, see 15:1. For the Kohathites, see 20:19. Merari means “bitter.” Kish may mean “bow.” Abdi means “my servant.” Jehallelel means “he praises God.” The Gershonites came from Gershon, which means “driven out” or “foreigner.” Joah means “Yahweh is brother.” Zimmah means “plan.” Eden means “delight.”"
-    },
-    {
-     "m": "f",
-     "ref": "29:13",
-     "text": "Elizaphan means “God has hidden.” Shimri means “my guard.” For Jeiel, Asaph and Mattaniah, see 20:14."
-    },
-    {
-     "m": "g",
-     "ref": "29:14",
-     "text": "Heman means “faithful.” For Jehiel, see 21:2. Shimei means “heard.” Jeduthun may mean “praise.” For Shemaiah, see 11:2. Uzziel means “God is my strength.”"
-    },
-    {
-     "m": "h",
-     "ref": "29:17",
-     "text": "The sixteenth day was after the date set for Passover, the fourteenth day of the first month. That is why Passover was held in the second month (30:2)."
-    },
-    {
-     "m": "i",
-     "ref": "29:24",
-     "text": "“All Israel” includes the northern tribes (see 30:1)."
-    },
-    {
-     "m": "j",
-     "ref": "29:25",
-     "text": "Gad means “good luck.” Nathan means “he has given.” See 1 Chronicles 23-25."
-    },
-    {
-     "m": "k",
      "ref": "29:31",
-     "text": "The Hebrew says “Now you have filled your hand,” a way of saying “you have been ordained.”"
+     "text": "The Hebrew expression ‘filled your hand’ is a formula for consecrating or installing someone for service."
     }
-   ],
-   "subheads": {
-    "1": "Hezekiah Rules Judah",
-    "3": "Hezekiah Opens the Temple",
-    "18": "The Temple Is Made Holy Again"
-   }
+   ]
   },
   {
    "n": 30,
    "paras": [
     1,
-    6,
+    5,
     10,
     13,
-    21
+    17,
+    21,
+    23,
+    27
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Hezekiah sent word to every part of Israel and Judah. Letters went out from him to Ephraim and Manasseh as well, calling everyone to come to Yahweh’s temple in Jerusalem and celebrate the Passover for Yahweh, Israel’s God.{a}"
+     "text": "Hezekiah sent word to all Israel and Judah, and wrote letters to Ephraim and Manasseh, inviting them to Yahweh’s house in Jerusalem to celebrate Passover to Yahweh, Israel’s God."
     },
     {
      "v": 2,
-     "text": "The king, his officials and the whole gathering in Jerusalem had talked it over. They agreed to hold the Passover in the second month, in April or May.{b}"
+     "text": "The king, his officials, and the whole assembly in Jerusalem had agreed to celebrate Passover in the second month."
     },
     {
      "v": 3,
-     "text": "They could not hold it at the usual time. Not enough priests had made themselves holy yet, and the people had not had time to gather in Jerusalem."
+     "text": "They had been unable to keep it at its usual time, because too few priests had consecrated themselves and the people had not assembled in Jerusalem."
     },
     {
      "v": 4,
-     "text": "Hezekiah liked the plan, and so did the whole assembly."
+     "text": "The king and the whole assembly agreed this was the right thing to do."
     },
     {
      "v": 5,
-     "text": "So they decided to send out a message all over Israel, from Beersheba up to Dan. It told everyone to come to Jerusalem and keep Yahweh’s Passover. Most people had not been keeping it in the way the Law describes.{c}"
+     "text": "So they resolved to announce throughout Israel, from Beersheba to Dan, that people should come to Jerusalem to celebrate Passover to Yahweh, Israel’s God. It had not been kept by many as prescribed.{a}"
     },
     {
      "v": 6,
-     "text": "Runners carried letters from the king and his officials through all of Israel and Judah. The king’s message said: “People of Israel, come back to Yahweh, the God of Abraham, Isaac and Israel! Then he will come back to you who are left, you who got away from the kings of Assyria.{d}"
+     "text": "Couriers took letters from the king and his officials throughout Israel and Judah. As the king commanded, the letters said, “People of Israel, return to Yahweh, the God of Abraham, Isaac, and Israel, so that he may turn toward those of you who have escaped the kings of Assyria."
     },
     {
      "v": 7,
-     "text": "Don’t act like your fathers and your relatives. They were unfaithful to Yahweh, the God their forefathers served. So he made them a wasteland, as you can see."
+     "text": "Do not be like your ancestors and relatives who were unfaithful to Yahweh, the God of their ancestors. He made them an object of horror, as you can see."
     },
     {
      "v": 8,
-     "text": "Don’t be stubborn like your fathers were. Give yourselves to Yahweh. Come to his temple, which he has made holy forever. Serve Yahweh your God, and his fierce rage against you will cool.{e}"
+     "text": "Do not be stubborn like your ancestors. Yield to Yahweh and come to his sanctuary, which he has consecrated forever. Serve Yahweh your God so that his burning anger will turn away from you."
     },
     {
      "v": 9,
-     "text": "Turn to Yahweh again, and your captured relatives and children will find mercy from their captors. They will let them come home to this land. Yahweh your God is kind and full of mercy. If you return to him, he will not look away from you.”"
+     "text": "If you return to Yahweh, your relatives and children will find compassion from their captors and return to this land. Yahweh your God is gracious and compassionate. He will not turn his face away from you if you return to him.”"
     },
     {
      "v": 10,
-     "text": "Through Ephraim’s and Manasseh’s land the runners hurried, town after town, as far as Zebulun. People there only laughed and jeered at them.{f}"
+     "text": "The couriers went from town to town through Ephraim and Manasseh as far as Zebulun, but people laughed at them and mocked them."
     },
     {
      "v": 11,
-     "text": "Still, some men from Asher, Manasseh and Zebulun were humble enough to come to Jerusalem.{g}"
+     "text": "Some from Asher, Manasseh, and Zebulun humbled themselves and came to Jerusalem."
     },
     {
      "v": 12,
-     "text": "In Judah, too, God was at work. He made the people united in their desire to obey what the king and his officials ordered, as Yahweh had said."
+     "text": "God’s hand was also on Judah, giving the people a united heart to carry out the command of the king and his officials, in keeping with Yahweh’s word."
     },
     {
      "v": 13,
-     "text": "A huge crowd of people came to Jerusalem in the second month, in April or May, to celebrate the Festival of Bread Without Yeast."
+     "text": "A very large assembly gathered in Jerusalem to keep the Festival of Unleavened Bread in the second month."
     },
     {
      "v": 14,
-     "text": "They set to work and removed the altars in Jerusalem. Every incense altar was hauled off and thrown into Kidron’s ravine."
+     "text": "They removed the altars in Jerusalem, took away all the incense altars, and threw them into the Kidron Valley."
     },
     {
      "v": 15,
-     "text": "On the fourteenth of the second month, the Passover lambs were slaughtered. The priests and Levites felt ashamed, so they made themselves holy. Then they brought burnt offerings to Yahweh’s temple.{h}"
+     "text": "They slaughtered the Passover animals on the fourteenth day of the second month. The priests and Levites were ashamed, consecrated themselves, and brought burnt offerings into Yahweh’s house."
     },
     {
      "v": 16,
-     "text": "Each stood at his assigned post, following the Law of Moses, God’s prophet. The Levites handed the blood to the priests, and the priests splashed it on the altar."
+     "text": "They took their assigned places according to the instruction of Moses, the man of God. The priests dashed the blood they received from the Levites."
     },
     {
      "v": 17,
-     "text": "A good part of the crowd had not been purified. So the Levites were put in charge of killing the Passover lambs for everyone who was unclean. That way the lambs could be set apart for Yahweh."
+     "text": "As many in the assembly had not consecrated themselves, the Levites were responsible for slaughtering Passover animals for everyone who was not ritually clean, to consecrate the offering to Yahweh."
     },
     {
      "v": 18,
-     "text": "Large numbers of the people, especially from Ephraim, Manasseh, Issachar and Zebulun, had not made themselves clean. Even so, they ate the Passover, though this was not what the Law says. But Hezekiah prayed for them. “Yahweh is good,” he said. “May he forgive everyone{i}"
+     "text": "Many of the people from Ephraim, Manasseh, Issachar, and Zebulun had not purified themselves. They ate the Passover contrary to what was written, but Hezekiah prayed for them: “May Yahweh, who is good, grant pardon to"
     },
     {
      "v": 19,
-     "text": "who has set his heart on seeking God, on Yahweh, the God his forefathers served. Forgive them even if they are not clean by the rules of the holy place.”"
+     "text": "everyone who has set their heart on seeking God, Yahweh, the God of their ancestors, even if they are not clean according to the sanctuary’s rules.”"
     },
     {
      "v": 20,
-     "text": "Yahweh heard Hezekiah’s prayer, and he healed the people."
+     "text": "Yahweh heard Hezekiah and healed the people.{b}"
     },
     {
      "v": 21,
-     "text": "For seven days the Israelites gathered in Jerusalem kept the Festival of Bread Without Yeast. They were filled with joy. Every day the Levites and priests praised Yahweh, singing to him with loud instruments.{j}"
+     "text": "The Israelites who were in Jerusalem celebrated the Festival of Unleavened Bread for seven days with great joy. Day after day the Levites and priests praised Yahweh with resounding instruments.{c}"
     },
     {
      "v": 22,
-     "text": "Hezekiah spoke warm words of thanks to all the Levites who showed great skill in serving Yahweh. For the seven days of the festival, the people ate their share of the food. They offered peace offerings and gave praise to Yahweh, the God their forefathers served.{k}"
+     "text": "Hezekiah encouraged all the Levites who showed good understanding in Yahweh’s service. The people ate the festival meals for seven days, offered fellowship sacrifices, and made confession to Yahweh, the God of their ancestors.{d}"
     },
     {
      "v": 23,
-     "text": "Then the whole crowd agreed to keep the festival going for seven more days. Their happy celebration went on for a second week."
+     "text": "Then the whole assembly decided to celebrate for another seven days, and they kept those seven days with joy."
     },
     {
      "v": 24,
-     "text": "Hezekiah, Judah’s king, provided a thousand bulls and seven thousand sheep for the people’s offerings. His officials added a thousand more bulls and ten thousand sheep. By this time a large number of priests had made themselves holy."
+     "text": "King Hezekiah of Judah contributed a thousand bulls and seven thousand sheep and goats to the assembly, and the officials contributed a thousand bulls and ten thousand sheep and goats. Many priests consecrated themselves."
     },
     {
      "v": 25,
-     "text": "Everyone was full of joy: the people of Judah, the priests and Levites, all those who came from Israel, and the foreigners who had come from Israel or who lived in Judah."
+     "text": "The whole assembly of Judah rejoiced, along with the priests and Levites, everyone who came from Israel, and the resident foreigners who came from Israel or lived in Judah."
     },
     {
      "v": 26,
-     "text": "Jerusalem was filled with joy. The city had seen no celebration like it since the time of Solomon, David’s son, who was king of Israel."
+     "text": "There was great joy in Jerusalem. Nothing like it had happened in the city since the days of King Solomon son of David of Israel."
     },
     {
      "v": 27,
-     "text": "Then the Levite priests stood up and blessed the people. God heard them. Their prayer reached heaven, the holy place where he lives."
+     "text": "The Levitical priests rose and blessed the people. Their voices were heard, and their prayer reached God’s holy dwelling in heaven.{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "30:1",
-     "text": "For Ephraim, see 13:4. For Manasseh, see 15:9. The Hebrew word for Passover is pesah."
+     "ref": "30:5",
+     "text": "The Hebrew is compressed. It can mean that many had not kept Passover or that it had not been kept on a large scale as prescribed."
     },
     {
      "m": "b",
-     "ref": "30:2",
-     "text": "This was the month later called Iyyar, the second month counting from spring. Numbers 9:6-13 allows a Passover in the second month for people who are unclean or far away."
+     "ref": "30:20",
+     "text": "The Hebrew says ‘healed’; what form the healing took is not specified."
     },
     {
      "m": "c",
-     "ref": "30:5",
-     "text": "Dan means “judge.” Or “for they had not kept it for a long time as the Law says.”"
+     "ref": "30:21",
+     "text": "Hebrew says ‘instruments of strength.’ The main text takes it as describing the force of the sound."
     },
     {
      "m": "d",
-     "ref": "30:6",
-     "text": "Abraham means “father of many.” Isaac means “he laughs.” Israel means “he struggles with God.” The northern kingdom had already fallen to Assyria (2 Kings 17)."
+     "ref": "30:22",
+     "text": "The Hebrew verb can refer to confession or to giving thanks."
     },
     {
      "m": "e",
-     "ref": "30:8",
-     "text": "The Hebrew says “give the hand to Yahweh,” a sign of giving in to him."
-    },
-    {
-     "m": "f",
-     "ref": "30:10",
-     "text": "Zebulun means “home” or “honor.”"
-    },
-    {
-     "m": "g",
-     "ref": "30:11",
-     "text": "Asher means “happy.”"
-    },
-    {
-     "m": "h",
-     "ref": "30:15",
-     "text": "Passover was normally on the fourteenth day of the first month (Exodus 12:6). See the note at verse 2."
-    },
-    {
-     "m": "i",
-     "ref": "30:18",
-     "text": "Issachar means “there is a reward.” The Greek translation joins “saying” to verse 19."
-    },
-    {
-     "m": "j",
-     "ref": "30:21",
-     "text": "The Festival of Bread Without Yeast ran from the fifteenth to the twenty-first of the month. The Hebrew says “with instruments of strength.” Some read “with all their strength” (see 1 Chronicles 13:8)."
-    },
-    {
-     "m": "k",
-     "ref": "30:22",
-     "text": "Or “spoke kindly to.” Or “giving thanks to Yahweh.”"
+     "ref": "30:27",
+     "text": "The Hebrew phrase can refer to the Levitical priests or be read as priests and Levites together."
     }
-   ],
-   "subheads": {
-    "1": "Hezekiah Plans a Passover",
-    "13": "The Great Passover"
-   }
+   ]
   },
   {
    "n": 31,
