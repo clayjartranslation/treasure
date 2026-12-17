@@ -2,7 +2,7 @@
  "id": "job",
  "name": "Job",
  "division": "Old Testament",
- "sourceNote": "Job reader 1–5: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 109 Hebrew source and reader coordinates match. The source workflow for reader chapters 6–42 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Job reader 1–10: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 239 Hebrew source and reader coordinates match. The source workflow for reader chapters 11–42 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "chapters": [
   {
    "n": 1,
@@ -620,7 +620,9 @@
     2,
     8,
     14,
-    24
+    21,
+    24,
+    28
    ],
    "verses": [
     {
@@ -629,164 +631,163 @@
     },
     {
      "v": 2,
-     "text": "“If only my grief could be put on a scale,\nwith all my misery set on the other side!"
+     "text": "“If only my anguish could be weighed,\nand all my calamity put on the scales with it!"
     },
     {
      "v": 3,
-     "text": "It would outweigh the sand of the seas.\nNo wonder my words have come out wild.{a}"
+     "text": "It would outweigh the sand of the seas.\nThat is why my words have been rash.{a}"
     },
     {
      "v": 4,
-     "text": "The arrows of Shaddai are stuck in my body.\nMy spirit drinks their venom.\nGod’s terrors are lined up to fight me."
+     "text": "For the Almighty’s arrows are in me;\nmy spirit drinks their poison.\nThe terrors of God are arrayed against me."
     },
     {
      "v": 5,
-     "text": "Does a wild donkey cry out while it grazes on green grass?\nDoes a bull bawl over a full trough?"
+     "text": "Does the wild donkey bray when it has grass?\nDoes the ox bellow over its fodder?"
     },
     {
      "v": 6,
-     "text": "Who eats bland food with no salt?\nWho enjoys the slimy juice of a plant?{b}"
+     "text": "Can bland food be eaten without salt?\nIs there flavor in the slime of the mallow?{b}"
     },
     {
      "v": 7,
-     "text": "I refuse to touch such things.\nThey make me sick like spoiled food.{c}"
+     "text": "I refuse even to touch such things;\nthey are like food that makes me sick.{c}"
     },
     {
      "v": 8,
-     "text": "“How I long for my request to be granted!\nHow I long for God to give me what I hope for!"
+     "text": "If only my request would come to pass,\nif only God would grant what I hope for!"
     },
     {
      "v": 9,
-     "text": "Let God decide to crush me.\nLet him pull back his hand and finish me off."
+     "text": "If only God would consent to crush me,\nrelease his hand and cut me off!"
     },
     {
      "v": 10,
-     "text": "Then I would still find one comfort,\nand I would leap{d} with joy in spite of merciless pain:\nI never hid the words of the Holy One."
+     "text": "Even then I would have this comfort;\nI would exult in pain that showed no mercy,\nbecause I have not denied the words of the Holy One.{d}"
     },
     {
      "v": 11,
-     "text": "What strength do I have, that I should keep waiting?\nWhat future do I have, that I should be patient?"
+     "text": "What strength do I have left to keep waiting?\nWhat end can I count on, that I should go on enduring?"
     },
     {
      "v": 12,
-     "text": "Am I made of stone?\nIs my skin made of bronze?"
+     "text": "Is my strength the strength of stone?\nIs my flesh bronze?"
     },
     {
      "v": 13,
-     "text": "I have no help left inside me.\nAny success{e} has been chased from me."
+     "text": "Is there any help left in me?\nHas every resource not been driven from me?"
     },
     {
      "v": 14,
-     "text": "“A friend should show loyalty to someone about to collapse,\neven if he has lost his respect for Shaddai.{f}"
+     "text": "A person who is failing should receive kindness from a friend,\neven if he has forsaken reverence for the Almighty.{e}"
     },
     {
      "v": 15,
-     "text": "But my brothers have proved false, like a seasonal stream,\nlike streambeds that run dry."
+     "text": "My brothers have proved as unreliable as a seasonal stream,\nlike channels whose water passes away."
     },
     {
      "v": 16,
-     "text": "Dark ice covers them in winter,\nand melting snow flows into them."
+     "text": "They are dark with ice,\nwith the snow hidden in them."
     },
     {
      "v": 17,
-     "text": "In the hot season they stop flowing and vanish.\nWhen the heat comes, they disappear from their beds."
+     "text": "When they warm up, they vanish;\nin the heat they disappear from their beds."
     },
     {
      "v": 18,
-     "text": "Travelers turn off their path to find water.\nThey walk into the empty desert and die."
+     "text": "Caravans turn aside from their routes;\nthey go up into the wasteland and perish.{f}"
     },
     {
      "v": 19,
-     "text": "Caravans from Tema looked for water there.\nTraveling groups from Sheba counted on it."
+     "text": "The caravans of Tema look for them;\nthe travelers of Sheba put their hope in them."
     },
     {
      "v": 20,
-     "text": "They were let down by their hope.\nThey arrived and were bitterly disappointed."
+     "text": "They are ashamed of having trusted;\nthey arrive and find only disappointment."
     },
     {
      "v": 21,
-     "text": "You have turned out the same.{g}\nA terrible sight appears, and you run in fear."
+     "text": "That is what you have become to me: nothing.{g}\nYou see something dreadful and are afraid."
     },
     {
      "v": 22,
-     "text": "Have I begged you for a present?\nHave I asked you to pay out your savings for me?"
+     "text": "Did I ever ask you for a gift\nor tell you to pay a ransom for me out of your wealth?"
     },
     {
      "v": 23,
-     "text": "Did I say, ‘Rescue me from my enemy’?\nOr, ‘Pay a price to free me from cruel men’?"
+     "text": "Did I ask you to rescue me from an enemy\nor buy my freedom from the powerful who oppress me?"
     },
     {
      "v": 24,
-     "text": "“Teach me, and I will keep quiet.\nShow me where I went wrong."
+     "text": "Teach me and I will be quiet.\nHelp me understand where I went wrong."
     },
     {
      "v": 25,
-     "text": "Honest words can be so strong!\nBut what does your arguing prove?"
+     "text": "How forceful honest words can be!\nBut what does your argument actually prove?"
     },
     {
      "v": 26,
-     "text": "Do you plan to correct my words?\nA desperate man’s speech is only wind."
+     "text": "Do you mean to take issue with words\nwhen the speech of a desperate person is wind to you?"
     },
     {
      "v": 27,
-     "text": "You would even gamble over an orphan,\nand sell out your own friend."
+     "text": "You would even cast lots over an orphan\nand bargain away your own friend."
     },
     {
      "v": 28,
-     "text": "Now please, look at me.\nI would never lie to your faces."
+     "text": "Now please turn and look at me.\nWould I lie to your faces?"
     },
     {
      "v": 29,
-     "text": "Think again. Do not be unfair.\nThink again, for I am still in the right."
+     "text": "Think again, and let there be no injustice.\nThink again; my integrity is at stake here.{h}"
     },
     {
      "v": 30,
-     "text": "Is there any lie on my tongue?\nCan I not taste the bitterness of disaster?”"
+     "text": "Is there wrongdoing on my tongue?\nCan my palate not tell when something is wrong?"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "6:3",
-     "text": "The Hebrew word is rare. It may mean “wild” or “stammering.”"
+     "text": "The verb for what Job’s words did is rare. ‘Have been rash’ is a contextual reading; his point is that the weight of his distress explains his words."
     },
     {
      "m": "b",
      "ref": "6:6",
-     "text": "The Hebrew word is found only here. It may mean the juice of a plant, or the white of an egg. This is uncertain."
+     "text": "The Hebrew name of the substance is uncertain. Mallow, a plant with a thick juice, is one proposed reading."
     },
     {
      "m": "c",
      "ref": "6:7",
-     "text": "The Hebrew of this line is uncertain."
+     "text": "The final words are difficult. This rendering takes the phrase as a comparison with food associated with sickness; ‘these things’ is not explicitly identified."
     },
     {
      "m": "d",
      "ref": "6:10",
-     "text": "The Hebrew word is found only here. “Jump” is a guess; it may mean “shrink back.”"
+     "text": "The rare verb is rendered ‘exult’; ‘recoil’ or ‘shudder’ is also possible. The Hebrew does not spell out the subject of ‘shows no mercy.’"
     },
     {
      "m": "e",
-     "ref": "6:13",
-     "text": "The Hebrew word for “success” is the same as in 5:12."
+     "ref": "6:14",
+     "text": "The second line could refer to the distressed person forsaking reverence, or warn that the friend who withholds kindness forsakes it. The first line expresses the claim to a friend’s loyalty."
     },
     {
      "m": "f",
-     "ref": "6:14",
-     "text": "The Hebrew of this verse is uncertain."
+     "ref": "6:18",
+     "text": "The Hebrew could describe the paths of the streams themselves. This reading anticipates the caravans named in the next verse."
     },
     {
      "m": "g",
      "ref": "6:21",
-     "text": "The Hebrew is hard. Some copies say “you have become nothing.” The Septuagint says “You too have come to me without pity.”"
+     "text": "The Hebrew written form is ‘not’ or ‘nothing,’ used here; the marginal reading is ‘to it,’ allowing ‘you have become like it,’ meaning like the stream."
+    },
+    {
+     "m": "h",
+     "ref": "6:29",
+     "text": "The last clause is compressed: literally ‘my rightness is in it.’ Job insists that his cause must be judged fairly."
     }
-   ],
-   "subheads": {
-    "1": "Job Replies: My Pain Is Heavy",
-    "8": "Job Longs to Die",
-    "14": "Friends Who Fail Like a Dry Stream",
-    "24": "Show Me My Mistake"
-   }
+   ]
   },
   {
    "n": 7,
@@ -799,122 +800,116 @@
    "verses": [
     {
      "v": 1,
-     "text": "“Does anyone on earth have more than hard work to do?\nAre our days not like those of a paid worker?"
+     "text": "“Is not life on earth a term of hard service?\nAre our days not like those of a hired worker?"
     },
     {
      "v": 2,
-     "text": "Like a slave who longs for evening shade,\nlike a worker who waits for his wages,"
+     "text": "Like a slave longing for shade\nor a hired hand waiting to be paid,"
     },
     {
      "v": 3,
-     "text": "I have been given empty months,\nand nights of misery were handed to me."
+     "text": "I have been allotted months of emptiness,\nand nights of misery have been assigned to me."
     },
     {
      "v": 4,
-     "text": "Lying in bed, I wonder, ‘When will I be able to get up?’\nBut the evening drags on,{a}\nand I roll from side to side until sunrise."
+     "text": "When I lie down I ask, ‘When can I get up?’\nThe night drags on, and I toss until dawn."
     },
     {
      "v": 5,
-     "text": "Worms and scabs cover my body.\nMy skin cracks open and oozes."
+     "text": "My flesh is covered with worms and clods of dirt;\nmy skin breaks open and grows foul."
     },
     {
      "v": 6,
-     "text": "My days race by, quicker than a weaver’s shuttle,\nand they run out with nothing to hope for.{b}"
+     "text": "My days move faster than a weaver’s shuttle\nand come to an end without hope.{a}"
     },
     {
      "v": 7,
-     "text": "“Think of it, God: my life is a puff of air.\nGood days will not come to my eyes again."
+     "text": "Remember that my life is a breath.\nMy eyes will not see good again."
     },
     {
      "v": 8,
-     "text": "Whoever sees me now will not see me later.\nYou will look for me, and I will be gone."
+     "text": "The eye that sees me now will see me no more.\nYour eyes will look for me, and I will be gone."
     },
     {
      "v": 9,
-     "text": "Clouds fade and drift off.\nSo anyone who goes down to the grave{c} will never climb out."
+     "text": "A cloud dissolves and passes away;\nso one who goes down to Sheol does not come up again.{b}"
     },
     {
      "v": 10,
-     "text": "He never goes back to his house.\nThe people of his town will forget him."
+     "text": "He will not return to his house,\nand his own place will know him no more."
     },
     {
      "v": 11,
-     "text": "“That is why I will not keep my lips sealed.\nMy spirit is in anguish, and I will say so.\nMy soul is bitter, and I will complain."
+     "text": "So I will not hold back my words.\nI will speak in the distress of my spirit;\nI will complain from the bitterness in me."
     },
     {
      "v": 12,
-     "text": "Am I the Sea? Am I the Dragon?{d}\nWhy else would you put a guard on me?"
+     "text": "Am I the Sea or a sea monster,\nthat you set a watch over me?{c}"
     },
     {
      "v": 13,
-     "text": "I tell myself, ‘My bed will bring comfort.\nLying down will lighten my complaints.’"
+     "text": "When I say, ‘My bed will comfort me;\nmy couch will ease my complaint,’"
     },
     {
      "v": 14,
-     "text": "But then you frighten me with dreams,\nand scare me with visions."
+     "text": "then you frighten me with dreams\nand terrify me with visions."
     },
     {
      "v": 15,
-     "text": "I would rather be choked,\nrather die than live in this body."
+     "text": "I would rather die\nthan go on in these bones.{d}"
     },
     {
      "v": 16,
-     "text": "I despise my life. I will not live on and on.\nLeave me be, for my days are empty."
+     "text": "I loathe this life. I will not live forever.\nLeave me alone; my days are a breath."
     },
     {
      "v": 17,
-     "text": "“What are people, that you pay them so much attention,\nthat you set your mind on them,"
+     "text": "What are human beings, that you make so much of them,\nthat you set your heart on them,"
     },
     {
      "v": 18,
-     "text": "check on them every morning,\nand test them every minute?"
+     "text": "inspect them every morning,\nand test them every moment?"
     },
     {
      "v": 19,
-     "text": "Will you never glance away?\nCan you not leave me alone for even a moment?"
+     "text": "How long before you look away from me\nand let me swallow my own spit in peace?"
     },
     {
      "v": 20,
-     "text": "If I did sin, how did that hurt you,\nyou who watch over people?\nWhy make me your target?\nWhy have I become a load to myself?{e}"
+     "text": "If I have sinned, what have I done to you, watcher of humanity?\nWhy have you made me your target,\nso that I have become a burden to myself?{e}"
     },
     {
      "v": 21,
-     "text": "Why will you not pardon my wrongdoing\nand sweep away my guilt?\nSoon I will be lying in the dirt.\nWhen you come looking, I will not be there.”"
+     "text": "Why not pardon my rebellion\nand take away my guilt?\nSoon I will lie down in the dust.\nYou will look for me, but I will be gone.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "7:4",
-     "text": "The Hebrew word is uncertain. It may mean “the evening stretches out.”"
+     "ref": "7:6",
+     "text": "The Hebrew term for hope can also denote a cord, an echo of the weaving image in the first line."
     },
     {
      "m": "b",
-     "ref": "7:6",
-     "text": "The Hebrew word for “hope” can also mean “thread.” This is a play on words with the weaver’s shuttle."
+     "ref": "7:9",
+     "text": "Sheol is the Hebrew name for the realm of the dead; Job is lamenting that the dead do not return to their former home."
     },
     {
      "m": "c",
-     "ref": "7:9",
-     "text": "Original: Sheol, the Hebrew name for the place of the dead."
+     "ref": "7:12",
+     "text": "Sea and sea monster recall powerful waters and creatures that might need to be restrained. Hebrew tannin can refer to a great aquatic creature."
     },
     {
      "m": "d",
-     "ref": "7:12",
-     "text": "The Sea and the Dragon were wild sea monsters in ancient stories. Compare 3:8."
+     "ref": "7:15",
+     "text": "Job is expressing how intolerable his bodily suffering feels. He contrasts death with remaining in his afflicted body."
     },
     {
      "m": "e",
      "ref": "7:20",
-     "text": "The Hebrew text says “a load to myself.” An old scribal tradition and the Septuagint say “a load to you.”"
+     "text": "The pinned Hebrew reads ‘a burden to myself,’ not ‘a burden to you.’"
     }
-   ],
-   "subheads": {
-    "1": "Life Is Hard Labor",
-    "7": "My Life Is Only a Breath",
-    "11": "Job Will Not Stay Silent",
-    "17": "What Are People to You, God?"
-   }
+   ]
   },
   {
    "n": 8,
@@ -922,443 +917,428 @@
     1,
     2,
     8,
+    11,
+    16,
     20
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then Bildad from Shuah answered:"
+     "text": "Bildad the Shuhite answered:"
     },
     {
      "v": 2,
-     "text": "“How long will you keep talking this way?\nYour words are a huffing, puffing wind."
+     "text": "“How long will you go on like this,\nwith words that are nothing but a fierce wind?"
     },
     {
      "v": 3,
-     "text": "Does God twist what is fair?\nDoes Shaddai bend what is right?"
+     "text": "Does God twist justice?\nDoes the Almighty bend what is right?"
     },
     {
      "v": 4,
-     "text": "Maybe your children sinned against him.\nThen he handed them over to the result of their sin."
+     "text": "If your children sinned against him,\nhe handed them over to the power of their rebellion."
     },
     {
      "v": 5,
-     "text": "But if you search for God with all your heart\nand plead with Shaddai for mercy,"
+     "text": "If you earnestly seek God\nand plead with the Almighty for mercy,"
     },
     {
      "v": 6,
-     "text": "and if you are clean and honest,\nthen he will rise up for you\nand give you back your true home."
+     "text": "if you are pure and upright,\nhe will surely rouse himself on your behalf\nand restore the home where you live in righteousness."
     },
     {
      "v": 7,
-     "text": "Your first days were small,\nbut your last days will be very great."
+     "text": "Your beginning may have been small,\nbut what comes afterward will be very great."
     },
     {
      "v": 8,
-     "text": "“Go ahead and ask the earlier generation.\nThink about what their parents found out."
+     "text": "Please ask the earlier generation;\nconsider what their ancestors learned."
     },
     {
      "v": 9,
-     "text": "We arrived only yesterday and know little.\nOur time on earth is as short as a passing shadow."
+     "text": "For we are only from yesterday and know nothing;\nour days on earth are a shadow."
     },
     {
      "v": 10,
-     "text": "Will they not teach you and tell you?\nWill they not speak from what they understand?"
+     "text": "Will they not teach you and speak to you,\nbringing words out of their own hearts?"
     },
     {
      "v": 11,
-     "text": "Does papyrus{a} shoot up where no marsh exists?\nDo reeds grow tall with no water around them?"
+     "text": "Can papyrus grow tall without a marsh?\nCan reeds thrive without water?"
     },
     {
      "v": 12,
-     "text": "Even while they are green and uncut,\nthey dry up faster than any other plant."
+     "text": "While still green and uncut,\nthey dry up before any other grass."
     },
     {
      "v": 13,
-     "text": "So it is with all who forget God.\nThe hope of the godless dies out."
+     "text": "That is the way of all who forget God;\nthe hope of the godless will perish."
     },
     {
      "v": 14,
-     "text": "What they lean on snaps,{b}\nand what they trust is a spider’s house.{c}"
+     "text": "What he trusts is fragile;{a}\nhis security is a spider’s house."
     },
     {
      "v": 15,
-     "text": "They lean on their house, but it will not hold.\nThey grab it, but it will not last."
+     "text": "He leans on his house, and it does not stand.\nHe takes hold of it, and it does not hold up."
     },
     {
      "v": 16,
-     "text": "Picture a well-watered plant in the sun,\nwith shoots spreading over its garden."
+     "text": "He is like a plant full of sap in the sun,\nwith shoots spreading out over his garden."
     },
     {
      "v": 17,
-     "text": "Its roots coil around a heap of stones.\nIt searches for a home among the rocks.{d}"
+     "text": "Its roots entwine a heap of stones;\nit looks upon a house of stone.{b}"
     },
     {
      "v": 18,
-     "text": "But if someone rips it from its place,\nthat place will say, ‘I have never seen you.’"
+     "text": "If it is torn out of its place,\nthat place disowns it: ‘I never saw you.’"
     },
     {
      "v": 19,
-     "text": "That is the happy end of that road.{e}\nNew plants will sprout from the same soil."
+     "text": "So much for the joy of its course!{c}\nOthers will spring up from the dust."
     },
     {
      "v": 20,
-     "text": "“Look, God does not turn away an honest person.\nHe does not take the hand of those who do evil."
+     "text": "Look, God does not reject a person of integrity,\nnor will he take evildoers by the hand."
     },
     {
      "v": 21,
-     "text": "He will still fill your mouth with laughter,\nand your lips with cheers."
+     "text": "He will yet fill your mouth with laughter\nand your lips with a shout of joy."
     },
     {
      "v": 22,
-     "text": "Your haters will be dressed in shame,\nand the tent of the wicked will be gone.”"
+     "text": "Those who hate you will be clothed in shame,\nand the tent of the wicked will be gone.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "8:11",
-     "text": "The papyrus is a tall water plant that grows in the marshes along the Nile."
+     "ref": "8:14",
+     "text": "The Hebrew verb translated ‘is fragile’ occurs only here; the spider’s house in the next line gives the sense of the image."
     },
     {
      "m": "b",
-     "ref": "8:14",
-     "text": "The Hebrew word is found only here. It may mean “snaps” or “is a thin thread.”"
+     "ref": "8:17",
+     "text": "Literally ‘sees a house of stones.’ The exact relation of this phrase to the roots in the previous line is uncertain."
     },
     {
      "m": "c",
-     "ref": "8:14",
-     "text": "That is, a spider’s web."
-    },
-    {
-     "m": "d",
-     "ref": "8:17",
-     "text": "Or “it lives among stones.” The Hebrew is uncertain."
-    },
-    {
-     "m": "e",
      "ref": "8:19",
-     "text": "Bildad says this with irony: the plant’s “joy” is that it is replaced."
+     "text": "The Hebrew calls it ‘the joy of his way.’ In context the plant disappears and others replace it, so the line can be heard ironically."
     }
-   ],
-   "subheads": {
-    "1": "Bildad Speaks Up",
-    "8": "Learn from Earlier Generations",
-    "20": "God Will Not Reject the Honest"
-   }
+   ]
   },
   {
    "n": 9,
    "paras": [
     1,
     2,
-    13,
-    25
+    5,
+    11,
+    14,
+    21,
+    25,
+    30,
+    32
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then Job replied:"
+     "text": "Job answered:"
     },
     {
      "v": 2,
-     "text": "“Yes, I know this is true.\nBut how could a mortal ever be found right before God?"
+     "text": "“I know very well that this is so,\nbut how can a mortal be in the right before God?"
     },
     {
      "v": 3,
-     "text": "Suppose someone wished to argue with him.\nOut of a thousand charges, he could not answer even one."
+     "text": "If someone wanted to contend with him,\nhe could not answer him once in a thousand times.{a}"
     },
     {
      "v": 4,
-     "text": "God is wise and powerful.\nWho has stood against him and stayed unhurt?"
+     "text": "God is wise in heart and immense in strength.\nWho ever stood stubbornly against him and came away safe?"
     },
     {
      "v": 5,
-     "text": "He moves mountains, and they never know it.\nIn his anger he flips them over."
+     "text": "He moves mountains before they know it;\nhe overturns them in his anger."
     },
     {
      "v": 6,
-     "text": "He jolts the earth out of its place,\nand its supports rattle."
+     "text": "He shakes the earth out of its place,\nand its pillars tremble."
     },
     {
      "v": 7,
-     "text": "He speaks to the sun, and it stays down.\nHe locks the stars away."
+     "text": "He commands the sun not to rise\nand sets a seal on the stars."
     },
     {
      "v": 8,
-     "text": "He alone unrolls the sky\nand strides across the sea’s high waves.{a}"
+     "text": "He alone stretches out the heavens\nand strides over the heights of the sea."
     },
     {
      "v": 9,
-     "text": "He set the Bear in the sky, and Orion,\nthe Pleiades,{b} and the star groups of the south."
+     "text": "He made the Bear, Orion, and the Pleiades,\nand the chambers of the south.{b}"
     },
     {
      "v": 10,
-     "text": "He does great things too deep to understand,\nand wonders too many to count."
+     "text": "He does great things beyond searching out,\nwonders beyond counting."
     },
     {
      "v": 11,
-     "text": "He goes past me, yet I do not see him.\nHe moves on, yet I never notice."
+     "text": "He passes by me, and I do not see him;\nhe moves on, and I do not perceive him."
     },
     {
      "v": 12,
-     "text": "If he snatches something, who can make him return it?\nWho dares to ask him, ‘What is it you are doing?’"
+     "text": "If he snatches something away, who can stop him?\nWho can ask him, ‘What are you doing?’"
     },
     {
      "v": 13,
-     "text": "“God never calls back his anger.\nRahab’s{c} helpers crouched down beneath him."
+     "text": "God does not withdraw his anger;\neven Rahab’s helpers bowed beneath him.{c}"
     },
     {
      "v": 14,
-     "text": "So how could I give him an answer?\nHow could I choose the words to debate him?"
+     "text": "How much less could I answer him\nor choose words to argue with him!"
     },
     {
      "v": 15,
-     "text": "Though in the right, I would have no reply.\nI could only beg my judge for mercy."
+     "text": "Though I were in the right, I could not answer;\nI could only plead with the one who judges me."
     },
     {
      "v": 16,
-     "text": "If I called him and he replied,\nI still would not believe he had listened."
+     "text": "If I called and he answered,\nI would not believe he had listened to my voice."
     },
     {
      "v": 17,
-     "text": "He batters me with a storm\nand adds to my wounds for no reason."
+     "text": "He crushes me with a storm\nand multiplies my wounds without cause."
     },
     {
      "v": 18,
-     "text": "He will not allow me a breath of rest.\nHe feeds me one bitter thing after another."
+     "text": "He will not let me catch my breath,\nbut fills me with bitterness."
     },
     {
      "v": 19,
-     "text": "If strength is the question, he is the mighty one!\nIf fairness is the question, who can summon him to court?{d}"
+     "text": "If it is strength that counts, look how strong he is!\nIf it is a matter of justice, who will summon me?{d}"
     },
     {
      "v": 20,
-     "text": "Even if I were right, my mouth would find me guilty.\nEven if I were blameless, it would show me to be crooked."
+     "text": "Though I were in the right, my own mouth would condemn me;\nthough I had integrity, it would prove me crooked.{e}"
     },
     {
      "v": 21,
-     "text": "I am blameless, yet I do not care what happens.\nI despise my life."
+     "text": "I am a person of integrity, yet I do not know myself.\nI loathe my life."
     },
     {
      "v": 22,
-     "text": "It makes no difference, so I say,\n‘He ends the lives of the innocent and the wicked alike.’"
+     "text": "It is all the same. That is why I say\nhe does away with both the blameless and the wicked."
     },
     {
      "v": 23,
-     "text": "When a sudden plague kills,\nhe laughs at the fear of the blameless."
+     "text": "When a scourge brings sudden death,\nhe mocks the ordeal of the innocent.{f}"
     },
     {
      "v": 24,
-     "text": "The earth is handed over to wicked people.\nHe covers the eyes of its judges.\nIf he is not the one, who is?"
+     "text": "The earth is handed over to the wicked.\nHe covers the faces of its judges.\nIf it is not he, who then is it?"
     },
     {
      "v": 25,
-     "text": "“My days run faster than a runner.\nThey fly away and see nothing good."
+     "text": "My days are swifter than a runner;\nthey flee without seeing good."
     },
     {
      "v": 26,
-     "text": "They glide past like boats made of reeds,{e}\nlike an eagle diving at its food."
+     "text": "They pass like boats of reed,\nlike an eagle swooping down on its prey."
     },
     {
      "v": 27,
-     "text": "Suppose I say, ‘I will forget my complaint.\nI will drop this sad face and smile.’"
+     "text": "Suppose I said, ‘I will put aside my complaint,\nput off this grim expression and brighten up.’"
     },
     {
      "v": 28,
-     "text": "I still shake at all my pain,\nbecause I know you will not call me innocent."
+     "text": "I would still dread all my suffering;\nI know you will not acquit me."
     },
     {
      "v": 29,
-     "text": "I will be found guilty anyway,\nso why wear myself out for nothing?"
+     "text": "I will be found guilty anyway;\nwhy wear myself out for nothing?"
     },
     {
      "v": 30,
-     "text": "If I scrubbed myself with snow\nand washed my hands with soap,{f}"
+     "text": "If I washed myself with snow water\nand cleaned my hands with lye,"
     },
     {
      "v": 31,
-     "text": "Then you would toss me into a filthy ditch,\nand even my clothes would be disgusted by me."
+     "text": "you would plunge me into a pit,\nand even my clothes would recoil from me."
     },
     {
      "v": 32,
-     "text": "God is no human being like me, so I have no way to answer.\nThe two of us cannot walk into court together."
+     "text": "For he is not a man like me, that I could answer him\nand we could go to court together."
     },
     {
      "v": 33,
-     "text": "No umpire{g} stands between us,\nno one to lay a hand on us both."
+     "text": "There is no arbiter between us\nwho could lay a hand on us both."
     },
     {
      "v": 34,
-     "text": "He should take his stick away from me.\nHis terror should no longer scare me."
+     "text": "Let him lift his rod away from me,\nand let his terror frighten me no more."
     },
     {
      "v": 35,
-     "text": "Then I could talk with no fear of him.\nBut as things stand, I cannot.”"
+     "text": "Then I would speak without fearing him,\nfor that is not how I am in my own eyes.{g}”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "9:8",
-     "text": "Original: “backs.” It may mean the waves or the back of the sea monster. Compare 3:8."
+     "ref": "9:3",
+     "text": "The Hebrew does not make each pronoun’s role explicit; in this reading the human challenges God but cannot answer him."
     },
     {
      "m": "b",
      "ref": "9:9",
-     "text": "The Hebrew names (Ash, Kesil, Kimah) are uncertain; they are the Bear, Orion, and the Pleiades star groups. Compare 38:31–32 and Amos 5:8. The Septuagint names the Pleiades, the evening star, and Arcturus."
+     "text": "The first three Hebrew names are traditionally identified as the Bear, Orion, and the Pleiades. The ‘chambers of the south’ evokes the southern heavens."
     },
     {
      "m": "c",
      "ref": "9:13",
-     "text": "Rahab was a sea monster in ancient stories, a picture of chaos. She is not Rahab of Jericho; the names are spelled differently in Hebrew. Compare 26:12. The Septuagint says “the great sea monsters under heaven.”"
+     "text": "Rahab here is the figure associated with the sea and chaos, not the woman of the same name in Joshua."
     },
     {
      "m": "d",
      "ref": "9:19",
-     "text": "The Hebrew may be quoting God’s answer. Many read “who can call him to court?” The line is uncertain."
+     "text": "The Hebrew ends with ‘who will summon me?’ The abrupt first person could be heard as God’s challenge within Job’s speech."
     },
     {
      "m": "e",
-     "ref": "9:26",
-     "text": "Light boats made from papyrus reeds (Isaiah 18:2)."
+     "ref": "9:20",
+     "text": "The last verb says ‘it/he would make me crooked.’ This reading continues ‘my own mouth’ as subject; God is another possible antecedent."
     },
     {
      "m": "f",
-     "ref": "9:30",
-     "text": "Original: “lye,” a cleaner made from plant ashes."
+     "ref": "9:23",
+     "text": "The Hebrew word rendered ‘ordeal’ is uncertain; ‘despair’ is also possible here."
     },
     {
      "m": "g",
-     "ref": "9:33",
-     "text": "Or “mediator.” The Hebrew word means someone who can judge between two sides. Some old copies read “If only we had an umpire between us.”"
+     "ref": "9:35",
+     "text": "Hebrew ‘for I am not so with myself.’ Job may mean that inwardly he does not regard himself as guilty, or that his present situation is not one in which he can speak without fear."
     }
-   ],
-   "subheads": {
-    "1": "How Can a Person Argue with God?",
-    "13": "God Is Too Strong to Face",
-    "25": "No Umpire Between Us"
-   }
+   ]
   },
   {
    "n": 10,
    "paras": [
     1,
+    2,
     8,
-    18
+    13,
+    18,
+    20
    ],
    "verses": [
     {
      "v": 1,
-     "text": "“I am sick of living.\nI will let my complaint pour out.\nI will talk, even though my soul is bitter."
+     "text": "“I am sick of my life.\nI will give my complaint free rein;\nI will speak out of my bitterness."
     },
     {
      "v": 2,
-     "text": "I will tell God, ‘Do not declare me guilty.\nShow me what charge you have against me."
+     "text": "I will say to God, ‘Do not condemn me.\nTell me why you are bringing a case against me."
     },
     {
      "v": 3,
-     "text": "Does it please you to be cruel,\nto throw away what your own hands made,\nwhile you smile on the plans of wicked people?"
+     "text": "Does it please you to oppress me,\nto reject the work of your hands\nand smile on the plans of the wicked?"
     },
     {
      "v": 4,
-     "text": "Do you have eyes of flesh?\nDo you see the way a human sees?"
+     "text": "Do you have eyes of flesh?\nDo you see as a mortal sees?"
     },
     {
      "v": 5,
-     "text": "Are your days as short as ours?\nAre your years like a person’s years?"
+     "text": "Are your days like a mortal’s days,\nyour years like those of a human being,"
     },
     {
      "v": 6,
-     "text": "Why do you go digging for my fault\nand hunting for my sin?"
+     "text": "that you hunt for my guilt\nand search out my sin,"
     },
     {
      "v": 7,
-     "text": "You know very well I am not guilty,\nyet nobody can free me from your grip."
+     "text": "even though you know I am not guilty\nand no one can rescue me from your hand?"
     },
     {
      "v": 8,
-     "text": "“‘Your hands formed me and shaped me,\nevery part of me. And now you destroy me?"
+     "text": "Your hands shaped me and made me,\nall of me, on every side. Yet you destroy me.{a}"
     },
     {
      "v": 9,
-     "text": "You worked me as a potter works clay.\nDo you plan now to crumble me into dust?"
+     "text": "Remember that you made me like clay.\nWill you return me to dust?"
     },
     {
      "v": 10,
-     "text": "You poured me out like milk, did you not?\nYou made me firm like cheese."
+     "text": "Did you not pour me out like milk\nand curdle me like cheese?"
     },
     {
      "v": 11,
-     "text": "You covered me in skin and flesh.\nYou laced me up with bones and muscles."
+     "text": "You clothed me in skin and flesh\nand knit me together with bones and sinews."
     },
     {
      "v": 12,
-     "text": "You gave me life and loyal love.\nYour watchful care kept my spirit safe."
+     "text": "You gave me life and showed me faithful kindness;\nyour care kept my spirit safe."
     },
     {
      "v": 13,
-     "text": "Yet you hid another plan in your heart.\nI know what you had in mind:"
+     "text": "Yet you hid these things in your heart.\nI know this was in your mind:"
     },
     {
      "v": 14,
-     "text": "If I sinned, you would be watching,\nand you would never let my guilt go."
+     "text": "if I sinned, you would watch me\nand not acquit me of my guilt."
     },
     {
      "v": 15,
-     "text": "If I am guilty, how terrible for me!\nAnd if I am innocent, I still cannot hold my head up,\nfor I am full of shame and soaked in suffering."
+     "text": "If I am wicked, woe to me.\nEven if I am right, I cannot lift my head,\nfull of shame and seeing my misery.{b}"
     },
     {
      "v": 16,
-     "text": "If I stand tall, you stalk me like a lion.\nOnce more you display your amazing strength against me."
+     "text": "If I lift it high, you hunt me like a lion\nand again show your astonishing power against me."
     },
     {
      "v": 17,
-     "text": "You bring new witnesses to testify against me.\nYour anger toward me grows.\nFresh troops of troubles attack me.{a}"
+     "text": "You bring fresh witnesses against me\nand increase your anger against me;\nwave after wave of troops comes against me.{c}"
     },
     {
      "v": 18,
-     "text": "“‘Why did you ever let me be born?\nI should have died, and no one would have looked on me."
+     "text": "Why did you bring me out of the womb?\nI could have died without an eye ever seeing me."
     },
     {
      "v": 19,
-     "text": "I would have been as if I never lived,\ncarried straight from birth to the grave."
+     "text": "I would be as though I had never existed,\ncarried straight from womb to grave."
     },
     {
      "v": 20,
-     "text": "My days are few. Stop!{b}\nTurn away from me for a little cheer,"
+     "text": "Are my days not few? Stop!\nTurn away from me so I can find a little relief"
     },
     {
      "v": 21,
-     "text": "before I leave and do not come back,\nfor the land of darkness and gloom,"
+     "text": "before I go and do not return,\nto the land of darkness and deep shadow,"
     },
     {
      "v": 22,
-     "text": "a land as black as midnight,{c}\nwith deep shadow and no order,\nwhere even the light is like blackness.’”"
+     "text": "the land as dark as gloom itself,\na land of deep shadow and no order,\nwhere even light is like darkness.’”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "10:17",
-     "text": "Or “waves of soldiers come against me.” The Hebrew is uncertain."
+     "ref": "10:8",
+     "text": "‘Together, all around’ is placed here with God’s shaping of Job. The Hebrew lets the phrase sit close to the line about undoing him as well."
     },
     {
      "m": "b",
-     "ref": "10:20",
-     "text": "This follows the written Hebrew. The reading handed down by scribes is “Stop, and leave me alone.”"
+     "ref": "10:15",
+     "text": "The last words can also be heard as a direct appeal to God: ‘see my misery.’"
     },
     {
      "m": "c",
-     "ref": "10:22",
-     "text": "The Hebrew word for this darkness is rare."
+     "ref": "10:17",
+     "text": "Hebrew ‘changes and an army are with me.’ The verse presents repeated onslaughts, using a military image alongside the witnesses against Job."
     }
-   ],
-   "subheads": {
-    "1": "Job Pleads with His Maker",
-    "8": "You Made Me. Will You Destroy Me?",
-    "18": "Why Was I Born?"
-   }
+   ]
   },
   {
    "n": 11,
