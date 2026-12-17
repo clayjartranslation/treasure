@@ -2,7 +2,7 @@
  "id": "job",
  "name": "Job",
  "division": "Old Testament",
- "sourceNote": "Job reader 1–30: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 719 Hebrew source and reader coordinates match. The source workflow for reader chapters 31–42 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Job reader 1–35: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 867 Hebrew source and reader coordinates match. The source workflow for reader chapters 36–42 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "chapters": [
   {
    "n": 1,
@@ -4051,863 +4051,808 @@
    "n": 31,
    "paras": [
     1,
+    2,
     5,
     9,
     13,
     16,
+    19,
+    23,
     24,
+    28,
     29,
+    31,
+    33,
+    35,
     38
    ],
    "verses": [
     {
      "v": 1,
-     "text": "“I made a solemn promise to my eyes.\nHow could I look at a young woman with desire?"
+     "text": "“I made a covenant with my eyes;\nhow then could I gaze at a young woman?"
     },
     {
      "v": 2,
-     "text": "What would God above give me for that?\nWhat would Shaddai on high hand down?"
+     "text": "What share would come from God above,\nwhat inheritance from the Almighty on high?"
     },
     {
      "v": 3,
-     "text": "Does disaster not wait for the wicked,\nand ruin for those who do evil?"
+     "text": "Isn’t ruin for the unjust\nand disaster for those who do wrong?"
     },
     {
      "v": 4,
-     "text": "Does God not see how I live\nand count every step I take?"
+     "text": "Doesn’t he see my ways\nand count every step I take?"
     },
     {
      "v": 5,
-     "text": "“Have I walked with lies?\nHas my foot rushed after fraud?"
+     "text": "If I have walked with falsehood\nand my feet have hurried toward deceit,"
     },
     {
      "v": 6,
-     "text": "Then weigh me on honest scales,\nand let God see that I am blameless."
+     "text": "let God weigh me on honest scales\nand know my integrity."
     },
     {
      "v": 7,
-     "text": "Have my steps left the right road?\nDid my heart chase after what my eyes saw?\nDid any dirt stick to my hands?"
+     "text": "If my steps have strayed from the road,\nif my heart has followed my eyes,\nor any stain has clung to my hands,"
     },
     {
      "v": 8,
-     "text": "Then let someone else eat what I plant,\nand let my crops{a} be pulled up by the roots."
+     "text": "then let me sow and another eat,\nand let what grows from me be uprooted.{a}"
     },
     {
      "v": 9,
-     "text": "“Has my heart been tempted by a woman?\nDid I lie in wait at my neighbor’s door?"
+     "text": "If my heart has been enticed by a woman\nand I have lain in wait at my neighbor’s door,"
     },
     {
      "v": 10,
-     "text": "Then let my wife cook for another man,\nand let others sleep with her."
+     "text": "then let my wife grind grain for another man\nand let other men lie with her.{b}"
     },
     {
      "v": 11,
-     "text": "That would be a shameful crime,\na sin for judges to punish."
+     "text": "That would be a disgraceful act,\na wrong to be judged."
     },
     {
      "v": 12,
-     "text": "It would be a fire that burns down to Abaddon\nand uproots everything I have grown."
+     "text": "It would be a fire that consumes all the way to Destruction\nand uproots my entire harvest."
     },
     {
      "v": 13,
-     "text": "“Did I ever brush aside the complaint of a servant, male or female,\nwhen they brought a case against me?"
+     "text": "If I have denied justice to my male or female servant\nwhen they had a dispute with me,"
     },
     {
      "v": 14,
-     "text": "What will I do when God gets up to judge?\nWhat can I say when he questions me?"
+     "text": "what would I do when God rose to act?\nWhen he called me to account, how could I answer him?"
     },
     {
      "v": 15,
-     "text": "The God who made me in the womb made them too.\nOne God shaped both of us before birth."
+     "text": "Did not the one who made me in the womb make them too?\nDid not the same one form us in the womb?"
     },
     {
      "v": 16,
-     "text": "“Did I refuse the poor what they needed,\nor make a widow’s eyes grow dim with tears?"
+     "text": "If I have withheld what the poor desired\nor let a widow’s eyes grow weary with waiting,"
     },
     {
      "v": 17,
-     "text": "Did I eat my bread alone\nwhile an orphan went without?"
+     "text": "if I have eaten my bread by myself\nwithout sharing any of it with the fatherless,"
     },
     {
      "v": 18,
-     "text": "(From my youth I raised orphans like a father,\nand from birth I guided widows.{b})"
+     "text": "for from my youth the fatherless grew up with me as with a father,\nand from my mother’s womb I guided the widow,{c}"
     },
     {
      "v": 19,
-     "text": "Did I see someone dying from lack of clothes,\nor a poor man with nothing to wear,"
+     "text": "if I have seen someone perishing for want of clothing\nor a needy person who had no covering,"
     },
     {
      "v": 20,
-     "text": "and his body did not thank me,\nbecause I never warmed him with wool from my sheep?"
+     "text": "if his body did not bless me\nas he warmed himself in the fleece of my sheep,"
     },
     {
      "v": 21,
-     "text": "Did I raise my fist against an orphan\nbecause I knew I had friends in the court at the gate?"
+     "text": "if I raised my hand against the fatherless\nbecause I knew I had support at the city gate,"
     },
     {
      "v": 22,
-     "text": "Then let my shoulder fall from its blade,\nand let my arm snap off at the joint.{c}"
+     "text": "then let my shoulder fall from its socket\nand my arm break away at the joint."
     },
     {
      "v": 23,
-     "text": "I was afraid of disaster from God,\nand I could not stand against his greatness."
+     "text": "For the thought of calamity from God terrified me;\nI could not withstand his majesty."
     },
     {
      "v": 24,
-     "text": "“Did I put my trust in gold,\nor call pure gold my security?"
+     "text": "If I have put my confidence in gold\nor called fine gold my security,"
     },
     {
      "v": 25,
-     "text": "Did I celebrate how large my wealth had grown,\nor how much my hands had earned?"
+     "text": "if I have rejoiced that my wealth was great\nand that my hand had acquired so much,"
     },
     {
      "v": 26,
-     "text": "Did I look at the sun{d} shining,\nor the moon moving in its glory,"
+     "text": "if I have looked at the sun in its brightness\nor the moon moving in splendor,"
     },
     {
      "v": 27,
-     "text": "and feel a secret pull in my heart\nand blow a kiss to them with my hand?{e}"
+     "text": "and my heart was secretly enticed\nso that my hand threw a kiss from my mouth,{d}"
     },
     {
      "v": 28,
-     "text": "That would be another sin for judges to punish,\nfor I would have denied God above."
+     "text": "this too would be a wrong to be judged,\nfor I would have denied God above."
     },
     {
      "v": 29,
-     "text": "“Was I happy when my enemy fell?\nDid I cheer when trouble found him?"
+     "text": "If I have rejoiced at the ruin of someone who hated me\nor exulted when evil overtook him,"
     },
     {
      "v": 30,
-     "text": "I never let my mouth sin\nby asking for his death in a curse."
+     "text": "no, I did not let my mouth sin\nby asking for his life with a curse."
     },
     {
      "v": 31,
-     "text": "Did the people in my tent not say,\n‘Who has not had enough of Job’s food?’"
+     "text": "Surely the people of my tent have said,\n‘Who has not eaten his meat and had enough?’{e}"
     },
     {
      "v": 32,
-     "text": "No outsider had to spend the night in the street.\nMy doors stood open to travelers.{f}"
+     "text": "No stranger had to spend the night outside.\nI opened my doors to the traveler."
     },
     {
      "v": 33,
-     "text": "Did I hide my sins as people do,{g}\nand tuck my guilt away inside me,"
+     "text": "If I have hidden my rebellion as human beings do,\ntucking my guilt away inside me,{f}"
     },
     {
      "v": 34,
-     "text": "because I was afraid of the crowd,\nor terrified of the sneers of the clans,\nso I kept silent and stayed in the house?"
+     "text": "because I feared the crowd\nand the contempt of families terrified me,\nso I kept silent and did not go out the door—"
     },
     {
      "v": 35,
-     "text": "How I wish someone would hear me!\nHere is my mark.{h} Let Shaddai reply!\nLet my accuser put his charge in writing!"
+     "text": "If only I had someone to hear me!\nHere is my mark. Let the Almighty answer me!\nIf only I had the indictment my opponent has written!{g}"
     },
     {
      "v": 36,
-     "text": "I would carry it on my shoulder with pride.\nI would wrap it around my head like a crown."
+     "text": "Surely I would carry it on my shoulder\nand wear it like a crown."
     },
     {
      "v": 37,
-     "text": "I would give God an account of every step I took.\nLike a prince, I would walk up to him."
+     "text": "I would give him the number of my steps;\nI would approach him like a prince."
     },
     {
      "v": 38,
-     "text": "“If my land cries out against me,\nand all its furrows weep together,"
+     "text": "If my land has cried out against me\nand its furrows have wept together,"
     },
     {
      "v": 39,
-     "text": "if I ate its harvest without paying,\nor broke the spirit of its owners,"
+     "text": "if I have eaten its harvest without payment\nor drained the life from those who owned it,"
     },
     {
      "v": 40,
-     "text": "then may thorns come up where wheat should be,\nand stinking weeds{i} where barley should be.”\nJob’s speeches are finished."
+     "text": "then let thorns grow in place of wheat\nand foul weeds in place of barley.”\nThe words of Job are ended."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "31:8",
-     "text": "Or “my children.”"
+     "text": "The word can mean offspring or shoots. The crop imagery fits what sprouts from his labor, but Job’s family may also be in view."
     },
     {
      "m": "b",
-     "ref": "31:18",
-     "text": "Original: “her.” The Hebrew of this verse is uncertain; the “her” is probably a widow."
+     "ref": "31:10",
+     "text": "Grinding grain for someone may describe servitude or carry sexual overtones here. The second line explicitly invokes sexual humiliation as part of Job’s oath, not as a narrated event."
     },
     {
      "m": "c",
-     "ref": "31:22",
-     "text": "Original: “from its reed,” that is, the upper arm bone."
+     "ref": "31:18",
+     "text": "The Hebrew has no noun after ‘grew up with me,’ and the second line uses a feminine object. It is read here in light of the fatherless and widow just mentioned. ‘From my mother’s womb’ is an expression for the earliest part of life."
     },
     {
      "m": "d",
-     "ref": "31:26",
-     "text": "Original: “the light.”"
+     "ref": "31:27",
+     "text": "Hebrew literally ‘my hand kissed my mouth.’ The gesture in context signals worship directed at the sun or moon."
     },
     {
      "m": "e",
-     "ref": "31:27",
-     "text": "This was an old way of worshiping the sun or moon."
+     "ref": "31:31",
+     "text": "The Hebrew line is compressed; the context of the next verse supports hearing the household as a witness to Job’s hospitality."
     },
     {
      "m": "f",
-     "ref": "31:32",
-     "text": "This follows the ancient versions. The Hebrew says “to the road.”"
+     "ref": "31:33",
+     "text": "Hebrew ke-adam can mean ‘as people do’ or ‘like Adam.’ The passage does not name any event involving Adam."
     },
     {
      "m": "g",
-     "ref": "31:33",
-     "text": "Or “like Adam.” The Hebrew word is adam, which may mean the first man or just people."
-    },
-    {
-     "m": "h",
      "ref": "31:35",
-     "text": "Original: the Hebrew letter taw, the last letter, written as a cross-shaped mark. Here it is Job’s signature on his sworn statement."
-    },
-    {
-     "m": "i",
-     "ref": "31:40",
-     "text": "The Hebrew word is found only here. It is some harmful weed, perhaps cockle."
+     "text": "Hebrew taw can mean a mark, here treated as a signature on Job’s case. The opponent is not further identified in this line."
     }
-   ],
-   "subheads": {
-    "1": "Job’s Final Oath",
-    "5": "If I Have Lied",
-    "9": "If I Have Chased Another Man’s Wife",
-    "13": "If I Was Unfair to My Servants",
-    "16": "If I Ignored the Poor",
-    "24": "If I Trusted in Gold",
-    "29": "If I Hated My Enemies",
-    "38": "If I Cheated the Land"
-   }
+   ]
   },
   {
    "n": 32,
    "paras": [
     1,
+    4,
     6,
     11,
-    15
+    15,
+    17,
+    21
    ],
    "verses": [
     {
      "v": 1,
-     "text": "These three men gave up answering Job, since in his own eyes he was innocent."
+     "text": "So the three men stopped answering Job, because he was righteous in his own eyes."
     },
     {
      "v": 2,
-     "text": "Then a fourth man, Elihu,{a} became angry. He was the son of Barachel{b} from the town of Buz,{c} of the family of Ram. He was angry with Job because Job had made himself out to be more right than God."
+     "text": "Then Elihu son of Barachel the Buzite, of the family of Ram, became angry. He was angry with Job because Job justified himself rather than God.{a}"
     },
     {
      "v": 3,
-     "text": "He was angry with Job’s three friends as well. They had run out of answers, but they still made Job out to be guilty.{d}"
+     "text": "He was also angry with Job’s three friends, because they had found no answer and yet had condemned Job.{b}"
     },
     {
      "v": 4,
-     "text": "Elihu had held back from talking to Job, since the others were older than he was."
+     "text": "Elihu had waited to speak to Job because the others were older than he was."
     },
     {
      "v": 5,
-     "text": "Now he saw that the three men had no reply left, and he burned with anger."
+     "text": "When Elihu saw that the three men had no answer, his anger burned."
     },
     {
      "v": 6,
-     "text": "So Elihu, son of Barachel from Buz, spoke up:\n“I am young,\nand you are very old.\nThat is why I held back\nand was afraid to tell you what I know."
+     "text": "Elihu son of Barachel the Buzite said,\n“I am young in years and you are old.\nThat made me hang back in fear\ninstead of telling you what I know."
     },
     {
      "v": 7,
-     "text": "I thought, ‘Let age do the talking.\nLet many years teach wisdom.’"
+     "text": "I thought, ‘Let age speak,\nand let many years make wisdom known.’"
     },
     {
      "v": 8,
-     "text": "Yet a person’s understanding comes from a spirit,\nfrom the breath of Shaddai."
+     "text": "But it is the spirit in a human being,\nthe breath of the Almighty, that gives understanding."
     },
     {
      "v": 9,
-     "text": "It is not only the old{e} who are wise,\nor the aged who know what is fair."
+     "text": "It is not always the aged who are wise,\nnor the elders who understand what is right."
     },
     {
      "v": 10,
-     "text": "So I say, ‘Hear me out,\nand I will share my own knowledge.’"
+     "text": "That is why I say, ‘Listen to me.\nI too will tell you what I know.’"
     },
     {
      "v": 11,
-     "text": "“Look, I held back while you spoke.\nI listened closely to your reasons\nwhile you hunted for words."
+     "text": "Look, I waited for your words\nand listened for your insights\nwhile you searched for what to say."
     },
     {
      "v": 12,
-     "text": "I gave you my full attention,\nand no one among you proved Job wrong.\nNone of you replied to what he said."
+     "text": "I paid close attention to you,\nbut not one of you proved Job wrong\nor had an answer to his words."
     },
     {
      "v": 13,
-     "text": "Do not say, ‘We have found wisdom.\nOnly God can beat him, not a man.’"
+     "text": "Do not say, ‘We have found wisdom:\nGod will drive him off, not a human being.’{c}"
     },
     {
      "v": 14,
-     "text": "Job has not aimed his words at me,\nand I will not answer him with your arguments."
+     "text": "Job has not lined up his arguments against me,\nand I will not answer him with your words."
     },
     {
      "v": 15,
-     "text": "“They are stunned and have no answer.\nThey have run out of words."
+     "text": "They are dismayed and answer no more;\nwords have deserted them."
     },
     {
      "v": 16,
-     "text": "Should I keep waiting now that they are silent,\nnow that they stand there and say nothing more?"
+     "text": "Must I keep waiting now that they do not speak,\nnow that they stand there without another answer?"
     },
     {
      "v": 17,
-     "text": "I will give my share of the answer.\nI will tell what I know."
+     "text": "I too will give my part of the answer;\nI too will tell what I know."
     },
     {
      "v": 18,
-     "text": "For I am stuffed with words,\nand the spirit in me presses hard."
+     "text": "For I am full of words,\nand the spirit within me presses me."
     },
     {
      "v": 19,
-     "text": "My insides are like wine with no vent,\nlike new wineskins about to split."
+     "text": "My belly is like wine with no vent,\nabout to burst like new wineskins."
     },
     {
      "v": 20,
-     "text": "I need to speak so I can feel better.\nI need to open my lips and reply."
+     "text": "I will speak so I can find relief;\nI will open my lips and answer."
     },
     {
      "v": 21,
-     "text": "I will not take sides with anyone,\nand I will not flatter anyone."
+     "text": "I will not show partiality to anyone\nor flatter any human being."
     },
     {
      "v": 22,
-     "text": "I have no talent for flattery.\nMy Maker would take me away at once if I tried.”"
+     "text": "For I do not know how to flatter;\nif I did, my Maker would soon take me away."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "32:2",
-     "text": "Elihu means “He is my God.” He is the only speaker in the book with a clearly Israelite name."
+     "text": "The Hebrew comparison can mean ‘rather than God’ or ‘more than God.’ These words give the narrator’s account of why Elihu was angry."
     },
     {
      "m": "b",
-     "ref": "32:2",
-     "text": "Barachel means “God blesses.”"
+     "ref": "32:3",
+     "text": "The pinned Hebrew reads ‘Job’ as the one the friends condemned."
     },
     {
      "m": "c",
-     "ref": "32:2",
-     "text": "Buz was a son of Nahor, Abraham’s brother (Genesis 22:21). Compare Jeremiah 25:23. The Septuagint adds “of the land of Ausis” (Uz)."
-    },
-    {
-     "m": "d",
-     "ref": "32:3",
-     "text": "This follows the standard Hebrew. An old Jewish tradition says scribes changed the text, and the original read “they had made God look guilty,” because by staying silent they had put God in the wrong."
-    },
-    {
-     "m": "e",
-     "ref": "32:9",
-     "text": "This follows the Septuagint, the Syriac, and the Latin. The Hebrew says “the great.”"
+     "ref": "32:13",
+     "text": "The Hebrew is also read with the quotation ending at ‘wisdom,’ leaving the statement about God to Elihu himself."
     }
-   ],
-   "subheads": {
-    "1": "A Young Man Speaks Up",
-    "6": "Elihu Says He Must Speak",
-    "11": "Words Bubbling Inside"
-   }
+   ]
   },
   {
    "n": 33,
    "paras": [
     1,
+    5,
     8,
+    12,
+    15,
     19,
-    29
+    23,
+    27,
+    29,
+    31
    ],
    "verses": [
     {
      "v": 1,
-     "text": "“So now, Job, listen to my speech.\nPay attention to every word I say."
+     "text": "“But now, Job, hear what I say.\nListen to all my words."
     },
     {
      "v": 2,
-     "text": "I have opened my mouth now.\nMy tongue is about to speak."
+     "text": "Look, I have opened my mouth;\nmy tongue is speaking against my palate."
     },
     {
      "v": 3,
-     "text": "My words come from a sincere heart.\nMy lips will say what I truly know."
+     "text": "My words come from an upright heart;\nmy lips speak plainly about what I know."
     },
     {
      "v": 4,
-     "text": "God’s Spirit formed me,\nand Shaddai’s breath keeps me alive."
+     "text": "The Spirit of God made me,\nand the breath of the Almighty gives me life."
     },
     {
      "v": 5,
-     "text": "Reply to me, if you are able.\nArrange your case and take your stand."
+     "text": "Answer me if you can.\nLay out your case before me; take your stand."
     },
     {
      "v": 6,
-     "text": "In God’s eyes I am the same as you.\nI was pinched off{a} from clay too."
+     "text": "Look, before God I am just like you;\nI too was pinched from clay."
     },
     {
      "v": 7,
-     "text": "You need not be scared of me.\nI will not weigh you down.{b}"
+     "text": "You need not be frightened of me,\nand the pressure I put on you will not be heavy.{a}"
     },
     {
      "v": 8,
-     "text": "“You said something I heard clearly.\nI caught the sound of your words:"
+     "text": "But you have spoken in my hearing;\nI heard the sound of your words:"
     },
     {
      "v": 9,
-     "text": "‘I am clean and have not sinned.\nI am pure,{c} and there is no guilt in me."
+     "text": "‘I am clean, without rebellion.\nI am innocent; there is no guilt in me."
     },
     {
      "v": 10,
-     "text": "Yet God finds reasons{d} to attack me.\nHe treats me as his enemy."
+     "text": "Yet God finds grounds for hostility toward me;\nhe counts me as his enemy."
     },
     {
      "v": 11,
-     "text": "He locks my feet in stocks\nand watches every path I take.’"
+     "text": "He puts my feet in the stocks\nand watches all my paths.’"
     },
     {
      "v": 12,
-     "text": "Here is my answer: you are wrong in this,\nbecause God is greater than any human."
+     "text": "In this you are not in the right; I will answer you.\nFor God is greater than a mortal."
     },
     {
      "v": 13,
-     "text": "Why do you complain against him\nthat he gives no account of what he does?{e}"
+     "text": "Why do you contend with him,\nsaying that he does not answer a person’s words?{b}"
     },
     {
      "v": 14,
-     "text": "God speaks once, and then again,\nbut people do not notice."
+     "text": "For God speaks in one way and then in another,\nthough no one takes notice."
     },
     {
      "v": 15,
-     "text": "He speaks in a dream, in a vision at night,\nwhen deep sleep falls on people,\nwhile they doze on their beds."
+     "text": "In a dream, a vision in the night,\nwhen deep sleep falls upon people\nas they slumber on their beds,"
     },
     {
      "v": 16,
-     "text": "Then he opens their ears\nand puts his warning on them like a seal,{f}"
+     "text": "then he opens their ears\nand seals his warning within them,"
     },
     {
      "v": 17,
-     "text": "to turn a person from his actions\nand to keep him from pride."
+     "text": "to turn people away from what they are doing\nand hide pride from a man,"
     },
     {
      "v": 18,
-     "text": "So he holds his soul back from the pit,\nand his life from crossing over by the spear.{g}"
+     "text": "to keep his life from the Pit\nand keep him from passing away by the sword."
     },
     {
      "v": 19,
-     "text": "“Or a person is corrected by pain on his bed,\nand by endless aching in his bones."
+     "text": "A person is also rebuked by pain in bed,\nby unceasing strife in his bones.{c}"
     },
     {
      "v": 20,
-     "text": "His appetite turns against bread,\nand he hates even his favorite meal."
+     "text": "His very life loathes bread,\nand his appetite rejects choice food."
     },
     {
      "v": 21,
-     "text": "His flesh wastes away until it can hardly be seen,\nand bones that were hidden now stick out."
+     "text": "His flesh wastes out of sight,\nand bones once hidden show through."
     },
     {
      "v": 22,
-     "text": "His soul comes near the pit,\nand his life draws near to those who bring death.{h}"
+     "text": "His life comes near to the Pit,\nhis very being to those who bring death."
     },
     {
      "v": 23,
-     "text": "But suppose a messenger stands by him,\na spokesman,{i} one in a thousand,\nto tell him what is right for him to do."
+     "text": "If there is a messenger beside him, a mediator,\none out of a thousand,\nto tell a person what is right for him,"
     },
     {
      "v": 24,
-     "text": "God shows him kindness and says,\n‘Do not let him descend to the pit.\nI have found the ransom money for him.’"
+     "text": "and God shows him favor and says,\n‘Spare him from going down to the Pit;\nI have found a ransom for him,’{d}"
     },
     {
      "v": 25,
-     "text": "Then his body becomes fresher{j} than a child’s.\nHe returns to the days of his youth."
+     "text": "then his flesh is fresher than a youth’s;\nhe returns to the days of his youthful strength."
     },
     {
      "v": 26,
-     "text": "He prays to God and God accepts him.\nHe sees God’s face with joy,\nand God makes him right with himself again."
+     "text": "He prays to God, and God accepts him.\nHe sees God’s face with a shout of joy,\nand God restores the man’s righteousness to him.{e}"
     },
     {
      "v": 27,
-     "text": "He sings out to others and says,\n‘I sinned and twisted what was straight,\nand I did not get what I deserved.{k}"
+     "text": "He sings before others and says,\n‘I sinned and twisted what was right,\nbut I was not repaid in kind."
     },
     {
      "v": 28,
-     "text": "He bought back my soul from going down to the pit,\nand my life will look on the light.’"
+     "text": "God redeemed my life from crossing into the Pit,\nand my life will see the light.’{f}"
     },
     {
      "v": 29,
-     "text": "“God does all these things\ntwo times, even three, for a person,"
+     "text": "Look, God does all these things\ntwice, even three times, with a person,"
     },
     {
      "v": 30,
-     "text": "to bring his soul back from the pit,\nso that the light of life can shine on him."
+     "text": "to bring his life back from the Pit\nand let the light of the living shine upon him."
     },
     {
      "v": 31,
-     "text": "Pay attention, Job, and listen to me.\nBe quiet while I talk."
+     "text": "Pay attention, Job; hear me.\nBe silent, and I will speak."
     },
     {
      "v": 32,
-     "text": "If you have something to say, reply to me.\nGo on, for I would like to see you cleared."
+     "text": "If you have something to say, answer me.\nSpeak, for I want to find you in the right."
     },
     {
      "v": 33,
-     "text": "Otherwise, listen to me.\nKeep silent, and I will pass on wisdom.”"
+     "text": "If not, then listen to me.\nBe silent, and I will teach you wisdom.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "33:6",
-     "text": "That is, pinched off, the way a potter takes a lump of clay."
+     "ref": "33:7",
+     "text": "The word related to pressure or burden occurs only here. The parallel with terror suggests Elihu is saying he is not speaking from an intimidating position."
     },
     {
      "m": "b",
-     "ref": "33:7",
-     "text": "The Hebrew word is found only here. It may mean “pressure” or “burden.”"
+     "ref": "33:13",
+     "text": "The pronouns are difficult; the line can also ask why Job contends with God because God does not give account of his own actions."
     },
     {
      "m": "c",
-     "ref": "33:9",
-     "text": "The Hebrew word is found only here. It means “clean” or “innocent.”"
+     "ref": "33:19",
+     "text": "The written and marginal forms differ in the noun rendered ‘strife.’ The phrase portrays lasting distress in the bones."
     },
     {
      "m": "d",
-     "ref": "33:10",
-     "text": "The Hebrew word is rare. It may mean “pretexts” or “excuses.”"
+     "ref": "33:24",
+     "text": "The Hebrew leaves the speaker in this verse unnamed; the preceding messenger could be speaking, or God could be expressing favor as in the rendering here."
     },
     {
      "m": "e",
-     "ref": "33:13",
-     "text": "Original: “that he answers none of his words.” Perhaps “that he does not answer for any of his own actions.”"
+     "ref": "33:26",
+     "text": "The last line has both legal and relational overtones: restoring a person’s righteousness or restoring that person to a right standing."
     },
     {
      "m": "f",
-     "ref": "33:16",
-     "text": "This follows the Hebrew. Or “scares them with warnings.” The Septuagint says “he terrifies them with such frightening visions.” The Hebrew is uncertain."
-    },
-    {
-     "m": "g",
-     "ref": "33:18",
-     "text": "Or “crossing the river (of death).” The Hebrew word can mean a weapon or a channel."
-    },
-    {
-     "m": "h",
-     "ref": "33:22",
-     "text": "Or “the angels of death,” or “the place of the dead.”"
-    },
-    {
-     "m": "i",
-     "ref": "33:23",
-     "text": "The Hebrew word means an interpreter or a speaker for someone. Compare 16:20. The Septuagint says “even if a thousand angels of death come, none of them will wound him.”"
-    },
-    {
-     "m": "j",
-     "ref": "33:25",
-     "text": "The Hebrew word is found only here. “Fresher” is a guess from the setting."
-    },
-    {
-     "m": "k",
-     "ref": "33:27",
-     "text": "Or “it was not worth it to me.”"
+     "ref": "33:28",
+     "text": "The Hebrew margin has first-person forms, read here as the person’s testimony. The written forms are third person: ‘his life’ and ‘his living being.’"
     }
-   ],
-   "subheads": {
-    "1": "Elihu Speaks to Job",
-    "8": "God Does Speak",
-    "19": "Pain, a Messenger, and a Ransom",
-    "29": "God Brings Back from the Pit"
-   }
+   ]
   },
   {
    "n": 34,
    "paras": [
     1,
     2,
+    5,
     10,
+    13,
     16,
-    31
+    20,
+    23,
+    27,
+    29,
+    31,
+    34
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then Elihu went on:"
+     "text": "Elihu spoke again:"
     },
     {
      "v": 2,
-     "text": "“Listen to my words, you wise men.\nHear me out, you who have knowledge."
+     "text": "“Hear my words, you who are wise.\nListen to me, you who have knowledge."
     },
     {
      "v": 3,
-     "text": "The ear tests what it hears,\nas the tongue tastes food."
+     "text": "For the ear tests words\nas the palate tastes food."
     },
     {
      "v": 4,
-     "text": "Let us pick out for ourselves what is right.\nLet us learn together what is good."
+     "text": "Let us decide for ourselves what is right.\nLet us find out among ourselves what is good."
     },
     {
      "v": 5,
-     "text": "Job has declared, ‘I am innocent,\nand God has taken my justice away."
+     "text": "For Job has said, ‘I am in the right,\nbut God has taken away my justice."
     },
     {
      "v": 6,
-     "text": "Although I am right, I am called a liar.\nMy wound{a} cannot be healed, though I did nothing wrong.’"
+     "text": "Am I to lie about my case?\nMy wound is incurable, though I have not rebelled.’{a}"
     },
     {
      "v": 7,
-     "text": "Is there anyone like Job?\nHe drinks in mockery like water."
+     "text": "Who is a man like Job,\nwho drinks mockery like water,"
     },
     {
      "v": 8,
-     "text": "He keeps company with evildoers\nand walks with wicked men."
+     "text": "who goes about in the company of evildoers\nand walks with wicked people?"
     },
     {
      "v": 9,
-     "text": "For he has said, ‘It does not pay\nto take delight in God.’"
+     "text": "For he has said, ‘It does a person no good\nto take pleasure in being with God.’"
     },
     {
      "v": 10,
-     "text": "“So hear me, you who have understanding.{b}\nGod is far above doing evil.\nShaddai is far above doing wrong."
+     "text": "Therefore, you people of understanding, listen to me.\nFar be wickedness from God,\nand wrongdoing from the Almighty."
     },
     {
      "v": 11,
-     "text": "He rewards people for what they do.\nHe gives each one the result of his own ways."
+     "text": "For he repays a person for what he does\nand lets each person meet the consequences of his own way."
     },
     {
      "v": 12,
-     "text": "It is certain that God will not do wicked things,\nand Shaddai will never twist justice."
+     "text": "Truly, God will not act wickedly,\nand the Almighty will not twist justice."
     },
     {
      "v": 13,
-     "text": "Who put the earth in his care?\nWho set the whole world in its place?{c}"
+     "text": "Who put him in charge of the earth?\nWho laid the whole world on him?"
     },
     {
      "v": 14,
-     "text": "If he turned his attention only to himself,{d}\nand took back his spirit and breath,"
+     "text": "If he turned his attention to himself\nand gathered his spirit and breath back to himself,{b}"
     },
     {
      "v": 15,
-     "text": "every living creature would die together,\nand humanity would return to dust."
+     "text": "all flesh would die together,\nand humanity would return to dust."
     },
     {
      "v": 16,
-     "text": "“Use your understanding and listen to this.\nGive ear to the sound of what I say."
+     "text": "If you have understanding, hear this;\nlisten to the sound of my words."
     },
     {
      "v": 17,
-     "text": "Could someone who hates justice rule?\nWill you condemn the Righteous and Mighty One,"
+     "text": "Could one who hates justice govern?\nWill you condemn the mighty one who is righteous?"
     },
     {
      "v": 18,
-     "text": "who says to a king, ‘You worthless man!’\nand to nobles, ‘You wicked men!’?"
+     "text": "He is the one who says to a king, ‘Worthless!’\nand to nobles, ‘Wicked!’"
     },
     {
      "v": 19,
-     "text": "He does not favor rulers,\nand he does not put the rich ahead of the poor,\nfor his hands made them all."
+     "text": "He shows no partiality to princes\nand gives the wealthy no preference over the poor,\nfor all are the work of his hands."
     },
     {
      "v": 20,
-     "text": "They die in an instant, in the dead of night.\nPeople shake and pass away.\nThe mighty are taken out without a human hand."
+     "text": "They die in a moment. At midnight people are shaken and pass away;\nthe mighty are removed without a human hand."
     },
     {
      "v": 21,
-     "text": "His eyes are on every person’s ways,\nand he sees each step."
+     "text": "For his eyes are on a person’s ways;\nhe sees every step."
     },
     {
      "v": 22,
-     "text": "There is no darkness or deep shadow\nwhere evildoers can hide."
+     "text": "There is no darkness or deep shadow\nwhere those who do wrong can hide themselves."
     },
     {
      "v": 23,
-     "text": "God does not need to look into a person again\nbefore he takes him to court."
+     "text": "For God does not have to set another time for a person\nto come before him in judgment.{c}"
     },
     {
      "v": 24,
-     "text": "He breaks the mighty without an investigation\nand puts others in their places."
+     "text": "He shatters the mighty without investigation\nand puts others in their place."
     },
     {
      "v": 25,
-     "text": "Because he knows what they do,\nhe overturns them at night, and they are crushed."
+     "text": "So he takes note of what they do,\noverturns them in the night, and they are crushed."
     },
     {
      "v": 26,
-     "text": "He strikes them down as wicked men\nwhere everyone can watch,{e}"
+     "text": "He strikes them down as wicked people,\nin a place where others can see,"
     },
     {
      "v": 27,
-     "text": "because they turned away from following him\nand ignored all his ways."
+     "text": "because they turned away from following him\nand paid no attention to any of his ways."
     },
     {
      "v": 28,
-     "text": "They made the poor cry out to him,\nand he heard the cry of the suffering."
+     "text": "They brought the cry of the poor before him,\nand he heard the cries of the afflicted."
     },
     {
      "v": 29,
-     "text": "When he stays silent, who can blame him?\nWhen he hides his face, who can find him,\nwhether a nation or one person?"
+     "text": "If he stays quiet, who can condemn him?\nIf he hides his face, who can see him?\nIt is the same for a nation as for a person,"
     },
     {
      "v": 30,
-     "text": "He does this so that godless men will not rule,\nand so that no one sets traps for the people.{f}"
+     "text": "so that a godless man may not rule\nor set snares for the people.{d}"
     },
     {
      "v": 31,
-     "text": "“Has anyone ever said to God,\n‘I have been punished. I will not sin again."
+     "text": "Has anyone said to God,\n‘I have borne it; I will do no harm again."
     },
     {
      "v": 32,
-     "text": "Teach me what I cannot see.\nIf I have done wrong, I will not do it again’?"
+     "text": "Teach me what I cannot see.\nIf I have done wrong, I will do it no more’?"
     },
     {
      "v": 33,
-     "text": "Should God pay you back on your terms, since you reject his?\nYou must decide, not I.\nSo tell us what you know."
+     "text": "Should he repay on your terms because you reject his?\nYou are the one who must choose, not I.\nSay what you know."
     },
     {
      "v": 34,
-     "text": "People with understanding will tell me,\nand every wise person who hears me will say,"
+     "text": "People of understanding will tell me,\nas will a wise man who hears me,"
     },
     {
      "v": 35,
-     "text": "‘Job speaks without knowledge.\nHis words have no insight.’"
+     "text": "‘Job speaks without knowledge;\nhis words show no insight.’"
     },
     {
      "v": 36,
-     "text": "I wish Job would be tested all the way,\nsince he replies like wicked men!"
+     "text": "I wish Job could be tested to the end,\nbecause his answers are like those of evildoers.{e}"
     },
     {
      "v": 37,
-     "text": "He adds rebellion to his sin.\nHe claps his hands{g} in scorn among us,\nand he piles up words against God.”"
+     "text": "For he adds rebellion to his sin,\nclaps his hands among us,\nand multiplies his words against God.”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "34:6",
-     "text": "Original: “my arrow,” that is, the wound made by God’s arrow (compare 6:4)."
+     "text": "Literally ‘my arrow is incurable.’ Elihu reports Job’s description of his wound; the line does not make Elihu’s whole quotation a verbatim transcript."
     },
     {
      "m": "b",
-     "ref": "34:10",
-     "text": "Original: “men of heart,” that is, men of understanding. The same words are used in verse 34."
+     "ref": "34:14",
+     "text": "The first ‘to him’ in Hebrew may refer to God himself or to the mortal in view. The last line gives the result if the life-giving breath is withdrawn."
     },
     {
      "m": "c",
-     "ref": "34:13",
-     "text": "The Hebrew does not have “in its place.”"
+     "ref": "34:23",
+     "text": "The words are compressed; they can also mean God has no need to consider a person further before summoning that person to judgment."
     },
     {
      "m": "d",
-     "ref": "34:14",
-     "text": "Or “If he set his mind on it.” The Hebrew is uncertain."
+     "ref": "34:30",
+     "text": "The Hebrew begins ‘from the reigning of a godless person, from the snares of a people.’ The words can connect to the preceding picture of God’s action, but the syntax is not fully explicit."
     },
     {
      "m": "e",
-     "ref": "34:26",
-     "text": "Original: “in the place of those who look on.”"
-    },
-    {
-     "m": "f",
-     "ref": "34:30",
-     "text": "The Hebrew of verses 29–33 is very hard to read."
-    },
-    {
-     "m": "g",
-     "ref": "34:37",
-     "text": "This was a sign of scorn."
+     "ref": "34:36",
+     "text": "The first Hebrew word has been read as a wish, as here, or as an address, ‘my father.’"
     }
-   ],
-   "subheads": {
-    "1": "Elihu Defends God’s Justice",
-    "10": "God Never Does Wrong",
-    "16": "God Judges Kings and Poor Alike",
-    "31": "Job Adds Rebellion to Sin"
-   }
+   ]
   },
   {
    "n": 35,
    "paras": [
     1,
     2,
-    9
+    4,
+    9,
+    12,
+    15
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then Elihu went on:"
+     "text": "Elihu spoke again:"
     },
     {
      "v": 2,
-     "text": "“Do you think this is fair?\nYou say, ‘I am more in the right than God,’"
+     "text": "“Do you regard this as justice?\nYou say, ‘My rightness exceeds God’s.’{a}"
     },
     {
      "v": 3,
-     "text": "and you ask, ‘What good does it do you?{a}\nWhat do I gain compared to sinning?’"
+     "text": "For you ask, ‘What good does it do you?\nWhat do I gain over having sinned?’{b}"
     },
     {
      "v": 4,
-     "text": "I will give you an answer,\nand your friends too."
+     "text": "I will give you an answer,\nand your friends as well."
     },
     {
      "v": 5,
-     "text": "Look up at the sky and see.\nStudy the clouds, which are far above you."
+     "text": "Look up at the heavens and see;\nlook at the clouds high above you."
     },
     {
      "v": 6,
-     "text": "If you sin, how does that hurt him?\nIf your wrongs pile up, what does it do to him?"
+     "text": "If you sin, what do you do to God?\nIf your rebellions multiply, what have you done to him?"
     },
     {
      "v": 7,
-     "text": "If you are good, what do you give him?\nWhat does he receive from you?"
+     "text": "If you are righteous, what do you give him?\nWhat does he receive from your hand?"
     },
     {
      "v": 8,
-     "text": "Your wrong hurts only a person like you.\nYour goodness helps only another human."
+     "text": "Your wickedness affects a person like yourself,\nand your righteousness another human being."
     },
     {
      "v": 9,
-     "text": "“People cry out under heavy oppression.\nThey shout for help against the power of the strong."
+     "text": "Under heavy oppression people cry out;\nunder the arm of the powerful they plead for help."
     },
     {
      "v": 10,
-     "text": "But no one asks, ‘Where is God, my Maker,\nwho gives songs in the night,"
+     "text": "But no one says, ‘Where is God, my Maker,\nwho gives songs in the night,"
     },
     {
      "v": 11,
-     "text": "who gives us more teaching than the beasts of the field,\nand more wisdom than the birds of the sky?’"
+     "text": "who teaches us more than the beasts of the earth\nand makes us wiser than the birds of the sky?’"
     },
     {
      "v": 12,
-     "text": "So they cry out, and he does not answer,\nbecause of the pride of evil people."
+     "text": "There they cry out, but he does not answer,\nbecause of the pride of evildoers."
     },
     {
      "v": 13,
-     "text": "God does not listen to empty cries.\nShaddai pays them no attention."
+     "text": "Surely God does not listen to emptiness;\nthe Almighty pays it no attention."
     },
     {
      "v": 14,
-     "text": "Even less will he hear you when you say you cannot see him,\nthat your case is before him and you are waiting."
+     "text": "How much less when you say you do not see him!\nYour case is before him; wait for him."
     },
     {
      "v": 15,
-     "text": "And now you say his anger has never come,\nand he takes little notice of foolish pride.{b}"
+     "text": "And now, because his anger has not called wrongdoing to account\nand he seems not to take much notice of excess,{c}"
     },
     {
      "v": 16,
-     "text": "So Job opens his mouth for nothing.\nHe piles up words without knowledge.”"
+     "text": "Job opens his mouth in vain\nand heaps up words without knowledge.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "35:3",
-     "text": "Elihu quotes Job here: “you” means Job himself, or it could be “me.”"
+     "ref": "35:2",
+     "text": "The Hebrew comparison can mean being more righteous than God, or having a right case before or against God. This is Elihu’s characterization of Job’s words."
     },
     {
      "m": "b",
+     "ref": "35:3",
+     "text": "The Hebrew moves from second person to first person. The draft retains that shift; the first question may be directed toward God."
+    },
+    {
+     "m": "c",
      "ref": "35:15",
-     "text": "The Hebrew word is found only here. It may mean “folly” or “wrongdoing.”"
+     "text": "The final Hebrew word rendered ‘excess’ is rare. The verse may give the reason for Elihu’s criticism in verse 16, or continue the viewpoint he attributes to Job."
     }
-   ],
-   "subheads": {
-    "1": "Elihu: God Is Not Harmed by Our Sin",
-    "9": "Why God Is Silent"
-   }
+   ]
   },
   {
    "n": 36,
