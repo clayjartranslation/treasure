@@ -1,0 +1,622 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "Old Testament",
+ "sourceNote": "Psalms reader 21–25: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 84 Hebrew records are represented in 82 stable numbered reader verses and five titles. WLC Psalms 21 and 22 verse 1 is the title; WLC 23:1, 24:1, and 25:1 each contain the title and reader verse 1 without a number shift. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "21:1",
+    "reader": "21:intro",
+    "field": "title",
+    "position": "before reader 21:1"
+   },
+   {
+    "source": "21:2–14",
+    "reader": "21:1–13",
+    "verseOffset": -1
+   },
+   {
+    "source": "22:1",
+    "reader": "22:intro",
+    "field": "title",
+    "position": "before reader 22:1"
+   },
+   {
+    "source": "22:2–32",
+    "reader": "22:1–31",
+    "verseOffset": -1
+   },
+   {
+    "source": "23:1",
+    "reader": "23:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 23:1"
+   },
+   {
+    "source": "23:1",
+    "reader": "23:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "23:2–6",
+    "reader": "23:2–6",
+    "verseOffset": 0
+   },
+   {
+    "source": "24:1",
+    "reader": "24:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 24:1"
+   },
+   {
+    "source": "24:1",
+    "reader": "24:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "24:2–10",
+    "reader": "24:2–10",
+    "verseOffset": 0
+   },
+   {
+    "source": "25:1",
+    "reader": "25:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 25:1"
+   },
+   {
+    "source": "25:1",
+    "reader": "25:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "25:2–22",
+    "reader": "25:2–22",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 21,
+   "paras": [
+    1,
+    8,
+    13
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh, the king rejoices in your strength.\nHow greatly he exults in the victories you give!"
+    },
+    {
+     "v": 2,
+     "text": "You gave him what his heart desired;\nyou did not hold back what his lips asked for.\nSelah{b}"
+    },
+    {
+     "v": 3,
+     "text": "You came to meet him with rich blessings\nand set a crown of fine gold on his head."
+    },
+    {
+     "v": 4,
+     "text": "He asked you for life, and you gave it to him,\nlength of days forever and ever."
+    },
+    {
+     "v": 5,
+     "text": "Through your rescue his glory has grown great;\nyou have clothed him in splendor and majesty."
+    },
+    {
+     "v": 6,
+     "text": "You make him a blessing forever;\nyou gladden him with the joy of your presence.{c}"
+    },
+    {
+     "v": 7,
+     "text": "For the king trusts in Yahweh;\nthrough the Most High’s faithful love he will not be shaken."
+    },
+    {
+     "v": 8,
+     "text": "Your hand will reach every enemy of yours;\nyour right hand will reach all who hate you.{d}"
+    },
+    {
+     "v": 9,
+     "text": "When you appear, you will make them like a blazing oven.\nYahweh in his anger will swallow them up;\nfire will consume them."
+    },
+    {
+     "v": 10,
+     "text": "You will wipe their fruit from the earth\nand their descendants from humankind.{e}"
+    },
+    {
+     "v": 11,
+     "text": "Though they plot harm against you\nand devise a scheme, they will not succeed."
+    },
+    {
+     "v": 12,
+     "text": "You will make them turn and run\nwhen you aim your bow at them."
+    },
+    {
+     "v": 13,
+     "text": "Be exalted in your strength, Yahweh!\nWe will sing and make music about your might."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "21 title",
+     "text": "WLC 21:1 is the heading. Reader 21:1–13 corresponds to WLC 21:2–14."
+    },
+    {
+     "m": "b",
+     "ref": "21:2",
+     "text": "Selah is a Hebrew performance marking of uncertain meaning."
+    },
+    {
+     "m": "c",
+     "ref": "21:6",
+     "text": "Hebrew literally ‘you make him blessings forever,’ which can mean he is both a recipient and a source of blessing."
+    },
+    {
+     "m": "d",
+     "ref": "21:8",
+     "text": "The Hebrew does not name the one addressed here. It may continue addressing Yahweh, or shift to the king, as the reference to Yahweh in the third person in verse 9 may suggest."
+    },
+    {
+     "m": "e",
+     "ref": "21:10",
+     "text": "The second line clarifies that ‘fruit’ here means descendants."
+    }
+   ],
+   "title": "For the music leader. A psalm of David.{a}",
+   "subheads": {
+    "1": "Thanks for the King’s Victory",
+    "8": "Enemies Will Be Burned Up"
+   }
+  },
+  {
+   "n": 22,
+   "paras": [
+    1,
+    3,
+    6,
+    9,
+    12,
+    19,
+    22,
+    25
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "My God, my God, why have you forsaken me?\nWhy are you so far from rescuing me,\nso far from the sound of my cries?{b}"
+    },
+    {
+     "v": 2,
+     "text": "My God, I call by day and you do not answer;\nby night I call and find no rest."
+    },
+    {
+     "v": 3,
+     "text": "Yet you are holy,\nenthroned amid the praises of Israel."
+    },
+    {
+     "v": 4,
+     "text": "Our ancestors trusted in you;\nthey trusted, and you brought them to safety."
+    },
+    {
+     "v": 5,
+     "text": "They cried out to you and escaped;\nthey trusted in you and were not put to shame."
+    },
+    {
+     "v": 6,
+     "text": "But I am a worm, not a man,\nscorned by others and despised by the people."
+    },
+    {
+     "v": 7,
+     "text": "Everyone who sees me mocks me.\nThey curl their lips and shake their heads."
+    },
+    {
+     "v": 8,
+     "text": "“Roll your burden onto Yahweh,” they say.\n“Let him bring him to safety!\nLet him rescue him, since he delights in him!”{c}"
+    },
+    {
+     "v": 9,
+     "text": "Yet you brought me out of the womb;\nyou gave me trust at my mother’s breast."
+    },
+    {
+     "v": 10,
+     "text": "From birth I was cast upon you;\nfrom my mother’s womb you have been my God."
+    },
+    {
+     "v": 11,
+     "text": "Do not stay far from me, for trouble is near\nand there is no one to help."
+    },
+    {
+     "v": 12,
+     "text": "Many bulls surround me;\nstrong bulls of Bashan close in around me."
+    },
+    {
+     "v": 13,
+     "text": "They open their mouths wide at me,\nlike a roaring lion tearing its prey."
+    },
+    {
+     "v": 14,
+     "text": "I am poured out like water;\nall my bones are out of joint.\nMy heart is like wax\nmelting within me."
+    },
+    {
+     "v": 15,
+     "text": "My strength has dried up like a broken piece of pottery,\nand my tongue sticks to my jaws.\nYou have laid me in the dust of death."
+    },
+    {
+     "v": 16,
+     "text": "Dogs circle me;\na band of evildoers closes in around me.\nLike a lion, my hands and my feet!{d}"
+    },
+    {
+     "v": 17,
+     "text": "I can count all my bones.\nThey look on and stare at me."
+    },
+    {
+     "v": 18,
+     "text": "They divide my clothes among themselves\nand cast lots for my clothing."
+    },
+    {
+     "v": 19,
+     "text": "But you, Yahweh, do not be far away!\nMy strength, hurry to help me."
+    },
+    {
+     "v": 20,
+     "text": "Deliver my life from the sword,\nthe only life I have from the grip of the dog."
+    },
+    {
+     "v": 21,
+     "text": "Save me from the lion’s mouth!\nFrom the horns of wild oxen—you have answered me!{e}"
+    },
+    {
+     "v": 22,
+     "text": "I will tell my brothers and sisters about your name;\nin the middle of the assembly I will praise you."
+    },
+    {
+     "v": 23,
+     "text": "You who revere Yahweh, praise him!\nAll descendants of Jacob, honor him!\nStand in awe of him, all descendants of Israel!"
+    },
+    {
+     "v": 24,
+     "text": "For he did not look down on the suffering of the afflicted\nor regard it with disgust.\nHe did not hide his face from the sufferer;\nwhen that person called to him, he heard."
+    },
+    {
+     "v": 25,
+     "text": "My praise in the great assembly comes from you.\nI will fulfill my vows before those who revere him."
+    },
+    {
+     "v": 26,
+     "text": "The afflicted will eat and be satisfied;\nthose who seek Yahweh will praise him.\nMay your hearts live forever!"
+    },
+    {
+     "v": 27,
+     "text": "All the ends of the earth will remember and turn to Yahweh,\nand all the families of the nations will bow before you."
+    },
+    {
+     "v": 28,
+     "text": "For kingship belongs to Yahweh,\nand he rules over the nations."
+    },
+    {
+     "v": 29,
+     "text": "All the well-fed on earth will eat and bow down.\nAll who go down to the dust will kneel before him,\neven the one who cannot keep himself alive.{f}"
+    },
+    {
+     "v": 30,
+     "text": "Descendants will serve him.\nThe Lord will be spoken of to a generation yet to come."
+    },
+    {
+     "v": 31,
+     "text": "They will come and tell his righteousness\nto a people not yet born,\nfor he has done it."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "22 title",
+     "text": "WLC 22:1 is the heading; reader 22:1–31 corresponds to WLC 22:2–32. ‘Deer of the Dawn’ is a musical direction, possibly a tune name."
+    },
+    {
+     "m": "b",
+     "ref": "22:1",
+     "text": "The two opening calls to God and the question begin at WLC 22:2. Jesus quotes the question in Matthew 27:46 and Mark 15:34."
+    },
+    {
+     "m": "c",
+     "ref": "22:8",
+     "text": "The pinned Hebrew opens with an imperative, literally ‘Roll onto Yahweh,’ then switches to third-person remarks. The Greek Septuagint takes the opening as ‘He trusted in the Lord.’"
+    },
+    {
+     "m": "d",
+     "ref": "22:16",
+     "text": "Reader 22:16 is WLC 22:17. The pinned Hebrew reads ka’ari, ‘like a lion,’ with no verb in its short closing phrase. The Greek Septuagint (Rahlfs 21:17) reads ōryxan, ‘they dug,’ often rendered ‘they pierced.’ The Greek wording is a different reading, not a translation of ka’ari."
+    },
+    {
+     "m": "e",
+     "ref": "22:21",
+     "text": "The Hebrew ends abruptly with the completed action ‘you have answered me,’ turning the plea toward praise in the next verse."
+    },
+    {
+     "m": "f",
+     "ref": "22:29",
+     "text": "The closing Hebrew words are compressed, literally ‘and he has not kept his life alive.’ This reading takes them as a further description of those who bow."
+    }
+   ],
+   "title": "For the music leader, to “Deer of the Dawn.” A psalm of David.{a}",
+   "subheads": {
+    "1": "Why Have You Left Me?",
+    "3": "Our Ancestors Trusted You",
+    "6": "Laughed At and Despised",
+    "9": "You Have Been With Me Since Birth",
+    "12": "Surrounded",
+    "19": "Come Quickly",
+    "22": "Praise in the Crowd",
+    "25": "All the Earth Will Turn to Yahweh"
+   }
+  },
+  {
+   "n": 23,
+   "paras": [
+    1,
+    5
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh tends me as a shepherd;\nI have all I need."
+    },
+    {
+     "v": 2,
+     "text": "He settles me where the grass is green\nand guides me beside waters where I can rest."
+    },
+    {
+     "v": 3,
+     "text": "He restores my life.\nFor the honor of his name,\nhe guides me along paths of righteousness."
+    },
+    {
+     "v": 4,
+     "text": "Even if I walk through a valley of deepest darkness,\nI will fear no harm, for you are with me.\nYour rod and your staff give me comfort.{b}"
+    },
+    {
+     "v": 5,
+     "text": "You lay out a table for me where my enemies can see it.\nYou refresh my head with oil;\nmy cup is filled to overflowing."
+    },
+    {
+     "v": 6,
+     "text": "Surely goodness and faithful love will pursue me\nevery day of my life,\nand I will return to Yahweh’s house for length of days.{c}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "23 title",
+     "text": "The heading and ‘Yahweh is my shepherd’ are in the same WLC record (23:1). The heading is presented separately without shifting reader verse 1."
+    },
+    {
+     "m": "b",
+     "ref": "23:4",
+     "text": "The Hebrew word traditionally rendered ‘shadow of death’ can also describe profound darkness. The shepherd’s rod and staff remain distinct images."
+    },
+    {
+     "m": "c",
+     "ref": "23:6",
+     "text": "The pointed Hebrew reads ‘I will return.’ ‘I will dwell’ is an ancient alternative reflected in the Greek Septuagint (Psalm 22:6). ‘For length of days’ speaks of an enduring homecoming without specifying its exact duration."
+    }
+   ],
+   "title": "A psalm of David.{a}",
+   "subheads": {
+    "1": "The Shepherd",
+    "5": "The Host"
+   }
+  },
+  {
+   "n": 24,
+   "paras": [
+    1,
+    3,
+    7
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "The earth and all that fills it belong to Yahweh,\nthe inhabited world and all who live in it."
+    },
+    {
+     "v": 2,
+     "text": "For he founded it upon the seas\nand established it upon the rivers."
+    },
+    {
+     "v": 3,
+     "text": "Who may go up Yahweh’s mountain?\nWho may stand in his holy place?"
+    },
+    {
+     "v": 4,
+     "text": "The one whose hands are clean and whose heart is pure,\nwho has not lifted up my soul to what is false\nand has not sworn deceitfully.{b}"
+    },
+    {
+     "v": 5,
+     "text": "Such a one will receive a blessing from Yahweh\nand vindication from the God who saves him."
+    },
+    {
+     "v": 6,
+     "text": "Such is the generation that seeks him,\nthe people who seek your face: Jacob.\nSelah{c}"
+    },
+    {
+     "v": 7,
+     "text": "Lift your heads, you gates!\nRise, you ancient doors,\nso the King of glory can come in."
+    },
+    {
+     "v": 8,
+     "text": "Who is this King of glory?\nYahweh, strong and mighty,\nYahweh, mighty in battle."
+    },
+    {
+     "v": 9,
+     "text": "Lift your heads, you gates!\nLift them up, you ancient doors,\nso the King of glory can come in."
+    },
+    {
+     "v": 10,
+     "text": "Who is he, this King of glory?\nYahweh of armies,\nhe is the King of glory.\nSelah{d}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "24 title",
+     "text": "WLC 24:1 begins with the David heading and then the first numbered verse. They remain separate reader fields without a number shift."
+    },
+    {
+     "m": "b",
+     "ref": "24:4",
+     "text": "The pinned Hebrew has ‘my soul,’ a first-person expression within the description. Some Hebrew manuscripts and the Greek tradition are read in the third person, ‘his soul.’ The pinned form is retained rather than replaced by the alternative."
+    },
+    {
+     "m": "c",
+     "ref": "24:6",
+     "text": "The line ends with ‘Jacob’ and lacks the word ‘God’ before it. Here Jacob names the generation seeking Yahweh; the Greek Septuagint reads ‘the God of Jacob.’"
+    },
+    {
+     "m": "d",
+     "ref": "24:10",
+     "text": "The Hebrew title Yahweh Tsevaot refers to Yahweh as commander of armies or hosts. Selah is retained in verses 6 and 10."
+    }
+   ],
+   "title": "Of David. A psalm.{a}",
+   "subheads": {
+    "1": "The World Belongs to Yahweh",
+    "3": "Who Can Climb His Mountain?",
+    "7": "The King of Glory Comes"
+   }
+  },
+  {
+   "n": 25,
+   "paras": [
+    1,
+    4,
+    8,
+    12,
+    16,
+    22
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "To you, Yahweh,\nI lift up my life."
+    },
+    {
+     "v": 2,
+     "text": "My God, I put my trust in you.\nDo not let me be put to shame;\ndo not let my enemies triumph over me."
+    },
+    {
+     "v": 3,
+     "text": "Indeed, no one who waits for you will be put to shame.\nShame will come to those who betray without cause."
+    },
+    {
+     "v": 4,
+     "text": "Make your ways known to me, Yahweh;\nteach me your paths."
+    },
+    {
+     "v": 5,
+     "text": "Guide me in your truth and teach me,\nbecause you are the God who rescues me.\nI wait for you all day long."
+    },
+    {
+     "v": 6,
+     "text": "Remember your compassion, Yahweh, and your acts of faithful love,\nfor they have been there from long ago."
+    },
+    {
+     "v": 7,
+     "text": "Do not remember the sins and rebellions of my youth.\nRemember me with your faithful love,\nfor your goodness’ sake, Yahweh."
+    },
+    {
+     "v": 8,
+     "text": "Yahweh is good and upright;\nthat is why he shows sinners the way."
+    },
+    {
+     "v": 9,
+     "text": "He guides the humble in what is right\nand teaches the humble his way."
+    },
+    {
+     "v": 10,
+     "text": "All Yahweh’s paths are faithful love and truth\nfor those who keep his covenant and his testimonies."
+    },
+    {
+     "v": 11,
+     "text": "For the sake of your name, Yahweh,\nforgive my guilt, though it is great."
+    },
+    {
+     "v": 12,
+     "text": "Who is the person who reveres Yahweh?\nHe will teach that person the way to choose.{b}"
+    },
+    {
+     "v": 13,
+     "text": "That person will dwell in well-being,\nand his descendants will inherit the land."
+    },
+    {
+     "v": 14,
+     "text": "Yahweh shares his counsel with those who revere him,\nand makes his covenant known to them."
+    },
+    {
+     "v": 15,
+     "text": "My eyes are always on Yahweh,\nfor he will pull my feet out of the net."
+    },
+    {
+     "v": 16,
+     "text": "Turn to me and be gracious to me,\nfor I am lonely and afflicted."
+    },
+    {
+     "v": 17,
+     "text": "The troubles of my heart have grown wide;\nbring me out of my distress.{c}"
+    },
+    {
+     "v": 18,
+     "text": "See my affliction and my toil,\nand forgive all my sins."
+    },
+    {
+     "v": 19,
+     "text": "See how many enemies I have\nand how violently they hate me."
+    },
+    {
+     "v": 20,
+     "text": "Guard my life and rescue me.\nDo not let me be put to shame, for I take refuge in you."
+    },
+    {
+     "v": 21,
+     "text": "May integrity and uprightness guard me,\nfor I wait for you."
+    },
+    {
+     "v": 22,
+     "text": "Redeem Israel, God,\nout of all its troubles."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "25 title",
+     "text": "WLC 25:1 contains both the heading and the first numbered verse. Psalm 25 uses an irregular Hebrew alphabetic pattern, including a final prayer for Israel outside the ordinary sequence; the English follows the source order without manufacturing an English acrostic."
+    },
+    {
+     "m": "b",
+     "ref": "25:12",
+     "text": "Hebrew says ‘the way he will choose’; the one choosing may be Yahweh or the person being taught."
+    },
+    {
+     "m": "c",
+     "ref": "25:17",
+     "text": "The pointed Hebrew can be read as the troubles having widened, as here; a different division of the consonants can be heard as a plea for God to make room."
+    }
+   ],
+   "title": "Of David.{a}",
+   "subheads": {
+    "1": "I Trust You",
+    "4": "Teach Me Your Ways",
+    "8": "Yahweh Guides the Humble",
+    "12": "Who Fears Yahweh?",
+    "16": "Look at My Pain",
+    "22": "Rescue Israel"
+   }
+  }
+ ]
+}
