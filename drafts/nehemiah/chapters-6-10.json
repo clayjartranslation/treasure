@@ -1,0 +1,963 @@
+{
+ "id": "nehemiah",
+ "name": "Nehemiah",
+ "division": "Old Testament",
+ "sourceNote": "Nehemiah reader 6–10: original thought-for-thought English from public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Neh.xml SHA-256 be082e95c206469122455b9849d4dd08da50c817732d8198c1beece90402801a, Git blob 24319052ec0326b6ddaedb42f8607c2c21eb5b16. Reader 7:68 has no Nehemiah source verse; the reading is explicitly supplied from WLC Ezra 2:66, wlc/Ezra.xml SHA-256 07fb8b1df5765fcb49f5a1c629ccbbde65ce6c93ef0db3340f19d7e27ae15aa4. The source map records both chapter numbering differences and this exception. All 186 in-scope WLC Nehemiah verses are accounted for in 187 stable reader records including the marked Ezra parallel.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "6:1–19",
+    "reader": "6:1–19",
+    "verseOffset": 0
+   },
+   {
+    "source": "7:1–67",
+    "reader": "7:1–67",
+    "verseOffset": 0
+   },
+   {
+    "source": "Ezra 2:66",
+    "reader": "7:68",
+    "basis": "WLC Ezra parallel; no verse in WLC Nehemiah"
+   },
+   {
+    "source": "7:68–72",
+    "reader": "7:69–73",
+    "verseOffset": 1
+   },
+   {
+    "source": "8:1–18",
+    "reader": "8:1–18",
+    "verseOffset": 0
+   },
+   {
+    "source": "9:1–37",
+    "reader": "9:1–37",
+    "verseOffset": 0
+   },
+   {
+    "source": "10:1",
+    "reader": "9:38",
+    "verseOffset": 37
+   },
+   {
+    "source": "10:2–40",
+    "reader": "10:1–39",
+    "verseOffset": -1
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 6,
+   "paras": [
+    1,
+    5,
+    10,
+    14,
+    15,
+    17
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "When Sanballat, Tobiah, Geshem the Arab, and our other enemies heard that I had rebuilt the wall and that no breach remained, although I had not yet installed the doors in the gates,"
+    },
+    {
+     "v": 2,
+     "text": "Sanballat and Geshem sent me this message: “Come, let us meet at Kephirim in the Ono Valley.” But they were planning to harm me.{a}"
+    },
+    {
+     "v": 3,
+     "text": "I sent messengers to them with this reply: “I am doing important work and cannot come down. Why should the work stop while I leave it and come down to you?”"
+    },
+    {
+     "v": 4,
+     "text": "They sent me the same request four times, and each time I gave them the same answer."
+    },
+    {
+     "v": 5,
+     "text": "The fifth time Sanballat sent his attendant with the same message and an open letter in his hand."
+    },
+    {
+     "v": 6,
+     "text": "It said, “It is reported among the nations, and Gashmu says it too, that you and the Jews are planning to rebel. That is why you are building the wall. According to these reports you intend to become their king.{b}"
+    },
+    {
+     "v": 7,
+     "text": "You have even appointed prophets to proclaim about you in Jerusalem, ‘There is a king in Judah!’ Now reports like these will reach the king. So come and let us talk it over.”"
+    },
+    {
+     "v": 8,
+     "text": "I sent this reply: “None of what you say has happened. You are inventing these things yourself.”"
+    },
+    {
+     "v": 9,
+     "text": "They all wanted to frighten us, thinking, “Their hands will grow weak, and the work will never get done.” But now, strengthen my hands."
+    },
+    {
+     "v": 10,
+     "text": "I went to the house of Shemaiah son of Delaiah, son of Mehetabel, who was shut in. He said, “Let us meet in God’s house, inside the temple, and close the temple doors. They are coming to kill you. They are coming to kill you tonight.”"
+    },
+    {
+     "v": 11,
+     "text": "I replied, “Should a man like me run away? And who in my position could enter the temple and live? I will not go in.”"
+    },
+    {
+     "v": 12,
+     "text": "I realized that God had not sent him. He had spoken this prophecy against me because Tobiah and Sanballat had hired him."
+    },
+    {
+     "v": 13,
+     "text": "They hired him to frighten me into doing what he said so I would sin. Then they could give me a bad name and discredit me."
+    },
+    {
+     "v": 14,
+     "text": "My God, remember Tobiah and Sanballat for what they did, and also the prophet Noadiah and the other prophets who tried to frighten me."
+    },
+    {
+     "v": 15,
+     "text": "The wall was finished on the twenty-fifth day of Elul, in fifty-two days."
+    },
+    {
+     "v": 16,
+     "text": "When our enemies heard about it and all the nations around us saw, they lost confidence, for they recognized that this work had been accomplished with our God’s help.{c}"
+    },
+    {
+     "v": 17,
+     "text": "In those days the nobles of Judah were sending many letters to Tobiah, and Tobiah’s letters were coming to them."
+    },
+    {
+     "v": 18,
+     "text": "Many in Judah had sworn loyalty to him, because he was the son-in-law of Shecaniah son of Arah, and his son Jehohanan had married the daughter of Meshullam son of Berechiah."
+    },
+    {
+     "v": 19,
+     "text": "They spoke to me about his good deeds and reported my words to him. Tobiah sent letters to frighten me."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "6:2",
+     "text": "Kephirim can be understood as a place name or as a reference to villages in the Ono Valley."
+    },
+    {
+     "m": "b",
+     "ref": "6:6",
+     "text": "The letter calls him Gashmu, a form of Geshem’s name."
+    },
+    {
+     "m": "c",
+     "ref": "6:16",
+     "text": "The written form can be understood as ‘saw’; another traditional reading is ‘were afraid.’"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "paras": [
+    1,
+    5,
+    8,
+    26,
+    39,
+    43,
+    46,
+    57,
+    61,
+    66,
+    70,
+    73
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "After the wall had been rebuilt and I had installed the doors, the gatekeepers, singers, and Levites were appointed."
+    },
+    {
+     "v": 2,
+     "text": "I put my brother Hanani and Hananiah, the commander of the fortress, in charge of Jerusalem, for Hananiah was a trustworthy man who feared God more than most."
+    },
+    {
+     "v": 3,
+     "text": "I told them not to open Jerusalem’s gates until the sun was hot, and to shut and bar the doors while the guards were still on duty. I also told them to appoint guards from Jerusalem’s residents, some at their posts and others opposite their own homes.{a}"
+    },
+    {
+     "v": 4,
+     "text": "The city was spacious and large, but few people lived in it, and houses had not been rebuilt."
+    },
+    {
+     "v": 5,
+     "text": "My God put it into my heart to assemble the nobles, officials, and people to register them by their families. I found the genealogical record of those who had come up first, and this is what I found written in it:"
+    },
+    {
+     "v": 6,
+     "text": "These are the people of the province who came up from the captivity of the exiles whom King Nebuchadnezzar of Babylon had deported. They returned to Jerusalem and Judah, each to their own town."
+    },
+    {
+     "v": 7,
+     "text": "They came with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, and Baanah. This is the count of the people of Israel:{b}"
+    },
+    {
+     "v": 8,
+     "text": "Descendants of Parosh: 2,172."
+    },
+    {
+     "v": 9,
+     "text": "Descendants of Shephatiah: 372."
+    },
+    {
+     "v": 10,
+     "text": "Descendants of Arah: 652."
+    },
+    {
+     "v": 11,
+     "text": "Descendants of Pahath-moab, through the lines of Jeshua and Joab: 2,818."
+    },
+    {
+     "v": 12,
+     "text": "Descendants of Elam: 1,254."
+    },
+    {
+     "v": 13,
+     "text": "Descendants of Zattu: 845."
+    },
+    {
+     "v": 14,
+     "text": "Descendants of Zaccai: 760."
+    },
+    {
+     "v": 15,
+     "text": "Descendants of Binnui: 648."
+    },
+    {
+     "v": 16,
+     "text": "Descendants of Bebai: 628."
+    },
+    {
+     "v": 17,
+     "text": "Descendants of Azgad: 2,322."
+    },
+    {
+     "v": 18,
+     "text": "Descendants of Adonikam: 667."
+    },
+    {
+     "v": 19,
+     "text": "Descendants of Bigvai: 2,067."
+    },
+    {
+     "v": 20,
+     "text": "Descendants of Adin: 655."
+    },
+    {
+     "v": 21,
+     "text": "Descendants of Ater, through Hezekiah: 98."
+    },
+    {
+     "v": 22,
+     "text": "Descendants of Hashum: 328."
+    },
+    {
+     "v": 23,
+     "text": "Descendants of Bezai: 324."
+    },
+    {
+     "v": 24,
+     "text": "Descendants of Hariph: 112."
+    },
+    {
+     "v": 25,
+     "text": "Descendants of Gibeon: 95."
+    },
+    {
+     "v": 26,
+     "text": "People from Bethlehem and Netophah: 188."
+    },
+    {
+     "v": 27,
+     "text": "People from Anathoth: 128."
+    },
+    {
+     "v": 28,
+     "text": "People from Beth-azmaveth: 42."
+    },
+    {
+     "v": 29,
+     "text": "People from Kiriath-jearim, Chephirah, and Beeroth: 743."
+    },
+    {
+     "v": 30,
+     "text": "People from Ramah and Geba: 621."
+    },
+    {
+     "v": 31,
+     "text": "People from Michmas: 122."
+    },
+    {
+     "v": 32,
+     "text": "People from Bethel and Ai: 123."
+    },
+    {
+     "v": 33,
+     "text": "People from the other Nebo: 52."
+    },
+    {
+     "v": 34,
+     "text": "Descendants of the other Elam: 1,254."
+    },
+    {
+     "v": 35,
+     "text": "Descendants of Harim: 320."
+    },
+    {
+     "v": 36,
+     "text": "People from Jericho: 345."
+    },
+    {
+     "v": 37,
+     "text": "Descendants of Lod, Hadid, and Ono: 721."
+    },
+    {
+     "v": 38,
+     "text": "Descendants of Senaah: 3,930."
+    },
+    {
+     "v": 39,
+     "text": "Priests: the descendants of Jedaiah of Jeshua’s house, 973."
+    },
+    {
+     "v": 40,
+     "text": "Descendants of Immer: 1,052."
+    },
+    {
+     "v": 41,
+     "text": "Descendants of Pashhur: 1,247."
+    },
+    {
+     "v": 42,
+     "text": "Descendants of Harim: 1,017."
+    },
+    {
+     "v": 43,
+     "text": "Levites: the descendants of Jeshua and Kadmiel, of the line of Hodevah, 74."
+    },
+    {
+     "v": 44,
+     "text": "Singers: the descendants of Asaph, 148."
+    },
+    {
+     "v": 45,
+     "text": "Gatekeepers: the descendants of Shallum, Ater, Talmon, Akkub, Hatita, and Shobai, 138 in all."
+    },
+    {
+     "v": 46,
+     "text": "Temple servants: the families of Ziha, Hasupha, and Tabbaoth."
+    },
+    {
+     "v": 47,
+     "text": "The families of Keros, Sia, and Padon."
+    },
+    {
+     "v": 48,
+     "text": "The families of Lebanah, Hagabah, and Salmai."
+    },
+    {
+     "v": 49,
+     "text": "The families of Hanan, Giddel, and Gahar."
+    },
+    {
+     "v": 50,
+     "text": "The families of Reaiah, Rezin, and Nekoda."
+    },
+    {
+     "v": 51,
+     "text": "The families of Gazzam, Uzza, and Paseah."
+    },
+    {
+     "v": 52,
+     "text": "The families of Besai, Meunim, and Nephushesim."
+    },
+    {
+     "v": 53,
+     "text": "The families of Bakbuk, Hakupha, and Harhur."
+    },
+    {
+     "v": 54,
+     "text": "The families of Bazlith, Mehida, and Harsha."
+    },
+    {
+     "v": 55,
+     "text": "The families of Barkos, Sisera, and Temah."
+    },
+    {
+     "v": 56,
+     "text": "The families of Neziah, and Hatipha."
+    },
+    {
+     "v": 57,
+     "text": "Descendants of Solomon’s servants: the families of Sotai, Sophereth, and Perida."
+    },
+    {
+     "v": 58,
+     "text": "The families of Jaala, Darkon, and Giddel."
+    },
+    {
+     "v": 59,
+     "text": "The families of Shephatiah, Hattil, Pochereth-hazzebaim, and Amon."
+    },
+    {
+     "v": 60,
+     "text": "The temple servants and the descendants of Solomon’s servants numbered 392 in all."
+    },
+    {
+     "v": 61,
+     "text": "The following came up from Tel-melah, Tel-harsha, Cherub, Addon, and Immer, but could not establish their ancestral houses or show whether they were descended from Israel:"
+    },
+    {
+     "v": 62,
+     "text": "the descendants of Delaiah, Tobiah, and Nekoda, 642 in all."
+    },
+    {
+     "v": 63,
+     "text": "Among the priests were descendants of Habaiah, Hakkoz, and Barzillai. Barzillai had married a daughter of Barzillai the Gileadite and was called by their name."
+    },
+    {
+     "v": 64,
+     "text": "These men looked for their entries in the genealogical records, but they were not found. They were excluded from the priesthood as unqualified."
+    },
+    {
+     "v": 65,
+     "text": "The governor told them not to eat the most sacred food until a priest could serve with the Urim and Thummim."
+    },
+    {
+     "v": 66,
+     "text": "The entire assembly numbered 42,360,"
+    },
+    {
+     "v": 67,
+     "text": "apart from their 7,337 male and female servants. They also had 245 men and women who sang."
+    },
+    {
+     "v": 68,
+     "text": "The parallel register adds 736 horses and 245 mules.{c}"
+    },
+    {
+     "v": 69,
+     "text": "They had 435 camels and 6,720 donkeys."
+    },
+    {
+     "v": 70,
+     "text": "Some of the ancestral heads gave to the work. The governor put into the treasury a thousand gold darics, fifty basins, and five hundred thirty priestly tunics.{d}"
+    },
+    {
+     "v": 71,
+     "text": "Some heads of ancestral houses gave to the treasury for the work twenty thousand gold darics and twenty-two hundred minas of silver."
+    },
+    {
+     "v": 72,
+     "text": "The rest of the people gave twenty thousand gold darics, two thousand minas of silver, and sixty-seven priestly tunics."
+    },
+    {
+     "v": 73,
+     "text": "The priests, Levites, gatekeepers, singers, some of the people, the temple servants, and all Israel settled in their towns. When the seventh month came, the Israelites were living in their towns."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "7:3",
+     "text": "The Hebrew phrase about remaining at their posts is compressed. The main reading takes it as referring to the gate guards."
+    },
+    {
+     "m": "b",
+     "ref": "7:7",
+     "text": "The list resembles Ezra 2 but contains differences in names and numbers. This register is not harmonized with Ezra’s."
+    },
+    {
+     "m": "c",
+     "ref": "7:68",
+     "text": "This reader verse has no corresponding verse in the pinned WLC Nehemiah text. The numbers are supplied from the parallel register in the same pinned edition, Ezra 2:66. WLC Nehemiah 7:68 resumes at reader 7:69."
+    },
+    {
+     "m": "d",
+     "ref": "7:70",
+     "text": "The Hebrew number expression is unusual but is retained as five hundred thirty, without changing it to match Ezra’s list."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "paras": [
+    1,
+    4,
+    7,
+    9,
+    13,
+    16
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "All the people gathered together in the square in front of the Water Gate. They told Ezra the scribe to bring the book of Moses’ instruction, which Yahweh had given to Israel."
+    },
+    {
+     "v": 2,
+     "text": "On the first day of the seventh month, Ezra the priest brought the instruction before the assembly, men and women and everyone who could listen with understanding."
+    },
+    {
+     "v": 3,
+     "text": "He read from it facing the square in front of the Water Gate from daybreak until midday, before the men and women and those who could understand. Everyone listened attentively to the book of instruction."
+    },
+    {
+     "v": 4,
+     "text": "Ezra the scribe stood on a wooden platform made for the occasion. Beside him on his right stood Mattithiah, Shema, Anaiah, Uriah, Hilkiah, and Maaseiah. On his left were Pedaiah, Mishael, Malchijah, Hashum, Hashbaddanah, Zechariah, and Meshullam."
+    },
+    {
+     "v": 5,
+     "text": "Ezra opened the book where everyone could see, for he was above the people. When he opened it, everyone stood."
+    },
+    {
+     "v": 6,
+     "text": "Ezra blessed Yahweh, the great God, and all the people raised their hands and answered, “Amen! Amen!” Then they bowed and worshiped Yahweh with their faces to the ground."
+    },
+    {
+     "v": 7,
+     "text": "Jeshua, Bani, Sherebiah, Jamin, Akkub, Shabbethai, Hodiah, Maaseiah, Kelita, Azariah, Jozabad, Hanan, and Pelaiah, the Levites, helped the people understand the instruction while the people remained in their places."
+    },
+    {
+     "v": 8,
+     "text": "They read from the book of God’s instruction clearly and explained the meaning so the people understood what was read.{a}"
+    },
+    {
+     "v": 9,
+     "text": "Nehemiah the governor, Ezra the priest and scribe, and the Levites who were teaching the people said to the whole assembly, “This day is holy to Yahweh your God. Do not mourn or weep.” The people had been weeping as they heard the words of the instruction."
+    },
+    {
+     "v": 10,
+     "text": "He told them, “Go, eat rich food and drink sweet drinks. Send portions to those who have nothing prepared, for this day is holy to our Lord. Do not grieve, for the joy of Yahweh is your strength.”"
+    },
+    {
+     "v": 11,
+     "text": "The Levites calmed the people: “Be quiet, for this day is holy. Do not grieve.”"
+    },
+    {
+     "v": 12,
+     "text": "Then all the people went to eat and drink, send portions to others, and celebrate with great joy, because they understood what had been explained to them."
+    },
+    {
+     "v": 13,
+     "text": "On the second day the family heads of all the people, along with the priests and Levites, gathered around Ezra the scribe to gain understanding of the words of the instruction."
+    },
+    {
+     "v": 14,
+     "text": "They found written in the instruction Yahweh had given through Moses that the Israelites were to live in shelters during the festival in the seventh month."
+    },
+    {
+     "v": 15,
+     "text": "They were to announce it throughout their towns and in Jerusalem: “Go into the hills and bring olive branches, branches from oil trees, myrtle branches, palm branches, and branches from leafy trees to make shelters, as written.”{b}"
+    },
+    {
+     "v": 16,
+     "text": "The people went out, brought branches, and made shelters on their roofs, in their courtyards, in the courtyards of God’s house, and in the squares at the Water Gate and Ephraim Gate."
+    },
+    {
+     "v": 17,
+     "text": "The whole assembly of those who had returned from captivity made shelters and lived in them. From the days of Joshua son of Nun until that day the Israelites had not done it this way. There was tremendous joy."
+    },
+    {
+     "v": 18,
+     "text": "Ezra read from the book of God’s instruction daily, from the first day to the last. They celebrated for seven days, and on the eighth day they held a solemn assembly as prescribed."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "8:8",
+     "text": "The Hebrew word can refer to clear reading, division into sections, or interpretation. The verse explicitly adds explanation and understanding."
+    },
+    {
+     "m": "b",
+     "ref": "8:15",
+     "text": "The identity of the oil tree is uncertain; the verse lists it separately from the olive."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "paras": [
+    1,
+    4,
+    6,
+    9,
+    16,
+    22,
+    26,
+    32,
+    36,
+    38
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "On the twenty-fourth day of that month, the Israelites gathered to fast, wearing sackcloth with soil on their heads."
+    },
+    {
+     "v": 2,
+     "text": "Those of Israelite descent separated themselves from all foreigners. They stood and confessed their own sins and their ancestors’ wrongdoings."
+    },
+    {
+     "v": 3,
+     "text": "They stood in their places and read from the book of the instruction of Yahweh their God for a quarter of the day. For another quarter they confessed and worshiped Yahweh their God."
+    },
+    {
+     "v": 4,
+     "text": "Jeshua, Bani, Kadmiel, Shebaniah, Bunni, Sherebiah, Bani, and Chenani stood on the Levites’ platform and cried out loudly to Yahweh their God."
+    },
+    {
+     "v": 5,
+     "text": "The Levites Jeshua, Kadmiel, Bani, Hashabneiah, Sherebiah, Hodiah, Shebaniah, and Pethahiah said, “Stand up and bless Yahweh your God from everlasting to everlasting! May your glorious name be blessed, exalted above all blessing and praise."
+    },
+    {
+     "v": 6,
+     "text": "You alone are Yahweh. You made the heavens, the highest heavens with all their host, the earth and all that is on it, and the seas and everything in them. You give life to them all, and heaven’s host bows before you."
+    },
+    {
+     "v": 7,
+     "text": "You are Yahweh God, who chose Abram, brought him out of Ur of the Chaldeans, and named him Abraham."
+    },
+    {
+     "v": 8,
+     "text": "You found his heart faithful before you and made a covenant with him to give his descendants the land of the Canaanites, Hittites, Amorites, Perizzites, Jebusites, and Girgashites. You kept your word, because you are righteous."
+    },
+    {
+     "v": 9,
+     "text": "You saw our ancestors’ suffering in Egypt and heard their cry at the Sea of Reeds.{a}"
+    },
+    {
+     "v": 10,
+     "text": "You gave signs and wonders against Pharaoh, his servants, and all the people of his land, because you knew how arrogantly they had treated our ancestors. You made a name for yourself that endures to this day."
+    },
+    {
+     "v": 11,
+     "text": "You split the sea before them, and they passed through it on dry ground. You hurled their pursuers into the depths, like a stone into mighty waters."
+    },
+    {
+     "v": 12,
+     "text": "By day you led them with a pillar of cloud, and by night with a pillar of fire to light the road they should take."
+    },
+    {
+     "v": 13,
+     "text": "You came down on Mount Sinai and spoke with them from heaven. You gave them just rulings, trustworthy instructions, and good statutes and commands."
+    },
+    {
+     "v": 14,
+     "text": "You made your holy Sabbath known to them and gave them commands, statutes, and instruction through your servant Moses."
+    },
+    {
+     "v": 15,
+     "text": "You gave them bread from heaven for their hunger and brought water out of a rock for their thirst. You told them to go in and possess the land you had sworn to give them."
+    },
+    {
+     "v": 16,
+     "text": "But they, our ancestors, acted arrogantly. They became stubborn and did not listen to your commands."
+    },
+    {
+     "v": 17,
+     "text": "They refused to listen and forgot the wonders you had done among them. They grew stubborn and appointed a leader to return to their slavery in their rebellion. But you are a God ready to forgive, gracious and compassionate, slow to anger and rich in faithful love. You did not abandon them.{b}"
+    },
+    {
+     "v": 18,
+     "text": "Even when they made a cast calf and said, ‘This is your God who brought you up from Egypt,’ they committed great acts of contempt."
+    },
+    {
+     "v": 19,
+     "text": "In your great compassion you did not abandon them in the wilderness. The pillar of cloud did not leave them by day but guided them along the road, and the pillar of fire by night lit the road they should take."
+    },
+    {
+     "v": 20,
+     "text": "You gave your good Spirit to instruct them. You did not withhold your manna from their mouths, and you gave them water for their thirst."
+    },
+    {
+     "v": 21,
+     "text": "For forty years you sustained them in the wilderness. They lacked nothing; their clothes did not wear out and their feet did not swell."
+    },
+    {
+     "v": 22,
+     "text": "You gave them kingdoms and peoples, apportioning them out to the farthest corners. They took possession of Sihon’s land, the land of the king of Heshbon, and the land of Og king of Bashan.{c}"
+    },
+    {
+     "v": 23,
+     "text": "You made their children as numerous as the stars of heaven and brought them into the land you had told their ancestors to enter and possess."
+    },
+    {
+     "v": 24,
+     "text": "Their children went in and possessed the land. You subdued its inhabitants, the Canaanites, and handed over the inhabitants, their kings, and the peoples of the land so Israel could do with them as they wished."
+    },
+    {
+     "v": 25,
+     "text": "They captured fortified cities and fertile ground. They took over houses filled with good things, hewn cisterns, vineyards, olive groves, and abundant fruit trees. They ate their fill, grew well fed, and delighted in your great goodness."
+    },
+    {
+     "v": 26,
+     "text": "But they disobeyed and rebelled against you. They threw your instruction behind their backs and killed your prophets who warned them to turn back to you. They committed great acts of contempt."
+    },
+    {
+     "v": 27,
+     "text": "So you handed them over to their adversaries, who oppressed them. In their distress they cried out to you. You heard from heaven, and in your great compassion you gave them deliverers who rescued them from their adversaries."
+    },
+    {
+     "v": 28,
+     "text": "But when they had rest they went back to doing evil before you. You abandoned them to their enemies, who ruled over them. They turned and cried out to you again, and you heard from heaven. In your compassion you rescued them many times."
+    },
+    {
+     "v": 29,
+     "text": "You warned them to return to your instruction, but they acted arrogantly and did not listen to your commands. They sinned against your rulings, which give life to the person who does them. They turned a stubborn shoulder, stiffened their necks, and would not listen."
+    },
+    {
+     "v": 30,
+     "text": "You were patient with them for many years and warned them by your Spirit through your prophets. But they would not listen, and you handed them over to the peoples of the lands."
+    },
+    {
+     "v": 31,
+     "text": "Still, in your great compassion you did not put an end to them or abandon them, for you are a gracious and compassionate God."
+    },
+    {
+     "v": 32,
+     "text": "Now, our God, great, mighty, and awesome, who keeps covenant and faithful love, do not regard as small all the hardship that has found us, our kings, officials, priests, prophets, ancestors, and all your people, from the days of the Assyrian kings until today."
+    },
+    {
+     "v": 33,
+     "text": "You have been just in all that has happened to us. You acted faithfully, but we acted wickedly."
+    },
+    {
+     "v": 34,
+     "text": "Our kings, officials, priests, and ancestors did not follow your instruction. They paid no attention to the commands and warnings you gave them."
+    },
+    {
+     "v": 35,
+     "text": "Even in their own kingdom, with all the good you gave them and in the wide, fertile land you set before them, they did not serve you or turn from their evil deeds."
+    },
+    {
+     "v": 36,
+     "text": "Here we are today, servants. In the land you gave our ancestors so they could eat its fruit and enjoy its good, here we are, servants in it."
+    },
+    {
+     "v": 37,
+     "text": "Its abundant harvest goes to the kings you set over us because of our sins. They rule over our bodies and livestock as they please, and we are in deep distress.”"
+    },
+    {
+     "v": 38,
+     "text": "In view of all this we are making a binding pledge and putting it in writing. Our officials, Levites, and priests are putting their seals on it.{d}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "9:9",
+     "text": "The Hebrew name is Yam Suph, traditionally rendered ‘Red Sea.’"
+    },
+    {
+     "m": "b",
+     "ref": "9:17",
+     "text": "The pinned text has ‘in their rebellion’; the reference to their return is to bondage."
+    },
+    {
+     "m": "c",
+     "ref": "9:22",
+     "text": "The Hebrew has ‘the land of Sihon and the land of the king of Heshbon.’ Both descriptions are retained."
+    },
+    {
+     "m": "d",
+     "ref": "9:38",
+     "text": "This transition verse is WLC 10:1 and reader 9:38. WLC 10:2–40 is reader 10:1–39."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "paras": [
+    1,
+    9,
+    14,
+    28,
+    30,
+    32,
+    34,
+    37
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Those who sealed it included Nehemiah the governor, son of Hacaliah, and Zedekiah."
+    },
+    {
+     "v": 2,
+     "text": "Seraiah, Azariah, Jeremiah."
+    },
+    {
+     "v": 3,
+     "text": "Pashhur, Amariah, Malchijah."
+    },
+    {
+     "v": 4,
+     "text": "Hattush, Shebaniah, Malluch."
+    },
+    {
+     "v": 5,
+     "text": "Harim, Meremoth, Obadiah."
+    },
+    {
+     "v": 6,
+     "text": "Daniel, Ginnethon, Baruch."
+    },
+    {
+     "v": 7,
+     "text": "Meshullam, Abijah, Mijamin."
+    },
+    {
+     "v": 8,
+     "text": "Maaziah, Bilgai, Shemaiah. These were the priests."
+    },
+    {
+     "v": 9,
+     "text": "The Levites: Jeshua son of Azaniah, Binnui of the descendants of Henadad, Kadmiel."
+    },
+    {
+     "v": 10,
+     "text": "Their fellow Levites: Shebaniah, Hodiah, Kelita, Pelaiah, Hanan."
+    },
+    {
+     "v": 11,
+     "text": "Mica, Rehob, Hashabiah."
+    },
+    {
+     "v": 12,
+     "text": "Zaccur, Sherebiah, Shebaniah."
+    },
+    {
+     "v": 13,
+     "text": "Hodiah, Bani, Beninu."
+    },
+    {
+     "v": 14,
+     "text": "The leaders of the people: Parosh, Pahath-moab, Elam, Zattu, Bani."
+    },
+    {
+     "v": 15,
+     "text": "Bunni, Azgad, Bebai."
+    },
+    {
+     "v": 16,
+     "text": "Adonijah, Bigvai, Adin."
+    },
+    {
+     "v": 17,
+     "text": "Ater, Hezekiah, Azzur."
+    },
+    {
+     "v": 18,
+     "text": "Hodiah, Hashum, Bezai."
+    },
+    {
+     "v": 19,
+     "text": "Hariph, Anathoth, Nebai."
+    },
+    {
+     "v": 20,
+     "text": "Magpiash, Meshullam, Hezir."
+    },
+    {
+     "v": 21,
+     "text": "Meshezabel, Zadok, Jaddua."
+    },
+    {
+     "v": 22,
+     "text": "Pelatiah, Hanan, Anaiah."
+    },
+    {
+     "v": 23,
+     "text": "Hoshea, Hananiah, Hasshub."
+    },
+    {
+     "v": 24,
+     "text": "Hallohesh, Pilha, Shobek."
+    },
+    {
+     "v": 25,
+     "text": "Rehum, Hashabnah, Maaseiah."
+    },
+    {
+     "v": 26,
+     "text": "Ahijah, Hanan, Anan."
+    },
+    {
+     "v": 27,
+     "text": "Malluch, Harim, Baanah."
+    },
+    {
+     "v": 28,
+     "text": "The rest of the people, including the priests, Levites, gatekeepers, singers, temple servants, and all who had separated themselves from the peoples of the lands to follow God’s instruction, joined in with their wives, sons, and daughters, all who had knowledge and understanding."
+    },
+    {
+     "v": 29,
+     "text": "They joined their fellow Israelites, their nobles, and bound themselves by a curse and an oath to follow God’s instruction given through Moses, God’s servant, and to keep and carry out all the commands, rulings, and statutes of Yahweh our Lord."
+    },
+    {
+     "v": 30,
+     "text": "We will not give our daughters to the peoples of the land or take their daughters for our sons."
+    },
+    {
+     "v": 31,
+     "text": "If the peoples of the land bring goods or grain to sell on the Sabbath, we will not buy from them on a Sabbath or holy day. We will let the seventh year lie fallow and release every debt.{a}"
+    },
+    {
+     "v": 32,
+     "text": "We took on the obligation of giving a third of a shekel every year for the service of our God’s house,"
+    },
+    {
+     "v": 33,
+     "text": "for the bread arranged on the table, the regular grain offerings and burnt offerings, the Sabbaths, new moons, appointed festivals, sacred offerings, purification offerings to make atonement for Israel, and all the work of our God’s house."
+    },
+    {
+     "v": 34,
+     "text": "We, the priests, Levites, and people, cast lots for the wood offering. Each ancestral house is to bring it to our God’s house at the appointed time year by year, for burning on the altar of Yahweh our God as written in the instruction."
+    },
+    {
+     "v": 35,
+     "text": "We will bring the first produce of our land and the first fruit of every tree to Yahweh’s house year by year."
+    },
+    {
+     "v": 36,
+     "text": "We will bring the firstborn of our sons and livestock, as written in the instruction, and the firstborn of our herds and flocks to our God’s house, to the priests who serve there.{b}"
+    },
+    {
+     "v": 37,
+     "text": "We will bring our first dough, our contributions, the fruit of every tree, new wine, and oil to the priests, to the chambers of our God’s house. We will bring a tenth of our land’s produce to the Levites, who collect the tithes in all the towns where we work."
+    },
+    {
+     "v": 38,
+     "text": "A priest descended from Aaron is to accompany the Levites when they collect the tithes. The Levites are to bring a tenth of the tithe to our God’s house, to the chambers of the treasury."
+    },
+    {
+     "v": 39,
+     "text": "The Israelites and Levites are to bring the contributions of grain, new wine, and oil to the chambers where the sanctuary vessels are kept, and where the priests on duty, gatekeepers, and singers are. We will not neglect our God’s house."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "10:31",
+     "text": "The wording about the seventh year is compact; letting the land rest and releasing debts reflects the related Sabbath-year instructions."
+    },
+    {
+     "m": "b",
+     "ref": "10:36",
+     "text": "The verse refers to the instructions about consecration and redemption of firstborn sons; it does not describe sacrificing children."
+    }
+   ]
+  }
+ ]
+}
