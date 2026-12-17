@@ -2,7 +2,7 @@
  "id": "job",
  "name": "Job",
  "division": "Old Testament",
- "sourceNote": "Job reader 1–40: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 1019 Hebrew source and reader coordinates match. WLC 40:25–32 corresponds to reader Job 41:1–8 and is not covered by this attribution. The source workflow for reader chapters 41–42 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Job reader 1–42: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 1070 Hebrew source verses map one-to-one to existing reader records. WLC 40:25–32 maps to reader 41:1–8; WLC 41:1–26 maps to reader 41:9–34; all other chapter and verse coordinates match. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -29,6 +29,21 @@
    {
     "source": "40:1–24",
     "reader": "40:1–24",
+    "verseOffset": 0
+   },
+   {
+    "source": "40:25–32",
+    "reader": "41:1–8",
+    "verseOffset": -24
+   },
+   {
+    "source": "41:1–26",
+    "reader": "41:9–34",
+    "verseOffset": 8
+   },
+   {
+    "source": "42:1–17",
+    "reader": "42:1–17",
     "verseOffset": 0
    }
   ]
@@ -5746,213 +5761,199 @@
    "n": 41,
    "paras": [
     1,
+    6,
     9,
-    12
+    12,
+    15,
+    18,
+    23,
+    26,
+    30,
+    33
    ],
    "verses": [
     {
      "v": 1,
-     "text": "“Can you pull Leviathan{a} out with a fishhook,{b}\nor tie down his tongue with a rope?"
+     "text": "“Can you pull Leviathan up with a fishhook\nor hold its tongue down with a cord?{a}"
     },
     {
      "v": 2,
-     "text": "Can you thread a cord through his nose,\nor pierce his jaw with a hook?"
+     "text": "Can you put a reed cord through its nose\nor pierce its jaw with a hook?"
     },
     {
      "v": 3,
-     "text": "Will he plead with you over and over for mercy?\nWill he speak softly to you?"
+     "text": "Will it beg and plead with you?\nWill it speak to you in gentle words?"
     },
     {
      "v": 4,
-     "text": "Will he sign a treaty with you\nto serve as your slave for life?"
+     "text": "Will it make a covenant with you\nso you can take it as your slave for life?"
     },
     {
      "v": 5,
-     "text": "Will you play with him like a pet bird,\nor put him on a leash for your daughters?"
+     "text": "Will you play with it like a bird\nor tie it up for your girls?"
     },
     {
      "v": 6,
-     "text": "Will fishing crews bargain over him?\nWill they cut him up and sell him among the merchants?"
+     "text": "Will the fishing crews bargain over it\nand divide it among the merchants?{b}"
     },
     {
      "v": 7,
-     "text": "Can you riddle his skin with harpoons,\nor his head with fishing spears?"
+     "text": "Can you fill its hide with barbs\nor its head with fishing spears?"
     },
     {
      "v": 8,
-     "text": "Put your hand on him once,\nand you will never forget the fight, and never try again!"
+     "text": "Lay your hand on it and you will remember the struggle.\nYou will not do it again."
     },
     {
      "v": 9,
-     "text": "“Anyone who hopes to beat him is let down.{c}\nIs a man not knocked flat just by seeing him?"
+     "text": "Look, the hope of overcoming it proves false.\nA person is thrown down at the very sight of it."
     },
     {
      "v": 10,
-     "text": "No one is bold enough to stir him up.\nSo who can stand against me?"
+     "text": "No one is fierce enough to stir it up.\nWho, then, can stand before me?"
     },
     {
      "v": 11,
-     "text": "Who has given me anything first, so that I owe him?{d}\nEverything under all the sky is mine."
+     "text": "Who has given me anything first, so that I must repay him?\nEverything under all the heavens is mine."
     },
     {
      "v": 12,
-     "text": "“I must speak of his limbs,\nhis great power, and his fine shape."
+     "text": "I will not keep silent about its limbs,\nits great strength, or its fine proportions."
     },
     {
      "v": 13,
-     "text": "Who can peel off his outer coat?\nWho can get inside his double armor?{e}"
+     "text": "Who can strip away its outer coat?\nWho can go in between its jaws?{c}"
     },
     {
      "v": 14,
-     "text": "Who can pry open the doors of his mouth?\nHis teeth are ringed with terror."
+     "text": "Who has opened the doors of its face?\nTerror rings its teeth."
     },
     {
      "v": 15,
-     "text": "His back is made of rows of shields,{f}\nsealed up tight together."
+     "text": "Its pride is its rows of shields,\nclosed up as with a tight seal."
     },
     {
      "v": 16,
-     "text": "Each is so close to the next\nthat not even air can slip between."
+     "text": "One fits against another;\nnot even a breath can pass between them."
     },
     {
      "v": 17,
-     "text": "Each one clings to the next.\nThey are locked together and cannot be pried apart."
+     "text": "Each clings to the next.\nThey lock together and cannot be pulled apart."
     },
     {
      "v": 18,
-     "text": "His sneezes throw off flashes of light.\nHis eyes shine like the first rays of dawn.{g}"
+     "text": "Its sneezes flash with light,\nand its eyes are like the eyelids of dawn."
     },
     {
      "v": 19,
-     "text": "Flames shoot from his mouth.\nSparks of fire fly out."
+     "text": "Torches shoot from its mouth;\nsparks of fire leap out."
     },
     {
      "v": 20,
-     "text": "Smoke pours from his nose,\nlike steam from a boiling pot over a reed fire."
+     "text": "Smoke comes from its nostrils,\nas from a pot blown hot over reeds."
     },
     {
      "v": 21,
-     "text": "His breath lights coals on fire,\nand a blaze comes out of his mouth."
+     "text": "Its breath sets coals ablaze,\nand a flame comes out of its mouth."
     },
     {
      "v": 22,
-     "text": "Strength lives in his neck,\nand terror dances in front of him."
+     "text": "Strength lodges in its neck,\nand dread dances ahead of it."
     },
     {
      "v": 23,
-     "text": "The folds of his flesh are welded together,\nsolid and unmoving."
+     "text": "The folds of its flesh cling together,\nfirm on its body and unyielding."
     },
     {
      "v": 24,
-     "text": "His heart is solid as stone,\nsolid as the lower millstone."
+     "text": "Its heart is cast hard as stone,\nhard as the lower millstone."
     },
     {
      "v": 25,
-     "text": "When he rises up, even the mighty{h} are afraid.\nWhen he thrashes, they lose their senses."
+     "text": "When it rises, even the mighty are afraid;\nthey reel at the crashing.{d}"
     },
     {
      "v": 26,
-     "text": "A sword that hits him does no good,\nnor does a spear, an arrow, or a dart.{i}"
+     "text": "If a sword reaches it, the sword does not hold,\nnor do spear, dart, or javelin.{e}"
     },
     {
      "v": 27,
-     "text": "To him iron is like straw,\nand bronze is like rotten wood."
+     "text": "It regards iron as straw\nand bronze as rotten wood."
     },
     {
      "v": 28,
-     "text": "Arrows do not make him run.\nSlingstones are like husks to him."
+     "text": "An arrow will not drive it off;\nslingstones turn to chaff against it."
     },
     {
      "v": 29,
-     "text": "Clubs are like stubble to him.\nHe laughs at the whistle of a flying spear."
+     "text": "It regards a club as chaff\nand laughs at the rattling of the javelin."
     },
     {
      "v": 30,
-     "text": "His belly has sharp shards like broken pots.\nHe drags across the mud like a threshing sled."
+     "text": "Its underside is like jagged pottery;\nit leaves a threshing sledge’s trail in the mud."
     },
     {
      "v": 31,
-     "text": "He churns the deep until it bubbles like a pot.\nHe stirs the sea like a pot of perfume."
+     "text": "It makes the depths boil like a pot;\nit churns the sea like a pot of ointment."
     },
     {
      "v": 32,
-     "text": "He leaves a shining wake behind him.\nYou would think the ocean had gray hair."
+     "text": "It leaves a shining path behind it,\nas though the deep had turned white-haired."
     },
     {
      "v": 33,
-     "text": "Nothing on earth is like him,\na creature made to have no fear."
+     "text": "On earth there is nothing like it,\na creature made without fear."
     },
     {
      "v": 34,
-     "text": "He looks down on everything proud.\nHe is king over all the beasts of pride.”{j}"
+     "text": "It looks down on everything that is lofty;\nit is king over all the proud creatures.”{f}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "41:1",
-     "text": "Hebrew Livyatan. See the note at 3:8. This is often thought to describe the crocodile, but it is made larger with features of a sea monster, such as fire from the mouth (verses 18–21). Its identity is uncertain. In the Hebrew text, 41:1–8 is numbered 40:25–32, and 41:9–34 is 41:1–26."
+     "text": "Leviathan is the creature named in Hebrew; the poem does not settle its identification. The Leviathan speech starts at WLC Job 40:25; WLC 40:25–32 is reader 41:1–8, and WLC 41:1–26 is reader 41:9–34."
     },
     {
      "m": "b",
-     "ref": "41:1",
-     "text": "Or “a hook.”"
+     "ref": "41:6",
+     "text": "The Hebrew term could mean companions, a fishing company, or traders. The final word can refer to merchants or Canaanites; commercial bargaining fits the two lines here."
     },
     {
      "m": "c",
-     "ref": "41:9",
-     "text": "Original: “his hope is false,” that is, the hope of anyone who would attack him."
+     "ref": "41:13",
+     "text": "The Hebrew literally speaks of entering ‘the double of its bridle.’ This may describe the jaws or a double row of teeth; another reading pictures fitting it with a bridle."
     },
     {
      "m": "d",
-     "ref": "41:11",
-     "text": "The Hebrew of verses 10–11 is hard. Some copies and the Septuagint say “Who can stand before him? Who has faced him and come out safe?” Compare Romans 11:35."
+     "ref": "41:25",
+     "text": "The first line can mean the mighty or divine beings. The verb in the last clause is unusual; it has been taken as reeling, shrinking back, or purifying themselves in fear."
     },
     {
      "m": "e",
-     "ref": "41:13",
-     "text": "This follows the Septuagint, “inside the fold of his breastplate.” The Hebrew says “his double bridle,” perhaps meaning the jaws."
+     "ref": "41:26",
+     "text": "The Hebrew names several weapons, but the precise identity of the last two items is uncertain. The poem emphasizes that none can overcome Leviathan."
     },
     {
      "m": "f",
-     "ref": "41:15",
-     "text": "Or “His pride is his rows of shields.” The Hebrew words for “pride” and “back” differ only in their vowels."
-    },
-    {
-     "m": "g",
-     "ref": "41:18",
-     "text": "The Septuagint says “When he sneezes a light shines, and his eyes look like the morning star.”"
-    },
-    {
-     "m": "h",
-     "ref": "41:25",
-     "text": "Or “the gods.”"
-    },
-    {
-     "m": "i",
-     "ref": "41:26",
-     "text": "The Hebrew word is found only here. It may mean “javelin” or “coat of armor.”"
-    },
-    {
-     "m": "j",
      "ref": "41:34",
-     "text": "Original: “sons of pride,” also in 28:8. They are probably proud wild animals. The Septuagint says “he is king of everything in the waters.”"
+     "text": "Hebrew ‘sons of pride’ or ‘proud ones.’ It describes creatures noted for their pride; it need not identify a particular species."
     }
-   ],
-   "subheads": {
-    "1": "Leviathan, King of the Proud",
-    "9": "No One Dares Wake Him",
-    "12": "His Strength and Armor"
-   }
+   ]
   },
   {
    "n": 42,
    "paras": [
     1,
-    2,
+    3,
+    5,
     7,
+    9,
     10,
-    12
+    12,
+    13,
+    16
    ],
    "verses": [
     {
@@ -5961,131 +5962,101 @@
     },
     {
      "v": 2,
-     "text": "“You can do anything, I know.\nNothing you plan can be blocked."
+     "text": "“I know you can do everything\nand that no purpose of yours can be thwarted."
     },
     {
      "v": 3,
-     "text": "You asked, ‘Who is this that hides my plans without knowing what he says?’\nI spoke about things I did not understand,\nthings too wonderful for me to know."
+     "text": "‘Who is this who hides counsel without knowledge?’\nI spoke about things I did not understand,\nwonders beyond me that I did not know.{a}"
     },
     {
      "v": 4,
-     "text": "You said, ‘Now listen, and I will speak.\nI will question you, and you will tell me the answers.’"
+     "text": "‘Listen now, and I will speak;\nI will question you, and you will answer me.’"
     },
     {
      "v": 5,
-     "text": "I used to know you only by what others said.\nNow my own eyes have seen you."
+     "text": "My ears had heard of you,\nbut now my eyes have seen you."
     },
     {
      "v": 6,
-     "text": "So I take back what I said,{a}\nand I am sorry{b} in dust and ashes.”"
+     "text": "So I retract what I said,\nand I change my mind concerning dust and ashes.”{b}"
     },
     {
      "v": 7,
-     "text": "When Yahweh had said all this to Job, he turned to Eliphaz from Teman. He said, “My anger is aimed at you and your two friends. You have not told the truth about me the way my servant Job has."
+     "text": "After Yahweh had spoken these words to Job, Yahweh said to Eliphaz the Temanite, “My anger burns against you and your two friends, for you have not spoken rightly to me as my servant Job has.{c}"
     },
     {
      "v": 8,
-     "text": "So choose seven bulls and seven rams. Take them to Job, my servant, and burn them as an offering for yourselves. He will pray on your behalf, and I will grant his request. Then I will not treat you as your foolishness deserves. You were wrong about me, but Job spoke truly.”"
+     "text": "Now take seven bulls and seven rams, go to my servant Job, and offer a burnt offering for yourselves. My servant Job will pray for you, and I will accept his prayer and not deal with you as your folly deserves. For you did not speak rightly to me as my servant Job did.”"
     },
     {
      "v": 9,
-     "text": "So Eliphaz, Bildad, and Zophar, who came from Teman, Shuah, and Naamah, went and did as Yahweh had told them. And Yahweh accepted Job’s prayer."
+     "text": "So Eliphaz the Temanite, Bildad the Shuhite, and Zophar the Naamathite went and did what Yahweh had told them. Yahweh accepted Job’s prayer.{d}"
     },
     {
      "v": 10,
-     "text": "Job prayed for his friends, and then Yahweh gave back everything he had lost.{c} In fact, Yahweh doubled all that Job had owned."
+     "text": "Yahweh restored Job’s fortunes when he prayed for his friend, and Yahweh gave Job twice as much as he had before.{e}"
     },
     {
      "v": 11,
-     "text": "All of Job’s brothers and sisters came, and so did everyone who had known him before. In his house they shared a meal with him. They felt sorry for him and cheered him up after all the trouble Yahweh had sent. Every guest handed him a piece of silver{d} and a gold ring.{e}"
+     "text": "All his brothers, all his sisters, and everyone who had known him before came and ate with him in his house. They grieved with him and comforted him for all the calamity Yahweh had brought upon him. Each gave him one qesitah and one gold ring.{f}"
     },
     {
      "v": 12,
-     "text": "The last years of Job’s life were even more blessed by Yahweh than the first. His herds and flocks grew to 14,000 sheep and 6,000 camels. He also owned 1,000 pairs of oxen and 1,000 female donkeys."
+     "text": "Yahweh blessed Job’s later years more than his earlier ones. He had fourteen thousand sheep and goats, six thousand camels, a thousand pairs of oxen, and a thousand female donkeys."
     },
     {
      "v": 13,
-     "text": "Seven sons{f} and three daughters were also born to him."
+     "text": "He also had seven sons and three daughters."
     },
     {
      "v": 14,
-     "text": "The oldest daughter he called Jemimah.{g} The next was Keziah,{h} and the youngest was Keren-happuch.{i}"
+     "text": "He named the first daughter Jemimah, the second Keziah, and the third Keren-happuch."
     },
     {
      "v": 15,
-     "text": "Job’s daughters were the loveliest women anywhere in the country. Their father also let them inherit land, just as their brothers did."
+     "text": "No women in all the land were as beautiful as Job’s daughters, and their father gave them an inheritance alongside their brothers."
     },
     {
      "v": 16,
-     "text": "After this, Job lived another 140 years.{j} He saw his children and grandchildren, four generations in all."
+     "text": "After this Job lived a hundred and forty years. He saw his children and their children, four generations in all."
     },
     {
      "v": 17,
-     "text": "Then Job died, an old man who had lived a full life.{k}"
+     "text": "Then Job died, old and full of days."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "42:6",
-     "text": "Or “I despise my words,” or “I melt away.” The Hebrew verb has no stated object. The Septuagint says “So I have counted myself worthless, and I faint.” This verse is very hard to translate."
+     "ref": "42:3",
+     "text": "Job echoes Yahweh’s challenge at reader 38:2 here and the challenge at 38:3 in verse 4. The quotation marks indicate those echoes; the Hebrew text itself does not mark the quotation boundaries."
     },
     {
      "m": "b",
      "ref": "42:6",
-     "text": "Or “I am comforted,” or “I change my mind about dust and ashes,” that is, about being mortal or about my grief. The Hebrew word can mean several things."
+     "text": "The first verb has no stated object, so ‘what I said’ is supplied; ‘I reject’ is also possible without specifying what. The second verb can mean change one’s mind, repent, relent, or be comforted. ‘Concerning dust and ashes’ is one reading of the preposition; ‘in dust and ashes’ is another. The verse does not explicitly say that Job despises himself."
     },
     {
      "m": "c",
-     "ref": "42:10",
-     "text": "Or “restored his fortunes.” Original: “turned the captivity of Job.”"
+     "ref": "42:7",
+     "text": "Hebrew ‘to me’ is retained in verses 7–8. It can also be read in the sense ‘about me.’ The verdict compares how the speakers have spoken; it does not specify that every statement Job made was correct."
     },
     {
      "m": "d",
-     "ref": "42:11",
-     "text": "Original: “a qesitah,” a piece of money or weight of unknown value. It is found elsewhere only in Genesis 33:19 and Joshua 24:32. The Septuagint says “a lamb.” The Aramaic Targum of Job from Qumran is said to end at this verse."
+     "ref": "42:9",
+     "text": "Literally ‘Yahweh lifted Job’s face.’ The expression here conveys favorable acceptance, in the context of Job’s intercession in verse 8."
     },
     {
      "m": "e",
-     "ref": "42:11",
-     "text": "Or “a nose ring” or “an earring.” The Septuagint says “four drachmas’ weight of gold.”"
+     "ref": "42:10",
+     "text": "Hebrew has the singular ‘his friend’ in this verse, though the preceding narrative concerns all three friends."
     },
     {
      "m": "f",
-     "ref": "42:13",
-     "text": "The Hebrew form for “seven” is unusual. Some Jewish teachers took it to mean “twice seven,” that is, fourteen sons."
-    },
-    {
-     "m": "g",
-     "ref": "42:14",
-     "text": "Jemimah probably means “dove.” The Septuagint has “Day.”"
-    },
-    {
-     "m": "h",
-     "ref": "42:14",
-     "text": "Keziah means “cassia,” a sweet-smelling spice."
-    },
-    {
-     "m": "i",
-     "ref": "42:14",
-     "text": "Keren-happuch means “horn of eye paint,” a small container for the makeup used to darken eyelids. The Septuagint has “Amaltheia’s horn,” the horn of plenty."
-    },
-    {
-     "m": "j",
-     "ref": "42:16",
-     "text": "The Septuagint says Job lived 170 years after his suffering, 240 years in all."
-    },
-    {
-     "m": "k",
-     "ref": "42:17",
-     "text": "The Septuagint adds a long closing note. It says Job will rise again with those the Lord raises up, that he lived in the land of Ausis on the border of Edom and Arabia, that he was first called Jobab, and that he married an Arabian woman and had a son named Ennon. It then gives his family line, going back to Esau and to Abraham."
+     "ref": "42:11",
+     "text": "A qesitah was a unit of value whose weight or denomination is not known. The Hebrew also names a gold ring but does not say specifically whether worn on the nose or ear."
     }
-   ],
-   "subheads": {
-    "1": "Job Answers Yahweh",
-    "7": "Yahweh Corrects the Three Friends",
-    "10": "Yahweh Gives Job Twice as Much"
-   }
+   ]
   }
  ]
 }
