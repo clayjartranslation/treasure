@@ -2,435 +2,367 @@
  "id": "nehemiah",
  "name": "Nehemiah",
  "division": "Old Testament",
- "sourceNote": "Written freshly, thought for thought, from the oldest Hebrew, Greek, and Aramaic witnesses (the Masoretic Text with the Dead Sea Scrolls, the Septuagint, and the Samaritan Pentateuch). © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Nehemiah reader 1–5: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10; raw wlc/Neh.xml SHA-256 be082e95c206469122455b9849d4dd08da50c817732d8198c1beece90402801a, Git blob 24319052ec0326b6ddaedb42f8607c2c21eb5b16). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Neh.xml. WLC 3:33–38 is reader 4:1–6; WLC 4:1–17 is reader 4:7–23. Other coordinates in this batch agree. This verified translation covers 105 existing reader records; the source workflow for reader chapters 6–13 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "1:1–11",
+    "reader": "1:1–11",
+    "verseOffset": 0
+   },
+   {
+    "source": "2:1–20",
+    "reader": "2:1–20",
+    "verseOffset": 0
+   },
+   {
+    "source": "3:1–32",
+    "reader": "3:1–32",
+    "verseOffset": 0
+   },
+   {
+    "source": "3:33–38",
+    "reader": "4:1–6",
+    "verseOffset": -32
+   },
+   {
+    "source": "4:1–17",
+    "reader": "4:7–23",
+    "verseOffset": 6
+   },
+   {
+    "source": "5:1–19",
+    "reader": "5:1–19",
+    "verseOffset": 0
+   }
+  ]
+ },
  "chapters": [
   {
    "n": 1,
    "paras": [
     1,
-    4
+    4,
+    5
    ],
    "verses": [
     {
      "v": 1,
-     "text": "This is the story of Nehemiah, Hacaliah’s son, in his own words. It was the month of Kislev (in November–December) in the king’s twentieth year. At that time I was living in Susa, the royal fortress.{a}"
+     "text": "The account of Nehemiah son of Hacaliah. In the month of Kislev, in the twentieth year, I was at the fortress of Susa.{a}"
     },
     {
      "v": 2,
-     "text": "One of my brothers, Hanani, arrived from Judah with some other men. I asked them for news of the Jews there, the ones who had escaped being taken captive. I also asked about Jerusalem."
+     "text": "Hanani, one of my brothers, came with men from Judah. I asked them about Jerusalem and about the Jews who had survived the captivity."
     },
     {
      "v": 3,
-     "text": "They told me, “Those who survived and are left in the province are in deep trouble. People look down on them. Jerusalem’s wall has holes broken in it, and its gates have been burned down.”"
+     "text": "They told me, “The survivors of the captivity who are there in the province are in deep trouble and disgrace. Jerusalem’s wall has been breached, and its gates have been burned.”"
     },
     {
      "v": 4,
-     "text": "Hearing this, I sat down and cried. For days I grieved. I went without food and kept praying to the God of heaven."
+     "text": "When I heard this, I sat down and wept. I mourned for days, fasting and praying before the God of heaven."
     },
     {
      "v": 5,
-     "text": "“Yahweh, God of heaven,” I prayed, “you are great, and you fill us with awe. You keep your promises. Those who love you and do what you command receive your faithful love."
+     "text": "I said, “Yahweh, God of heaven, great and awesome God, you keep your covenant and show faithful love to those who love you and keep your commands."
     },
     {
      "v": 6,
-     "text": "Please open your eyes and your ears. Day and night I, your servant, keep praying for Israel’s people, who serve you. Hear me now. I admit that we Israelites have sinned against you. My family and I are part of that sin."
+     "text": "Please let your ear be attentive and your eyes open to hear your servant’s prayer. I am praying before you day and night for the Israelites, your servants. I confess the sins we Israelites have committed against you. I and my family have sinned too."
     },
     {
      "v": 7,
-     "text": "We have done terrible wrong to you. We failed to keep the commands, rules, and laws you gave to Moses, your servant."
+     "text": "We have acted very corruptly toward you. We have not kept the commands, statutes, or rulings that you gave your servant Moses."
     },
     {
      "v": 8,
-     "text": "Please call to mind the warning you gave through Moses, who served you. You said, ‘If you are unfaithful, I will scatter you among the nations."
+     "text": "Please remember the word you gave your servant Moses: ‘If you are unfaithful, I will scatter you among the peoples."
     },
     {
      "v": 9,
-     "text": "But if you turn around and obey what I command, I will gather you home. You may be scattered to the far edge of the sky, yet I will gather you from there. I will bring you to the place I chose as the home for my Name.’{b}"
+     "text": "But if you return to me and keep my commands and put them into practice, even if you have been scattered to the farthest edge of heaven, I will gather you from there and bring you to the place I chose for my name to dwell.’"
     },
     {
      "v": 10,
-     "text": "They belong to you; they are your servants and your people. By your great power and your strong hand you set them free."
+     "text": "They are your servants and your people, whom you redeemed by your great power and your mighty hand."
     },
     {
      "v": 11,
-     "text": "Lord, please hear my prayer. I am your servant. Hear, too, all your other servants, who are glad to honor your name. Let me succeed today. Make the king kind to me.” In those days I served the king as his cupbearer.{c}"
+     "text": "Please, Lord, be attentive to your servant’s prayer and to the prayers of your servants who delight in revering your name. Give your servant success today and let this man show him compassion.” At that time I was cupbearer to the king."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "1:1",
-     "text": "Nehemiah means “Yahweh comforts.” Hacaliah may mean “wait for Yahweh.” Kislev was the ninth month. The twentieth year of King Artaxerxes (2:1) was 446 BC. Susa was the winter capital of the Persian kings, in what is now southwest Iran."
-    },
-    {
-     "m": "b",
-     "ref": "1:9",
-     "text": "See Leviticus 26:33; Deuteronomy 4:27; 12:5; 30:1-4."
-    },
-    {
-     "m": "c",
-     "ref": "1:11",
-     "text": "The cupbearer tasted and served the king’s wine. He was a trusted official who was often close to the king."
+     "text": "The Hebrew gives the twentieth year without naming the king here. Nehemiah 2:1 names Artaxerxes and gives the same regnal year."
     }
-   ],
-   "subheads": {
-    "1": "Bad News From Jerusalem",
-    "4": "Nehemiah Prays"
-   }
+   ]
   },
   {
    "n": 2,
    "paras": [
     1,
+    7,
     9,
     11,
-    17,
+    16,
     19
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Four months later, in the month of Nisan (in March–April) of Artaxerxes’s twentieth year, it was my turn to serve the king his wine. I picked it up and gave it to him. Until that day I had never looked sad when I was with him.{a}"
+     "text": "In the month of Nisan in King Artaxerxes’ twentieth year, when wine was set before him, I took it and served it to him. I had not been sad before him before."
     },
     {
      "v": 2,
-     "text": "So the king asked, “Why so gloomy? You are not ill. This must be sadness deep in your heart.” That made me very afraid."
+     "text": "The king asked me, “Why do you look sad when you are not ill? This can only be sadness of heart.” I was terrified."
     },
     {
      "v": 3,
-     "text": "Still, I answered him, “Long live the king! How can I help looking sad? My ancestors are buried in that city, and now it lies wrecked. Fire has destroyed its gates.”"
+     "text": "I told the king, “May the king live forever! Why should I not look sad when the city where my ancestors are buried lies in ruins and its gates have burned?”"
     },
     {
      "v": 4,
-     "text": "“Then what do you want?” the king asked me. Quickly I prayed to the God of heaven. Then I answered."
+     "text": "The king asked me, “What are you asking for?” I prayed to the God of heaven,"
     },
     {
      "v": 5,
-     "text": "“If you are pleased with me, your servant, and if it seems good to you, here is my request. Send me off to Judah, to the city with my ancestors’ graves, so I can build it again.”"
+     "text": "then told the king, “If it pleases the king, and if your servant has found favor with you, send me to Judah, to the city of my ancestors’ tombs, so I may rebuild it.”"
     },
     {
      "v": 6,
-     "text": "With the queen seated by his side, the king asked, “How long is the journey? When do you plan to return?” I told him how long I needed, and he was glad to let me go.{b}"
+     "text": "With the queen sitting beside him, the king asked me, “How long will your journey take, and when will you return?” The king was pleased to send me, and I gave him a time."
     },
     {
      "v": 7,
-     "text": "Then I said, “If it pleases you, your majesty, give me letters to show the governors beyond the Euphrates River. Then they will let me travel through their lands until I get to Judah.{c}"
+     "text": "I also told him, “If it pleases the king, let me have letters for the governors of Beyond the River so they will let me pass through until I reach Judah."
     },
     {
      "v": 8,
-     "text": "Please give me a letter for Asaph too. He takes care of the royal forest. Ask him to give me logs for beams. I need them for the gates of the fortress next to the temple, for the city wall, and for the house where I will live.” Because my God’s kind hand was on me, the king gave me all I asked.{d}"
+     "text": "And let me have a letter for Asaph, keeper of the king’s forest, so he will give me timber for the gates of the fortress by the temple, the city wall, and the house I will occupy.” The king granted my requests because the good hand of my God was upon me.{a}"
     },
     {
      "v": 9,
-     "text": "So I traveled to the governors beyond the Euphrates and gave them the king’s letters. The king had also sent army commanders and soldiers on horses to travel with me."
+     "text": "I went to the governors of Beyond the River and gave them the king’s letters. The king had sent military officers and horsemen with me."
     },
     {
      "v": 10,
-     "text": "Two men heard that I had come: Sanballat from Horon, and Tobiah, an official from Ammon. It greatly displeased them that a man had come to do good for the Israelites.{e}"
+     "text": "When Sanballat the Horonite and Tobiah the Ammonite official heard this, they were greatly displeased that someone had come to seek the well-being of the Israelites."
     },
     {
      "v": 11,
-     "text": "I went on to Jerusalem. For three days I stayed there."
+     "text": "I came to Jerusalem and stayed there three days."
     },
     {
      "v": 12,
-     "text": "Then one night I got up and went out with a few men. I kept secret what my God had put into my heart for Jerusalem. We took no animals except the one I was riding."
+     "text": "Then I got up at night with just a few men. I had told no one what my God had put in my heart to do for Jerusalem. I had no animal with me except the one I was riding."
     },
     {
      "v": 13,
-     "text": "In the dark I left by the Valley Gate and went toward the Dragon Spring and the Garbage Gate. I looked closely at Jerusalem’s walls, which had been torn down, and at its gates, which had been burned.{f}"
+     "text": "I went out at night through the Valley Gate toward Dragon Spring and the Refuse Gate. I examined Jerusalem’s wall where it had been breached and its gates where they had burned."
     },
     {
      "v": 14,
-     "text": "From there I went on to the Fountain Gate and the King’s Pool. But the path was too narrow for my animal to pass."
+     "text": "I went on to the Fountain Gate and the King’s Pool, but there was no room for my mount to get through."
     },
     {
      "v": 15,
-     "text": "So I rode up the valley in the dark, still looking at the wall. Then I turned around and came back in through the Valley Gate.{g}"
+     "text": "At night I went up the ravine and examined the wall, then turned back and returned through the Valley Gate."
     },
     {
      "v": 16,
-     "text": "The city officials did not know where I had gone or what I was doing. Up to then I had said nothing to the Jews. I had not told the priests, the rich and powerful families, the officials, or anyone else who would do the work."
+     "text": "The officials did not know where I had gone or what I was doing. I had not yet told the Jews, priests, nobles, officials, or the others who would do the work."
     },
     {
      "v": 17,
-     "text": "Then I spoke to them. “You see the bad shape we are in,” I said. “Jerusalem lies in ruins. Its gates have been burned. Come on, let’s build Jerusalem’s wall again, so people will stop making fun of us.”"
+     "text": "Then I told them, “You see the trouble we are in. Jerusalem lies in ruins, and its gates are burned. Come, let us rebuild Jerusalem’s wall and put an end to our disgrace.”"
     },
     {
      "v": 18,
-     "text": "I told them how my God had been kind to me and helped me. I also told them what the king had said. “Let’s start now!” they said. “Let’s build!” So they got ready to do this good work."
+     "text": "I told them how my God’s good hand had been upon me and what the king had said to me. They replied, “Let us get to work and rebuild!” And they took courage for the good work."
     },
     {
      "v": 19,
-     "text": "When Sanballat from Horon, Tobiah the Ammonite official, and Geshem the Arab got word of it, they mocked us and treated us with scorn. “What is this you are up to?” they asked. “Are you turning against the king?”{h}"
+     "text": "When Sanballat the Horonite, Tobiah the Ammonite official, and Geshem the Arab heard, they mocked and despised us. They asked, “What are you doing? Are you rebelling against the king?”"
     },
     {
      "v": 20,
-     "text": "I gave them this reply: “Success will come to us from the God of heaven. We serve him, and we will rise up and build. But you have nothing here in Jerusalem. You have no rights here, and no one will remember you here.”"
+     "text": "I answered them, “The God of heaven will give us success. We are his servants, and we will get to work and build. But you have no share, claim, or memorial in Jerusalem.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "2:1",
-     "text": "Nisan was the first month. This was the spring of 445 BC. Artaxerxes I was king of Persia 465-424 BC."
-    },
-    {
-     "m": "b",
-     "ref": "2:6",
-     "text": "The Hebrew word may mean the king’s chief wife."
-    },
-    {
-     "m": "c",
-     "ref": "2:7",
-     "text": "This was the Persian province west of the Euphrates. It included Syria and Judah."
-    },
-    {
-     "m": "d",
      "ref": "2:8",
-     "text": "The Hebrew word for “forest” is pardes, a Persian word for a royal park. The word “paradise” comes from it."
-    },
-    {
-     "m": "e",
-     "ref": "2:10",
-     "text": "Sanballat means “the god Sin has given life.” He was governor of Samaria. “From Horon” probably means from Beth-horon. Tobiah means “Yahweh is good.” He was probably governor of Ammon."
-    },
-    {
-     "m": "f",
-     "ref": "2:13",
-     "text": "Or “Jackal Spring.” The Hebrew calls it the “Dung Gate.”"
-    },
-    {
-     "m": "g",
-     "ref": "2:15",
-     "text": "This was the Kidron Valley, east of the city."
-    },
-    {
-     "m": "h",
-     "ref": "2:19",
-     "text": "Geshem is known from an old silver bowl as a king of Kedar, a strong group of Arab tribes."
+     "text": "The Hebrew describes a royal park or wooded enclosure that could supply timber. The fortress is associated with the temple."
     }
-   ],
-   "subheads": {
-    "1": "The King Lets Nehemiah Go",
-    "9": "Enemies Hear the News",
-    "11": "Nehemiah Inspects the Walls",
-    "17": "“Let’s Build!”",
-    "19": "Mocking From the Enemies"
-   }
+   ]
   },
   {
    "n": 3,
    "paras": [
     1,
-    3,
     6,
     13,
-    14,
-    15,
+    16,
+    22,
+    25,
     28
    ],
    "verses": [
     {
      "v": 1,
-     "text": "The work began with Eliashib the high priest. The Sheep Gate was the job he and his fellow priests took on. They set it apart for God and hung its doors. The wall they dedicated reached past the Hundred Tower as far as Hananel’s Tower.{a}"
+     "text": "Eliashib the high priest and his fellow priests got to work and rebuilt the Sheep Gate. They consecrated it and installed its doors. They also consecrated the stretch to the Tower of the Hundred and on to the Tower of Hananel."
     },
     {
      "v": 2,
-     "text": "Jericho’s men did the stretch beside them. Beyond that, Zaccur, Imri’s son, did the building."
+     "text": "Next to them the men of Jericho built, and next to them Zaccur son of Imri built."
     },
     {
      "v": 3,
-     "text": "Hassenaah’s family built the Fish Gate. They put its beams in place and hung its doors, with their bolts and bars."
+     "text": "The sons of Hassenaah built the Fish Gate. They laid its beams and installed its doors, locks, and bars."
     },
     {
      "v": 4,
-     "text": "Next along the wall, Meremoth repaired a section. He was Uriah’s son and Hakkoz’s grandson. Then Meshullam took the next part. He was Berechiah’s son and Meshezabel’s grandson. After him Zadok, Baana’s son, made repairs."
+     "text": "Next to them Meremoth son of Uriah, son of Hakkoz, made repairs. Next to him Meshullam son of Berechiah, son of Meshezabel, made repairs. Next to him Zadok son of Baana made repairs."
     },
     {
      "v": 5,
-     "text": "The people of Tekoa fixed the next part. But their important men refused to do the work their supervisors gave them.{b}"
+     "text": "Next to them the Tekoites worked, but their nobles would not put their shoulders to their overseers’ work.{a}"
     },
     {
      "v": 6,
-     "text": "Joiada son of Paseah and Meshullam son of Besodeiah fixed the Old Gate. They set its beams in place and put up its doors, with bolts and bars.{c}"
+     "text": "Joiada son of Paseah and Meshullam son of Besodeiah repaired the Old Gate. They laid its beams and installed its doors, locks, and bars.{b}"
     },
     {
      "v": 7,
-     "text": "Beside them, men of Gibeon and Mizpah worked. They were led by Melatiah from Gibeon and Jadon from Meronoth. Their part reached to the place where the governor from beyond the Euphrates stayed.{d}"
+     "text": "Next to them were Melatiah of Gibeon and Jadon of Meronoth, men from Gibeon and Mizpah, in the jurisdiction of the governor of Beyond the River.{c}"
     },
     {
      "v": 8,
-     "text": "Uzziel, Harhaiah’s son, a goldsmith, worked on the next part. Hananiah, one of the perfume makers, worked after him. They restored Jerusalem’s wall as far as the Wide Wall.{e}"
+     "text": "Next to them Uzziel son of Harhaiah, one of the goldsmiths, made repairs. Next to him Hananiah, one of the perfumers, worked. They left Jerusalem as far as the Broad Wall.{d}"
     },
     {
      "v": 9,
-     "text": "Rephaiah, Hur’s son, came next. He ruled half of the Jerusalem district."
+     "text": "Next to them Rephaiah son of Hur, ruler of half the district of Jerusalem, made repairs."
     },
     {
      "v": 10,
-     "text": "Beyond him, Jedaiah, Harumaph’s son, worked on the wall facing his own house. Hattush, Hashabneiah’s son, worked beside Jedaiah."
+     "text": "Next to them Jedaiah son of Harumaph made repairs opposite his own house. And next to him Hattush son of Hashabneiah worked."
     },
     {
      "v": 11,
-     "text": "Malchijah son of Harim and Hasshub son of Pahath-moab repaired another section, including the Tower of the Ovens."
+     "text": "Malchijah son of Harim and Hasshub son of Pahath-moab repaired another section and the Tower of the Ovens."
     },
     {
      "v": 12,
-     "text": "Shallum, Hallohesh’s son, worked next to them, and his daughters helped him. The second half of the Jerusalem district was under his rule."
+     "text": "Next to him Shallum son of Hallohesh, ruler of half the district of Jerusalem, made repairs with his daughters."
     },
     {
      "v": 13,
-     "text": "The Valley Gate was the work of Hanun and Zanoah’s people. They built it up again, and they hung the doors, fitting each with bars and bolts. After that they fixed 1,500 feet of the wall, reaching the Garbage Gate.{f}"
+     "text": "Hanun and the people of Zanoah repaired the Valley Gate. They rebuilt it and installed its doors, locks, and bars. They repaired a thousand cubits of wall as far as the Refuse Gate."
     },
     {
      "v": 14,
-     "text": "The Garbage Gate itself was rebuilt by Malchijah, Rechab’s son, the ruler of the Beth-haccherem district. He put up its doors, with their bolts and bars."
+     "text": "Malchijah son of Rechab, ruler of the district of Beth-haccherem, repaired the Refuse Gate. He rebuilt it and installed its doors, locks, and bars."
     },
     {
      "v": 15,
-     "text": "Shallun, Col-hozeh’s son, ruler of the Mizpah district, fixed the Fountain Gate. He built it, put a roof over it, and hung its doors, with bolts and bars. Next he repaired the wall by the Pool of Shelah beside the royal garden, up to the stairs that lead down out of David’s City.{g}"
+     "text": "Shallun son of Col-hozeh, ruler of the district of Mizpah, repaired the Fountain Gate. He rebuilt it, roofed it, and installed its doors, locks, and bars. He also repaired the wall of the Pool of Shelah by the king’s garden as far as the steps that descend from David’s city."
     },
     {
      "v": 16,
-     "text": "Past him, Nehemiah son of Azbuk worked. He ruled half the Beth-zur district. He worked up to a spot facing the tombs of David, reaching the pool that people had dug and the building called the Warriors’ House."
+     "text": "After him Nehemiah son of Azbuk, ruler of half the district of Beth-zur, made repairs to a point opposite David’s tombs, and as far as the artificial pool and the House of the Warriors."
     },
     {
      "v": 17,
-     "text": "Then came Levites. Rehum, Bani’s son, worked on the next part. Beside him Hashabiah, ruler of half the Keilah district, made repairs for his own district."
+     "text": "After him came Levites led by Rehum son of Bani. Next to him Hashabiah, ruler of half the district of Keilah, made repairs for his district."
     },
     {
      "v": 18,
-     "text": "Their fellow Levites worked after them. They were led by Bavvai, Henadad’s son, ruler of the other half of the Keilah district.{h}"
+     "text": "After him their fellow Levites made repairs, led by Bavvai son of Henadad, ruler of the other half of the district of Keilah."
     },
     {
      "v": 19,
-     "text": "Next, Ezer, Jeshua’s son, the ruler of Mizpah, rebuilt another section. It faced the slope that goes up to the weapons storeroom, where the wall turns."
+     "text": "Next to him Ezer son of Jeshua, ruler of Mizpah, repaired another stretch opposite the ascent to the armory at the angle."
     },
     {
      "v": 20,
-     "text": "Baruch, Zabbai’s son, worked hard on the next stretch. It ran from the bend in the wall to the door of Eliashib the high priest’s house.{i}"
+     "text": "After him Baruch son of Zabbai zealously repaired another stretch, from the angle to the doorway of the high priest Eliashib’s house."
     },
     {
      "v": 21,
-     "text": "Then Meremoth, son of Uriah and grandson of Hakkoz, fixed another section. It started at the entrance of Eliashib’s house and went to where the house ended."
+     "text": "After him Meremoth son of Uriah, son of Hakkoz, repaired another stretch, from the entrance of Eliashib’s house to its far end."
     },
     {
      "v": 22,
-     "text": "Priests from the area around Jerusalem did the next repairs.{j}"
+     "text": "After him the priests from the surrounding district made repairs."
     },
     {
      "v": 23,
-     "text": "In front of their own home, Benjamin and Hasshub did repairs. Then Azariah, son of Maaseiah and grandson of Ananiah, worked on the part next to his house."
+     "text": "After them Benjamin and Hasshub worked opposite their own house. After them Azariah son of Maaseiah, son of Ananiah, worked beside his house."
     },
     {
      "v": 24,
-     "text": "Another section was rebuilt by Binnui, Henadad’s son. It went from Azariah’s house to the bend and the corner."
+     "text": "After him Binnui son of Henadad repaired another stretch, from Azariah’s house to the angle and the corner."
     },
     {
      "v": 25,
-     "text": "Palal, Uzai’s son, worked across from the bend and the tower that sticks out from the king’s upper palace near the guards’ courtyard. Then came Pedaiah, Parosh’s son,"
+     "text": "Palal son of Uzai worked opposite the angle and the tower projecting from the upper royal palace near the courtyard of the guard. After him came Pedaiah son of Parosh."
     },
     {
      "v": 26,
-     "text": "and the temple servants whose homes were on Ophel. They worked up to a point facing the Water Gate on the east side and the tower that sticks out.{k}"
+     "text": "The temple servants lived on the Ophel as far as the point opposite the Water Gate on the east and the projecting tower."
     },
     {
      "v": 27,
-     "text": "The men of Tekoa took on a second section. It went from opposite the large tower that sticks out to the wall of Ophel."
+     "text": "After them the Tekoites repaired another stretch, from opposite the great projecting tower to the wall of the Ophel."
     },
     {
      "v": 28,
-     "text": "Above the Horse Gate, the priests did the work. Each one fixed the part in front of his own house."
+     "text": "Above the Horse Gate the priests made repairs, each opposite his own house."
     },
     {
      "v": 29,
-     "text": "Zadok, Immer’s son, worked across from his house too. Next came Shemaiah, Shecaniah’s son, who guarded the East Gate."
+     "text": "After them Zadok son of Immer repaired opposite his house, and after him Shemaiah son of Shecaniah, keeper of the East Gate, worked."
     },
     {
      "v": 30,
-     "text": "After that, two men rebuilt another section: Hananiah, Shelemiah’s son, and Hanun, the sixth son of Zalaph. Then Meshullam, Berechiah’s son, worked in front of his own living area."
+     "text": "After him Hananiah son of Shelemiah and Hanun, Zalaph’s sixth son, repaired another stretch. Then Meshullam son of Berechiah repaired opposite his own quarters."
     },
     {
      "v": 31,
-     "text": "The next part was done by Malchijah, a goldsmith. He worked up to the building used by the temple servants and the traders. That was across from the Inspection Gate, and his work reached the upper room at the corner.{l}"
+     "text": "After him Malchijah, one of the goldsmiths, made repairs as far as the quarters of the temple servants and traders, opposite the Inspection Gate, and on to the upper room at the corner."
     },
     {
      "v": 32,
-     "text": "The last stretch, between that corner room and the Sheep Gate, was fixed by the goldsmiths and the traders."
+     "text": "The goldsmiths and traders made repairs between the upper room at the corner and the Sheep Gate."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "3:1",
-     "text": "The Hebrew calls it the Tower of Hammeah. The name may mean it was 100 cubits high, about 150 feet (45 meters), or that it had 100 steps. Hananel means “God is kind.”"
+     "ref": "3:5",
+     "text": "Hebrew literally says they did not bring their necks to the work of their lords, an image of refusal to serve."
     },
     {
      "m": "b",
-     "ref": "3:5",
-     "text": "Or “their Lord.”"
+     "ref": "3:6",
+     "text": "The gate’s Hebrew name can be understood as ‘Old Gate’ or as the place name Jeshanah."
     },
     {
      "m": "c",
-     "ref": "3:6",
-     "text": "Or “the Jeshanah Gate,” named for the town of Jeshanah."
+     "ref": "3:7",
+     "text": "The phrase ‘to the seat of the governor’ can indicate jurisdiction or a location; the exact connection is uncertain."
     },
     {
      "m": "d",
-     "ref": "3:7",
-     "text": "The meaning of the Hebrew is uncertain."
-    },
-    {
-     "m": "e",
      "ref": "3:8",
-     "text": "The Hebrew verb is uncertain. It may mean “left,” “paved,” or “restored.”"
-    },
-    {
-     "m": "f",
-     "ref": "3:13",
-     "text": "The Hebrew says “1,000 cubits,” about 450 meters. It calls the gate the “Dung Gate.”"
-    },
-    {
-     "m": "g",
-     "ref": "3:15",
-     "text": "Shelah means “channel.” It is the pool fed by Hezekiah’s tunnel, called Siloam in John 9:7."
-    },
-    {
-     "m": "h",
-     "ref": "3:18",
-     "text": "Some Hebrew copies, the Septuagint, and the Syriac say “Binnui” (see verse 24)."
-    },
-    {
-     "m": "i",
-     "ref": "3:20",
-     "text": "Some Hebrew copies say Zaccai. The word for “worked hard” is uncertain."
-    },
-    {
-     "m": "j",
-     "ref": "3:22",
-     "text": "The Hebrew word may mean the Jordan Valley or the land around Jerusalem."
-    },
-    {
-     "m": "k",
-     "ref": "3:26",
-     "text": "Ophel means “hill.” It was the ridge between David’s City and the temple hill."
-    },
-    {
-     "m": "l",
-     "ref": "3:31",
-     "text": "The Hebrew calls it the Miphkad Gate."
+     "text": "The Hebrew literally says ‘they left Jerusalem as far as the Broad Wall.’ The intended construction activity is uncertain."
     }
-   ],
-   "subheads": {
-    "1": "Who Rebuilt the Wall",
-    "3": "The Fish Gate",
-    "6": "The Old Gate",
-    "13": "The Valley Gate",
-    "14": "The Garbage Gate",
-    "15": "The Fountain Gate",
-    "28": "The Horse Gate"
-   }
+   ]
   },
   {
    "n": 4,
@@ -439,266 +371,233 @@
     4,
     7,
     10,
+    13,
     15,
+    19,
     21
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Sanballat found out we were rebuilding the wall, and he flew into a rage. He was furious, and he poured scorn on the Jews.{a}"
+     "text": "When Sanballat heard that we were rebuilding the wall, he became furious and made fun of the Jews.{a}"
     },
     {
      "v": 2,
-     "text": "In front of his friends and Samaria’s army he said, “What do these feeble Jews think they are doing? Can they put the city back by themselves? Will they offer sacrifices? Do they think they will be done in one day? Those stones are burned and buried in rubble. Do they expect them to come alive again?”"
+     "text": "In front of his associates and the forces of Samaria he said, “What are these feeble Jews doing? Will they be left to themselves? Will they offer sacrifices? Will they finish in a day? Can they bring those burned stones back to life from the heaps of rubble?”"
     },
     {
      "v": 3,
-     "text": "Tobiah from Ammon stood by his side. “Go ahead and let them build!” he said. “That stone wall of theirs is so weak that a fox could knock it down just by climbing on it!”"
+     "text": "Tobiah the Ammonite stood beside him and said, “Even a fox climbing onto that stone wall they’re building would break it down!”"
     },
     {
      "v": 4,
-     "text": "Hear us, our God! They look down on us. Let the shame they heap on us fall on them instead. Let them be carried off like loot into a land where they are prisoners."
+     "text": "Hear us, our God, for we are despised. Turn their insults back on their own heads and hand them over as plunder in a land of captivity."
     },
     {
      "v": 5,
-     "text": "Do not hide their guilt. Do not wipe their sin out of your sight. They have insulted you right in front of the builders.{b}"
+     "text": "Do not cover their guilt or wipe away their sin from before you, for they have provoked anger in front of the builders.{b}"
     },
     {
      "v": 6,
-     "text": "So we kept building the wall. Soon it was joined all the way around, up to half its height. The people’s hearts were set on the work."
+     "text": "So we rebuilt the wall, and the whole wall was joined up to half its height, because the people put their hearts into the work."
     },
     {
      "v": 7,
-     "text": "Sanballat and Tobiah got word that the repairs on Jerusalem’s walls were going forward and the broken places were being filled. So did the Arabs, the Ammonites, and the men of Ashdod. Their anger burned hot."
+     "text": "When Sanballat, Tobiah, the Arabs, the Ammonites, and the people of Ashdod heard that the repairs to Jerusalem’s walls were progressing and the gaps were starting to close, they were very angry."
     },
     {
      "v": 8,
-     "text": "Together they plotted to march on Jerusalem, attack it, and stir up chaos there."
+     "text": "They all conspired to come and fight against Jerusalem and throw it into confusion."
     },
     {
      "v": 9,
-     "text": "Our answer was prayer to our God. Day and night we also kept a guard posted against them."
+     "text": "But we prayed to our God and set a guard against them day and night."
     },
     {
      "v": 10,
-     "text": "Meanwhile, in Judah people were saying, “The men carrying loads have no strength left. The rubble is piled too high. We will never be able to finish this wall.”"
+     "text": "The people of Judah were saying:\n“The strength of the burden bearers is failing,\n  and there is so much rubble.\nWe are not able to rebuild the wall.”"
     },
     {
      "v": 11,
-     "text": "Our enemies were saying, “They will not know or see a thing until we are right among them. Then we will kill them and put an end to the work.”"
+     "text": "Our enemies said, “They will not know or see us until we come among them, kill them, and stop the work.”"
     },
     {
      "v": 12,
-     "text": "Jews who lived near the enemies came to us again and again, ten times over. “Wherever you turn,” they said, “they will come at us from every side.”{c}"
+     "text": "The Jews who lived near them came and warned us repeatedly from every direction that they would come against us.{c}"
     },
     {
      "v": 13,
-     "text": "So in the low places behind the wall, where it was open, I put people on guard by families. They held swords, spears, and bows.{d}"
+     "text": "So I stationed people by families in the open areas behind the lowest parts of the wall, with their swords, spears, and bows."
     },
     {
      "v": 14,
-     "text": "After I had looked things over, I stood up to speak. My words were for everyone, from the leading families and officials to all the ordinary people. “Don’t be scared of them!” I said. “Keep your minds on the Lord, who is great and fills us with awe. Fight for your relatives, your sons, your daughters, your wives, and your homes!”{e}"
+     "text": "After I looked things over, I stood and told the nobles, officials, and the rest of the people, “Do not be afraid of them. Remember the Lord, great and awesome. Fight for your brothers, your sons and daughters, your wives, and your homes.”"
     },
     {
      "v": 15,
-     "text": "Word came to our enemies that their plot was no secret to us. God had spoiled what they planned. Then every one of us went back to the wall, each person to his own task.{f}"
+     "text": "When our enemies heard that we knew what they were planning and that God had frustrated their scheme, we all returned to the wall, each to his own work."
     },
     {
      "v": 16,
-     "text": "After that, I split my men into two groups. One group did the building. The other group held spears, shields, bows, and armor, ready to fight. The commanders took their places behind all of Judah’s people"
+     "text": "From that day, half of my men did the work, and the other half held spears, shields, and bows and wore armor. The officers stood behind all the house of Judah."
     },
     {
      "v": 17,
-     "text": "as they rebuilt the wall. Those who hauled loads kept one hand on their work and gripped a weapon with the other."
+     "text": "Those building the wall and those carrying loads did their work with one hand and held a weapon in the other."
     },
     {
      "v": 18,
-     "text": "Every builder wore his sword at his belt while he built. Beside me stood the trumpeter."
+     "text": "Each builder wore his sword at his waist while he worked. The man who sounded the horn stayed beside me."
     },
     {
      "v": 19,
-     "text": "Then I told the important families, the officials, and everyone else, “The work is huge and spread out. We are scattered along the wall, a long way from each other."
+     "text": "I told the nobles, officials, and the rest of the people, “The work is extensive and spread out, and we are separated along the wall, far from one another."
     },
     {
      "v": 20,
-     "text": "When you hear the trumpet, run to the place it is coming from and join us there. Our God will do our fighting!”"
+     "text": "Wherever you hear the horn, gather there with us. Our God will fight for us.”"
     },
     {
      "v": 21,
-     "text": "So the work went on, while half the men kept spears in hand. Morning light to starlight, we never stopped."
+     "text": "We did the work, with half the men holding spears from daybreak until the stars came out."
     },
     {
      "v": 22,
-     "text": "I also told the people then, “Each man and his helper must stay inside Jerusalem overnight. That way they can stand guard at night and work during the day.”"
+     "text": "At that time I also told the people, “Each man and his assistant should spend the night inside Jerusalem so they can guard us at night and work during the day.”"
     },
     {
      "v": 23,
-     "text": "None of us ever changed clothes, not I, not my brothers, not my men, not the guards with me. Each of us kept his weapon in his hand.{g}"
+     "text": "Neither I, my brothers, my men, nor the guards with me took off our clothes. Each kept his weapon with him, even at the water.{d}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "4:1",
-     "text": "In the Hebrew Bible, verses 1-6 are numbered 3:33-38, and verses 7-23 are numbered 4:1-17. The CTB uses the usual English numbers."
+     "text": "The stable reader chapter starts here at WLC 3:33. Reader 4:1–6 is WLC 3:33–38; reader 4:7–23 is WLC 4:1–17. No verses have been added or omitted."
     },
     {
      "m": "b",
      "ref": "4:5",
-     "text": "Or “they have thrown insults at the builders.”"
+     "text": "The Hebrew names provocation but does not explicitly give the object of the anger."
     },
     {
      "m": "c",
      "ref": "4:12",
-     "text": "The meaning of the Hebrew is uncertain."
+     "text": "The Hebrew is compressed. It says ‘ten times’ and then speaks of ‘all the places’ and of coming or turning upon us. The main text reads this as repeated warnings of danger from different directions."
     },
     {
      "m": "d",
-     "ref": "4:13",
-     "text": "Some Hebrew copies spell this word differently."
-    },
-    {
-     "m": "e",
-     "ref": "4:14",
-     "text": "The Hebrew word is Adonai."
-    },
-    {
-     "m": "f",
-     "ref": "4:15",
-     "text": "Some Hebrew copies say “and we will go back.”"
-    },
-    {
-     "m": "g",
      "ref": "4:23",
-     "text": "The meaning of the Hebrew is uncertain. It says “each his weapon, the water.”"
+     "text": "The last few Hebrew words are compressed: literally ‘each his weapon the water.’ The translation takes this to mean that the men kept their weapons even when going for water."
     }
-   ],
-   "subheads": {
-    "1": "Enemies Laugh at the Builders",
-    "4": "Nehemiah’s Prayer",
-    "7": "A Plot to Attack",
-    "10": "Guards on the Wall",
-    "15": "Working With Weapons",
-    "21": "Ready Day and Night"
-   }
+   ]
   },
   {
    "n": 5,
    "paras": [
     1,
     6,
-    14
+    9,
+    12,
+    14,
+    19
    ],
    "verses": [
     {
      "v": 1,
-     "text": "About that time, a loud outcry rose up. Men and their wives were complaining against their fellow Jews."
+     "text": "A great outcry arose from the people and their wives against their fellow Jews."
     },
     {
      "v": 2,
-     "text": "Some said, “Our families are large, with many sons and daughters. We need grain to eat, or we will not stay alive.”"
+     "text": "Some said, “We have many sons and daughters. We need grain so we can eat and live.”"
     },
     {
      "v": 3,
-     "text": "Others said, “Food is scarce. To get grain, we have had to give our fields, vineyards, and homes as a promise that we will pay.”"
+     "text": "Others said, “We are pledging our fields, vineyards, and houses to get grain during the famine.”"
     },
     {
      "v": 4,
-     "text": "Still others said, “To pay what the king demands on our fields and vineyards, we have had to borrow money."
+     "text": "Still others said, “We have borrowed silver against our fields and vineyards to pay the king’s tax."
     },
     {
      "v": 5,
-     "text": "We belong to the same people as everyone else here. Our children are as precious as theirs. Yet our own sons and daughters are being made slaves. Some of our girls already belong to masters. We can do nothing about it, because our fields and vineyards now belong to other men.”"
+     "text": "Our flesh is no different from our brothers’ flesh, and our children are no different from theirs. Yet we have to subject our sons and daughters to slavery. Some of our daughters are already enslaved, and we are powerless because our fields and vineyards belong to others.”"
     },
     {
      "v": 6,
-     "text": "When I heard their cries and what they said, I was furious."
+     "text": "When I heard their outcry and these complaints, I was very angry."
     },
     {
      "v": 7,
-     "text": "I thought it through. Then I accused the important families and officials. “You are lending to your own people and taking interest from them!” I said. A large gathering was called to face them.{a}"
+     "text": "I thought the matter through and confronted the nobles and officials, telling them, “Each of you is exacting interest from your own kin.” Then I called a large assembly against them.{a}"
     },
     {
      "v": 8,
-     "text": "I told them, “We have done all we could to buy back our fellow Jews who were sold to other nations. Now you are selling your own relatives! Will they have to be sold back to us?” They had nothing to say. They could not think of a single answer."
+     "text": "I said, “We have bought back our fellow Jews who were sold to the nations, as far as we could. Now you yourselves sell your own kin, only for them to be sold back to us!” They were silent and could find nothing to say."
     },
     {
      "v": 9,
-     "text": "I went on, “What you are doing is wrong. You should live in fear of our God! Then our enemies, the other nations, would have no reason to mock us.{b}"
+     "text": "I continued, “What you are doing is wrong. Should you not live in reverence for our God, so that the nations that are our enemies have nothing to mock?"
     },
     {
      "v": 10,
-     "text": "My brothers, my men, and I have also been lending the people money and grain. Let us all stop charging interest!"
+     "text": "I and my brothers and my men are also lending them silver and grain. Please let us give up exacting this interest."
     },
     {
      "v": 11,
-     "text": "Today, right now, give back their fields, vineyards, olive groves, and houses. Also return what you have been charging them, the interest on their loans of money and grain, of new wine and olive oil.”{c}"
+     "text": "Give them back their fields, vineyards, olive groves, and houses today, along with the hundredth of the silver, grain, new wine, and oil that you have been exacting from them.”{b}"
     },
     {
      "v": 12,
-     "text": "“Everything will be returned,” they said. “We will not ask them for anything more. Whatever you say, we will do.” So I sent for the priests. I had the leaders make an oath in front of them to keep this promise."
+     "text": "They said, “We will give it all back and demand nothing from them. We will do what you say.” Then I called the priests and made the lenders swear to do what they had promised."
     },
     {
      "v": 13,
-     "text": "Then I took the folded part of my robe and shook it hard. “Any man who breaks this promise,” I said, “God will shake like this, right out of his home and away from all he has worked for. Let him be shaken out and left with nothing!” The whole group said, “Amen!” They praised Yahweh. And the people did what they had promised."
+     "text": "I shook out the fold of my garment and said, “May God shake out from house and property everyone who does not keep this promise. May that person be shaken out and left empty.” All the assembly said, “Amen,” and praised Yahweh. And the people kept their promise."
     },
     {
      "v": 14,
-     "text": "I was made governor in Judah in King Artaxerxes’s twentieth year. I served for twelve years, until his thirty-second year. In all that time, neither I nor my relatives ate the food the governor was allowed to receive.{d}"
+     "text": "From the day I was appointed governor in Judah, from the twentieth to the thirty-second year of King Artaxerxes, a period of twelve years, neither my brothers nor I took the governor’s food allowance."
     },
     {
      "v": 15,
-     "text": "Earlier governors had made life hard for the people. They demanded bread and wine and about a pound of silver. Their helpers also bullied the people. I acted differently out of respect and fear for God.{e}"
+     "text": "The previous governors had burdened the people, taking provisions and wine from them in addition to forty shekels of silver. Even their servants lorded it over the people. I did not do that, because I feared God.{c}"
     },
     {
      "v": 16,
-     "text": "Instead, I put my effort into rebuilding the wall. We did not buy any land. All my men gathered there to work."
+     "text": "I devoted myself to the work on this wall. We bought no land, and all my men gathered there for the work."
     },
     {
      "v": 17,
-     "text": "Every day 150 Jews and officials ate at my table. That did not count the visitors from the nations around us."
+     "text": "At my table were one hundred fifty Jews and officials, besides visitors from the surrounding nations."
     },
     {
      "v": 18,
-     "text": "Each day I paid for an ox, six choice sheep, and poultry to be cooked. Every ten days I provided plenty of all kinds of wine. Yet I never asked for the governor’s food allowance, because the people already carried such a heavy load."
+     "text": "Each day one ox, six choice sheep, and birds were prepared for me, and every ten days there was an abundant supply of all kinds of wine. Despite this I never demanded the governor’s food allowance, because the burden was heavy on these people."
     },
     {
      "v": 19,
-     "text": "Remember me, my God, and be good to me because of all I have done for these people."
+     "text": "Remember for my good, my God, all that I have done for these people."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "5:7",
-     "text": "The Hebrew may mean “taking a pledge” or “charging interest.”"
+     "text": "The charge concerns interest or an exaction imposed on fellow Jews. The lender’s legal obligation is discussed in verses 10–12."
     },
     {
      "m": "b",
-     "ref": "5:9",
-     "text": "Some Hebrew copies say “and he said.”"
+     "ref": "5:11",
+     "text": "The Hebrew names a hundredth but does not state the time period or rate basis."
     },
     {
      "m": "c",
-     "ref": "5:11",
-     "text": "The Hebrew says “the hundredth,” probably one percent a month."
-    },
-    {
-     "m": "d",
-     "ref": "5:14",
-     "text": "This was from 445 to 433 BC."
-    },
-    {
-     "m": "e",
      "ref": "5:15",
-     "text": "The Hebrew says “40 shekels of silver,” about 1 pound (460 grams). This was probably a daily charge."
+     "text": "The phrase connecting the food, wine, and forty shekels is compressed. The main text takes the silver to be an additional levy."
     }
-   ],
-   "subheads": {
-    "1": "The Poor Cry Out",
-    "6": "Nehemiah Stops the Unfair Lending",
-    "14": "Nehemiah Is a Generous Governor"
-   }
+   ]
   },
   {
    "n": 6,
