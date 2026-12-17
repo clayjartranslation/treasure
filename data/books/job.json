@@ -2,7 +2,7 @@
  "id": "job",
  "name": "Job",
  "division": "Old Testament",
- "sourceNote": "Job reader 1–20: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 486 Hebrew source and reader coordinates match. The source workflow for reader chapters 21–42 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Job reader 1–25: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 598 Hebrew source and reader coordinates match. The source workflow for reader chapters 26–42 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "chapters": [
   {
    "n": 1,
@@ -2727,657 +2727,642 @@
     1,
     2,
     7,
+    14,
     17,
-    27
+    22,
+    27,
+    29,
+    34
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then Job replied:"
+     "text": "Job answered:"
     },
     {
      "v": 2,
-     "text": "“Listen closely to my words.\nLet that be the comfort you give me."
+     "text": "“Listen closely to what I say.\nLet that be the comfort you give me."
     },
     {
      "v": 3,
-     "text": "Put up with me while I speak.\nWhen I finish, you may laugh."
+     "text": "Put up with me while I speak.\nAfter I have spoken, you can mock."
     },
     {
      "v": 4,
-     "text": "Is my complaint against a human being?\nWhy should I not lose patience?"
+     "text": "Am I bringing my complaint to a human being?\nAnd why should I not lose patience?"
     },
     {
      "v": 5,
-     "text": "Stare at me and be stunned.\nClap a hand across your mouth."
+     "text": "Look at me and be appalled;\nput your hand over your mouth."
     },
     {
      "v": 6,
-     "text": "Whenever I think of it, I shake with horror,\nand my body trembles."
+     "text": "When I remember it, I am horrified,\nand my whole body trembles."
     },
     {
      "v": 7,
-     "text": "“Why do wicked people keep on living?\nThey grow old and become powerful."
+     "text": "Why do the wicked live on,\ngrow old, and grow powerful?"
     },
     {
      "v": 8,
-     "text": "They watch their children settle near them,\nand their grandchildren grow up in view."
+     "text": "Their children are established around them,\ntheir descendants right before their eyes."
     },
     {
      "v": 9,
-     "text": "Peace and safety fill their houses.\nGod’s rod never lands on them."
+     "text": "Their homes are secure from fear,\nand God’s rod does not strike them."
     },
     {
      "v": 10,
-     "text": "Their bulls breed every time.\nTheir cows give birth and never lose a calf."
+     "text": "Their bulls breed without failing;\ntheir cows give birth without losing their calves."
     },
     {
      "v": 11,
-     "text": "They let their little ones run out like lambs,\nand their children skip and dance."
+     "text": "They send their little ones out like a flock,\nand their children dance."
     },
     {
      "v": 12,
-     "text": "They sing along with tambourine and harp.\nThey are happy at the sound of the flute."
+     "text": "They lift their voices to tambourine and lyre\nand rejoice at the sound of the pipe."
     },
     {
      "v": 13,
-     "text": "They spend their days in comfort,\nthen go down to the grave{a} in a moment."
+     "text": "They spend their days in prosperity\nand go down to Sheol in a moment."
     },
     {
      "v": 14,
-     "text": "And yet they say to God, ‘Leave us alone!\nYour ways hold no interest for us."
+     "text": "And they say to God, ‘Leave us alone.\nWe have no desire to learn your ways."
     },
     {
      "v": 15,
-     "text": "Who is Shaddai, that we should work for him?\nWhere is the profit in begging for his help?’"
+     "text": "What is the Almighty, that we should serve him?\nWhat do we gain by appealing to him?’"
     },
     {
      "v": 16,
-     "text": "Look: their success is in their own grip.\n(The way the wicked plan is not my way.)"
+     "text": "Yet their prosperity is not in their own hands.\nFar be the counsel of the wicked from me!"
     },
     {
      "v": 17,
-     "text": "“How many times is the wicked man’s lamp snuffed out?\nHow often does ruin fall on them?\nHow often does God deal out suffering in his fury?"
+     "text": "How often does the lamp of the wicked go out?\nHow often does disaster overtake them?\nDoes God allot them misery in his anger?"
     },
     {
      "v": 18,
-     "text": "How many are blown like straw before the wind,\nor like dry husks that a storm carries off?"
+     "text": "Are they like straw before the wind,\nlike chaff that a storm carries off?{a}"
     },
     {
      "v": 19,
-     "text": "You say, ‘God saves up a man’s guilt for his children.’\nNo, let God pay it back to the man himself, so he will feel it!"
+     "text": "You say, ‘God stores up a man’s punishment for his children.’\nLet him repay the man himself, so he knows it!{b}"
     },
     {
      "v": 20,
-     "text": "Let him see his own downfall with his own eyes.\nLet him drink the fury of Shaddai himself."
+     "text": "Let his own eyes see his ruin;\nlet him drink the fury of the Almighty."
     },
     {
      "v": 21,
-     "text": "Once his months run out,\nwhat does he care about the house he leaves behind?"
+     "text": "For what does he care about his household after him,\nonce his allotted months are cut off?"
     },
     {
      "v": 22,
-     "text": "Can anyone teach God anything,\nwhen God judges even those on high?"
+     "text": "Can anyone teach God knowledge,\nwhen he is the one who judges those on high?"
     },
     {
      "v": 23,
-     "text": "One man dies strong and full of life,\ncompletely comfortable and safe,"
+     "text": "One man dies in the fullness of his vigor,\nentirely at ease and secure."
     },
     {
      "v": 24,
-     "text": "his body well fed{b}\nand his bones full of marrow."
+     "text": "His pails are full of milk,{c}\nand the marrow in his bones is moist."
     },
     {
      "v": 25,
-     "text": "Another dies bitter in spirit,\nnever having tasted anything good."
+     "text": "Another dies bitter in soul,\nnever having tasted good."
     },
     {
      "v": 26,
-     "text": "Together they lie in the dirt,\nand maggots cover them both."
+     "text": "They lie down together in the dust,\nand worms cover them both."
     },
     {
      "v": 27,
-     "text": "“I know what you are thinking,\nand the plots you have against me."
+     "text": "Look, I know what you are thinking,\nand the plans by which you would wrong me."
     },
     {
      "v": 28,
-     "text": "You ask, ‘Where is the palace of the ruler?\nWhere are the tents the wicked once lived in?’"
+     "text": "You ask, ‘Where is the nobleman’s house?\nWhere is the tent where the wicked lived?’"
     },
     {
      "v": 29,
-     "text": "Have you never asked travelers?\nDo you not accept what they report,"
+     "text": "Haven’t you asked people who travel the roads?\nSurely you recognize their testimony."
     },
     {
      "v": 30,
-     "text": "that the wicked are spared on the day of disaster,\nand carried to safety on the day of anger?{c}"
+     "text": "On a day of disaster an evil man is spared;\non a day of fury he is led away.{d}"
     },
     {
      "v": 31,
-     "text": "Who tells him to his face what he has done?\nWho pays him back for his actions?"
+     "text": "Who tells him to his face what he has done?\nWho pays him back for his deeds?"
     },
     {
      "v": 32,
-     "text": "When he is carried to the cemetery,\nguards stand watch at his tomb."
+     "text": "He is carried to the graves,\nand watch is kept over his burial mound.{e}"
     },
     {
      "v": 33,
-     "text": "The dirt of the valley feels soft to him.\nA crowd follows him to the grave,\nand countless others went before him."
+     "text": "The clods of the valley are sweet to him.\nEveryone follows behind him,\nand those ahead of him are beyond counting."
     },
     {
      "v": 34,
-     "text": "So how can you comfort me with nonsense,\nwhen your replies are nothing but lies?”"
+     "text": "How can you comfort me with emptiness?\nWhat is left of your answers is falsehood.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "21:13",
-     "text": "Or “in peace they go down to the grave.”"
+     "ref": "21:18",
+     "text": "Hebrew can continue the questions of verse 17 or start a wish that the wicked be swept away. This reading continues the questions."
     },
     {
      "m": "b",
-     "ref": "21:24",
-     "text": "The Hebrew word is found only here. It may mean “his pails” or “his sides.” The Septuagint says “his insides are full of fat.”"
+     "ref": "21:19",
+     "text": "The first line has no explicit ‘you say’ in Hebrew. It is taken as a maxim Job repeats and then challenges by calling for the wrongdoer himself to answer for his deeds."
     },
     {
      "m": "c",
+     "ref": "21:24",
+     "text": "The term rendered ‘pails’ occurs only here. A vessel for milk and a part of the body are both proposed; the second line unambiguously pictures healthy bones."
+    },
+    {
+     "m": "d",
      "ref": "21:30",
-     "text": "That is, they are rescued. Or “they are led away from the day of anger.”"
+     "text": "Hebrew says ‘to/for a day’ and ‘are led.’ Here the wicked person is spared when disaster comes; the same phrases have also been understood as being reserved for future punishment."
+    },
+    {
+     "m": "e",
+     "ref": "21:32",
+     "text": "The poem does not name the watcher explicitly. The verb could describe a watch over the mound or the dead man spoken of as keeping watch."
     }
-   ],
-   "subheads": {
-    "1": "Job Asks Why the Wicked Do So Well",
-    "7": "Happy and Godless",
-    "17": "Does Trouble Really Fall on Them?",
-    "27": "Empty Comfort"
-   }
+   ]
   },
   {
    "n": 22,
    "paras": [
     1,
     2,
+    5,
+    10,
     12,
-    21
+    15,
+    19,
+    21,
+    26
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then Eliphaz from Teman replied:"
+     "text": "Eliphaz the Temanite answered:"
     },
     {
      "v": 2,
-     "text": "“Can anyone do God a favor?\nA wise person only helps himself."
+     "text": "“Can a human being be of use to God?\nThe one who is wise is of use to himself.{a}"
     },
     {
      "v": 3,
-     "text": "Does Shaddai get any pleasure when you do right?\nDoes he gain anything when your ways are clean?"
+     "text": "Does it give the Almighty pleasure that you are righteous?\nDoes he gain anything by your walking with integrity?"
     },
     {
      "v": 4,
-     "text": "Is he correcting you because you honor him?\nIs that why he brings you to trial?"
+     "text": "Is it because you revere him that he rebukes you\nand brings you into judgment?"
     },
     {
      "v": 5,
-     "text": "Is your wickedness not huge?\nDo your sins ever stop?"
+     "text": "Isn’t your wickedness great?\nIs there any end to your wrongs?"
     },
     {
      "v": 6,
-     "text": "You took clothes as payment for debts from your own brothers, who owed nothing.\nYou stripped the poor of their clothing."
+     "text": "You took pledges from your brothers for no reason\nand stripped the poorly clothed of what they wore."
     },
     {
      "v": 7,
-     "text": "You gave no water to tired people.\nYou kept bread from the hungry."
+     "text": "You gave no water to the weary\nand withheld bread from the hungry."
     },
     {
      "v": 8,
-     "text": "The strong{a} man owned the land,\nand the favorite lived on it."
+     "text": "The land belongs to the man with a strong arm;\nthe favored man is the one who lives in it."
     },
     {
      "v": 9,
-     "text": "You sent widows away with nothing.\nYou broke the strength of orphans."
+     "text": "You sent widows away empty-handed,\nand the strength of orphans was crushed."
     },
     {
      "v": 10,
-     "text": "That is why traps surround you\nand sudden terror shakes you,"
+     "text": "That is why snares surround you\nand sudden terror alarms you,"
     },
     {
      "v": 11,
-     "text": "or darkness covers your eyes,\nand a flood of water drowns you."
+     "text": "or why it is so dark you cannot see\nand a torrent of water covers you."
     },
     {
      "v": 12,
-     "text": "“Is God not high up in heaven?\nLook at the tops{b} of the stars, and see how far up they are!"
+     "text": "Is not God in the height of heaven?\nSee how high the highest stars are!"
     },
     {
      "v": 13,
-     "text": "You say, ‘What does God know?\nCan he judge us through dark clouds?"
+     "text": "Yet you say, ‘What does God know?\nCan he judge through thick darkness?"
     },
     {
      "v": 14,
-     "text": "The clouds hide him so he cannot see us.\nHe just walks around on the dome{c} of the sky.’"
+     "text": "Clouds hide him, so he cannot see,\nand he walks the circle of heaven.’"
     },
     {
      "v": 15,
-     "text": "Will you stay on the old road\nthat wicked people have walked?"
+     "text": "Will you keep to the ancient road\nwhere people who did wrong once walked?"
     },
     {
      "v": 16,
-     "text": "They were swept off before their time.\nTheir foundations were washed away like a river."
+     "text": "They were taken away before their time;\ntheir foundations were washed away like a river.{b}"
     },
     {
      "v": 17,
-     "text": "They told God, ‘Go away!’\nThey asked, ‘What can Shaddai do to them?’{d}"
+     "text": "They said to God, ‘Leave us alone,’\nand asked, ‘What could the Almighty do for them?’{c}"
     },
     {
      "v": 18,
-     "text": "Still, he had loaded their homes with good things.\n(The way the wicked plan is not my way.)"
+     "text": "Yet he filled their houses with good things.\nFar be the counsel of the wicked from me!"
     },
     {
      "v": 19,
-     "text": "Good people see their end and are glad.\nThe innocent laugh at them and say,"
+     "text": "The righteous see it and are glad;\nthe innocent scoff at them:"
     },
     {
      "v": 20,
-     "text": "‘Our enemies{e} are truly wiped out,\nand fire has burned up whatever they had left.’"
+     "text": "‘Surely those who rose against us are cut off,\nand fire has consumed what they left behind.’{d}"
     },
     {
      "v": 21,
-     "text": "“Make peace with God and give in to him.\nThen good things will come to you."
+     "text": "Come to terms with God and be at peace.\nGood will come to you by doing so."
     },
     {
      "v": 22,
-     "text": "Take instruction from his mouth,\nand store his words in your heart."
+     "text": "Take instruction from his mouth\nand set his words in your heart."
     },
     {
      "v": 23,
-     "text": "If you come back to Shaddai, you will be rebuilt,\nand if you drive evil far from your tent,"
+     "text": "If you return to the Almighty, you will be rebuilt,\nif you put wrongdoing far from your tent."
     },
     {
      "v": 24,
-     "text": "if you toss your gold into the dirt,\nyour fine gold of Ophir{f} among the creek stones,"
+     "text": "Lay your gold in the dust,\nthe gold of Ophir among the stones of a streambed."
     },
     {
      "v": 25,
-     "text": "then Shaddai himself will be your gold,\nand your piles of silver.{g}"
+     "text": "Then the Almighty will be your gold,\nyour silver in abundance."
     },
     {
      "v": 26,
-     "text": "Then you will find joy in Shaddai\nand look up to God."
+     "text": "Then you will find delight in the Almighty\nand lift your face to God."
     },
     {
      "v": 27,
-     "text": "You will pray, and he will listen,\nand you will pay what you promised."
+     "text": "You will pray to him, and he will hear you;\nyou will fulfill your vows."
     },
     {
      "v": 28,
-     "text": "Your plans will work out,\nand light will fall across your road."
+     "text": "What you decide will stand,\nand light will shine on your paths."
     },
     {
      "v": 29,
-     "text": "When people are cast down, you will say, ‘Raise them up!’{h}\nand he will rescue the one with downcast eyes."
+     "text": "When people are brought low, you will say, ‘Lift them up!’\nand he will save the one whose eyes are downcast.{e}"
     },
     {
      "v": 30,
-     "text": "He will even rescue someone who is guilty.\nHe will rescue him because your hands are clean.”"
+     "text": "He will rescue even someone who is not innocent;\nthat person will escape through the cleanness of your hands.”{f}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "22:8",
-     "text": "Original: “the man of arm,” that is, a powerful man."
+     "ref": "22:2",
+     "text": "The Hebrew could take the wise person’s usefulness as a contrast or continue the question. This reading takes the second line as a contrast between benefit to the human and to God."
     },
     {
      "m": "b",
-     "ref": "22:12",
-     "text": "Original: “head.”"
+     "ref": "22:16",
+     "text": "The compressed Hebrew puts a river alongside the washing away of their foundation. It can also be understood as the foundation being poured out like a river."
     },
     {
      "m": "c",
-     "ref": "22:14",
-     "text": "The Hebrew word means the circle or dome of the sky."
+     "ref": "22:17",
+     "text": "The pinned Hebrew has ‘to them,’ not ‘to us.’ This rendering keeps that third-person pronoun even though the first part of the verse is in the speakers’ own words."
     },
     {
      "m": "d",
-     "ref": "22:17",
-     "text": "This follows the Hebrew. The Septuagint says “What will the Lord do to us?”"
+     "ref": "22:20",
+     "text": "The rare word rendered ‘those who rose against us’ can be taken as opponents or as what stood secure; the rest of the line speaks of what is left for fire to consume."
     },
     {
      "m": "e",
-     "ref": "22:20",
-     "text": "The Hebrew word is found only here and is uncertain."
+     "ref": "22:29",
+     "text": "The words ‘you will say’ are followed by ‘lifting up/pride.’ The line may describe a call for someone to be raised or a judgment about pride; the following line clearly speaks of saving the downcast."
     },
     {
      "m": "f",
-     "ref": "22:24",
-     "text": "Ophir was a land famous for its fine gold. It may have been in southern Arabia or East Africa. The Septuagint says “Sophir.”"
-    },
-    {
-     "m": "g",
-     "ref": "22:25",
-     "text": "The Hebrew word is rare. It may mean “heaps” or “fine silver.”"
-    },
-    {
-     "m": "h",
-     "ref": "22:29",
-     "text": "Or “pride.” The Hebrew of this verse is uncertain."
+     "ref": "22:30",
+     "text": "The first Hebrew phrase is unusual. Read as a negative, it means ‘one who is not innocent’; another interpretation takes the phrase as ‘the innocent.’"
     }
-   ],
-   "subheads": {
-    "1": "Eliphaz Lists Job’s Supposed Sins",
-    "12": "Does God See Through the Clouds?",
-    "21": "Come Back to Shaddai"
-   }
+   ]
   },
   {
    "n": 23,
    "paras": [
     1,
     2,
-    8
+    4,
+    8,
+    10,
+    13,
+    15
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then Job replied:"
+     "text": "Job answered:"
     },
     {
      "v": 2,
-     "text": "“Even today my complaint is bitter rebellion.{a}\nHis{b} hand is heavy on my groaning."
+     "text": "“Even today my complaint is defiant;\nmy hand lies heavy on my groaning.{a}"
     },
     {
      "v": 3,
-     "text": "If only I could learn where he is!\nIf only I could reach his house!"
+     "text": "If only I knew where to find him!\nI would go right to his dwelling."
     },
     {
      "v": 4,
-     "text": "I would present my case in his court\nand stock my mouth with arguments."
+     "text": "I would lay out my case before him\nand fill my mouth with arguments."
     },
     {
      "v": 5,
-     "text": "I would find out the answer he would give,\nand grasp what he meant for me."
+     "text": "I would learn the words he would give me in answer\nand understand what he would say to me."
     },
     {
      "v": 6,
-     "text": "Would he fight me with all his power?\nNo, he would listen to me."
+     "text": "Would he contend with me in the greatness of his power?\nNo, he would give me his attention."
     },
     {
      "v": 7,
-     "text": "An honest man could argue with him there,\nand I would be free of my judge for good."
+     "text": "There an upright person could argue a case with him,\nand I would escape my judge once and for all."
     },
     {
      "v": 8,
-     "text": "“But I walk east, and he is absent.\nI walk west, and I do not see him."
+     "text": "Look, I go east, but he is not there;\nI go west, but I cannot perceive him."
     },
     {
      "v": 9,
-     "text": "When he works in the north, I catch no glimpse of him.\nWhen he turns south, he stays out of my sight.{c}"
+     "text": "In the north, where he is at work, I cannot see him;\nhe turns away to the south, and I do not see him.{b}"
     },
     {
      "v": 10,
-     "text": "But he knows the road I am on.\nWhen he has tested me, I will come out as pure gold."
+     "text": "Yet he knows the way I take.\nWhen he has tested me, I will come out like gold."
     },
     {
      "v": 11,
-     "text": "My feet have stayed in his footprints.\nI have followed his path and not wandered away."
+     "text": "My foot has held to his tracks.\nI have kept to his way without turning aside."
     },
     {
      "v": 12,
-     "text": "I never stepped away from the command of his lips.\nI valued what he said above my daily bread.{d}"
+     "text": "I have not departed from the command of his lips;\nI have treasured the words of his mouth more than my own allotment.{c}"
     },
     {
      "v": 13,
-     "text": "But he stands alone,{e} and who can change his mind?\nWhatever he wants, he does."
+     "text": "But he is of one mind. Who can turn him back?\nWhatever he desires, he does."
     },
     {
      "v": 14,
-     "text": "He will carry out his plans for me,\nand he has many more like them."
+     "text": "He will carry out what he has appointed for me,\nand he has many such things in store."
     },
     {
      "v": 15,
-     "text": "So his presence makes me shake.\nThe more I think, the more I fear him."
+     "text": "That is why I am terrified in his presence.\nWhen I think about it, I am afraid of him."
     },
     {
      "v": 16,
-     "text": "God has made my courage melt.\nShaddai has filled me with dread."
+     "text": "God has made my heart faint;\nthe Almighty has terrified me."
     },
     {
      "v": 17,
-     "text": "Yet the darkness does not keep me quiet,\nnor the gloom that covers my face.{f}”"
+     "text": "For I have not been silenced by darkness,\nnor by the gloom that covers my face.{d}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "23:2",
-     "text": "The Hebrew word means “rebellion.” The Syriac, the Targum, and the Latin read “bitter.”"
+     "text": "Hebrew reads ‘my hand.’ Some understand the words as God’s heavy hand or the weight of the blow on Job; the pinned wording leaves the relation of Job’s hand to his groaning unclear."
     },
     {
      "m": "b",
-     "ref": "23:2",
-     "text": "This follows the Septuagint and the Syriac. The Hebrew says “my.”"
+     "ref": "23:9",
+     "text": "The four directional terms in verses 8–9 are literally forward, back, left, and right; facing east gives the directions used here."
     },
     {
      "m": "c",
-     "ref": "23:9",
-     "text": "Original: “forward, backward, left, and right,” which may also be read as “east, west, north, and south.”"
+     "ref": "23:12",
+     "text": "Hebrew ‘more than my allotted portion/rule.’ The allotted portion may refer to food or to what Job has set for himself; the verse does not explicitly say ‘daily bread.’"
     },
     {
      "m": "d",
-     "ref": "23:12",
-     "text": "This follows the Hebrew: “more than my portion.” The Septuagint and the Latin say “in my heart.”"
-    },
-    {
-     "m": "e",
-     "ref": "23:13",
-     "text": "Or “he never changes.” Or, with a small change, “he has chosen.”"
-    },
-    {
-     "m": "f",
      "ref": "23:17",
-     "text": "The Hebrew of this verse is uncertain."
+     "text": "The two phrases beginning with ‘from/because of’ are difficult. Job can be heard as refusing to be silenced by surrounding darkness or as lamenting that darkness did not put an end to him."
     }
-   ],
-   "subheads": {
-    "1": "If Only I Could Find God",
-    "8": "He Is Not Here, Yet He Knows Me"
-   }
+   ]
   },
   {
    "n": 24,
    "paras": [
     1,
+    2,
+    5,
+    9,
     13,
-    18
+    18,
+    21,
+    25
    ],
    "verses": [
     {
      "v": 1,
-     "text": "“Why does Shaddai set no times for judging?\nWhy do his friends wait in vain to see his days?{a}"
+     "text": "“Why are times not kept in store by the Almighty?\nWhy do those who know him never see his days?{a}"
     },
     {
      "v": 2,
-     "text": "People move boundary stones.\nThey steal flocks and graze them as their own."
+     "text": "Some move boundary stones;\nthey steal flocks and put them out to graze."
     },
     {
      "v": 3,
-     "text": "They drive off the orphan’s donkey.\nThey hold a widow’s ox as a pledge."
+     "text": "They lead off the donkey of orphans\nand take a widow’s ox as a pledge."
     },
     {
      "v": 4,
-     "text": "They shove the poor off the road.\nAll the humble of the land have to hide."
+     "text": "They push the needy off the road;\nthe poor of the land have to hide together."
     },
     {
      "v": 5,
-     "text": "Like wild donkeys in the desert,\nthe poor go out to work, hunting for food.\nThe wasteland gives bread to their children."
+     "text": "Look, like wild donkeys in the wilderness, the poor go out to work,\nsearching early for food.\nThe desert provides bread for their children."
     },
     {
      "v": 6,
-     "text": "They harvest crops in a field that is not theirs,{b}\nand gather leftover grapes in the vineyard of wicked men."
+     "text": "They reap fodder in the field\nand glean in the vineyard of the wicked.{b}"
     },
     {
      "v": 7,
-     "text": "They spend the night naked, with no clothes.\nThey have no cover against the cold."
+     "text": "They spend the night naked, without clothing,\nwith nothing to cover them in the cold."
     },
     {
      "v": 8,
-     "text": "They are soaked by mountain rain,\nand with no shelter they huddle against rocks."
+     "text": "They are drenched by mountain storms;\nwith no shelter, they cling to the rock."
     },
     {
      "v": 9,
-     "text": "Evil men snatch the orphan from the breast.\nThey take the poor man’s coat as a pledge."
+     "text": "Others snatch a fatherless child from the breast\nand take a pledge from the poor.{c}"
     },
     {
      "v": 10,
-     "text": "The poor go about naked, with no clothing,\nand carry sacks of grain while hungry."
+     "text": "The poor go about naked, without clothing;\nthey carry sheaves while they go hungry."
     },
     {
      "v": 11,
-     "text": "Between rows of olive trees{c} they press oil,\nand tread winepresses while they are thirsty."
+     "text": "Between the rows they press out oil;\nthey tread the winepresses but go thirsty.{d}"
     },
     {
      "v": 12,
-     "text": "In the city the dying groan.\nThe wounded cry out for help.\nYet God does not call it wrong.{d}"
+     "text": "From the city people groan;\nthe wounded cry out for help.\nYet God does not charge anyone with wrongdoing.{e}"
     },
     {
      "v": 13,
-     "text": "“There is another group: they hate the light.\nThey do not learn its ways,\nand they never walk its paths."
+     "text": "There are those who rebel against the light;\nthey do not recognize its ways or stay on its paths."
     },
     {
      "v": 14,
-     "text": "The killer rises when it is light\nto murder the poor and needy,\nand at night he prowls like a thief."
+     "text": "At first light the murderer rises\nand kills the poor and needy;\nin the night he acts like a thief."
     },
     {
      "v": 15,
-     "text": "The adulterer waits for evening to come.\nHe tells himself, ‘No eye will spot me,’\nand he veils his face."
+     "text": "The adulterer watches for twilight, saying, ‘No eye will see me,’\nand covers his face."
     },
     {
      "v": 16,
-     "text": "In the dark they dig into houses.\nIn daytime they lock themselves away.\nThey want no part of daylight."
+     "text": "In the dark they break into houses;\nby day they shut themselves in.\nThey do not know the light."
     },
     {
      "v": 17,
-     "text": "For all of them, deep gloom is morning,\nbecause they are friends with the terrors of the dark."
+     "text": "Deep darkness is morning to them all;\nthey know the terrors of deep darkness."
     },
     {
      "v": 18,
-     "text": "“He{e} is a scrap on the face of the water.\nTheir land is cursed.\nNo one turns toward their vineyards."
+     "text": "He is swiftly carried over the surface of the water;\ntheir portion in the land is cursed.\nHe does not turn toward the vineyards.{f}"
     },
     {
      "v": 19,
-     "text": "As drought and heat carry off snow water,\nso the grave carries off sinners."
+     "text": "Drought and heat carry off melted snow;\nso Sheol carries off those who have sinned."
     },
     {
      "v": 20,
-     "text": "His mother’s womb forgets him. Worms feast on him.\nNo one remembers him,\nand wrong is snapped like a tree."
+     "text": "The womb forgets him; the worm finds him sweet.\nHe is remembered no more,\nand wrongdoing is broken like a tree."
     },
     {
      "v": 21,
-     "text": "He preys on{f} the childless woman,\nand does no good to the widow."
+     "text": "He mistreats the barren woman who has borne no child\nand does nothing good for the widow.{g}"
     },
     {
      "v": 22,
-     "text": "Yet God{g} drags off the strong with his power.\nThey get up again, though they had given up hope of living."
+     "text": "Yet by his power he pulls away the mighty;\nwhen he rises, no one can be sure of life.{h}"
     },
     {
      "v": 23,
-     "text": "He lets them feel safe, and they rest on it,\nbut his eyes watch their ways."
+     "text": "He gives a man security, and the man relies on it;\nyet his eyes are on their ways."
     },
     {
      "v": 24,
-     "text": "They are lifted high for a short time and then vanish.\nThey sink and are collected like all others.\nThey are cut off like the tips of grain."
+     "text": "They rise high for a little while and are gone.\nThey are brought down and gathered up like all the rest;\nthey wither like the heads of grain."
     },
     {
      "v": 25,
-     "text": "If this is not true, who will prove me a liar\nand show my words are nothing?”"
+     "text": "If it is not so, who will prove me a liar\nand show that my words amount to nothing?”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "24:1",
-     "text": "The order of chapters 24–27 is disputed. Some speeches seem to be missing or misplaced: Bildad’s third speech (chapter 25) is very short, Zophar has no third speech, and parts of 24:18–25 and 27:13–23 sound like the friends. Many scholars rearrange these chapters. This book keeps the traditional order."
+     "text": "‘Days’ may mean occasions for God to act or times set for judgment. Job asks why people who know God do not get to see them."
     },
     {
      "m": "b",
      "ref": "24:6",
-     "text": "Original: “his fodder.” Or, dividing the letters differently, “at night.” The Hebrew is uncertain."
+     "text": "The Hebrew says ‘his fodder’ without naming its owner. The identities of those harvesting and the nature of the field are not stated within this verse alone."
     },
     {
      "m": "c",
-     "ref": "24:11",
-     "text": "The Hebrew word is rare. It may mean the walls of terraces in olive groves."
+     "ref": "24:9",
+     "text": "The second line says a pledge is taken ‘against/from the poor.’ The verse does not say what is taken as that pledge."
     },
     {
      "m": "d",
-     "ref": "24:12",
-     "text": "The Syriac says “God does not listen to their prayer.” The Hebrew says God does not charge folly."
+     "ref": "24:11",
+     "text": "Hebrew ‘between their rows’ is difficult: it may be rows of trees or lines of walls or terraces. The focus is laborers producing food and drink without being able to satisfy their thirst."
     },
     {
      "m": "e",
-     "ref": "24:18",
-     "text": "Verses 18–24 are hard. Many think Job is quoting his friends here (“You say...”)."
+     "ref": "24:12",
+     "text": "The Hebrew accusation is terse, literally that God does not ‘set wrongdoing/fault.’ It has also been read as God taking no notice of the sufferers’ appeal."
     },
     {
      "m": "f",
-     "ref": "24:21",
-     "text": "Or “he wrongs.” The Hebrew is uncertain."
+     "ref": "24:18",
+     "text": "The change in tone in verses 18–24 is abrupt. The Hebrew text leaves unstated whether Job is turning to a further description or repeating an argument his friends might make."
     },
     {
      "m": "g",
+     "ref": "24:21",
+     "text": "The first verb means to feed, deal with, or prey upon. In parallel with neglecting a widow, this reading takes it as mistreatment."
+    },
+    {
+     "m": "h",
      "ref": "24:22",
-     "text": "Original: “he.”"
+     "text": "The Hebrew does not name the subject who drags away the powerful. It could be God or the wrongdoer, and the pronouns in verse 23 continue without an explicit subject."
     }
-   ],
-   "subheads": {
-    "1": "Why Does God Not Set Times of Judgment?",
-    "13": "Those Who Hate the Light",
-    "18": "The Fate of Sinners"
-   }
+   ]
   },
   {
    "n": 25,
    "paras": [
     1,
-    2
+    2,
+    4
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then Bildad from Shuah replied:"
+     "text": "Bildad the Shuhite answered:"
     },
     {
      "v": 2,
-     "text": "“Rule and awe belong to God.\nHe keeps peace in the heights of heaven."
+     "text": "“Rule and dread belong to God;\nhe makes peace in his heights."
     },
     {
      "v": 3,
-     "text": "Who could count his armies?\nOn whom does his light not rise?"
+     "text": "Can anyone count his armies?\nOn whom does his light not rise?"
     },
     {
      "v": 4,
-     "text": "So how can any mortal be in the right before God?\nHow could someone born of a woman be clean?"
+     "text": "How can a human being be in the right before God?\nHow can someone born of a woman be pure?"
     },
     {
      "v": 5,
-     "text": "Even the moon is not bright enough for him,\nand the stars are not pure in his eyes."
+     "text": "Even the moon does not shine brightly before him,\nand the stars are not pure in his eyes."
     },
     {
      "v": 6,
-     "text": "A human is far less, only a maggot.\nA person is only a worm!”{a}"
+     "text": "How much less a human being, a maggot;\na mortal, a worm!”"
     }
    ],
-   "notes": [
-    {
-     "m": "a",
-     "ref": "25:6",
-     "text": "Bildad’s third speech is very short. Some scholars think part of it is found in 26:5–14. See the note at 24:1."
-    }
-   ],
-   "subheads": {
-    "1": "Bildad’s Short Speech"
-   }
+   "notes": []
   },
   {
    "n": 26,
