@@ -2,13 +2,15 @@
  "id": "esther",
  "name": "Esther",
  "division": "Old Testament",
- "sourceNote": "Written freshly, thought for thought, from the oldest Hebrew, Greek, and Aramaic witnesses (the Masoretic Text with the Dead Sea Scrolls, the Septuagint, and the Samaritan Pentateuch). © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Esther reader 1–5: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Esth.xml SHA-256 f9b5b8adaf504dcac409bb6a27c9328967f47eeb4e920070cd53ef5301299019, Git blob a644e4aedc0bcde6f609aff48bb17e3efa5d6fc1. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Esth.xml. All 91 Hebrew source and reader coordinates match. Greek additions are not part of this batch. The source workflow for reader chapters 6–10 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "chapters": [
   {
    "n": 1,
    "paras": [
     1,
+    3,
     5,
+    9,
     10,
     13,
     16,
@@ -17,148 +19,110 @@
    "verses": [
     {
      "v": 1,
-     "text": "This story took place when Ahasuerus was king. His empire stretched from India all the way to Cush, with 127 provinces under his rule.{a}"
+     "text": "This happened in the days of Ahasuerus, the Ahasuerus who ruled 127 provinces from India to Cush.{a}"
     },
     {
      "v": 2,
-     "text": "Back then, King Ahasuerus ruled from his royal throne in the fortress city of Susa.{b}"
+     "text": "In those days King Ahasuerus occupied his royal throne in the fortress of Susa."
     },
     {
      "v": 3,
-     "text": "When he had been king for three years, he threw a feast. He invited all his officials and servants. The commanders of the armies of Persia and Media came, along with the nobles and the rulers of the provinces.{c}"
+     "text": "In the third year of his reign, he gave a banquet for all his officials and attendants. The military leaders of Persia and Media, the nobles, and the provincial officials were there before him."
     },
     {
      "v": 4,
-     "text": "For a long time, 180 days in all, the king put his riches on display. He let everyone see the splendor of his kingdom and the glory of his greatness.{d}"
+     "text": "For many days, a hundred eighty in all, he displayed the wealth and glory of his kingdom and the magnificent splendor of his greatness."
     },
     {
      "v": 5,
-     "text": "When those days ended, a second feast began. This one was open to everyone in Susa’s fortress, great and small alike. For seven days it went on in the walled garden beside the king’s palace."
+     "text": "When those days were over, the king gave a seven-day banquet for everyone in the fortress of Susa, from the greatest to the least, in the courtyard of the palace garden."
     },
     {
      "v": 6,
-     "text": "Curtains of white and blue cotton hung everywhere. Cords of fine white linen and purple cloth held them to silver rings set in marble pillars. On a floor of colored stones, marble, shell, and other costly stones stood gold and silver couches for the guests.{e}"
+     "text": "White and blue hangings were tied with fine linen and purple cords to silver rings and marble pillars. Gold and silver couches stood on a pavement of porphyry, marble, mother-of-pearl, and dark stone.{b}"
     },
     {
      "v": 7,
-     "text": "Wine was poured into gold cups, and no two cups were alike. The king was generous, so there was plenty of royal wine."
+     "text": "Drinks were served in gold vessels, each different from the others, and the royal wine flowed freely, in keeping with the king’s generosity."
     },
     {
      "v": 8,
-     "text": "The king had given an order about the drinking. No one had to drink more than he wanted. The servants were told to let every guest drink as much or as little as he liked."
+     "text": "The rule was that no one was to be pressed to drink. The king had directed the officials of his household to serve each person as they wished."
     },
     {
      "v": 9,
-     "text": "Meanwhile, Queen Vashti gave a feast for the women in King Ahasuerus’s palace.{f}"
+     "text": "Queen Vashti also gave a banquet for the women in the royal palace of King Ahasuerus."
     },
     {
      "v": 10,
-     "text": "On day seven, the wine had made the king merry. He sent for the seven officials who served him: Mehuman, Biztha, Harbona, Bigtha, Abagtha, Zethar, and Carkas.{g}"
+     "text": "On the seventh day, when the wine had made the king merry, he gave an order to Mehuman, Biztha, Harbona, Bigtha, Abagtha, Zethar, and Carcas, the seven eunuchs in his personal service."
     },
     {
      "v": 11,
-     "text": "“Bring Queen Vashti to me,” he said. “Have her wear her royal crown.” He meant to let the crowd of peoples and princes gaze at how beautiful she was, for her looks were stunning.{h}"
+     "text": "They were to bring Queen Vashti before him wearing her royal crown. He wanted to show the people and officials her beauty, for she was beautiful."
     },
     {
      "v": 12,
-     "text": "The officials gave Queen Vashti the king’s order. But she would not come. At that, the king became furious. His anger blazed up like a fire inside him."
+     "text": "Queen Vashti refused to come when the eunuchs delivered the king’s order. The king grew furious, and his anger burned within him."
     },
     {
      "v": 13,
-     "text": "The king always talked with experts in law and justice. So he turned to his wise men, who understood the times, for advice."
+     "text": "The king spoke to the wise men who understood the times, for the king’s practice was to consult those versed in law and judgment."
     },
     {
      "v": 14,
-     "text": "The men closest to him were Carshena, Shethar, Admatha, Tarshish, Meres, Marsena, and Memucan. These seven princes of Persia and Media had the right to come to the king at any time. No one in the kingdom ranked above them."
+     "text": "Closest to him were Carshena, Shethar, Admatha, Tarshish, Meres, Marsena, and Memucan, the seven officials of Persia and Media who had access to the king and held the highest positions in the kingdom."
     },
     {
      "v": 15,
-     "text": "“What does the law say I must do to Queen Vashti?” the king asked. “She has disobeyed the order I sent her by my officials.”"
+     "text": "He asked, “Under the law, what should be done to Queen Vashti for refusing to obey the command King Ahasuerus sent through the eunuchs?”"
     },
     {
      "v": 16,
-     "text": "Memucan answered, while the king and the princes listened. “The king is not the only one Queen Vashti has wronged,” he said. “She has wronged every prince and every person in every province of King Ahasuerus’s empire."
+     "text": "Memucan answered before the king and the officials, “Queen Vashti has wronged not only the king but all the officials and all the peoples in every province of King Ahasuerus."
     },
     {
      "v": 17,
-     "text": "Every woman is going to hear about what the queen did. Then they will treat their husbands with scorn. ‘Remember Queen Vashti?’ they will say. ‘King Ahasuerus commanded her to appear before him, but she stayed away!’"
+     "text": "What the queen has done will become known to all women. They will look down on their husbands, saying, ‘King Ahasuerus ordered Queen Vashti brought before him, and she did not come.’"
     },
     {
      "v": 18,
-     "text": "This very day, the great ladies of Persia and Media will learn of it, and they will answer the king’s princes in the same way. Contempt and anger will spread everywhere."
+     "text": "Today the noblewomen of Persia and Media who have heard what the queen did will speak the same way to the king’s officials, and there will be no end of contempt and anger."
     },
     {
      "v": 19,
-     "text": "So if the king agrees, let him send out a royal order. Put it among the laws of Persia and Media, which stand forever. It should say that Vashti may never again come into King Ahasuerus’s presence. Then let the king hand her royal place to another woman, one more worthy than she is."
+     "text": "If it pleases the king, let him issue a royal decree and have it written among the laws of Persia and Media so it cannot be revoked. Vashti must never again come before King Ahasuerus, and the king should give her royal position to another woman who is better than she."
     },
     {
      "v": 20,
-     "text": "When the king’s order is announced through his whole huge empire, every wife will respect her husband, whether he is important or not.”"
+     "text": "When the king’s decree is heard throughout his vast kingdom, all women will honor their husbands, from the greatest to the least.”"
     },
     {
      "v": 21,
-     "text": "The king and his princes liked this advice. So the king did what Memucan had said."
+     "text": "The king and the officials approved this advice, and the king acted on Memucan’s proposal."
     },
     {
      "v": 22,
-     "text": "He sent letters to every province of his empire. Each letter was written in the alphabet of that province and the language of each people. The letters declared that each husband was master in his house and that his own language was to be spoken there.{i}"
+     "text": "He sent letters to all his provinces, to each province in its own script and each people in its own language, declaring that every man should rule in his own house and speak the language of his own people.{c}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "1:1",
-     "text": "Ahasuerus is the Hebrew form of the Persian name Xerxes. Xerxes I was king of Persia 486-465 BC. The Hebrew book of Esther never names God. The Greek form of Esther has six longer added passages; the CTB gives these with the Apocrypha. Cush was the land along the upper Nile River, in what is now Sudan."
+     "text": "Ahasuerus is the Hebrew form of the king’s name. He is conventionally identified with Xerxes I of Persia. India and Cush are the geographic names used to describe the range of his rule."
     },
     {
      "m": "b",
-     "ref": "1:2",
-     "text": "Susa was the winter capital of the Persian kings, in what is now southwest Iran."
+     "ref": "1:6",
+     "text": "Several material names are rare. The English identifies plausible materials rather than treating each identification as certain."
     },
     {
      "m": "c",
-     "ref": "1:3",
-     "text": "This was 483 BC."
-    },
-    {
-     "m": "d",
-     "ref": "1:4",
-     "text": "This was about six months."
-    },
-    {
-     "m": "e",
-     "ref": "1:6",
-     "text": "Some of these materials are not certain."
-    },
-    {
-     "m": "f",
-     "ref": "1:9",
-     "text": "Vashti may mean “the one wanted” or “the best.”"
-    },
-    {
-     "m": "g",
-     "ref": "1:10",
-     "text": "Or “eunuchs.” The names in this book are Persian."
-    },
-    {
-     "m": "h",
-     "ref": "1:11",
-     "text": "The Hebrew word for “crown” is a Persian word for a tall royal head covering."
-    },
-    {
-     "m": "i",
      "ref": "1:22",
-     "text": "The meaning of the last part is uncertain."
+     "text": "The Hebrew adds a clause about speaking the language of one’s own people. How that clause relates to household authority is not explained."
     }
-   ],
-   "subheads": {
-    "1": "The King’s Great Party",
-    "5": "A Week of Feasting in Susa",
-    "10": "Vashti Says No",
-    "13": "The King’s Advisers Speak",
-    "16": "Memucan’s Plan",
-    "21": "A Royal Order"
-   }
+   ]
   },
   {
    "n": 2,
@@ -168,274 +132,224 @@
     8,
     12,
     15,
+    18,
     19,
     21
    ],
    "verses": [
     {
      "v": 1,
-     "text": "After a while, King Ahasuerus calmed down. Then his mind turned to Vashti, to her actions, and to the ruling made about her."
+     "text": "Later, when King Ahasuerus’ anger had subsided, he remembered Vashti, what she had done, and what had been decreed against her."
     },
     {
      "v": 2,
-     "text": "So his personal servants made a suggestion. “Let a search be made for beautiful young women who have never married,” they said. “They can be brought to the king."
+     "text": "The king’s personal attendants said, “Let beautiful young virgins be sought for the king."
     },
     {
      "v": 3,
-     "text": "Let the king choose men in every province of his empire to find all these lovely young women. Have them brought to the women’s quarters in the fortress city of Susa. Hegai, the king’s official in charge of the women, will look after them. Give them beauty treatments.{a}"
+     "text": "Let the king appoint officers in every province of his kingdom to gather all the beautiful young virgins into the women’s quarters at the fortress of Susa. Put them in the care of Hegai, the king’s eunuch in charge of the women, and give them their beauty preparations."
     },
     {
      "v": 4,
-     "text": "Then let the young woman the king likes best become queen in Vashti’s place.” The plan pleased the king, and he put it into action."
+     "text": "Then let the young woman who pleases the king become queen in place of Vashti.” The plan pleased the king, and he carried it out."
     },
     {
      "v": 5,
-     "text": "Living in Susa’s fortress was a Jew whose name was Mordecai. He was from the tribe of Benjamin. His father was Jair, his grandfather was Shimei, and his great-grandfather was Kish.{b}"
+     "text": "There was a Jewish man in the fortress of Susa named Mordecai son of Jair, son of Shimei, son of Kish, a Benjaminite."
     },
     {
      "v": 6,
-     "text": "Kish had been taken from Jerusalem as a prisoner by Nebuchadnezzar, king of Babylon. He was taken with the group of captives that included Jeconiah, king of Judah.{c}"
+     "text": "He belonged to the family carried away from Jerusalem in the deportation with King Jeconiah of Judah, whom King Nebuchadnezzar of Babylon had taken into exile.{a}"
     },
     {
      "v": 7,
-     "text": "Mordecai was raising his uncle’s daughter, Hadassah, who was also known as Esther. She had lost both her father and her mother, so Mordecai had taken her in as his own daughter. She had a lovely figure and was beautiful to look at.{d}"
+     "text": "Mordecai had brought up Hadassah, also called Esther, his uncle’s daughter, because she had no father or mother. She was shapely and beautiful. When her parents died, Mordecai took her in as his own daughter.{b}"
     },
     {
      "v": 8,
-     "text": "When the king’s command and decree were made public, young women by the dozens were gathered into Susa’s fortress and handed over to Hegai. Esther was one of them. She was brought into the palace, where Hegai, keeper of the women, took charge of her."
+     "text": "When the king’s command and decree became known, many young women were gathered at the fortress of Susa under Hegai’s care. Esther was also taken to the king’s palace and put in the care of Hegai, who was in charge of the women."
     },
     {
      "v": 9,
-     "text": "Esther pleased Hegai, and he treated her with favor. Without delay he provided her beauty treatments and her share of food. From the palace he picked seven young women to be her maids. He moved her and her servants into the best rooms in the women’s quarters."
+     "text": "The young woman pleased him and won his favor. He promptly provided her with beauty preparations and her share of supplies, assigned her seven suitable attendants from the king’s household, and moved her and her attendants to the best part of the women’s quarters."
     },
     {
      "v": 10,
-     "text": "Esther had kept her people and her family a secret, as Mordecai had instructed her."
+     "text": "Esther did not reveal her people or her family background, because Mordecai had instructed her not to tell."
     },
     {
      "v": 11,
-     "text": "Mordecai paced in front of the women’s courtyard each day. He hoped to hear news of Esther and how she was being treated."
+     "text": "Every day Mordecai walked in front of the courtyard of the women’s quarters to learn how Esther was and what was happening to her."
     },
     {
      "v": 12,
-     "text": "Each young woman had to complete a full year of beauty care before she was taken in to King Ahasuerus. For half a year she was rubbed with oil of myrrh. For the other half she was treated with perfumes and creams."
+     "text": "Each young woman’s turn to go to King Ahasuerus came after twelve months under the regulations for the women. That was how long their preparations lasted: six months with oil of myrrh, and six months with perfumes and cosmetics."
     },
     {
      "v": 13,
-     "text": "On the night a young woman went to the king, whatever she wanted to take along from the women’s quarters was given to her."
+     "text": "When a young woman went to the king, she was given whatever she asked to take with her from the women’s quarters to the king’s palace."
     },
     {
      "v": 14,
-     "text": "Evening was when she went in. When morning came, she was taken to a second house for women, run by Shaashgaz, the king’s official who watched over his wives. Unless the king was delighted with her and asked for her by name, she never saw him again.{e}"
+     "text": "She went in the evening. In the morning she returned to a second residence for the women under Shaashgaz, the king’s eunuch in charge of the concubines. She would not go to the king again unless he desired her and summoned her by name."
     },
     {
      "v": 15,
-     "text": "Then Esther’s turn came. She was the daughter of Abihail, who was Mordecai’s uncle, and Mordecai had raised her as his own child. When it was time for her to go in, she took only what Hegai, the king’s official in charge of the women, suggested. All who laid eyes on Esther thought well of her."
+     "text": "When the turn came for Esther, daughter of Mordecai’s uncle Abihail, whom Mordecai had taken as his daughter, to go to the king, she asked for nothing beyond what Hegai, the king’s eunuch in charge of the women, advised. Esther won the favor of everyone who saw her."
     },
     {
      "v": 16,
-     "text": "In the tenth month, called Tevet (in December–January), in the seventh year of King Ahasuerus’s reign, Esther was brought to him in the royal palace.{f}"
+     "text": "Esther was taken to King Ahasuerus in his royal palace in the tenth month, the month of Tebeth, in the seventh year of his reign."
     },
     {
      "v": 17,
-     "text": "Of all the women, Esther was the one the king loved most. No other young woman won so much of his favor and kindness. He set the royal crown on her head, and she became queen instead of Vashti."
+     "text": "The king loved Esther more than all the other women, and she found more favor and kindness with him than all the other young women. He placed the royal crown on her head and made her queen in place of Vashti."
     },
     {
      "v": 18,
-     "text": "Then the king held a great feast in Esther’s honor. He invited all his officials and servants. He gave the provinces a break from taxes and handed out gifts as only a king could.{g}"
+     "text": "The king held a large banquet for all his officials and attendants, Esther’s banquet. He granted relief to the provinces and gave gifts with royal generosity.{c}"
     },
     {
      "v": 19,
-     "text": "Later the young women were brought together once more. By then Mordecai held a post at the king’s gate.{h}"
+     "text": "When the virgins were gathered a second time, Mordecai was sitting at the king’s gate.{d}"
     },
     {
      "v": 20,
-     "text": "Esther kept her family and people secret, just as Mordecai had told her to. She kept on obeying Mordecai, just as she had when he was raising her."
+     "text": "Esther had still not revealed her family background or her people, as Mordecai had instructed. She continued to follow his instructions as she had when he was raising her."
     },
     {
      "v": 21,
-     "text": "During that time, while Mordecai sat at the king’s gate, two of the king’s officials became angry. They were Bigthan and Teresh, who guarded the door. They made a plan to kill King Ahasuerus."
+     "text": "In those days, while Mordecai was sitting at the king’s gate, Bigthan and Teresh, two royal eunuchs who guarded the entrance, became angry and plotted to attack King Ahasuerus."
     },
     {
      "v": 22,
-     "text": "But Mordecai found out about it. He told Queen Esther, and she told the king, saying that Mordecai had discovered the plot."
+     "text": "Mordecai learned about the plot and told Queen Esther, who reported it to the king in Mordecai’s name."
     },
     {
      "v": 23,
-     "text": "The matter was looked into, and the report proved true. So the two officials were hung on a pole. All this was written down in the king’s presence in the book of the history of the kings.{i}"
+     "text": "The matter was investigated and confirmed, and both men were hung on wood. It was recorded before the king in the royal annals.{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "2:3",
-     "text": "Hegai is a Persian name. In verse 8 the Hebrew spells it Hege."
+     "ref": "2:6",
+     "text": "The Hebrew relative clause ‘who was exiled’ can be understood as referring to Mordecai or to Kish in his family line; the translation leaves the identity of the deportee open."
     },
     {
      "m": "b",
-     "ref": "2:5",
-     "text": "Mordecai is a Babylonian name, related to the name of the god Marduk."
+     "ref": "2:7",
+     "text": "Hadassah and Esther are two names for the same person."
     },
     {
      "m": "c",
-     "ref": "2:6",
-     "text": "This was in 597 BC (2 Kings 24:10-17). The Hebrew may also mean that Mordecai himself was taken."
+     "ref": "2:18",
+     "text": "The term translated ‘relief’ is unusual and may denote a tax remission, holiday, or other release."
     },
     {
      "m": "d",
-     "ref": "2:7",
-     "text": "Hadassah means “myrtle.” Esther probably comes from a Persian word for “star.”"
+     "ref": "2:19",
+     "text": "The text refers to a second gathering without explaining its purpose or the relationship to the first gathering."
     },
     {
      "m": "e",
-     "ref": "2:14",
-     "text": "Shaashgaz is a Persian name."
-    },
-    {
-     "m": "f",
-     "ref": "2:16",
-     "text": "This was at the end of 479 BC or the start of 478 BC, four years after Vashti lost her place (1:3)."
-    },
-    {
-     "m": "g",
-     "ref": "2:18",
-     "text": "Or “he declared a holiday.”"
-    },
-    {
-     "m": "h",
-     "ref": "2:19",
-     "text": "This means he served as an official at the royal court."
-    },
-    {
-     "m": "i",
      "ref": "2:23",
-     "text": "The Hebrew says “on a tree” or “on wood.” Probably they were put to death on a pointed pole. This is true all through the book."
+     "text": "The Hebrew expression describes being hung on wood. It does not specify whether hanging was the means of execution or the display of the bodies."
     }
-   ],
-   "subheads": {
-    "1": "Looking for a New Queen",
-    "5": "Mordecai and Esther",
-    "8": "Esther Is Taken to the Palace",
-    "12": "A Year of Preparation",
-    "15": "Esther Becomes Queen",
-    "19": "Mordecai at the King’s Gate",
-    "21": "Mordecai Saves the King"
-   }
+   ]
   },
   {
    "n": 3,
    "paras": [
     1,
+    5,
     7,
     8,
-    12
+    10,
+    12,
+    15
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Later, King Ahasuerus honored Haman, son of Hammedatha, who was an Agagite. The king gave him a higher rank than any of the other princes.{a}"
+     "text": "After these events King Ahasuerus promoted Haman son of Hammedatha, the Agagite. He raised him to a position above all his other officials."
     },
     {
      "v": 2,
-     "text": "All the king’s officials at the king’s gate bowed down low to honor Haman, because the king had commanded it. Mordecai, however, refused to bend his knee or bow."
+     "text": "All the king’s servants at the royal gate knelt and bowed before Haman, as the king had commanded. But Mordecai would neither kneel nor bow."
     },
     {
      "v": 3,
-     "text": "The other officials at the gate questioned him. “Why do you break the king’s command?”"
+     "text": "The king’s servants at the gate asked Mordecai, “Why are you disobeying the king’s command?”"
     },
     {
      "v": 4,
-     "text": "They kept after him every day, yet he paid no attention. So they reported him to Haman. They wanted to see whether Haman would accept Mordecai’s reason, for Mordecai had told them he was a Jew.{b}"
+     "text": "They kept speaking to him day after day, but he would not listen. So they reported it to Haman to see whether Mordecai’s explanation would stand, for he had told them that he was Jewish."
     },
     {
      "v": 5,
-     "text": "Haman saw that Mordecai would not bow or kneel to him, and he was filled with rage."
+     "text": "When Haman saw that Mordecai would neither kneel nor bow to him, he was filled with rage."
     },
     {
      "v": 6,
-     "text": "He thought it beneath him to punish only Mordecai. He had been told which people Mordecai belonged to. So Haman set out to wipe out every Jew in King Ahasuerus’s whole empire, since they were Mordecai’s people."
+     "text": "He thought it beneath him to strike against Mordecai alone, because they had told him who Mordecai’s people were. Instead he looked for a way to destroy Mordecai and all the Jews throughout Ahasuerus’ kingdom."
     },
     {
      "v": 7,
-     "text": "It was the twelfth year of King Ahasuerus. In the first month, the month of Nisan (in March–April), people cast Pur in front of Haman to choose a day and a month. Pur means “the lot.” The lot fell on the twelfth month, the month of Adar (in February–March).{c}"
+     "text": "In the first month, the month of Nisan, in King Ahasuerus’ twelfth year, the pur, that is, the lot, was cast before Haman for each day and each month, and the twelfth month, Adar, was selected.{a}"
     },
     {
      "v": 8,
-     "text": "Then Haman spoke to King Ahasuerus. “Spread out across all your provinces lives a people who keep to themselves,” he said. “Their laws are unlike those of any other nation. The king’s laws mean nothing to them. Letting them go on like this does the king no good."
+     "text": "Haman told King Ahasuerus, “There is a certain people scattered and separate among the peoples in every province of your kingdom. Their laws differ from those of every other people, and they do not keep the king’s laws. It is not in the king’s interest to leave them alone."
     },
     {
      "v": 9,
-     "text": "If it pleases the king, let an order be sent out to destroy them. I will pay about 375 tons of silver to the king’s officials who carry out this work. It can go into the royal treasury.”{d}"
+     "text": "If it pleases the king, let an order be written to destroy them. I will pay ten thousand talents of silver into the hands of those who manage the work, to be brought into the royal treasury.”"
     },
     {
      "v": 10,
-     "text": "So the king took off the ring he used to seal his orders. He gave it to Haman, son of Hammedatha the Agagite, the enemy of the Jews."
+     "text": "The king took his signet ring from his hand and gave it to Haman son of Hammedatha, the Agagite, the enemy of the Jews."
     },
     {
      "v": 11,
-     "text": "“Keep your money,” the king told Haman. “And do what you like with those people.”"
+     "text": "The king told Haman, “The silver is given to you, and the people too. Do with them as you see fit.”{b}"
     },
     {
      "v": 12,
-     "text": "On the thirteenth day of the first month, Haman called for the king’s writers. They wrote out everything Haman ordered. The letters went to the king’s regional rulers, to the governors of every province, and to the leaders of every people. Each province got its own script, and each people got its own language. They were written in King Ahasuerus’s name and sealed with his ring.{e}"
+     "text": "The king’s scribes were summoned on the thirteenth day of the first month. They wrote everything Haman commanded to the king’s satraps, the governors of each province, and the leaders of each people, to each province in its own script and each people in its own language. It was written in King Ahasuerus’ name and sealed with his signet ring."
     },
     {
      "v": 13,
-     "text": "Riders took the letters out to every province the king ruled. The order was to kill, wipe out, and destroy all the Jews, young and old, women and little children, all on a single day. That day was the thirteenth day of the twelfth month, the month of Adar (in February–March). Their goods were to be taken as loot.{f}"
+     "text": "Couriers carried the letters to every royal province. The order called for all Jews, young and old, children and women, to be killed in a single day, the thirteenth of Adar, the twelfth month, and for their possessions to be plundered."
     },
     {
      "v": 14,
-     "text": "A copy of the order was to be made law in every province. Every people was to hear it read, so they could prepare for the day."
+     "text": "A copy of the document was to be issued as law in every province and made public to all peoples, so they would be ready for that day."
     },
     {
      "v": 15,
-     "text": "The riders rushed off, sent by the king’s word. The order was also announced in the fortress city of Susa. Then the king and Haman sat down to drink. But all through the city of Susa, people were stunned and confused."
+     "text": "At the king’s command the couriers hurried out, and the decree was issued in the fortress of Susa. The king and Haman sat down to drink, but the city of Susa was bewildered."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "3:1",
-     "text": "Haman and Hammedatha are probably Persian names. “Agagite” reminds readers of Agag, king of Amalek, the enemy of Saul son of Kish (1 Samuel 15). Mordecai came from Kish’s family (2:5)."
+     "ref": "3:7",
+     "text": "Pur is explained by the Hebrew text as ‘lot.’ The compressed wording moves from repeated casting to the twelfth month; verse 13 states the day separately."
     },
     {
      "m": "b",
-     "ref": "3:4",
-     "text": "Some Hebrew copies spell the verb a little differently."
-    },
-    {
-     "m": "c",
-     "ref": "3:7",
-     "text": "This was 474 BC. Pur is a Babylonian word for “lot.” Its plural, Purim, gives the festival its name (9:24-26). The Septuagint adds that the lot fell on the thirteenth day of Adar (see verse 13)."
-    },
-    {
-     "m": "d",
-     "ref": "3:9",
-     "text": "The Hebrew says “10,000 talents.” A talent was about 75 pounds (34 kilograms)."
-    },
-    {
-     "m": "e",
-     "ref": "3:12",
-     "text": "This was the day before Passover (Leviticus 23:5)."
-    },
-    {
-     "m": "f",
-     "ref": "3:13",
-     "text": "This was eleven months later, in 473 BC."
+     "ref": "3:11",
+     "text": "The king says that the silver is ‘given to you.’ The wording does not explicitly say whether he rejects the payment or leaves its disposition to Haman."
     }
-   ],
-   "subheads": {
-    "1": "Haman’s Hatred",
-    "7": "Casting Lots",
-    "8": "Haman’s Evil Plan",
-    "12": "The Order Goes Out"
-   }
+   ]
   },
   {
    "n": 4,
    "paras": [
     1,
     4,
+    6,
     9,
     13,
     15
@@ -443,180 +357,157 @@
    "verses": [
     {
      "v": 1,
-     "text": "When Mordecai learned all that had been done, he ripped his clothes. He dressed in sackcloth, smeared ashes on himself, and walked out into the middle of the city wailing loudly and bitterly."
+     "text": "When Mordecai learned all that had been done, he tore his clothes, put on sackcloth and ashes, and went into the city crying loudly and bitterly."
     },
     {
      "v": 2,
-     "text": "He went no farther than the space in front of the king’s gate. No one wearing sackcloth was allowed to pass through it."
+     "text": "He went as far as the king’s gate, for no one could enter the gate wearing sackcloth."
     },
     {
      "v": 3,
-     "text": "In every province where the king’s command and law arrived, the Jews mourned deeply. They went without food, cried, and wailed. Sackcloth spread on ashes became the bed of many."
+     "text": "In every province the king’s command and decree reached, the Jews were in deep mourning, fasting, weeping, and lamenting. Many lay in sackcloth and ashes."
     },
     {
      "v": 4,
-     "text": "Esther’s young women and her officials came to tell her what was happening. The queen was terribly upset. She had fresh clothes sent out to Mordecai to wear in place of the sackcloth. He sent them back."
+     "text": "Esther’s attendants and eunuchs came and told her, and the queen was deeply distressed. She sent clothes for Mordecai to put on in place of his sackcloth, but he would not take them."
     },
     {
      "v": 5,
-     "text": "Then Esther summoned Hathach, an official the king had appointed to serve her. She sent him to Mordecai to find out what was troubling him and why.{a}"
+     "text": "Esther called Hathach, one of the king’s eunuchs assigned to serve her, and sent him to Mordecai to find out what was happening and why."
     },
     {
      "v": 6,
-     "text": "Hathach found Mordecai in the city’s open square, near the entrance to the king’s gate."
+     "text": "Hathach went out to Mordecai in the city square in front of the king’s gate."
     },
     {
      "v": 7,
-     "text": "There Mordecai poured out the whole story. He named the exact sum of silver Haman had offered to pay into the royal treasury if the Jews were destroyed.{b}"
+     "text": "Mordecai told him everything that had happened to him, including the exact amount of silver Haman had promised to pay into the royal treasuries for the destruction of the Jews."
     },
     {
      "v": 8,
-     "text": "He gave Hathach a copy of the law that had been announced in Susa, ordering their destruction. Hathach was to show it to Esther and explain it. Mordecai urged her to go before the king, ask him for mercy, and speak up on behalf of her own people."
+     "text": "He also gave him a copy of the written decree issued in Susa for their destruction. Hathach was to show it to Esther, explain it to her, and charge her to go to the king to plead for mercy and make a request for her people."
     },
     {
      "v": 9,
-     "text": "Hathach returned and repeated Mordecai’s words to Esther."
+     "text": "Hathach returned and told Esther what Mordecai had said."
     },
     {
      "v": 10,
-     "text": "Esther then sent Hathach back to Mordecai with this answer:"
+     "text": "Esther spoke to Hathach and instructed him to tell Mordecai:"
     },
     {
      "v": 11,
-     "text": "“Every official of the king and every person in his provinces understands this rule. If anyone, man or woman, enters the inner courtyard to see the king without being sent for, there is only one law: death. Only if the king stretches out his gold scepter toward that person will he live. And it has been thirty days since the king last called for me.”"
+     "text": "“All the king’s attendants and the people of his provinces know that any man or woman who goes to the king in the inner courtyard without being summoned faces one law: death. The only exception is someone to whom the king holds out the gold scepter. I have not been summoned to the king for thirty days.”"
     },
     {
      "v": 12,
-     "text": "Esther’s words were passed on to Mordecai."
+     "text": "Esther’s words were reported to Mordecai."
     },
     {
      "v": 13,
-     "text": "Mordecai sent word back to Esther: “Don’t imagine that because you live in the palace, you will be the one Jew who escapes."
+     "text": "Mordecai sent back this answer to Esther: “Do not think to yourself that because you are in the king’s palace, you alone among the Jews will escape."
     },
     {
      "v": 14,
-     "text": "If you say nothing at a moment like this, the Jews will find help and rescue some other way. But you will perish, and so will your father’s family. And who can say? Maybe this very moment is the reason you were made queen.”{c}"
+     "text": "If you keep silent at a time like this, relief and rescue will come to the Jews from another place, but you and your father’s household will perish. Who knows whether you came to be queen for a time like this?”{a}"
     },
     {
      "v": 15,
-     "text": "Then Esther sent this reply to Mordecai:"
+     "text": "Esther sent this reply to Mordecai:"
     },
     {
      "v": 16,
-     "text": "“Go and bring together all the Jews in Susa. Go without food for my sake. For three days and nights take no food or water. My young women and I will fast the same way. Then I will go in to the king, though the law forbids it. And if that costs me my life, so be it.”"
+     "text": "“Go, gather all the Jews in Susa and fast for me. Do not eat or drink for three days, night or day. My attendants and I will fast in the same way. Then I will go to the king, even though it is against the law. If I perish, I perish.”"
     },
     {
      "v": 17,
-     "text": "So Mordecai left and did all that Esther had told him."
+     "text": "Mordecai went away and did everything Esther had directed him to do."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "4:5",
-     "text": "Hathach is a Persian name."
-    },
-    {
-     "m": "b",
-     "ref": "4:7",
-     "text": "Some Hebrew copies spell “the Jews” with an extra letter. The same is true at 8:1, 8:7, 8:13, 9:15, and 9:18."
-    },
-    {
-     "m": "c",
      "ref": "4:14",
-     "text": "Many readers have seen “somewhere else” as a hidden way of speaking about God, whom this book never names."
+     "text": "The Hebrew does not name the source of the expected rescue. This translation does not insert an explicit divine name."
     }
-   ],
-   "subheads": {
-    "1": "Mourning Among the Jews",
-    "4": "Messages Between Esther and Mordecai",
-    "9": "Esther Is Afraid",
-    "13": "“For a Time Like This”",
-    "15": "Esther Decides"
-   }
+   ]
   },
   {
    "n": 5,
    "paras": [
     1,
-    6,
-    9
+    3,
+    5,
+    7,
+    9,
+    10,
+    14
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Three days later, Esther put on her royal clothing. She took her place in the palace’s inner courtyard, across from the king’s hall. The king was seated on his throne inside the hall, facing the doorway."
+     "text": "On the third day Esther put on her royal clothing and stood in the inner courtyard of the palace, facing the king’s hall. The king was sitting on his royal throne inside the hall, facing the doorway."
     },
     {
      "v": 2,
-     "text": "He caught sight of Queen Esther standing in the courtyard, and he was pleased with her. He held out the gold scepter in his hand toward her. So Esther came near and touched the end of the scepter."
+     "text": "When the king saw Queen Esther standing in the courtyard, she won his favor. He held out the gold scepter in his hand, and Esther approached and touched the tip of it."
     },
     {
      "v": 3,
-     "text": "“What is it, Queen Esther?” the king asked her. “What would you like? I would give you anything, even up to half of my kingdom.”"
+     "text": "He asked her, “What is it, Queen Esther? What is your request? Even if it is half the kingdom, it will be given to you.”"
     },
     {
      "v": 4,
-     "text": "Esther answered, “If it pleases the king, I would like you to come today, with Haman, to a meal I have made ready in your honor.”"
+     "text": "Esther answered, “If it pleases the king, let the king and Haman come today to the banquet I have prepared for him.”"
     },
     {
      "v": 5,
-     "text": "“Hurry and fetch Haman,” the king said. “We will do as Esther asks.” So the two of them went to Esther’s banquet."
+     "text": "The king said, “Bring Haman quickly, so we can do as Esther has asked.” So the king and Haman went to the banquet Esther had prepared."
     },
     {
      "v": 6,
-     "text": "While the wine was being served, the king asked Esther again, “Now what is it you want? It will be given to you. What is your request? I will grant it, even up to half the kingdom.”"
+     "text": "While they were drinking wine, the king asked Esther, “What is your petition? It will be granted. What is your request? Even if it is half the kingdom, it will be done.”"
     },
     {
      "v": 7,
-     "text": "Esther replied, “Here is what I want and what I ask."
+     "text": "Esther answered, “My petition and my request are these:"
     },
     {
      "v": 8,
-     "text": "If the king looks on me with kindness, and if he is willing to give me my wish and grant my request, then please come again tomorrow, with Haman, to another banquet I will prepare. Then I will tell the king what I want.”"
+     "text": "If I have found favor with the king, and if it pleases the king to grant my petition and act on my request, let the king and Haman come to the banquet I will prepare for them. Tomorrow I will answer the king’s question.”"
     },
     {
      "v": 9,
-     "text": "Haman left that day in high spirits, feeling wonderful. Then at the king’s gate his eyes fell on Mordecai. Mordecai did not stand up for him, and he showed no fear of him. Haman was filled with rage against Mordecai."
+     "text": "Haman went out that day happy and in good spirits. But when he saw Mordecai at the king’s gate and Mordecai neither rose nor trembled before him, Haman was filled with rage against him."
     },
     {
      "v": 10,
-     "text": "But Haman kept control of himself and went on home. There he sent for his wife Zeresh and his friends to join him.{a}"
+     "text": "Still, Haman restrained himself and went home. He sent for his friends and his wife Zeresh."
     },
     {
      "v": 11,
-     "text": "Haman bragged to them that he owned so much and had so many sons. He went over every honor the king had given him. He said the king had raised him above the other officials and servants."
+     "text": "He told them about his splendid wealth, his many sons, and all the ways the king had honored him and elevated him above the king’s officials and servants."
     },
     {
      "v": 12,
-     "text": "“And that’s not all,” Haman added. “When Queen Esther gave her banquet, the only guest she let come with the king was me. And she has invited me again tomorrow to eat with her and the king."
+     "text": "Haman added, “Queen Esther invited no one but me to accompany the king to the banquet she prepared. Tomorrow I am invited again, with the king."
     },
     {
      "v": 13,
-     "text": "But I can take no joy in any of it while that Jew Mordecai keeps sitting there at the royal gate.”"
+     "text": "Yet none of this means anything to me whenever I see Mordecai the Jew sitting at the king’s gate.”"
     },
     {
      "v": 14,
-     "text": "His wife Zeresh and all his friends gave him an idea. “Build a pole 75 feet high,” they said. “Tomorrow morning, speak to the king and get his permission to hang Mordecai on it. After that, go off to the banquet with the king and have a good time.” Haman liked this idea, and he had the pole put up.{b}"
+     "text": "His wife Zeresh and all his friends said, “Have a wooden execution structure made, fifty cubits high. In the morning ask the king to have Mordecai put to death on it. Then go to the banquet with the king in good spirits.” Haman liked the suggestion and had the structure made.{a}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "5:10",
-     "text": "Zeresh is a Persian name."
-    },
-    {
-     "m": "b",
      "ref": "5:14",
-     "text": "The Hebrew says “50 cubits,” about 23 meters."
+     "text": "The Hebrew word means wood or tree and here denotes a structure used for execution or exposure. The exact form is not specified."
     }
-   ],
-   "subheads": {
-    "1": "Esther Goes to the King",
-    "6": "A Second Banquet Planned",
-    "9": "Haman’s Pride and Anger"
-   }
+   ]
   },
   {
    "n": 6,
