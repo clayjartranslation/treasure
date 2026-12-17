@@ -87,7 +87,7 @@ assert.strictEqual(resolve('1 sam 17'), '1-samuel 17');
 assert.strictEqual(resolve('song of songs 2'), 'song-of-songs 2');
 
 // Keyword AND still requires every typed word, and does not invent a topic match.
-const grass = Find.rank(compiled, 'quiet pools', { notes: false });
+const grass = Find.rank(compiled, 'grass green', { notes: false });
 assert.ok(grass.some((h) => h.e.bookId === 'psalms' && h.e.ch === 23 && h.e.v === 2), refOf(grass[0] || { e: { name: 'none', ch: 0, v: 0 }, score: 0, related: false, via: [] }));
 assert.strictEqual(Find.rank(compiled, 'shapeless vineyard', { notes: false }).length, 0);
 const begin = Find.rank(compiled, 'shapeless', { notes: false });
@@ -108,7 +108,7 @@ function oldVerseKeys(query) {
   return keys;
 }
 const dropped = [];
-['shapeless', 'quiet pools', 'in the beginning', 'shepherd', 'bow'].forEach((q) => {
+['shapeless', 'grass green', 'in the beginning', 'shepherd', 'bow'].forEach((q) => {
   const neu = {};
   Find.rank(compiled, q, { notes: false }).forEach((h) => {
     if (h.e.kind === 'v') neu[h.e.bookId + ' ' + h.e.ch + ':' + h.e.v] = 1;
