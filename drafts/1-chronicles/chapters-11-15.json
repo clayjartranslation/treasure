@@ -1,0 +1,858 @@
+{
+ "id": "1-chronicles",
+ "name": "1 Chronicles",
+ "division": "Old Testament",
+ "sourceNote": "1 Chronicles reader 11–15: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Chr.xml. Reader 12:4 contains WLC 12:4–5 in order; WLC 12:6–41 corresponds to reader 12:5–40. Other source and reader IDs match.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "11:1–47",
+    "reader": "11:1–47",
+    "verseOffset": 0
+   },
+   {
+    "source": "12:1–3",
+    "reader": "12:1–3",
+    "verseOffset": 0
+   },
+   {
+    "source": "12:4",
+    "reader": "12:4",
+    "verseOffset": 0,
+    "readerPart": 1
+   },
+   {
+    "source": "12:5",
+    "reader": "12:4",
+    "verseOffset": -1,
+    "readerPart": 2
+   },
+   {
+    "source": "12:6–41",
+    "reader": "12:5–40",
+    "verseOffset": -1
+   },
+   {
+    "source": "13:1–14",
+    "reader": "13:1–14",
+    "verseOffset": 0
+   },
+   {
+    "source": "14:1–17",
+    "reader": "14:1–17",
+    "verseOffset": 0
+   },
+   {
+    "source": "15:1–29",
+    "reader": "15:1–29",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 11,
+   "paras": [
+    1,
+    4,
+    8,
+    10,
+    15,
+    20,
+    26,
+    39
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "All Israel gathered around David at Hebron and told him, “Look, we are your own flesh and bone."
+    },
+    {
+     "v": 2,
+     "text": "Even before this, when Saul was king, you led Israel out and brought it back. Yahweh your God told you, ‘You will shepherd my people Israel, and you will become the leader of my people Israel.’”"
+    },
+    {
+     "v": 3,
+     "text": "All Israel’s elders came to the king at Hebron. David made a covenant with them there before Yahweh, and they anointed him king over Israel, as Yahweh had said through Samuel."
+    },
+    {
+     "v": 4,
+     "text": "David and all Israel went to Jerusalem, then called Jebus. The Jebusites were living there."
+    },
+    {
+     "v": 5,
+     "text": "The people of Jebus told David, “You won’t get in here.” But David captured the stronghold of Zion, now the City of David."
+    },
+    {
+     "v": 6,
+     "text": "David said, “Whoever is first to strike the Jebusites will become chief and commander.” Joab son of Zeruiah went up first and became chief."
+    },
+    {
+     "v": 7,
+     "text": "David settled in the stronghold, and for that reason it was called the City of David."
+    },
+    {
+     "v": 8,
+     "text": "He built up the city all around, from the Millo outward, and Joab restored the rest of the city.{a}"
+    },
+    {
+     "v": 9,
+     "text": "David went on growing greater, and Yahweh of heavenly armies was with him."
+    },
+    {
+     "v": 10,
+     "text": "These were the leaders of David’s warriors. They and all Israel gave him strong support in his reign and made him king, in keeping with what Yahweh had said about Israel."
+    },
+    {
+     "v": 11,
+     "text": "This is the record of David’s warriors: Jashobeam son of a Hachmonite was chief of the Thirty. He raised his spear against three hundred men struck down in one encounter.{b}"
+    },
+    {
+     "v": 12,
+     "text": "Next came Eleazar son of Dodo the Ahohite, one of the three warriors."
+    },
+    {
+     "v": 13,
+     "text": "He was with David at Pas-dammim when the Philistines gathered there for battle. There was a plot full of barley, and the people fled before the Philistines."
+    },
+    {
+     "v": 14,
+     "text": "They stood their ground in the plot, saved it, and struck the Philistines. Yahweh gave them a great victory."
+    },
+    {
+     "v": 15,
+     "text": "Three of the thirty chiefs went down to David at the rock by the cave of Adullam, while the Philistine camp was in the Valley of Rephaim."
+    },
+    {
+     "v": 16,
+     "text": "David was then in the stronghold, and the Philistines had an outpost at Bethlehem."
+    },
+    {
+     "v": 17,
+     "text": "David was thirsty for water and said, “If only someone would bring me a drink from the well by Bethlehem’s gate!”"
+    },
+    {
+     "v": 18,
+     "text": "The three broke through the Philistine camp, drew water from the well by Bethlehem’s gate, and carried it to David. But David refused to drink it and poured it out to Yahweh."
+    },
+    {
+     "v": 19,
+     "text": "“God forbid that I do such a thing,” he said. “Should I drink the blood of these men at the cost of their lives? They brought it at risk of their lives.” He would not drink it. These are the things the three warriors did."
+    },
+    {
+     "v": 20,
+     "text": "Abishai, Joab’s brother, was chief of the three. He raised his spear against three hundred men struck down and won a name among the three.{c}"
+    },
+    {
+     "v": 21,
+     "text": "He was twice honored among the three and became their commander, but he did not attain to the Three.{d}"
+    },
+    {
+     "v": 22,
+     "text": "Benaiah son of Jehoiada was the son of a valiant man from Kabzeel who had done many great deeds. He struck down two of Moab’s Ariel men. He also went down and struck a lion in a pit on a snowy day.{e}"
+    },
+    {
+     "v": 23,
+     "text": "He struck down an Egyptian who was five cubits tall. Though the Egyptian carried a spear like a weaver’s beam, Benaiah went down to meet him with a staff, took the spear from him, and killed him with it."
+    },
+    {
+     "v": 24,
+     "text": "These were the deeds of Benaiah son of Jehoiada, and he won a name among the three warriors."
+    },
+    {
+     "v": 25,
+     "text": "He was honored above the Thirty but did not attain to the Three. David put him in charge of his bodyguard."
+    },
+    {
+     "v": 26,
+     "text": "The warriors included Asahel, Joab’s brother; Elhanan son of Dodo of Bethlehem;"
+    },
+    {
+     "v": 27,
+     "text": "Shammoth the Harorite; Helez the Pelonite;"
+    },
+    {
+     "v": 28,
+     "text": "Ira son of Ikkesh of Tekoa; Abiezer of Anathoth;"
+    },
+    {
+     "v": 29,
+     "text": "Sibbecai the Hushathite; Ilai the Ahohite;"
+    },
+    {
+     "v": 30,
+     "text": "Maharai the Netophathite; Heled son of Baanah the Netophathite;"
+    },
+    {
+     "v": 31,
+     "text": "Ithai son of Ribai of Gibeah in Benjamin; Benaiah of Pirathon;"
+    },
+    {
+     "v": 32,
+     "text": "Hurai from the wadis of Gaash; Abiel the Arbathite;"
+    },
+    {
+     "v": 33,
+     "text": "Azmaveth of Baharum; Eliahba the Shaalbonite;"
+    },
+    {
+     "v": 34,
+     "text": "the sons of Hashem the Gizonite; Jonathan son of Shagee the Hararite;"
+    },
+    {
+     "v": 35,
+     "text": "Ahiam son of Sacar the Hararite; Eliphal son of Ur;"
+    },
+    {
+     "v": 36,
+     "text": "Hepher the Mecherathite; Ahijah the Pelonite;"
+    },
+    {
+     "v": 37,
+     "text": "Hezro the Carmelite; Naarai son of Ezbai;"
+    },
+    {
+     "v": 38,
+     "text": "Joel brother of Nathan; Mibhar son of Hagri;"
+    },
+    {
+     "v": 39,
+     "text": "Zelek the Ammonite; Naharai of Beeroth, armor-bearer to Joab son of Zeruiah;"
+    },
+    {
+     "v": 40,
+     "text": "Ira the Ithrite; Gareb the Ithrite;"
+    },
+    {
+     "v": 41,
+     "text": "Uriah the Hittite; Zabad son of Ahlai;"
+    },
+    {
+     "v": 42,
+     "text": "Adina son of Shiza, a Reubenite leader, and thirty men with him;"
+    },
+    {
+     "v": 43,
+     "text": "Hanan son of Maacah; Joshaphat the Mithnite;"
+    },
+    {
+     "v": 44,
+     "text": "Uzzia the Ashterathite; Shama and Jeiel, sons of Hotham the Aroerite;"
+    },
+    {
+     "v": 45,
+     "text": "Jediael son of Shimri; his brother Joha the Tizite;"
+    },
+    {
+     "v": 46,
+     "text": "Eliel the Mahavite; Jeribai and Joshaviah, sons of Elnaam; Ithmah the Moabite;"
+    },
+    {
+     "v": 47,
+     "text": "Eliel, Obed, and Jaasiel the Mezobaite."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "11:8",
+     "text": "The Hebrew calls the structure the Millo. Its exact construction and the limits of the circuit described here are uncertain."
+    },
+    {
+     "m": "b",
+     "ref": "11:11",
+     "text": "The written Hebrew has “the Thirty,” followed here. The traditional read-aloud form can denote officers. The parallel account in Samuel uses a different number of fallen men; this draft retains the Chronicles figure."
+    },
+    {
+     "m": "c",
+     "ref": "11:20",
+     "text": "The traditional Hebrew reading is “he had a name,” followed here. The written wording can read “he had no name” in this clause."
+    },
+    {
+     "m": "d",
+     "ref": "11:21",
+     "text": "The phrase literally refers to “the three” and “the two” or “twice,” and the relationship between these rank labels is uncertain. The final distinction from the Three is retained."
+    },
+    {
+     "m": "e",
+     "ref": "11:22",
+     "text": "The Hebrew calls the two Moabites ariel. Its meaning here is uncertain: it may be a title, an image of lionlike courage, or part of a name."
+    }
+   ],
+   "subheads": {
+    "1": "David Is Anointed King",
+    "4": "David Takes Zion",
+    "10": "David’s Leading Warriors",
+    "15": "Water from Bethlehem",
+    "26": "David’s Warriors"
+   }
+  },
+  {
+   "n": 12,
+   "paras": [
+    1,
+    4,
+    8,
+    14,
+    16,
+    18,
+    19,
+    22,
+    23,
+    30,
+    38
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "These are the men who joined David at Ziklag while he was still kept away because of Saul son of Kish. They were among the warriors who helped him in battle."
+    },
+    {
+     "v": 2,
+     "text": "They carried bows and could use either hand for stones or arrows. They were Saul’s kinsmen from Benjamin."
+    },
+    {
+     "v": 3,
+     "text": "Ahiezer was the leader, followed by Joash; both were sons of Shemaah of Gibeah. There were also Jeziel and Pelet, sons of Azmaveth, Beracah, and Jehu of Anathoth."
+    },
+    {
+     "v": 4,
+     "text": "Ishmaiah of Gibeon was a warrior among the Thirty and a commander over the Thirty. There were also Jeremiah, Jahaziel, Johanan, and Jozabad of Gederah.{a}"
+    },
+    {
+     "v": 5,
+     "text": "Eluzai, Jerimoth, Bealiah, Shemariah, and Shephatiah the Haruphite;"
+    },
+    {
+     "v": 6,
+     "text": "Elkanah, Isshiah, Azarel, Joezer, and Jashobeam, the Korahites;"
+    },
+    {
+     "v": 7,
+     "text": "and Joelah and Zebadiah, sons of Jeroham from Gedor."
+    },
+    {
+     "v": 8,
+     "text": "Some Gadites broke away to join David at his wilderness stronghold. They were valiant, battle-trained men armed with large shields and spears. Their faces were like lions’ faces, and on the mountains they were as swift as gazelles."
+    },
+    {
+     "v": 9,
+     "text": "Ezer was first, Obadiah second, Eliab third,"
+    },
+    {
+     "v": 10,
+     "text": "Mishmannah fourth, Jeremiah fifth,"
+    },
+    {
+     "v": 11,
+     "text": "Attai sixth, Eliel seventh,"
+    },
+    {
+     "v": 12,
+     "text": "Johanan eighth, Elzabad ninth,"
+    },
+    {
+     "v": 13,
+     "text": "Jeremiah tenth, and Machbannai eleventh."
+    },
+    {
+     "v": 14,
+     "text": "These Gadites were army commanders. The least was equal to a hundred, and the greatest to a thousand.{b}"
+    },
+    {
+     "v": 15,
+     "text": "These were the men who crossed the Jordan in the first month, when it was overflowing all its banks, and drove the people of the valleys away to the east and west."
+    },
+    {
+     "v": 16,
+     "text": "Some men from Benjamin and Judah also came to David at the stronghold."
+    },
+    {
+     "v": 17,
+     "text": "David went out to meet them. “If you come in peace to help me,” he told them, “my heart will be united with yours. But if you come to betray me to my enemies when my hands have done no wrong, may the God of our ancestors see it and judge.”"
+    },
+    {
+     "v": 18,
+     "text": "Then the spirit clothed Amasai, chief of the Thirty, and he said, “We are yours, David, and with you, son of Jesse! Peace, peace to you, and peace to those who help you, for your God helps you!” David received them and put them in command of his troops.{c}"
+    },
+    {
+     "v": 19,
+     "text": "Some men from Manasseh joined David when he went with the Philistines to fight Saul. But David’s men did not help the Philistines. After taking counsel, the Philistine rulers sent him away, saying, “He will go back to his master Saul at the cost of our heads.”"
+    },
+    {
+     "v": 20,
+     "text": "As David was going to Ziklag, these men from Manasseh joined him: Adnah, Jozabad, Jediael, Michael, Jozabad, Elihu, and Zillethai, commanders of Manasseh’s thousands.{d}"
+    },
+    {
+     "v": 21,
+     "text": "They helped David against the raiding band. All were capable warriors, and they became commanders in the army."
+    },
+    {
+     "v": 22,
+     "text": "Day after day men came to help David until his force grew into a great army, like an army of God."
+    },
+    {
+     "v": 23,
+     "text": "Here are the numbers of the chiefs of the armed troops who came to David at Hebron to turn Saul’s kingdom over to him, as Yahweh had said."
+    },
+    {
+     "v": 24,
+     "text": "From Judah came six thousand eight hundred armed troops carrying large shields and spears."
+    },
+    {
+     "v": 25,
+     "text": "From Simeon came seven thousand one hundred capable fighting men;"
+    },
+    {
+     "v": 26,
+     "text": "from Levi, four thousand six hundred;"
+    },
+    {
+     "v": 27,
+     "text": "and Jehoiada, leader of Aaron’s house, with three thousand seven hundred;"
+    },
+    {
+     "v": 28,
+     "text": "also Zadok, a young and capable warrior, and twenty-two commanders from his ancestral house."
+    },
+    {
+     "v": 29,
+     "text": "From Benjamin, Saul’s kin, came three thousand, most of whom had remained loyal to Saul’s household until then."
+    },
+    {
+     "v": 30,
+     "text": "From Ephraim came twenty thousand eight hundred capable warriors, men renowned in their ancestral houses."
+    },
+    {
+     "v": 31,
+     "text": "From the half-tribe of Manasseh came eighteen thousand named in the register to come and make David king."
+    },
+    {
+     "v": 32,
+     "text": "From Issachar came men who understood the times and knew what Israel should do, two hundred chiefs, with all their relatives under their direction."
+    },
+    {
+     "v": 33,
+     "text": "From Zebulun came fifty thousand fit for service, equipped with every kind of weapon and ready to take their place in the ranks without divided loyalties."
+    },
+    {
+     "v": 34,
+     "text": "From Naphtali came a thousand commanders, with thirty-seven thousand men carrying large shields and spears."
+    },
+    {
+     "v": 35,
+     "text": "From Dan came twenty-eight thousand six hundred men ready for battle;"
+    },
+    {
+     "v": 36,
+     "text": "from Asher, forty thousand fit for service and ready for battle;"
+    },
+    {
+     "v": 37,
+     "text": "and from across the Jordan, from Reuben, Gad, and the half-tribe of Manasseh, a hundred twenty thousand men with every kind of weapon for war."
+    },
+    {
+     "v": 38,
+     "text": "All these were fighting men who came to Hebron, ready to stand together, with undivided hearts, to make David king over all Israel. The rest of Israel also had one purpose: to make David king."
+    },
+    {
+     "v": 39,
+     "text": "They stayed three days with David, eating and drinking, because their relatives had made preparations for them."
+    },
+    {
+     "v": 40,
+     "text": "People from nearby, as far away as Issachar, Zebulun, and Naphtali, also brought food on donkeys, camels, mules, and oxen: flour, fig cakes, raisins, wine, oil, and abundant cattle and sheep. There was joy in Israel."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "12:4",
+     "text": "This reader verse contains WLC 12:4 and 12:5 in order. WLC 12:6–41 corresponds to reader 12:5–40."
+    },
+    {
+     "m": "b",
+     "ref": "12:14",
+     "text": "The Hebrew says that the least was “for a hundred” and the greatest “for a thousand.” It may refer to comparative strength or to command responsibilities."
+    },
+    {
+     "m": "c",
+     "ref": "12:18",
+     "text": "The Hebrew uses the image of a spirit clothing Amasai. The written rank is “the Thirty”; a traditional read-aloud form can denote officers."
+    },
+    {
+     "m": "d",
+     "ref": "12:20",
+     "text": "The pinned text names Jozabad twice, and both entries are retained."
+    }
+   ],
+   "subheads": {
+    "1": "Men Who Joined David at Ziklag",
+    "8": "Gadite Warriors",
+    "16": "Support from Benjamin and Judah",
+    "19": "Support from Manasseh",
+    "23": "Israel Gathers at Hebron"
+   }
+  },
+  {
+   "n": 13,
+   "paras": [
+    1,
+    5,
+    7,
+    9,
+    13
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "David consulted the commanders of thousands and of hundreds, and every leader."
+    },
+    {
+     "v": 2,
+     "text": "Then he said to the whole assembly of Israel, “If this seems good to you, and if it is from Yahweh our God, let us send word far and wide to our kin throughout the lands of Israel. Let the priests and Levites in their towns with pasturelands come with them and gather here."
+    },
+    {
+     "v": 3,
+     "text": "Let us bring back the ark of our God to us, for we did not seek it in Saul’s days.”{a}"
+    },
+    {
+     "v": 4,
+     "text": "The whole assembly agreed to do it. The people all thought it was right."
+    },
+    {
+     "v": 5,
+     "text": "So David assembled all Israel, from the Shihor of Egypt to Lebo-hamath, to bring the ark of God from Kiriath-jearim."
+    },
+    {
+     "v": 6,
+     "text": "David and all Israel went up to Baalah, that is, Kiriath-jearim in Judah, to bring up the ark of God, Yahweh, who sits enthroned above the cherubim, whose name is invoked there."
+    },
+    {
+     "v": 7,
+     "text": "They set the ark of God on a new cart and took it from Abinadab’s house. Uzza and his brother were driving the cart.{b}"
+    },
+    {
+     "v": 8,
+     "text": "David and all Israel celebrated before God with all their might, with songs, lyres, harps, tambourines, cymbals, and trumpets."
+    },
+    {
+     "v": 9,
+     "text": "When they came to Kidon’s threshing floor, Uzza reached out and took hold of the ark because the oxen stumbled.{c}"
+    },
+    {
+     "v": 10,
+     "text": "Yahweh was angry with Uzza and struck him for reaching out to the ark. He died there before God."
+    },
+    {
+     "v": 11,
+     "text": "David was angry because Yahweh had broken out against Uzza. That place is called Perez-uzza to this day.{d}"
+    },
+    {
+     "v": 12,
+     "text": "David was afraid of God that day. “How can I bring the ark of God home to me?” he asked."
+    },
+    {
+     "v": 13,
+     "text": "He did not bring the ark to himself in the City of David but took it aside to the house of Obed-edom the Gittite."
+    },
+    {
+     "v": 14,
+     "text": "The ark of God stayed with Obed-edom’s household in his house for three months, and Yahweh blessed his household and all he had."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "13:3",
+     "text": "The Hebrew pronoun can refer to God or, in the immediate context, the ark. The latter is followed here; the wording recurs in 15:13."
+    },
+    {
+     "m": "b",
+     "ref": "13:7",
+     "text": "The Hebrew form can be read as “his brother.” Ahio is the familiar name in the related account; no independent name is supplied here."
+    },
+    {
+     "m": "c",
+     "ref": "13:9",
+     "text": "The Hebrew verb can imply the oxen stumbled or jolted the cart. This verse gives the threshing floor as Kidon; 2 Samuel 6:6 names it differently."
+    },
+    {
+     "m": "d",
+     "ref": "13:11",
+     "text": "The place name Perez-uzza evokes the verb “break out” used in the verse."
+    }
+   ],
+   "subheads": {
+    "1": "Israel Sets Out to Bring Back the Ark",
+    "9": "Uzza and the Ark"
+   }
+  },
+  {
+   "n": 14,
+   "paras": [
+    1,
+    3,
+    8,
+    13
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "King Huram of Tyre sent messengers to David, along with cedar logs, masons, and carpenters to build him a house.{a}"
+    },
+    {
+     "v": 2,
+     "text": "David knew Yahweh had established him as king over Israel, for his kingdom had been raised up for the sake of Israel, Yahweh’s people."
+    },
+    {
+     "v": 3,
+     "text": "David took more wives in Jerusalem and fathered more sons and daughters."
+    },
+    {
+     "v": 4,
+     "text": "These are the names of the children born to him in Jerusalem: Shammua, Shobab, Nathan, Solomon,"
+    },
+    {
+     "v": 5,
+     "text": "Ibhar, Elishua, Elpelet,"
+    },
+    {
+     "v": 6,
+     "text": "Nogah, Nepheg, Japhia,"
+    },
+    {
+     "v": 7,
+     "text": "Elishama, Beeliada, and Eliphelet.{b}"
+    },
+    {
+     "v": 8,
+     "text": "When the Philistines heard that David had been anointed king over all Israel, they all went up to seek him. David heard and went out to face them."
+    },
+    {
+     "v": 9,
+     "text": "The Philistines came and spread out in the Valley of Rephaim."
+    },
+    {
+     "v": 10,
+     "text": "David asked God, “Shall I go up against the Philistines, and will you hand them over to me?” Yahweh answered, “Go up. I will hand them over to you.”"
+    },
+    {
+     "v": 11,
+     "text": "They went up to Baal-perazim, where David struck them. David said, “God has burst through my enemies by my hand, like water breaking through a barrier.” That is why the place was named Baal-perazim."
+    },
+    {
+     "v": 12,
+     "text": "The Philistines left their gods behind there. David gave the order, and they were burned."
+    },
+    {
+     "v": 13,
+     "text": "The Philistines again spread out in the valley."
+    },
+    {
+     "v": 14,
+     "text": "David asked God again. God answered, “Do not go up after them. Circle away from them and approach opposite the balsam trees.{c}"
+    },
+    {
+     "v": 15,
+     "text": "When you hear the sound of marching in the treetops, go out to battle, because God has gone out ahead of you to strike the Philistine camp.”"
+    },
+    {
+     "v": 16,
+     "text": "David did as God had commanded him, and they struck the Philistine army from Gibeon to Gezer."
+    },
+    {
+     "v": 17,
+     "text": "David’s fame spread through all the lands, and Yahweh brought the fear of him upon all the nations."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "14:1",
+     "text": "The written Hebrew reads Hiram, and the traditional read-aloud form is Huram, used here."
+    },
+    {
+     "m": "b",
+     "ref": "14:7",
+     "text": "Beeliada is the name in this list; 1 Chronicles 3:8 gives Eliada in a related list. The names in the present list are not harmonized."
+    },
+    {
+     "m": "c",
+     "ref": "14:14",
+     "text": "The Hebrew tree name is uncertain; balsam is one common identification."
+    }
+   ],
+   "subheads": {
+    "1": "David’s House and Family",
+    "8": "David and the Philistines"
+   }
+  },
+  {
+   "n": 15,
+   "paras": [
+    1,
+    4,
+    11,
+    14,
+    16,
+    19,
+    22,
+    25,
+    27
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "David built houses for himself in the City of David. He prepared a place for the ark of God and pitched a tent for it."
+    },
+    {
+     "v": 2,
+     "text": "Then David said, “No one but the Levites is to carry the ark of God, because Yahweh chose them to carry his ark and to minister to him for all time.”"
+    },
+    {
+     "v": 3,
+     "text": "David gathered all Israel in Jerusalem to bring up Yahweh’s ark to the place he had prepared for it."
+    },
+    {
+     "v": 4,
+     "text": "He assembled Aaron’s descendants and the Levites:"
+    },
+    {
+     "v": 5,
+     "text": "from Kohath, Uriel the chief and a hundred twenty of his kin;"
+    },
+    {
+     "v": 6,
+     "text": "from Merari, Asaiah the chief and two hundred twenty of his kin;"
+    },
+    {
+     "v": 7,
+     "text": "from Gershom, Joel the chief and a hundred thirty of his kin;"
+    },
+    {
+     "v": 8,
+     "text": "from Elizaphan, Shemaiah the chief and two hundred of his kin;"
+    },
+    {
+     "v": 9,
+     "text": "from Hebron, Eliel the chief and eighty of his kin;"
+    },
+    {
+     "v": 10,
+     "text": "from Uzziel, Amminadab the chief and a hundred twelve of his kin."
+    },
+    {
+     "v": 11,
+     "text": "David summoned the priests Zadok and Abiathar, along with the Levites Uriel, Asaiah, Joel, Shemaiah, Eliel, and Amminadab."
+    },
+    {
+     "v": 12,
+     "text": "He said to them, “You are the heads of the Levitical families. Consecrate yourselves, you and your kin, and bring up the ark of Yahweh, the God of Israel, to the place I have made ready for it."
+    },
+    {
+     "v": 13,
+     "text": "Because you were not there the first time, Yahweh our God broke out against us. We had not sought him as prescribed.”{a}"
+    },
+    {
+     "v": 14,
+     "text": "So the priests and Levites consecrated themselves to bring up the ark of Yahweh, the God of Israel."
+    },
+    {
+     "v": 15,
+     "text": "The Levites carried the ark of God on their shoulders with poles, as Moses had directed in keeping with Yahweh’s word."
+    },
+    {
+     "v": 16,
+     "text": "David told the Levite chiefs to appoint their fellow Levites as singers with musical instruments, harps, lyres, and cymbals, to raise a joyful sound."
+    },
+    {
+     "v": 17,
+     "text": "The Levites appointed Heman son of Joel; from his kin, Asaph son of Berechiah; and from their fellow Merarites, Ethan son of Kushaiah."
+    },
+    {
+     "v": 18,
+     "text": "With them were their kin of the second rank: Zechariah, Ben, Jaaziel, Shemiramoth, Jehiel, Unni, Eliab, Benaiah, Maaseiah, Mattithiah, Eliphelehu, Mikneiah, and the gatekeepers Obed-edom and Jeiel.{b}"
+    },
+    {
+     "v": 19,
+     "text": "The singers Heman, Asaph, and Ethan were appointed to sound the bronze cymbals."
+    },
+    {
+     "v": 20,
+     "text": "Zechariah, Aziel, Shemiramoth, Jehiel, Unni, Eliab, Maaseiah, and Benaiah played harps according to Alamoth.{c}"
+    },
+    {
+     "v": 21,
+     "text": "Mattithiah, Eliphelehu, Mikneiah, Obed-edom, Jeiel, and Azaziah played lyres according to the Sheminith to lead the music."
+    },
+    {
+     "v": 22,
+     "text": "Chenaniah, a chief of the Levites, supervised the carrying, because he was skilled in the work.{d}"
+    },
+    {
+     "v": 23,
+     "text": "Berechiah and Elkanah served as gatekeepers for the ark."
+    },
+    {
+     "v": 24,
+     "text": "The priests Shebaniah, Joshaphat, Nethanel, Amasai, Zechariah, Benaiah, and Eliezer sounded the trumpets before the ark of God. Obed-edom and Jehiah also served as gatekeepers for the ark."
+    },
+    {
+     "v": 25,
+     "text": "David, the elders of Israel, and the commanders of thousands went joyfully to bring up the ark of Yahweh’s covenant from Obed-edom’s house."
+    },
+    {
+     "v": 26,
+     "text": "Because God helped the Levites who carried the ark of Yahweh’s covenant, they sacrificed seven bulls and seven rams."
+    },
+    {
+     "v": 27,
+     "text": "David wore a robe of fine linen, as did all the Levites who carried the ark, the singers, and Chenaniah, the chief in charge of the singers’ work. David also wore a linen ephod.{e}"
+    },
+    {
+     "v": 28,
+     "text": "All Israel brought up the ark of Yahweh’s covenant with shouts, the sound of a ram’s horn, trumpets, and cymbals, to the music of harps and lyres."
+    },
+    {
+     "v": 29,
+     "text": "As the ark of Yahweh’s covenant entered the City of David, Michal daughter of Saul looked out the window. She saw King David dancing and celebrating, and despised him in her heart."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "15:13",
+     "text": "The Hebrew says “not you” regarding the first occasion, without spelling out the verb, and can refer to seeking Yahweh or the ark according to the prescribed order."
+    },
+    {
+     "m": "b",
+     "ref": "15:18",
+     "text": "The Hebrew includes ben after Zechariah without a father’s name. It is retained as a separate list entry here rather than silently omitted."
+    },
+    {
+     "m": "c",
+     "ref": "15:20",
+     "text": "Alamoth and Sheminith in the next verse are Hebrew musical directions whose precise meanings are uncertain."
+    },
+    {
+     "m": "d",
+     "ref": "15:22",
+     "text": "The Hebrew noun can refer to carrying a load or to leading the musical performance. It is rendered as carrying here, while verse 27 connects Chenaniah explicitly with the singers."
+    },
+    {
+     "m": "e",
+     "ref": "15:27",
+     "text": "The description of Chenaniah’s charge uses the same Hebrew term for carrying or musical direction; the singers are explicit here."
+    }
+   ],
+   "subheads": {
+    "1": "Preparing a Place for the Ark",
+    "11": "The Levites Consecrate Themselves",
+    "16": "Singers and Gatekeepers",
+    "25": "The Ark Enters the City of David"
+   }
+  }
+ ]
+}
