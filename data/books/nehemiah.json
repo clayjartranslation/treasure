@@ -2,7 +2,7 @@
  "id": "nehemiah",
  "name": "Nehemiah",
  "division": "Old Testament",
- "sourceNote": "Nehemiah reader 1–10: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10; raw wlc/Neh.xml SHA-256 be082e95c206469122455b9849d4dd08da50c817732d8198c1beece90402801a, Git blob 24319052ec0326b6ddaedb42f8607c2c21eb5b16). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Neh.xml. The source map records WLC/reader numbering differences, including WLC 3:33–38→reader 4:1–6, WLC 4:1–17→reader 4:7–23, WLC 7:68–72→reader 7:69–73, WLC 10:1→reader 9:38, and WLC 10:2–40→reader 10:1–39. Reader 7:68 has no corresponding WLC Nehemiah verse. It is explicitly supplied from WLC Ezra 2:66, same revision, wlc/Ezra.xml SHA-256 07fb8b1df5765fcb49f5a1c629ccbbde65ce6c93ef0db3340f19d7e27ae15aa4. This verified translation covers 291 WLC Nehemiah verses in 292 stable reader records including the marked Ezra parallel; the source workflow for reader chapters 11–13 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Nehemiah reader 1–13: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10; raw wlc/Neh.xml SHA-256 be082e95c206469122455b9849d4dd08da50c817732d8198c1beece90402801a, Git blob 24319052ec0326b6ddaedb42f8607c2c21eb5b16). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Neh.xml. The source map records WLC/reader numbering differences, including WLC 3:33–38→reader 4:1–6, WLC 4:1–17→reader 4:7–23, WLC 7:68–72→reader 7:69–73, WLC 10:1→reader 9:38, and WLC 10:2–40→reader 10:1–39. Reader 7:68 has no corresponding WLC Nehemiah verse. It is explicitly supplied from WLC Ezra 2:66, same revision, wlc/Ezra.xml SHA-256 07fb8b1df5765fcb49f5a1c629ccbbde65ce6c93ef0db3340f19d7e27ae15aa4. This verified translation covers 405 WLC Nehemiah verses in 406 stable reader records including the marked Ezra parallel. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -75,6 +75,21 @@
     "source": "10:2–40",
     "reader": "10:1–39",
     "verseOffset": -1
+   },
+   {
+    "source": "11:1–36",
+    "reader": "11:1–36",
+    "verseOffset": 0
+   },
+   {
+    "source": "12:1–47",
+    "reader": "12:1–47",
+    "verseOffset": 0
+   },
+   {
+    "source": "13:1–31",
+    "reader": "13:1–31",
+    "verseOffset": 0
    }
   ]
  },
@@ -1558,212 +1573,173 @@
     10,
     15,
     19,
-    22,
-    25
+    21,
+    25,
+    31
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Jerusalem became home to the people’s leaders. As for everyone else, lots were drawn. For every ten families, one would go and live in Jerusalem, the holy city, while nine stayed where they were."
+     "text": "The people’s leaders lived in Jerusalem. The rest cast lots to bring one out of ten to live in Jerusalem, the holy city. The other nine remained in their towns."
     },
     {
      "v": 2,
-     "text": "The people thanked and blessed every man who offered on his own to live in Jerusalem."
+     "text": "The people blessed everyone who volunteered to live in Jerusalem."
     },
     {
      "v": 3,
-     "text": "Here are the province leaders who lived in Jerusalem. (In Judah’s towns, everyone lived on his own land in his own town. That included ordinary Israelites, priests, Levites, temple servants, and the families of Solomon’s servants.){a}"
+     "text": "These are the heads of the province who lived in Jerusalem. In Judah’s towns, the Israelites, priests, Levites, temple servants, and descendants of Solomon’s servants lived on their own holdings, each in their own town."
     },
     {
      "v": 4,
-     "text": "Some people from Judah and some from Benjamin settled in Jerusalem. From Judah there was Athaiah. His line went back through Uzziah, Zechariah, Amariah, Shephatiah, and Mahalalel to Perez."
+     "text": "Some descendants of Judah and Benjamin lived in Jerusalem. Among Judah’s descendants were Athaiah son of Uzziah, son of Zechariah, son of Amariah, son of Shephatiah, son of Mahalalel, of the descendants of Perez,"
     },
     {
      "v": 5,
-     "text": "There was also Maaseiah. His line went back through Baruch, Col-hozeh, Hazaiah, Adaiah, Joiarib, and Zechariah to Shelah’s family.{b}"
+     "text": "and Maaseiah son of Baruch, son of Col-hozeh, son of Hazaiah, son of Adaiah, son of Joiarib, son of Zechariah, the Shilonite.{a}"
     },
     {
      "v": 6,
-     "text": "Perez’s descendants who lived in Jerusalem numbered 468 brave men."
+     "text": "The descendants of Perez living in Jerusalem numbered 468 capable men."
     },
     {
      "v": 7,
-     "text": "From Benjamin there was Sallu. His line went back through Meshullam, Joed, Pedaiah, Kolaiah, Maaseiah, and Ithiel to Jeshaiah."
+     "text": "These were the descendants of Benjamin: Sallu son of Meshullam, son of Joed, son of Pedaiah, son of Kolaiah, son of Maaseiah, son of Ithiel, son of Jeshaiah."
     },
     {
      "v": 8,
-     "text": "His followers, Gabbai and Sallai, and others brought the number to 928.{c}"
+     "text": "After him came Gabbai and Sallai. There were 928 in all."
     },
     {
      "v": 9,
-     "text": "Joel, Zichri’s son, was the officer over them. Judah, Hassenuah’s son, ranked next over the city’s affairs."
+     "text": "Joel son of Zichri was their overseer, and Judah son of Hassenuah was second in charge of the city."
     },
     {
      "v": 10,
-     "text": "From the priests there was Jedaiah, Joiarib’s son, and Jachin."
+     "text": "Among the priests were Jedaiah son of Joiarib, and Jachin,"
     },
     {
      "v": 11,
-     "text": "There was Seraiah, the chief officer of God’s house. His line went back through Hilkiah, Meshullam, Zadok, and Meraioth to Ahitub."
+     "text": "and Seraiah son of Hilkiah, son of Meshullam, son of Zadok, son of Meraioth, son of Ahitub, the official in charge of God’s house."
     },
     {
      "v": 12,
-     "text": "Their fellow priests who worked in the temple numbered 822. There was Adaiah. His line went back through Jeroham, Pelaliah, Amzi, Zechariah, and Pashhur to Malchijah."
+     "text": "Their fellow priests who carried out the work in the house numbered 822. There was also Adaiah son of Jeroham, son of Pelaliah, son of Amzi, son of Zechariah, son of Pashhur, son of Malchijah."
     },
     {
      "v": 13,
-     "text": "His relatives, who were heads of families, numbered 242. There was Amashsai. His line went back through Azarel, Ahzai, and Meshillemoth to Immer."
+     "text": "His fellow priests, heads of ancestral houses, numbered 242. There was also Amashsai son of Azarel, son of Ahzai, son of Meshillemoth, son of Immer."
     },
     {
      "v": 14,
-     "text": "With them were 128 of their brave fighting men. Their officer was Zabdiel, Haggedolim’s son.{d}"
+     "text": "Their fellow priests numbered 128 capable men. Zabdiel son of Haggedolim was their overseer.{b}"
     },
     {
      "v": 15,
-     "text": "From the Levites there was Shemaiah. His line went back through Hasshub, Azrikam, and Hashabiah to Bunni."
+     "text": "Among the Levites were Shemaiah son of Hasshub, son of Azrikam, son of Hashabiah, son of Bunni;"
     },
     {
      "v": 16,
-     "text": "Shabbethai and Jozabad, two Levite leaders, were in charge of the outside work of God’s house."
+     "text": "Shabbethai and Jozabad, two of the Levite leaders in charge of the work outside God’s house;"
     },
     {
      "v": 17,
-     "text": "Mattaniah led the prayers of thanks. His father was Mica, his grandfather Zabdi, and his ancestor Asaph. Bakbukiah came second among his relatives. There was also Abda, whose line went back through Shammua and Galal to Jeduthun.{e}"
+     "text": "Mattaniah son of Mica, son of Zabdi, son of Asaph, who led the thanksgiving at prayer; Bakbukiah, second among his associates; and Abda son of Shammua, son of Galal, son of Jeduthun."
     },
     {
      "v": 18,
-     "text": "The holy city had 284 Levites living in it altogether."
+     "text": "There were 284 Levites in the holy city."
     },
     {
      "v": 19,
-     "text": "Akkub and Talmon led the gatekeepers, along with their relatives. They stood guard at the gates, 172 of them."
+     "text": "The gatekeepers, Akkub, Talmon, and their fellow guards at the gates, numbered 172."
     },
     {
      "v": 20,
-     "text": "Everyone else from Israel, priests and Levites included, made homes in Judah’s many towns. Each lived on the land his family owned."
+     "text": "The rest of Israel, including priests and Levites, lived in all the towns of Judah, each on their own inheritance."
     },
     {
      "v": 21,
-     "text": "Ophel hill was where the temple servants lived. Their supervisors were Ziha and Gishpa."
+     "text": "The temple servants lived on the Ophel, and Ziha and Gishpa were in charge of them."
     },
     {
      "v": 22,
-     "text": "Uzzi was the officer over the Levites in Jerusalem. He was Bani’s son. His line went back through Hashabiah, Mattaniah, and Mica. He was from Asaph’s family, the singers who led the music in God’s house."
+     "text": "The overseer of the Levites in Jerusalem was Uzzi son of Bani, son of Hashabiah, son of Mattaniah, son of Mica, a descendant of Asaph. The singers attended to the service of God’s house."
     },
     {
      "v": 23,
-     "text": "The king had given orders about the singers. Rules set out what they were to receive each day."
+     "text": "A royal command governed their duties, and an established provision was in place for the singers, day by day.{c}"
     },
     {
      "v": 24,
-     "text": "Pethahiah was Meshezabel’s son. He came from the clan of Zerah, one of Judah’s sons. He was the king’s helper in everything that had to do with the people.{f}"
+     "text": "Pethahiah son of Meshezabel, a descendant of Zerah son of Judah, served as the king’s representative in all matters concerning the people."
     },
     {
      "v": 25,
-     "text": "Some of Judah’s people lived in villages with farmland around them. Some lived in Kiriath-arba and nearby villages. Others lived at Dibon or at Jekabzeel, with the villages around each.{g}"
+     "text": "As for the villages with their fields, some of Judah’s descendants lived in Kiriath-arba and its surrounding towns, Dibon and its towns, Jekabzeel and its villages,"
     },
     {
      "v": 26,
-     "text": "Some lived in Jeshua, in Moladah, and in Beth-pelet."
+     "text": "Jeshua, Moladah, Beth-pelet,"
     },
     {
      "v": 27,
-     "text": "Hazar-shual had some of them, and so did Beersheba with the villages around it."
+     "text": "Hazar-shual, Beersheba and its surrounding towns,"
     },
     {
      "v": 28,
-     "text": "Still others lived in Ziklag, and in Meconah and its villages."
+     "text": "Ziklag, Meconah and its surrounding towns,"
     },
     {
      "v": 29,
-     "text": "Some were in En-rimmon, some in Zorah, some in Jarmuth."
+     "text": "En-rimmon, Zorah, Jarmuth,"
     },
     {
      "v": 30,
-     "text": "There were others in Zanoah and Adullam and the villages near them, in Lachish and its fields, and in Azekah and its villages. So they lived all the way from Beersheba to Hinnom Valley."
+     "text": "Zanoah, Adullam and their villages, Lachish and its fields, and Azekah and its surrounding towns. They settled from Beersheba to the Valley of Hinnom."
     },
     {
      "v": 31,
-     "text": "The people of Benjamin lived starting from Geba. They were in Michmash, Aija, and Bethel with its villages.{h}"
+     "text": "Descendants of Benjamin lived from Geba onward, at Michmash, Aija, Bethel and its surrounding towns,"
     },
     {
      "v": 32,
-     "text": "They lived in Anathoth and Nob, and in Ananiah,"
+     "text": "Anathoth, Nob, Ananiah,"
     },
     {
      "v": 33,
-     "text": "in Hazor and Ramah, and in Gittaim,"
+     "text": "Hazor, Ramah, Gittaim,"
     },
     {
      "v": 34,
-     "text": "in Hadid and Zeboim, and in Neballat,"
+     "text": "Hadid, Zeboiim, Neballat,"
     },
     {
      "v": 35,
-     "text": "in Lod, and in Ono, the Valley of Craftsmen.{i}"
+     "text": "Lod, Ono, and the Valley of Craftsmen."
     },
     {
      "v": 36,
-     "text": "Some groups of Levites who had lived in Judah moved to Benjamin."
+     "text": "Some divisions of the Levites from Judah were assigned to Benjamin."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "11:3",
-     "text": "Verses 3-19 are much like 1 Chronicles 9:2-17, with many differences."
+     "ref": "11:5",
+     "text": "The Hebrew designation can denote a Shilonite or a descendant of Shelah."
     },
     {
      "m": "b",
-     "ref": "11:5",
-     "text": "The Hebrew says “the Shilonite.” It probably means a descendant of Shelah, Judah’s son (Numbers 26:20)."
+     "ref": "11:14",
+     "text": "Haggedolim can be read as a proper name or as a description meaning ‘the great ones.’"
     },
     {
      "m": "c",
-     "ref": "11:8",
-     "text": "The Hebrew is uncertain. Some read “and his brothers, brave men.”"
-    },
-    {
-     "m": "d",
-     "ref": "11:14",
-     "text": "Or “son of the great ones,” meaning from a leading family."
-    },
-    {
-     "m": "e",
-     "ref": "11:17",
-     "text": "Some Hebrew copies say Jedithun."
-    },
-    {
-     "m": "f",
-     "ref": "11:24",
-     "text": "The Hebrew says “at the king’s hand.”"
-    },
-    {
-     "m": "g",
-     "ref": "11:25",
-     "text": "Kiriath-arba was the older name of Hebron (Genesis 23:2). It means “town of four” or “town of Arba.”"
-    },
-    {
-     "m": "h",
-     "ref": "11:31",
-     "text": "Or “The people of Benjamin from Geba lived at Michmash.”"
-    },
-    {
-     "m": "i",
-     "ref": "11:35",
-     "text": "The Hebrew calls it Ge-harashim."
+     "ref": "11:23",
+     "text": "The Hebrew mentions a fixed arrangement for the singers day by day; it does not spell out the form of the provision."
     }
-   ],
-   "subheads": {
-    "1": "New People for Jerusalem",
-    "3": "Families From Judah",
-    "7": "Families From Benjamin",
-    "10": "Priests in Jerusalem",
-    "15": "Levites in Jerusalem",
-    "19": "Gatekeepers and Others",
-    "22": "Officials for the Levites",
-    "25": "Towns Outside Jerusalem"
-   }
+   ]
   },
   {
    "n": 12,
@@ -1773,431 +1749,384 @@
     10,
     12,
     22,
+    24,
     27,
     31,
     38,
+    40,
     44
    ],
    "verses": [
     {
      "v": 1,
-     "text": "These priests and Levites made the journey back with Zerubbabel, whose father was Shealtiel, and with Jeshua. There were Seraiah and Jeremiah, and Ezra;"
+     "text": "These are the priests and Levites who came up with Zerubbabel son of Shealtiel and Jeshua: Seraiah, Jeremiah, Ezra,"
     },
     {
      "v": 2,
-     "text": "then Amariah and Malluch, and Hattush;"
+     "text": "Amariah, Malluch, Hattush,"
     },
     {
      "v": 3,
-     "text": "then Shecaniah and Rehum, and Meremoth;"
+     "text": "Shecaniah, Rehum, Meremoth,"
     },
     {
      "v": 4,
-     "text": "then Iddo and Ginnethoi, and Abijah;"
+     "text": "Iddo, Ginnethoi, Abijah,"
     },
     {
      "v": 5,
-     "text": "then Mijamin and Maadiah, and Bilgah;"
+     "text": "Mijamin, Maadiah, Bilgah,"
     },
     {
      "v": 6,
-     "text": "then Shemaiah and Joiarib, and Jedaiah;"
+     "text": "Shemaiah, Joiarib, Jedaiah,"
     },
     {
      "v": 7,
-     "text": "and last, Sallu and Amok, Hilkiah and Jedaiah. In Jeshua’s time as high priest, these men led the priests and their relatives."
+     "text": "Sallu, Amok, Hilkiah, and Jedaiah. These were the heads of the priests and their fellow priests in Jeshua’s days."
     },
     {
      "v": 8,
-     "text": "The Levites were Jeshua and Binnui, Kadmiel and Sherebiah, Judah and Mattaniah. Mattaniah and his relatives led the songs of thanks."
+     "text": "The Levites were Jeshua, Binnui, Kadmiel, Sherebiah, Judah, and Mattaniah, who led the songs of thanksgiving with his associates."
     },
     {
      "v": 9,
-     "text": "Their relatives Bakbukiah and Unni stood facing them in groups during the services.{a}"
+     "text": "Bakbukiah and Unni, their fellow Levites, stood opposite them, taking their turns in service."
     },
     {
      "v": 10,
-     "text": "Jeshua was the father of Joiakim. Joiakim was the father of Eliashib. Eliashib was the father of Joiada."
+     "text": "Jeshua was the father of Joiakim, Joiakim of Eliashib, and Eliashib of Joiada."
     },
     {
      "v": 11,
-     "text": "Joiada had a son named Jonathan, and Jonathan had a son named Jaddua.{b}"
+     "text": "Joiada was the father of Jonathan, and Jonathan of Jaddua."
     },
     {
      "v": 12,
-     "text": "While Joiakim was high priest, these priests led the priestly families. Seraiah’s family was led by Meraiah. Jeremiah’s was led by Hananiah."
+     "text": "In the days of Joiakim, these were the priestly family heads: for Seraiah, Meraiah; for Jeremiah, Hananiah;"
     },
     {
      "v": 13,
-     "text": "Ezra’s had Meshullam. Amariah’s had Jehohanan."
+     "text": "for Ezra, Meshullam; for Amariah, Jehohanan;"
     },
     {
      "v": 14,
-     "text": "For Melicu’s there was Jonathan. For Shebaniah’s there was Joseph.{c}"
+     "text": "for Malluchi, Jonathan; for Shebaniah, Joseph;"
     },
     {
      "v": 15,
-     "text": "Harim’s had Adna at its head. Meraioth’s had Helkai."
+     "text": "for Harim, Adna; for Meraioth, Helkai;"
     },
     {
      "v": 16,
-     "text": "Iddo’s had Zechariah. Ginnethon’s had Meshullam.{d}"
+     "text": "for Iddo, Zechariah; for Ginnethon, Meshullam;"
     },
     {
      "v": 17,
-     "text": "Abijah’s had Zichri. Miniamin’s and Moadiah’s had Piltai.{e}"
+     "text": "for Abijah, Zichri; for Miniamin, no name is given here; for Moadiah, Piltai;{a}"
     },
     {
      "v": 18,
-     "text": "Bilgah’s leader was Shammua. Shemaiah’s leader was Jehonathan."
+     "text": "for Bilgah, Shammua; for Shemaiah, Jehonathan;"
     },
     {
      "v": 19,
-     "text": "Joiarib’s leader was Mattenai. Jedaiah’s leader was Uzzi."
+     "text": "for Joiarib, Mattenai; for Jedaiah, Uzzi;"
     },
     {
      "v": 20,
-     "text": "Sallai’s was Kallai. Amok’s was Eber."
+     "text": "for Sallai, Kallai; for Amok, Eber;"
     },
     {
      "v": 21,
-     "text": "Hilkiah’s was Hashabiah. Jedaiah’s was Nethanel."
+     "text": "for Hilkiah, Hashabiah; and for Jedaiah, Nethanel."
     },
     {
      "v": 22,
-     "text": "Records were kept of the heads of the Levite families while Eliashib, Joiada, Johanan, and then Jaddua served. The priests were recorded as well, up to the time when Darius the Persian ruled.{f}"
+     "text": "The Levite family heads were recorded in the days of Eliashib, Joiada, Johanan, and Jaddua, and the priests were recorded in connection with the reign of Darius the Persian.{b}"
     },
     {
      "v": 23,
-     "text": "The heads of the Levite families were written in the official record book, up to the days of Johanan, Eliashib’s son."
+     "text": "The Levite family heads were recorded in the Book of the Chronicles as far as the days of Johanan son of Eliashib."
     },
     {
      "v": 24,
-     "text": "The Levite leaders were Hashabiah, Sherebiah, and Jeshua, Kadmiel’s son. Their relatives stood across from them. One group answered the other as they praised God and thanked him, just as David, the man of God, had ordered."
+     "text": "The Levite leaders were Hashabiah, Sherebiah, and Jeshua son of Kadmiel. Their associates stood opposite them to praise and give thanks, group answering group, as directed by David, the man of God.{c}"
     },
     {
      "v": 25,
-     "text": "Six gatekeepers watched over the storerooms by the gates: Mattaniah and Bakbukiah, Obadiah and Meshullam, Talmon and Akkub."
+     "text": "Mattaniah, Bakbukiah, Obadiah, Meshullam, Talmon, and Akkub served as gatekeepers, keeping watch over the storerooms at the gates."
     },
     {
      "v": 26,
-     "text": "Their service took place when Joiakim was high priest. He was Jeshua’s son and Jozadak’s grandson. They also served while Nehemiah was governor and while Ezra was priest and teacher of the Law."
+     "text": "They served in the days of Joiakim son of Jeshua, son of Jozadak, and in the days of Nehemiah the governor and Ezra the priest and scribe."
     },
     {
      "v": 27,
-     "text": "Then the time came to dedicate Jerusalem’s wall. From every place they lived, the Levites were found and brought into the city. They came to celebrate the dedication with joy, singing songs of thanks and playing cymbals, harps, and lyres."
+     "text": "For the dedication of Jerusalem’s wall, they sought out the Levites wherever they lived and brought them to Jerusalem to celebrate the dedication with joy, thanksgiving, songs, cymbals, harps, and lyres."
     },
     {
      "v": 28,
-     "text": "The singers came together too. They came from the area around Jerusalem and from the villages of the Netophathites."
+     "text": "The singers gathered from the district around Jerusalem and from the villages of the Netophathites,"
     },
     {
      "v": 29,
-     "text": "Others came from Beth-gilgal and from the farmland near Geba and Azmaveth. Over time, the singers had settled in villages that ringed Jerusalem."
+     "text": "from Beth-gilgal and from the fields of Geba and Azmaveth, for the singers had built villages for themselves around Jerusalem."
     },
     {
      "v": 30,
-     "text": "Priests and Levites first went through the ceremony to make themselves clean before God. Then they made the people, the gates, and the wall clean too."
+     "text": "The priests and Levites purified themselves, then purified the people, the gates, and the wall."
     },
     {
      "v": 31,
-     "text": "I had Judah’s leaders climb up on top of the wall. I also put together two large choirs to march and give thanks. One choir went to the right along the top of the wall, toward the Garbage Gate.{g}"
+     "text": "I brought the leaders of Judah up onto the wall and formed two large thanksgiving processions. One went to the right along the wall toward the Refuse Gate."
     },
     {
      "v": 32,
-     "text": "Hoshaiah followed them, along with half of Judah’s leaders."
+     "text": "Hoshaiah followed them with half the leaders of Judah,"
     },
     {
      "v": 33,
-     "text": "Behind them came Azariah and Ezra, and Meshullam,"
+     "text": "as well as Azariah, Ezra, and Meshullam,"
     },
     {
      "v": 34,
-     "text": "then Judah and Benjamin, and Shemaiah and Jeremiah."
+     "text": "Judah, Benjamin, Shemaiah, and Jeremiah."
     },
     {
      "v": 35,
-     "text": "Some young priests came next, blowing trumpets. One was Zechariah. His line went back through Jonathan, Shemaiah, Mattaniah, Micaiah, and Zaccur to Asaph."
+     "text": "Some of the priests’ descendants carried trumpets. Among them was Zechariah son of Jonathan, son of Shemaiah, son of Mattaniah, son of Micaiah, son of Zaccur, son of Asaph."
     },
     {
      "v": 36,
-     "text": "Zechariah’s relatives played the instruments David, the man of God, had made. They were Shemaiah and Azarel, Milalai and Gilalai, Maai and Nethanel, Judah and Hanani. At the head of this group walked Ezra, the Law teacher."
+     "text": "With him were his fellow musicians Shemaiah, Azarel, Milalai, Gilalai, Maai, Nethanel, Judah, and Hanani, with the instruments of David, the man of God. Ezra the scribe went ahead of them."
     },
     {
      "v": 37,
-     "text": "When they reached the Fountain Gate, they climbed the steps of David’s City straight ahead. They climbed where the wall rises above David’s palace. Then they went on to the Water Gate on the east side."
+     "text": "At the Fountain Gate they went straight up the steps of David’s city where the wall ascends, above David’s house, on to the Water Gate in the east."
     },
     {
      "v": 38,
-     "text": "The second choir went the other way, to the left. I walked behind it along the top of the wall, and half the people came too. We passed the Tower of the Ovens and went to the Wide Wall.{h}"
+     "text": "The second thanksgiving procession went to the left. I followed it with half the people, along the wall from above the Tower of the Ovens to the Broad Wall,"
     },
     {
      "v": 39,
-     "text": "We went over the Ephraim Gate, past the Old Gate, and by the Fish Gate. We passed Hananel’s Tower and the Hundred Tower and went on to the Sheep Gate. We stopped at the Guard Gate.{i}"
+     "text": "then over the Ephraim Gate, past the Old Gate, the Fish Gate, the Tower of Hananel, and the Tower of the Hundred, as far as the Sheep Gate. They stopped at the Guard Gate."
     },
     {
      "v": 40,
-     "text": "Then both choirs that gave thanks took their places in God’s house. I stood there as well, along with half of the officials who were with me."
+     "text": "Both thanksgiving processions took their places in God’s house, and I took my place with half the officials."
     },
     {
      "v": 41,
-     "text": "With us were these priests holding trumpets: Eliakim and Maaseiah, Miniamin and Micaiah, Elioenai and Zechariah, and Hananiah."
+     "text": "The priests Eliakim, Maaseiah, Miniamin, Micaiah, Elioenai, Zechariah, and Hananiah were there with trumpets,"
     },
     {
      "v": 42,
-     "text": "There were also Maaseiah and Shemaiah, Eleazar and Uzzi, Jehohanan and Malchijah, Elam and Ezer. The singers sang out loudly, led by Jezrahiah."
+     "text": "as were Maaseiah, Shemaiah, Eleazar, Uzzi, Jehohanan, Malchijah, Elam, and Ezer. The singers made themselves heard, with Jezrahiah directing them."
     },
     {
      "v": 43,
-     "text": "Many sacrifices were offered that day, and there was great celebration, for God had filled them with joy. The women and children joined in too. People far away could hear the joyful noise coming from Jerusalem."
+     "text": "That day they offered great sacrifices and rejoiced, because God had given them great joy. The women and children rejoiced too, and Jerusalem’s rejoicing could be heard far away."
     },
     {
      "v": 44,
-     "text": "On that same day, men were put in charge of the storerooms. These rooms held the gifts, the first part of the harvest, and the tenth of crops. Out of the farmland around each town, the men were to collect the shares the Law set aside for the priests and Levites. Judah was delighted with the priests and Levites who served."
+     "text": "On that day men were appointed over the storerooms for the contributions, first produce, and tithes. They were to gather into them the portions from the fields around the towns that the instruction assigned to priests and Levites, for Judah rejoiced over the priests and Levites who were serving."
     },
     {
      "v": 45,
-     "text": "These men did the work God gave them and kept things clean and holy. The singers and gatekeepers did their work too, as David and his son Solomon had ordered."
+     "text": "They carried out the service of their God and the duties of purification. The singers and gatekeepers also served according to the command of David and his son Solomon."
     },
     {
      "v": 46,
-     "text": "Long ago, in the days of David and Asaph, the singers had leaders. Even then, songs were sung to praise God and thank him.{j}"
+     "text": "For in the former days of David and Asaph, there were directors of singers and songs of praise and thanksgiving to God."
     },
     {
      "v": 47,
-     "text": "So all through the days of Zerubbabel and Nehemiah, Israel supplied what the singers and gatekeepers needed each day. They also set aside a share for the Levites, and the Levites set aside a share for Aaron’s descendants."
+     "text": "In the days of Zerubbabel and Nehemiah, all Israel gave the singers and gatekeepers their daily portions. They also set apart the sacred portions for the Levites, and the Levites set apart the portions for Aaron’s descendants."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "12:9",
-     "text": "Some Hebrew copies say Unno. The Hebrew may mean “for watches.”"
+     "ref": "12:17",
+     "text": "The pinned Hebrew names Miniamin but does not supply the corresponding head of his house before it names Piltai for Moadiah."
     },
     {
      "m": "b",
-     "ref": "12:11",
-     "text": "Jaddua was high priest about 330 BC. Jonathan here is probably the Johanan of verses 22-23."
+     "ref": "12:22",
+     "text": "The verse does not specify which Persian ruler named Darius is meant or precisely how this reign relates to the registration."
     },
     {
      "m": "c",
-     "ref": "12:14",
-     "text": "Some Hebrew copies say Malluchi (see Malluch in verse 2)."
-    },
-    {
-     "m": "d",
-     "ref": "12:16",
-     "text": "Some Hebrew copies say Iddi."
-    },
-    {
-     "m": "e",
-     "ref": "12:17",
-     "text": "A name seems to be missing from the Hebrew here."
-    },
-    {
-     "m": "f",
-     "ref": "12:22",
-     "text": "This was probably Darius II, king of Persia 423-404 BC."
-    },
-    {
-     "m": "g",
-     "ref": "12:31",
-     "text": "Facing east, “to the right” means to the south. The Hebrew calls the gate the “Dung Gate.”"
-    },
-    {
-     "m": "h",
-     "ref": "12:38",
-     "text": "The Hebrew says “to the front.” The Septuagint and other old versions say “to the left,” meaning to the north."
-    },
-    {
-     "m": "i",
-     "ref": "12:39",
-     "text": "Or “the Jeshanah Gate” (see 3:6)."
-    },
-    {
-     "m": "j",
-     "ref": "12:46",
-     "text": "Some Hebrew copies say “a leader.”"
+     "ref": "12:24",
+     "text": "The pinned Hebrew has ‘Jeshua son of Kadmiel’ here; 12:8 lists both names separately. Both statements are kept as written."
     }
-   ],
-   "subheads": {
-    "1": "Priests and Levites Who First Returned",
-    "10": "The High Priests",
-    "12": "Family Heads of the Priests",
-    "22": "Levite Records",
-    "27": "The Wall Is Dedicated",
-    "31": "Two Great Choirs",
-    "38": "The Second Choir",
-    "44": "Caring for the Temple Workers"
-   }
+   ]
   },
   {
    "n": 13,
    "paras": [
     1,
     4,
+    7,
     10,
+    14,
     15,
     19,
+    22,
     23,
+    28,
     30
    ],
    "verses": [
     {
      "v": 1,
-     "text": "That same day, someone read from Moses’s book while the people listened. They came to a part that said no Ammonite or Moabite was ever to join God’s people when they gathered for worship."
+     "text": "On that day the Book of Moses was read aloud to the people. They found written in it that no Ammonite or Moabite should ever enter the assembly of God,"
     },
     {
      "v": 2,
-     "text": "The reason was that those nations had refused to meet Israel with bread and water. Instead they hired Balaam to speak a curse against Israel. Our God, though, turned that curse into a blessing.{a}"
+     "text": "because they did not meet the Israelites with bread and water but hired Balaam against them to curse them. Our God turned the curse into a blessing."
     },
     {
      "v": 3,
-     "text": "After hearing this part of the Law, the people sent away from Israel all who had foreign ancestors."
+     "text": "When they heard the instruction, they separated all the mixed group from Israel.{a}"
     },
     {
      "v": 4,
-     "text": "Some time before that, Eliashib the priest had been put in charge of the storerooms in our God’s house. He was a relative of Tobiah."
+     "text": "Before this, Eliashib the priest, who had been put in charge of the storerooms of our God’s house, was closely associated with Tobiah.{b}"
     },
     {
      "v": 5,
-     "text": "He had cleared out a large room for Tobiah to use. Before that, the room had held the grain offerings and incense, along with the temple objects. It also held the tenth of grain, new wine, and olive oil that God commanded for the Levites, singers, and gatekeepers, and the gifts for the priests."
+     "text": "He had prepared a large room for Tobiah, where in earlier times people had stored the grain offering, frankincense, vessels, and tithes of grain, new wine, and oil assigned to the Levites, singers, and gatekeepers, along with the priests’ contributions."
     },
     {
      "v": 6,
-     "text": "All this went on while I was away from Jerusalem. In the thirty-second year that Artaxerxes ruled as king of Babylon, I had gone back to him. After a while I asked the king for permission to leave.{b}"
+     "text": "I was not in Jerusalem while this happened. In the thirty-second year of King Artaxerxes of Babylon, I had gone to the king, and after some time I asked his permission to leave.{c}"
     },
     {
      "v": 7,
-     "text": "When I returned to Jerusalem, I found out about the evil thing Eliashib had done. He had given Tobiah a room inside the courtyards of God’s house!"
+     "text": "I returned to Jerusalem and learned of the wrong Eliashib had done for Tobiah by providing him a room in the courtyards of God’s house."
     },
     {
      "v": 8,
-     "text": "I was furious. I threw every bit of Tobiah’s furniture and belongings out of that room."
+     "text": "I was deeply upset and threw all Tobiah’s household belongings out of the room."
     },
     {
      "v": 9,
-     "text": "Then I gave orders, and the rooms were made clean again. I had the objects from God’s house put back in, along with the grain offerings and incense."
+     "text": "I gave orders for the rooms to be purified. Then I returned the vessels of God’s house, the grain offering, and the frankincense."
     },
     {
      "v": 10,
-     "text": "Something else came to my attention. The shares owed to the Levites had never been handed over. Because of that, the Levites and singers who led the worship had all left. Each had gone back to work his own fields."
+     "text": "I also found that the Levites had not been given their portions. The Levites and singers responsible for the work had gone back to their own fields."
     },
     {
      "v": 11,
-     "text": "So I scolded the officials. “Why is God’s house being neglected?” I asked them. Then I brought the Levites and singers back together and put them back at their jobs."
+     "text": "I confronted the officials and asked, “Why has God’s house been neglected?” Then I gathered the workers and put them back at their posts."
     },
     {
      "v": 12,
-     "text": "After that, all Judah brought a tenth of their grain, new wine, and olive oil to the storerooms again."
+     "text": "All Judah brought the tithe of grain, new wine, and oil into the storerooms."
     },
     {
      "v": 13,
-     "text": "Over the storerooms I placed three men I could trust: Shelemiah the priest, Zadok the record keeper, and Pedaiah, a Levite. Hanan, son of Zaccur and grandson of Mattaniah, was their helper. These men were known to be honest. It was their job to hand out the supplies to their fellow workers."
+     "text": "I appointed Shelemiah the priest, Zadok the scribe, and Pedaiah from the Levites to oversee the storerooms. Hanan son of Zaccur, son of Mattaniah, assisted them. They were considered trustworthy and were responsible for distributing portions to their fellow workers."
     },
     {
      "v": 14,
-     "text": "My God, remember me for this! Keep in mind the loyal things I did for your house and for the worship held there."
+     "text": "Remember me for this, my God. Do not wipe away the faithful deeds I have done for my God’s house and its service."
     },
     {
      "v": 15,
-     "text": "Around that time I noticed people in Judah working on the Sabbath. Some were stomping grapes in winepresses. Others were bringing in grain and loading it on donkeys. They brought wine, grapes, figs, and all kinds of other loads into Jerusalem on the Sabbath. I spoke out against their selling food on the day of rest."
+     "text": "In those days I saw people in Judah treading winepresses on the Sabbath, bringing in heaps of grain and loading them onto donkeys, and carrying wine, grapes, figs, and all kinds of loads into Jerusalem on the Sabbath. I warned them when they sold their goods."
     },
     {
      "v": 16,
-     "text": "Some men from Tyre had settled in Jerusalem. They carried in fish and every sort of goods for sale, and on the Sabbath they sold them to Judah’s people, right in Jerusalem."
+     "text": "People from Tyre who lived there brought fish and every kind of merchandise and sold it on the Sabbath to the people of Judah, right in Jerusalem."
     },
     {
      "v": 17,
-     "text": "So I faced Judah’s leading men and scolded them. “What is this evil you are doing?” I said. “You are treating the Sabbath day as if it were not holy!"
+     "text": "I confronted the nobles of Judah: “What is this evil thing you are doing, profaning the Sabbath day?"
     },
     {
      "v": 18,
-     "text": "Isn’t this just what your ancestors did? That is why our God brought all this trouble on us and on this city. And now, by treating the Sabbath as ordinary, you are stirring up even more of God’s anger against Israel!”"
+     "text": "Did not your ancestors do the same, so that our God brought all this trouble on us and on this city? By profaning the Sabbath you are bringing even more anger upon Israel.”"
     },
     {
      "v": 19,
-     "text": "So I gave an order. Each Friday evening, as the shadows fell over Jerusalem’s gates before the Sabbath began, the doors were to be shut. They had to stay shut until the Sabbath was over. My own servants stood guard at the gates, so that nothing could be carried in on the Sabbath."
+     "text": "When shadows fell on Jerusalem’s gates before the Sabbath, I ordered the doors shut and told them not to open them until after the Sabbath. I stationed some of my men at the gates so no load would be brought in on the Sabbath."
     },
     {
      "v": 20,
-     "text": "Once or twice the traders and people selling all kinds of goods spent the night camped outside Jerusalem."
+     "text": "The merchants and sellers of all kinds of goods spent the night outside Jerusalem once or twice."
     },
     {
      "v": 21,
-     "text": "But I warned them. “Why are you camping by the wall?” I said. “Do it again, and I will use force against you!” From then on, the Sabbath saw no more of them."
+     "text": "I warned them, “Why are you spending the night by the wall? If you do this again, I will lay hands on you.” From then on they did not come on the Sabbath."
     },
     {
      "v": 22,
-     "text": "Then I ordered the Levites to make themselves clean and to come guard the gates. That way the Sabbath day would be kept holy. My God, remember me for this too. Show me mercy, because your faithful love is so great."
+     "text": "I told the Levites to purify themselves and come guard the gates to keep the Sabbath day holy. Remember me for this as well, my God, and spare me in keeping with your great faithful love."
     },
     {
      "v": 23,
-     "text": "I also found Jewish men in those days who had taken wives from Ashdod, Ammon, and Moab."
+     "text": "In those days I also saw that some Jews had married women from Ashdod, Ammon, and Moab."
     },
     {
      "v": 24,
-     "text": "Half of their children spoke the language of Ashdod or of some other people. Not one of them knew how to talk in Judah’s own language.{c}"
+     "text": "Half their children spoke the language of Ashdod and did not know how to speak the language of Judah. They spoke the languages of their respective peoples.{d}"
     },
     {
      "v": 25,
-     "text": "I argued with those men and called down curses on them. Some of them I struck, and I yanked hair from their heads. I had them take an oath in God’s name. “Your daughters must not become wives for their sons,” I said. “Do not take their daughters as wives for your sons or for yourselves."
+     "text": "I confronted them and cursed them. I struck some of the men and pulled out their hair. I made them swear by God, “You must not give your daughters to their sons or take their daughters for your sons or for yourselves.”"
     },
     {
      "v": 26,
-     "text": "Wasn’t this how Solomon, king of Israel, fell into sin? Of all the nations, not one had a king like him. God loved him and gave him the throne of all Israel. Yet even Solomon was led into sin by women from foreign lands!{d}"
+     "text": "Was it not because of such marriages that King Solomon of Israel sinned? Among the many nations there was no king like him. His God loved him and made him king over all Israel. Yet even he was led into sin by his foreign wives."
     },
     {
      "v": 27,
-     "text": "Now must we hear that you are doing this same terrible evil? Will you break faith with our God by taking foreign wives?”"
+     "text": "Should we then hear of you doing all this great wrong, acting unfaithfully toward our God by marrying foreign women?"
     },
     {
      "v": 28,
-     "text": "Eliashib the high priest had a grandson through his son Joiada. This grandson had become Sanballat the Horonite’s son-in-law. So I chased him away from me."
+     "text": "One of the sons of Joiada son of Eliashib the high priest was Sanballat the Horonite’s son-in-law, so I drove him away from me."
     },
     {
      "v": 29,
-     "text": "My God, remember them! They have made the priesthood unclean. They have broken the promise made with the priests and the Levites."
+     "text": "Remember them, my God, for defiling the priesthood and the covenant of the priesthood and the Levites."
     },
     {
      "v": 30,
-     "text": "So I made the priests and Levites clean, removing everything foreign. I gave them their duties, each man with his own job."
+     "text": "I purified them from everything foreign and assigned the priests and Levites their duties, each to his own work."
     },
     {
      "v": 31,
-     "text": "I also arranged for wood to be brought at set times and for the first part of the harvest. My God, remember me and be good to me."
+     "text": "I also made arrangements for the wood offering at appointed times and for the first produce. Remember me for good, my God."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "13:2",
-     "text": "See Deuteronomy 23:3-5 and Numbers 22-24."
+     "ref": "13:3",
+     "text": "The Hebrew expression denotes a mixed group or population; the verse does not specify the exact procedure or everyone affected."
     },
     {
      "m": "b",
-     "ref": "13:6",
-     "text": "This was 433-432 BC. The Persian king was also called the king of Babylon."
+     "ref": "13:4",
+     "text": "The Hebrew can describe a close association or a family connection. The verse does not specify the relationship."
     },
     {
      "m": "c",
-     "ref": "13:24",
-     "text": "The Hebrew says “Jewish,” meaning the language of Judah, which was Hebrew (see 2 Kings 18:26)."
+     "ref": "13:6",
+     "text": "The pinned Hebrew gives Artaxerxes the title ‘king of Babylon’ here, though elsewhere he is identified as king of Persia."
     },
     {
      "m": "d",
-     "ref": "13:26",
-     "text": "See 1 Kings 11:1-8."
+     "ref": "13:24",
+     "text": "The Hebrew identifies the language of Ashdod and those of other peoples and contrasts them with the language of Judah. The precise scope of ‘half’ is not made explicit."
     }
-   ],
-   "subheads": {
-    "1": "Keeping Foreigners Apart",
-    "4": "Tobiah Thrown Out",
-    "10": "Support for the Levites",
-    "15": "Guarding the Sabbath",
-    "23": "Marriages With Foreigners",
-    "30": "Nehemiah’s Last Changes"
-   }
+   ]
   }
  ]
 }
