@@ -2,7 +2,7 @@
  "id": "job",
  "name": "Job",
  "division": "Old Testament",
- "sourceNote": "Job reader 1–25: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 598 Hebrew source and reader coordinates match. The source workflow for reader chapters 26–42 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Job reader 1–30: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 719 Hebrew source and reader coordinates match. The source workflow for reader chapters 31–42 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "chapters": [
   {
    "n": 1,
@@ -3369,112 +3369,86 @@
    "paras": [
     1,
     2,
-    5
+    5,
+    7,
+    11,
+    14
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then Job replied:"
+     "text": "Job answered:"
     },
     {
      "v": 2,
-     "text": "“What a help you have been to someone with no strength!\nWhat a rescue for a worn-out arm!"
+     "text": "“How helpful you have been to the powerless!\nHow you have saved the arm that had no strength!"
     },
     {
      "v": 3,
-     "text": "What fine advice you gave to a man with no wisdom,\nand what wonderful insight{a} you showed!"
+     "text": "What counsel you have given one without wisdom!\nWhat abundance of insight you have made known!"
     },
     {
      "v": 4,
-     "text": "Who helped you find those words?\nWhose spirit spoke through you?"
+     "text": "Who was it you spoke to with those words?\nWhose breath came out of you?"
     },
     {
      "v": 5,
-     "text": "“The spirits of the dead{b} tremble\nunder the waters and all who live there."
+     "text": "The shades of the dead tremble\nbeneath the waters and their inhabitants.{a}"
     },
     {
      "v": 6,
-     "text": "The grave lies open in front of God,\nand Abaddon{c} has no cover."
+     "text": "Sheol lies naked before God,\nand the place of destruction has no covering."
     },
     {
      "v": 7,
-     "text": "He stretches the sky of the north over empty space.\nHe hangs the earth on nothing at all."
+     "text": "He stretches the north over the void\nand hangs the earth upon nothing."
     },
     {
      "v": 8,
-     "text": "He ties up the waters in his rain clouds,\nyet the clouds do not burst under the weight."
+     "text": "He wraps water in his clouds,\nyet the cloud does not burst under its weight."
     },
     {
      "v": 9,
-     "text": "He hides the round face of the moon{d}\nby pulling a cloud across it."
+     "text": "He covers the face of his throne,\nspreading his cloud over it.{b}"
     },
     {
      "v": 10,
-     "text": "He drew a circle on the face of the water,\nwhere light and darkness meet."
+     "text": "He has marked out a circle on the surface of the waters,\nwhere light reaches its boundary with darkness."
     },
     {
      "v": 11,
-     "text": "The pillars of heaven shake,\nstunned at his roar."
+     "text": "The pillars of heaven shake\nand are astounded at his rebuke."
     },
     {
      "v": 12,
-     "text": "With his power he calmed{e} the sea.\nWith his skill he crushed Rahab.{f}"
+     "text": "By his power he stilled the sea,\nand by his understanding he struck down Rahab.{c}"
     },
     {
      "v": 13,
-     "text": "His breath cleared the skies,{g}\nand his hand pierced the fleeing snake.{h}"
+     "text": "By his breath the heavens became clear;\nhis hand wounded the fleeing serpent."
     },
     {
      "v": 14,
-     "text": "These are only the edges of his work.\nHow small a whisper of him we hear!\nWho can grasp the thunder of his great power?”"
+     "text": "And these are only the edges of his ways!\nWhat a mere whisper we hear of him!\nWho can understand the thunder of his power?”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "26:3",
-     "text": "The Hebrew word is the same as in 5:12."
+     "ref": "26:5",
+     "text": "Hebrew Rephaim here refers to the shades of the dead. The line places them beneath the waters and their inhabitants; it does not identify those inhabitants."
     },
     {
      "m": "b",
-     "ref": "26:5",
-     "text": "Original: “Rephaim,” the shades of the dead. The Septuagint says “Will giants be born under the water?”"
+     "ref": "26:9",
+     "text": "The Hebrew noun can be taken as throne or, under another reading, the full moon. The line does not say ‘his’ before the noun; the cloud belongs to him."
     },
     {
      "m": "c",
-     "ref": "26:6",
-     "text": "Abaddon means “destruction.” It is a poetic name for the place of the dead (see 28:22; 31:12; Revelation 9:11)."
-    },
-    {
-     "m": "d",
-     "ref": "26:9",
-     "text": "Or “his throne.” The Hebrew words for “throne” and “full moon” are spelled alike."
-    },
-    {
-     "m": "e",
      "ref": "26:12",
-     "text": "Or “stirred up.”"
-    },
-    {
-     "m": "f",
-     "ref": "26:12",
-     "text": "Rahab was a sea monster in old stories, a picture of chaos. See the note at 9:13. The Septuagint says “by his wisdom the great sea animal was overthrown.”"
-    },
-    {
-     "m": "g",
-     "ref": "26:13",
-     "text": "The Hebrew word is found only here. It may mean “fair” or “clear.”"
-    },
-    {
-     "m": "h",
-     "ref": "26:13",
-     "text": "Or “the gliding snake,” as in Isaiah 27:1, where it describes Leviathan. The Septuagint says “by his command he killed the rebel dragon.”"
+     "text": "The sea verb can be read as quieting or stirring up. Rahab is the chaos figure also named in 9:13, not the woman in Joshua."
     }
-   ],
-   "subheads": {
-    "1": "Job Mocks Their Help",
-    "5": "God’s Great Power"
-   }
+   ]
   },
   {
    "n": 27,
@@ -3482,689 +3456,596 @@
     1,
     2,
     7,
-    13
+    11,
+    13,
+    19
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Job spoke again in a poem{a} and said:"
+     "text": "Job went on with his discourse:"
     },
     {
      "v": 2,
-     "text": "“I swear by God, who is alive and who took away my rights,\nand by Shaddai, who has filled my soul with bitterness:"
+     "text": "“As surely as God lives, who has taken away my justice,\nas surely as the Almighty lives, who has made my life bitter,"
     },
     {
      "v": 3,
-     "text": "for as long as there is breath in me,\nand God’s spirit stays in my nostrils,"
+     "text": "as long as my breath is still in me\nand the breath of God is in my nostrils,"
     },
     {
      "v": 4,
-     "text": "my lips will speak nothing false.\nMy tongue will not whisper a lie."
+     "text": "my lips will not speak injustice,\nand my tongue will not utter deceit."
     },
     {
      "v": 5,
-     "text": "Never will I say that you are right.\nUntil my last breath I will hold on to my honesty."
+     "text": "Far be it from me to say you are right!\nUntil I die, I will not give up my integrity."
     },
     {
      "v": 6,
-     "text": "I will keep my goodness and never let it go.\nMy heart will not blame me for any day of my life."
+     "text": "I hold fast to my righteousness and will not let it go.\nMy heart reproaches me for none of my days."
     },
     {
      "v": 7,
-     "text": "“May my enemy be treated as the wicked are,\nand my attacker as the unjust."
+     "text": "May my enemy be as the wicked,\nmy adversary as one who does wrong."
     },
     {
      "v": 8,
-     "text": "What hope do the godless have when their lives are cut off,\nwhen God takes away their breath?"
+     "text": "For what hope has the godless when he is cut off,\nwhen God takes away his life?{a}"
     },
     {
      "v": 9,
-     "text": "Will God listen to their cry\nwhen trouble comes down on them?"
+     "text": "Will God hear his cry\nwhen trouble comes upon him?"
     },
     {
      "v": 10,
-     "text": "Will they find joy in Shaddai?\nWill they call on God at every hour?"
+     "text": "Will he delight in the Almighty?\nWill he call upon God at all times?"
     },
     {
      "v": 11,
-     "text": "“Let me teach you about God’s hand.\nI will not hold back what Shaddai does."
+     "text": "I will teach you about the hand of God;\nwhat belongs to the Almighty I will not conceal."
     },
     {
      "v": 12,
-     "text": "All of you have seen it yourselves.\nWhy, then, is your talk so empty?"
+     "text": "Look, all of you have seen it for yourselves.\nWhy, then, do you go on talking such emptiness?"
     },
     {
      "v": 13,
-     "text": "“This is what God hands the wicked man,{b}\nthe share that cruel people get from Shaddai:"
+     "text": "This is the portion of the wicked person with God,\nthe inheritance ruthless people receive from the Almighty:"
     },
     {
      "v": 14,
-     "text": "If he has many sons, they are marked for the sword,\nand his children will never have enough bread."
+     "text": "If his children multiply, the sword awaits them,\nand his offspring will not get enough bread."
     },
     {
      "v": 15,
-     "text": "Those who outlive him will be buried by disease,{c}\nand their widows will not mourn."
+     "text": "Those who are left will be buried by death,\nand their widows will not weep.{b}"
     },
     {
      "v": 16,
-     "text": "He may pile up silver like dirt\nand stock clothes like clay."
+     "text": "Though he piles up silver like dust\nand stores up clothing like heaps of clay,"
     },
     {
      "v": 17,
-     "text": "He can stock them, but good people will wear them,\nand innocent people will share the silver."
+     "text": "he may pile it up, but the righteous will wear it,\nand the innocent will divide the silver."
     },
     {
      "v": 18,
-     "text": "The house he builds is as frail as a moth’s cocoon,{d}\nlike a hut a guard puts up."
+     "text": "He builds his house like a moth,\nlike a shelter a watchman makes.{c}"
     },
     {
      "v": 19,
-     "text": "He goes to bed rich, but he is never gathered to his family.{e}\nThen he opens his eyes, and it is all gone."
+     "text": "He lies down rich, but it will not be gathered up;\nhe opens his eyes, and it is gone.{d}"
     },
     {
      "v": 20,
-     "text": "Terrors flood over him like waters.\nA storm wind snatches him in the night."
+     "text": "Terrors overtake him like floodwaters;\na storm sweeps him away in the night."
     },
     {
      "v": 21,
-     "text": "A scorching wind lifts him up and carries him off.\nIt sweeps him away from his home."
+     "text": "The east wind lifts him, and he goes;\nit sweeps him from his place."
     },
     {
      "v": 22,
-     "text": "It hurls itself at him{f} with no pity.\nHe runs headlong to escape it."
+     "text": "It hurls itself at him without pity,\nand he flees desperately from its power.{e}"
     },
     {
      "v": 23,
-     "text": "It claps its hands at him\nand whistles him out of his place.”"
+     "text": "It claps its hands at him\nand hisses him out of his place.”{f}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "27:1",
-     "text": "The Hebrew word mashal means a saying, a story, or a poem. See also 29:1."
+     "ref": "27:8",
+     "text": "The first verb is difficult; ‘when he is cut off’ takes it as a reference to his end. ‘When he gains’ is another reading, in contrast with God taking his life."
     },
     {
      "m": "b",
-     "ref": "27:13",
-     "text": "Many scholars think 27:13–23 belongs to the missing third speech of Zophar, since it repeats what the friends teach about the wicked. See the note at 24:1 and compare 20:29."
+     "ref": "27:15",
+     "text": "The Hebrew says ‘by/in death.’ This may point particularly to pestilence, but no specific cause is named in the wording adopted here."
     },
     {
      "m": "c",
-     "ref": "27:15",
-     "text": "Original: “by death,” probably a plague. Compare Jeremiah 15:2."
+     "ref": "27:18",
+     "text": "The comparison is literally ‘like a moth.’ The exact kind of structure evoked by the comparison is not named."
     },
     {
      "m": "d",
-     "ref": "27:18",
-     "text": "Hebrew “moth.” Some read “spider.” Compare 8:14. The Septuagint says “like moths and like a spider’s web.”"
+     "ref": "27:19",
+     "text": "Hebrew ‘he will not be gathered’ can refer to the rich man not being gathered in burial, or to what he has no longer being gathered to him. The final ‘is gone’ can refer to him or to his wealth."
     },
     {
      "m": "e",
-     "ref": "27:19",
-     "text": "Or, with the Septuagint and the Syriac, “he will do so no more.”"
+     "ref": "27:22",
+     "text": "The Hebrew does not name the subject of ‘hurls.’ The east wind from verse 21 supplies the subject in this rendering; God is another possible reading."
     },
     {
      "m": "f",
-     "ref": "27:22",
-     "text": "Or “God hurls at him.”"
+     "ref": "27:23",
+     "text": "The Hebrew does not explicitly identify the one clapping and hissing. The wind can be personified, or unnamed onlookers may be scornfully sending him away."
     }
-   ],
-   "subheads": {
-    "1": "Job Holds to His Honesty",
-    "7": "The Wicked Man’s End",
-    "13": "What God Gives the Cruel"
-   }
+   ]
   },
   {
    "n": 28,
    "paras": [
     1,
+    3,
+    7,
+    9,
     12,
-    20
+    15,
+    20,
+    23,
+    27
    ],
    "verses": [
     {
      "v": 1,
-     "text": "“There is a mine{a} for silver,\nand a place where gold is refined."
+     "text": "“Silver has a place where it is mined,\nand gold has a place where it is refined.{a}"
     },
     {
      "v": 2,
-     "text": "Iron comes out of the soil,\nand rock is melted down into copper."
+     "text": "Iron is taken from the ground,\nand copper is smelted from stone."
     },
     {
      "v": 3,
-     "text": "People push back the darkness.\nThey search to the farthest limits\nfor ore in the black depths."
+     "text": "A miner puts an end to darkness\nand searches to the farthest limit\nfor ore in gloom and deep shadow."
     },
     {
      "v": 4,
-     "text": "They cut a shaft far from where anyone lives.{b}\nNo foot has been near.\nThey dangle far from people and swing back and forth."
+     "text": "He opens a shaft away from where people live.\nForgotten by passing feet,\nminers hang and sway far from other people.{b}"
     },
     {
      "v": 5,
-     "text": "The earth above gives food,\nbut below it is torn up as if by fire."
+     "text": "Food comes from the surface of the earth,\nbut below it the ground is overturned as if by fire."
     },
     {
      "v": 6,
-     "text": "Its rocks hold sapphires,{c}\nand its dust holds gold."
+     "text": "Its rocks are a source of sapphire,\nand its dust holds gold.{c}"
     },
     {
      "v": 7,
-     "text": "No hunting bird knows that path.\nNo falcon{d} has ever seen it."
+     "text": "No bird of prey knows that path;\nno falcon’s eye has seen it."
     },
     {
      "v": 8,
-     "text": "Stately animals{e} have never stepped on it.\nNo lion has ever stalked that way."
+     "text": "Proud beasts have never trodden it,\nnor has a lion passed that way."
     },
     {
      "v": 9,
-     "text": "Workers strike the hard rock.\nThey flip mountains over from their roots."
+     "text": "A miner lays a hand on the flint\nand overturns mountains at their roots."
     },
     {
      "v": 10,
-     "text": "They cut tunnels through the stone,\nand their eyes spot every treasure."
+     "text": "He cuts channels through the rock,\nand his eyes see every precious thing."
     },
     {
      "v": 11,
-     "text": "They block the streams from trickling.\nThey drag hidden things into the light."
+     "text": "He dams the trickle of streams\nand brings what is hidden out into the light.{d}"
     },
     {
      "v": 12,
-     "text": "“But where does wisdom come from?\nWhere is the home of understanding?"
+     "text": "But where can wisdom be found?\nWhere is the place of understanding?"
     },
     {
      "v": 13,
-     "text": "No human knows the price of it,{f}\nand it cannot be found in the land of the living."
+     "text": "Mortals do not know its value,\nand it is not found in the land of the living."
     },
     {
      "v": 14,
-     "text": "The ocean depths report, ‘It is not here.’\nThe sea reports, ‘It is not with me.’"
+     "text": "The deep says, ‘It is not in me,’\nand the sea says, ‘It is not with me.’"
     },
     {
      "v": 15,
-     "text": "Pure gold{g} cannot buy it.\nNo amount of silver can pay for it."
+     "text": "Pure gold cannot be given for it,\nnor can silver be weighed out as its price."
     },
     {
      "v": 16,
-     "text": "It is worth more than gold from Ophir,\nmore than precious onyx{h} or sapphire."
+     "text": "No gold of Ophir can buy it,\nnor precious onyx or sapphire."
     },
     {
      "v": 17,
-     "text": "Gold and glass{i} cannot match it.\nFine gold jars cannot trade for it."
+     "text": "Gold and glass cannot match it,\nnor can it be exchanged for vessels of fine gold."
     },
     {
      "v": 18,
-     "text": "Coral and crystal{j} are not worth a mention.\nOwning wisdom is worth more than pearls.{k}"
+     "text": "Coral and crystal are not worth mentioning;\nthe price of wisdom is above pearls."
     },
     {
      "v": 19,
-     "text": "Topaz{l} from Cush{m} cannot compare.\nRefined gold cannot pay for it."
+     "text": "The topaz of Cush cannot match it,\nnor can pure gold buy it."
     },
     {
      "v": 20,
-     "text": "“Then where does wisdom come from?\nWhere is the home of understanding?"
+     "text": "Where, then, does wisdom come from?\nWhere is the place of understanding?"
     },
     {
      "v": 21,
-     "text": "It is hidden from the eyes of everything alive.\nEven the birds of the sky cannot see it."
+     "text": "It is hidden from the eyes of every living thing\nand was concealed from the birds of the sky."
     },
     {
      "v": 22,
-     "text": "Abaddon and Death say,\n‘We have only heard a rumor of it.’"
+     "text": "Destruction and Death say,\n‘Our ears have heard a rumor of it.’"
     },
     {
      "v": 23,
-     "text": "God understands the way to it.\nHe alone knows where it lives."
+     "text": "God understands the way to it,\nand he knows its place."
     },
     {
      "v": 24,
-     "text": "He looks to the ends of the earth\nand sees everything under the sky."
+     "text": "For he looks to the ends of the earth\nand sees everything under the heavens."
     },
     {
      "v": 25,
-     "text": "When he gave the wind its weight\nand measured out the water,"
+     "text": "When he gave the wind its weight\nand measured out the waters,"
     },
     {
      "v": 26,
-     "text": "when he made a law for the rain\nand charted the route of the lightning,"
+     "text": "when he set a rule for the rain\nand a path for the thunderbolt,"
     },
     {
      "v": 27,
-     "text": "then he saw wisdom and spoke of it.\nHe set it up and tested it."
+     "text": "then he saw wisdom and took its measure;\nhe established it and searched it out.{e}"
     },
     {
      "v": 28,
-     "text": "And he told human beings,\n‘Respect for the Lord{n} is wisdom,\nand turning away from evil is understanding.’”"
+     "text": "And he told humanity, ‘Reverence for the Lord is wisdom,\nand turning away from evil is understanding.’”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "28:1",
-     "text": "The Hebrew word means “a place of going out,” that is, a mine."
+     "text": "The Hebrew gives no new named speaker at the start of this poem. It stands between two stretches of Job’s speech; some readers understand it as the narrator’s reflection."
     },
     {
      "m": "b",
      "ref": "28:4",
-     "text": "The Hebrew of this verse is hard to read. It seems to describe miners lowered into a shaft on ropes."
+     "text": "This is a difficult mining image. The first Hebrew word for the opening can mean a channel or ravine; the poem seems to picture workers suspended away from ordinary foot traffic."
     },
     {
      "m": "c",
      "ref": "28:6",
-     "text": "The Hebrew word is probably lapis lazuli rather than the sapphire we know today. It appears again in verse 16."
+     "text": "The Hebrew gem name is rendered ‘sapphire’ here, as in verse 16; it may refer to a stone like lapis lazuli rather than the modern mineral called sapphire."
     },
     {
      "m": "d",
-     "ref": "28:7",
-     "text": "The Hebrew word names a bird of prey. It may be a falcon or a kite."
+     "ref": "28:11",
+     "text": "Hebrew ‘from the weeping of rivers.’ The image is of stopping or controlling the flow; the exact means is not given."
     },
     {
      "m": "e",
-     "ref": "28:8",
-     "text": "Original: “sons of pride,” perhaps big wild beasts. The phrase is found only here and in 41:34."
-    },
-    {
-     "m": "f",
-     "ref": "28:13",
-     "text": "The Septuagint says “its way.”"
-    },
-    {
-     "m": "g",
-     "ref": "28:15",
-     "text": "The Hebrew word is rare. It may mean “closed” (refined) gold."
-    },
-    {
-     "m": "h",
-     "ref": "28:16",
-     "text": "The Hebrew name of this stone is uncertain. Onyx, carnelian, or lapis lazuli have been suggested. The names of the precious stones in this passage cannot be known for sure. The Septuagint says “gold of Sophir, with precious onyx and sapphire.”"
-    },
-    {
-     "m": "i",
-     "ref": "28:17",
-     "text": "The Hebrew word is found only here. It probably means glass, which was costly then. The Septuagint says “crystal.”"
-    },
-    {
-     "m": "j",
-     "ref": "28:18",
-     "text": "The Hebrew names are both uncertain. They may mean coral and crystal (or jasper). The Septuagint says “coral and fine pearl.”"
-    },
-    {
-     "m": "k",
-     "ref": "28:18",
-     "text": "The Hebrew word may mean pearls, red coral, or rubies. This is uncertain."
-    },
-    {
-     "m": "l",
-     "ref": "28:19",
-     "text": "The Hebrew word is probably topaz or peridot, which came from an island in the Red Sea. The Septuagint says “the topaz of Ethiopia.”"
-    },
-    {
-     "m": "m",
-     "ref": "28:19",
-     "text": "That is, the upper Nile region."
-    },
-    {
-     "m": "n",
-     "ref": "28:28",
-     "text": "Hebrew Adonai, “Lord.” It is the only time it is used in Job. Some Hebrew copies are said to read Yahweh."
+     "ref": "28:27",
+     "text": "The Hebrew verb can mean count, recount, or declare. This reading takes it in the sense of assessing wisdom."
     }
-   ],
-   "subheads": {
-    "1": "Digging for Treasure",
-    "12": "But Where Is Wisdom?",
-    "20": "The Fear of the Lord"
-   }
+   ]
   },
   {
    "n": 29,
    "paras": [
     1,
     2,
+    7,
+    11,
+    14,
     18,
-    21
-   ],
-   "verses": [
-    {
-     "v": 1,
-     "text": "Job spoke again in a poem and said:"
-    },
-    {
-     "v": 2,
-     "text": "“How I wish I could go back to the months of long ago,\nto the days when God looked after me,"
-    },
-    {
-     "v": 3,
-     "text": "when his lamp shone over my head,\nand his light guided me through the dark,"
-    },
-    {
-     "v": 4,
-     "text": "when I was in the autumn of my life,{a}\nand God’s friendship{b} blessed my tent,"
-    },
-    {
-     "v": 5,
-     "text": "when Shaddai was still close by,\nand my children{c} gathered around me,"
-    },
-    {
-     "v": 6,
-     "text": "when cream washed my feet,\nand rivers of olive oil flowed for me out of the rock!"
-    },
-    {
-     "v": 7,
-     "text": "Whenever I walked to the town gate\nand took my chair in the open square,"
-    },
-    {
-     "v": 8,
-     "text": "Young men saw me and stepped aside.\nOld men stood up."
-    },
-    {
-     "v": 9,
-     "text": "Leaders went silent\nand pressed their hands to their mouths."
-    },
-    {
-     "v": 10,
-     "text": "Nobles hushed their voices,\nand their tongues stuck to the roofs of their mouths."
-    },
-    {
-     "v": 11,
-     "text": "Whoever heard me called me happy.\nWhoever saw me gave a good report of me."
-    },
-    {
-     "v": 12,
-     "text": "I saved the poor from their cries for help,\nand orphans who had nobody on their side."
-    },
-    {
-     "v": 13,
-     "text": "A dying man blessed me.\nI made a widow’s heart sing for joy."
-    },
-    {
-     "v": 14,
-     "text": "I wore justice like a coat.\nMy fairness was my cloak and my turban."
-    },
-    {
-     "v": 15,
-     "text": "To the blind I was eyes,\nand to the lame I was feet."
-    },
-    {
-     "v": 16,
-     "text": "I was a father to the needy.\nI looked into the lawsuits of strangers."
-    },
-    {
-     "v": 17,
-     "text": "I smashed the teeth of the cruel\nand pulled their victims out of their jaws."
-    },
-    {
-     "v": 18,
-     "text": "“I thought, ‘I will die in my own nest,\nand I will have as many days as there are grains of sand.{d}"
-    },
-    {
-     "v": 19,
-     "text": "My roots reach down to water,\nand dew rests on my branches all night."
-    },
-    {
-     "v": 20,
-     "text": "My honor stays fresh with me,\nand my bow is strong in my hand.’"
-    },
-    {
-     "v": 21,
-     "text": "“They listened to me and held their breath,\nand they waited in silence for my advice."
-    },
-    {
-     "v": 22,
-     "text": "After I spoke, no one spoke again.\nMy words fell on them like drops."
-    },
-    {
-     "v": 23,
-     "text": "They waited for me the way they wait for rain.\nThey opened their mouths wide for spring showers."
-    },
-    {
-     "v": 24,
-     "text": "When they had lost hope, I smiled at them,\nand they never let my good mood fade.{e}"
-    },
-    {
-     "v": 25,
-     "text": "I picked the path for them and sat at the head.\nI lived like a king in the midst of his army,\nlike one who comforts those in grief.”"
-    }
-   ],
-   "notes": [
-    {
-     "m": "a",
-     "ref": "29:4",
-     "text": "Original: “the days of my autumn,” that is, the full harvest time of my life."
-    },
-    {
-     "m": "b",
-     "ref": "29:4",
-     "text": "The Hebrew word means “council” or “close friendship.” Some read “when God protected my tent.”"
-    },
-    {
-     "m": "c",
-     "ref": "29:5",
-     "text": "Or “my young men.”"
-    },
-    {
-     "m": "d",
-     "ref": "29:18",
-     "text": "Or “as the phoenix.” The Hebrew word for “sand” was taken by some ancient Jewish teachers as the name of the long-lived phoenix. The Septuagint says “like the trunk of a palm tree.”"
-    },
-    {
-     "m": "e",
-     "ref": "29:24",
-     "text": "The Hebrew of this verse is uncertain."
-    }
-   ],
-   "subheads": {
-    "1": "The Good Old Days",
-    "18": "Once I Expected a Long Life",
-    "21": "People Waited for My Advice"
-   }
-  },
-  {
-   "n": 30,
-   "paras": [
-    1,
-    9,
-    16,
+    21,
     24
    ],
    "verses": [
     {
      "v": 1,
-     "text": "“But now I am laughed at\nby men younger than I am,\nmen whose fathers I would not have trusted\nto work with my sheepdogs."
+     "text": "Job went on with his discourse:"
     },
     {
      "v": 2,
-     "text": "What use was their strength to me?\nTheir energy{a} had long since died."
+     "text": "“If only I could be as I was in months past,\nin the days when God watched over me!"
     },
     {
      "v": 3,
-     "text": "Hunger and want had made them skin and bone.\nThey chewed on dry ground,\nin the dark{b} of wasteland and ruin."
+     "text": "His lamp shone over my head,\nand by its light I walked through darkness."
     },
     {
      "v": 4,
-     "text": "They picked salty leaves{c} from the shrubs.\nThey ate roots of the broom bush.{d}"
+     "text": "Those were the days of my prime,\nwhen God’s friendship rested over my tent,"
     },
     {
      "v": 5,
-     "text": "The community drove them out.\nPeople yelled after them as one yells after a thief."
+     "text": "when the Almighty was still with me\nand my children were around me,"
     },
     {
      "v": 6,
-     "text": "They had to live in dry stream cuts,\nin holes in the ground and in the rocks."
+     "text": "when my paths were washed in cream\nand the rock poured out streams of oil for me."
     },
     {
      "v": 7,
-     "text": "They cried out like donkeys among the bushes.\nThey huddled together under the weeds.{e}"
+     "text": "When I went to the city gate\nand took my seat in the public square,"
     },
     {
      "v": 8,
-     "text": "They were foolish people with no name,\nthrown out of the land with whips."
+     "text": "young men saw me and withdrew,\nand the aged rose and remained standing."
     },
     {
      "v": 9,
-     "text": "“And now I am the subject of their songs.\nMy name has become a joke to them."
+     "text": "Officials stopped talking\nand put their hands over their mouths."
     },
     {
      "v": 10,
-     "text": "They hate me and stay far away.\nThey do not even hold back from spitting in my face."
+     "text": "The voices of nobles fell silent,\nand their tongues stuck to the roofs of their mouths."
     },
     {
      "v": 11,
-     "text": "Because God{f} has cut my bowstring and put me down,\nthey have thrown off all restraint around me."
+     "text": "The ear that heard me called me blessed;\nthe eye that saw me testified for me."
     },
     {
      "v": 12,
-     "text": "On my right side a mob{g} rises up.\nThey knock my feet out from under me\nand build ramps of ruin against me."
+     "text": "For I rescued the poor who cried for help\nand the fatherless child who had no helper."
     },
     {
      "v": 13,
-     "text": "They tear up my road.\nThey help my disaster along,\nand no one stops them.{h}"
+     "text": "The blessing of the one who was perishing came upon me,\nand I made the widow’s heart sing."
     },
     {
      "v": 14,
-     "text": "They pour in as through a wide hole in a wall.\nThey roll in over the rubble."
+     "text": "I put on righteousness, and it clothed me;\njustice was my robe and my turban."
     },
     {
      "v": 15,
-     "text": "Terrors are turned loose on me.\nMy dignity is blown off like it was chaff,\nand my safety has drifted by like a cloud."
+     "text": "I was eyes to the blind\nand feet to those who could not walk."
     },
     {
      "v": 16,
-     "text": "“Now my life drains out of me.\nDays of suffering have seized me."
+     "text": "I was a father to the needy,\nand I looked into the case of someone I did not know."
     },
     {
      "v": 17,
-     "text": "At night my bones ache, as if pierced,\nand the gnawing pain never rests."
+     "text": "I broke the jaws of the unjust\nand pulled the prey from his teeth."
     },
     {
      "v": 18,
-     "text": "God grabs my clothes with great force,{i}\nand chokes me by my collar."
+     "text": "I thought, ‘I will die in my own nest\nand make my days as numerous as the grains of sand.{a}"
     },
     {
      "v": 19,
-     "text": "He has flung me into the muck.\nI look like dust and ashes."
+     "text": "My roots are open to the water,\nand dew will spend the night on my branches."
     },
     {
      "v": 20,
-     "text": "I cry to you, God, and you give no answer.\nI rise to my feet, and you just stare.{j}"
+     "text": "My honor will stay fresh with me,\nand my bow will be renewed in my hand.’"
     },
     {
      "v": 21,
-     "text": "You have become hard-hearted toward me.\nYou strike me with the full force of your hand."
+     "text": "They listened to me and waited.\nThey were silent for my counsel."
     },
     {
      "v": 22,
-     "text": "You lift me onto the wind and make me ride it,\nthen dissolve me in the storm’s roar.{k}"
+     "text": "After I spoke, they did not speak again;\nmy words fell on them like gentle drops."
     },
     {
      "v": 23,
-     "text": "I know you will send me to my death,\nto the house set aside for everyone alive."
+     "text": "They waited for me as for rain\nand opened their mouths as for the late rains."
     },
     {
      "v": 24,
-     "text": "“Surely no one in a collapsing building refuses to reach out a hand,\nor cries for help when disaster comes.{l}"
+     "text": "When I smiled at them, they could hardly believe it;\nthey did not let the light of my face fall.{b}"
     },
     {
      "v": 25,
-     "text": "Did I not weep for people in hard times?\nDid my heart not ache for the poor?"
-    },
-    {
-     "v": 26,
-     "text": "I hoped for good, and evil came.\nI waited for light, and darkness came."
-    },
-    {
-     "v": 27,
-     "text": "My insides churn and will not settle.\nDays of suffering meet me head on."
-    },
-    {
-     "v": 28,
-     "text": "I wander about in black, though the sun did not burn me.\nI get up in the assembly and shout for help."
-    },
-    {
-     "v": 29,
-     "text": "I have become a brother of jackals\nand a friend of ostriches.{m}"
-    },
-    {
-     "v": 30,
-     "text": "My skin turns black and peels off.\nMy bones burn with fever."
-    },
-    {
-     "v": 31,
-     "text": "My harp plays only sad songs,\nand my flute plays the sound of weeping.”"
+     "text": "I chose the way for them and sat at the head.\nI lived like a king among his troops,\nlike one comforting mourners."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "30:2",
-     "text": "The Hebrew word is the same as in 5:26."
+     "ref": "29:18",
+     "text": "The Hebrew can suggest sand or a creature given a long life in tradition. Read as sand, the line emphasizes the great number of days."
     },
     {
      "m": "b",
+     "ref": "29:24",
+     "text": "The wording is terse. The second line can refer to keeping Job’s face bright or not dismissing the encouragement of his expression."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "paras": [
+    1,
+    3,
+    5,
+    9,
+    11,
+    15,
+    19,
+    24,
+    27,
+    29
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "“But now people younger than I am laugh at me,\npeople whose fathers I refused to put with the dogs that guard my flock."
+    },
+    {
+     "v": 2,
+     "text": "What use was the strength of their hands to me?\nTheir vigor had failed them."
+    },
+    {
+     "v": 3,
+     "text": "Gaunt with want and hunger,\nthey gnawed at the dry land,\nat what was long desolate and waste.{a}"
+    },
+    {
+     "v": 4,
+     "text": "They picked saltwort among the bushes,\nand broom roots were their food."
+    },
+    {
+     "v": 5,
+     "text": "They were driven from the community;\npeople shouted after them as after a thief."
+    },
+    {
+     "v": 6,
+     "text": "They lived in the gullies of streams,\nin holes in the ground and among the rocks."
+    },
+    {
+     "v": 7,
+     "text": "Among the bushes they brayed;\nunder the nettles they huddled together."
+    },
+    {
+     "v": 8,
+     "text": "Children of fools, children without a name,\nthey were driven out of the land."
+    },
+    {
+     "v": 9,
+     "text": "But now I have become the song they sing in mockery;\nI have become their byword."
+    },
+    {
+     "v": 10,
+     "text": "They despise me and keep their distance;\nthey do not spare me the spit in my face."
+    },
+    {
+     "v": 11,
+     "text": "Because God has loosened my bowstring and humbled me,\nthey throw off restraint in my presence.{b}"
+    },
+    {
+     "v": 12,
+     "text": "A rabble rises at my right.\nThey shove my feet aside\nand raise their roads of ruin against me."
+    },
+    {
+     "v": 13,
+     "text": "They tear up my path and further my ruin,\nwith no one to help them.{c}"
+    },
+    {
+     "v": 14,
+     "text": "They come as through a wide breach;\namid the crash they roll in."
+    },
+    {
+     "v": 15,
+     "text": "Terrors close in on me.\nMy dignity is chased away as by wind,\nand my well-being passes like a cloud."
+    },
+    {
+     "v": 16,
+     "text": "And now my life pours out within me;\ndays of suffering have seized me."
+    },
+    {
+     "v": 17,
+     "text": "At night my bones are gnawed within me,\nand the pain that gnaws at me never rests."
+    },
+    {
+     "v": 18,
+     "text": "With great force my clothing is distorted;\nit binds me tight like the neck of my tunic.{d}"
+    },
+    {
+     "v": 19,
+     "text": "He has thrown me into the mud,\nand I have become like dust and ashes."
+    },
+    {
+     "v": 20,
+     "text": "I cry to you, and you do not answer me.\nI stand, and you look at me."
+    },
+    {
+     "v": 21,
+     "text": "You have turned cruel toward me;\nwith the strength of your hand you turn on me."
+    },
+    {
+     "v": 22,
+     "text": "You lift me up and make me ride the wind;\nyou dissolve me in the storm.{e}"
+    },
+    {
+     "v": 23,
+     "text": "For I know you will bring me back to death,\nto the house appointed for every living thing."
+    },
+    {
+     "v": 24,
+     "text": "Surely one does not strike at someone already ruined\nwhen that person cries for help in disaster.{f}"
+    },
+    {
+     "v": 25,
+     "text": "Did I not weep for the one having a hard day?\nDid I not grieve for the poor?"
+    },
+    {
+     "v": 26,
+     "text": "But when I hoped for good, evil came;\nwhen I waited for light, gloom arrived."
+    },
+    {
+     "v": 27,
+     "text": "My insides churn and do not quiet down;\ndays of suffering have come to meet me."
+    },
+    {
+     "v": 28,
+     "text": "I go about darkened, though not by the sun;\nI stand up in the assembly and cry for help.{g}"
+    },
+    {
+     "v": 29,
+     "text": "I have become a brother to jackals,\na companion to ostriches."
+    },
+    {
+     "v": 30,
+     "text": "My skin grows dark and peels away,\nand my bones burn with heat."
+    },
+    {
+     "v": 31,
+     "text": "My lyre has turned to mourning,\nand my pipe to the sound of weeping.”"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
      "ref": "30:3",
-     "text": "The Hebrew word usually means “yesterday.” Here it may mean “gloom” or “at night.” The Hebrew of this verse is uncertain."
+     "text": "The Hebrew here is difficult. The phrase may picture people gnawing the dry ground or fleeing into it; the time word can suggest earlier desolation or nighttime."
+    },
+    {
+     "m": "b",
+     "ref": "30:11",
+     "text": "The Hebrew margin reads ‘my cord,’ followed here; the written reading is ‘his cord.’ The cord can be pictured as a bowstring or more generally as the bond of Job’s former strength."
     },
     {
      "m": "c",
-     "ref": "30:4",
-     "text": "The Hebrew word is found only here. It probably means saltbush, a salty plant the very poor ate. This is uncertain."
+     "ref": "30:13",
+     "text": "The Hebrew ends ‘no helper for them.’ It may mean they further Job’s ruin without help; some take the phrase as saying that Job has no helper against them."
     },
     {
      "m": "d",
-     "ref": "30:4",
-     "text": "The white broom is a desert shrub with bitter roots. Perhaps the roots were burned for warmth instead of eaten."
+     "ref": "30:18",
+     "text": "The first verb can suggest the garment changing shape, or a firm grasp on it. The Hebrew leaves the one exerting the force unnamed."
     },
     {
      "m": "e",
-     "ref": "30:7",
-     "text": "The Hebrew word is uncertain. It may mean nettles, wild peas, or wild mustard."
+     "ref": "30:22",
+     "text": "The final Hebrew expression is difficult. ‘Storm’ reads it in parallel with the wind; another reading sees Job’s well-being dissolving."
     },
     {
      "m": "f",
-     "ref": "30:11",
-     "text": "Original: “he.” The written Hebrew says “I,” but scribes read “he,” meaning God."
+     "ref": "30:24",
+     "text": "This verse is exceptionally compressed. It may appeal to ordinary mercy toward a ruined person who cries out, or have Job asking whether he is entitled to reach out and call for help."
     },
     {
      "m": "g",
-     "ref": "30:12",
-     "text": "The Hebrew word is found only here. It may mean “brood” or “mob.”"
-    },
-    {
-     "m": "h",
-     "ref": "30:13",
-     "text": "Or “with no one to hold them back.” The Hebrew is uncertain."
-    },
-    {
-     "m": "i",
-     "ref": "30:18",
-     "text": "This follows the Septuagint. The Hebrew says “my clothing changes shape.” The verse is uncertain."
-    },
-    {
-     "m": "j",
-     "ref": "30:20",
-     "text": "This follows the Hebrew. One Hebrew copy and the Latin are said to read “you do not look at me.”"
-    },
-    {
-     "m": "k",
-     "ref": "30:22",
-     "text": "The Hebrew has two different readings of the last word. The line is uncertain."
-    },
-    {
-     "m": "l",
-     "ref": "30:24",
-     "text": "The Hebrew of this verse is uncertain."
-    },
-    {
-     "m": "m",
-     "ref": "30:29",
-     "text": "Hebrew “daughters of the ostrich.” Some think this means owls. Jackals and ostriches both make sad cries. The Septuagint says “a brother of sea monsters and a friend of ostriches.”"
+     "ref": "30:28",
+     "text": "The first line can refer to looking physically darkened or to going about in mourning ‘without sun.’ The second names his public cry for help."
     }
-   ],
-   "subheads": {
-    "1": "From Honor to Disgrace",
-    "9": "Mocked by Outcasts",
-    "16": "God Seems Cruel",
-    "24": "A Brother to Jackals"
-   }
+   ]
   },
   {
    "n": 31,
