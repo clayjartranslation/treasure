@@ -1,0 +1,559 @@
+{
+ "id": "2-chronicles",
+ "name": "2 Chronicles",
+ "division": "Old Testament",
+ "sourceNote": "2 Chronicles reader 1–5: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. Other source and reader coordinates agree within this batch.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "1:1–17",
+    "reader": "1:1–17",
+    "verseOffset": 0
+   },
+   {
+    "source": "1:18",
+    "reader": "2:1",
+    "verseOffset": -17
+   },
+   {
+    "source": "2:1–17",
+    "reader": "2:2–18",
+    "verseOffset": 1
+   },
+   {
+    "source": "3:1–17",
+    "reader": "3:1–17",
+    "verseOffset": 0
+   },
+   {
+    "source": "4:1–22",
+    "reader": "4:1–22",
+    "verseOffset": 0
+   },
+   {
+    "source": "5:1–14",
+    "reader": "5:1–14",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "paras": [
+    1,
+    3,
+    7,
+    11,
+    13,
+    14
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Solomon son of David secured his hold on his kingdom. Yahweh his God was with him and made him very great."
+    },
+    {
+     "v": 2,
+     "text": "Solomon addressed all Israel: the commanders of thousands and hundreds, the judges, and every leader in Israel, the heads of ancestral houses."
+    },
+    {
+     "v": 3,
+     "text": "Solomon and the whole assembly with him went to the high place at Gibeon. God’s Tent of Meeting was there, the one Moses, Yahweh’s servant, had made in the wilderness."
+    },
+    {
+     "v": 4,
+     "text": "But David had brought God’s ark up from Kiriath-jearim to the place he had prepared for it, for he had pitched a tent for it in Jerusalem."
+    },
+    {
+     "v": 5,
+     "text": "The bronze altar that Bezalel son of Uri, son of Hur, made was there in front of Yahweh’s dwelling. Solomon and the assembly sought Yahweh there.{a}"
+    },
+    {
+     "v": 6,
+     "text": "Solomon went up to the bronze altar before Yahweh at the Tent of Meeting and offered a thousand burnt offerings on it."
+    },
+    {
+     "v": 7,
+     "text": "That night God appeared to Solomon and said, “Ask what I should give you.”"
+    },
+    {
+     "v": 8,
+     "text": "Solomon answered God, “You showed great faithful love to my father David and made me king in his place."
+    },
+    {
+     "v": 9,
+     "text": "Now, Yahweh God, let your promise to my father David prove true. You have made me king over a people as numerous as the dust of the earth."
+    },
+    {
+     "v": 10,
+     "text": "Give me wisdom and knowledge to lead this people. For who could judge this great people of yours?”"
+    },
+    {
+     "v": 11,
+     "text": "God told Solomon, “This is what was in your heart. You did not ask for riches, possessions, honor, the lives of those who hate you, or even long life. Instead, you asked for wisdom and knowledge so you could judge my people, over whom I made you king."
+    },
+    {
+     "v": 12,
+     "text": "Wisdom and knowledge are granted to you. I will also give you riches, possessions, and honor such as no king before you has had and none after you will have.”"
+    },
+    {
+     "v": 13,
+     "text": "Solomon came to Jerusalem from the high place at Gibeon, from before the Tent of Meeting, and reigned over Israel."
+    },
+    {
+     "v": 14,
+     "text": "Solomon gathered chariots and horsemen. He had fourteen hundred chariots and twelve thousand horsemen, which he stationed in the chariot towns and with himself in Jerusalem."
+    },
+    {
+     "v": 15,
+     "text": "In Jerusalem the king made silver and gold as common as stones and cedar as plentiful as sycamore trees in the lowlands."
+    },
+    {
+     "v": 16,
+     "text": "Solomon’s horses came from Egypt and Kue. The king’s merchants bought them from Kue at the going price.{b}"
+    },
+    {
+     "v": 17,
+     "text": "They imported a chariot from Egypt for six hundred pieces of silver and a horse for a hundred fifty. Through these merchants they likewise exported them to the kings of the Hittites and the kings of Aram."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "1:5",
+     "text": "The Hebrew object of ‘sought’ can be read as Yahweh or the altar. The translation takes the assembly to be seeking Yahweh at the altar."
+    },
+    {
+     "m": "b",
+     "ref": "1:16",
+     "text": "The Hebrew writes the place name Kue. The identity of the place called Egypt in this horse-trading context has also been debated."
+    }
+   ],
+   "subheads": {
+    "1": "Solomon Goes to Gibeon",
+    "7": "Solomon Asks for Wisdom",
+    "14": "Solomon’s Wealth and Trade"
+   }
+  },
+  {
+   "n": 2,
+   "paras": [
+    1,
+    3,
+    11,
+    13,
+    17
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Solomon gave orders to build a house for Yahweh’s name and a palace for his kingdom.{a}"
+    },
+    {
+     "v": 2,
+     "text": "He counted out seventy thousand men to carry loads, eighty thousand to quarry in the hills, and thirty-six hundred to supervise them."
+    },
+    {
+     "v": 3,
+     "text": "Solomon sent word to King Huram of Tyre: “Deal with me as you did with my father David, when you sent him cedar to build a house to live in."
+    },
+    {
+     "v": 4,
+     "text": "I am building a house for the name of Yahweh my God, to dedicate it to him. There we will burn fragrant incense before him, regularly set out the bread, and offer burnt offerings morning and evening, on Sabbaths, new moons, and the appointed festivals of Yahweh our God. This is Israel’s duty forever."
+    },
+    {
+     "v": 5,
+     "text": "The house I am building must be great, for our God is greater than all gods."
+    },
+    {
+     "v": 6,
+     "text": "But who has the ability to build him a house when the heavens, even the highest heavens, cannot contain him? Who am I to build him a house, except as a place to burn offerings before him?"
+    },
+    {
+     "v": 7,
+     "text": "Now send me someone skilled in working gold, silver, bronze, and iron, and in purple, crimson, and blue material, someone who knows how to engrave. He will work with the artisans in Judah and Jerusalem whom my father David provided."
+    },
+    {
+     "v": 8,
+     "text": "Send me cedar, cypress, and algum wood from Lebanon. I know your servants know how to cut the timber of Lebanon, and my servants will work with yours."
+    },
+    {
+     "v": 9,
+     "text": "Have them prepare abundant timber for me, because the house I am building will be great and remarkable."
+    },
+    {
+     "v": 10,
+     "text": "I will give your woodcutters twenty thousand cors of prepared wheat, twenty thousand cors of barley, twenty thousand baths of wine, and twenty thousand baths of oil.”"
+    },
+    {
+     "v": 11,
+     "text": "King Huram of Tyre sent Solomon this reply in writing: “Because Yahweh loves his people, he has made you their king.”"
+    },
+    {
+     "v": 12,
+     "text": "Huram also said, “Blessed be Yahweh, the God of Israel, who made heaven and earth and gave King David a wise son with understanding and discernment, who will build Yahweh a house and a palace for his kingdom."
+    },
+    {
+     "v": 13,
+     "text": "I am sending you a skilled man with understanding, Huram-abi.{b}"
+    },
+    {
+     "v": 14,
+     "text": "His mother is from the daughters of Dan, and his father is from Tyre. He knows how to work gold, silver, bronze, iron, stone, wood, purple, blue, fine linen, and crimson; he can do any engraving and execute whatever design is given him. He can work with your artisans and those of my lord David, your father."
+    },
+    {
+     "v": 15,
+     "text": "Now let my lord send his servants the wheat, barley, oil, and wine he spoke of."
+    },
+    {
+     "v": 16,
+     "text": "And we will cut as much timber from Lebanon as you need and bring it to you on rafts by sea to Joppa. You can take it up to Jerusalem.”"
+    },
+    {
+     "v": 17,
+     "text": "Solomon counted all the resident foreign men in Israel after the census his father David had taken. There were a hundred fifty-three thousand six hundred."
+    },
+    {
+     "v": 18,
+     "text": "He assigned seventy thousand of them to carry loads, eighty thousand to quarry in the hills, and thirty-six hundred to supervise the people at work."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "2:1",
+     "text": "Reader 2:1 is WLC 1:18. Reader 2:2–18 corresponds to WLC 2:1–17."
+    },
+    {
+     "m": "b",
+     "ref": "2:13",
+     "text": "The name and title are rendered Huram-abi. The Hebrew form can also be read with an honorific, literally ‘my father.’"
+    }
+   ],
+   "subheads": {
+    "1": "Solomon Prepares to Build",
+    "11": "Huram’s Reply",
+    "17": "The Workers"
+   }
+  },
+  {
+   "n": 3,
+   "paras": [
+    1,
+    3,
+    8,
+    10,
+    14,
+    15
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Solomon began to build Yahweh’s house in Jerusalem on Mount Moriah, where Yahweh had appeared to his father David, on the site David had prepared at the threshing floor of Ornan the Jebusite.{a}"
+    },
+    {
+     "v": 2,
+     "text": "He began construction on the second day of the second month in the fourth year of his reign."
+    },
+    {
+     "v": 3,
+     "text": "These were the dimensions Solomon laid down for building God’s house: sixty cubits long and twenty cubits wide, by the old measure."
+    },
+    {
+     "v": 4,
+     "text": "The porch across the front was twenty cubits long, matching the width of the house, and its height was a hundred twenty cubits. Solomon covered its interior with pure gold.{b}"
+    },
+    {
+     "v": 5,
+     "text": "He paneled the great hall with cypress wood, covered it with fine gold, and decorated it with palms and chains."
+    },
+    {
+     "v": 6,
+     "text": "He adorned the house with precious stones for splendor. The gold was gold from Parvaim."
+    },
+    {
+     "v": 7,
+     "text": "He covered the house, its beams, thresholds, walls, and doors with gold, and carved cherubim on the walls."
+    },
+    {
+     "v": 8,
+     "text": "He made the Most Holy Place twenty cubits long, matching the width of the house, and twenty cubits wide. He covered it with six hundred talents of fine gold."
+    },
+    {
+     "v": 9,
+     "text": "The gold nails weighed fifty shekels. He also covered the upper rooms with gold."
+    },
+    {
+     "v": 10,
+     "text": "In the Most Holy Place he made two sculpted cherubim, and they overlaid them with gold.{c}"
+    },
+    {
+     "v": 11,
+     "text": "The cherubim’s wings stretched twenty cubits in all. One wing of the first cherub extended five cubits to the wall of the house; its other wing extended five cubits to the wing of the other cherub."
+    },
+    {
+     "v": 12,
+     "text": "One wing of the second cherub extended five cubits to the other wall of the house, and its other wing extended five cubits to touch the wing of the first cherub."
+    },
+    {
+     "v": 13,
+     "text": "The wings of these cherubim spread twenty cubits across. They stood on their feet, facing the main hall."
+    },
+    {
+     "v": 14,
+     "text": "Solomon made the curtain of blue, purple, crimson, and fine linen, with cherubim worked into it."
+    },
+    {
+     "v": 15,
+     "text": "In front of the house he made two pillars, thirty-five cubits in length, with a capital five cubits high on top of each.{d}"
+    },
+    {
+     "v": 16,
+     "text": "He made chains in the inner sanctuary and put them on the tops of the pillars. He made a hundred pomegranates and attached them to the chains.{e}"
+    },
+    {
+     "v": 17,
+     "text": "He set the pillars in front of the temple, one on the right and one on the left. He named the right pillar Jachin and the left one Boaz."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "3:1",
+     "text": "The Hebrew says ‘where [he] appeared’ without naming the subject in that clause. The translation takes it to refer to Yahweh."
+    },
+    {
+     "m": "b",
+     "ref": "3:4",
+     "text": "The pinned Hebrew gives a hundred twenty for the height, with cubits understood from the preceding measure."
+    },
+    {
+     "m": "c",
+     "ref": "3:10",
+     "text": "The Hebrew adjective for the cherubim’s workmanship is rare. The draft retains the distinction between making the figures and overlaying them."
+    },
+    {
+     "m": "d",
+     "ref": "3:15",
+     "text": "The Hebrew specifies thirty-five cubits for the two pillars without explicitly saying whether this is a combined measure. The number is not harmonized with Kings."
+    },
+    {
+     "m": "e",
+     "ref": "3:16",
+     "text": "The Hebrew says the chains were made ‘in the inner sanctuary’ before placing them on the pillars. That difficult wording is retained."
+    }
+   ],
+   "subheads": {
+    "1": "The Temple Site and Structure",
+    "8": "The Most Holy Place",
+    "15": "The Pillars"
+   }
+  },
+  {
+   "n": 4,
+   "paras": [
+    1,
+    6,
+    9,
+    11,
+    17,
+    19
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Solomon made a bronze altar twenty cubits long, twenty cubits wide, and ten cubits high."
+    },
+    {
+     "v": 2,
+     "text": "He made the cast Sea, a circular basin ten cubits from rim to rim and five cubits high. A line of thirty cubits went around it."
+    },
+    {
+     "v": 3,
+     "text": "Below it, figures of cattle encircled it at ten per cubit, in two rows. The figures were cast along with the Sea.{a}"
+    },
+    {
+     "v": 4,
+     "text": "It stood on twelve oxen: three facing north, three west, three south, and three east. The Sea rested on top of them, and all their hindquarters faced inward."
+    },
+    {
+     "v": 5,
+     "text": "Its wall was a handbreadth thick, and its rim was shaped like the rim of a cup, like a lily blossom. It held three thousand baths.{b}"
+    },
+    {
+     "v": 6,
+     "text": "He made ten basins for washing and placed five on the right and five on the left. In them the things used for burnt offerings were rinsed. The Sea was for the priests to wash in."
+    },
+    {
+     "v": 7,
+     "text": "He made ten gold lampstands according to their prescribed form and placed them in the temple, five on the right and five on the left."
+    },
+    {
+     "v": 8,
+     "text": "He made ten tables and put them in the temple, five on the right and five on the left. He made a hundred gold bowls."
+    },
+    {
+     "v": 9,
+     "text": "He made the priests’ courtyard, the great outer court, and the doors for that court. He covered the doors with bronze."
+    },
+    {
+     "v": 10,
+     "text": "He set the Sea on the right side, toward the southeast."
+    },
+    {
+     "v": 11,
+     "text": "Huram made the pots, shovels, and bowls. So Huram finished the work he did for King Solomon in God’s house:"
+    },
+    {
+     "v": 12,
+     "text": "the two pillars, the two rounded capitals on the tops of the pillars, and the two lattices to cover the rounded capitals;"
+    },
+    {
+     "v": 13,
+     "text": "the four hundred pomegranates for the two lattices, two rows of pomegranates for each lattice, to cover the two rounded capitals at the tops of the pillars;"
+    },
+    {
+     "v": 14,
+     "text": "the stands and the basins he made to go on the stands;"
+    },
+    {
+     "v": 15,
+     "text": "the one Sea and the twelve oxen beneath it;"
+    },
+    {
+     "v": 16,
+     "text": "and the pots, shovels, forks, and all their utensils. Huram-abiv made these of polished bronze for King Solomon for Yahweh’s house.{c}"
+    },
+    {
+     "v": 17,
+     "text": "The king cast them in the Jordan plain, in the clay ground between Succoth and Zeredathah."
+    },
+    {
+     "v": 18,
+     "text": "Solomon made all these vessels in such great quantity that the weight of the bronze was not determined."
+    },
+    {
+     "v": 19,
+     "text": "Solomon also made all the furnishings for God’s house: the gold altar and the tables with the bread of the Presence on them;"
+    },
+    {
+     "v": 20,
+     "text": "the lampstands of pure gold and their lamps, to burn as prescribed in front of the inner sanctuary;"
+    },
+    {
+     "v": 21,
+     "text": "the flowers, lamps, and tongs, all of the finest gold;"
+    },
+    {
+     "v": 22,
+     "text": "the snuffers, bowls, dishes, and firepans of pure gold; and the gold doors for the entrance to the house, the inner doors to the Most Holy Place, and the doors to the main hall."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "4:3",
+     "text": "The Hebrew names cattle figures. The parallel in 1 Kings 7:24 describes gourd-like ornaments; each account’s wording is kept distinct."
+    },
+    {
+     "m": "b",
+     "ref": "4:5",
+     "text": "A bath was a measure of liquid. Chronicles gives three thousand here; 1 Kings 7:26 gives two thousand."
+    },
+    {
+     "m": "c",
+     "ref": "4:16",
+     "text": "The form Huram-abiv includes a title or relationship word literally meaning ‘his father.’ See reader 2:13 for the related form Huram-abi."
+    }
+   ],
+   "subheads": {
+    "1": "The Altar and the Sea",
+    "6": "Furnishings and Courtyards",
+    "11": "Huram’s Bronze Work",
+    "19": "The Gold Furnishings"
+   }
+  },
+  {
+   "n": 5,
+   "paras": [
+    1,
+    2,
+    4,
+    7,
+    11
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "All the work Solomon did for Yahweh’s house was finished. Then Solomon brought in the things his father David had dedicated, including the silver, gold, and all the vessels, and put them in the treasuries of God’s house."
+    },
+    {
+     "v": 2,
+     "text": "Solomon assembled Israel’s elders, all the tribal heads, and the ancestral leaders of Israel in Jerusalem to bring up the ark of Yahweh’s covenant from the City of David, which is Zion."
+    },
+    {
+     "v": 3,
+     "text": "All the men of Israel gathered around the king for the festival in the seventh month."
+    },
+    {
+     "v": 4,
+     "text": "When all Israel’s elders arrived, the Levites lifted the ark."
+    },
+    {
+     "v": 5,
+     "text": "They brought up the ark, the Tent of Meeting, and all the sacred vessels in the tent. The priests and Levites brought them up.{a}"
+    },
+    {
+     "v": 6,
+     "text": "King Solomon and the whole assembly of Israel gathered with him before the ark. They sacrificed so many sheep and cattle that they could not be counted."
+    },
+    {
+     "v": 7,
+     "text": "The priests brought the ark of Yahweh’s covenant to its place in the inner sanctuary of the house, the Most Holy Place, beneath the wings of the cherubim."
+    },
+    {
+     "v": 8,
+     "text": "The cherubim spread their wings over the place of the ark, covering the ark and its poles from above."
+    },
+    {
+     "v": 9,
+     "text": "The poles were long enough for their ends to be seen from in front of the inner sanctuary, but they could not be seen from outside. They are there to this day."
+    },
+    {
+     "v": 10,
+     "text": "There was nothing in the ark except the two tablets Moses put there at Horeb, where Yahweh made a covenant with the Israelites when they came out of Egypt."
+    },
+    {
+     "v": 11,
+     "text": "The priests came out of the holy place. All the priests who were there had consecrated themselves, without keeping to their divisions."
+    },
+    {
+     "v": 12,
+     "text": "All the Levitical singers, Asaph, Heman, Jeduthun, and their sons and kin, stood east of the altar dressed in fine linen, with cymbals, harps, and lyres. With them were a hundred twenty priests sounding trumpets."
+    },
+    {
+     "v": 13,
+     "text": "The trumpeters and singers sounded together as one voice to praise and thank Yahweh. They lifted their sound with trumpets, cymbals, and other instruments and praised Yahweh:\n“For he is good;\nhis faithful love lasts forever.”\nThen the house, Yahweh’s house, filled with a cloud."
+    },
+    {
+     "v": 14,
+     "text": "Because of the cloud, the priests could not stand to serve, for Yahweh’s glory filled God’s house."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "5:5",
+     "text": "The Hebrew places the terms for priests and Levites together, without a conjunction. The passage describes Levites lifting the ark in verse 4 and priests bringing it into the inner sanctuary in verse 7."
+    }
+   ],
+   "subheads": {
+    "1": "The Work Is Completed",
+    "2": "The Ark Comes to Yahweh’s House",
+    "11": "Yahweh’s Glory Fills the House"
+   }
+  }
+ ]
+}
