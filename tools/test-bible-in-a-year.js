@@ -116,7 +116,7 @@ assert.doesNotMatch(mid, /class="ch-heading"/);
 
 const psHtml = biay.portionScripture(psalms, 1, 1, 6, { label: 'Psalm 1', kindLabel: 'Psalms' });
 assert.match(psHtml, /class="poem"/);
-assert.match(psHtml, /Happy is the person|Blessed is the man/);
+assert.match(psHtml, /How fortunate is the one/);
 
 const noBook = biay.portionScripture(null, 1, 1, 3);
 assert.strictEqual(noBook, '');
