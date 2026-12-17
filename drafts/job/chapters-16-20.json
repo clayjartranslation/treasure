@@ -1,0 +1,673 @@
+{
+ "id": "job",
+ "name": "Job",
+ "division": "Old Testament",
+ "sourceNote": "Job reader 16–20: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 117 Hebrew source and reader coordinates match. © 2026 Jose Santiago. All rights reserved.",
+ "chapters": [
+  {
+   "n": 16,
+   "paras": [
+    1,
+    2,
+    6,
+    9,
+    12,
+    15,
+    18,
+    22
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Job answered:"
+    },
+    {
+     "v": 2,
+     "text": "“I have heard plenty of talk like this.\nEvery one of you brings misery instead of comfort."
+    },
+    {
+     "v": 3,
+     "text": "Will these words made of wind never end?\nWhat provokes you to keep answering?"
+    },
+    {
+     "v": 4,
+     "text": "I could talk the way you do\nif you were in my place.\nI could string words together against you\nand shake my head at you."
+    },
+    {
+     "v": 5,
+     "text": "I could strengthen you with my words,\nand what I said could ease your pain.{a}"
+    },
+    {
+     "v": 6,
+     "text": "When I speak, my pain does not ease;\nwhen I stop, how much of it goes away?"
+    },
+    {
+     "v": 7,
+     "text": "But now he has worn me out;\nyou have devastated everyone around me.{b}"
+    },
+    {
+     "v": 8,
+     "text": "You have shriveled me up, and that has become a witness.\nMy wasted body rises up to testify to my face."
+    },
+    {
+     "v": 9,
+     "text": "His anger has torn at me, and he has turned against me.\nHe grinds his teeth at me;\nmy enemy fixes his eyes on me."
+    },
+    {
+     "v": 10,
+     "text": "They open their mouths wide against me,\nstrike my cheek in contempt,\nand gather together against me."
+    },
+    {
+     "v": 11,
+     "text": "God turns me over to the unjust\nand throws me into the hands of the wicked."
+    },
+    {
+     "v": 12,
+     "text": "I was at ease, and he shattered me;\nhe seized me by the neck and broke me down.\nHe set me up as his target."
+    },
+    {
+     "v": 13,
+     "text": "His archers surround me.\nHe strikes deep without pity\nand spills my bile on the ground."
+    },
+    {
+     "v": 14,
+     "text": "He breaks through against me again and again;\nhe rushes at me like a warrior."
+    },
+    {
+     "v": 15,
+     "text": "I have sewn sackcloth over my skin\nand laid my horn in the dust.{c}"
+    },
+    {
+     "v": 16,
+     "text": "My face is red from weeping,\nand deep shadow lies on my eyelids,"
+    },
+    {
+     "v": 17,
+     "text": "though there is no violence in my hands,\nand my prayer is pure."
+    },
+    {
+     "v": 18,
+     "text": "Earth, do not cover my blood,\nand give my cry no place to come to rest."
+    },
+    {
+     "v": 19,
+     "text": "Even now, my witness is in heaven;\nthe one who testifies for me is on high."
+    },
+    {
+     "v": 20,
+     "text": "My friends mock me,\nbut my eyes pour out tears to God.{d}"
+    },
+    {
+     "v": 21,
+     "text": "May someone plead a man’s case with God,\nas one human being pleads for a friend."
+    },
+    {
+     "v": 22,
+     "text": "For a few years will come and go,\nand I will take the road from which I cannot return."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "16:5",
+     "text": "This may be a genuine contrast with Job’s friends, or a continuation of the imagined scene in verse 4; the Hebrew leaves the tone open."
+    },
+    {
+     "m": "b",
+     "ref": "16:7",
+     "text": "The Hebrew shifts from third-person ‘he’ to direct address ‘you’ without naming a new speaker."
+    },
+    {
+     "m": "c",
+     "ref": "16:15",
+     "text": "A horn is a figure of dignity and strength. Here that strength is brought low in the dust."
+    },
+    {
+     "m": "d",
+     "ref": "16:20",
+     "text": "The first Hebrew word can suggest interpreters or spokesmen as well as mockers. The context of Job’s friends and the contrast with his witness in heaven guide the reading here."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "paras": [
+    1,
+    3,
+    6,
+    8,
+    10,
+    13
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "“My spirit is broken; my days are going out.\nThe grave is waiting for me."
+    },
+    {
+     "v": 2,
+     "text": "Mockers surround me, don’t they?\nMy eyes stay fixed on their defiance."
+    },
+    {
+     "v": 3,
+     "text": "Please put up a pledge for me yourself.\nWho else will strike hands with me as my guarantor?"
+    },
+    {
+     "v": 4,
+     "text": "You have shut their minds away from understanding;\nthat is why you will not lift them up."
+    },
+    {
+     "v": 5,
+     "text": "If someone denounces friends to get a share,\nhis children’s eyes will fail.{a}"
+    },
+    {
+     "v": 6,
+     "text": "He has made me a byword among peoples,\nsomeone they spit at in the face."
+    },
+    {
+     "v": 7,
+     "text": "My eyes grow dim from grief;\nmy limbs are all like a shadow."
+    },
+    {
+     "v": 8,
+     "text": "Upright people are appalled at this,\nand the innocent are stirred against the godless."
+    },
+    {
+     "v": 9,
+     "text": "Yet those who are right hold to their way,\nand those with clean hands grow stronger."
+    },
+    {
+     "v": 10,
+     "text": "But come back, all of you, come on.\nI will not find a wise person among you."
+    },
+    {
+     "v": 11,
+     "text": "My days are gone, my plans broken off,\nthe very desires of my heart."
+    },
+    {
+     "v": 12,
+     "text": "They turn night into day\nand say light is near in the face of darkness.{b}"
+    },
+    {
+     "v": 13,
+     "text": "If I look to Sheol as my home\nand spread out my bed in the dark,"
+    },
+    {
+     "v": 14,
+     "text": "if I call the pit ‘my father’\nand the worm ‘my mother and my sister,’"
+    },
+    {
+     "v": 15,
+     "text": "where then is my hope?\nWho will see any hope of mine?"
+    },
+    {
+     "v": 16,
+     "text": "Will it go down to the bars of Sheol?\nWill we go down to rest together in the dust?”{c}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "17:5",
+     "text": "The Hebrew proverb is compressed. A ‘share’ may be what the one who denounces his friends expects to gain; the verse does not say what sort of share."
+    },
+    {
+     "m": "b",
+     "ref": "17:12",
+     "text": "The Hebrew does not identify the people who turn night into day, and the second line has no explicit speech verb."
+    },
+    {
+     "m": "c",
+     "ref": "17:16",
+     "text": "The first verb is plural in Hebrew, even though ‘my hope’ in verse 15 is singular. The image is a descent to Sheol, the realm of the dead; the speakers going down and the force of the final clause are uncertain."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "paras": [
+    1,
+    2,
+    5,
+    8,
+    11,
+    14,
+    16,
+    20
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Bildad the Shuhite answered:"
+    },
+    {
+     "v": 2,
+     "text": "“How long will you set snares for words?\nGet some understanding, and then we can speak.{a}"
+    },
+    {
+     "v": 3,
+     "text": "Why do you count us as animals?\nWhy do we seem stupid in your eyes?"
+    },
+    {
+     "v": 4,
+     "text": "You who tear at yourself in anger,\nshould the earth be deserted for your sake\nor a rock moved from its place?"
+    },
+    {
+     "v": 5,
+     "text": "Yes, the light of the wicked goes out;\ntheir fire gives no glimmer."
+    },
+    {
+     "v": 6,
+     "text": "The light in his tent goes dark,\nand the lamp over him goes out."
+    },
+    {
+     "v": 7,
+     "text": "His strong stride narrows;\nhis own plans bring him down."
+    },
+    {
+     "v": 8,
+     "text": "His own feet send him into a net;\nhe walks right onto its mesh."
+    },
+    {
+     "v": 9,
+     "text": "A trap catches his heel;\na snare closes on him."
+    },
+    {
+     "v": 10,
+     "text": "A cord lies hidden for him in the ground,\na trap along his path."
+    },
+    {
+     "v": 11,
+     "text": "Terrors frighten him on every side\nand follow at his heels."
+    },
+    {
+     "v": 12,
+     "text": "Hunger eats away at his strength;\ndisaster waits at his side.{b}"
+    },
+    {
+     "v": 13,
+     "text": "What consumes him eats away at his skin;\nthe firstborn of Death consumes his limbs.{c}"
+    },
+    {
+     "v": 14,
+     "text": "He is torn from the safety of his tent\nand marched off to the king of terrors."
+    },
+    {
+     "v": 15,
+     "text": "What is not his takes up lodging in his tent;\nsulfur is scattered over his dwelling.{d}"
+    },
+    {
+     "v": 16,
+     "text": "Below, his roots wither;\nabove, his branches dry up."
+    },
+    {
+     "v": 17,
+     "text": "His memory disappears from the earth,\nand he has no name in the open land."
+    },
+    {
+     "v": 18,
+     "text": "He is driven from light into darkness\nand chased out of the inhabited world."
+    },
+    {
+     "v": 19,
+     "text": "He has neither offspring nor descendants among his people,\nnor anyone left alive where he once lived."
+    },
+    {
+     "v": 20,
+     "text": "Those in the west are appalled at his day;\nthose in the east are seized with horror.{e}"
+    },
+    {
+     "v": 21,
+     "text": "Such are the dwellings of an unjust man;\nsuch is the place of someone who does not know God.”"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "18:2",
+     "text": "Bildad uses plural ‘you’ in verses 2–3 and singular in verse 4. The first line could be asking when they will put an end to talk or when they will stop setting snares in the debate."
+    },
+    {
+     "m": "b",
+     "ref": "18:12",
+     "text": "The noun can mean strength or wealth. The Hebrew pictures it as hungry; this line takes that image to mean that hunger depletes his strength."
+    },
+    {
+     "m": "c",
+     "ref": "18:13",
+     "text": "The Hebrew personifies ‘the firstborn of death’; it does not name a particular disease or being."
+    },
+    {
+     "m": "d",
+     "ref": "18:15",
+     "text": "The subject of ‘takes up lodging’ is not named. The phrase ‘what is not his’ leaves the occupant undescribed."
+    },
+    {
+     "m": "e",
+     "ref": "18:20",
+     "text": "These paired Hebrew terms can be read geographically as west and east, or temporally as later and earlier people."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "paras": [
+    1,
+    2,
+    5,
+    7,
+    13,
+    18,
+    21,
+    23,
+    25,
+    28
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Job answered:"
+    },
+    {
+     "v": 2,
+     "text": "“How long will you torment me\nand crush me with your words?"
+    },
+    {
+     "v": 3,
+     "text": "Ten times now you have shamed me;\nyou are not ashamed to deal harshly with me."
+    },
+    {
+     "v": 4,
+     "text": "Even if I really did go wrong,\nmy error stays with me."
+    },
+    {
+     "v": 5,
+     "text": "If you really are going to exalt yourselves over me\nand use my disgrace to press your case,"
+    },
+    {
+     "v": 6,
+     "text": "know this: God has wronged me\nand drawn his net around me."
+    },
+    {
+     "v": 7,
+     "text": "Look, I cry, ‘Violence!’ but get no answer.\nI call for help, but there is no justice."
+    },
+    {
+     "v": 8,
+     "text": "He has walled off my path so I cannot pass,\nand he lays darkness over my trails."
+    },
+    {
+     "v": 9,
+     "text": "He has stripped away my honor\nand taken the crown from my head."
+    },
+    {
+     "v": 10,
+     "text": "He pulls me down on every side, and I am gone;\nhe uproots my hope like a tree."
+    },
+    {
+     "v": 11,
+     "text": "He has kindled his anger against me\nand counted me among his enemies."
+    },
+    {
+     "v": 12,
+     "text": "His forces come together to build their approach against me\nand camp around my tent."
+    },
+    {
+     "v": 13,
+     "text": "He has put my brothers far from me;\nthose who know me treat me like a stranger."
+    },
+    {
+     "v": 14,
+     "text": "My relatives have fallen away,\nand my close friends have forgotten me."
+    },
+    {
+     "v": 15,
+     "text": "The people staying in my house and my servant women count me a stranger;\nI am a foreigner in their eyes."
+    },
+    {
+     "v": 16,
+     "text": "I call my servant, but he does not answer;\nI have to plead with him myself."
+    },
+    {
+     "v": 17,
+     "text": "My breath is offensive to my wife,\nand I am repulsive to the children of my own flesh.{a}"
+    },
+    {
+     "v": 18,
+     "text": "Even young boys reject me;\nwhenever I get up, they speak against me."
+    },
+    {
+     "v": 19,
+     "text": "All my closest friends detest me,\nand those I loved have turned against me."
+    },
+    {
+     "v": 20,
+     "text": "My bones cling to my skin and flesh;\nI have escaped by the skin of my teeth.{b}"
+    },
+    {
+     "v": 21,
+     "text": "Have mercy on me, have mercy, my friends,\nfor God’s hand has touched me."
+    },
+    {
+     "v": 22,
+     "text": "Why do you pursue me as God does?\nWill you never have enough of my flesh?"
+    },
+    {
+     "v": 23,
+     "text": "If only my words were written down,\nif only they were inscribed in a book!"
+    },
+    {
+     "v": 24,
+     "text": "If only they were cut into rock forever\nwith an iron tool and lead!"
+    },
+    {
+     "v": 25,
+     "text": "But I know my redeemer is alive,\nand at last he will stand upon the dust.{c}"
+    },
+    {
+     "v": 26,
+     "text": "And after my skin has been destroyed like this,\nfrom my flesh I will see God.{d}"
+    },
+    {
+     "v": 27,
+     "text": "I myself will see him for myself;\nmy own eyes will see him, not a stranger.{e}\nMy innermost being wastes away within me."
+    },
+    {
+     "v": 28,
+     "text": "If you say, ‘How shall we pursue him?’\nand ‘The root of the matter is found in me,’{f}"
+    },
+    {
+     "v": 29,
+     "text": "then fear the sword yourselves,\nfor wrath brings the punishments of the sword,\nso that you may know there is judgment.”"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "19:17",
+     "text": "Literally ‘sons of my belly/womb.’ The link could be children or close kin; the reference does not specify their identities."
+    },
+    {
+     "m": "b",
+     "ref": "19:20",
+     "text": "The Hebrew says ‘skin of my teeth.’ Its precise image is uncertain; the point can be heard as a very narrow escape."
+    },
+    {
+     "m": "c",
+     "ref": "19:25",
+     "text": "A redeemer here is one who vindicates or acts for a person in need. Job does not identify the redeemer explicitly in this verse; ‘at last’ can also be read as ‘as the last one,’ and ‘dust’ does not explicitly say ‘my grave.’"
+    },
+    {
+     "m": "d",
+     "ref": "19:26",
+     "text": "The first clause is difficult; the Hebrew has an unnamed plural subject for the damage to his skin. ‘From my flesh’ preserves a phrase read either as seeing from the vantage of the body or as seeing apart from it; this verse is not explicit about the timing or bodily state."
+    },
+    {
+     "m": "e",
+     "ref": "19:27",
+     "text": "The phrase ‘not a stranger’ can contrast Job with another observer or mark that the one he sees is not a stranger to him. The Hebrew speaks literally of his kidneys wasting away, an image of intense inward feeling."
+    },
+    {
+     "m": "f",
+     "ref": "19:28",
+     "text": "The pinned Hebrew says ‘in me,’ not ‘in him.’ The voice of the phrase is difficult: it could be quoted speech or Job’s own wording within the warning."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "paras": [
+    1,
+    2,
+    4,
+    10,
+    12,
+    17,
+    19,
+    23,
+    26,
+    29
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Zophar the Naamathite answered:"
+    },
+    {
+     "v": 2,
+     "text": "“That is why my troubled thoughts make me answer;\nI feel such haste within me."
+    },
+    {
+     "v": 3,
+     "text": "I hear a rebuke meant to shame me,\nand a spirit out of my understanding moves me to reply."
+    },
+    {
+     "v": 4,
+     "text": "Surely you know how it has been from long ago,\nsince humanity was set on the earth:"
+    },
+    {
+     "v": 5,
+     "text": "the shout of the wicked lasts only a little while,\nand the joy of the godless lasts only a moment."
+    },
+    {
+     "v": 6,
+     "text": "Though his eminence rises to heaven\nand his head reaches the clouds,"
+    },
+    {
+     "v": 7,
+     "text": "he disappears forever like his own dung.\nThose who saw him will ask, ‘Where is he?’"
+    },
+    {
+     "v": 8,
+     "text": "He flies away like a dream and cannot be found,\ndriven off like a vision in the night."
+    },
+    {
+     "v": 9,
+     "text": "The eye that saw him will see him no more;\nhis place will no longer look upon him."
+    },
+    {
+     "v": 10,
+     "text": "His children will seek the favor of the poor,\nand his own hands will give back his wealth."
+    },
+    {
+     "v": 11,
+     "text": "His bones were full of youthful vigor,\nbut it will lie down with him in the dust."
+    },
+    {
+     "v": 12,
+     "text": "Though wickedness is sweet in his mouth\nand he hides it under his tongue,"
+    },
+    {
+     "v": 13,
+     "text": "though he savors it and will not let it go,\nbut keeps it inside his mouth,"
+    },
+    {
+     "v": 14,
+     "text": "his food turns sour within him;\nit becomes the venom of snakes."
+    },
+    {
+     "v": 15,
+     "text": "He has swallowed wealth, and he will spit it up;\nGod will drive it out of him."
+    },
+    {
+     "v": 16,
+     "text": "He will take in the venom of snakes;\nthe tongue of a viper will kill him."
+    },
+    {
+     "v": 17,
+     "text": "He will not see the streams,\nthe rivers and torrents of honey and curds."
+    },
+    {
+     "v": 18,
+     "text": "He will give back what he worked for without swallowing it;\nhe will get no joy from what his dealings brought him."
+    },
+    {
+     "v": 19,
+     "text": "For he crushed and abandoned the poor;\nhe seized a house that he did not build."
+    },
+    {
+     "v": 20,
+     "text": "For he knew no rest in his appetite;\nhis cherished possessions will not save him.{a}"
+    },
+    {
+     "v": 21,
+     "text": "Nothing was left for him to devour;\nthat is why his prosperity will not last."
+    },
+    {
+     "v": 22,
+     "text": "At the height of his plenty, distress will hem him in,\nand every hand of misery will come against him.{b}"
+    },
+    {
+     "v": 23,
+     "text": "As he fills his belly, God sends furious anger against him\nand rains it down on him as he eats.{c}"
+    },
+    {
+     "v": 24,
+     "text": "He flees an iron weapon,\nbut a bronze bow pierces him."
+    },
+    {
+     "v": 25,
+     "text": "The gleaming point comes out of his body,\nand terrors descend on him.{d}"
+    },
+    {
+     "v": 26,
+     "text": "Utter darkness waits for his treasures.\nA fire no one breathed into flame consumes him;\nit brings ruin on what remains in his tent."
+    },
+    {
+     "v": 27,
+     "text": "The heavens reveal his guilt,\nand the earth rises against him."
+    },
+    {
+     "v": 28,
+     "text": "The yield of his house is carried off,\nswept away on the day of God’s anger."
+    },
+    {
+     "v": 29,
+     "text": "This is the portion of the wicked man from God,\nthe inheritance God has pronounced for him.”"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "20:20",
+     "text": "The last words can also describe being unable to save the things he wanted, rather than those things being unable to save him."
+    },
+    {
+     "m": "b",
+     "ref": "20:22",
+     "text": "Hebrew ‘every hand of misery’ may mean the full force of hardship or the hand of every afflicted person."
+    },
+    {
+     "m": "c",
+     "ref": "20:23",
+     "text": "The final Hebrew word can be read in relation to food or to battle. The food imagery immediately before this verse supports ‘as he eats.’"
+    },
+    {
+     "m": "d",
+     "ref": "20:25",
+     "text": "The Hebrew does not name the subject of ‘draws out’; here the verse follows the gleaming point and the resulting terror without supplying an actor."
+    }
+   ]
+  }
+ ]
+}
