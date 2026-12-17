@@ -1,0 +1,403 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "Old Testament",
+ "sourceNote": "Psalms reader 1–5: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 49 Hebrew records are represented: 46 stable numbered reader verses and three titles before reader verse 1. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "1:1–6",
+    "reader": "1:1–6",
+    "verseOffset": 0
+   },
+   {
+    "source": "2:1–12",
+    "reader": "2:1–12",
+    "verseOffset": 0
+   },
+   {
+    "source": "3:1",
+    "reader": "3:intro",
+    "field": "title",
+    "position": "before reader 3:1"
+   },
+   {
+    "source": "3:2–9",
+    "reader": "3:1–8",
+    "verseOffset": -1
+   },
+   {
+    "source": "4:1",
+    "reader": "4:intro",
+    "field": "title",
+    "position": "before reader 4:1"
+   },
+   {
+    "source": "4:2–9",
+    "reader": "4:1–8",
+    "verseOffset": -1
+   },
+   {
+    "source": "5:1",
+    "reader": "5:intro",
+    "field": "title",
+    "position": "before reader 5:1"
+   },
+   {
+    "source": "5:2–13",
+    "reader": "5:1–12",
+    "verseOffset": -1
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "paras": [
+    1,
+    4
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "How fortunate is the one\nwho does not walk by the counsel of the wicked,\nstand in the path of sinners,\nor sit in the company of mockers."
+    },
+    {
+     "v": 2,
+     "text": "Instead, Yahweh’s instruction is his delight,\nand he ponders that instruction day and night.{a}"
+    },
+    {
+     "v": 3,
+     "text": "He is like a tree planted beside channels of water.\nIt yields its fruit in season, and its leaves do not wither.\nWhatever he does prospers."
+    },
+    {
+     "v": 4,
+     "text": "The wicked are not like that.\nThey are like chaff the wind sweeps away."
+    },
+    {
+     "v": 5,
+     "text": "So the wicked will not stand in the judgment,\nnor sinners in the assembly of the righteous."
+    },
+    {
+     "v": 6,
+     "text": "For Yahweh watches over the way of the righteous,\nbut the way of the wicked will come to ruin.{b}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "1:2",
+     "text": "Hebrew torah means instruction. Pondering it can include quietly repeating its words."
+    },
+    {
+     "m": "b",
+     "ref": "1:6",
+     "text": "Hebrew ‘knows the way’ expresses more than awareness in this contrast; it can convey recognition or care."
+    }
+   ],
+   "heading": "Book One (Psalms 1–41)",
+   "subheads": {
+    "1": "Two Roads",
+    "4": "The Wicked Are Like Chaff"
+   }
+  },
+  {
+   "n": 2,
+   "paras": [
+    1,
+    4,
+    7,
+    10
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Why are the nations in an uproar?\nWhy do the peoples hatch plans that come to nothing?"
+    },
+    {
+     "v": 2,
+     "text": "The kings of the earth take their stand;\nthe rulers meet in council together\nagainst Yahweh and against the one he has anointed.{a}"
+    },
+    {
+     "v": 3,
+     "text": "“Let’s snap their bonds\nand throw off their ropes!”"
+    },
+    {
+     "v": 4,
+     "text": "The one enthroned in heaven laughs;\nthe Lord scoffs at them."
+    },
+    {
+     "v": 5,
+     "text": "Then he speaks to them in anger\nand strikes them with terror in his fury:"
+    },
+    {
+     "v": 6,
+     "text": "“As for me, I have installed my king\non Zion, my holy mountain.”"
+    },
+    {
+     "v": 7,
+     "text": "I will tell of Yahweh’s decree.\nHe said to me, “You are my son.\nToday I have become your father.{b}"
+    },
+    {
+     "v": 8,
+     "text": "Ask me, and I will give you the nations as your inheritance,\nand the farthest ends of the earth as your possession."
+    },
+    {
+     "v": 9,
+     "text": "You will break them with an iron rod;\nyou will shatter them like a potter’s clay vessel.”{c}"
+    },
+    {
+     "v": 10,
+     "text": "So now, you kings, act wisely.\nLet yourselves be warned, you judges of the earth."
+    },
+    {
+     "v": 11,
+     "text": "Serve Yahweh with reverence,\nand rejoice with trembling."
+    },
+    {
+     "v": 12,
+     "text": "Kiss the son,{d} lest he grow angry\nand you perish on the way,\nfor his anger can flare up quickly.\nHow fortunate are all who take refuge in him!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "2:2",
+     "text": "The Hebrew word for ‘his anointed one’ is mashiach. In this royal poem it names the king Yahweh has appointed."
+    },
+    {
+     "m": "b",
+     "ref": "2:7",
+     "text": "Literally, ‘Today I have begotten you.’ This is the royal decree’s language of father and son; the poem gives it in the king’s account of what Yahweh said."
+    },
+    {
+     "m": "c",
+     "ref": "2:9",
+     "text": "The pointed Hebrew reads ‘break them.’ The same consonants have also been read as ‘shepherd them,’ reflected in the Greek Septuagint; the next line pictures shattered pottery."
+    },
+    {
+     "m": "d",
+     "ref": "2:12",
+     "text": "Hebrew bar can be read as Aramaic ‘son,’ though the expression is disputed. Other readings include an act of homage ‘in purity.’ The phrase does not name the subject of the ensuing anger."
+    }
+   ],
+   "subheads": {
+    "1": "The Nations Rebel",
+    "4": "God Laughs",
+    "7": "The Son on the Throne",
+    "10": "A Warning to Kings"
+   }
+  },
+  {
+   "n": 3,
+   "paras": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh, how many adversaries I have!\nSo many are rising against me."
+    },
+    {
+     "v": 2,
+     "text": "Many are saying about me,\n“There is no rescue for him in God.”\nSelah{b}"
+    },
+    {
+     "v": 3,
+     "text": "But you, Yahweh, are a shield around me,\nmy glory, the one who lifts my head."
+    },
+    {
+     "v": 4,
+     "text": "I call out to Yahweh,\nand he answers me from his holy mountain.\nSelah"
+    },
+    {
+     "v": 5,
+     "text": "I lay down and slept;\nI awoke because Yahweh sustains me."
+    },
+    {
+     "v": 6,
+     "text": "I will not fear the tens of thousands\nwho have arrayed themselves against me on every side."
+    },
+    {
+     "v": 7,
+     "text": "Rise, Yahweh! Rescue me, my God!\nFor you strike all my enemies on the cheek;\nyou break the teeth of the wicked.{c}"
+    },
+    {
+     "v": 8,
+     "text": "Rescue belongs to Yahweh.\nMay your blessing be upon your people!\nSelah"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "3 title",
+     "text": "This heading is WLC Psalm 3:1, kept in the reader’s Psalm 3 title. Reader verses 1–8 correspond to WLC 3:2–9. The Hebrew heading attributes or associates the psalm with David and places it when he fled Absalom."
+    },
+    {
+     "m": "b",
+     "ref": "3:2",
+     "text": "Selah is a Hebrew performance marking of uncertain meaning, retained in the text wherever the source has it."
+    },
+    {
+     "m": "c",
+     "ref": "3:7",
+     "text": "The Hebrew past forms can recall earlier deliverance or portray a defeat as assured in this plea."
+    }
+   ],
+   "title": "A psalm of David, when he fled from his son Absalom.{a}",
+   "subheads": {
+    "1": "Trouble on Every Side",
+    "5": "Safe Enough to Sleep"
+   }
+  },
+  {
+   "n": 4,
+   "paras": [
+    1,
+    2,
+    6
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "When I call, answer me, God who vindicates me!\nIn my distress you made room for me.\nBe gracious to me and hear my prayer."
+    },
+    {
+     "v": 2,
+     "text": "You people of rank, how long will you turn my honor into shame?\nHow long will you love what is empty and seek what is false?\nSelah{b}"
+    },
+    {
+     "v": 3,
+     "text": "Know that Yahweh has set apart the faithful for himself;\nYahweh hears when I call to him."
+    },
+    {
+     "v": 4,
+     "text": "Tremble, and do not sin.\nSpeak within your hearts on your beds, and be still.\nSelah{c}"
+    },
+    {
+     "v": 5,
+     "text": "Offer sacrifices that are right,\nand put your trust in Yahweh."
+    },
+    {
+     "v": 6,
+     "text": "Many are saying, “Who will show us good?”\nYahweh, lift the light of your face upon us!"
+    },
+    {
+     "v": 7,
+     "text": "You have given me greater gladness in my heart\nthan they have when their grain and new wine abound.{d}"
+    },
+    {
+     "v": 8,
+     "text": "In peace I will lie down and sleep at once,\nfor you alone, Yahweh, let me dwell in safety."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "4 title",
+     "text": "The Hebrew heading is WLC Psalm 4:1, kept as the reader’s title. Reader verses 1–8 are WLC 4:2–9. The heading gives a musical direction for stringed instruments."
+    },
+    {
+     "m": "b",
+     "ref": "4:2",
+     "text": "Hebrew ‘sons of a man’ may refer to people of standing or address the hearers more broadly. Selah is a performance marking with an uncertain meaning."
+    },
+    {
+     "m": "c",
+     "ref": "4:4",
+     "text": "The Hebrew verb can mean tremble with agitation or be angry; the next line calls for quiet reflection."
+    },
+    {
+     "m": "d",
+     "ref": "4:7",
+     "text": "The Hebrew comparison can also be read temporally, ‘from the time when their grain and new wine were abundant.’"
+    }
+   ],
+   "title": "For the music leader, with stringed instruments. A psalm of David.{a}",
+   "subheads": {
+    "1": "A Prayer at Bedtime"
+   }
+  },
+  {
+   "n": 5,
+   "paras": [
+    1,
+    4,
+    7,
+    11
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Give ear to my words, Yahweh;\npay attention to my quiet groaning."
+    },
+    {
+     "v": 2,
+     "text": "Listen to my cry for help, my King and my God,\nfor it is to you that I pray."
+    },
+    {
+     "v": 3,
+     "text": "Yahweh, in the morning you hear my voice.\nIn the morning I set my plea before you and keep watch.{b}"
+    },
+    {
+     "v": 4,
+     "text": "For you are not a God who delights in wickedness;\nevil cannot dwell with you."
+    },
+    {
+     "v": 5,
+     "text": "The boastful cannot stand before your eyes.\nYou hate all who do wrong."
+    },
+    {
+     "v": 6,
+     "text": "You destroy those who speak lies;\nYahweh detests those who shed blood and practice deceit."
+    },
+    {
+     "v": 7,
+     "text": "But because of your abundant faithful love, I will enter your house.\nI will bow in reverence toward your holy temple."
+    },
+    {
+     "v": 8,
+     "text": "Yahweh, lead me in your righteousness because of those who watch for my fall.\nMake your way straight before me."
+    },
+    {
+     "v": 9,
+     "text": "For nothing in their mouths can be trusted;\nwithin them is destruction.\nTheir throats are open graves;\nthey smooth their tongues with flattery."
+    },
+    {
+     "v": 10,
+     "text": "Hold them guilty, God.\nLet them fall because of their own schemes.\nDrive them out for their many acts of rebellion,\nfor they have rebelled against you."
+    },
+    {
+     "v": 11,
+     "text": "But let all who take refuge in you rejoice.\nLet them sing for joy forever, and shelter them,\nso that those who love your name may exult in you."
+    },
+    {
+     "v": 12,
+     "text": "For you, Yahweh, bless the righteous;\nyou surround them with favor as with a shield."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "5 title",
+     "text": "This heading is WLC Psalm 5:1, kept as the reader’s title. Reader verses 1–12 are WLC 5:2–13. The Hebrew musical term nehiloth is uncertain; ‘flutes’ is a traditional interpretation."
+    },
+    {
+     "m": "b",
+     "ref": "5:3",
+     "text": "Hebrew says ‘I set in order for you’ without naming an object. It can suggest arranging a prayer or an offering; ‘my plea’ follows the prayer in the previous verse."
+    }
+   ],
+   "title": "For the music leader, with flutes. A psalm of David.{a}",
+   "subheads": {
+    "1": "A Morning Prayer",
+    "4": "God Hates Evil",
+    "7": "Guide Me, Yahweh"
+   }
+  }
+ ]
+}
