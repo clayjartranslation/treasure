@@ -2,7 +2,7 @@
  "id": "psalms",
  "name": "Psalms",
  "division": "Old Testament",
- "sourceNote": "Psalms reader 1–25: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 347 Hebrew records are represented in 334 stable numbered reader verses and 22 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. The source workflow for reader chapters 26–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Psalms reader 1–30: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 406 Hebrew records are represented in 392 stable numbered reader verses and 27 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. The source workflow for reader chapters 31–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -335,6 +335,85 @@
     "source": "25:2–22",
     "reader": "25:2–22",
     "verseOffset": 0
+   },
+   {
+    "source": "26:1",
+    "reader": "26:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 26:1"
+   },
+   {
+    "source": "26:1",
+    "reader": "26:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "26:2–12",
+    "reader": "26:2–12",
+    "verseOffset": 0
+   },
+   {
+    "source": "27:1",
+    "reader": "27:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 27:1"
+   },
+   {
+    "source": "27:1",
+    "reader": "27:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "27:2–14",
+    "reader": "27:2–14",
+    "verseOffset": 0
+   },
+   {
+    "source": "28:1",
+    "reader": "28:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 28:1"
+   },
+   {
+    "source": "28:1",
+    "reader": "28:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "28:2–9",
+    "reader": "28:2–9",
+    "verseOffset": 0
+   },
+   {
+    "source": "29:1",
+    "reader": "29:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 29:1"
+   },
+   {
+    "source": "29:1",
+    "reader": "29:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "29:2–11",
+    "reader": "29:2–11",
+    "verseOffset": 0
+   },
+   {
+    "source": "30:1",
+    "reader": "30:intro",
+    "field": "title",
+    "position": "before reader 30:1"
+   },
+   {
+    "source": "30:2–13",
+    "reader": "30:1–12",
+    "verseOffset": -1
    }
   ]
  },
@@ -2678,61 +2757,66 @@
    "verses": [
     {
      "v": 1,
-     "text": "Declare me innocent, Yahweh, for I have lived honestly.\nI have trusted Yahweh and never doubted."
+     "text": "Set things right for me, Yahweh, for I have lived with integrity.\nI have put my trust in Yahweh without wavering."
     },
     {
      "v": 2,
-     "text": "Question me, Yahweh, and put me to the test.\nLook deep into my heart and thoughts.{a}"
+     "text": "Examine me, Yahweh, and put me to the test;\nrefine my deepest thoughts and desires.{b}"
     },
     {
      "v": 3,
-     "text": "Your faithful love stays before my eyes,\nand your truth is the path I have followed."
+     "text": "Your faithful love is always before my eyes,\nand I have lived by your truth."
     },
     {
      "v": 4,
-     "text": "I do not sit with liars.\nI stay away from people who wear masks."
+     "text": "I do not sit with people who deal in falsehood,\nand I will not join those who conceal what they are."
     },
     {
      "v": 5,
-     "text": "I loathe the crowds that do evil,\nand I will not take a seat among the wicked."
+     "text": "I despise gatherings of evildoers;\nI will not sit with the wicked."
     },
     {
      "v": 6,
-     "text": "I rinse my hands to show they are clean,\nand I walk around your altar, Yahweh,"
+     "text": "I wash my hands to show they are innocent,\nand walk around your altar, Yahweh,"
     },
     {
      "v": 7,
-     "text": "singing out my thanks\nand telling about all your wonderful deeds."
+     "text": "raising my voice in thanksgiving\nand recounting all the wonders you have done."
     },
     {
      "v": 8,
-     "text": "Yahweh, I treasure the home where you live,\nthe spot where your glory rests."
+     "text": "Yahweh, I love the home you dwell in,\nthe place where your glory makes its home."
     },
     {
      "v": 9,
-     "text": "Do not sweep me away with sinners,\nor take my life along with killers."
+     "text": "Do not take me away along with sinners\nor end my life with those who shed blood,"
     },
     {
      "v": 10,
-     "text": "Their hands are busy with evil plans,\nand their right hands are loaded with bribes."
+     "text": "whose hands are busy with schemes\nand whose right hands are full of bribes."
     },
     {
      "v": 11,
-     "text": "But I will live an honest life.\nBuy me back and be kind to me."
+     "text": "But I will live with integrity.\nRedeem me and show me mercy."
     },
     {
      "v": 12,
-     "text": "My feet are on level ground.\nIn the great gatherings I will praise Yahweh."
+     "text": "My foot is planted on level ground;\nwhere the people gather, I will bless Yahweh."
     }
    ],
    "notes": [
     {
      "m": "a",
+     "ref": "26 title",
+     "text": "WLC 26:1 contains both the heading and the start of the poem."
+    },
+    {
+     "m": "b",
      "ref": "26:2",
-     "text": "Hebrew “my kidneys and my heart.”"
+     "text": "Hebrew ‘my kidneys and my heart,’ the inward faculties. The verb pictures refining by testing, as with metal."
     }
    ],
-   "title": "By David.",
+   "title": "By David.{a}",
    "subheads": {
     "1": "Test Me",
     "4": "Not Among the Wicked",
@@ -2750,79 +2834,89 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh is my light and my savior.\nWhom should I fear?\nYahweh is the fortress guarding my life.\nWhom should I dread?"
+     "text": "Yahweh is my light and the one who saves me. Who should I fear?\nYahweh is the stronghold of my life. Who can make me afraid?"
     },
     {
      "v": 2,
-     "text": "Evil people came close to eat me alive,\nmy attackers and my enemies,\nbut they were the ones who tripped and fell."
+     "text": "When evildoers close in to devour me,\nmy foes and enemies are the ones who stumble and fall."
     },
     {
      "v": 3,
-     "text": "Though a whole army surrounds me,\nmy heart will not shake.\nThough war breaks out against me,\nI will still be calm."
+     "text": "Though an army camps against me, my heart will not fear.\nThough war rises against me, even then I will trust.{b}"
     },
     {
      "v": 4,
-     "text": "I have asked Yahweh for just one thing,\nand I will keep looking for it:\nto live in Yahweh’s house\nall the days of my life,\nto gaze at how lovely Yahweh is,\nand to ask my questions{a} in his temple."
+     "text": "One thing I have asked of Yahweh, one thing I will seek:\nto make my home in Yahweh’s house all my days,\nto gaze on Yahweh’s beauty and seek him in his sanctuary.{c}"
     },
     {
      "v": 5,
-     "text": "When trouble comes, he will keep me hidden in his shelter.\nHe will conceal me deep in his tent\nand set me up high on a boulder."
+     "text": "On a day of trouble he will shelter me under cover;\nhe will hide me in the privacy of his tent\nand lift me high on a rock."
     },
     {
      "v": 6,
-     "text": "So now I hold my head up above the enemies that surround me.\nI will bring joyful offerings to his tent,\nsinging and making music for Yahweh."
+     "text": "Now I can hold my head high above the enemies around me.\nIn his tent I will offer sacrifices with shouts of joy;\nI will sing and make music to Yahweh."
     },
     {
      "v": 7,
-     "text": "Hear me, Yahweh, when I call out loud.\nBe kind to me and answer."
+     "text": "Hear my voice when I cry out, Yahweh;\nshow me mercy and answer me."
     },
     {
      "v": 8,
-     "text": "My heart told me to look for your face.{b}\nYour face, Yahweh, is what I will look for."
+     "text": "My heart says this to you: “Seek my face.”\nYahweh, it is your face I seek.{d}"
     },
     {
      "v": 9,
-     "text": "Do not hide your face from me.\nDo not send away your servant in your anger.\nYou have been my helper.\nDo not throw me aside or walk out on me,\nGod my savior."
+     "text": "Do not hide your face from me or turn your servant away in anger.\nYou have been my help. Do not cast me off\nor abandon me, God who saves me."
     },
     {
      "v": 10,
-     "text": "Even if my own father and mother walk away,\nYahweh will take me in."
+     "text": "Though my father and mother abandon me,\nYahweh will take me in."
     },
     {
      "v": 11,
-     "text": "Teach me your way, Yahweh.\nLead me on a smooth road,\nbecause so many are watching for me to fall."
+     "text": "Teach me your way, Yahweh,\nand guide me on a level road because of those watching for my downfall."
     },
     {
      "v": 12,
-     "text": "Do not give me over to my enemies’ wishes.\nLiars have stood up to accuse me,\nand they breathe out violence."
+     "text": "Do not hand me over to my enemies’ wishes.\nFalse witnesses have risen against me,\nand violence is on their breath."
     },
     {
      "v": 13,
-     "text": "I am sure I will see Yahweh’s goodness\nwhile I am still alive on earth.{c}"
+     "text": "If I had not believed that I would see Yahweh’s goodness\nin the land of the living …{e}"
     },
     {
      "v": 14,
-     "text": "Wait for Yahweh.\nBe strong and brave in your heart.\nYes, wait for Yahweh."
+     "text": "Put your hope in Yahweh.\nStand strong and take courage;\nput your hope in Yahweh."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "27:4",
-     "text": "Or “to think about him” or “to ask for guidance.”"
+     "ref": "27 title",
+     "text": "WLC 27:1 contains both the heading and the start of the poem."
     },
     {
      "m": "b",
-     "ref": "27:8",
-     "text": "Hebrew “To you my heart said, ‘Seek my face.’” The meaning is uncertain."
+     "ref": "27:3",
+     "text": "Hebrew ‘in this I trust.’ The phrase may mean confidence even in war or point back to Yahweh as the psalmist’s refuge."
     },
     {
      "m": "c",
+     "ref": "27:4",
+     "text": "The last verb may mean to inquire at the sanctuary or to contemplate there. ‘Beauty’ can also mean delight or pleasantness."
+    },
+    {
+     "m": "d",
+     "ref": "27:8",
+     "text": "The Hebrew shifts from ‘to you my heart said’ to the plural command ‘Seek my face.’ The voice issuing the command is not named; it is often understood as God’s call echoed by the speaker’s heart."
+    },
+    {
+     "m": "e",
      "ref": "27:13",
-     "text": "The Hebrew begins with a word meaning “unless,” which the Hebrew scribes marked as doubtful. With it, the line reads, “If I had not believed that I would see...” The Septuagint does not have the word."
+     "text": "The WLC preserves ‘if not’ with extraordinary scribal dots. The condition has no stated outcome; the ellipsis represents that open ending."
     }
    ],
-   "title": "By David.",
+   "title": "By David.{a}",
    "subheads": {
     "1": "Nothing to Fear",
     "4": "One Thing I Want",
@@ -2840,54 +2934,59 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh, I am calling to you.\nYou are my rock, so do not shut your ears.\nIf you say nothing,\nI will join those who sink to the pit."
+     "text": "I call to you, Yahweh, my rock. Do not turn a deaf ear to me.\nIf you say nothing to me, I will be like those who sink into the pit."
     },
     {
      "v": 2,
-     "text": "Listen to my pleading voice\nwhen I call to you for help,\nwhen I raise my hands\ntoward your holy inner room.{a}"
+     "text": "Hear my pleas when I cry to you for help,\nwhen I raise my hands toward your innermost sanctuary.{b}"
     },
     {
      "v": 3,
-     "text": "Do not drag me off with the wicked,\nthe people who do evil,\nwho speak kindly to their neighbors\nwhile hatred fills their hearts."
+     "text": "Do not drag me off with the wicked and those who do harm.\nThey speak peace to their neighbors\nwhile nursing evil in their hearts."
     },
     {
      "v": 4,
-     "text": "Give them what their actions deserve,\nwhat their evil deeds have earned.\nPay them for what their hands have done.\nHand them their due."
+     "text": "Give them what their deeds deserve, what their wicked acts have earned.\nGive them what their hands have done to others;\nlet their actions come back upon them."
     },
     {
      "v": 5,
-     "text": "They have no interest in what Yahweh does\nor in the work of his hands.\nSo he will knock them down and never rebuild them."
+     "text": "They pay no attention to what Yahweh has done\nor to what his hands have made.\nHe will tear them down and never build them up."
     },
     {
      "v": 6,
-     "text": "Blessed be Yahweh,\nbecause he heard me begging for kindness."
+     "text": "Blessed be Yahweh,\nfor he has heard my pleading."
     },
     {
      "v": 7,
-     "text": "Yahweh is my strength and my shield.\nMy heart put its trust in him, and he came to my aid.\nMy heart leaps for joy,\nand my song will thank him."
+     "text": "Yahweh is my strength and my shield. My heart trusted him, and he helped me.\nMy heart leaps for joy, and I will thank him with my song."
     },
     {
      "v": 8,
-     "text": "Yahweh is the strength of his people,{b}\nand a safe fortress for the king he chose."
+     "text": "Yahweh is their strength;\nhe is a stronghold of deliverance for his anointed one.{c}"
     },
     {
      "v": 9,
-     "text": "Save your people and bless the ones who are yours.\nBe their shepherd and hold them up always."
+     "text": "Save your people and bless those who are your own.\nShepherd them and carry them forever."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "28:2",
-     "text": "Hebrew debir, the innermost room of the temple, the Most Holy Place."
+     "ref": "28 title",
+     "text": "WLC 28:1 contains both the heading and the start of the poem."
     },
     {
      "m": "b",
+     "ref": "28:2",
+     "text": "The Hebrew debir denotes the sanctuary’s inner chamber."
+    },
+    {
+     "m": "c",
      "ref": "28:8",
-     "text": "Some Hebrew copies, the Septuagint, and the Syriac say “his people.” Most Hebrew copies say “their strength.”"
+     "text": "The WLC reads ‘their strength,’ without identifying the people in this line; verse 9 calls them Yahweh’s people. ‘Anointed one’ translates Hebrew meshicho."
     }
    ],
-   "title": "By David.",
+   "title": "By David.{a}",
    "subheads": {
     "1": "Hear My Call",
     "3": "Pay Back the Wicked",
@@ -2904,87 +3003,87 @@
    "verses": [
     {
      "v": 1,
-     "text": "Give to Yahweh, you heavenly beings,{a}\ngive to Yahweh glory and strength."
+     "text": "Give Yahweh his due, you heavenly beings;\ngive Yahweh glory and strength.{b}"
     },
     {
      "v": 2,
-     "text": "Give to Yahweh the honor his name deserves.\nBow to Yahweh in his holy splendor.{b}"
+     "text": "Give Yahweh the glory his name deserves;\nbow before Yahweh in the splendor of holiness.{c}"
     },
     {
      "v": 3,
-     "text": "Yahweh’s voice rolls over the waters.\nThe glorious God thunders.\nYahweh is over the mighty waters."
+     "text": "Yahweh’s voice rolls over the waters;\nthe God of glory thunders,\nYahweh over the vast waters."
     },
     {
      "v": 4,
-     "text": "Yahweh’s voice is full of power.\nYahweh’s voice is full of majesty."
+     "text": "Yahweh’s voice rings with power;\nYahweh’s voice rings with majesty."
     },
     {
      "v": 5,
-     "text": "Yahweh’s voice snaps cedar trees.\nYahweh snaps the cedars of Lebanon.{c}"
+     "text": "Yahweh’s voice breaks cedars;\nYahweh shatters the cedars of Lebanon."
     },
     {
      "v": 6,
-     "text": "He makes the mountains jump like a calf,\nLebanon and Sirion{d} like a young wild bull."
+     "text": "He makes Lebanon leap like a calf\nand Sirion like a young wild ox.{d}"
     },
     {
      "v": 7,
-     "text": "Yahweh’s voice flashes out flames of fire."
+     "text": "Yahweh’s voice cuts through with flames of fire.{e}"
     },
     {
      "v": 8,
-     "text": "Yahweh’s voice makes the desert shake.\nYahweh shakes the desert of Kadesh.{e}"
+     "text": "Yahweh’s voice shakes the wilderness;\nYahweh shakes the wilderness of Kadesh."
     },
     {
      "v": 9,
-     "text": "Yahweh’s voice makes deer give birth{f}\nand strips the forests bare.\nIn his temple everyone shouts, “Glory!”"
+     "text": "Yahweh’s voice makes the deer give birth and strips the forests bare.\nIn his sanctuary everyone cries, “Glory!”{f}"
     },
     {
      "v": 10,
-     "text": "Yahweh sat on his throne above the great flood.{g}\nYahweh sits on his throne as King forever."
+     "text": "Yahweh sat enthroned over the flood;\nYahweh sits as king forever.{g}"
     },
     {
      "v": 11,
-     "text": "May Yahweh give strength to his people.\nMay Yahweh bless his people with peace."
+     "text": "May Yahweh give his people strength;\nmay Yahweh bless his people with peace."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "29:1",
-     "text": "Hebrew bene ‘elim, “sons of gods.” They are the heavenly beings around God’s throne."
+     "ref": "29 title",
+     "text": "WLC 29:1 contains the heading and the opening appeal to the heavenly beings."
     },
     {
      "m": "b",
-     "ref": "29:2",
-     "text": "Or “in holy clothing.”"
+     "ref": "29:1",
+     "text": "Hebrew ‘sons of gods’ or ‘sons of divine beings.’ The psalm calls on them to give glory to Yahweh."
     },
     {
      "m": "c",
-     "ref": "29:5",
-     "text": "Lebanon means “white,” probably for its snowy peaks or white rock."
+     "ref": "29:2",
+     "text": "The phrase can also be understood as worship in holy attire."
     },
     {
      "m": "d",
      "ref": "29:6",
-     "text": "Sirion is the Sidonian name for Mount Hermon. See Deuteronomy 3:9."
+     "text": "Deuteronomy 3:9 identifies Sirion as the Sidonian name for Hermon."
     },
     {
      "m": "e",
-     "ref": "29:8",
-     "text": "Kadesh is a desert place south of Canaan. Its name means “holy.”"
+     "ref": "29:7",
+     "text": "Literally, ‘hews flames of fire.’ Lightning fits the storm imagery, but the Hebrew speaks of flames."
     },
     {
      "m": "f",
      "ref": "29:9",
-     "text": "Or, with a small change, “twists the oak trees.”"
+     "text": "The pointed Hebrew reads ‘deer’ (female deer) and can mean ‘makes them give birth’; some understand the line as twisting trees. The next line unmistakably refers to forests."
     },
     {
      "m": "g",
      "ref": "29:10",
-     "text": "Hebrew mabbul, used elsewhere only for Noah’s flood. See Genesis 6–11."
+     "text": "The Hebrew word mabbul is also used in Genesis for the flood in Noah’s day."
     }
    ],
-   "title": "A psalm of David.",
+   "title": "A psalm of David.{a}",
    "subheads": {
     "1": "Give Yahweh the Glory",
     "3": "The Voice of Yahweh",
@@ -3002,76 +3101,76 @@
    "verses": [
     {
      "v": 1,
-     "text": "I will honor you, Yahweh, for you pulled me up from the deep.\nYou never let my enemies cheer over me."
+     "text": "I will lift you high, Yahweh, because you lifted me out\nand did not let my enemies celebrate over me."
     },
     {
      "v": 2,
-     "text": "Yahweh my God, I shouted to you for help,\nand you cured me."
+     "text": "Yahweh my God, I cried to you for help,\nand you healed me."
     },
     {
      "v": 3,
-     "text": "Yahweh, you hauled me up out of the grave.{b}\nYou gave me life, so I did not drop into the pit."
+     "text": "Yahweh, you brought me up from Sheol;\nyou kept me alive, from going down into the pit.{b}"
     },
     {
      "v": 4,
-     "text": "Sing to Yahweh, all his loyal people.\nThank him as you recall his holy name.{c}"
+     "text": "Sing to Yahweh, you who are faithful to him;\ngive thanks as you remember his holiness."
     },
     {
      "v": 5,
-     "text": "Anger lasts him only a moment,\nbut his goodness lasts all through life.\nTears may stay the night,\nbut a shout of joy comes with the morning."
+     "text": "His anger lasts a moment; his favor lasts a lifetime.\nWeeping may stay overnight, but morning brings a shout of joy."
     },
     {
      "v": 6,
-     "text": "When all was going well, I said,\n“Nothing will ever shake me.”"
+     "text": "When I felt secure, I said,\n“I will never be shaken.”"
     },
     {
      "v": 7,
-     "text": "Yahweh, in your kindness you made my mountain firm.\nBut when you covered your face, I panicked."
+     "text": "Yahweh, in your favor you made my mountain stand firm.\nThen you hid your face, and I was terrified.{c}"
     },
     {
      "v": 8,
-     "text": "I called out to you, Yahweh.\nI begged the Lord for mercy."
+     "text": "I called out to you, Yahweh;\nI pleaded with you, my Lord:"
     },
     {
      "v": 9,
-     "text": "I said, “What good is my death,\nif I go down to the pit?\nCan dust sing your praise?\nCan it tell people you are true?"
+     "text": "“What good comes from my death, from my going down into the grave?\nWill the dust thank you? Will it tell of your faithfulness?"
     },
     {
      "v": 10,
-     "text": "Listen, Yahweh, and be kind to me!\nYahweh, help me!”"
+     "text": "Hear me, Yahweh, and show me mercy.\nYahweh, come to my help!”"
     },
     {
      "v": 11,
-     "text": "You changed my crying into dancing.\nYou took off my sackcloth and dressed me in joy,"
+     "text": "You turned my mourning into dancing.\nYou loosened my sackcloth and wrapped me in joy,"
     },
     {
      "v": 12,
-     "text": "so that my heart{d} will sing to you without ever falling silent.\nYahweh my God, my thanks to you will never end!"
+     "text": "so that my whole being might sing to you instead of falling silent.\nYahweh my God, I will thank you forever.{d}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "30 title",
-     "text": "This may be the temple or David’s palace. Jewish tradition uses this psalm at Hanukkah, the feast that remembers the temple being made holy again."
+     "text": "WLC 30:1 is the heading alone and does not identify the house. Reader 30:1–12 corresponds to WLC 30:2–13."
     },
     {
      "m": "b",
      "ref": "30:3",
-     "text": "Hebrew Sheol, the place of the dead."
+     "text": "Sheol is the realm of the dead. The WLC reading tradition says ‘from my going down’; its written form can be read ‘from among those going down.’"
     },
     {
      "m": "c",
-     "ref": "30:4",
-     "text": "Hebrew “at the memory of his holiness.”"
+     "ref": "30:7",
+     "text": "Hebrew ‘you established strength for my mountain.’ The mountain is retained as an image of security and is not identified by name."
     },
     {
      "m": "d",
      "ref": "30:12",
-     "text": "Hebrew “my glory,” meaning my soul or my whole self."
+     "text": "The Hebrew speaker calls the singing self ‘glory’; ‘my whole being’ expresses that poetic use."
     }
    ],
-   "title": "A psalm. A song for the dedication of the house.{a} By David.",
+   "title": "A psalm. A song for the dedication of the house. By David.{a}",
    "subheads": {
     "1": "You Lifted Me Up",
     "4": "Weeping Turns to Joy",
