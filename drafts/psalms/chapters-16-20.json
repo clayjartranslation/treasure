@@ -1,0 +1,748 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "Old Testament",
+ "sourceNote": "Psalms reader 16–20: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 102 Hebrew records are represented in 99 stable numbered reader verses and five separately displayed titles. Psalms 16 and 17 divide WLC verse 1 into title and reader verse 1. Psalm 18 combines WLC 18:1 with ‘He said’ from 18:2 in the title, leaving the rest of 18:2 as reader 18:1. Psalms 19 and 20 move only WLC verse 1 to the title, with remaining verses shifted by one. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "16:1",
+    "reader": "16:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 16:1"
+   },
+   {
+    "source": "16:1",
+    "reader": "16:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "16:2–11",
+    "reader": "16:2–11",
+    "verseOffset": 0
+   },
+   {
+    "source": "17:1",
+    "reader": "17:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 17:1"
+   },
+   {
+    "source": "17:1",
+    "reader": "17:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "17:2–15",
+    "reader": "17:2–15",
+    "verseOffset": 0
+   },
+   {
+    "source": "18:1",
+    "reader": "18:intro",
+    "field": "title",
+    "readerPart": 1,
+    "position": "before reader 18:1"
+   },
+   {
+    "source": "18:2",
+    "reader": "18:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "readerPart": 2,
+    "position": "before reader 18:1"
+   },
+   {
+    "source": "18:2",
+    "reader": "18:1",
+    "sourcePart": 2,
+    "verseOffset": -1
+   },
+   {
+    "source": "18:3–51",
+    "reader": "18:2–50",
+    "verseOffset": -1
+   },
+   {
+    "source": "19:1",
+    "reader": "19:intro",
+    "field": "title",
+    "position": "before reader 19:1"
+   },
+   {
+    "source": "19:2–15",
+    "reader": "19:1–14",
+    "verseOffset": -1
+   },
+   {
+    "source": "20:1",
+    "reader": "20:intro",
+    "field": "title",
+    "position": "before reader 20:1"
+   },
+   {
+    "source": "20:2–10",
+    "reader": "20:1–9",
+    "verseOffset": -1
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 16,
+   "paras": [
+    1,
+    5,
+    9
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Keep me safe, God,\nfor in you I take refuge."
+    },
+    {
+     "v": 2,
+     "text": "I say to Yahweh, “You are my Lord;\nI have no good apart from you.”{b}"
+    },
+    {
+     "v": 3,
+     "text": "As for the holy ones in the land,\nthey are the noble ones in whom I take all my delight.{c}"
+    },
+    {
+     "v": 4,
+     "text": "The sorrows of those who hurry after another god will multiply.\nI will not pour out their offerings of blood\nor take their names upon my lips."
+    },
+    {
+     "v": 5,
+     "text": "Yahweh is my allotted share and my cup;\nyou hold my lot secure."
+    },
+    {
+     "v": 6,
+     "text": "The measuring lines fell for me in pleasant places;\nyes, my inheritance is beautiful to me."
+    },
+    {
+     "v": 7,
+     "text": "I will bless Yahweh, who gives me counsel;\neven at night my inward thoughts instruct me.{d}"
+    },
+    {
+     "v": 8,
+     "text": "I keep Yahweh always before me.\nWith him at my right hand, I will not be shaken."
+    },
+    {
+     "v": 9,
+     "text": "So my heart is glad, and my whole being rejoices;\neven my flesh will dwell securely.{e}"
+    },
+    {
+     "v": 10,
+     "text": "For you will not abandon my life to Sheol\nor let your faithful one see the pit.{f}"
+    },
+    {
+     "v": 11,
+     "text": "You make known to me the path of life.\nIn your presence there is fullness of joy,\nand at your right hand are delights forever."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "16 title",
+     "text": "The title and the first prayer line share WLC 16:1; the title is kept separately without shifting the numbered verse. Miktam is an uncertain term for a type of psalm."
+    },
+    {
+     "m": "b",
+     "ref": "16:2",
+     "text": "The pointed Hebrew form of ‘say’ is commonly heard as an address to the speaker’s own soul or as an unusual first-person form. The last short phrase can also be read as saying the speaker’s goodness does not extend to God."
+    },
+    {
+     "m": "c",
+     "ref": "16:3",
+     "text": "The Hebrew is compressed. The holy ones in the land may be faithful people devoted to God; some take this and the next line as a contrast with other objects of devotion."
+    },
+    {
+     "m": "d",
+     "ref": "16:7",
+     "text": "Hebrew literally ‘my kidneys instruct me,’ referring to deeply inward thought or feeling."
+    },
+    {
+     "m": "e",
+     "ref": "16:9",
+     "text": "Hebrew ‘my glory’ can point to the speaker’s inner self or the self that expresses praise."
+    },
+    {
+     "m": "f",
+     "ref": "16:10",
+     "text": "Sheol is the realm of the dead. ‘The pit’ may mean the grave or destruction; the Greek Septuagint renders it ‘decay,’ a form cited in Acts 2:27 and 13:35."
+    }
+   ],
+   "title": "A Miktam of David.{a}",
+   "subheads": {
+    "1": "You Are My Only Good",
+    "5": "A Beautiful Inheritance",
+    "9": "Joy Forever"
+   }
+  },
+  {
+   "n": 17,
+   "paras": [
+    1,
+    6,
+    13
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Hear my just plea, Yahweh; attend to my cry.\nGive ear to my prayer;\nit comes from lips free of deceit."
+    },
+    {
+     "v": 2,
+     "text": "Let my verdict come from before you;\nlet your eyes see what is right."
+    },
+    {
+     "v": 3,
+     "text": "You have tested my heart and visited me by night.\nYou have tried me and found nothing;\nI have resolved that my mouth will not transgress.{b}"
+    },
+    {
+     "v": 4,
+     "text": "As for human deeds, by the word of your lips\nI have kept clear of the paths of the violent.{c}"
+    },
+    {
+     "v": 5,
+     "text": "My steps have held to your tracks;\nmy feet have not slipped."
+    },
+    {
+     "v": 6,
+     "text": "I call to you, for you will answer me, God.\nBend your ear toward me and hear my words."
+    },
+    {
+     "v": 7,
+     "text": "Show the wonder of your faithful love,\nyou who save those who take refuge at your right hand\nfrom those who rise against them.{d}"
+    },
+    {
+     "v": 8,
+     "text": "Guard me as you would the pupil of an eye;\nhide me in the shadow of your wings"
+    },
+    {
+     "v": 9,
+     "text": "from the wicked who assail me,\nfrom deadly enemies who surround me."
+    },
+    {
+     "v": 10,
+     "text": "They have closed their hearts in fat;\nwith their mouths they speak arrogantly.{e}"
+    },
+    {
+     "v": 11,
+     "text": "They have now surrounded us along our path;\nthey fix their eyes on forcing us to the ground."
+    },
+    {
+     "v": 12,
+     "text": "He is like a lion hungry to tear its prey,\nlike a young lion crouched out of sight."
+    },
+    {
+     "v": 13,
+     "text": "Rise, Yahweh! Confront him and bring him down.\nRescue my life from the wicked by your sword."
+    },
+    {
+     "v": 14,
+     "text": "By your hand, Yahweh, rescue me from such mortals,\npeople of this world whose portion is in this life.\nYou fill their bellies with what you have stored up;\ntheir children eat their fill, and they leave the rest to their little ones.{f}"
+    },
+    {
+     "v": 15,
+     "text": "But as for me, in righteousness I will see your face;\nwhen I awake, I will be satisfied with your likeness.{g}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "17 title",
+     "text": "WLC 17:1 contains both the prayer heading and the numbered verse. They remain distinct reader fields without moving the verse."
+    },
+    {
+     "m": "b",
+     "ref": "17:3",
+     "text": "The Hebrew can connect the resolve to the second line, as here, or use the word for a plan or intention as what God finds absent."
+    },
+    {
+     "m": "c",
+     "ref": "17:4",
+     "text": "Hebrew literally says ‘I have kept/watchfully observed the paths of the violent.’ The negative sense ‘kept clear’ expresses the context without supplying a different Hebrew verb."
+    },
+    {
+     "m": "d",
+     "ref": "17:7",
+     "text": "‘At/by your right hand’ can describe where the faithful take refuge or the means by which God saves them."
+    },
+    {
+     "m": "e",
+     "ref": "17:10",
+     "text": "Hebrew literally ‘they have closed their fat.’ The difficult image appears to describe being insulated or unfeeling; ‘hearts’ is supplied in English."
+    },
+    {
+     "m": "f",
+     "ref": "17:14",
+     "text": "The stored portion and the children’s satisfaction can be understood as the prosperity of those who oppose the speaker or, with different clause boundaries, as a blessing the speaker requests for God’s own. The Hebrew is compressed."
+    },
+    {
+     "m": "g",
+     "ref": "17:15",
+     "text": "The verse does not say whether waking is an ordinary waking to renewed awareness of God or something beyond that; the speaker contrasts this satisfaction with the portion in the preceding verse."
+    }
+   ],
+   "title": "A prayer of David.{a}",
+   "subheads": {
+    "1": "A Case for Justice",
+    "6": "Hide Me in Your Shadow",
+    "13": "Rise Up, Yahweh"
+   }
+  },
+  {
+   "n": 18,
+   "paras": [
+    1,
+    4,
+    7,
+    16,
+    20,
+    25,
+    30,
+    37,
+    43,
+    46
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "I love you, Yahweh,\nmy strength.{b}"
+    },
+    {
+     "v": 2,
+     "text": "Yahweh is my rocky crag, my stronghold, and my rescuer.\nMy God is my rock, where I take refuge,\nmy shield, the horn of my rescue, my high fortress."
+    },
+    {
+     "v": 3,
+     "text": "I call to Yahweh, who deserves praise,\nand I am saved from my enemies."
+    },
+    {
+     "v": 4,
+     "text": "Cords of death wrapped around me,\nand torrents of ruin terrified me.{c}"
+    },
+    {
+     "v": 5,
+     "text": "The cords of Sheol surrounded me;\nthe snares of death confronted me."
+    },
+    {
+     "v": 6,
+     "text": "In my distress I called to Yahweh;\nI cried out to my God.\nFrom his temple he heard my voice;\nmy cry before him reached his ears."
+    },
+    {
+     "v": 7,
+     "text": "The earth rocked and shook.\nThe foundations of the mountains trembled;\nthey shook because he was angry.{d}"
+    },
+    {
+     "v": 8,
+     "text": "Smoke rose from his nostrils.\nFire from his mouth consumed,\nand burning coals blazed from him."
+    },
+    {
+     "v": 9,
+     "text": "He bent the heavens and came down,\nwith thick cloud under his feet."
+    },
+    {
+     "v": 10,
+     "text": "He rode on a cherub and flew,\nswooping on the wings of the wind."
+    },
+    {
+     "v": 11,
+     "text": "He made darkness his hiding place,\nhis shelter all around him,\ndark waters in thick clouds."
+    },
+    {
+     "v": 12,
+     "text": "Out of the brightness before him, his clouds passed by\nwith hailstones and burning coals.{e}"
+    },
+    {
+     "v": 13,
+     "text": "Yahweh thundered in the heavens;\nthe Most High gave voice,\nwith hailstones and burning coals."
+    },
+    {
+     "v": 14,
+     "text": "He sent out his arrows and scattered them;\nhe sent lightning in abundance and threw them into confusion."
+    },
+    {
+     "v": 15,
+     "text": "The channels of the waters came into view,\nand the foundations of the world lay bare,\nat your rebuke, Yahweh,\nat the blast from your nostrils.{f}"
+    },
+    {
+     "v": 16,
+     "text": "He reached down from on high and took hold of me;\nhe pulled me out of deep waters."
+    },
+    {
+     "v": 17,
+     "text": "He rescued me from my powerful enemy\nand from those who hated me, for they were stronger than I."
+    },
+    {
+     "v": 18,
+     "text": "They came at me on the day of my calamity,\nbut Yahweh was my support."
+    },
+    {
+     "v": 19,
+     "text": "He brought me out into an open place;\nhe rescued me because he delighted in me."
+    },
+    {
+     "v": 20,
+     "text": "Yahweh rewarded me according to my righteousness;\nhe repaid me according to the cleanness of my hands."
+    },
+    {
+     "v": 21,
+     "text": "For I have kept to Yahweh’s ways\nand have not wickedly turned from my God."
+    },
+    {
+     "v": 22,
+     "text": "All his judgments were before me;\nI did not put his statutes aside."
+    },
+    {
+     "v": 23,
+     "text": "I was blameless with him\nand kept myself from wrongdoing."
+    },
+    {
+     "v": 24,
+     "text": "So Yahweh repaid me according to my righteousness,\naccording to the cleanness of my hands before his eyes."
+    },
+    {
+     "v": 25,
+     "text": "With the faithful you show yourself faithful;\nwith the blameless you show yourself blameless."
+    },
+    {
+     "v": 26,
+     "text": "With the pure you show yourself pure;\nwith the crooked you prove shrewd."
+    },
+    {
+     "v": 27,
+     "text": "For you rescue a people brought low,\nbut you bring down haughty eyes."
+    },
+    {
+     "v": 28,
+     "text": "For you light my lamp;\nYahweh my God lights up my darkness.{g}"
+    },
+    {
+     "v": 29,
+     "text": "With you I can run against a troop,\nand with my God I can leap over a wall."
+    },
+    {
+     "v": 30,
+     "text": "God’s way is without fault;\nYahweh’s word has been refined.\nHe is a shield to all who take refuge in him."
+    },
+    {
+     "v": 31,
+     "text": "For who is God apart from Yahweh?\nAnd who is a rock except our God?"
+    },
+    {
+     "v": 32,
+     "text": "This is the God who equips me with strength\nand makes my way blameless."
+    },
+    {
+     "v": 33,
+     "text": "He makes my feet like a deer’s\nand sets me securely on my heights."
+    },
+    {
+     "v": 34,
+     "text": "He trains my hands for battle;\nmy arms can bend a bronze bow."
+    },
+    {
+     "v": 35,
+     "text": "You gave me the shield of your rescue;\nyour right hand upheld me,\nand your gentleness made me great.{h}"
+    },
+    {
+     "v": 36,
+     "text": "You made room for my steps beneath me,\nand my ankles did not give way."
+    },
+    {
+     "v": 37,
+     "text": "I pursued my enemies and overtook them.\nI did not turn back until they were finished."
+    },
+    {
+     "v": 38,
+     "text": "I struck them down, and they could not rise;\nthey fell under my feet."
+    },
+    {
+     "v": 39,
+     "text": "You equipped me with strength for battle\nand brought my attackers down beneath me."
+    },
+    {
+     "v": 40,
+     "text": "You made my enemies turn their backs to me,\nand I put an end to those who hated me."
+    },
+    {
+     "v": 41,
+     "text": "They cried for help, but no one rescued them;\nthey called to Yahweh, but he did not answer them."
+    },
+    {
+     "v": 42,
+     "text": "I ground them like dust before the wind;\nI poured them out like mud from the streets."
+    },
+    {
+     "v": 43,
+     "text": "You rescued me from the disputes of a people;\nyou set me at the head of nations.\nA people I did not know now serves me.{i}"
+    },
+    {
+     "v": 44,
+     "text": "As soon as they hear of me, they obey;\nforeigners come to me with feigned submission."
+    },
+    {
+     "v": 45,
+     "text": "Foreigners lose heart\nand come trembling out of their strongholds."
+    },
+    {
+     "v": 46,
+     "text": "Yahweh lives! Blessed be my rock!\nMay the God who rescues me be lifted high,"
+    },
+    {
+     "v": 47,
+     "text": "the God who grants me vindication\nand brings peoples under me,"
+    },
+    {
+     "v": 48,
+     "text": "who rescues me from my enemies.\nYou lift me above those who rise against me;\nyou save me from the violent man."
+    },
+    {
+     "v": 49,
+     "text": "Therefore I will thank you among the nations, Yahweh;\nI will sing praise to your name."
+    },
+    {
+     "v": 50,
+     "text": "He gives great victories to his king\nand shows faithful love to his anointed,\nto David and his descendants forever.{j}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "18 title",
+     "text": "Most of the heading is WLC 18:1. The opening ‘He said’ from WLC 18:2 is kept at the end of this title; the remainder of WLC 18:2 starts reader verse 1. A parallel song appears in 2 Samuel 22, but this wording follows the Hebrew of Psalm 18 where they differ."
+    },
+    {
+     "m": "b",
+     "ref": "18:1",
+     "text": "This opening address is present in Psalm 18 but not at the start of the parallel song in 2 Samuel 22."
+    },
+    {
+     "m": "c",
+     "ref": "18:4",
+     "text": "Psalm 18 reads ‘cords of death’; the parallel in 2 Samuel 22 calls them ‘breakers’ or ‘waves.’ The next Hebrew expression here can mean torrents of ruin or worthlessness."
+    },
+    {
+     "m": "d",
+     "ref": "18:7",
+     "text": "Psalm 18 says ‘foundations of the mountains’; 2 Samuel 22 speaks of the foundations of the heavens."
+    },
+    {
+     "m": "e",
+     "ref": "18:12",
+     "text": "The Hebrew word order is compressed. The following verse repeats ‘hailstones and burning coals’ in this pinned text; both occurrences are retained."
+    },
+    {
+     "m": "f",
+     "ref": "18:15",
+     "text": "Psalm 18 says ‘channels of the waters’; the parallel in 2 Samuel 22 says ‘channels of the sea.’ The psalm changes to direct address (‘your’) here."
+    },
+    {
+     "m": "g",
+     "ref": "18:28",
+     "text": "Psalm 18 says Yahweh lights the speaker’s lamp; in 2 Samuel 22 Yahweh is called the speaker’s lamp."
+    },
+    {
+     "m": "h",
+     "ref": "18:35",
+     "text": "The Hebrew can indicate Yahweh’s gentleness, humility, or condescension in helping the speaker. Psalm 18 also explicitly names his supporting right hand."
+    },
+    {
+     "m": "i",
+     "ref": "18:43",
+     "text": "The pinned Hebrew says ‘disputes of a people,’ without the possessive ‘my’ found in 2 Samuel 22."
+    },
+    {
+     "m": "j",
+     "ref": "18:50",
+     "text": "The Hebrew marginal reading is a verb meaning ‘makes great,’ used here; the written consonants can be read ‘tower of victories.’"
+    }
+   ],
+   "title": "For the music leader. Of David, Yahweh’s servant, who spoke the words of this song to Yahweh on the day Yahweh rescued him from the grasp of all his enemies and from Saul’s hand.{a} He said:",
+   "subheads": {
+    "1": "My Rock and My Rescuer",
+    "4": "Death Closes In",
+    "7": "God Comes Down",
+    "16": "He Pulled Me Out",
+    "20": "Reward for a Clean Life",
+    "25": "You Treat People Fairly",
+    "30": "Strength for Battle",
+    "37": "Winning the Fight",
+    "43": "King Over Nations",
+    "46": "Praise Yahweh"
+   }
+  },
+  {
+   "n": 19,
+   "paras": [
+    1,
+    7,
+    12
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "The heavens tell of God’s glory;\nthe expanse above declares what his hands have made."
+    },
+    {
+     "v": 2,
+     "text": "Day pours out speech to day,\nand night makes knowledge known to night."
+    },
+    {
+     "v": 3,
+     "text": "There is no spoken message, no words;\nno voice of theirs is heard.{b}"
+    },
+    {
+     "v": 4,
+     "text": "Yet their line has gone out through all the earth,\nand their words to the edge of the world.\nIn the heavens he has set a tent for the sun.{c}"
+    },
+    {
+     "v": 5,
+     "text": "It comes out like a bridegroom leaving his chamber\nand rejoices to run its course like a strong runner."
+    },
+    {
+     "v": 6,
+     "text": "It rises at one end of the heavens\nand makes its circuit to the other end.\nNothing is hidden from its heat."
+    },
+    {
+     "v": 7,
+     "text": "Yahweh’s instruction is whole, bringing life back.\nYahweh’s testimony is trustworthy, making the inexperienced wise."
+    },
+    {
+     "v": 8,
+     "text": "Yahweh’s precepts are upright, giving joy to the heart.\nYahweh’s command is clear, giving light to the eyes."
+    },
+    {
+     "v": 9,
+     "text": "Reverence for Yahweh is pure, lasting forever.\nYahweh’s judgments are true, altogether righteous."
+    },
+    {
+     "v": 10,
+     "text": "They are more desirable than gold, even much refined gold;\nsweeter than honey dripping from the comb."
+    },
+    {
+     "v": 11,
+     "text": "By them your servant also receives warning;\nin keeping them there is great reward."
+    },
+    {
+     "v": 12,
+     "text": "Who can recognize all their errors?\nClear me of faults hidden from me."
+    },
+    {
+     "v": 13,
+     "text": "Also hold your servant back from presumptuous acts;\ndo not let them rule over me.\nThen I will be blameless,\nclear of great rebellion.{d}"
+    },
+    {
+     "v": 14,
+     "text": "May what my mouth says and what my heart ponders\nbe pleasing before you,\nYahweh, my rock and my redeemer."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "19 title",
+     "text": "WLC 19:1 is the heading; reader 19:1–14 corresponds to WLC 19:2–15."
+    },
+    {
+     "m": "b",
+     "ref": "19:3",
+     "text": "Hebrew reads ‘without their voice being heard.’ The point can be that the heavens’ witness is not an audible human language."
+    },
+    {
+     "m": "c",
+     "ref": "19:4",
+     "text": "The WLC reads ‘their line,’ perhaps a line stretched across the earth. The Greek Septuagint reads ‘their sound,’ the wording cited in Romans 10:18."
+    },
+    {
+     "m": "d",
+     "ref": "19:13",
+     "text": "The Hebrew can refer to arrogant people or to presumptuous acts. This translation takes the expression as acts of willful wrongdoing."
+    }
+   ],
+   "title": "For the music leader. A psalm of David.{a}",
+   "subheads": {
+    "1": "The Sky Speaks",
+    "7": "The Worth of God’s Teaching",
+    "12": "A Prayer for a Clean Heart"
+   }
+  },
+  {
+   "n": 20,
+   "paras": [
+    1,
+    6
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "May Yahweh answer you in a day of trouble.\nMay the name of Jacob’s God keep you above harm."
+    },
+    {
+     "v": 2,
+     "text": "May he send you help from the holy place\nand hold you up from Zion."
+    },
+    {
+     "v": 3,
+     "text": "May he remember all your offerings\nand accept your burnt offering.\nSelah{b}"
+    },
+    {
+     "v": 4,
+     "text": "May he give you what your heart desires\nand bring all your plans to fulfillment."
+    },
+    {
+     "v": 5,
+     "text": "May we shout for joy at your victory\nand raise banners in the name of our God.\nMay Yahweh fulfill all your requests."
+    },
+    {
+     "v": 6,
+     "text": "Now I know that Yahweh saves his anointed.\nHe answers him from his holy heavens\nwith the saving might of his right hand."
+    },
+    {
+     "v": 7,
+     "text": "Some call to mind chariots, and others horses,\nbut we call on the name of Yahweh our God.{c}"
+    },
+    {
+     "v": 8,
+     "text": "They have bowed down and fallen,\nbut we have risen and stand firm."
+    },
+    {
+     "v": 9,
+     "text": "Yahweh, save!\nMay the King answer us when we call.{d}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "20 title",
+     "text": "WLC 20:1 is the heading; reader 20:1–9 corresponds to WLC 20:2–10."
+    },
+    {
+     "m": "b",
+     "ref": "20:3",
+     "text": "The offering verb can mean ‘regard as rich/fat,’ a picture of approval. Selah is a Hebrew performance marking of uncertain meaning."
+    },
+    {
+     "m": "c",
+     "ref": "20:7",
+     "text": "The first line leaves its verb unstated; the Hebrew verb appears in the second line and can mean ‘mention,’ ‘remember,’ or ‘call on.’"
+    },
+    {
+     "m": "d",
+     "ref": "20:9",
+     "text": "The Hebrew accents separate ‘Yahweh, save!’ from ‘May the King answer us’ as rendered here. Other readings connect ‘the king’ to the request for rescue."
+    }
+   ],
+   "title": "For the music leader. A psalm of David.{a}",
+   "subheads": {
+    "1": "A Prayer for the King",
+    "6": "Trust in Yahweh, Not Horses"
+   }
+  }
+ ]
+}
