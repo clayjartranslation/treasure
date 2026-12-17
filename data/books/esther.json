@@ -2,7 +2,7 @@
  "id": "esther",
  "name": "Esther",
  "division": "Old Testament",
- "sourceNote": "Esther reader 1–5: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Esth.xml SHA-256 f9b5b8adaf504dcac409bb6a27c9328967f47eeb4e920070cd53ef5301299019, Git blob a644e4aedc0bcde6f609aff48bb17e3efa5d6fc1. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Esth.xml. All 91 Hebrew source and reader coordinates match. Greek additions are not part of this batch. The source workflow for reader chapters 6–10 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Esther reader 1–10: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Esth.xml SHA-256 f9b5b8adaf504dcac409bb6a27c9328967f47eeb4e920070cd53ef5301299019, Git blob a644e4aedc0bcde6f609aff48bb17e3efa5d6fc1. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Esth.xml. All 167 Hebrew source and reader coordinates match. Greek additions are not part of this Hebrew translation. © 2026 Jose Santiago. All rights reserved.",
  "chapters": [
   {
    "n": 1,
@@ -513,142 +513,140 @@
    "n": 6,
    "paras": [
     1,
+    4,
+    6,
+    10,
     12
    ],
    "verses": [
     {
      "v": 1,
-     "text": "That night the king could not sleep. He ordered that the record book of the important events of his reign be brought and read to him."
+     "text": "That night the king could not sleep. He ordered the book of records, the royal annals, to be brought and read aloud to him."
     },
     {
      "v": 2,
-     "text": "In it was written how Mordecai had warned about Bigthana and Teresh. They were two of the king’s officials who guarded the door, and they had planned to kill King Ahasuerus."
+     "text": "It was found written there that Mordecai had exposed Bigthana and Teresh, two royal eunuchs who guarded the entrance and had plotted to attack King Ahasuerus.{a}"
     },
     {
      "v": 3,
-     "text": "“What honor or reward did Mordecai get for this?” the king asked. His servants replied, “He has received nothing at all.”"
+     "text": "The king asked, “What honor or distinction was given to Mordecai for this?” His personal attendants replied, “Nothing was done for him.”"
     },
     {
      "v": 4,
-     "text": "“Who is in the courtyard?” the king asked. As it happened, Haman had just entered the palace’s outer courtyard. He had come to get the king’s approval to hang Mordecai on the pole that now stood waiting."
+     "text": "The king asked, “Who is in the courtyard?” Haman had just entered the outer courtyard of the palace to ask the king to have Mordecai hung on the wooden structure he had prepared."
     },
     {
      "v": 5,
-     "text": "“It is Haman out there,” the servants answered. “Let him come in,” said the king."
+     "text": "The king’s attendants replied, “Haman is standing in the courtyard.” The king said, “Let him come in.”"
     },
     {
      "v": 6,
-     "text": "Haman entered, and the king asked him, “If the king wishes to honor someone, how should it be done?” Haman said to himself, “Surely the king could only mean me!”"
+     "text": "Haman came in, and the king asked him, “What should be done for a man the king wishes to honor?” Haman thought to himself, “Whom would the king wish to honor more than me?”"
     },
     {
      "v": 7,
-     "text": "So Haman replied, “Here is what should be done for someone the king takes pleasure in honoring."
+     "text": "So Haman said to the king, “For a man the king wishes to honor,"
     },
     {
      "v": 8,
-     "text": "Have someone bring a royal robe, one the king himself has put on. Bring out a horse that the king rides, with a royal crest on its head.{a}"
+     "text": "let them bring a royal robe the king has worn and a horse the king has ridden, with a royal crown set on its head.{b}"
     },
     {
      "v": 9,
-     "text": "Then put the robe and the horse in the hands of one of the king’s most noble princes. Let him dress the man the king wants to honor. Let him lead the man on the horse through the city square. Have him call out before him, ‘See how the king treats someone he chooses to honor!’”"
+     "text": "Entrust the robe and horse to one of the king’s highest officials. Let them dress the man the king wishes to honor and lead him on the horse through the city square, proclaiming before him, ‘This is what is done for the man the king wishes to honor!’”"
     },
     {
      "v": 10,
-     "text": "“Go at once,” the king told Haman. “The robe and horse you spoke of, get them now. Carry out every bit of it for Mordecai the Jew, who sits by the king’s gate. Leave out none of it.”"
+     "text": "The king told Haman, “Hurry and take the robe and the horse, just as you have said, and do this for Mordecai the Jew who sits at the king’s gate. Do not leave out a thing you mentioned.”"
     },
     {
      "v": 11,
-     "text": "So Haman went and got the robe and the horse. He dressed Mordecai in the robe, set him on the horse, and led him through the city square. He called out before him, “See how the king treats someone he chooses to honor!”"
+     "text": "Haman took the robe and horse, dressed Mordecai, and led him through the city square, proclaiming before him, “This is what is done for the man the king wishes to honor!”"
     },
     {
      "v": 12,
-     "text": "Mordecai then returned to his place at the king’s gate. Haman, though, hurried home. His head was covered in grief and shame."
+     "text": "Mordecai returned to the king’s gate, while Haman hurried home, grieving and with his head covered."
     },
     {
      "v": 13,
-     "text": "He told his wife Zeresh and all his friends everything that had happened. His wise advisers and his wife Zeresh said to him, “Your downfall has begun, and Mordecai is a Jew. If so, you cannot win against him. Your ruin before him is certain.”"
+     "text": "Haman told his wife Zeresh and all his friends everything that had happened to him. His advisers and his wife Zeresh told him, “If Mordecai, before whom you have begun to fall, is of Jewish descent, you will not prevail against him. You are sure to fall before him.”"
     },
     {
      "v": 14,
-     "text": "They had not finished speaking when the king’s officials showed up. Quickly they took Haman off to Esther’s banquet."
+     "text": "While they were still talking, the king’s eunuchs arrived and hurried Haman to the banquet Esther had prepared."
     }
    ],
    "notes": [
     {
      "m": "a",
+     "ref": "6:2",
+     "text": "The Hebrew uses the form Bigthana here and Bigthan in 2:21 for the same gatekeeper."
+    },
+    {
+     "m": "b",
      "ref": "6:8",
-     "text": "Old Persian carvings show royal horses wearing a crest. Or “and on whose head a royal crown has been put,” meaning the man."
+     "text": "The Hebrew says the royal crown was put ‘on its head’ after mentioning the horse. The immediate antecedent is the horse; the clause has also been understood as referring to the king."
     }
-   ],
-   "subheads": {
-    "1": "The King Honors Mordecai",
-    "12": "Haman’s Shame"
-   }
+   ]
   },
   {
    "n": 7,
    "paras": [
     1,
-    7
+    3,
+    5,
+    7,
+    9
    ],
    "verses": [
     {
      "v": 1,
-     "text": "So the king came with Haman to the queen’s second banquet to share wine with her."
+     "text": "The king and Haman came to drink with Queen Esther."
     },
     {
      "v": 2,
-     "text": "On this second day, as the wine was poured, the king once again put the question to Esther. “Queen Esther, tell me your wish, and I will give it. Name your request. Up to half my kingdom is yours.”"
+     "text": "On this second day, while they were drinking wine, the king again asked Esther, “What is your petition, Queen Esther? It will be granted. What is your request? Even if it is half the kingdom, it will be done.”"
     },
     {
      "v": 3,
-     "text": "Queen Esther answered, “My king, if you look on me with kindness, and if it seems right to you, here is my wish: let me live. And here is my request: let my people live too."
+     "text": "Queen Esther replied, “If I have found favor with you, O king, and if it pleases the king, my petition is that my life be spared, and my request is that my people be spared."
     },
     {
      "v": 4,
-     "text": "Someone has sold us, me and my people, for slaughter and destruction, to be wiped out. Had we merely been sold into slavery, I would have held my tongue. That trouble would not be worth bothering the king about.”{a}"
+     "text": "For my people and I have been sold to be killed and destroyed. If we had only been sold as male and female slaves, I would have kept silent, because such distress would not justify troubling the king.”{a}"
     },
     {
      "v": 5,
-     "text": "King Ahasuerus demanded of Queen Esther, “Who would dare do such a thing? Where is this man?”"
+     "text": "King Ahasuerus answered Queen Esther, “Who is he? Where is the man who dared to do such a thing?”"
     },
     {
      "v": 6,
-     "text": "Esther said, “The one who hates us, our enemy, is this wicked Haman!” Haman was struck with terror in front of the king and queen."
+     "text": "Esther said, “An adversary and enemy: this wicked Haman!” Haman was terrified before the king and queen."
     },
     {
      "v": 7,
-     "text": "Furious, the king left his wine and stormed out to the palace garden. Haman remained in the room to plead with Queen Esther for his life. He knew the king’s mind was made up to bring disaster on him."
+     "text": "The king rose angrily from the wine banquet and went into the palace garden. Haman stayed to beg Queen Esther for his life, for he saw that the king had decided his ruin."
     },
     {
      "v": 8,
-     "text": "The king came back in from the garden to the banquet hall. Haman had just fallen onto the couch where Esther was reclining. “Will he even attack the queen right here in my palace, with me in the house?” the king shouted. As soon as the words were spoken, servants covered Haman’s face."
+     "text": "When the king returned from the palace garden, Haman had fallen on the couch where Esther was. The king exclaimed, “Will he even assault the queen with me here in my own palace?” As soon as the king spoke, they covered Haman’s face."
     },
     {
      "v": 9,
-     "text": "Harbonah, one of the officials serving the king, spoke up. “Look, there is a pole standing at Haman’s house, 75 feet tall. Haman set it up for Mordecai, the man whose warning saved the king.” “Hang Haman on it!” the king ordered.{b}"
+     "text": "Harbona, one of the eunuchs attending the king, said, “Look, the wooden structure Haman made for Mordecai, the man who spoke for the king’s good, is standing by Haman’s house, fifty cubits high.” The king said, “Hang him on it.”"
     },
     {
      "v": 10,
-     "text": "So Haman was hung on the very pole he had put up for Mordecai. Then the king’s anger died down."
+     "text": "They hung Haman on the structure he had prepared for Mordecai, and the king’s anger subsided."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "7:4",
-     "text": "Or “for our enemy could never make up for the king’s loss.” The Hebrew is uncertain."
-    },
-    {
-     "m": "b",
-     "ref": "7:9",
-     "text": "The Hebrew says “50 cubits,” about 23 meters."
+     "text": "The last Hebrew clause is difficult. It can be taken to say the trouble would not justify disturbing the king or that the adversary could not make up for the king’s loss."
     }
-   ],
-   "subheads": {
-    "1": "Esther Pleads for Her People",
-    "7": "Haman’s End"
-   }
+   ]
   },
   {
    "n": 8,
@@ -657,331 +655,252 @@
     3,
     7,
     9,
+    14,
     15
    ],
    "verses": [
     {
      "v": 1,
-     "text": "On that very day King Ahasuerus handed over to Queen Esther the house and property of Haman, the Jews’ enemy. Esther had explained to the king what Mordecai was to her, so Mordecai was brought before him.{a}"
+     "text": "That day King Ahasuerus gave Queen Esther the estate of Haman, the enemy of the Jews. Mordecai came before the king, because Esther had explained what relation he was to her."
     },
     {
      "v": 2,
-     "text": "The signet ring that had once been on Haman’s finger was back with the king. Now he slipped it off and handed it to Mordecai. Esther made Mordecai manager over Haman’s whole estate."
+     "text": "The king took off the signet ring he had recovered from Haman and gave it to Mordecai. Esther put Mordecai in charge of Haman’s estate."
     },
     {
      "v": 3,
-     "text": "Then Esther came to the king once more. She fell down at his feet, sobbing. She pleaded with him to undo the harm Haman the Agagite had planned, his scheme to destroy the Jews."
+     "text": "Esther spoke to the king again. She fell at his feet, wept, and pleaded with him to turn aside the harm Haman the Agagite had intended and the plan he had devised against the Jews."
     },
     {
      "v": 4,
-     "text": "For a second time the king stretched the gold scepter out to her. Esther stood up before the king."
+     "text": "The king held out the gold scepter to Esther. She rose and stood before him."
     },
     {
      "v": 5,
-     "text": "“My king,” she said, “if it pleases you, and if you look on me with favor, and if this seems right and proper to you, please write an order. If I please you, let it cancel the letters Haman wrote. Haman son of Hammedatha, the Agagite, sent those letters to destroy the Jews in all the king’s provinces."
+     "text": "She said, “If it pleases the king, if I have found favor with him, if the matter seems right to the king, and if I please him, let an order be written to recall the letters that Haman son of Hammedatha, the Agagite, devised and wrote to destroy the Jews in all the royal provinces."
     },
     {
      "v": 6,
-     "text": "How could I bear to watch disaster fall on my people? How could I stand to see my own family destroyed?”"
+     "text": "How could I bear to see the disaster that would fall on my people? How could I bear to see the destruction of my own family?”"
     },
     {
      "v": 7,
-     "text": "King Ahasuerus gave his reply to Queen Esther and to Mordecai the Jew. “Haman’s estate now belongs to Esther,” he said. “And Haman has been hung on the pole for reaching out to strike the Jews."
+     "text": "King Ahasuerus told Queen Esther and Mordecai the Jew, “I have given Haman’s estate to Esther, and Haman was hung on the wooden structure because he moved against the Jews."
     },
     {
      "v": 8,
-     "text": "Now you write another order for the Jews, whatever you think best. Write it in the king’s name and seal it with the king’s ring. No order written in the king’s name and sealed with his ring can ever be taken back.”"
+     "text": "Now write concerning the Jews whatever you see fit in the king’s name, and seal it with the king’s signet ring. A document written in the king’s name and sealed with the king’s ring cannot be revoked.”"
     },
     {
      "v": 9,
-     "text": "So the king’s writers were called in at once. It was the twenty-third day of the third month, the month of Sivan (in May–June). They wrote down all of Mordecai’s orders. The letters went to the Jews and to the regional rulers, governors, and officials of the 127 provinces from India to Cush. Each province received them in its own script, and each people in its own language. The Jews received them in their own script and language too.{b}"
+     "text": "The king’s scribes were summoned at once, on the twenty-third day of the third month, Sivan. They wrote all that Mordecai directed to the Jews and to the satraps, governors, and officials of the 127 provinces from India to Cush, each province in its own script and each people in its own language, including the Jews in their own script and language."
     },
     {
      "v": 10,
-     "text": "Mordecai wrote the letters in King Ahasuerus’s name and sealed them with the king’s ring. He sent them with messengers who rode fast horses, horses raised especially for the king’s service.{c}"
+     "text": "Mordecai wrote in King Ahasuerus’ name and sealed the letters with the king’s ring. He sent them by mounted couriers riding swift horses bred for royal service.{a}"
     },
     {
      "v": 11,
-     "text": "The king’s order allowed the Jews, city by city, to band together and fight for their lives. They could destroy, kill, and wipe out any armed force from any people or province that attacked them, even its women and children. Their enemies’ goods could be taken as loot.{d}"
+     "text": "The king permitted the Jews in every city to assemble and defend their lives. The decree authorized them to kill the forces of any people or province attacking them and included children and women in its terms, and allowed plunder.{b}"
     },
     {
      "v": 12,
-     "text": "This would happen on one day in all of King Ahasuerus’s provinces. That day was the thirteenth day of the twelfth month, the month of Adar (in February–March)."
+     "text": "The permission applied on one day throughout King Ahasuerus’ provinces, the thirteenth of Adar, the twelfth month."
     },
     {
      "v": 13,
-     "text": "Each province was to receive a copy of the order as its law. It was to be announced to every people. That way the Jews would be ready on that day to fight back against their enemies.{e}"
+     "text": "A copy of the document was to be issued as law in each province and made public to all peoples, so the Jews would be ready on that day to take vengeance on their enemies."
     },
     {
      "v": 14,
-     "text": "Pushed on by the king’s command, the messengers raced off on the king’s fast horses. The order was also announced in the fortress city of Susa."
+     "text": "The couriers on the royal horses hurried out, pressed by the king’s command, and the decree was issued in the fortress of Susa."
     },
     {
      "v": 15,
-     "text": "When Mordecai came out from seeing the king, he wore royal robes of blue and white. He wore a large gold crown and a purple robe of fine linen. All over Susa, people cheered and celebrated."
+     "text": "Mordecai left the king’s presence wearing royal clothes of blue and white, a great gold crown, and a mantle of fine linen and purple. The city of Susa shouted with joy."
     },
     {
      "v": 16,
-     "text": "Light had dawned for the Jews, bringing gladness, joy, and honor."
+     "text": "For the Jews there was light, gladness, joy, and honor."
     },
     {
      "v": 17,
-     "text": "In every province and every city that the king’s command reached, the Jews were glad and full of joy. They held feasts and celebrated. Many people from other nations became Jews, because they were now afraid of the Jews.{f}"
+     "text": "Wherever the king’s command and decree reached, in every province and every city, there was gladness and joy among the Jews, with banquets and a holiday. Many of the peoples of the land identified themselves as Jews, because fear of the Jews had fallen on them.{c}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "8:1",
-     "text": "For the spelling of “Jews” here and in verses 7 and 13, see the note at 4:7."
+     "ref": "8:10",
+     "text": "Several Hebrew terms for the mounts or their breeding are rare; the precise details are uncertain."
     },
     {
      "m": "b",
-     "ref": "8:9",
-     "text": "This was about two months after Haman’s order (3:12), in 474 BC."
+     "ref": "8:11",
+     "text": "The compressed decree also names children and women. Which party those words qualify is not explicit in the Hebrew; the wording here avoids assigning them to a party."
     },
     {
      "m": "c",
-     "ref": "8:10",
-     "text": "The Hebrew words for these horses are Persian words. Their exact meaning is uncertain."
-    },
-    {
-     "m": "d",
-     "ref": "8:11",
-     "text": "These words repeat Haman’s order (3:13). Some think “their women and children” means the Jews’ own families who were attacked."
-    },
-    {
-     "m": "e",
-     "ref": "8:13",
-     "text": "Some Hebrew copies spell this word differently."
-    },
-    {
-     "m": "f",
      "ref": "8:17",
-     "text": "Or “pretended to be Jews.”"
+     "text": "The Hebrew verb can describe becoming Jews or presenting oneself as Jewish. The verse names fear as the reason."
     }
-   ],
-   "subheads": {
-    "1": "Mordecai Is Honored",
-    "3": "Esther Begs the King Again",
-    "7": "A New Order",
-    "9": "Letters to Every Province",
-    "15": "Joy for the Jews"
-   }
+   ]
   },
   {
    "n": 9,
    "paras": [
     1,
+    5,
     11,
-    16,
+    15,
+    19,
     20,
+    24,
+    27,
     29
    ],
    "verses": [
     {
      "v": 1,
-     "text": "The day came when the king’s command and law were to be carried out. It was the thirteenth day of the twelfth month, the month of Adar (in February–March). The Jews’ enemies had been counting on that day to overpower them. But everything was turned upside down. Instead, the Jews crushed those who hated them.{a}"
+     "text": "In the twelfth month, Adar, on its thirteenth day, the king’s command and decree were to be carried out. The enemies of the Jews expected to overpower them that day, but the situation was reversed, and the Jews overpowered those who hated them."
     },
     {
      "v": 2,
-     "text": "In their cities in every province of King Ahasuerus, the Jews came together to attack anyone who wanted to harm them. No one could stand up to them, because all the peoples were afraid of them."
+     "text": "The Jews gathered in their cities throughout King Ahasuerus’ provinces to confront those who sought to harm them. No one could stand against them because the peoples were afraid of them."
     },
     {
      "v": 3,
-     "text": "Every official in the provinces helped the Jews, from the regional rulers and governors to those who managed the king’s business. They were all afraid of Mordecai.{b}"
+     "text": "All the provincial officials, satraps, governors, and workers in the king’s service supported the Jews, because they were afraid of Mordecai."
     },
     {
      "v": 4,
-     "text": "Mordecai had become powerful in the palace. His fame spread through every province, and his power kept growing."
+     "text": "Mordecai had become powerful in the royal household, and word of him spread through all the provinces, for he kept gaining influence."
     },
     {
      "v": 5,
-     "text": "With the sword the Jews cut down every enemy, killing and destroying them. Those who hated them got the treatment they had planned for the Jews."
+     "text": "The Jews struck down their enemies, killing and destroying them, and did as they wished to those who hated them."
     },
     {
      "v": 6,
-     "text": "In the fortress city of Susa, the Jews killed and destroyed 500 men."
+     "text": "In the fortress of Susa the Jews killed five hundred men."
     },
     {
      "v": 7,
-     "text": "Among the dead were Parshandatha and Dalphon, and Aspatha,{c}"
+     "text": "They also killed Parshandatha, Dalphon, and Aspatha,"
     },
     {
      "v": 8,
-     "text": "Poratha and Adalia, and Aridatha,"
+     "text": "Poratha, Adalia, and Aridatha,"
     },
     {
      "v": 9,
-     "text": "Parmashta and Arisai, and Aridai and Vaizatha."
+     "text": "Parmashta, Arisai, Aridai, and Vaizatha,"
     },
     {
      "v": 10,
-     "text": "All ten were sons of Haman, whose father was Hammedatha, and who had been the Jews’ great enemy. Yet the Jews kept their hands off the plunder."
+     "text": "the ten sons of Haman son of Hammedatha, the enemy of the Jews. But they did not take plunder."
     },
     {
      "v": 11,
-     "text": "That same day, the king was told how many had been killed in the fortress city of Susa."
+     "text": "That day the number killed in the fortress of Susa was reported to the king."
     },
     {
      "v": 12,
-     "text": "He said to Queen Esther, “Just in the fortress of Susa, the Jews have killed and destroyed 500 men and Haman’s ten sons. Think what they must have done in the other provinces! Now what else do you want? You will have it. What more do you ask? It will be done.”"
+     "text": "The king told Queen Esther, “In the fortress of Susa the Jews have killed five hundred men and the ten sons of Haman. What have they done in the rest of the royal provinces? What is your petition? It will be granted. What further request do you have? It will be done.”"
     },
     {
      "v": 13,
-     "text": "“If the king approves,” Esther replied, “let the Jews of Susa have one more day to act under today’s law. And let the bodies of Haman’s ten sons be hung on the pole.”{d}"
+     "text": "Esther said, “If it pleases the king, let the Jews in Susa have permission tomorrow to do as today’s decree permits, and let the ten sons of Haman be hung on wood.”{a}"
     },
     {
      "v": 14,
-     "text": "So the king gave the order. A law was announced in Susa, and Haman’s ten sons were hung up."
+     "text": "The king ordered it done. A decree was issued in Susa, and the ten sons of Haman were hung."
     },
     {
      "v": 15,
-     "text": "On the fourteenth day of Adar, the Jews in Susa came together again. They killed 300 more men in Susa, but they took no loot.{e}"
+     "text": "The Jews in Susa also gathered on the fourteenth of Adar and killed three hundred men there, but they did not take plunder."
     },
     {
      "v": 16,
-     "text": "Meanwhile, the rest of the Jews in the king’s provinces had also come together to defend their lives. They won rest from their enemies. Those who hated them lost 75,000 men, yet the Jews took no plunder.{f}"
+     "text": "The rest of the Jews in the royal provinces gathered to defend their lives and gained relief from their enemies. They killed seventy-five thousand of those who hated them but took no plunder."
     },
     {
      "v": 17,
-     "text": "All this took place on Adar’s thirteenth day. The next day, the fourteenth, they rested. It became a time of feasting and happiness."
+     "text": "This was on the thirteenth of Adar. On the fourteenth they rested and made it a day of banqueting and joy."
     },
     {
      "v": 18,
-     "text": "But the Jews in Susa had come together on the thirteenth and fourteenth days. So they rested on the fifteenth day and made that a day of feasting and joy."
+     "text": "The Jews in Susa had gathered on the thirteenth and fourteenth days, so they rested on the fifteenth and made it a day of banqueting and joy."
     },
     {
      "v": 19,
-     "text": "That is why Jews who live in country villages celebrate the fourteenth day of Adar. They make it a day of joy and feasting, a holiday, and a day for sending gifts of food to each other.{g}"
+     "text": "That is why the Jews of the countryside, who live in unwalled towns, make the fourteenth of Adar a day of joy, banqueting, and celebration, and send portions of food to one another."
     },
     {
      "v": 20,
-     "text": "Mordecai put all these events in writing. Then he sent letters to every Jew in each province of King Ahasuerus, whether near or far away."
+     "text": "Mordecai recorded these events and sent letters to all the Jews throughout King Ahasuerus’ provinces, near and far,"
     },
     {
      "v": 21,
-     "text": "His letters told them to keep both the fourteenth and the fifteenth of Adar as holidays, year after year.{h}"
+     "text": "establishing the fourteenth and fifteenth days of Adar as days they were to observe each year."
     },
     {
      "v": 22,
-     "text": "Those were the days when the Jews got rest from their enemies. In that month their grief was changed into gladness, and their mourning into a holiday. So they were to keep those days with feasting and joy. They were to send gifts of food to one another and give presents to the poor."
+     "text": "These were the days the Jews gained relief from their enemies, in the month that changed from grief to joy and from mourning to a holiday. They were to make them days of banqueting and joy, sending food to one another and giving gifts to the poor."
     },
     {
      "v": 23,
-     "text": "So the Jews agreed to keep on doing what they had started, following Mordecai’s written instructions."
+     "text": "The Jews accepted what they had begun to do and what Mordecai had written to them."
     },
     {
      "v": 24,
-     "text": "Haman, Hammedatha’s son, the Agagite who hated all the Jews, had plotted to destroy them. He had cast the Pur, which means the lot, to crush and destroy them.{i}"
+     "text": "Haman son of Hammedatha, the Agagite and enemy of all the Jews, had plotted to destroy them. He had cast the pur, which means the lot, to throw them into panic and destroy them."
     },
     {
      "v": 25,
-     "text": "But once the king learned of it, he gave written orders. Haman’s evil scheme against the Jews fell back on his own head. Both Haman and his sons ended up hanging on the pole.{j}"
+     "text": "But when she came before the king, he ordered in writing that the evil plan Haman had devised against the Jews should come back upon his own head. Haman and his sons were hung on wood.{b}"
     },
     {
      "v": 26,
-     "text": "That is why these days are called Purim, from the word Pur. Mordecai’s letter had told them everything, and they had seen it all and lived through it themselves.{k}"
+     "text": "That is why those days were called Purim, after the word pur. Because of everything written in this letter, what they themselves had seen, and what had happened to them,"
     },
     {
      "v": 27,
-     "text": "So the Jews set up a lasting custom for themselves, their children, and everyone who joined them. They would never fail to celebrate these two days every year, in the way that was written and at the right time.{l}"
+     "text": "the Jews established and accepted the obligation for themselves, their descendants, and everyone who joined them. They would not fail to keep these two days each year as written and at the appointed time."
     },
     {
      "v": 28,
-     "text": "These days would be remembered and celebrated in every generation, by every family, in every province and city. These days of Purim would never stop being kept among the Jews. Their children would never forget them."
+     "text": "These days were to be remembered and observed in every generation, every family, every province, and every city. The days of Purim were never to pass from among the Jews, nor their remembrance vanish from their descendants."
     },
     {
      "v": 29,
-     "text": "Then Queen Esther, Abihail’s daughter, along with Mordecai the Jew, wrote a second letter about Purim. She used all her authority to make it official."
+     "text": "Queen Esther daughter of Abihail and Mordecai the Jew wrote with full authority to confirm this second letter about Purim."
     },
     {
      "v": 30,
-     "text": "Letters were sent to all the Jews in the 127 provinces of Ahasuerus’s kingdom. They were words of peace and truth."
+     "text": "Letters were sent to all the Jews in the 127 provinces of Ahasuerus’ kingdom, with words of peace and truth,"
     },
     {
      "v": 31,
-     "text": "The letters set the days of Purim at their proper times, as Mordecai the Jew and Queen Esther had ordered. The Jews had already accepted this for themselves and their children, along with times of fasting and mourning.{m}"
+     "text": "to establish these days of Purim at their appointed times, just as Mordecai the Jew and Queen Esther had established them, and as the Jews had undertaken for themselves and their descendants the matters concerning their fasts and cries."
     },
     {
      "v": 32,
-     "text": "Esther’s command made these rules about Purim official, and it was written down in the record."
+     "text": "Esther’s decree confirmed these arrangements for Purim, and it was written in a book."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "9:1",
-     "text": "This was in 473 BC."
+     "ref": "9:13",
+     "text": "Verses 7–10 have already reported the deaths of Haman’s sons. This later order concerns the display of their bodies."
     },
     {
      "m": "b",
-     "ref": "9:3",
-     "text": "The Hebrew says “those who do the king’s work.”"
-    },
-    {
-     "m": "c",
-     "ref": "9:7",
-     "text": "The names of Haman’s ten sons are Persian. In Hebrew scrolls of Esther they are written in a column, one name on each line."
-    },
-    {
-     "m": "d",
-     "ref": "9:13",
-     "text": "This means their bodies were to be shown in public."
-    },
-    {
-     "m": "e",
-     "ref": "9:15",
-     "text": "For the spelling of “Jews” here and in verse 18, see the note at 4:7."
-    },
-    {
-     "m": "f",
-     "ref": "9:16",
-     "text": "The Septuagint says 15,000."
-    },
-    {
-     "m": "g",
-     "ref": "9:19",
-     "text": "Today Purim is kept on the fourteenth of Adar. In Jerusalem and other cities that had walls in ancient times, it is kept on the fifteenth."
-    },
-    {
-     "m": "h",
-     "ref": "9:21",
-     "text": "In our calendar these days fall in February or March."
-    },
-    {
-     "m": "i",
-     "ref": "9:24",
-     "text": "Or “to throw them into panic.”"
-    },
-    {
-     "m": "j",
      "ref": "9:25",
-     "text": "Or “when she came before the king,” meaning Esther."
-    },
-    {
-     "m": "k",
-     "ref": "9:26",
-     "text": "Purim means “lots.” It is the plural of Pur (see 3:7)."
-    },
-    {
-     "m": "l",
-     "ref": "9:27",
-     "text": "Some Hebrew copies say “and he took on himself.”"
-    },
-    {
-     "m": "m",
-     "ref": "9:31",
-     "text": "The Fast of Esther is kept on the thirteenth of Adar, the day before Purim."
+     "text": "The Hebrew can be read as Esther coming before the king or as the matter coming before him. The main text uses the former without supplying a name."
     }
-   ],
-   "subheads": {
-    "1": "The Jews Defeat Their Enemies",
-    "11": "A Second Day in Susa",
-    "16": "Rest and Celebration",
-    "20": "The Festival of Purim",
-    "29": "Esther’s Letter"
-   }
+   ]
   },
   {
    "n": 10,
@@ -991,27 +910,29 @@
    "verses": [
     {
      "v": 1,
-     "text": "King Ahasuerus made the people of the mainland and of the far-off coasts pay him taxes.{a}"
+     "text": "King Ahasuerus imposed tribute on the land and the coastlands of the sea.{a}"
     },
     {
      "v": 2,
-     "text": "All his mighty deeds and powerful acts are written down. So is the full story of how great Mordecai became when the king raised him to high honor. You can read it all in the official records kept by the rulers of Media and Persia."
+     "text": "All his acts of power and might, and the full account of how the king raised Mordecai to greatness, are recorded in the royal annals of the kings of Media and Persia."
     },
     {
      "v": 3,
-     "text": "Only King Ahasuerus outranked Mordecai the Jew. He was a great man among the Jews, and his many relatives held him in high regard. He always looked out for his people’s good, and he spoke for the peace and safety of their children."
+     "text": "For Mordecai the Jew was second to King Ahasuerus. He was held in honor among the Jews and accepted by most of his kin. He sought his people’s good and spoke for the welfare of all their descendants.{b}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "10:1",
-     "text": "Some Hebrew copies spell the king’s name without one of its letters."
+     "text": "The Hebrew uses a term that can be rendered ‘coastlands’ or ‘islands.’"
+    },
+    {
+     "m": "b",
+     "ref": "10:3",
+     "text": "Hebrew literally says ‘spoke peace to all his offspring.’ The phrase follows a reference to the welfare of Mordecai’s people."
     }
-   ],
-   "subheads": {
-    "1": "Mordecai’s Greatness"
-   }
+   ]
   }
  ]
 }
