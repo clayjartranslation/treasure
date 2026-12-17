@@ -1,0 +1,723 @@
+{
+ "id": "ezra",
+ "name": "Ezra",
+ "division": "Old Testament",
+ "sourceNote": "Ezra reader 1–5: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew and Aramaic transcription, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10; raw wlc/Ezra.xml SHA-256 07fb8b1df5765fcb49f5a1c629ccbbde65ce6c93ef0db3340f19d7e27ae15aa4, Git blob 74ca9935b8a0fc376cd3681859b56687a8a1698d). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ezra.xml. Hebrew Ezra 1:1–4:7; Aramaic Ezra 4:8–5:17 in this batch (continues through 6:18). Source and reader coordinates coincide.",
+ "chapters": [
+  {
+   "n": 1,
+   "paras": [
+    1,
+    5,
+    7,
+    9
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "In the first year of King Cyrus of Persia, Yahweh stirred his spirit to fulfill the word Yahweh had spoken through Jeremiah. Cyrus made a proclamation throughout his kingdom and put it in writing:{a}"
+    },
+    {
+     "v": 2,
+     "text": "“This is what King Cyrus of Persia says: Yahweh, the God of heaven, has given me all the kingdoms of the earth and charged me to build him a house in Jerusalem, in Judah."
+    },
+    {
+     "v": 3,
+     "text": "Any of you who belong to his people, may your God be with you. Go up to Jerusalem in Judah and build the house of Yahweh, Israel’s God. He is the God who is in Jerusalem."
+    },
+    {
+     "v": 4,
+     "text": "Wherever any survivors are living, let the people of that place help them with silver, gold, goods, and livestock, in addition to the voluntary gift for God’s house in Jerusalem.”"
+    },
+    {
+     "v": 5,
+     "text": "So the family heads of Judah and Benjamin, the priests, and the Levites got ready to go up, everyone whose spirit God had stirred to rebuild Yahweh’s house in Jerusalem."
+    },
+    {
+     "v": 6,
+     "text": "All their neighbors helped them with silver vessels, gold, goods, livestock, and valuable gifts, besides everything they freely offered."
+    },
+    {
+     "v": 7,
+     "text": "King Cyrus brought out the vessels of Yahweh’s house that Nebuchadnezzar had taken from Jerusalem and placed in the house of his god."
+    },
+    {
+     "v": 8,
+     "text": "King Cyrus of Persia put Mithredath the treasurer in charge of bringing them out, and he counted them out to Sheshbazzar, the leader of Judah."
+    },
+    {
+     "v": 9,
+     "text": "Here is the inventory: thirty gold basins, one thousand silver basins, twenty-nine other implements,{b}"
+    },
+    {
+     "v": 10,
+     "text": "thirty gold bowls, four hundred ten silver bowls of a second kind, and one thousand other vessels."
+    },
+    {
+     "v": 11,
+     "text": "There were fifty-four hundred vessels of gold and silver in all. Sheshbazzar brought them all up when the exiles were brought from Babylon to Jerusalem.{c}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "1:1",
+     "text": "The opening proclamation closely parallels 2 Chronicles 36:22–23. Jeremiah’s promise of return is found in Jeremiah 29:10."
+    },
+    {
+     "m": "b",
+     "ref": "1:9",
+     "text": "The exact meaning of the term rendered ‘other implements’ is uncertain."
+    },
+    {
+     "m": "c",
+     "ref": "1:11",
+     "text": "The individual quantities in verses 9–10 do not add up to this stated total. Both the item counts and the total are retained."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paras": [
+    1,
+    3,
+    21,
+    36,
+    40,
+    43,
+    55,
+    59,
+    61,
+    64,
+    68,
+    70
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "These were the people of the province who came up from the captivity of the exiles whom King Nebuchadnezzar of Babylon had deported to Babylon. They returned to Jerusalem and Judah, each to their own town."
+    },
+    {
+     "v": 2,
+     "text": "They came with Zerubbabel, Jeshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mispar, Bigvai, Rehum, and Baanah. This is the count of the people of Israel:"
+    },
+    {
+     "v": 3,
+     "text": "Descendants of Parosh: 2,172."
+    },
+    {
+     "v": 4,
+     "text": "Descendants of Shephatiah: 372."
+    },
+    {
+     "v": 5,
+     "text": "Descendants of Arah: 775."
+    },
+    {
+     "v": 6,
+     "text": "Descendants of Pahath-moab, through the lines of Jeshua and Joab: 2,812."
+    },
+    {
+     "v": 7,
+     "text": "Descendants of Elam: 1,254."
+    },
+    {
+     "v": 8,
+     "text": "Descendants of Zattu: 945."
+    },
+    {
+     "v": 9,
+     "text": "Descendants of Zaccai: 760."
+    },
+    {
+     "v": 10,
+     "text": "Descendants of Bani: 642."
+    },
+    {
+     "v": 11,
+     "text": "Descendants of Bebai: 623."
+    },
+    {
+     "v": 12,
+     "text": "Descendants of Azgad: 1,222."
+    },
+    {
+     "v": 13,
+     "text": "Descendants of Adonikam: 666."
+    },
+    {
+     "v": 14,
+     "text": "Descendants of Bigvai: 2,056."
+    },
+    {
+     "v": 15,
+     "text": "Descendants of Adin: 454."
+    },
+    {
+     "v": 16,
+     "text": "Descendants of Ater, through Hezekiah: 98."
+    },
+    {
+     "v": 17,
+     "text": "Descendants of Bezai: 323."
+    },
+    {
+     "v": 18,
+     "text": "Descendants of Jorah: 112."
+    },
+    {
+     "v": 19,
+     "text": "Descendants of Hashum: 223."
+    },
+    {
+     "v": 20,
+     "text": "Descendants of Gibbar: 95."
+    },
+    {
+     "v": 21,
+     "text": "People from Bethlehem: 123."
+    },
+    {
+     "v": 22,
+     "text": "People from Netophah: 56."
+    },
+    {
+     "v": 23,
+     "text": "People from Anathoth: 128."
+    },
+    {
+     "v": 24,
+     "text": "People from Azmaveth: 42."
+    },
+    {
+     "v": 25,
+     "text": "People from Kiriath-jearim, Chephirah, and Beeroth: 743."
+    },
+    {
+     "v": 26,
+     "text": "People from Ramah and Geba: 621."
+    },
+    {
+     "v": 27,
+     "text": "People from Michmas: 122."
+    },
+    {
+     "v": 28,
+     "text": "People from Bethel and Ai: 223."
+    },
+    {
+     "v": 29,
+     "text": "People from Nebo: 52."
+    },
+    {
+     "v": 30,
+     "text": "People from Magbish: 156."
+    },
+    {
+     "v": 31,
+     "text": "People from the other Elam: 1,254."
+    },
+    {
+     "v": 32,
+     "text": "Descendants of Harim: 320."
+    },
+    {
+     "v": 33,
+     "text": "Descendants of Lod, Hadid, and Ono: 725."
+    },
+    {
+     "v": 34,
+     "text": "Descendants of Jericho: 345."
+    },
+    {
+     "v": 35,
+     "text": "People from Senaah: 3,630."
+    },
+    {
+     "v": 36,
+     "text": "Priests: the descendants of Jedaiah of Jeshua’s house, 973."
+    },
+    {
+     "v": 37,
+     "text": "Descendants of Immer: 1,052."
+    },
+    {
+     "v": 38,
+     "text": "Descendants of Pashhur: 1,247."
+    },
+    {
+     "v": 39,
+     "text": "Descendants of Harim: 1,017."
+    },
+    {
+     "v": 40,
+     "text": "Levites: the descendants of Jeshua and Kadmiel, through the family of Hodaviah, 74."
+    },
+    {
+     "v": 41,
+     "text": "Singers: the descendants of Asaph, 128."
+    },
+    {
+     "v": 42,
+     "text": "Gatekeepers: the descendants of Shallum, Ater, Talmon, Akkub, Hatita, and Shobai, 139 in all."
+    },
+    {
+     "v": 43,
+     "text": "Temple servants: the families of Ziha, Hasupha, and Tabbaoth."
+    },
+    {
+     "v": 44,
+     "text": "The families of Keros, Siaha, and Padon."
+    },
+    {
+     "v": 45,
+     "text": "The families of Lebanah, Hagabah, and Akkub."
+    },
+    {
+     "v": 46,
+     "text": "The families of Hagab, Shamlai, and Hanan."
+    },
+    {
+     "v": 47,
+     "text": "The families of Giddel, Gahar, and Reaiah."
+    },
+    {
+     "v": 48,
+     "text": "The families of Rezin, Nekoda, and Gazzam."
+    },
+    {
+     "v": 49,
+     "text": "The families of Uzza, Paseah, and Besai."
+    },
+    {
+     "v": 50,
+     "text": "The families of Asnah, Meunim, and Nephisim."
+    },
+    {
+     "v": 51,
+     "text": "The families of Bakbuk, Hakupha, and Harhur."
+    },
+    {
+     "v": 52,
+     "text": "The families of Bazluth, Mehida, and Harsha."
+    },
+    {
+     "v": 53,
+     "text": "The families of Barkos, Sisera, and Temah."
+    },
+    {
+     "v": 54,
+     "text": "The families of Neziah, and Hatipha."
+    },
+    {
+     "v": 55,
+     "text": "Descendants of Solomon’s servants: the families of Sotai, Hassophereth, and Peruda."
+    },
+    {
+     "v": 56,
+     "text": "The families of Jaalah, Darkon, and Giddel."
+    },
+    {
+     "v": 57,
+     "text": "The families of Shephatiah, Hattil, Pochereth-hazzebaim, and Ami."
+    },
+    {
+     "v": 58,
+     "text": "The temple servants and descendants of Solomon’s servants numbered 392 in all."
+    },
+    {
+     "v": 59,
+     "text": "The following came up from Tel-melah, Tel-harsha, Cherub, Addan, and Immer, but could not establish their ancestral houses or show whether they were descended from Israel:"
+    },
+    {
+     "v": 60,
+     "text": "the descendants of Delaiah, Tobiah, and Nekoda, 652 in all."
+    },
+    {
+     "v": 61,
+     "text": "Among the priests were descendants of Habaiah, Hakkoz, and Barzillai. Barzillai had married a daughter of Barzillai the Gileadite and took their family name."
+    },
+    {
+     "v": 62,
+     "text": "They looked for their entries in the genealogical records but could not find them, so they were excluded from the priesthood as unqualified."
+    },
+    {
+     "v": 63,
+     "text": "The governor told them not to eat any of the most sacred food until a priest could serve with the Urim and Thummim.{a}"
+    },
+    {
+     "v": 64,
+     "text": "The entire assembly numbered 42,360,{b}"
+    },
+    {
+     "v": 65,
+     "text": "besides their 7,337 male and female servants. They also had two hundred men and women who were singers."
+    },
+    {
+     "v": 66,
+     "text": "They had 736 horses and 245 mules,"
+    },
+    {
+     "v": 67,
+     "text": "435 camels and 6,720 donkeys."
+    },
+    {
+     "v": 68,
+     "text": "When they came to Yahweh’s house in Jerusalem, some of the family heads freely gave toward rebuilding God’s house on its original site."
+    },
+    {
+     "v": 69,
+     "text": "According to what they could afford, they gave to the treasury for the work 61,000 gold darics, 5,000 minas of silver, and one hundred priestly tunics.{c}"
+    },
+    {
+     "v": 70,
+     "text": "The priests, Levites, some of the people, singers, gatekeepers, and temple servants settled in their towns. All Israel settled in their towns."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "2:63",
+     "text": "The Urim and Thummim are associated with priestly inquiry; their form and use are not explained here."
+    },
+    {
+     "m": "b",
+     "ref": "2:64",
+     "text": "The stated assembly total is greater than the sum of the numbered entries as listed. The text does not explain the difference."
+    },
+    {
+     "m": "c",
+     "ref": "2:69",
+     "text": "Darics were gold currency; minas were units of weight."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paras": [
+    1,
+    7,
+    8,
+    10,
+    12
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "When the seventh month arrived, the Israelites were in their towns. The people gathered in Jerusalem with one purpose."
+    },
+    {
+     "v": 2,
+     "text": "Jeshua son of Jozadak and his fellow priests, and Zerubbabel son of Shealtiel and his associates, set to work. They built the altar of Israel’s God so they could offer burnt offerings on it as written in the instruction of Moses, the man of God."
+    },
+    {
+     "v": 3,
+     "text": "They set the altar on its foundations, for they were afraid of the peoples of the surrounding lands. They offered burnt offerings on it to Yahweh, in the morning and in the evening."
+    },
+    {
+     "v": 4,
+     "text": "They kept the Festival of Shelters as prescribed, with the proper number of burnt offerings each day according to that day’s requirement."
+    },
+    {
+     "v": 5,
+     "text": "After that they presented the regular burnt offering, as well as the offerings for new moons, for all Yahweh’s sacred festivals, and for everyone who made a voluntary offering to Yahweh."
+    },
+    {
+     "v": 6,
+     "text": "They began offering burnt offerings to Yahweh on the first day of the seventh month, although the foundation of Yahweh’s temple had not yet been laid."
+    },
+    {
+     "v": 7,
+     "text": "They gave money to the stonecutters and carpenters and food, drink, and oil to the people of Sidon and Tyre to bring cedar from Lebanon by sea to Joppa, as King Cyrus of Persia had authorized them to do."
+    },
+    {
+     "v": 8,
+     "text": "In the second month of the second year after they arrived at God’s house in Jerusalem, Zerubbabel son of Shealtiel, Jeshua son of Jozadak, and the others, the priests, the Levites, and all who had come out of captivity to Jerusalem, began the work. They appointed Levites twenty years and older to supervise the work on Yahweh’s house."
+    },
+    {
+     "v": 9,
+     "text": "Jeshua, his sons and relatives, and Kadmiel and his sons, the descendants of Judah, stood together to supervise those working on God’s house. So did the sons of Henadad with their sons and fellow Levites.{a}"
+    },
+    {
+     "v": 10,
+     "text": "When the builders laid the foundation of Yahweh’s temple, the priests stood in their robes with trumpets and the Levites descended from Asaph stood with cymbals to praise Yahweh as David king of Israel had directed."
+    },
+    {
+     "v": 11,
+     "text": "They answered one another with praise and thanks to Yahweh:\n“He is good,\n  for his faithful love for Israel endures forever.”\nAll the people gave a great shout of praise to Yahweh because the foundation of Yahweh’s house had been laid."
+    },
+    {
+     "v": 12,
+     "text": "Many of the older priests, Levites, and heads of families who had seen the first house wept aloud when they saw the foundation of this house being laid. Many others cried out loudly for joy."
+    },
+    {
+     "v": 13,
+     "text": "The people could not tell the sound of the joyful shouting from the sound of the weeping. They made a great noise that could be heard far away."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "3:9",
+     "text": "The Hebrew reads ‘sons of Judah’; 2:40 names the family of Hodaviah, and the descriptions are not harmonized here."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paras": [
+    1,
+    6,
+    8,
+    11,
+    17,
+    23,
+    24
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "The enemies of Judah and Benjamin heard that the returned exiles were building a temple for Yahweh, Israel’s God."
+    },
+    {
+     "v": 2,
+     "text": "They approached Zerubbabel and the family heads and said, “Let us build with you. We seek your God, just as you do, and have been sacrificing to him since the days of King Esarhaddon of Assyria, who brought us here.”{a}"
+    },
+    {
+     "v": 3,
+     "text": "Zerubbabel, Jeshua, and the other family heads of Israel answered, “You have no part with us in building a house for our God. We will build it ourselves for Yahweh, Israel’s God, as King Cyrus of Persia commanded us.”"
+    },
+    {
+     "v": 4,
+     "text": "Then the people of the land discouraged the people of Judah and frightened them as they tried to build."
+    },
+    {
+     "v": 5,
+     "text": "They hired advisers to work against them and frustrate their plans throughout the reign of King Cyrus of Persia and until the reign of King Darius of Persia."
+    },
+    {
+     "v": 6,
+     "text": "At the beginning of the reign of Ahasuerus they wrote an accusation against the inhabitants of Judah and Jerusalem.{b}"
+    },
+    {
+     "v": 7,
+     "text": "In the days of King Artaxerxes of Persia, Bishlam, Mithredath, Tabeel, and the rest of their associates wrote to him. The letter was written in Aramaic script and was rendered in Aramaic.{c}"
+    },
+    {
+     "v": 8,
+     "text": "Rehum the commanding official and Shimshai the secretary wrote the following letter against Jerusalem to King Artaxerxes:{d}"
+    },
+    {
+     "v": 9,
+     "text": "Rehum the commanding official, Shimshai the secretary, and the rest of their associates, the judges, the Apharsathchites, Tarpelites, Apharsites, the people of Erech and Babylon, the people of Susa, that is, the Elamites,{e}"
+    },
+    {
+     "v": 10,
+     "text": "and the other peoples whom the great and honored Osnappar deported and resettled in the city of Samaria and elsewhere in the province Beyond the River. And now:"
+    },
+    {
+     "v": 11,
+     "text": "This is the copy of the letter they sent to him: “To King Artaxerxes, from your servants, the people of Beyond the River. And now:"
+    },
+    {
+     "v": 12,
+     "text": "Let the king know that the Jews who came up from you to us have arrived in Jerusalem. They are rebuilding that rebellious and wicked city, restoring its walls and repairing its foundations."
+    },
+    {
+     "v": 13,
+     "text": "Let the king now be informed: if this city is rebuilt and its walls completed, the people will no longer pay tribute, tax, or toll, and the royal revenues will suffer."
+    },
+    {
+     "v": 14,
+     "text": "Now, because we eat the palace’s salt and cannot stand by and see the king dishonored, we have sent this report to the king.{f}"
+    },
+    {
+     "v": 15,
+     "text": "Let a search be made in the book of records of your predecessors. You will find there that this city is rebellious and harmful to kings and provinces, and that sedition has been carried on in it from ancient times. That is why this city was destroyed."
+    },
+    {
+     "v": 16,
+     "text": "We inform the king that if this city is rebuilt and its walls completed, you will have no share in Beyond the River.”"
+    },
+    {
+     "v": 17,
+     "text": "The king sent this reply: “To Rehum the commanding official, Shimshai the secretary, and the rest of their associates who live in Samaria and elsewhere in Beyond the River: Peace. And now:"
+    },
+    {
+     "v": 18,
+     "text": "The letter you sent us has been read before me in translation.{g}"
+    },
+    {
+     "v": 19,
+     "text": "I ordered an investigation. It was found that this city has risen against kings from ancient times and that rebellion and sedition have taken place there."
+    },
+    {
+     "v": 20,
+     "text": "Powerful kings also ruled Jerusalem and had authority throughout Beyond the River, receiving tribute, tax, and toll."
+    },
+    {
+     "v": 21,
+     "text": "Now issue an order for these men to stop. The city is not to be rebuilt until I issue an order."
+    },
+    {
+     "v": 22,
+     "text": "See that you do not neglect this matter. Why let the damage grow to the detriment of the crown?”"
+    },
+    {
+     "v": 23,
+     "text": "When the copy of King Artaxerxes’ letter was read before Rehum, Shimshai the secretary, and their associates, they went quickly to the Jews in Jerusalem and stopped them by force."
+    },
+    {
+     "v": 24,
+     "text": "The work on God’s house in Jerusalem then came to a halt and remained suspended until the second year of the reign of King Darius of Persia.{h}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "4:2",
+     "text": "‘To him’ follows the traditional reading in the pinned source; the written consonants read ‘not.’"
+    },
+    {
+     "m": "b",
+     "ref": "4:6",
+     "text": "Verses 6–23 look ahead to opposition under Ahasuerus and Artaxerxes. Verse 24 returns to the suspension of the temple work until Darius’s second year."
+    },
+    {
+     "m": "c",
+     "ref": "4:7",
+     "text": "The Hebrew uses two expressions connected to Aramaic, one for the script and the other for rendering or interpreting the letter."
+    },
+    {
+     "m": "d",
+     "ref": "4:8",
+     "text": "Here the source changes from Hebrew to Aramaic, which continues through Ezra 6:18. ‘Beyond the River’ is the Persian administrative designation west of the Euphrates."
+    },
+    {
+     "m": "e",
+     "ref": "4:9",
+     "text": "Several names in this list are difficult to identify securely; they are transliterated rather than assigned modern identities."
+    },
+    {
+     "m": "f",
+     "ref": "4:14",
+     "text": "Eating the palace’s salt is an idiom of dependence on, or loyalty to, the royal household."
+    },
+    {
+     "m": "g",
+     "ref": "4:18",
+     "text": "The term can mean that the letter was read distinctly or that it was read in translation."
+    },
+    {
+     "m": "h",
+     "ref": "4:24",
+     "text": "The work mentioned here is on the temple; the later correspondence above concerned rebuilding the city and its walls."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paras": [
+    1,
+    3,
+    6,
+    9,
+    11,
+    13,
+    17
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "The prophets Haggai and Zechariah son of Iddo spoke prophetically to the Jews in Judah and Jerusalem, in the name of Israel’s God, who was over them."
+    },
+    {
+     "v": 2,
+     "text": "Then Zerubbabel son of Shealtiel and Jeshua son of Jozadak set to work and began rebuilding God’s house in Jerusalem. God’s prophets were there to support them."
+    },
+    {
+     "v": 3,
+     "text": "At that time Tattenai, governor of Beyond the River, came to them with Shethar-bozenai and their associates. They asked, “Who authorized you to build this house and finish this structure?”{a}"
+    },
+    {
+     "v": 4,
+     "text": "Then we asked them this: “What are the names of the men who are building this structure?”{b}"
+    },
+    {
+     "v": 5,
+     "text": "But the eye of their God was on the elders of the Jews. They were not made to stop while a report went to Darius and they awaited a written reply about it."
+    },
+    {
+     "v": 6,
+     "text": "This is a copy of the letter that Tattenai, governor of Beyond the River, Shethar-bozenai, and their associates, the officials from Beyond the River, sent to King Darius."
+    },
+    {
+     "v": 7,
+     "text": "The letter they sent him read as follows: “To King Darius: complete peace."
+    },
+    {
+     "v": 8,
+     "text": "Let the king know that we went to the province of Judah, to the house of the great God. It is being built with large stones, and timber is being set into the walls. The work is being done diligently and is making progress in their hands.{c}"
+    },
+    {
+     "v": 9,
+     "text": "We asked those elders, ‘Who authorized you to rebuild this house and finish this structure?’"
+    },
+    {
+     "v": 10,
+     "text": "We also asked their names so we could inform you by writing down the names of the men who lead them."
+    },
+    {
+     "v": 11,
+     "text": "They answered us as follows: ‘We are servants of the God of heaven and earth. We are rebuilding the house that stood here many years ago, which a great king of Israel built and finished."
+    },
+    {
+     "v": 12,
+     "text": "But when our ancestors provoked the God of heaven to anger, he handed them over to Nebuchadnezzar the Chaldean, king of Babylon. He demolished this house and deported the people to Babylon."
+    },
+    {
+     "v": 13,
+     "text": "But in the first year of Cyrus king of Babylon, King Cyrus issued an order to rebuild this house of God.{d}"
+    },
+    {
+     "v": 14,
+     "text": "King Cyrus even took out of the temple in Babylon the gold and silver vessels of God’s house that Nebuchadnezzar had taken from the temple in Jerusalem and brought to Babylon. Cyrus had them given to a man named Sheshbazzar, whom he had appointed governor."
+    },
+    {
+     "v": 15,
+     "text": "Cyrus told him, “Take these vessels and put them in the temple in Jerusalem. Let God’s house be rebuilt on its original site.”"
+    },
+    {
+     "v": 16,
+     "text": "So this Sheshbazzar came and laid the foundations of God’s house in Jerusalem. From then until now it has been under construction, and it is still not finished.’"
+    },
+    {
+     "v": 17,
+     "text": "Now, if it pleases the king, let a search be made there in the royal archives in Babylon to determine whether King Cyrus issued an order to rebuild this house of God in Jerusalem. Then let the king send us his decision on this matter.”"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "5:3",
+     "text": "The word rendered ‘structure’ is rare; its exact architectural meaning is uncertain."
+    },
+    {
+     "m": "b",
+     "ref": "5:4",
+     "text": "The pinned Aramaic reads ‘we asked them’ (literally ‘we said to them’); verse 10 also has the officials describe asking for names."
+    },
+    {
+     "m": "c",
+     "ref": "5:8",
+     "text": "The Aramaic for the building stone is traditionally understood as large stones, not a precise specification."
+    },
+    {
+     "m": "d",
+     "ref": "5:13",
+     "text": "The builders’ reply calls Cyrus ‘king of Babylon’; elsewhere he is called king of Persia. Both titles stand as written."
+    }
+   ]
+  }
+ ]
+}
