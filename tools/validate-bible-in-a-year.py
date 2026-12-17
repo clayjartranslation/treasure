@@ -24,14 +24,11 @@ def load_json(path):
         return json.load(f)
 
 
-def resolve_book_file(root, entry, fallback):
+def resolve_book_file(root, entry):
     rel = (entry.get("file") or "").strip() or os.path.join("data", "books", entry["id"] + ".json")
-    for base in (root, fallback) if fallback else (root,):
-        if not base:
-            continue
-        for cand in (os.path.join(base, rel), os.path.join(base, "data", "books", entry["id"] + ".json")):
-            if os.path.isfile(cand):
-                return cand
+    for cand in (os.path.join(root, rel), os.path.join(root, "data", "books", entry["id"] + ".json")):
+        if os.path.isfile(cand):
+            return cand
     return None
 
 
@@ -46,29 +43,53 @@ def verse_numbers(counts, numbering, bid, ch):
     return nums
 
 
+def book_chapter_numbers(path, bid):
+    chapters = {}
+    for chapter in load_json(path).get("chapters") or []:
+        number = str(chapter["n"])
+        if number in chapters:
+            raise AssertionError("Duplicate chapter {0} {1} in the book file".format(bid, number))
+        chapters[number] = [int(verse["v"]) for verse in chapter.get("verses") or []]
+    return chapters
+
+
 def expected_verses(root, catalog, plan, fallback):
     """Map (book, ch, v) from book files and/or the plan's verseCounts."""
     expected = set()
     sources = {}
     counts = plan.get("verseCounts") or {}
     numbering = plan.get("verseNumbers") or {}
-    by_id = {b["id"]: b for b in catalog["books"]}
     for b in catalog["books"]:
         bid = b["id"]
-        path = resolve_book_file(root, b, fallback)
-        book_counts = {}
+        local_path = resolve_book_file(root, b)
+        fallback_path = resolve_book_file(fallback, b) if fallback else None
+        path = local_path or fallback_path
         if path:
-            data = load_json(path)
-            for ch in data.get("chapters") or []:
-                n = ch["n"]
-                vs = ch.get("verses") or []
-                book_counts[str(n)] = len(vs)
-                if bid in counts and verse_numbers(counts, numbering, bid, n) != [int(verse["v"]) for verse in vs]:
-                    raise AssertionError("verseNumbers for {0} {1} do not match the book file".format(bid, n))
-                for verse in vs:
-                    expected.add((bid, int(n), int(verse["v"])))
+            chapters = book_chapter_numbers(path, bid)
             sources[bid] = "file"
-            # If the plan embedded counts, they must match the files.
+            translated = b.get("translated") or []
+            chapter_count = b.get("chapterCount") or 0
+            if local_path and 0 < len(translated) < chapter_count:
+                if sorted(chapters) != sorted(str(ch) for ch in translated):
+                    raise AssertionError("Translated chapters for {0} do not match the book file".format(bid))
+                plan_counts = counts.get(bid, {})
+                if (set(plan_counts) != {str(ch) for ch in range(1, chapter_count + 1)}
+                        or any(type(count) is not int or count < 1 for count in plan_counts.values())):
+                    raise AssertionError("verseCounts for {0} must cover every catalog chapter".format(bid))
+                if fallback_path:
+                    # Published CTB chapters take precedence over their CJT counterparts.
+                    chapters = {**book_chapter_numbers(fallback_path, bid), **chapters}
+                else:
+                    for ch in plan_counts.keys() - chapters.keys():
+                        chapters[ch] = verse_numbers(counts, numbering, bid, ch)
+                    sources[bid] = "file+verseCounts"
+
+            for ch, nums in chapters.items():
+                if bid in counts and verse_numbers(counts, numbering, bid, ch) != nums:
+                    raise AssertionError("verseNumbers for {0} {1} do not match the book file".format(bid, ch))
+                for v in nums:
+                    expected.add((bid, int(ch), v))
+            book_counts = {ch: len(nums) for ch, nums in chapters.items()}
             if bid in counts and counts[bid] != book_counts:
                 raise AssertionError("verseCounts for {0} do not match the book file".format(bid))
         elif bid in counts:
