@@ -2,7 +2,7 @@
  "id": "2-chronicles",
  "name": "2 Chronicles",
  "division": "Old Testament",
- "sourceNote": "2 Chronicles reader 1–35: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. WLC 13:23 is reader 14:1, and WLC 14:1–14 is reader 14:2–15. Other source and reader coordinates agree within this batch. This verified translation covers 799 existing reader records. The source workflow for reader chapter 36 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "2 Chronicles reader 1–36: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 2 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/2Chr.xml. WLC 1:18 is reader 2:1; WLC 2:1–17 is reader 2:2–18. WLC 13:23 is reader 14:1, and WLC 14:1–14 is reader 14:2–15. Other source and reader coordinates agree within this batch. This verified translation covers 822 existing reader records. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -89,6 +89,11 @@
    {
     "source": "31:1–35:27",
     "reader": "31:1–35:27",
+    "verseOffset": 0
+   },
+   {
+    "source": "36:1–23",
+    "reader": "36:1–23",
     "verseOffset": 0
    }
   ]
@@ -4287,193 +4292,132 @@
     5,
     9,
     11,
-    15,
+    14,
+    17,
+    20,
     22
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Josiah’s son Jehoahaz was picked by the people of the land. They crowned him in Jerusalem to rule in his father’s place.{a}"
+     "text": "The people of the land took Josiah’s son Jehoahaz and made him king in Jerusalem to succeed his father."
     },
     {
      "v": 2,
-     "text": "Joahaz had reached twenty-three when the crown came to him. His reign in Jerusalem lasted just three months.{b}"
+     "text": "Jehoahaz was twenty-three years old when he became king, and he reigned three months in Jerusalem."
     },
     {
      "v": 3,
-     "text": "Egypt’s king took the throne away from him in Jerusalem. He made the land pay about 3 3/4 tons of silver and about 75 pounds of gold.{c}"
+     "text": "The king of Egypt removed him from power in Jerusalem and imposed a levy of a hundred talents of silver and one talent of gold on the land."
     },
     {
      "v": 4,
-     "text": "Then Egypt’s king put Eliakim, Joahaz’s brother, on the throne over Judah and Jerusalem. He gave Eliakim the new name Jehoiakim. Neco took Joahaz away to Egypt.{d}"
+     "text": "The king of Egypt made Eliakim, Jehoahaz’s brother, king over Judah and Jerusalem and changed his name to Jehoiakim. Neco took his brother Jehoahaz away to Egypt."
     },
     {
      "v": 5,
-     "text": "Jehoiakim was twenty-five when he became king. He reigned eleven years from Jerusalem. He did evil in the sight of Yahweh his God.{e}"
+     "text": "Jehoiakim was twenty-five years old when he became king. He reigned eleven years in Jerusalem and did what was evil in the eyes of Yahweh his God."
     },
     {
      "v": 6,
-     "text": "Nebuchadnezzar, the king of Babylon, attacked him. He put him in bronze chains to haul him away to Babylon.{f}"
+     "text": "King Nebuchadnezzar of Babylon came against him and bound him with bronze shackles to take him to Babylon.{a}"
     },
     {
      "v": 7,
-     "text": "Nebuchadnezzar carried off some of the things from Yahweh’s temple too. He put them in his own temple in Babylon."
+     "text": "Nebuchadnezzar took some of the vessels from Yahweh’s house to Babylon and put them in his own palace there."
     },
     {
      "v": 8,
-     "text": "The book of the kings of Israel and Judah has the rest of Jehoiakim’s story, telling of the disgusting things he did and the evil that was in him. His son Jehoiachin followed him as king.{g}"
+     "text": "The rest of Jehoiakim’s deeds, the detestable things he did, and what was found against him are recorded in the Book of the Kings of Israel and Judah. His son Jehoiachin became king in his place."
     },
     {
      "v": 9,
-     "text": "At the age of eight Jehoiachin became king. Three months and ten days was all he reigned in Jerusalem. He too did evil in Yahweh’s eyes.{h}"
+     "text": "Jehoiachin was eight years old when he became king. He reigned in Jerusalem for three months and ten days and did what was evil in Yahweh’s eyes.{b}"
     },
     {
      "v": 10,
-     "text": "When spring came, King Nebuchadnezzar had him carried off to Babylon. Valuable objects from Yahweh’s temple were taken there with him. Nebuchadnezzar made Jehoiachin’s relative Zedekiah king over Judah and Jerusalem.{i}"
+     "text": "At the turn of the year King Nebuchadnezzar sent for him and brought him to Babylon, along with the precious vessels of Yahweh’s house. Then he made Zedekiah, his brother, king over Judah and Jerusalem.{c}"
     },
     {
      "v": 11,
-     "text": "Zedekiah was twenty-one when he started his reign. He ruled from Jerusalem for eleven years.{j}"
+     "text": "Zedekiah was twenty-one years old when he became king and reigned eleven years in Jerusalem."
     },
     {
      "v": 12,
-     "text": "He did evil in the eyes of Yahweh his God. The prophet Jeremiah brought him messages from Yahweh, but Zedekiah refused to humble himself."
+     "text": "He did what was evil in the eyes of Yahweh his God. He did not humble himself before Jeremiah the prophet, who spoke at Yahweh’s direction."
     },
     {
      "v": 13,
-     "text": "Nebuchadnezzar had made him swear in God’s name to be loyal. Even so, Zedekiah turned against him. He became stubborn and made his heart hard. He refused to come back to Israel’s God, Yahweh."
+     "text": "He also rebelled against King Nebuchadnezzar, who had made him swear an oath by God. He remained stubborn and hardened his heart against turning back to Yahweh, Israel’s God."
     },
     {
      "v": 14,
-     "text": "The priests’ leaders grew worse and worse in their unfaithfulness, and so did the people. They copied every disgusting practice of the nations. They made Yahweh’s temple unclean, the temple he had made holy in Jerusalem."
+     "text": "The leaders of the priests and the people went further and further in their unfaithfulness. They followed the detestable practices of the nations and defiled Yahweh’s house, which he had consecrated in Jerusalem."
     },
     {
      "v": 15,
-     "text": "Yahweh, the God of their ancestors, felt pity for his people and for the place where he lived. So again and again he sent his messengers to warn them."
+     "text": "Yahweh, the God of their ancestors, sent messengers to warn them time and again, because he had compassion on his people and his dwelling place."
     },
     {
      "v": 16,
-     "text": "But they made fun of God’s messengers. They hated what he said and laughed at his prophets. At last Yahweh’s anger rose against his people, and nothing could heal them."
+     "text": "But they mocked God’s messengers, despised his words, and made sport of his prophets until Yahweh’s anger rose against his people and there was no remedy."
     },
     {
      "v": 17,
-     "text": "So Yahweh brought the king of the Chaldeans against them. That king killed their young men with the sword, right in the holy temple. He showed no pity to anyone, not to young men or young women, not to the old or the gray-haired. God gave every one of them into that king’s power.{k}"
+     "text": "So God brought the king of the Chaldeans against them. The king killed their young men in their sanctuary and spared no one: neither young man nor young woman, neither the old nor the very aged. God put them all in his hands."
     },
     {
      "v": 18,
-     "text": "Every object in God’s temple, whether large or small, was carried to Babylon. So were the treasures of Yahweh’s temple, and the riches of the king and his officials."
+     "text": "The king took everything to Babylon: the vessels of God’s house, large and small, the treasures of Yahweh’s house, and the treasures of the king and his officials."
     },
     {
      "v": 19,
-     "text": "God’s temple was burned, and Jerusalem’s wall was broken down. Every palace went up in flames, and everything of value was ruined.{l}"
+     "text": "His forces burned God’s house, pulled down Jerusalem’s wall, burned its palaces, and destroyed all its valuables."
     },
     {
      "v": 20,
-     "text": "The people who lived through the killing he took away to Babylon. They became slaves to him and to his sons until Persia’s kingdom came to power.{m}"
+     "text": "He took those who survived the killing into exile in Babylon. They became servants to him and his sons until Persia took power."
     },
     {
      "v": 21,
-     "text": "In this way the message Yahweh gave through Jeremiah came true. The land finally had its Sabbath rests. All the time it lay empty, it rested, until seventy years were complete.{n}"
+     "text": "This fulfilled Yahweh’s word through Jeremiah. The land made up for its Sabbaths. It rested all the days it lay desolate, until seventy years were complete.{d}"
     },
     {
      "v": 22,
-     "text": "During Cyrus’s first year as Persia’s king, Yahweh acted to make the message he gave through Jeremiah come true. He moved the heart of Cyrus to send an announcement through his whole kingdom, both spoken and written. It said:{o}"
+     "text": "In the first year of King Cyrus of Persia, to fulfill Yahweh’s word through Jeremiah, Yahweh stirred the spirit of Cyrus king of Persia. Cyrus issued a proclamation throughout his kingdom, also putting it in writing:"
     },
     {
      "v": 23,
-     "text": "“Cyrus, king of Persia, declares: Yahweh, the God of heaven, has put every kingdom on earth into my hands. He has chosen me to build him a temple in Jerusalem, in the land of Judah. Whoever among you belongs to his people may go there. May Yahweh your God be with you!”{p}"
+     "text": "“This is what King Cyrus of Persia says: ‘Yahweh, the God of heaven, has given me all the kingdoms of the earth. He has charged me to build him a house in Jerusalem, in Judah. Whoever among you belongs to his people, may Yahweh his God be with him. Let him go up.’”{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "36:1",
-     "text": "Jehoahaz means “Yahweh has taken hold.” He was also called Shallum (1 Chronicles 3:15; Jeremiah 22:11). Verses 1-4 are much like 2 Kings 23:30-35. This was about 609 BC."
+     "ref": "36:6",
+     "text": "The Hebrew states Nebuchadnezzar’s purpose in binding Jehoiakim; it does not say in this verse whether he reached Babylon."
     },
     {
      "m": "b",
-     "ref": "36:2",
-     "text": "Joahaz is a shorter form of Jehoahaz. The Septuagint adds that his mother was Hamutal from Libnah, as in 2 Kings 23:31."
+     "ref": "36:9",
+     "text": "The pinned Hebrew reads eight years old; 2 Kings 24:8 gives eighteen. Both ages are retained in their respective accounts."
     },
     {
      "m": "c",
-     "ref": "36:3",
-     "text": "The Hebrew says “100 talents of silver and a talent of gold.” A talent was about 75 pounds (34 kilograms)."
+     "ref": "36:10",
+     "text": "The Hebrew calls Zedekiah ‘his brother’ in this verse; 2 Kings 24:17 calls him Jehoiachin’s uncle. ‘Brother’ can describe a wider family relationship, but the wording is not harmonized here."
     },
     {
      "m": "d",
-     "ref": "36:4",
-     "text": "Eliakim means “God raises up.” Jehoiakim means “Yahweh raises up.” Second Kings 23:34 says Joahaz died in Egypt."
+     "ref": "36:21",
+     "text": "The verse links Jeremiah’s seventy years (Jeremiah 25:11–12; 29:10) with the land’s Sabbath rests, recalling Leviticus 26:34–35."
     },
     {
      "m": "e",
-     "ref": "36:5",
-     "text": "See 2 Kings 23:36-24:6. He ruled about 609-598 BC."
-    },
-    {
-     "m": "f",
-     "ref": "36:6",
-     "text": "Nebuchadnezzar means “Nabu, protect the heir.” He was king of Babylon about 605-562 BC. Second Kings 24:6 does not say Jehoiakim was taken to Babylon (see Daniel 1:1-2)."
-    },
-    {
-     "m": "g",
-     "ref": "36:8",
-     "text": "Jehoiachin means “Yahweh makes firm.” He was also called Jeconiah and Coniah."
-    },
-    {
-     "m": "h",
-     "ref": "36:9",
-     "text": "Second Kings 24:8 says “eighteen,” which fits the fact that he had wives (2 Kings 24:15). “Eight” here may be a copying mistake. This was in 597 BC."
-    },
-    {
-     "m": "i",
-     "ref": "36:10",
-     "text": "Zedekiah means “Yahweh is right.” His first name was Mattaniah. The Hebrew says “brother,” but 2 Kings 24:17 calls him Jehoiachin’s uncle. “In the spring” is literally “at the turn of the year.”"
-    },
-    {
-     "m": "j",
-     "ref": "36:11",
-     "text": "See 2 Kings 24:18-25:21 and Jeremiah 52. Jerusalem fell in 587 or 586 BC."
-    },
-    {
-     "m": "k",
-     "ref": "36:17",
-     "text": "The Chaldeans were the people of southern Babylonia who ruled the Babylonian empire."
-    },
-    {
-     "m": "l",
-     "ref": "36:19",
-     "text": "Second Kings 25:8-9 says this happened on the seventh day of the fifth month (in July–August). Jeremiah 52:12 says the tenth day."
-    },
-    {
-     "m": "m",
-     "ref": "36:20",
-     "text": "Babylon fell to Cyrus of Persia in 539 BC."
-    },
-    {
-     "m": "n",
-     "ref": "36:21",
-     "text": "See Jeremiah 25:11-12; 29:10 and Leviticus 26:34-35, 43."
-    },
-    {
-     "m": "o",
-     "ref": "36:22",
-     "text": "Cyrus was king of Persia about 559-530 BC. His first year over Babylon was 538 BC. Verses 22-23 are repeated at the start of Ezra (Ezra 1:1-3)."
-    },
-    {
-     "m": "p",
      "ref": "36:23",
-     "text": "In the Hebrew Bible, Chronicles is usually the last book. So the Hebrew Bible ends with the call to “go up.” The Hebrew says “let him go up.”"
+     "text": "Ezra 1:1–3 opens with a closely parallel account of Cyrus’s proclamation and continues it. Chronicles ends with the invitation to go up."
     }
-   ],
-   "subheads": {
-    "1": "Jehoahaz King of Judah",
-    "5": "Jehoiakim King of Judah",
-    "9": "Jehoiachin King of Judah",
-    "11": "Zedekiah King of Judah",
-    "15": "Jerusalem Falls",
-    "22": "Cyrus Lets the People Return"
-   }
+   ]
   }
  ]
 }
