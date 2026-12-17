@@ -2,7 +2,37 @@
  "id": "job",
  "name": "Job",
  "division": "Old Testament",
- "sourceNote": "Job reader 1–35: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 867 Hebrew source and reader coordinates match. The source workflow for reader chapters 36–42 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Job reader 1–40: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Job.xml SHA-256 7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f, Git blob 7145ccffb4bfe624c428acc90ecf3adf58974eab. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Job.xml. All 1019 Hebrew source and reader coordinates match. WLC 40:25–32 corresponds to reader Job 41:1–8 and is not covered by this attribution. The source workflow for reader chapters 41–42 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "36:1–33",
+    "reader": "36:1–33",
+    "verseOffset": 0
+   },
+   {
+    "source": "37:1–24",
+    "reader": "37:1–24",
+    "verseOffset": 0
+   },
+   {
+    "source": "38:1–41",
+    "reader": "38:1–41",
+    "verseOffset": 0
+   },
+   {
+    "source": "39:1–30",
+    "reader": "39:1–30",
+    "verseOffset": 0
+   },
+   {
+    "source": "40:1–24",
+    "reader": "40:1–24",
+    "verseOffset": 0
+   }
+  ]
+ },
  "chapters": [
   {
    "n": 1,
@@ -4860,317 +4890,340 @@
     1,
     2,
     5,
+    8,
     13,
-    22
+    15,
+    18,
+    22,
+    26,
+    29,
+    33
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Elihu spoke on:"
+     "text": "Elihu went on:"
     },
     {
      "v": 2,
-     "text": "“Stay with me a little longer, and I will show you,\nfor I have more to say in God’s defense."
+     "text": "“Bear with me a little, and I will show you\nthat there is more to say on God’s behalf."
     },
     {
      "v": 3,
-     "text": "I will fetch my knowledge from far away\nand give my Maker credit for being just."
+     "text": "I will draw my knowledge from far away\nand show that my Maker is in the right."
     },
     {
      "v": 4,
-     "text": "My words are not lies.\nA man with perfect knowledge stands here with you."
+     "text": "For truly my words are no lie;\none who is sound in knowledge is here with you."
     },
     {
      "v": 5,
-     "text": "“Look, God is mighty, yet he looks down on no one.\nHis strength of mind is great."
+     "text": "Look, God is mighty but rejects no one;\nhe is mighty in strength of understanding."
     },
     {
      "v": 6,
-     "text": "He will not let the wicked live,\nbut he gives the poor what is right."
+     "text": "He does not keep the wicked alive,\nbut he gives justice to the afflicted."
     },
     {
      "v": 7,
-     "text": "His eyes never leave those who do right.\nHe sets them on thrones beside kings\nand raises them high for good."
+     "text": "He does not take his eyes off the righteous.\nHe seats them on the throne with kings,\nand they are exalted for good."
     },
     {
      "v": 8,
-     "text": "If people are tied in chains,\ncaught in cords of suffering,"
+     "text": "If they are bound in chains,\ncaught in cords of suffering,"
     },
     {
      "v": 9,
-     "text": "he tells them what they have done,\nand how proud they have been in their sins."
+     "text": "he tells them what they have done\nand how their rebellion grew proud."
     },
     {
      "v": 10,
-     "text": "He uncovers their ears to a lesson\nand tells them to quit their evil."
+     "text": "He opens their ears to correction\nand tells them to turn back from wrongdoing."
     },
     {
      "v": 11,
-     "text": "If they obey and serve him,\ntheir days will end in good fortune,\nand their years in comfort."
+     "text": "If they listen and serve him,\nthey finish their days in prosperity\nand their years in pleasantness."
     },
     {
      "v": 12,
-     "text": "But if they will not listen, they cross over by the spear{a}\nand die without knowing why."
+     "text": "But if they will not listen, they pass away by the sword\nand die without understanding."
     },
     {
      "v": 13,
-     "text": "“Those whose hearts are godless pile up anger.\nEven when he ties them up, they do not cry for help."
+     "text": "The godless at heart store up anger;\nthey do not cry out for help when he binds them."
     },
     {
      "v": 14,
-     "text": "They die young,\namong the shrine prostitutes.{b}"
+     "text": "Their life ends in youth,\ntheir days among the shrine attendants.{a}"
     },
     {
      "v": 15,
-     "text": "He rescues the suffering through their suffering\nand opens their ears through their pain."
+     "text": "He rescues the afflicted through their affliction\nand opens their ears through distress."
     },
     {
      "v": 16,
-     "text": "He also wants to lead you out of the jaws of trouble\ninto a wide-open place with no walls,\nand set your table with rich food.{c}"
+     "text": "He would draw you too out of the jaws of trouble\ninto an open place where nothing hems you in,\nwith a table spread rich with food.{b}"
     },
     {
      "v": 17,
-     "text": "But you are loaded with the verdict meant for the wicked.\nJudgment and justice have you in their grip."
+     "text": "But you are filled with the judgment due the wicked;\njudgment and justice have a hold on you.{c}"
     },
     {
      "v": 18,
-     "text": "Be careful that anger does not tempt you to jeer.\nDo not let a large bribe lead you off course."
+     "text": "Take care that anger does not entice you to scoff,\nand do not let a large ransom turn you aside.{d}"
     },
     {
      "v": 19,
-     "text": "Will your cries keep you out of trouble,\nor all your strong efforts?"
+     "text": "Will your cry put you beyond distress,\nor all the strength you can muster?{e}"
     },
     {
      "v": 20,
-     "text": "Do not wish for the night,\nwhen whole peoples are cut off where they stand."
+     "text": "Do not long for the night,\nwhen peoples are swept away from where they stand."
     },
     {
      "v": 21,
-     "text": "Watch out! Do not turn to evil,\nwhich you seem to prefer to suffering."
+     "text": "Be on guard: do not turn to wrongdoing,\nfor this is what you have chosen rather than affliction."
     },
     {
      "v": 22,
-     "text": "“Look, God is high and powerful.\nWho is a teacher like him?"
+     "text": "Look, God is exalted in his power.\nWho is a teacher like him?"
     },
     {
      "v": 23,
-     "text": "Who has set his road for him?\nWho dares tell him, ‘What you did was wrong’?"
+     "text": "Who has prescribed his course for him?\nWho has said, ‘You have done wrong’?"
     },
     {
      "v": 24,
-     "text": "Remember to praise what he does,\nwhich people have sung about."
+     "text": "Remember to magnify what he has done,\nthe work people have sung about."
     },
     {
      "v": 25,
-     "text": "All humanity has looked at it.\nPeople see it from a distance."
+     "text": "Everyone has seen it;\nmortals look at it from far away."
     },
     {
      "v": 26,
-     "text": "Yes, God is greater than we can know.\nThe count of his years cannot be found out."
+     "text": "Look, God is great, beyond what we know.\nThe number of his years cannot be traced."
     },
     {
      "v": 27,
-     "text": "He pulls up the drops of water.\nThey fall as rain from his mist,"
+     "text": "He draws up drops of water;\nthey distill as rain from his mist.{f}"
     },
     {
      "v": 28,
-     "text": "and the clouds pour it down\nand shower it over people in plenty."
+     "text": "The clouds let it flow down,\nshowering it on many people."
     },
     {
      "v": 29,
-     "text": "Who can understand how the clouds spread out,\nor the crashes from his tent?"
+     "text": "Can anyone understand how the clouds spread,\nor the rumblings within his shelter?"
     },
     {
      "v": 30,
-     "text": "See how he spreads lightning around himself\nand covers the ocean floor.{d}"
+     "text": "Look, he spreads out his lightning over it\nand covers the roots of the sea.{g}"
     },
     {
      "v": 31,
-     "text": "By these he rules the nations\nand gives food in plenty."
+     "text": "For by these things he judges the peoples\nand gives food in abundance."
     },
     {
      "v": 32,
-     "text": "He wraps lightning around his hands\nand orders it to hit its target."
+     "text": "He covers his palms with lightning\nand commands it to strike its mark."
     },
     {
      "v": 33,
-     "text": "Its crash tells of him,\nand the cattle tell of the storm that rises.{e}”"
+     "text": "His thunder announces him;\neven the cattle announce his approach.{h}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "36:12",
-     "text": "Or “cross the river of death.” See the note at 33:18."
+     "ref": "36:14",
+     "text": "The Hebrew term refers to males designated for a cult or shrine. It is often understood as a reference to male cult prostitutes; the exact role intended in this line is not spelled out."
     },
     {
      "m": "b",
-     "ref": "36:14",
-     "text": "Original: “qedeshim,” men who served as prostitutes at pagan shrines. The point is that their lives end in shame."
+     "ref": "36:16",
+     "text": "The Hebrew shifts suddenly to ‘you.’ It can be heard as what God would do, as here, or as something God has already begun to do for Job."
     },
     {
      "m": "c",
-     "ref": "36:16",
-     "text": "The Hebrew of verses 16–20 is very hard to read."
+     "ref": "36:17",
+     "text": "The Hebrew pairs ‘judgment’ and ‘justice’ after saying Job is full of ‘the judgment of the wicked.’ This can mean the sentence imposed on the wicked or the kind of judgment the wicked make."
     },
     {
      "m": "d",
-     "ref": "36:30",
-     "text": "Or “the depths.”"
+     "ref": "36:18",
+     "text": "The word rendered ‘scoff’ can refer to a clap or blow. Some hear the first line as a warning about a blow rather than about mockery; the next line warns against being turned aside by a ransom."
     },
     {
      "m": "e",
+     "ref": "36:19",
+     "text": "The Hebrew can point to a cry for help or to wealth. The question, with ‘all efforts of strength,’ concerns what can put someone beyond trouble."
+    },
+    {
+     "m": "f",
+     "ref": "36:27",
+     "text": "The Hebrew is terse about the relation of the mist to the rain. The image is of drops being drawn off and rain forming from mist or vapor."
+    },
+    {
+     "m": "g",
+     "ref": "36:30",
+     "text": "The antecedent of ‘it’ is unstated; it may be his cloud or shelter from verse 29. ‘Roots of the sea’ is left as a poetic image."
+    },
+    {
+     "m": "h",
      "ref": "36:33",
-     "text": "The Hebrew of this verse is very hard to read. The Septuagint says “The Lord will speak about this to his friend, but there is also a share for the unjust.”"
+     "text": "The second line is especially difficult; it may describe cattle sensing what is coming, or make a different reference to anger and what rises."
     }
-   ],
-   "subheads": {
-    "1": "Elihu Speaks for God",
-    "5": "God Lifts the Humble",
-    "13": "A Warning to Job",
-    "22": "God Is Greater Than We Know"
-   }
+   ]
   },
   {
    "n": 37,
    "paras": [
     1,
-    14
+    5,
+    8,
+    11,
+    14,
+    17,
+    19,
+    21,
+    23
    ],
    "verses": [
     {
      "v": 1,
-     "text": "“My heart pounds at this,\nand jumps from its place."
+     "text": "“My heart trembles at this\nand leaps from its place."
     },
     {
      "v": 2,
-     "text": "Hear it! Hear the rumble of his voice,\nthe growl that rolls from his mouth."
+     "text": "Listen closely to the rumble of his voice,\nthe sound that comes out of his mouth."
     },
     {
      "v": 3,
-     "text": "He sends it under the whole sky,\nand his lightning to the far ends of the earth."
+     "text": "He sends it out under all the sky\nand his lightning to the edges of the earth."
     },
     {
      "v": 4,
-     "text": "Then comes the sound of a roar.\nHe thunders with his majestic voice.\nOnce his voice is heard, he holds back none of the lightning.{a}"
+     "text": "After it comes a roaring sound:\nhe thunders with his majestic voice.\nWhen his voice is heard, he holds nothing back.{a}"
     },
     {
      "v": 5,
-     "text": "God’s voice booms in wonderful ways.\nHis great deeds are past our understanding."
+     "text": "God thunders marvelously with his voice;\nhe does great things we cannot understand."
     },
     {
      "v": 6,
-     "text": "He tells the snow, ‘Fall on the earth,’\nand tells the rain shower, ‘Pour down in torrents.’"
+     "text": "He tells the snow, ‘Fall on the earth,’\nand commands the rain, the mighty downpour."
     },
     {
      "v": 7,
-     "text": "He puts a seal on everyone’s hands,\nso all the people he made will know his work.{b}"
+     "text": "He seals the hand of every person,\nso that all people may recognize his work.{b}"
     },
     {
      "v": 8,
-     "text": "Wild animals slip into their hiding places\nand wait in their dens."
+     "text": "The wild animal goes into its lair\nand stays in its den."
     },
     {
      "v": 9,
-     "text": "The storm comes out of its room,\nand the cold comes with the winds that scatter.{c}"
+     "text": "From its chamber comes the storm,\nand from the scattering winds comes the cold.{c}"
     },
     {
      "v": 10,
-     "text": "God’s breath makes ice,\nand the wide waters freeze solid."
+     "text": "The breath of God gives ice,\nand the wide waters close up tight."
     },
     {
      "v": 11,
-     "text": "He fills the thick clouds with water,\nand the clouds scatter his lightning."
+     "text": "He loads the cloud with moisture\nand scatters the cloud that carries his lightning."
     },
     {
      "v": 12,
-     "text": "They swirl around at his direction\nto do all that he orders\nover the whole inhabited earth."
+     "text": "It turns round and round at his direction\nto do all he commands over the face of the inhabited earth."
     },
     {
      "v": 13,
-     "text": "He makes it come to correct people,\nor to water his land,\nor to show his faithful love."
+     "text": "Whether for correction, for his land, or for kindness,\nhe makes it arrive."
     },
     {
      "v": 14,
-     "text": "“Listen to this, Job.\nStand still and think about the wonders of God."
+     "text": "Listen to this, Job.\nStand still and consider the wonders of God."
     },
     {
      "v": 15,
-     "text": "Do you know how God gives them orders,\nand makes the lightning in his clouds flash?"
+     "text": "Do you know how God directs them\nand makes the lightning of his cloud shine?"
     },
     {
      "v": 16,
-     "text": "Do you know how the clouds hang in balance,{d}\nthe marvels of the one with perfect knowledge?"
+     "text": "Do you know how the clouds are poised,\nthe wonders of one whose knowledge is complete?"
     },
     {
      "v": 17,
-     "text": "Your clothes grow hot\nwhen the land is hushed under a south wind."
+     "text": "You whose clothes grow hot\nwhen the earth lies still under the south wind,"
     },
     {
      "v": 18,
-     "text": "Can you help him stretch out the sky,\nhard as a polished metal mirror?"
+     "text": "can you spread out the skies with him,\nhard as a mirror cast from metal?"
     },
     {
      "v": 19,
-     "text": "Tell us what to say to him.\nWe cannot argue our case because of the darkness in our minds."
+     "text": "Tell us what we should say to him.\nWe cannot put our case in order because of the darkness."
     },
     {
      "v": 20,
-     "text": "Should anyone tell him I want to talk?\nWho would ask to be wiped out?"
+     "text": "Should he be told that I wish to speak?\nHas anyone asked to be swallowed up?"
     },
     {
      "v": 21,
-     "text": "People cannot stare at the sun,\nshining brightly in the sky,\nafter the wind has blown the clouds away."
+     "text": "Now people cannot look at the light\nwhen it is bright in the skies\nafter a wind has passed and cleared them.{d}"
     },
     {
      "v": 22,
-     "text": "Golden splendor comes from the north.{e}\nGod is surrounded by awesome glory."
+     "text": "From the north comes golden splendor;\naround God is awe-inspiring majesty.{e}"
     },
     {
      "v": 23,
-     "text": "We cannot find Shaddai.\nHe is great in power,\nand he never twists justice or fairness."
+     "text": "The Almighty is beyond our finding out.\nHe is great in power and justice;\nin abundant righteousness he does not oppress.{f}"
     },
     {
      "v": 24,
-     "text": "So people honor him with awe.\nHe pays no attention to those who think themselves wise.”{f}"
+     "text": "That is why mortals revere him;\nhe gives no regard to those wise in their own hearts.”{g}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "37:4",
-     "text": "Original: “them.”"
+     "text": "The Hebrew says he ‘does not hold them back,’ but does not identify what ‘them’ means. Lightning or the storm’s forces may be in view."
     },
     {
      "m": "b",
      "ref": "37:7",
-     "text": "Or “so that all people may know his work.” The Hebrew is uncertain."
+     "text": "‘Seals the hand’ can signify restraining people from work; the last phrase may also be read as ‘those he made’ coming to know."
     },
     {
      "m": "c",
      "ref": "37:9",
-     "text": "The Hebrew word probably means the north winds. This is uncertain."
+     "text": "The Hebrew source of the cold can be understood as scattering winds or a northern quarter. The poem pictures a storm and cold coming from distinct places."
     },
     {
      "m": "d",
-     "ref": "37:16",
-     "text": "The Hebrew word is found only here. It may mean “spreadings” or “balancings.”"
+     "ref": "37:21",
+     "text": "The Hebrew says people ‘do not see’ the light, then describes brightness and a clearing wind. How those clauses relate in time is not fully explicit."
     },
     {
      "m": "e",
      "ref": "37:22",
-     "text": "Or “golden light.” The Septuagint says “from the north come clouds shining like gold.”"
+     "text": "Hebrew simply ‘gold comes from the north.’ It may be golden light or splendor, or may retain the literal image of gold."
     },
     {
      "m": "f",
+     "ref": "37:23",
+     "text": "The final verb can be taken in the sense ‘oppress’ or as ‘answer.’ The rendering follows the sense of acting justly rather than oppressing."
+    },
+    {
+     "m": "g",
      "ref": "37:24",
-     "text": "Or “no one who is wise in heart can see him.”"
+     "text": "The last clause can mean that God does not regard the wise in their own hearts, or that such people do not see him."
     }
-   ],
-   "subheads": {
-    "1": "The Thunder of God’s Voice",
-    "14": "Stop and Think About God’s Wonders"
-   }
+   ]
   },
   {
    "n": 38,
@@ -5184,245 +5237,210 @@
     19,
     22,
     25,
+    28,
     31,
     34,
+    36,
     39
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Then Yahweh spoke to Job from the middle of a storm:{a}"
+     "text": "Then Yahweh answered Job from the storm:"
     },
     {
      "v": 2,
-     "text": "“Who is this that hides my plans in shadow\nwith words that show no knowledge?"
+     "text": "“Who is this clouding counsel\nwith words that have no understanding?"
     },
     {
      "v": 3,
-     "text": "Get ready like a strong man.{b}\nI will ask the questions, and you will answer me."
+     "text": "Gather up your clothing like a man ready to act.\nI will question you, and you will answer me."
     },
     {
      "v": 4,
-     "text": "“Where were you when I built the foundations of the earth?\nSpeak up, if you are so wise."
+     "text": "Where were you when I laid the earth’s foundation?\nTell me, if you have understanding."
     },
     {
      "v": 5,
-     "text": "Who decided its size? Surely you know!\nWho stretched a measuring line across it?"
+     "text": "Who fixed its measurements? Surely you know!\nWho stretched the measuring line across it?"
     },
     {
      "v": 6,
-     "text": "What were its bases set on?\nWho laid its cornerstone,"
+     "text": "Into what were its bases sunk?\nWho laid its cornerstone,"
     },
     {
      "v": 7,
-     "text": "while the morning stars sang as one\nand every heavenly being{c} cheered?"
+     "text": "while the morning stars sang together\nand all the heavenly beings shouted for joy?{a}"
     },
     {
      "v": 8,
-     "text": "“Who closed the sea in with doors\nwhen it burst out as if from the womb,"
+     "text": "Who shut the sea behind doors\nwhen it burst out from the womb,"
     },
     {
      "v": 9,
-     "text": "when I wrapped it in clouds like a robe\nand in thick darkness like baby blankets,"
+     "text": "when I clothed it in a cloud\nand wrapped it in thick darkness,"
     },
     {
      "v": 10,
-     "text": "when I marked out its limit\nand set its bars and doors in place,"
+     "text": "when I marked out its limit\nand set bars and doors in place,"
     },
     {
      "v": 11,
-     "text": "when I said, ‘You may come this far, and no farther.\nHere your proud waves must stop’?"
+     "text": "and said, ‘You may come this far and no farther;\nhere your proud waves will be stopped’?"
     },
     {
      "v": 12,
-     "text": "“In all your life, have you ever ordered the morning to come?\nHave you shown the dawn where to stand,"
+     "text": "Have you ever given orders to the morning\nor shown the dawn its place,"
     },
     {
      "v": 13,
-     "text": "so it can grab the edges of the earth\nand shake the wicked out of it?"
+     "text": "so that it takes the earth by its edges\nand shakes the wicked out of it?"
     },
     {
      "v": 14,
-     "text": "The earth takes shape like clay pressed by a seal.\nIts features stand out like the folds of a coat.{d}"
+     "text": "The earth takes shape like clay under a seal,\nand its features stand out like a garment.{b}"
     },
     {
      "v": 15,
-     "text": "The wicked lose their light,\nand the raised arm is broken."
+     "text": "The wicked are denied their light,\nand the raised arm is broken."
     },
     {
      "v": 16,
-     "text": "“Have you traveled to the springs that feed the sea?\nHave you strolled through the deepest part of the ocean?"
+     "text": "Have you entered the springs of the sea\nor walked the hidden reaches of the deep?"
     },
     {
      "v": 17,
-     "text": "Were the gates of death ever opened for you?\nDid you ever see the doors of deep darkness?"
+     "text": "Have the gates of death been shown to you?\nHave you seen the gates of deep darkness?"
     },
     {
      "v": 18,
-     "text": "Have you grasped how far the earth stretches?\nSpeak, if you know all this."
+     "text": "Have you grasped the full width of the earth?\nTell me, if you know it all."
     },
     {
      "v": 19,
-     "text": "“Which way leads to where light lives?\nAnd where is the home of darkness,"
+     "text": "Where is the road to the home of light?\nAnd darkness, where is its place?"
     },
     {
      "v": 20,
-     "text": "so you can take each one to its border\nand know the paths to its house?"
+     "text": "Can you lead them to their boundaries?\nDo you know the paths to their houses?"
     },
     {
      "v": 21,
-     "text": "Surely you know, for you were born by then!\nYou have lived so many years!{e}"
+     "text": "Of course you know! You were born then,\nand the number of your days is great."
     },
     {
      "v": 22,
-     "text": "“Have you gone into the storerooms of snow?\nHave you seen the storerooms of hail,"
+     "text": "Have you entered the storehouses of snow\nor seen the storehouses of hail"
     },
     {
      "v": 23,
-     "text": "which I have saved for times of trouble,\nfor days of fighting and war?"
+     "text": "that I have kept for a time of trouble,\nfor a day of battle and war?"
     },
     {
      "v": 24,
-     "text": "Where does lightning{f} spread out,\nor the east wind scatter across the earth?"
+     "text": "Which is the way to where light is divided\nand the east wind scatters over the earth?{c}"
     },
     {
      "v": 25,
-     "text": "“Who cut a canal for the flood of rain\nand a trail for the thunderbolt,"
+     "text": "Who cut a channel for the torrent\nand made a path for the thunderbolt,"
     },
     {
      "v": 26,
-     "text": "to bring rain on land where no one lives,\non a desert with no people,"
+     "text": "to send rain on land where no one lives,\non a wilderness with no human being,"
     },
     {
      "v": 27,
-     "text": "to soak the wild and empty ground\nand make the young grass sprout?"
+     "text": "to satisfy the wastes and the desolate ground\nand make fresh grass spring up?"
     },
     {
      "v": 28,
-     "text": "Does the rain have a father?\nWho is the parent of the dewdrops?"
+     "text": "Does the rain have a father?\nWho gave birth to the drops of dew?"
     },
     {
      "v": 29,
-     "text": "Out of whose body did the ice come?\nWho bore the frost that settles from the sky?"
+     "text": "From whose womb did the ice come?\nWho gave birth to the frost of heaven?"
     },
     {
      "v": 30,
-     "text": "Water turns hard as stone,\nand the face of the deep freezes over."
+     "text": "The waters harden like stone,\nand the face of the deep holds together."
     },
     {
      "v": 31,
-     "text": "“Can you fasten the Pleiades{g} together,\nor loosen the straps of Orion?{h}"
+     "text": "Can you bind the clusters of the Pleiades\nor undo the cords of Orion?{d}"
     },
     {
      "v": 32,
-     "text": "Can you bring out the Mazzaroth{i} at the right time,\nor guide the Bear{j} and its cubs?"
+     "text": "Can you bring out the constellations in their season\nor lead the Bear with its young?{e}"
     },
     {
      "v": 33,
-     "text": "Do you know how the sky is ruled?\nCan you make it govern the earth?"
+     "text": "Do you know the laws of the heavens?\nCan you establish their rule on earth?"
     },
     {
      "v": 34,
-     "text": "“Can you call out to the clouds\nand be buried in a flood of water?"
+     "text": "Can you raise your voice to the clouds\nso a flood of water will cover you?"
     },
     {
      "v": 35,
-     "text": "Can you send out lightning bolts,\nand have them answer, ‘Here we are’?"
+     "text": "Can you send lightning bolts on their way\nand have them say to you, ‘Here we are’?"
     },
     {
      "v": 36,
-     "text": "Who gave the ibis{k} its wisdom,\nor the rooster its understanding?"
+     "text": "Who put wisdom within\nor gave the mind understanding?{f}"
     },
     {
      "v": 37,
-     "text": "Who is clever enough to number the clouds?\nWho can pour out the water bottles of the sky,"
+     "text": "Who has wisdom enough to count the clouds?\nWho can tip over the water jars of heaven"
     },
     {
      "v": 38,
-     "text": "so the dust turns to mud\nand the clods stick together?"
+     "text": "when dust clumps into a solid mass\nand the clods stick together?"
     },
     {
      "v": 39,
-     "text": "“Do you hunt food for the lioness,\nor feed the hunger of her cubs,"
+     "text": "Can you hunt prey for the lioness\nor fill the appetites of the young lions"
     },
     {
      "v": 40,
-     "text": "when they are curled up in their dens\nor hiding in the thick brush?"
+     "text": "when they crouch in their dens\nand lie in wait in their lairs?"
     },
     {
      "v": 41,
-     "text": "Who provides prey for the raven,\nwhen its chicks cry out to God\nand wander about with nothing to eat?”"
+     "text": "Who supplies the raven with prey\nwhen its young call out to God\nand wander for lack of food?"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "38:1",
-     "text": "Or “whirlwind.”"
+     "ref": "38:7",
+     "text": "Hebrew literally ‘sons of God.’ Here they appear beside the morning stars in the celebration of Earth’s founding."
     },
     {
      "m": "b",
-     "ref": "38:3",
-     "text": "Original: “Gird up your loins like a man,” a way of saying “get ready for action.” Or “like a warrior.”"
+     "ref": "38:14",
+     "text": "The Hebrew shifts from a singular subject to a plural one. The rendering supplies the earth and its visible features in light of the changing impression in clay."
     },
     {
      "m": "c",
-     "ref": "38:7",
-     "text": "Original: “sons of God.” See the note at 1:6. The Septuagint says “all my angels praised me with a loud voice.”"
+     "ref": "38:24",
+     "text": "The Hebrew uses ‘light,’ which may be daylight or lightning in this weather passage. The second clause names the east wind."
     },
     {
      "m": "d",
-     "ref": "38:14",
-     "text": "This pictures dawn bringing out the shapes of the land, as a seal makes marks on clay. The Septuagint is very different: “Did you take clay from the ground and form a living creature?”"
+     "ref": "38:31",
+     "text": "The traditional names Pleiades and Orion represent two named groups of stars; the word rendered ‘clusters’ has also been understood as bindings or cords."
     },
     {
      "m": "e",
-     "ref": "38:21",
-     "text": "Yahweh is being playful: Job could not have been alive at creation."
+     "ref": "38:32",
+     "text": "The first Hebrew name, Mazzaroth, may refer to a set of seasonal constellations; the Bear is a traditional identification of the second name."
     },
     {
      "m": "f",
-     "ref": "38:24",
-     "text": "Or “light.”"
-    },
-    {
-     "m": "g",
-     "ref": "38:31",
-     "text": "The Hebrew name is Kimah, a star cluster usually taken to be the Pleiades. Compare 9:9."
-    },
-    {
-     "m": "h",
-     "ref": "38:31",
-     "text": "The Hebrew name Kesil means “fool.” It is usually taken as Orion, pictured as a giant tied in the sky. These star names are traditional, not certain."
-    },
-    {
-     "m": "i",
-     "ref": "38:32",
-     "text": "The Hebrew word is found only here. It may mean the star groups of the zodiac, or one star group. The Septuagint keeps “Mazuroth” and adds “the evening star with its rays.”"
-    },
-    {
-     "m": "j",
-     "ref": "38:32",
-     "text": "The Hebrew name Ayish is probably the Great Bear and its “children,” the stars of its tail. Others suggest Aldebaran or the Hyades. Compare 9:9."
-    },
-    {
-     "m": "k",
      "ref": "38:36",
-     "text": "The Hebrew words for “ibis” and “rooster” are rare and uncertain. The ibis (linked to the Egyptian god of wisdom) and the rooster (which announces dawn) were both thought to sense the weather. The Septuagint says “Who gave women skill in weaving or the knowledge of fine needlework?”"
+     "text": "Both Hebrew nouns are uncertain. They can be read as inward faculties, or as referring to weather and to a creature that perceives it, such as a rooster. The translation follows the inward reading."
     }
-   ],
-   "subheads": {
-    "1": "Yahweh Answers from the Storm",
-    "4": "Where Were You at Creation?",
-    "8": "Who Fenced In the Sea?",
-    "12": "Who Commands the Dawn?",
-    "16": "Have You Seen the Deep and the Dark?",
-    "19": "The Home of Light",
-    "22": "Snow, Hail, and Wind",
-    "25": "Rain and Ice",
-    "31": "The Stars and the Clouds",
-    "39": "Feeding the Lions and Ravens"
-   }
+   ]
   },
   {
    "n": 39,
@@ -5431,346 +5449,298 @@
     5,
     9,
     13,
+    18,
     19,
+    24,
     26
    ],
    "verses": [
     {
      "v": 1,
-     "text": "“Do you know when mountain goats{a} give birth?\nHave you watched deer{b} bring forth their young?"
+     "text": "“Do you know when the mountain goats give birth on the rocks?\nHave you watched the deer bring forth their young?"
     },
     {
      "v": 2,
-     "text": "Can you figure out how long they are pregnant?\nDo you know when they are due,"
+     "text": "Can you count the months they carry their young\nor know the time when they give birth?"
     },
     {
      "v": 3,
-     "text": "when they crouch down, deliver their young,\nand their labor pains are over?"
+     "text": "They crouch, deliver their offspring,\nand are done with their labor pains."
     },
     {
      "v": 4,
-     "text": "Their young grow stout in open fields.\nThey go off and do not return."
+     "text": "Their young grow strong and mature in the open country;\nthey leave and do not return to them."
     },
     {
      "v": 5,
-     "text": "“Who set the wild donkey{c} free?\nWho untied the ropes of the swift donkey?"
+     "text": "Who let the wild donkey go free?\nWho untied the bonds of the wild ass?{a}"
     },
     {
      "v": 6,
-     "text": "I gave it the wasteland as its home,\nand the salt flats as its place to live."
+     "text": "I made the scrubland its home,\nthe salt flats its dwelling."
     },
     {
      "v": 7,
-     "text": "It scoffs at the clamor of towns.\nIt never hears a driver yell."
+     "text": "It laughs at the din of the city\nand does not hear a driver’s shouts."
     },
     {
      "v": 8,
-     "text": "It roams the hills for its pasture\nand searches out anything green."
+     "text": "It ranges the hills for pasture\nand searches after every green thing."
     },
     {
      "v": 9,
-     "text": "“Would the wild ox{d} agree to work for you?\nWould it spend the night at your feed bin?"
+     "text": "Will the wild ox be willing to serve you?\nWill it spend a night at your feeding trough?"
     },
     {
      "v": 10,
-     "text": "Can you tie it to a plow with a rope?\nWill it pull your harrow through the valley?"
+     "text": "Can you tie the wild ox to the furrow with a rope?\nWill it harrow the valleys behind you?"
     },
     {
      "v": 11,
-     "text": "Will you depend on it because it is so strong,\nand leave your hard work to it?"
+     "text": "Will you trust it because it is strong\nand leave your hard work to it?"
     },
     {
      "v": 12,
-     "text": "Will you trust it to haul your grain home\nand pile it on your threshing floor?"
+     "text": "Can you rely on it to bring in your grain\nand gather it to your threshing floor?"
     },
     {
      "v": 13,
-     "text": "“The ostrich{e} flaps her wings happily,\nbut do her wings and feathers compare with the stork’s?{f}"
+     "text": "The ostrich’s wings flap joyfully,\nbut are they the pinions and feathers of a stork?{b}"
     },
     {
      "v": 14,
-     "text": "In the dirt she leaves her eggs,\nand the warm sand hatches them."
+     "text": "She leaves her eggs on the ground\nand lets them warm in the dust,"
     },
     {
      "v": 15,
-     "text": "She forgets that a foot could crush them,\nor that wild beasts could stamp on them."
+     "text": "forgetting that a foot may crush them\nor a wild animal may trample them."
     },
     {
      "v": 16,
-     "text": "She is rough with her chicks, as though they belonged to another.\nShe does not worry that her work may be wasted,"
+     "text": "She treats her young harshly, as if they were not her own;\nif her labor comes to nothing, she has no fear."
     },
     {
      "v": 17,
-     "text": "because God took away her wisdom\nand gave her no good sense."
+     "text": "For God has made her forget wisdom\nand has given her no share in understanding."
     },
     {
      "v": 18,
-     "text": "Yet when she leaps up to race,{g}\nshe mocks horse and rider."
+     "text": "Yet when she springs up on high,\nshe laughs at horse and rider.{c}"
     },
     {
      "v": 19,
-     "text": "“Did you give the horse its power?\nDid you cover its neck with a shaking mane?{h}"
+     "text": "Do you give the horse its strength?\nDo you clothe its neck with a mane?"
     },
     {
      "v": 20,
-     "text": "Do you teach it to hop like a locust?\nIts proud snort is frightening."
+     "text": "Can you make it leap like a locust?\nIts proud snort is terrifying."
     },
     {
      "v": 21,
-     "text": "It scrapes{i} the valley floor, glad of its strength,\nand gallops out against the weapons."
+     "text": "It paws at the ground in the valley and exults in its strength;\nit goes out to meet the weapons."
     },
     {
      "v": 22,
-     "text": "It mocks fear and never flinches.\nIt does not shy from the sword."
+     "text": "It laughs at fear and is not dismayed;\nit does not turn back from the sword."
     },
     {
      "v": 23,
-     "text": "The arrows rattle on its side,\nwith the flash of the spear and the lance."
+     "text": "The quiver rattles over it,\nalong with the flashing spear and javelin."
     },
     {
      "v": 24,
-     "text": "Trembling with excitement, it swallows up the ground.\nWhen the trumpet sounds, it cannot stand still."
+     "text": "Trembling with excitement, it devours the ground;\nit scarcely stands still at the sound of the horn.{d}"
     },
     {
      "v": 25,
-     "text": "At each blast of the trumpet it snorts, ‘Ha!’\nIt smells battle from far away,\nthe shouts of commanders and the war cries."
+     "text": "At each horn blast it says, ‘Aha!’\nFrom far away it smells the battle,\nthe thunder of commanders and the battle cry."
     },
     {
      "v": 26,
-     "text": "“Is the hawk{j} wise because of you,\nwhen it stretches its wings toward the south?"
+     "text": "Is it by your understanding that the hawk takes flight\nand spreads its wings southward?"
     },
     {
      "v": 27,
-     "text": "Do you order the eagle{k} to rise\nand build its nest up high?"
+     "text": "Does the eagle soar at your command\nand set its nest on high?{e}"
     },
     {
      "v": 28,
-     "text": "It lives on the cliff and spends the night there,\non a rocky point and a mountain fort."
+     "text": "It makes its home on a rock, spending the night\non a rocky crag, its fortress."
     },
     {
      "v": 29,
-     "text": "From there it hunts for food.\nIts eyes see far into the distance."
+     "text": "From there it searches for food;\nits eyes see far away."
     },
     {
      "v": 30,
-     "text": "Its chicks feed on blood,\nand where there are dead bodies, there it is.”"
+     "text": "Its young feed on blood,\nand where the slain are, there it is.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "39:1",
-     "text": "The Hebrew means “climbers of the rock,” probably the Nubian ibex."
+     "ref": "39:5",
+     "text": "The Hebrew uses two closely related names for wild donkeys. The parallel lines do not require two distinct species."
     },
     {
      "m": "b",
-     "ref": "39:1",
-     "text": "The Hebrew word means female deer."
+     "ref": "39:13",
+     "text": "The Hebrew begins with ‘wings of the crying ones’ and asks about a stork’s wing or feathers. The description that follows has traditionally been identified as an ostrich."
     },
     {
      "m": "c",
-     "ref": "39:5",
-     "text": "Two Hebrew words (pere and arod) both mean the wild donkey or onager, a fast desert animal that cannot be tamed. The second word is found only here."
+     "ref": "39:18",
+     "text": "The Hebrew can suggest rising up or lifting herself high. The line compares the bird’s movement with horse and rider without specifying how it moves."
     },
     {
      "m": "d",
-     "ref": "39:9",
-     "text": "Hebrew re’em, the aurochs, a powerful wild ox with horns that is now extinct. The Septuagint says “one-horned,” which older English Bibles turned into “unicorn.”"
+     "ref": "39:24",
+     "text": "The shorthand Hebrew says the horse ‘does not believe’ when the horn sounds. It may describe difficulty holding still or the eagerness with which the horse hears the signal."
     },
     {
      "m": "e",
-     "ref": "39:13",
-     "text": "The Hebrew word, found only here, means “shrieking ones.” It is usually taken to be the ostrich, which fits what follows. The Septuagint says “The peacock has a lovely wing; if the stork and ostrich conceive...” This is likely but not certain."
-    },
-    {
-     "m": "f",
-     "ref": "39:13",
-     "text": "Or “are they the wings of the kind one?” The Hebrew word for stork sounds like the word for “faithful love.” The Hebrew of this line is uncertain."
-    },
-    {
-     "m": "g",
-     "ref": "39:18",
-     "text": "The meaning of the Hebrew verb is uncertain."
-    },
-    {
-     "m": "h",
-     "ref": "39:19",
-     "text": "The Hebrew word is found only here. It may mean “thunder,” “trembling,” or “mane.” The Septuagint says “terror.”"
-    },
-    {
-     "m": "i",
-     "ref": "39:21",
-     "text": "Original: “They paw.”"
-    },
-    {
-     "m": "j",
-     "ref": "39:26",
-     "text": "The Hebrew word names a falcon or hawk. The idea may be the hawk flying south for winter."
-    },
-    {
-     "m": "k",
      "ref": "39:27",
-     "text": "The Hebrew word can mean an eagle or a griffon vulture. Verse 30 fits the vulture."
+     "text": "The Hebrew bird name can denote an eagle or a large vulture. The nest and feeding descriptions do not require a modern species identification."
     }
-   ],
-   "subheads": {
-    "1": "Mountain Goats and Deer",
-    "5": "The Wild Donkey",
-    "9": "The Wild Ox",
-    "13": "The Ostrich",
-    "19": "The War Horse",
-    "26": "The Hawk and the Eagle"
-   }
+   ]
   },
   {
    "n": 40,
    "paras": [
     1,
-    2,
     3,
-    4,
     6,
-    7,
+    8,
     10,
     15,
-    19
+    20,
+    23
    ],
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh went on and said to Job:"
+     "text": "Yahweh addressed Job:"
     },
     {
      "v": 2,
-     "text": "“Will the one who finds fault argue with Shaddai?\nLet the man who corrects God answer for it.”"
+     "text": "“Will anyone who contends with the Almighty correct him?\nLet the one who rebukes God give an answer.”{a}"
     },
     {
      "v": 3,
-     "text": "Then Job replied to Yahweh:"
+     "text": "Job answered Yahweh:"
     },
     {
      "v": 4,
-     "text": "“I am nothing. How can I answer you?\nI will clap my hand over my mouth."
+     "text": "“Look, I am of little account. What can I answer you?\nI put my hand over my mouth."
     },
     {
      "v": 5,
-     "text": "I spoke once and have no reply.\nI spoke again, and I will say no more.”"
+     "text": "I spoke once, and I will not answer;\ntwice, but I will say no more.”"
     },
     {
      "v": 6,
-     "text": "Yahweh then addressed Job once more, speaking out of the storm:"
+     "text": "Then Yahweh answered Job from the storm:"
     },
     {
      "v": 7,
-     "text": "“Get ready like a strong man.{a}\nI will ask the questions, and you will answer me."
+     "text": "“Gather up your clothing like a man ready to act.\nI will question you, and you will answer me."
     },
     {
      "v": 8,
-     "text": "Would you really cancel my justice?\nWould you call me guilty so that you can be innocent?"
+     "text": "Would you even overturn my justice?\nWould you condemn me so that you can be in the right?"
     },
     {
      "v": 9,
-     "text": "Is your arm as strong as God’s?\nCan you thunder with a voice like his?"
+     "text": "Do you have an arm like God’s?\nCan you thunder with a voice like his?"
     },
     {
      "v": 10,
-     "text": "“Go ahead, dress yourself in glory and greatness.\nPut on splendor and honor."
+     "text": "Put on majesty and loftiness, then;\nclothe yourself in splendor and grandeur."
     },
     {
      "v": 11,
-     "text": "Pour out your angry floods.\nLook at each proud person and bring him down."
+     "text": "Pour out the volleys of your anger.\nLook at every proud person and bring him low."
     },
     {
      "v": 12,
-     "text": "Look at all the proud and make them small.\nStamp out the wicked wherever they stand."
+     "text": "Look at every proud person and subdue him;\ncrush the wicked where they stand."
     },
     {
      "v": 13,
-     "text": "Bury every one of them in the dust.\nLock them away in the dark place of the dead."
+     "text": "Hide them together in the dust;\nbind their faces in the hidden place."
     },
     {
      "v": 14,
-     "text": "Then I myself will praise you,\nbecause your own right hand has won the victory for you."
+     "text": "Then I too will acknowledge you,\nthat your own right hand can save you."
     },
     {
      "v": 15,
-     "text": "“Look at Behemoth,{b} made by me just as you were.\nHe eats grass like a bull."
+     "text": "Look at Behemoth, which I made along with you.\nIt eats grass like an ox.{b}"
     },
     {
      "v": 16,
-     "text": "See the power in his hips\nand the strength in his belly muscles."
+     "text": "Look at the strength in its loins,\nthe power in the muscles of its belly."
     },
     {
      "v": 17,
-     "text": "His tail sways stiff as a cedar.\nThe sinews of his thighs{c} are knotted tight."
+     "text": "It stiffens its tail like a cedar;\nthe sinews of its thighs are knit together.{c}"
     },
     {
      "v": 18,
-     "text": "His bones are pipes of bronze.\nHis legs are rods of iron."
+     "text": "Its bones are pipes of bronze;\nits limbs are bars of iron."
     },
     {
      "v": 19,
-     "text": "“Among God’s works he stands first.{d}\nNo one but his Maker dares bring a sword near him."
+     "text": "It is first among the works of God.\nLet the one who made it bring his sword near.{d}"
     },
     {
      "v": 20,
-     "text": "The hills grow his food,\nand all the wild animals frolic nearby."
+     "text": "The mountains yield their produce for it,\nand all the wild animals play there."
     },
     {
      "v": 21,
-     "text": "Beneath lotus plants{e} he lies down,\nin the shelter of reeds and marsh."
+     "text": "It lies under the lotus trees,\nhidden among reeds and marsh grass."
     },
     {
      "v": 22,
-     "text": "Lotus plants shade him with their branches.\nWillows along the stream surround him."
+     "text": "The lotus trees cover it with shade;\nthe willows by the stream surround it."
     },
     {
      "v": 23,
-     "text": "A raging river does not scare him.\nHe stays calm even when the Jordan{f} rushes up to his mouth."
+     "text": "If a river rages, it does not panic.\nIt stays confident even if the Jordan rushes at its mouth."
     },
     {
      "v": 24,
-     "text": "Can anyone catch him while he watches,\nor pierce his nose with a snare?”"
+     "text": "Can anyone catch it while it is watching\nor pierce its nose with a snare?”{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "40:7",
-     "text": "Original: “Gird up your loins like a man,” a way of saying “get ready for action.” See the note at 38:3."
+     "ref": "40:2",
+     "text": "The first line is compressed. The Hebrew term for a critic can be read with the verb in the sense ‘shall the one who contends correct?’"
     },
     {
      "m": "b",
      "ref": "40:15",
-     "text": "Hebrew behemot, a plural form of the word for “beast,” used here to mean “the Great Beast.” It fits the hippopotamus best, though some think of the elephant or a creature of legend. The Septuagint says “Look now at the wild animals with you.” This is uncertain."
+     "text": "Behemoth is the Hebrew creature name used here. It has been associated with the hippopotamus, but the description does not settle its identity."
     },
     {
      "m": "c",
      "ref": "40:17",
-     "text": "The Hebrew word is found with this meaning only here. Some take it differently."
+     "text": "The verb rendered ‘stiffens’ can also mean bends or moves. The cedar remains the comparison."
     },
     {
      "m": "d",
      "ref": "40:19",
-     "text": "Or “the chief of God’s works.” The Septuagint says “the chief of the Lord’s creation, made to be played with by his angels.”"
+     "text": "The Hebrew assigns the action with the sword to the maker but does not specify an outcome. The rendering keeps the summons without making a claim about who can kill the creature."
     },
     {
      "m": "e",
-     "ref": "40:21",
-     "text": "The Hebrew word is found only here and in verse 22. It probably means the thorny lotus bush. The Septuagint says “trees of every kind, by the papyrus, and reed, and bulrush.”"
-    },
-    {
-     "m": "f",
-     "ref": "40:23",
-     "text": "That is, any great river in flood."
+     "ref": "40:24",
+     "text": "The first clause is literally ‘in its eyes’; this may mean while it watches, or mean catching it by its eyes. The next creature, Leviathan, starts at reader 41:1 (Hebrew Job 40:25)."
     }
-   ],
-   "subheads": {
-    "1": "Yahweh Questions Job Again",
-    "3": "Job Has Nothing to Say",
-    "6": "Can You Judge the World?",
-    "15": "Behemoth, the Great Beast"
-   }
+   ]
   },
   {
    "n": 41,
