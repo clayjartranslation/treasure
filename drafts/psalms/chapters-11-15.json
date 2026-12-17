@@ -1,0 +1,391 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "Old Testament",
+ "sourceNote": "Psalms reader 11–15: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 34 Hebrew records are represented in 33 stable numbered reader verses and five titles. WLC 11:1, 14:1, and 15:1 each contain their title plus verse 1; WLC 13:6 is divided into reader 13:5 and 13:6. No source wording is read twice. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "11:1",
+    "reader": "11:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 11:1"
+   },
+   {
+    "source": "11:1",
+    "reader": "11:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "11:2–7",
+    "reader": "11:2–7",
+    "verseOffset": 0
+   },
+   {
+    "source": "12:1",
+    "reader": "12:intro",
+    "field": "title",
+    "position": "before reader 12:1"
+   },
+   {
+    "source": "12:2–9",
+    "reader": "12:1–8",
+    "verseOffset": -1
+   },
+   {
+    "source": "13:1",
+    "reader": "13:intro",
+    "field": "title",
+    "position": "before reader 13:1"
+   },
+   {
+    "source": "13:2–5",
+    "reader": "13:1–4",
+    "verseOffset": -1
+   },
+   {
+    "source": "13:6",
+    "reader": "13:5",
+    "sourcePart": 1
+   },
+   {
+    "source": "13:6",
+    "reader": "13:6",
+    "sourcePart": 2
+   },
+   {
+    "source": "14:1",
+    "reader": "14:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 14:1"
+   },
+   {
+    "source": "14:1",
+    "reader": "14:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "14:2–7",
+    "reader": "14:2–7",
+    "verseOffset": 0
+   },
+   {
+    "source": "15:1",
+    "reader": "15:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 15:1"
+   },
+   {
+    "source": "15:1",
+    "reader": "15:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "15:2–5",
+    "reader": "15:2–5",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 11,
+   "paras": [
+    1,
+    4
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "In Yahweh I take refuge.\nHow can you say to me,\n“Flee to your mountain like a bird?{b}"
+    },
+    {
+     "v": 2,
+     "text": "Look, the wicked are bending their bows.\nThey fit their arrows to the strings\nto shoot from the shadows at those who are upright in heart."
+    },
+    {
+     "v": 3,
+     "text": "When the foundations are torn down,\nwhat can the righteous do?”{c}"
+    },
+    {
+     "v": 4,
+     "text": "Yahweh is in his holy temple;\nYahweh’s throne is in heaven.\nHis eyes see;\nhis gaze examines humankind."
+    },
+    {
+     "v": 5,
+     "text": "Yahweh examines the righteous,\nbut he hates the wicked and those who love violence.{d}"
+    },
+    {
+     "v": 6,
+     "text": "He will rain snares on the wicked;\nfire, sulfur, and a scorching wind are their allotted cup.{e}"
+    },
+    {
+     "v": 7,
+     "text": "For Yahweh is righteous and loves acts of justice.\nThe upright will see his face."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "11 title",
+     "text": "WLC 11:1 contains both the heading and the first line of the psalm. The reader displays the heading separately as a title; only the psalm’s opening is numbered 11:1. Hebrew ‘of David’ may indicate authorship, dedication, or association."
+    },
+    {
+     "m": "b",
+     "ref": "11:1",
+     "text": "The Hebrew shifts in number: the marginal reading addresses a single hearer and the phrase ‘your mountain’ is plural. The bird may function as an image for the one being urged to flee."
+    },
+    {
+     "m": "c",
+     "ref": "11:3",
+     "text": "The Hebrew literally asks what the righteous ‘has done.’ It can be a question about what the righteous person can do now, or about what the righteous person has done to deserve this. The end of the quoted speech is not marked in Hebrew."
+    },
+    {
+     "m": "d",
+     "ref": "11:5",
+     "text": "The structure can pair ‘the wicked’ with the one who loves violence, as here, or place the wicked alongside the righteous as also being examined."
+    },
+    {
+     "m": "e",
+     "ref": "11:6",
+     "text": "The pointed WLC reads ‘snares.’ Some read the same consonants as ‘coals’; the next phrase explicitly names fire and sulfur. The cup is the share allotted to the wicked."
+    }
+   ],
+   "title": "For the music leader. Of David.{a}",
+   "subheads": {
+    "1": "Staying Put",
+    "4": "Yahweh Is on His Throne"
+   }
+  },
+  {
+   "n": 12,
+   "paras": [
+    1,
+    5
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Help, Yahweh, for the faithful are gone;\nthe trustworthy have vanished from among humankind."
+    },
+    {
+     "v": 2,
+     "text": "Everyone speaks falsehood to their neighbor.\nThey speak with flattering lips and divided hearts."
+    },
+    {
+     "v": 3,
+     "text": "May Yahweh cut off every flattering lip\nand every tongue that speaks boastfully,"
+    },
+    {
+     "v": 4,
+     "text": "those who say, “With our tongues we will prevail.\nOur lips are our own. Who is lord over us?”"
+    },
+    {
+     "v": 5,
+     "text": "“Because the poor are plundered and the needy groan,\nI will rise now,” says Yahweh.\n“I will put them in the safety they long for.”{b}"
+    },
+    {
+     "v": 6,
+     "text": "Yahweh’s words are pure,\nlike silver refined in an earthen furnace,\npurified seven times.{c}"
+    },
+    {
+     "v": 7,
+     "text": "You, Yahweh, will guard them;\nyou will protect each one from this generation forever.{d}"
+    },
+    {
+     "v": 8,
+     "text": "The wicked strut about on every side\nwhen what is vile is held high among humankind."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "12 title",
+     "text": "WLC 12:1 is the heading; reader verses 12:1–8 correspond to WLC 12:2–9. Sheminith means ‘eighth’; the musical direction’s precise meaning is unknown."
+    },
+    {
+     "m": "b",
+     "ref": "12:5",
+     "text": "The concluding Hebrew clause is difficult. It can describe someone longing for safety, or someone being treated with contempt or threatened."
+    },
+    {
+     "m": "c",
+     "ref": "12:6",
+     "text": "The word rendered ‘furnace’ is rare. The Hebrew may describe a vessel or refining installation made of earth, or silver refined and poured out onto the ground."
+    },
+    {
+     "m": "d",
+     "ref": "12:7",
+     "text": "The first pronoun is plural (‘them’), while the second is singular (‘him’). The rendering understands both as people needing protection; the text does not explicitly name the antecedents."
+    }
+   ],
+   "title": "For the music leader, according to the Sheminith. A psalm of David.{a}",
+   "subheads": {
+    "1": "Nobody Can Be Trusted",
+    "5": "Yahweh’s Pure Words"
+   }
+  },
+  {
+   "n": 13,
+   "paras": [
+    1,
+    3,
+    5
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "How long, Yahweh? Will you forget me forever?\nHow long will you hide your face from me?"
+    },
+    {
+     "v": 2,
+     "text": "How long must I turn plans over within myself,{b}\nwith sorrow in my heart day after day?\nHow long will my enemy rise over me?"
+    },
+    {
+     "v": 3,
+     "text": "Look my way and answer me, Yahweh my God.\nGive light to my eyes, or I will fall into the sleep of death."
+    },
+    {
+     "v": 4,
+     "text": "Then my enemy would say, “I have overcome him,”\nand my adversaries would rejoice when I give way."
+    },
+    {
+     "v": 5,
+     "text": "But I have trusted in your faithful love;\nmy heart will rejoice in your rescue."
+    },
+    {
+     "v": 6,
+     "text": "I will sing to Yahweh,\nfor he has dealt generously with me."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "13 title",
+     "text": "WLC 13:1 is the heading. WLC 13:2–5 corresponds to reader 13:1–4. WLC 13:6 contains both the trust-and-rejoicing and the closing song; they remain separately numbered at reader 13:5 and 13:6."
+    },
+    {
+     "m": "b",
+     "ref": "13:2",
+     "text": "Hebrew ‘set counsels within myself.’ The phrase can indicate repeatedly making plans or wrestling with anxious thoughts."
+    }
+   ],
+   "title": "For the music leader. A psalm of David.{a}",
+   "subheads": {
+    "1": "How Long?",
+    "3": "Answer Me",
+    "5": "I Will Sing"
+   }
+  },
+  {
+   "n": 14,
+   "paras": [
+    1,
+    4,
+    7
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "A fool says in his heart, “There is no God.”\nThey have become corrupt and done detestable things.\nNot one does what is good."
+    },
+    {
+     "v": 2,
+     "text": "Yahweh looks down from heaven upon humankind\nto see whether anyone has understanding,\nwhether anyone seeks God."
+    },
+    {
+     "v": 3,
+     "text": "Everyone has turned aside; together they have become corrupt.\nThere is no one who does good,\nnot even one."
+    },
+    {
+     "v": 4,
+     "text": "Do none of those who do wrong understand,\nthose who devour my people the way they eat bread\nand do not call on Yahweh?"
+    },
+    {
+     "v": 5,
+     "text": "There they are seized with dread,\nfor God is with the company of the righteous."
+    },
+    {
+     "v": 6,
+     "text": "You would put the plans of the poor to shame,\nbut Yahweh is their refuge."
+    },
+    {
+     "v": 7,
+     "text": "If only Israel’s rescue would come from Zion!\nWhen Yahweh restores the fortunes of his people,\nlet Jacob rejoice and Israel be glad.{b}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "14 title",
+     "text": "WLC 14:1 includes the heading and the first numbered verse. Psalm 53 closely parallels this psalm, but each is retained in its own form."
+    },
+    {
+     "m": "b",
+     "ref": "14:7",
+     "text": "The Hebrew restoration idiom can be understood as returning captives or restoring the people’s fortunes. Jacob and Israel are parallel names for the people."
+    }
+   ],
+   "title": "For the music leader. Of David.{a}",
+   "subheads": {
+    "1": "Nobody Does Good",
+    "4": "God Is With His People"
+   }
+  },
+  {
+   "n": 15,
+   "paras": [
+    1,
+    2
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh, who may stay in your tent?\nWho may dwell on your holy mountain?"
+    },
+    {
+     "v": 2,
+     "text": "The one who walks with integrity, does what is right,\nand speaks truth in the heart;"
+    },
+    {
+     "v": 3,
+     "text": "who does not slander with the tongue,\ndo harm to a neighbor,\nor heap disgrace upon someone close;"
+    },
+    {
+     "v": 4,
+     "text": "who rejects those who are contemptible\nbut honors those who revere Yahweh;\nwho keeps an oath even at personal cost;{b}"
+    },
+    {
+     "v": 5,
+     "text": "who does not lend money at interest\nor take a bribe against the innocent.\nWhoever lives this way will never be shaken.{c}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "15 title",
+     "text": "WLC 15:1 includes both the David heading and the question that opens the psalm; the title is displayed separately without shifting verse 1."
+    },
+    {
+     "m": "b",
+     "ref": "15:4",
+     "text": "The Hebrew says ‘swears to hurt and does not change.’ The reading here takes the harm as the cost to the person keeping the oath."
+    },
+    {
+     "m": "c",
+     "ref": "15:5",
+     "text": "The opening phrase prohibits lending at interest in this portrait. Israel’s lending laws also address particular situations such as loans to a poor neighbor (Exodus 22:25; Leviticus 25:35–37)."
+    }
+   ],
+   "title": "A psalm of David.{a}",
+   "subheads": {
+    "1": "Who Can Stay with God?",
+    "2": "A Life That Is Honest"
+   }
+  }
+ ]
+}
