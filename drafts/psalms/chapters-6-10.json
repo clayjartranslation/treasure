@@ -1,0 +1,560 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "Old Testament",
+ "sourceNote": "Psalms reader 6–10: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 78 Hebrew records are represented: 74 stable numbered reader verses and four titles before reader verse 1. Reader Psalms 9 and 10 remain separate, as in the WLC. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "6:1",
+    "reader": "6:intro",
+    "field": "title",
+    "position": "before reader 6:1"
+   },
+   {
+    "source": "6:2–11",
+    "reader": "6:1–10",
+    "verseOffset": -1
+   },
+   {
+    "source": "7:1",
+    "reader": "7:intro",
+    "field": "title",
+    "position": "before reader 7:1"
+   },
+   {
+    "source": "7:2–18",
+    "reader": "7:1–17",
+    "verseOffset": -1
+   },
+   {
+    "source": "8:1",
+    "reader": "8:intro",
+    "field": "title",
+    "position": "before reader 8:1"
+   },
+   {
+    "source": "8:2–10",
+    "reader": "8:1–9",
+    "verseOffset": -1
+   },
+   {
+    "source": "9:1",
+    "reader": "9:intro",
+    "field": "title",
+    "position": "before reader 9:1"
+   },
+   {
+    "source": "9:2–21",
+    "reader": "9:1–20",
+    "verseOffset": -1
+   },
+   {
+    "source": "10:1–18",
+    "reader": "10:1–18",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 6,
+   "paras": [
+    1,
+    4,
+    8
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh, do not rebuke me in anger\nor discipline me in your fury."
+    },
+    {
+     "v": 2,
+     "text": "Be gracious to me, Yahweh, for I am withering.\nHeal me, Yahweh, for my bones tremble."
+    },
+    {
+     "v": 3,
+     "text": "I am shaken to the depths of my being.\nAnd you, Yahweh, how long?"
+    },
+    {
+     "v": 4,
+     "text": "Turn back, Yahweh, and rescue my life.\nSave me because of your faithful love."
+    },
+    {
+     "v": 5,
+     "text": "In death there is no calling you to mind;\nin Sheol, who will give you thanks?{b}"
+    },
+    {
+     "v": 6,
+     "text": "I am worn out with groaning.\nEvery night I make my bed swim;\nmy tears soak the place where I lie."
+    },
+    {
+     "v": 7,
+     "text": "My eyes dim with grief;\nthey grow weak because of all my adversaries."
+    },
+    {
+     "v": 8,
+     "text": "Away from me, all you who do wrong,\nfor Yahweh has heard the sound of my weeping."
+    },
+    {
+     "v": 9,
+     "text": "Yahweh has heard my plea;\nYahweh will receive my prayer."
+    },
+    {
+     "v": 10,
+     "text": "All my enemies will be put to shame and deeply shaken.\nIn an instant they will turn back in disgrace."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "6 title",
+     "text": "This heading is WLC 6:1, kept as an unnumbered reader title; reader 6:1–10 corresponds to WLC 6:2–11. Sheminith means ‘eighth,’ but it is uncertain whether it designates a register, an instrument, or another performance instruction."
+    },
+    {
+     "m": "b",
+     "ref": "6:5",
+     "text": "Sheol is the Hebrew realm of the dead. The petition contrasts being alive to thank God with the silence Job and the Psalms associate with death."
+    }
+   ],
+   "title": "For the music leader, with stringed instruments, according to the Sheminith. A psalm of David.{a}",
+   "subheads": {
+    "1": "A Prayer of the Sick and Sorry",
+    "8": "Yahweh Has Heard"
+   }
+  },
+  {
+   "n": 7,
+   "paras": [
+    1,
+    3,
+    6,
+    10,
+    14,
+    17
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh my God, in you I take refuge.\nSave me from all who pursue me and pull me to safety,"
+    },
+    {
+     "v": 2,
+     "text": "or my pursuer will tear at my life like a lion,\nwith no one there to rescue me."
+    },
+    {
+     "v": 3,
+     "text": "Yahweh my God, if I have done this,\nif there is injustice in my hands,"
+    },
+    {
+     "v": 4,
+     "text": "if I have repaid a friend with evil\nor plundered my adversary without cause,{c}"
+    },
+    {
+     "v": 5,
+     "text": "then let an enemy pursue me and catch me.\nLet him trample my life to the ground\nand lay my honor in the dust.\nSelah{d}"
+    },
+    {
+     "v": 6,
+     "text": "Rise in your anger, Yahweh.\nStand against the fury of my adversaries.\nAwake for me: you have commanded judgment."
+    },
+    {
+     "v": 7,
+     "text": "Let the assembly of peoples surround you,\nand return to your high seat above them."
+    },
+    {
+     "v": 8,
+     "text": "Yahweh judges the peoples.\nJudge me, Yahweh, according to my righteousness\nand the integrity that is mine."
+    },
+    {
+     "v": 9,
+     "text": "Bring the evil of the wicked to an end,\nand establish the righteous.\nYou test hearts and inward motives, righteous God.{e}"
+    },
+    {
+     "v": 10,
+     "text": "My shield rests with God,\nwho rescues those who are upright at heart."
+    },
+    {
+     "v": 11,
+     "text": "God is a righteous judge,\na God who is indignant every day."
+    },
+    {
+     "v": 12,
+     "text": "If a person does not turn back, God sharpens his sword;\nhe has bent his bow and made it ready.{f}"
+    },
+    {
+     "v": 13,
+     "text": "He has prepared deadly weapons for him;\nhe makes his arrows burn."
+    },
+    {
+     "v": 14,
+     "text": "Look, the wicked man is in labor with wrongdoing;\nhe conceives trouble and gives birth to falsehood."
+    },
+    {
+     "v": 15,
+     "text": "He digs a pit and makes it deep,\nthen falls into the hole he has made."
+    },
+    {
+     "v": 16,
+     "text": "His trouble comes back upon his own head;\nhis violence comes down on his own crown."
+    },
+    {
+     "v": 17,
+     "text": "I will thank Yahweh for his righteousness\nand sing praise to the name of Yahweh Most High."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "7 title",
+     "text": "This heading is WLC 7:1; reader 7:1–17 corresponds to WLC 7:2–18. Shiggaion is an uncertain term for a kind of composition or performance."
+    },
+    {
+     "m": "b",
+     "ref": "7 title",
+     "text": "The Hebrew identifies Cush as a Benjaminite. The circumstances and the exact nature of his words are not given."
+    },
+    {
+     "m": "c",
+     "ref": "7:4",
+     "text": "The last Hebrew expression can suggest stripping or plundering an enemy, or rescuing or sparing an enemy. ‘Without cause’ can also mean ‘for nothing.’"
+    },
+    {
+     "m": "d",
+     "ref": "7:5",
+     "text": "Selah is a Hebrew performance marking of uncertain meaning, retained where the source has it."
+    },
+    {
+     "m": "e",
+     "ref": "7:9",
+     "text": "Hebrew literally ‘hearts and kidneys,’ a way of speaking about inward thoughts and motives."
+    },
+    {
+     "m": "f",
+     "ref": "7:12",
+     "text": "The Hebrew does not expressly name the subjects of ‘turn back’ and ‘sharpens.’ This reading takes the first as the offender and the second as God."
+    }
+   ],
+   "title": "A Shiggaion of David, which he sang to Yahweh about the words of Cush, a Benjaminite.{a}{b}",
+   "subheads": {
+    "1": "A Cry for Rescue",
+    "3": "If I Am Guilty",
+    "6": "God the Fair Judge",
+    "14": "The Trap Catches the Trapper"
+   }
+  },
+  {
+   "n": 8,
+   "paras": [
+    1,
+    3,
+    9
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh, our Lord,\nhow majestic is your name throughout the earth!\nYou have set your splendor above the heavens.{b}"
+    },
+    {
+     "v": 2,
+     "text": "From the mouths of children and nursing babies\nyou have established strength against your adversaries,\nto silence enemy and avenger alike.{c}"
+    },
+    {
+     "v": 3,
+     "text": "When I look at your heavens, the work of your fingers,\nthe moon and the stars you set in place,"
+    },
+    {
+     "v": 4,
+     "text": "what are human beings that you remember them,\nmere mortals that you look after them?"
+    },
+    {
+     "v": 5,
+     "text": "Yet you made them only a little lower than God\nand crowned them with glory and honor.{d}"
+    },
+    {
+     "v": 6,
+     "text": "You made them rulers over the work of your hands;\nyou put everything beneath their feet:"
+    },
+    {
+     "v": 7,
+     "text": "all sheep and cattle,\nas well as the wild animals of the field,"
+    },
+    {
+     "v": 8,
+     "text": "the birds of the sky and the fish of the sea,\nwhatever travels the paths of the seas."
+    },
+    {
+     "v": 9,
+     "text": "Yahweh, our Lord,\nhow majestic is your name throughout the earth!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "8 title",
+     "text": "This heading is WLC 8:1; reader 8:1–9 corresponds to WLC 8:2–10. Gittith is a musical direction of uncertain meaning; it may relate to Gath or to a musical instrument or tune."
+    },
+    {
+     "m": "b",
+     "ref": "8:1",
+     "text": "The first verse ends with a difficult Hebrew form of ‘set’ or ‘give.’ The rendering takes it as describing God’s placement of his glory above the heavens."
+    },
+    {
+     "m": "c",
+     "ref": "8:2",
+     "text": "The WLC says ‘strength.’ The Greek Septuagint reads ‘praise,’ the wording used in Matthew 21:16."
+    },
+    {
+     "m": "d",
+     "ref": "8:5",
+     "text": "Hebrew Elohim can mean God or heavenly beings here. The Greek Septuagint has ‘angels,’ as quoted in Hebrews 2:7."
+    }
+   ],
+   "title": "For the music leader, according to the Gittith. A psalm of David.{a}",
+   "subheads": {
+    "1": "How Great Is Your Name",
+    "3": "Small Humans, Great Honor"
+   }
+  },
+  {
+   "n": 9,
+   "paras": [
+    1,
+    3,
+    7,
+    11,
+    13,
+    15,
+    19
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "I will thank Yahweh with my whole heart;\nI will tell of all your wonders."
+    },
+    {
+     "v": 2,
+     "text": "I will be glad and rejoice in you;\nI will sing to your name, Most High."
+    },
+    {
+     "v": 3,
+     "text": "When my enemies turn back,\nthey stumble and perish before you."
+    },
+    {
+     "v": 4,
+     "text": "For you have upheld my cause and my claim;\nyou sat on the throne as a righteous judge."
+    },
+    {
+     "v": 5,
+     "text": "You rebuked the nations and brought the wicked to ruin;\nyou wiped out their name forever and ever."
+    },
+    {
+     "v": 6,
+     "text": "The enemy is finished, a ruin forever.\nYou uprooted their cities, and even their memory is gone."
+    },
+    {
+     "v": 7,
+     "text": "But Yahweh is enthroned forever;\nhe has established his throne for judgment."
+    },
+    {
+     "v": 8,
+     "text": "He judges the world with righteousness;\nhe judges the peoples with fairness."
+    },
+    {
+     "v": 9,
+     "text": "Yahweh is a fortress for the oppressed,\na fortress in times of trouble."
+    },
+    {
+     "v": 10,
+     "text": "Those who know your name trust in you,\nfor you, Yahweh, have not abandoned those who seek you."
+    },
+    {
+     "v": 11,
+     "text": "Sing praise to Yahweh, who dwells in Zion;\ntell the peoples what he has done."
+    },
+    {
+     "v": 12,
+     "text": "The one who calls bloodshed to account remembers them;\nhe has not forgotten the cry of the afflicted.{b}"
+    },
+    {
+     "v": 13,
+     "text": "Be gracious to me, Yahweh.\nSee what I suffer at the hands of those who hate me,\nyou who lift me from the gates of death,"
+    },
+    {
+     "v": 14,
+     "text": "so I may tell of all your praises at the gates of Daughter Zion\nand rejoice in your rescue."
+    },
+    {
+     "v": 15,
+     "text": "The nations sank into the pit they made;\ntheir feet were caught in the net they hid."
+    },
+    {
+     "v": 16,
+     "text": "Yahweh has made himself known by doing justice;\nthe wicked are caught by the work of their own hands.\nHiggaion. Selah{c}"
+    },
+    {
+     "v": 17,
+     "text": "The wicked will return to Sheol,\nall the nations that forget God."
+    },
+    {
+     "v": 18,
+     "text": "For the needy will not always be forgotten,\nnor will the hope of the afflicted perish forever.{d}"
+    },
+    {
+     "v": 19,
+     "text": "Rise, Yahweh! Do not let mortals prevail.\nLet the nations be judged in your presence."
+    },
+    {
+     "v": 20,
+     "text": "Strike them with dread, Yahweh.\nLet the nations know they are only human.\nSelah"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "9 title",
+     "text": "This heading is WLC 9:1, retained once as the reader title. Reader 9:1–20 corresponds to WLC 9:2–21. Muth-labben may be the name of a tune; its meaning is unclear. Psalms 9 and 10 form an irregular Hebrew acrostic across the two psalms; the Hebrew and this reader keep them separate. The Greek Septuagint numbers the pair as one psalm."
+    },
+    {
+     "m": "b",
+     "ref": "9:12",
+     "text": "The Hebrew describes one who ‘seeks blood,’ here a figure for requiring an account for bloodshed."
+    },
+    {
+     "m": "c",
+     "ref": "9:16",
+     "text": "Higgaion may indicate a musical or reflective direction. The Hebrew has both Higgaion and Selah here, and Selah again at the end of the psalm."
+    },
+    {
+     "m": "d",
+     "ref": "9:18",
+     "text": "The second line shares the first line’s negation in this reading: neither the needy nor their hope will be lost forever."
+    }
+   ],
+   "title": "For the music leader, according to Muth-labben. A psalm of David.{a}",
+   "subheads": {
+    "1": "Thanks for Justice",
+    "7": "Yahweh Rules Forever",
+    "13": "Have Mercy on Me",
+    "15": "The Nations Fall in Their Own Pit"
+   }
+  },
+  {
+   "n": 10,
+   "paras": [
+    1,
+    5,
+    12,
+    16
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Why do you stand far away, Yahweh?\nWhy do you hide in times of trouble?{a}"
+    },
+    {
+     "v": 2,
+     "text": "In their pride the wicked hound the poor.\nLet them be caught in the schemes they devise.{b}"
+    },
+    {
+     "v": 3,
+     "text": "For the wicked boast about what they crave,\nand those greedy for gain curse and spurn Yahweh.{c}"
+    },
+    {
+     "v": 4,
+     "text": "In his pride the wicked man does not seek God;\n“There is no God” runs through all his plans."
+    },
+    {
+     "v": 5,
+     "text": "His ways prosper all the time.\nYour judgments are high above his sight;\nhe scoffs at all his adversaries."
+    },
+    {
+     "v": 6,
+     "text": "He says in his heart, “I will not be shaken.\nGeneration after generation, I will know no harm.”"
+    },
+    {
+     "v": 7,
+     "text": "His mouth is full of curses, deceit, and oppression;\nunder his tongue are trouble and wrongdoing."
+    },
+    {
+     "v": 8,
+     "text": "He lurks near villages;\nin hidden places he kills the innocent.\nHis eyes watch the helpless from concealment."
+    },
+    {
+     "v": 9,
+     "text": "He lies in wait like a lion in its lair,\nwaiting to seize the poor.\nHe seizes the poor and pulls them into his net."
+    },
+    {
+     "v": 10,
+     "text": "He crouches low,\nand the helpless fall beneath his strength.{d}"
+    },
+    {
+     "v": 11,
+     "text": "He says in his heart, “God has forgotten.\nHe has covered his face and will never see.”"
+    },
+    {
+     "v": 12,
+     "text": "Rise, Yahweh! Lift up your hand, God!\nDo not forget the afflicted."
+    },
+    {
+     "v": 13,
+     "text": "Why does the wicked man spurn God\nand say in his heart, “You will not call me to account”?"
+    },
+    {
+     "v": 14,
+     "text": "But you do see; you look upon trouble and grief\nto take it into your own hands.\nThe helpless entrust themselves to you;\nyou have been the helper of the fatherless."
+    },
+    {
+     "v": 15,
+     "text": "Break the power of the wicked and evil.\nCall their wrongdoing to account until none can be found.{e}"
+    },
+    {
+     "v": 16,
+     "text": "Yahweh is king forever and ever;\nthe nations have vanished from his land."
+    },
+    {
+     "v": 17,
+     "text": "You have heard what the afflicted long for, Yahweh.\nYou steady their hearts and bend your ear to them,"
+    },
+    {
+     "v": 18,
+     "text": "to give justice to the fatherless and oppressed,\nso that mortals of the earth may terrorize no more."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "10:1",
+     "text": "This is the start of Psalm 10 in the pinned Hebrew, with no separate title. The irregular Hebrew alphabetical pattern carries over from Psalm 9; Hebrew line openings and order do not form an English acrostic. The Greek Septuagint continues Psalm 9 here."
+    },
+    {
+     "m": "b",
+     "ref": "10:2",
+     "text": "The Hebrew plural leaves the subject of ‘be caught’ open. This reading understands it as a prayer that the schemers be caught; it could also describe the afflicted being caught in the schemes."
+    },
+    {
+     "m": "c",
+     "ref": "10:3",
+     "text": "The verb rendered ‘curse’ literally says ‘bless.’ It may be a euphemism for cursing Yahweh, or refer to greedy people blessing themselves while despising Yahweh."
+    },
+    {
+     "m": "d",
+     "ref": "10:10",
+     "text": "The Hebrew words for the crouching and falling are difficult. This rendering keeps the crouching predator and helpless victims from the preceding verse; the first line can also describe a victim being crushed."
+    },
+    {
+     "m": "e",
+     "ref": "10:15",
+     "text": "‘Break the arm’ is an image of ending the wrongdoer’s power. ‘Until none can be found’ can refer to the evil being brought to an end or to searching thoroughly for what was hidden."
+    }
+   ],
+   "subheads": {
+    "1": "Why Do You Hide, Yahweh?",
+    "5": "The Boasting of the Wicked",
+    "12": "You See the Trouble"
+   }
+  }
+ ]
+}
