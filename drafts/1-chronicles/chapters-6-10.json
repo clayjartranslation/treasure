@@ -1,0 +1,1180 @@
+{
+ "id": "1-chronicles",
+ "name": "1 Chronicles",
+ "division": "Old Testament",
+ "sourceNote": "1 Chronicles reader 6–10: original thought-for-thought English from the public-domain Westminster Leningrad Codex Hebrew, Open Scriptures 1 Chronicles transcription (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0; raw source SHA-256 8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/1Chr.xml. WLC 5:27–41 corresponds to reader 6:1–15, and WLC 6:1–66 corresponds to reader 6:16–81. WLC 7–10 matches reader 7–10.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "5:27–41",
+    "reader": "6:1–15",
+    "verseOffset": -26
+   },
+   {
+    "source": "6:1–66",
+    "reader": "6:16–81",
+    "verseOffset": 15
+   },
+   {
+    "source": "7:1–40",
+    "reader": "7:1–40",
+    "verseOffset": 0
+   },
+   {
+    "source": "8:1–40",
+    "reader": "8:1–40",
+    "verseOffset": 0
+   },
+   {
+    "source": "9:1–44",
+    "reader": "9:1–44",
+    "verseOffset": 0
+   },
+   {
+    "source": "10:1–14",
+    "reader": "10:1–14",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 6,
+   "paras": [
+    1,
+    4,
+    11,
+    16,
+    20,
+    25,
+    29,
+    31,
+    33,
+    39,
+    44,
+    48,
+    50,
+    54,
+    61,
+    66,
+    71,
+    77
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Levi’s sons were Gershon, Kohath, and Merari.{a}"
+    },
+    {
+     "v": 2,
+     "text": "Kohath’s sons were Amram, Izhar, Hebron, and Uzziel."
+    },
+    {
+     "v": 3,
+     "text": "Amram’s children were Aaron, Moses, and Miriam. Aaron’s sons were Nadab, Abihu, Eleazar, and Ithamar."
+    },
+    {
+     "v": 4,
+     "text": "Eleazar fathered Phinehas, and Phinehas fathered Abishua."
+    },
+    {
+     "v": 5,
+     "text": "Abishua fathered Bukki, and Bukki fathered Uzzi."
+    },
+    {
+     "v": 6,
+     "text": "Uzzi fathered Zerahiah, and Zerahiah fathered Meraioth."
+    },
+    {
+     "v": 7,
+     "text": "Meraioth fathered Amariah, and Amariah fathered Ahitub."
+    },
+    {
+     "v": 8,
+     "text": "Ahitub fathered Zadok, and Zadok fathered Ahimaaz."
+    },
+    {
+     "v": 9,
+     "text": "Ahimaaz fathered Azariah, and Azariah fathered Johanan."
+    },
+    {
+     "v": 10,
+     "text": "Johanan fathered Azariah, the one who served as priest in the house Solomon built in Jerusalem."
+    },
+    {
+     "v": 11,
+     "text": "Azariah fathered Amariah, and Amariah fathered Ahitub."
+    },
+    {
+     "v": 12,
+     "text": "Ahitub fathered Zadok, and Zadok fathered Shallum."
+    },
+    {
+     "v": 13,
+     "text": "Shallum fathered Hilkiah, and Hilkiah fathered Azariah."
+    },
+    {
+     "v": 14,
+     "text": "Azariah fathered Seraiah, and Seraiah fathered Jehozadak."
+    },
+    {
+     "v": 15,
+     "text": "Jehozadak went into exile when Yahweh deported Judah and Jerusalem through Nebuchadnezzar."
+    },
+    {
+     "v": 16,
+     "text": "Levi’s sons were Gershom, Kohath, and Merari.{b}"
+    },
+    {
+     "v": 17,
+     "text": "These were the names of Gershom’s sons: Libni and Shimei."
+    },
+    {
+     "v": 18,
+     "text": "Kohath’s sons were Amram, Izhar, Hebron, and Uzziel."
+    },
+    {
+     "v": 19,
+     "text": "Merari’s sons were Mahli and Mushi. These were the Levitical clans by ancestral house."
+    },
+    {
+     "v": 20,
+     "text": "Gershom’s line was his son Libni, his son Jahath, and his son Zimmah,"
+    },
+    {
+     "v": 21,
+     "text": "then his son Joah, his son Iddo, his son Zerah, and his son Jeatherai."
+    },
+    {
+     "v": 22,
+     "text": "Kohath’s line was his son Amminadab, his son Korah, and his son Assir,"
+    },
+    {
+     "v": 23,
+     "text": "then his son Elkanah, his son Ebiasaph, and his son Assir,"
+    },
+    {
+     "v": 24,
+     "text": "then his son Tahath, his son Uriel, his son Uzziah, and his son Shaul.{c}"
+    },
+    {
+     "v": 25,
+     "text": "Elkanah’s sons were Amasai and Ahimoth."
+    },
+    {
+     "v": 26,
+     "text": "The list continues with his son Elkanah. Elkanah’s line includes his son Zophai and his son Nahath,"
+    },
+    {
+     "v": 27,
+     "text": "then his son Eliab, his son Jeroham, and his son Elkanah."
+    },
+    {
+     "v": 28,
+     "text": "Samuel’s sons were the firstborn and the second, Abijah.{d}"
+    },
+    {
+     "v": 29,
+     "text": "Merari’s line was Mahli, his son Libni, his son Shimei, and his son Uzzah,"
+    },
+    {
+     "v": 30,
+     "text": "then his son Shimea, his son Haggiah, and his son Asaiah."
+    },
+    {
+     "v": 31,
+     "text": "These are the men David appointed to oversee music in Yahweh’s house after the ark came to rest."
+    },
+    {
+     "v": 32,
+     "text": "They served with song before the dwelling, the Tent of Meeting, until Solomon built Yahweh’s house in Jerusalem. They carried out their duties according to their assigned order."
+    },
+    {
+     "v": 33,
+     "text": "The men who served with their sons were these: From Kohath’s line came Heman the singer, son of Joel, son of Samuel,"
+    },
+    {
+     "v": 34,
+     "text": "son of Elkanah, son of Jeroham, son of Eliel, son of Toah,"
+    },
+    {
+     "v": 35,
+     "text": "son of Zuph, son of Elkanah, son of Mahath, son of Amasai,"
+    },
+    {
+     "v": 36,
+     "text": "son of Elkanah, son of Joel, son of Azariah, son of Zephaniah,"
+    },
+    {
+     "v": 37,
+     "text": "son of Tahath, son of Assir, son of Ebiasaph, son of Korah,"
+    },
+    {
+     "v": 38,
+     "text": "son of Izhar, son of Kohath, son of Levi, son of Israel."
+    },
+    {
+     "v": 39,
+     "text": "His fellow Levite Asaph stood at his right: Asaph son of Berechiah, son of Shimea,"
+    },
+    {
+     "v": 40,
+     "text": "son of Michael, son of Baaseiah, son of Malchijah,"
+    },
+    {
+     "v": 41,
+     "text": "son of Ethni, son of Zerah, son of Adaiah,"
+    },
+    {
+     "v": 42,
+     "text": "son of Ethan, son of Zimmah, son of Shimei,"
+    },
+    {
+     "v": 43,
+     "text": "son of Jahath, son of Gershom, son of Levi."
+    },
+    {
+     "v": 44,
+     "text": "On their left stood their fellow Levites from Merari’s line: Ethan son of Kishi, son of Abdi, son of Malluch,"
+    },
+    {
+     "v": 45,
+     "text": "son of Hashabiah, son of Amaziah, son of Hilkiah,"
+    },
+    {
+     "v": 46,
+     "text": "son of Amzi, son of Bani, son of Shemer,"
+    },
+    {
+     "v": 47,
+     "text": "son of Mahli, son of Mushi, son of Merari, son of Levi."
+    },
+    {
+     "v": 48,
+     "text": "Their fellow Levites were assigned all the other work of the dwelling of God’s house."
+    },
+    {
+     "v": 49,
+     "text": "Aaron and his sons made the offerings on the altar of burnt offering and the altar of incense. They performed all the work of the Most Holy Place and made atonement for Israel, as Moses, God’s servant, had commanded."
+    },
+    {
+     "v": 50,
+     "text": "This was Aaron’s line: his son Eleazar, his son Phinehas, and his son Abishua,"
+    },
+    {
+     "v": 51,
+     "text": "then his son Bukki, his son Uzzi, and his son Zerahiah,"
+    },
+    {
+     "v": 52,
+     "text": "then his son Meraioth, his son Amariah, and his son Ahitub,"
+    },
+    {
+     "v": 53,
+     "text": "then his son Zadok and his son Ahimaaz."
+    },
+    {
+     "v": 54,
+     "text": "These were the places where they settled, in their encampments within their territories. The lot fell to Aaron’s descendants of the Kohathite clan."
+    },
+    {
+     "v": 55,
+     "text": "They were given Hebron in the land of Judah and the pasture around it,"
+    },
+    {
+     "v": 56,
+     "text": "but the town’s fields and outlying villages were given to Caleb son of Jephunneh."
+    },
+    {
+     "v": 57,
+     "text": "Aaron’s descendants were given the towns of refuge: Hebron; Libnah and its pasture; Jattir; Eshtemoa and its pasture;{e}"
+    },
+    {
+     "v": 58,
+     "text": "Hilez and its pasture; Debir and its pasture;"
+    },
+    {
+     "v": 59,
+     "text": "Ashan and its pasture; and Beth-shemesh and its pasture."
+    },
+    {
+     "v": 60,
+     "text": "From Benjamin’s tribe they received Geba and its pasture, Alemeth and its pasture, and Anathoth and its pasture. Their towns totaled thirteen for all their clans."
+    },
+    {
+     "v": 61,
+     "text": "The remaining descendants of Kohath received by lot ten towns from the families of the half-tribe of Manasseh.{f}"
+    },
+    {
+     "v": 62,
+     "text": "Gershom’s descendants by clan received thirteen towns from Issachar, Asher, Naphtali, and the tribe of Manasseh in Bashan."
+    },
+    {
+     "v": 63,
+     "text": "Merari’s descendants by clan received by lot twelve towns from Reuben, Gad, and Zebulun."
+    },
+    {
+     "v": 64,
+     "text": "So the Israelites gave the Levites the towns and their surrounding pasture."
+    },
+    {
+     "v": 65,
+     "text": "They assigned by lot from the tribes of Judah, Simeon, and Benjamin the towns named in this record."
+    },
+    {
+     "v": 66,
+     "text": "Some of the Kohathite clans received towns in the territory of Ephraim."
+    },
+    {
+     "v": 67,
+     "text": "They were given the towns of refuge: Shechem and its pasture in the hill country of Ephraim, and Gezer and its pasture,"
+    },
+    {
+     "v": 68,
+     "text": "Jokmeam and its pasture, and Beth-horon and its pasture,"
+    },
+    {
+     "v": 69,
+     "text": "Aijalon and its pasture, and Gath-rimmon and its pasture."
+    },
+    {
+     "v": 70,
+     "text": "From the half-tribe of Manasseh, the remaining Kohathite clan received Aner and its pasture and Bileam and its pasture."
+    },
+    {
+     "v": 71,
+     "text": "Gershom’s descendants received from the families of the half-tribe of Manasseh Golan in Bashan and its pasture and Ashtaroth and its pasture;"
+    },
+    {
+     "v": 72,
+     "text": "from Issachar’s tribe, Kedesh and its pasture and Daberath and its pasture,"
+    },
+    {
+     "v": 73,
+     "text": "Ramoth and its pasture and Anem and its pasture;"
+    },
+    {
+     "v": 74,
+     "text": "from Asher’s tribe, Mashal and its pasture and Abdon and its pasture,"
+    },
+    {
+     "v": 75,
+     "text": "Hukok and its pasture and Rehob and its pasture;"
+    },
+    {
+     "v": 76,
+     "text": "and from Naphtali’s tribe, Kedesh in Galilee and its pasture, Hammon and its pasture, and Kiriathaim and its pasture."
+    },
+    {
+     "v": 77,
+     "text": "The remaining descendants of Merari received from Zebulun Rimmono and its pasture and Tabor and its pasture."
+    },
+    {
+     "v": 78,
+     "text": "Across the Jordan east of Jericho, they received from Reuben Bezer in the wilderness and its pasture and Jahzah and its pasture,"
+    },
+    {
+     "v": 79,
+     "text": "Kedemoth and its pasture and Mephaath and its pasture;"
+    },
+    {
+     "v": 80,
+     "text": "and from Gad, Ramoth in Gilead and its pasture and Mahanaim and its pasture,"
+    },
+    {
+     "v": 81,
+     "text": "Heshbon and its pasture and Jazer and its pasture."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "6:1",
+     "text": "The opening fifteen reader verses are WLC 5:27–41. Reader 6:16–81 is WLC 6:1–66. The traditional reader chapter and all existing verse coordinates are unchanged."
+    },
+    {
+     "m": "b",
+     "ref": "6:16",
+     "text": "The Hebrew uses Gershom here and Gershon at reader 6:1. Both forms are retained, rather than imposing one spelling throughout."
+    },
+    {
+     "m": "c",
+     "ref": "6:24",
+     "text": "This branch names Amminadab at reader 6:22 and includes two men named Assir. The later singing line names Izhar at reader 6:38. The two presentations have not been combined."
+    },
+    {
+     "m": "d",
+     "ref": "6:28",
+     "text": "The Hebrew gives no distinct name after “the firstborn” if the next word is read as “and the second.” That word can alternatively be read as the name Vashni. This verse does not supply Joel from another passage."
+    },
+    {
+     "m": "e",
+     "ref": "6:57",
+     "text": "The Hebrew designation “towns of refuge” introduces a list that includes other assigned towns. It does not repeat “its pasture” after Jattir as it does after several other names, and gives the total in verse 60."
+    },
+    {
+     "m": "f",
+     "ref": "6:61",
+     "text": "The Hebrew compresses the relationship of the tribal clans and the half-tribe of Manasseh. The ten-town total is retained without adding other tribal allotments at this point."
+    }
+   ],
+   "subheads": {
+    "1": "Levi and the Priestly Line",
+    "16": "Levi’s Clans",
+    "31": "The Musicians David Appointed",
+    "49": "Aaron’s Priestly Line",
+    "54": "Towns Assigned to the Levites"
+   }
+  },
+  {
+   "n": 7,
+   "paras": [
+    1,
+    6,
+    10,
+    13,
+    14,
+    19,
+    20,
+    22,
+    25,
+    28,
+    30,
+    34,
+    39
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Issachar’s sons were Tola, Puah, Jashub, and Shimron, four in all."
+    },
+    {
+     "v": 2,
+     "text": "Tola’s sons were Uzzi, Rephaiah, Jeriel, Jahmai, Ibsam, and Samuel. They headed their ancestral houses in Tola’s line. They were capable warriors, and in David’s days their family records numbered twenty-two thousand six hundred."
+    },
+    {
+     "v": 3,
+     "text": "Uzzi’s son was Izrahiah. Izrahiah’s sons were Michael, Obadiah, Joel, and Isshiah, five leaders in all.{a}"
+    },
+    {
+     "v": 4,
+     "text": "Their family units, by ancestral house, could muster thirty-six thousand men for war, because they had many wives and sons."
+    },
+    {
+     "v": 5,
+     "text": "Their relatives throughout Issachar’s clans were capable warriors, eighty-seven thousand in all according to the register."
+    },
+    {
+     "v": 6,
+     "text": "Benjamin’s sons listed here were Bela, Becher, and Jediael, three in all."
+    },
+    {
+     "v": 7,
+     "text": "Bela’s sons were Ezbon, Uzzi, Uzziel, Jerimoth, and Iri. These five were ancestral heads and capable warriors; their genealogical register numbered twenty-two thousand thirty-four."
+    },
+    {
+     "v": 8,
+     "text": "Becher’s sons were Zemirah, Joash, Eliezer, Elioenai, Omri, Jeremoth, Abijah, Anathoth, and Alemeth. All these were sons of Becher."
+    },
+    {
+     "v": 9,
+     "text": "Their genealogical register, by ancestral heads and generations, counted twenty thousand two hundred capable warriors."
+    },
+    {
+     "v": 10,
+     "text": "Jediael’s son was Bilhan. Bilhan’s sons were Jeush, Benjamin, Ehud, Chenaanah, Zethan, Tarshish, and Ahishahar."
+    },
+    {
+     "v": 11,
+     "text": "All these were descendants of Jediael, listed by ancestral heads, and counted seventeen thousand two hundred capable warriors fit for service."
+    },
+    {
+     "v": 12,
+     "text": "Shuppim and Huppim were sons of Ir, and Hushim belonged to the line of Aher.{b}"
+    },
+    {
+     "v": 13,
+     "text": "Naphtali’s sons were Jahziel, Guni, Jezer, and Shallum. These were descendants of Bilhah."
+    },
+    {
+     "v": 14,
+     "text": "Manasseh’s son was Asriel, whom his Aramean concubine bore. She also bore Machir, father of Gilead.{c}"
+    },
+    {
+     "v": 15,
+     "text": "Machir took a wife in connection with Huppim and Shuppim. His sister was named Maacah. The second was named Zelophehad. Zelophehad had daughters.{d}"
+    },
+    {
+     "v": 16,
+     "text": "Maacah, Machir’s wife, bore a son and named him Peresh. His brother was Sheresh. His sons were Ulam and Rekem."
+    },
+    {
+     "v": 17,
+     "text": "Ulam’s son was Bedan. These were descendants of Gilead son of Machir, son of Manasseh."
+    },
+    {
+     "v": 18,
+     "text": "His sister Hammolecheth bore Ishhod, Abiezer, and Mahlah."
+    },
+    {
+     "v": 19,
+     "text": "Shemida’s sons were Ahian, Shechem, Likhi, and Aniam."
+    },
+    {
+     "v": 20,
+     "text": "Ephraim’s line included Shuthelah, his son Bered, his son Tahath, his son Eleadah, and his son Tahath,"
+    },
+    {
+     "v": 21,
+     "text": "then his son Zabad and his son Shuthelah, as well as Ezer and Elead. The native-born men of Gath killed Ezer and Elead when they went down to take their livestock.{e}"
+    },
+    {
+     "v": 22,
+     "text": "Their father Ephraim mourned for many days, and his brothers came to comfort him."
+    },
+    {
+     "v": 23,
+     "text": "Then he slept with his wife. She conceived and bore a son. Ephraim named him Beriah because disaster had come upon his house.{f}"
+    },
+    {
+     "v": 24,
+     "text": "His daughter was Sheerah. She built Lower and Upper Beth-horon and Uzzen-sheerah."
+    },
+    {
+     "v": 25,
+     "text": "Then came his son Rephah, and Resheph, and his son Telah and his son Tahan;"
+    },
+    {
+     "v": 26,
+     "text": "then his son Ladan, his son Ammihud, and his son Elishama,"
+    },
+    {
+     "v": 27,
+     "text": "his son Nun, and his son Joshua."
+    },
+    {
+     "v": 28,
+     "text": "Their holdings and settlements were Bethel and its villages, Naaran on the east, Gezer and its villages on the west, and Shechem and its villages as far as Ayyah and its villages."
+    },
+    {
+     "v": 29,
+     "text": "Alongside Manasseh’s descendants were Beth-shean, Taanach, Megiddo, and Dor, all with their outlying villages. In these places lived the descendants of Joseph son of Israel."
+    },
+    {
+     "v": 30,
+     "text": "Asher’s sons were Imnah, Ishvah, Ishvi, and Beriah. Their sister was Serah."
+    },
+    {
+     "v": 31,
+     "text": "Beriah’s sons were Heber and Malchiel, the father of Birzaith."
+    },
+    {
+     "v": 32,
+     "text": "Heber fathered Japhlet, Shomer, and Hotham; their sister was Shua."
+    },
+    {
+     "v": 33,
+     "text": "Japhlet’s sons were Pasach, Bimhal, and Ashvath. These were Japhlet’s sons."
+    },
+    {
+     "v": 34,
+     "text": "Shemer’s sons were Ahi, Rohgah, Jehubbah, and Aram."
+    },
+    {
+     "v": 35,
+     "text": "His brother Helem’s sons were Zophah, Imna, Shelesh, and Amal."
+    },
+    {
+     "v": 36,
+     "text": "Zophah’s sons were Suah, Harnepher, Shual, Beri, Imrah,"
+    },
+    {
+     "v": 37,
+     "text": "Bezer, Hod, Shamma, Shilshah, Ithran, and Beera."
+    },
+    {
+     "v": 38,
+     "text": "Jether’s sons were Jephunneh, Pispa, and Ara."
+    },
+    {
+     "v": 39,
+     "text": "Ulla’s sons were Arah, Hanniel, and Rizia."
+    },
+    {
+     "v": 40,
+     "text": "All these were Asher’s descendants, ancestral heads, chosen men, capable warriors, and leaders among the chiefs. Their military register counted twenty-six thousand men."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "7:3",
+     "text": "The Hebrew names Izrahiah and then his four sons, and supplies a total of five leaders. This rendering does not add a fifth son."
+    },
+    {
+     "m": "b",
+     "ref": "7:12",
+     "text": "The Hebrew uses Aher as the name here, though its form can mean “another.” It has not been expanded to identify his tribe."
+    },
+    {
+     "m": "c",
+     "ref": "7:14",
+     "text": "The placement of “his Aramean concubine” can be read with the two consecutive birth clauses. The Hebrew does not explain how this list relates to other notices about Asriel and Machir."
+    },
+    {
+     "m": "d",
+     "ref": "7:15",
+     "text": "The Hebrew names Huppim, Shuppim, Maacah and Zelophehad, but does not clearly identify the connection of the wife to the first pair or the referent of “the second.”"
+    },
+    {
+     "m": "e",
+     "ref": "7:21",
+     "text": "The Hebrew has plural participants with terse pronouns. The translation takes Ezer and Elead as the ones who went down; the text itself does not explicitly name the raiding party in that clause."
+    },
+    {
+     "m": "f",
+     "ref": "7:23",
+     "text": "Hebrew links the name Beriah with the expression for the disaster in the family."
+    }
+   ],
+   "subheads": {
+    "1": "Issachar’s Families",
+    "6": "Benjamin’s Families",
+    "13": "Naphtali’s Family",
+    "14": "Manasseh’s Family",
+    "20": "Ephraim’s Family",
+    "30": "Asher’s Families"
+   }
+  },
+  {
+   "n": 8,
+   "paras": [
+    1,
+    6,
+    8,
+    12,
+    13,
+    17,
+    19,
+    22,
+    26,
+    28,
+    29,
+    33,
+    39
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Benjamin fathered Bela his firstborn, Ashbel the second, Aharah the third,"
+    },
+    {
+     "v": 2,
+     "text": "Nohah the fourth, and Rapha the fifth."
+    },
+    {
+     "v": 3,
+     "text": "Bela’s sons were Addar, Gera, Abihud,"
+    },
+    {
+     "v": 4,
+     "text": "Abishua, Naaman, Ahoah,"
+    },
+    {
+     "v": 5,
+     "text": "Gera, Shephuphan, and Huram.{a}"
+    },
+    {
+     "v": 6,
+     "text": "These were Ehud’s sons, the ancestral heads of the inhabitants of Geba who were moved into exile to Manahath:"
+    },
+    {
+     "v": 7,
+     "text": "Naaman, Ahijah, and Gera. Gera led them into exile and fathered Uzza and Ahihud.{b}"
+    },
+    {
+     "v": 8,
+     "text": "Shaharaim had children in the country of Moab after he sent away his wives Hushim and Baara."
+    },
+    {
+     "v": 9,
+     "text": "By his wife Hodesh he fathered Jobab, Zibia, Mesha, Malcam,"
+    },
+    {
+     "v": 10,
+     "text": "Jeuz, Sachia, and Mirmah. These sons became ancestral heads."
+    },
+    {
+     "v": 11,
+     "text": "By Hushim he fathered Abitub and Elpaal."
+    },
+    {
+     "v": 12,
+     "text": "Elpaal’s sons were Eber, Misham, and Shemed, who built Ono and Lod and its outlying villages."
+    },
+    {
+     "v": 13,
+     "text": "Beriah and Shema headed ancestral houses of people living in Aijalon. They drove out the inhabitants of Gath."
+    },
+    {
+     "v": 14,
+     "text": "Ahio, Shashak, and Jeremoth,"
+    },
+    {
+     "v": 15,
+     "text": "Zebadiah, Arad, and Eder,"
+    },
+    {
+     "v": 16,
+     "text": "Michael, Ishpah, and Joha were Beriah’s sons."
+    },
+    {
+     "v": 17,
+     "text": "Zebadiah, Meshullam, Hizki, Heber,"
+    },
+    {
+     "v": 18,
+     "text": "Ishmerai, Izliah, and Jobab were Elpaal’s sons."
+    },
+    {
+     "v": 19,
+     "text": "Jakim, Zichri, Zabdi,"
+    },
+    {
+     "v": 20,
+     "text": "Elienai, Zillethai, Eliel,"
+    },
+    {
+     "v": 21,
+     "text": "Adaiah, Beraiah, and Shimrath were Shimei’s sons."
+    },
+    {
+     "v": 22,
+     "text": "Ishpan, Eber, Eliel,"
+    },
+    {
+     "v": 23,
+     "text": "Abdon, Zichri, Hanan,"
+    },
+    {
+     "v": 24,
+     "text": "Hananiah, Elam, Anthothijah,"
+    },
+    {
+     "v": 25,
+     "text": "Iphdeiah and Penuel were Shashak’s sons."
+    },
+    {
+     "v": 26,
+     "text": "Shamsherai, Shehariah, Athaliah,"
+    },
+    {
+     "v": 27,
+     "text": "Jaareshiah, Elijah, and Zichri were Jeroham’s sons."
+    },
+    {
+     "v": 28,
+     "text": "These were the ancestral heads by their generations, the chiefs who lived in Jerusalem."
+    },
+    {
+     "v": 29,
+     "text": "The father of Gibeon lived in Gibeon. His wife was named Maacah.{c}"
+    },
+    {
+     "v": 30,
+     "text": "His firstborn was Abdon, followed by Zur, Kish, Baal, and Nadab,"
+    },
+    {
+     "v": 31,
+     "text": "Gedor, Ahio, and Zeker."
+    },
+    {
+     "v": 32,
+     "text": "Mikloth fathered Shimeah. They too lived near their relatives in Jerusalem, alongside their kin."
+    },
+    {
+     "v": 33,
+     "text": "Ner fathered Kish, Kish fathered Saul, and Saul fathered Jonathan, Malchi-shua, Abinadab, and Eshbaal."
+    },
+    {
+     "v": 34,
+     "text": "Jonathan’s son was Merib-baal, and Merib-baal fathered Micah.{d}"
+    },
+    {
+     "v": 35,
+     "text": "Micah’s sons were Pithon, Melech, Tarea, and Ahaz."
+    },
+    {
+     "v": 36,
+     "text": "Ahaz fathered Jehoaddah, and Jehoaddah fathered Alemeth, Azmaveth, and Zimri. Zimri fathered Moza."
+    },
+    {
+     "v": 37,
+     "text": "Moza fathered Binea, then came his son Raphah, his son Eleasah, and his son Azel."
+    },
+    {
+     "v": 38,
+     "text": "Azel had six sons. Their names were Azrikam, Bokeru, Ishmael, Sheariah, Obadiah, and Hanan, all sons of Azel.{e}"
+    },
+    {
+     "v": 39,
+     "text": "The sons of his brother Eshek were Ulam his firstborn, Jeush his second, and Eliphelet his third."
+    },
+    {
+     "v": 40,
+     "text": "Ulam’s sons were capable warriors and archers. They had many sons and grandsons, a hundred fifty in all. All these were descended from Benjamin."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "8:5",
+     "text": "The name Gera occurs in both verses 3 and 5. The text does not indicate whether these entries should be combined."
+    },
+    {
+     "m": "b",
+     "ref": "8:7",
+     "text": "The singular “he” follows Gera in Hebrew, so this rendering associates the action with him. The list briefly interrupts the account of the forced removal."
+    },
+    {
+     "m": "c",
+     "ref": "8:29",
+     "text": "The Hebrew calls him the father of Gibeon without giving the name found in the related list at reader 9:35."
+    },
+    {
+     "m": "d",
+     "ref": "8:34",
+     "text": "This list reads Merib-baal and, at verse 33, Eshbaal. The names are retained instead of substituting differently formed names from Samuel."
+    },
+    {
+     "m": "e",
+     "ref": "8:38",
+     "text": "The Hebrew gives six and vocalizes Bokeru as a name. Reading it as “his firstborn” instead would leave only five named sons."
+    }
+   ],
+   "subheads": {
+    "1": "Benjamin’s Descendants",
+    "6": "The Families of Ehud and Shaharaim",
+    "13": "Benjamin’s Clan Heads",
+    "29": "The Gibeon Family",
+    "33": "Saul’s Family"
+   }
+  },
+  {
+   "n": 9,
+   "paras": [
+    1,
+    3,
+    7,
+    10,
+    14,
+    17,
+    22,
+    26,
+    28,
+    33,
+    35,
+    39
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "All Israel was enrolled in genealogical registers, as recorded in the book of the kings of Israel. Judah went into exile in Babylon because of its unfaithfulness."
+    },
+    {
+     "v": 2,
+     "text": "The first to settle again on their property in their towns were Israelites, priests, Levites, and temple servants."
+    },
+    {
+     "v": 3,
+     "text": "People from the tribes of Judah, Benjamin, Ephraim, and Manasseh lived in Jerusalem."
+    },
+    {
+     "v": 4,
+     "text": "From Judah came Uthai son of Ammihud, son of Omri, son of Imri, son of Bani, a descendant of Perez son of Judah."
+    },
+    {
+     "v": 5,
+     "text": "From the Shilonites came Asaiah the firstborn and his sons.{a}"
+    },
+    {
+     "v": 6,
+     "text": "From Zerah’s descendants came Jeuel and their relatives, six hundred ninety."
+    },
+    {
+     "v": 7,
+     "text": "From Benjamin came Sallu son of Meshullam, son of Hodaviah, son of Hassenuah,"
+    },
+    {
+     "v": 8,
+     "text": "Ibneiah son of Jeroham, Elah son of Uzzi, son of Michri, and Meshullam son of Shephatiah, son of Reuel, son of Ibnijah."
+    },
+    {
+     "v": 9,
+     "text": "Their relatives, by family lines, numbered nine hundred fifty-six. All these men headed their ancestral houses."
+    },
+    {
+     "v": 10,
+     "text": "The priests included Jedaiah, Jehoiarib, Jachin,"
+    },
+    {
+     "v": 11,
+     "text": "and Azariah son of Hilkiah, son of Meshullam, son of Zadok, son of Meraioth, son of Ahitub, the leader of God’s house."
+    },
+    {
+     "v": 12,
+     "text": "There were also Adaiah son of Jeroham, son of Pashhur, son of Malchijah, and Maasai son of Adiel, son of Jahzerah, son of Meshullam, son of Meshillemith, son of Immer."
+    },
+    {
+     "v": 13,
+     "text": "Their relatives who headed ancestral houses numbered one thousand seven hundred sixty, capable men for the work of service in God’s house."
+    },
+    {
+     "v": 14,
+     "text": "Of the Levites came Shemaiah son of Hasshub, son of Azrikam, son of Hashabiah, of Merari’s descendants;"
+    },
+    {
+     "v": 15,
+     "text": "Bakbakkar, Heresh, Galal, and Mattaniah son of Mica, son of Zichri, son of Asaph;"
+    },
+    {
+     "v": 16,
+     "text": "and Obadiah son of Shemaiah, son of Galal, son of Jeduthun, and Berechiah son of Asa, son of Elkanah, who lived in the Netophathites’ villages."
+    },
+    {
+     "v": 17,
+     "text": "The gatekeepers were Shallum, Akkub, Talmon, Ahiman, and their relatives. Shallum was their chief."
+    },
+    {
+     "v": 18,
+     "text": "They had served up to that time at the King’s Gate on the east. These were the gatekeepers for the Levite camps."
+    },
+    {
+     "v": 19,
+     "text": "Shallum son of Kore, son of Ebiasaph, son of Korah, and his fellow Korahites from his ancestral house were responsible for the service of guarding the entrances to the tent, as their ancestors had guarded the entrance to Yahweh’s camp."
+    },
+    {
+     "v": 20,
+     "text": "Phinehas son of Eleazar had formerly been their leader, and Yahweh was with him."
+    },
+    {
+     "v": 21,
+     "text": "Zechariah son of Meshelemiah kept watch at the entrance of the Tent of Meeting."
+    },
+    {
+     "v": 22,
+     "text": "Two hundred twelve men in all were chosen as gatekeepers at the entrances. They were registered by their villages. David and Samuel the seer had established them in positions of trust."
+    },
+    {
+     "v": 23,
+     "text": "They and their descendants took turns guarding the gates of Yahweh’s house, the house of the tent."
+    },
+    {
+     "v": 24,
+     "text": "There were gatekeepers on all four sides: east, west, north, and south."
+    },
+    {
+     "v": 25,
+     "text": "Their relatives from the villages were to join them for seven-day shifts from time to time."
+    },
+    {
+     "v": 26,
+     "text": "The four chief gatekeepers, who were Levites, held permanent positions of trust and oversaw the rooms and treasuries of God’s house."
+    },
+    {
+     "v": 27,
+     "text": "They spent the night around God’s house, because it was their duty to guard it and they were in charge of opening it every morning."
+    },
+    {
+     "v": 28,
+     "text": "Some were responsible for the implements used in worship. They counted them when they brought them in and counted them when they took them out."
+    },
+    {
+     "v": 29,
+     "text": "Others were assigned to the furnishings, all the sacred implements, the fine flour, wine, oil, frankincense, and spices."
+    },
+    {
+     "v": 30,
+     "text": "Some of the priests’ sons mixed the spices into ointment."
+    },
+    {
+     "v": 31,
+     "text": "Mattithiah, a Levite and the firstborn of Shallum the Korahite, held the position of trust over the food baked on griddles."
+    },
+    {
+     "v": 32,
+     "text": "Some of their Kohathite relatives prepared the bread laid out in rows, Sabbath after Sabbath."
+    },
+    {
+     "v": 33,
+     "text": "The singers, ancestral heads among the Levites, stayed in the rooms free of other duties because their work occupied them day and night."
+    },
+    {
+     "v": 34,
+     "text": "These Levites were ancestral heads listed by their generations. They lived in Jerusalem."
+    },
+    {
+     "v": 35,
+     "text": "Jeiel the father of Gibeon lived there in Gibeon. His wife was Maacah.{b}"
+    },
+    {
+     "v": 36,
+     "text": "His firstborn was Abdon, followed by Zur, Kish, Baal, Ner, and Nadab,"
+    },
+    {
+     "v": 37,
+     "text": "Gedor, Ahio, Zechariah, and Mikloth."
+    },
+    {
+     "v": 38,
+     "text": "Mikloth fathered Shimeam. They too lived near their relatives in Jerusalem, alongside their kin."
+    },
+    {
+     "v": 39,
+     "text": "Ner fathered Kish, Kish fathered Saul, and Saul fathered Jonathan, Malchi-shua, Abinadab, and Eshbaal."
+    },
+    {
+     "v": 40,
+     "text": "Jonathan’s son was Merib-baal. Merib-baal fathered Micah."
+    },
+    {
+     "v": 41,
+     "text": "Micah’s sons were Pithon, Melech, and Tahrea.{c}"
+    },
+    {
+     "v": 42,
+     "text": "Ahaz fathered Jarah, and Jarah fathered Alemeth, Azmaveth, and Zimri. Zimri fathered Moza."
+    },
+    {
+     "v": 43,
+     "text": "Moza fathered Binea, then came his son Rephaiah, his son Eleasah, and his son Azel."
+    },
+    {
+     "v": 44,
+     "text": "Azel had six sons. Their names were Azrikam, Bokeru, Ishmael, Sheariah, Obadiah, and Hanan. These were Azel’s sons.{d}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "9:5",
+     "text": "The Hebrew clan label is Shiloni. It can be associated with Shiloh or taken as a clan designation connected to Shelah; this draft retains the label without resolving it."
+    },
+    {
+     "m": "b",
+     "ref": "9:35",
+     "text": "The traditional read-aloud form is Jeiel. Unlike reader 8:29, this notice gives the founder’s name."
+    },
+    {
+     "m": "c",
+     "ref": "9:41",
+     "text": "This list ends here with Tahrea. The similar list at reader 8:35 spells the name Tarea and includes Ahaz; here Ahaz appears in the next verse."
+    },
+    {
+     "m": "d",
+     "ref": "9:44",
+     "text": "As at reader 8:38, the vocalized Hebrew name Bokeru is retained and gives six listed sons."
+    }
+   ],
+   "subheads": {
+    "1": "Registers and Settlement After Exile",
+    "10": "The Priests",
+    "14": "The Levites",
+    "17": "The Gatekeepers and Their Duties",
+    "35": "Saul’s Family Record"
+   }
+  },
+  {
+   "n": 10,
+   "paras": [
+    1,
+    4,
+    6,
+    8,
+    11,
+    13
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "The Philistines fought Israel. The Israelites fled before them, and many fell dead on Mount Gilboa."
+    },
+    {
+     "v": 2,
+     "text": "The Philistines pressed close behind Saul and his sons and struck down Saul’s sons Jonathan, Abinadab, and Malchi-shua."
+    },
+    {
+     "v": 3,
+     "text": "The fighting grew fierce around Saul. The archers found him, and he was in distress because of them.{a}"
+    },
+    {
+     "v": 4,
+     "text": "Saul said to his armor-bearer, “Kill me before these uncircumcised men come and abuse me.” But his armor-bearer was terrified and would not do it. So Saul took his own life."
+    },
+    {
+     "v": 5,
+     "text": "When his armor-bearer saw that Saul was dead, he too took his own life and died."
+    },
+    {
+     "v": 6,
+     "text": "So Saul and his three sons died, and his whole house died together with them.{b}"
+    },
+    {
+     "v": 7,
+     "text": "When the Israelites in the valley saw that their army had fled and that Saul and his sons were dead, they abandoned their towns and fled. The Philistines came and settled in those towns."
+    },
+    {
+     "v": 8,
+     "text": "The next day the Philistines came to strip the dead. They found Saul and his sons fallen on Mount Gilboa."
+    },
+    {
+     "v": 9,
+     "text": "They stripped Saul and took his head and armor. They sent messengers throughout the land of the Philistines to announce the news to their idols and to their people."
+    },
+    {
+     "v": 10,
+     "text": "They put his armor in the house of their gods and fastened his skull in Dagon’s temple."
+    },
+    {
+     "v": 11,
+     "text": "When all Jabesh-gilead heard what the Philistines had done to Saul,"
+    },
+    {
+     "v": 12,
+     "text": "their brave men went to get the bodies of Saul and his sons. They brought them to Jabesh, buried their bones under the great tree there, and fasted seven days.{c}"
+    },
+    {
+     "v": 13,
+     "text": "Saul died for the unfaithfulness he had shown Yahweh. He did not keep Yahweh’s word and even consulted a medium for guidance."
+    },
+    {
+     "v": 14,
+     "text": "He did not seek guidance from Yahweh. So Yahweh put him to death and turned the kingdom over to David son of Jesse."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "10:3",
+     "text": "The Hebrew verb can be understood of severe distress or of being wounded. This rendering leaves the precise action of the archers unstated."
+    },
+    {
+     "m": "b",
+     "ref": "10:6",
+     "text": "The expression “his whole house” is retained in contrast with the specific notice of three sons. The narrative does not name additional members in this sentence."
+    },
+    {
+     "m": "c",
+     "ref": "10:12",
+     "text": "The Hebrew word for the burial tree can be rendered terebinth or oak. The account identifies its location as Jabesh."
+    }
+   ],
+   "subheads": {
+    "1": "Saul’s Defeat and Death",
+    "11": "Saul’s Burial",
+    "13": "Why the Kingdom Passed to David"
+   }
+  }
+ ]
+}
