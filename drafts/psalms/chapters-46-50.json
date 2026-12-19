@@ -1,0 +1,603 @@
+{
+  "id": "psalms",
+  "name": "Psalms",
+  "division": "Old Testament",
+  "sourceNote": "Psalms 46–50: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4, raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2. All 81 Hebrew records map to 77 stable numbered reader verses and five once-only titles. Psalms 46–49 have standalone headings; WLC 50:1 is split into the title and numbered verse 1. All eight Selah markings retained.",
+  "sourceVerseMap": {
+    "basis": "WLC (Open Scriptures OSIS)",
+    "ranges": [
+      {
+        "source": "46:1",
+        "reader": "46:intro",
+        "field": "title",
+        "position": "before reader 46:1"
+      },
+      {
+        "source": "46:2–12",
+        "reader": "46:1–11",
+        "verseOffset": -1
+      },
+      {
+        "source": "47:1",
+        "reader": "47:intro",
+        "field": "title",
+        "position": "before reader 47:1"
+      },
+      {
+        "source": "47:2–10",
+        "reader": "47:1–9",
+        "verseOffset": -1
+      },
+      {
+        "source": "48:1",
+        "reader": "48:intro",
+        "field": "title",
+        "position": "before reader 48:1"
+      },
+      {
+        "source": "48:2–15",
+        "reader": "48:1–14",
+        "verseOffset": -1
+      },
+      {
+        "source": "49:1",
+        "reader": "49:intro",
+        "field": "title",
+        "position": "before reader 49:1"
+      },
+      {
+        "source": "49:2–21",
+        "reader": "49:1–20",
+        "verseOffset": -1
+      },
+      {
+        "source": "50:1",
+        "reader": "50:intro",
+        "field": "title",
+        "sourcePart": 1,
+        "position": "before reader 50:1"
+      },
+      {
+        "source": "50:1",
+        "reader": "50:1",
+        "sourcePart": 2
+      },
+      {
+        "source": "50:2–23",
+        "reader": "50:2–23",
+        "verseOffset": 0
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "n": 46,
+      "paras": [
+        1,
+        4,
+        8
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "God is our shelter and our strength,\na help we find close at hand in trouble."
+        },
+        {
+          "v": 2,
+          "text": "So we will not be afraid even if the earth gives way\nand the mountains slip into the heart of the seas,"
+        },
+        {
+          "v": 3,
+          "text": "though their waters roar and churn\nand the mountains shake at their swelling.\nSelah{b}"
+        },
+        {
+          "v": 4,
+          "text": "There is a river whose channels bring joy to God’s city,\nthe holy dwelling places of the Most High."
+        },
+        {
+          "v": 5,
+          "text": "God is in her midst; she will not be shaken.\nGod will help her when morning breaks."
+        },
+        {
+          "v": 6,
+          "text": "Nations roared and kingdoms tottered;\nhe raised his voice, and the earth melted."
+        },
+        {
+          "v": 7,
+          "text": "Yahweh of armies is with us;\nthe God of Jacob is our fortress.\nSelah{c}"
+        },
+        {
+          "v": 8,
+          "text": "Come and see what Yahweh has done,\nthe desolation he has brought on the earth."
+        },
+        {
+          "v": 9,
+          "text": "He puts an end to wars to the farthest reaches of the earth.\nHe breaks the bow and snaps the spear;\nhe burns the wagons in the fire.{d}"
+        },
+        {
+          "v": 10,
+          "text": "“Let go, and recognize that I am God.\nI will be exalted among the nations; I will be exalted on the earth.”{e}"
+        },
+        {
+          "v": 11,
+          "text": "Yahweh of armies is with us;\nthe God of Jacob is our fortress.\nSelah"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "46 title",
+          "text": "WLC 46:1 is the heading; verses 2–12 map to reader 46:1–11. Alamoth may refer to a musical setting or vocal register; its function is uncertain."
+        },
+        {
+          "m": "b",
+          "ref": "46:3",
+          "text": "Selah is an uncertain Hebrew performance marking, repeated here in verses 7 and 11."
+        },
+        {
+          "m": "c",
+          "ref": "46:7",
+          "text": "‘Yahweh of armies’ renders the Hebrew divine title Yahweh tsebaoth; the verse is repeated at 46:11."
+        },
+        {
+          "m": "d",
+          "ref": "46:9",
+          "text": "The WLC word ordinarily denotes wagons or carts; some understand it in this context as military chariots."
+        },
+        {
+          "m": "e",
+          "ref": "46:10",
+          "text": "The imperative can mean ‘let go,’ ‘stop,’ or ‘cease.’ Hebrew does not name those addressed."
+        }
+      ],
+      "title": "For the music leader. Of the sons of Korah. According to Alamoth. A song.{a}",
+      "subheads": {
+        "1": "God Is Our Shelter",
+        "4": "A River in the City of God",
+        "8": "Be Still"
+      }
+    },
+    {
+      "n": 47,
+      "paras": [
+        1,
+        5
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Clap your hands, all you peoples!\nRaise a shout of joy to God!"
+        },
+        {
+          "v": 2,
+          "text": "For Yahweh, the Most High, inspires awe;\nhe is the great king over all the earth."
+        },
+        {
+          "v": 3,
+          "text": "He brings peoples under us\nand nations beneath our feet."
+        },
+        {
+          "v": 4,
+          "text": "He chooses our inheritance for us,\nthe pride of Jacob, whom he loves.\nSelah{b}"
+        },
+        {
+          "v": 5,
+          "text": "God has gone up amid shouts;\nYahweh has gone up to the sound of the ram’s horn."
+        },
+        {
+          "v": 6,
+          "text": "Make music to God, make music!\nMake music to our king, make music!"
+        },
+        {
+          "v": 7,
+          "text": "For God is king of all the earth;\nsing a song with understanding.{c}"
+        },
+        {
+          "v": 8,
+          "text": "God reigns over the nations;\nGod sits on his holy throne."
+        },
+        {
+          "v": 9,
+          "text": "The leaders of the peoples have gathered as the people of Abraham’s God.\nThe shields of the earth belong to God;\nhe is exalted high above all.{d}"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "47 title",
+          "text": "WLC 47:1 is a standalone heading; verses 2–10 map to reader 47:1–9."
+        },
+        {
+          "m": "b",
+          "ref": "47:4",
+          "text": "The ‘pride of Jacob’ describes the inheritance; Selah is a performance marking of uncertain meaning."
+        },
+        {
+          "m": "c",
+          "ref": "47:7",
+          "text": "The Hebrew word maskil can indicate an instructive or skillful song; it can also be taken adverbially, ‘with understanding.’"
+        },
+        {
+          "m": "d",
+          "ref": "47:9",
+          "text": "The Hebrew can be understood as gathering ‘as the people’ of Abraham’s God; another reading is ‘with the people.’ ‘Shields’ may refer figuratively to rulers or protectors."
+        }
+      ],
+      "title": "For the music leader. Of the sons of Korah. A psalm.{a}",
+      "subheads": {
+        "1": "Clap for the King",
+        "5": "God Is on His Throne"
+      }
+    },
+    {
+      "n": 48,
+      "paras": [
+        1,
+        4,
+        9,
+        12
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Great is Yahweh, and greatly to be praised,\nin the city of our God, on his holy mountain."
+        },
+        {
+          "v": 2,
+          "text": "Beautiful in height and the joy of all the earth is Mount Zion,\nin the far reaches of the north, the city of the great king.{b}"
+        },
+        {
+          "v": 3,
+          "text": "Within her palaces\nGod has made himself known as a fortress."
+        },
+        {
+          "v": 4,
+          "text": "Look, the kings gathered\nand moved forward together."
+        },
+        {
+          "v": 5,
+          "text": "They saw it and stood amazed;\nterrified, they rushed away."
+        },
+        {
+          "v": 6,
+          "text": "Trembling seized them there,\npain like that of a woman giving birth."
+        },
+        {
+          "v": 7,
+          "text": "With an east wind\nyou shatter the ships of Tarshish."
+        },
+        {
+          "v": 8,
+          "text": "What we heard about, we have now seen in the city of Yahweh of armies,\nin the city of our God.\nGod will establish her forever.\nSelah{c}"
+        },
+        {
+          "v": 9,
+          "text": "We have pondered your faithful love, God,\nin the midst of your temple."
+        },
+        {
+          "v": 10,
+          "text": "As far as your name reaches, God, so does your praise, to the ends of the earth.\nYour right hand is full of righteousness."
+        },
+        {
+          "v": 11,
+          "text": "Let Mount Zion be glad and the daughters of Judah rejoice\nbecause of your judgments.{d}"
+        },
+        {
+          "v": 12,
+          "text": "Walk around Zion and circle her;\ncount her towers."
+        },
+        {
+          "v": 13,
+          "text": "Take careful note of her rampart and inspect her palaces,\nso that you can tell the next generation:"
+        },
+        {
+          "v": 14,
+          "text": "“This is God, our God forever and ever.\nHe will lead us to the very point of death.”{e}"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "48 title",
+          "text": "WLC 48:1 is a standalone heading; verses 2–15 map to reader 48:1–14."
+        },
+        {
+          "m": "b",
+          "ref": "48:2",
+          "text": "The phrase ‘far reaches of the north’ may evoke Zaphon, a northern mountain associated with divine kingship; the Hebrew applies the description to Zion."
+        },
+        {
+          "m": "c",
+          "ref": "48:8",
+          "text": "Selah is a Hebrew performance marking of uncertain meaning."
+        },
+        {
+          "m": "d",
+          "ref": "48:11",
+          "text": "‘Daughters of Judah’ may mean its towns and communities."
+        },
+        {
+          "m": "e",
+          "ref": "48:14",
+          "text": "The final Hebrew phrase is written as ‘upon/to death’ in the WLC. Its force is debated; this reading leaves the death reference in the psalm rather than moving it to the next heading."
+        }
+      ],
+      "title": "A song. A psalm of the sons of Korah.{a}",
+      "subheads": {
+        "1": "The City of the Great King",
+        "4": "Kings Ran Away",
+        "9": "We Thought About Your Faithful Love",
+        "12": "Walk Around Zion"
+      }
+    },
+    {
+      "n": 49,
+      "paras": [
+        1,
+        5,
+        10,
+        13,
+        16
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Hear this, all you peoples!\nListen, everyone who inhabits the world,"
+        },
+        {
+          "v": 2,
+          "text": "ordinary people and people of standing alike,\nrich and poor together."
+        },
+        {
+          "v": 3,
+          "text": "Wisdom will come from my mouth;\nwhat I ponder in my heart will give insight."
+        },
+        {
+          "v": 4,
+          "text": "I will listen closely to a proverb\nand unfold my riddle to the sound of the lyre."
+        },
+        {
+          "v": 5,
+          "text": "Why should I be afraid in troubled days,\nwhen the wrongdoing of those at my heels closes in on me?{b}"
+        },
+        {
+          "v": 6,
+          "text": "They trust in their wealth\nand boast of all their riches."
+        },
+        {
+          "v": 7,
+          "text": "No one can buy back a brother’s life\nor give God the ransom for him.{c}"
+        },
+        {
+          "v": 8,
+          "text": "The price of buying back their life is too high;\none must give up the attempt forever,"
+        },
+        {
+          "v": 9,
+          "text": "if the hope is to live on without end\nand never see the pit."
+        },
+        {
+          "v": 10,
+          "text": "See how the wise die; fools and the senseless perish too.\nThey leave their riches to others."
+        },
+        {
+          "v": 11,
+          "text": "Inwardly they think their houses are forever, their dwellings for every generation,\nthey give their own names to lands.{d}"
+        },
+        {
+          "v": 12,
+          "text": "A person does not stay the night in splendor;\nlike beasts, people perish."
+        },
+        {
+          "v": 13,
+          "text": "This is the way of those who are so sure of themselves,\nand of those who come later and approve what they said.\nSelah{e}"
+        },
+        {
+          "v": 14,
+          "text": "Like sheep they are assigned to Sheol, with Death as their shepherd.\nThe upright will rule over them in the morning;\ntheir form will waste away in Sheol, far from its dwelling.{f}"
+        },
+        {
+          "v": 15,
+          "text": "But God will buy back my life from the grip of Sheol,\nfor he will take me to himself.\nSelah"
+        },
+        {
+          "v": 16,
+          "text": "Do not be afraid when someone grows rich\nand the splendor of their household increases."
+        },
+        {
+          "v": 17,
+          "text": "When they die, they take none of it;\ntheir splendor will not go down after them."
+        },
+        {
+          "v": 18,
+          "text": "Though they congratulate themselves while they live,\nand people praise you when you prosper,"
+        },
+        {
+          "v": 19,
+          "text": "they will join the generation of their ancestors,\nwho will never see light again.{g}"
+        },
+        {
+          "v": 20,
+          "text": "A person who lives in splendor but has no understanding\nis like the beasts that perish."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "49 title",
+          "text": "WLC 49:1 is a standalone heading; verses 2–21 map to reader 49:1–20."
+        },
+        {
+          "m": "b",
+          "ref": "49:5",
+          "text": "The Hebrew ‘wrongdoing of my heels’ is difficult. The rendering takes it as wrongdoing by people at the speaker’s heels."
+        },
+        {
+          "m": "c",
+          "ref": "49:7",
+          "text": "The WLC reads ‘brother.’ The psalm contrasts human inability to pay a life’s ransom with God’s rescue in verse 15."
+        },
+        {
+          "m": "d",
+          "ref": "49:11",
+          "text": "The WLC reads a word meaning ‘their inward part’ or ‘within them.’ The rendering takes it as their inward thought; reading ‘their graves’ involves a different Hebrew reading."
+        },
+        {
+          "m": "e",
+          "ref": "49:13",
+          "text": "The word rendered ‘sure of themselves’ can also suggest folly. Selah appears here and in verse 15."
+        },
+        {
+          "m": "f",
+          "ref": "49:14",
+          "text": "Sheol is the realm of the dead. The last Hebrew clause is difficult; it connects bodily form, wasting away and the loss of a dwelling."
+        },
+        {
+          "m": "g",
+          "ref": "49:19",
+          "text": "Hebrew shifts from a singular subject who goes to the ancestors to a plural ‘they will not see light.’"
+        }
+      ],
+      "title": "For the music leader. Of the sons of Korah. A psalm.{a}",
+      "subheads": {
+        "1": "A Message for Everyone",
+        "5": "Money Cannot Buy a Life",
+        "10": "Even the Wise Die",
+        "13": "Like Sheep to the Grave",
+        "16": "Do Not Fear the Rich"
+      }
+    },
+    {
+      "n": 50,
+      "paras": [
+        1,
+        3,
+        7,
+        16,
+        22
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "The Mighty One, God, Yahweh, has spoken and called to the earth\nfrom where the sun rises to where it sets.{b}"
+        },
+        {
+          "v": 2,
+          "text": "From Zion, the perfection of beauty,\nGod has shone forth."
+        },
+        {
+          "v": 3,
+          "text": "May our God come and not keep silent!\nFire devours before him, and around him a storm rages."
+        },
+        {
+          "v": 4,
+          "text": "He calls to the heavens above and to the earth\nso that he may judge his people."
+        },
+        {
+          "v": 5,
+          "text": "“Gather to me those faithful to me,\nthose who made a covenant with me through sacrifice.”"
+        },
+        {
+          "v": 6,
+          "text": "The heavens proclaim his righteousness,\nbecause God himself is judge.\nSelah{c}"
+        },
+        {
+          "v": 7,
+          "text": "“Listen, my people, and I will speak. Israel, I will testify against you.\nI am God, your God."
+        },
+        {
+          "v": 8,
+          "text": "I do not rebuke you for your sacrifices;\nyour burnt offerings are always before me."
+        },
+        {
+          "v": 9,
+          "text": "I will not take a bull from your household\nor male goats from your pens."
+        },
+        {
+          "v": 10,
+          "text": "For every creature of the forest is mine,\nand the cattle on a thousand hills."
+        },
+        {
+          "v": 11,
+          "text": "I know every bird in the mountains,\nand the creatures that move in the fields are mine."
+        },
+        {
+          "v": 12,
+          "text": "If I were hungry, I would not tell you,\nfor the world and everything that fills it belong to me."
+        },
+        {
+          "v": 13,
+          "text": "Do I eat the flesh of bulls\nor drink the blood of male goats?"
+        },
+        {
+          "v": 14,
+          "text": "Offer thanksgiving to God as a sacrifice\nand fulfill your vows to the Most High."
+        },
+        {
+          "v": 15,
+          "text": "Call on me in the day of trouble;\nI will deliver you, and you will honor me.”"
+        },
+        {
+          "v": 16,
+          "text": "But to the wicked God says, “What right have you to recite my statutes\nand take my covenant on your lips?"
+        },
+        {
+          "v": 17,
+          "text": "You hate correction\nand throw my words behind you."
+        },
+        {
+          "v": 18,
+          "text": "When you see a thief, you make common cause with him;\nyou take your share with adulterers."
+        },
+        {
+          "v": 19,
+          "text": "You give your mouth free rein for evil,\nand your tongue fastens itself to deceit."
+        },
+        {
+          "v": 20,
+          "text": "You sit and speak against your own brother;\nyou slander your mother’s own son."
+        },
+        {
+          "v": 21,
+          "text": "You did these things and I kept silent. You thought I was just like you.\nBut I will rebuke you and lay it all before your eyes."
+        },
+        {
+          "v": 22,
+          "text": "Consider this, you who forget God,\nor I will tear you apart and no one will rescue you."
+        },
+        {
+          "v": 23,
+          "text": "Whoever offers thanksgiving honors me.\nTo the one who sets their way in order I will show the salvation of God.”{d}"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "50 title",
+          "text": "WLC 50:1 contains both the superscription and the opening numbered verse. The superscription is not repeated in reader 50:1."
+        },
+        {
+          "m": "b",
+          "ref": "50:1",
+          "text": "The Hebrew opens with three divine designations in succession: El, Elohim, Yahweh."
+        },
+        {
+          "m": "c",
+          "ref": "50:6",
+          "text": "Selah is a Hebrew performance marking of uncertain meaning."
+        },
+        {
+          "m": "d",
+          "ref": "50:23",
+          "text": "Hebrew ‘and the one setting a way.’ The text does not spell out what setting the way right consists of."
+        }
+      ],
+      "title": "A psalm of Asaph.{a}",
+      "subheads": {
+        "1": "God Calls the Earth to Court",
+        "7": "What God Really Wants",
+        "16": "A Warning to the Wicked"
+      }
+    }
+  ]
+}
