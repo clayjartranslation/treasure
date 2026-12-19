@@ -2,7 +2,7 @@
  "id": "psalms",
  "name": "Psalms",
  "division": "Old Testament",
- "sourceNote": "Psalms reader 1–75: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 1194 Hebrew records are represented in 1142 stable numbered reader verses and 69 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. WLC 37:1 splits into a title and reader verse 1. WLC 36:1 and 38:1–40:1 (the first record of each of Psalms 38–40) are standalone titles. Psalms 41, 42, 44 and 45 have standalone WLC titles; Psalm 43 remains a separate untitled psalm. Psalm 41 ends Book One. Psalm 42 retains the reader’s Book Two heading separately from the WLC superscription. Psalms 46–49 have standalone WLC titles; WLC 50:1 is split into its title and reader verse 1. WLC Psalms 51, 52 and 54 have two source records in each superscription; Psalms 53 and 55 have one. WLC Psalms 56–59 use one source record in each superscription, and Psalm 60 uses two. The first WLC record of each Psalm 61–65 is a standalone title. WLC 66:1 divides into the title and reader verse 1; the first WLC record of each of Psalms 67–70 is a standalone title. Psalm 71 is untitled; WLC 72:1, 73:1 and 74:1 split into titles and reader verse 1. WLC 75:1 is a standalone title. Psalm 72:18–20 retains the numbered doxology and postscript, and the Book Three display heading at Psalm 73 remains separate from its Hebrew title. The source workflow for reader chapters 76–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Psalms reader 1–80: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 1333 Hebrew records are represented in 1278 stable numbered reader verses and 74 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. WLC 37:1 splits into a title and reader verse 1. WLC 36:1 and 38:1–40:1 (the first record of each of Psalms 38–40) are standalone titles. Psalms 41, 42, 44 and 45 have standalone WLC titles; Psalm 43 remains a separate untitled psalm. Psalm 41 ends Book One. Psalm 42 retains the reader’s Book Two heading separately from the WLC superscription. Psalms 46–49 have standalone WLC titles; WLC 50:1 is split into its title and reader verse 1. WLC Psalms 51, 52 and 54 have two source records in each superscription; Psalms 53 and 55 have one. WLC Psalms 56–59 use one source record in each superscription, and Psalm 60 uses two. The first WLC record of each Psalm 61–65 is a standalone title. WLC 66:1 divides into the title and reader verse 1; the first WLC record of each of Psalms 67–70 is a standalone title. Psalm 71 is untitled; WLC 72:1, 73:1 and 74:1 split into titles and reader verse 1. WLC 75:1 is a standalone title. Psalm 72:18–20 retains the numbered doxology and postscript, and the Book Three display heading at Psalm 73 remains separate from its Hebrew title. WLC Psalms 76, 77 and 80 have standalone title records; WLC 78:1 and 79:1 split into title and reader verse 1. The source workflow for reader chapters 81–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -938,6 +938,73 @@
    {
     "source": "75:2–11",
     "reader": "75:1–10",
+    "verseOffset": -1
+   },
+   {
+    "source": "76:1",
+    "reader": "76:intro",
+    "field": "title",
+    "position": "before reader 76:1"
+   },
+   {
+    "source": "76:2–13",
+    "reader": "76:1–12",
+    "verseOffset": -1
+   },
+   {
+    "source": "77:1",
+    "reader": "77:intro",
+    "field": "title",
+    "position": "before reader 77:1"
+   },
+   {
+    "source": "77:2–21",
+    "reader": "77:1–20",
+    "verseOffset": -1
+   },
+   {
+    "source": "78:1",
+    "reader": "78:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 78:1"
+   },
+   {
+    "source": "78:1",
+    "reader": "78:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "78:2–72",
+    "reader": "78:2–72",
+    "verseOffset": 0
+   },
+   {
+    "source": "79:1",
+    "reader": "79:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 79:1"
+   },
+   {
+    "source": "79:1",
+    "reader": "79:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "79:2–13",
+    "reader": "79:2–13",
+    "verseOffset": 0
+   },
+   {
+    "source": "80:1",
+    "reader": "80:intro",
+    "field": "title",
+    "position": "before reader 80:1"
+   },
+   {
+    "source": "80:2–20",
+    "reader": "80:1–19",
     "verseOffset": -1
    }
   ]
@@ -8730,76 +8797,76 @@
    "verses": [
     {
      "v": 1,
-     "text": "God is known in Judah.\nHis name is great in Israel."
+     "text": "God is known in Judah;\nhis name is great in Israel."
     },
     {
      "v": 2,
-     "text": "His tent{a} is set up in Salem.{b}\nHis den is in Zion."
+     "text": "In Salem is his shelter,\nand in Zion his dwelling."
     },
     {
      "v": 3,
-     "text": "There he snapped the blazing arrows,\nthe shield, the sword, and all the gear of war.\nSelah"
+     "text": "There he broke the bow’s flaming shafts,\nthe shield, the sword, and the weapons of war.\nSelah{b}"
     },
     {
      "v": 4,
-     "text": "You shine,\nmore glorious than the mountains full of prey.{c}"
+     "text": "You shine with light, majestic\nabove the mountains of prey.{c}"
     },
     {
      "v": 5,
-     "text": "The brave were robbed of their loot.\nThey sank into sleep.\nNone of the soldiers could lift a hand."
+     "text": "The stouthearted were stripped of their spoils; they sank into sleep.\nNone of those fighting men could use their hands."
     },
     {
      "v": 6,
-     "text": "At your shout, God of Jacob,\nboth chariot and horse froze."
+     "text": "At your rebuke, God of Jacob,\nchariot and horse fell into a deep sleep."
     },
     {
      "v": 7,
-     "text": "You are the one to be feared.\nOnce you are angry, who can hold their ground before you?"
+     "text": "You, you are the one to be feared!\nWho can stand before you once your anger rises?"
     },
     {
      "v": 8,
-     "text": "From heaven you gave your verdict.\nThe earth was afraid and went quiet"
+     "text": "From heaven you announced judgment;\nthe earth grew afraid and fell still"
     },
     {
      "v": 9,
-     "text": "when God stood up to judge,\nto rescue all the humble people of the earth.\nSelah"
+     "text": "when God rose to give judgment,\nto save all the lowly of the earth.\nSelah"
     },
     {
      "v": 10,
-     "text": "Even human rage will bring you praise.\nWhat is left of the rage, you will wear like a belt.{d}"
+     "text": "Even human wrath will bring you praise;\nyou will gird yourself with the wrath that remains.{d}"
     },
     {
      "v": 11,
-     "text": "Make your promises to Yahweh your God, and keep them.\nEveryone near him should carry gifts to the Awesome One."
+     "text": "Make vows to Yahweh your God and fulfill them;\nlet everyone around him bring gifts to the one who inspires awe."
     },
     {
      "v": 12,
-     "text": "He cuts short the lives of rulers.\nThe kings of the earth tremble before him."
+     "text": "He cuts down the spirit of rulers;\nthe kings of the earth stand in dread of him."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "76:2",
-     "text": "Or “his hut.” The picture is a lion’s thicket."
+     "ref": "76 title",
+     "text": "WLC 76:1 is the superscription; WLC 76:2–13 maps to reader 76:1–12. No particular stringed instrument is named."
     },
     {
      "m": "b",
-     "ref": "76:2",
-     "text": "Salem is an old name for Jerusalem. Compare Genesis 14:18."
+     "ref": "76:3",
+     "text": "Selah is a Hebrew performance marking of uncertain meaning, appearing here and in verse 9."
     },
     {
      "m": "c",
      "ref": "76:4",
-     "text": "The Hebrew says “mountains of prey.” The Septuagint says “everlasting mountains.”"
+     "text": "The Hebrew says ‘mountains of prey.’ The comparison can picture mountainous hunting grounds or mountains laden with spoil; the source does not identify them."
     },
     {
      "m": "d",
      "ref": "76:10",
-     "text": "The meaning of the Hebrew is uncertain."
+     "text": "The second clause literally says ‘the remainder of wrath you gird on’; the source does not specify whose wrath remains or explain the image."
     }
    ],
-   "title": "For the music director, with stringed instruments. A psalm of Asaph. A song.",
+   "title": "For the music leader, with stringed instruments. A psalm of Asaph. A song.{a}",
    "subheads": {
     "1": "God in Zion",
     "4": "Too Mighty to Stand Against",
@@ -8819,103 +8886,113 @@
    "verses": [
     {
      "v": 1,
-     "text": "I lift my voice to God and shout.\nI lift my voice to God, so he will hear me."
+     "text": "I cry out loud to God;\nI raise my voice to God, and he gives me his ear."
     },
     {
      "v": 2,
-     "text": "In my day of trouble I searched for the Lord.\nAt night I held out my hand and never tired.\nMy soul would not be comforted."
+     "text": "On my day of distress I sought my Lord. At night my hand stayed stretched out without ceasing;\nmy soul refused to be comforted.{b}"
     },
     {
      "v": 3,
-     "text": "I think of God and I groan.\nI wonder, and my spirit grows faint.\nSelah"
+     "text": "I remember God and groan;\nI ponder, and my spirit grows faint.\nSelah{c}"
     },
     {
      "v": 4,
-     "text": "You keep my eyes from closing.\nI am too upset to speak."
+     "text": "You have held my eyelids open;\nI am so troubled I cannot speak."
     },
     {
      "v": 5,
-     "text": "I think about days long ago,\nyears from ages past."
+     "text": "I consider the days long past,\nthe years of ages gone by."
     },
     {
      "v": 6,
-     "text": "I remember my songs in the night.\nI talk with my heart,\nand my spirit searches for answers:"
+     "text": "At night I remember my song;\nI reflect within my heart, and my spirit searches."
     },
     {
      "v": 7,
-     "text": "“Will the Lord reject us forever?\nWill he never be kind again?"
+     "text": "Will my Lord reject me forever?\nWill he never show favor again?"
     },
     {
      "v": 8,
-     "text": "Has his faithful love ended for good?\nHas his promise failed for all time?"
+     "text": "Has his faithful love run out forever?\nHas his promise come to an end for all generations?"
     },
     {
      "v": 9,
-     "text": "Has God forgotten how to be kind?\nHas his anger shut off his tenderness?”\nSelah"
+     "text": "Has God forgotten to be gracious?\nHas anger made him shut up his compassion?\nSelah"
     },
     {
      "v": 10,
-     "text": "Then I said, “This is what hurts me:\nthe right hand of the Most High has changed.”{b}"
+     "text": "Then I said, “This is my grief:\nthe right hand of the Most High has changed.”{d}"
     },
     {
      "v": 11,
-     "text": "I will recall the deeds of Yah.{c}\nYes, I will remember your wonders from long ago."
+     "text": "I will remember the deeds of Yah;\nyes, I will remember your wonder from long ago."
     },
     {
      "v": 12,
-     "text": "I will go over everything you have done\nand think about your mighty acts."
+     "text": "I will reflect on everything you have done\nand ponder your deeds."
     },
     {
      "v": 13,
-     "text": "God, your way is holy.\nIs any god as great as ours?"
+     "text": "God, your way is holy;\nwhat god is as great as our God?{e}"
     },
     {
      "v": 14,
-     "text": "You are the God who does wonders.\nYou showed your power among the peoples."
+     "text": "You are the God who does wonders;\nyou made your strength known among the peoples."
     },
     {
      "v": 15,
-     "text": "With your strong arm you bought your people back,\nthe children of Jacob and Joseph.\nSelah"
+     "text": "With your arm you redeemed your people,\nthe descendants of Jacob and Joseph.\nSelah"
     },
     {
      "v": 16,
-     "text": "The waters saw you, God.\nThe waters saw you and twisted in fear.\nEven the deep places shook."
+     "text": "The waters saw you, God; the waters saw you and writhed;\neven the deep waters trembled."
     },
     {
      "v": 17,
-     "text": "The clouds poured out rain.\nThe skies rumbled with thunder.\nYour arrows flashed in every direction."
+     "text": "Clouds poured down water and the skies gave voice;\nyour arrows went flashing about."
     },
     {
      "v": 18,
-     "text": "Your thunder rolled in the whirlwind.\nLightning lit up the world.\nThe earth shook and trembled."
+     "text": "Your thunder resounded in the whirlwind; lightning lit up the world,\nand the earth shook and trembled."
     },
     {
      "v": 19,
-     "text": "Your road ran through the sea,\nyour path through the mighty waters,\nbut no one saw your footprints."
+     "text": "Your road ran through the sea, your path through mighty waters,\nbut no one could trace your footsteps."
     },
     {
      "v": 20,
-     "text": "Moses and Aaron were your hands,\nand you led your people like a flock."
+     "text": "You led your people like a flock\nby the hand of Moses and Aaron."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "77 title",
-     "text": "Some Hebrew copies spell the name differently. Compare Psalms 39 and 62."
+     "text": "WLC 77:1 is the superscription; WLC 77:2–21 maps to reader 77:1–20. Jeduthun follows the WLC reading tradition; his role is not explicit."
     },
     {
      "m": "b",
-     "ref": "77:10",
-     "text": "Or “I will appeal to the years of the right hand of the Most High.” The Hebrew is uncertain."
+     "ref": "77:2",
+     "text": "The Hebrew uses an unusual verb for the hand remaining extended or poured out in the night; the context suggests prayer."
     },
     {
      "m": "c",
-     "ref": "77:11",
-     "text": "Yah is the short form of the name Yahweh. Some Hebrew copies read “I will recall the deeds of Yah.”"
+     "ref": "77:3",
+     "text": "Selah is a Hebrew performance marking of uncertain meaning, appearing here and in reader verses 9 and 15."
+    },
+    {
+     "m": "d",
+     "ref": "77:10",
+     "text": "This Hebrew line is difficult. ‘Changed’ follows one reading of shenot; it can also be read as ‘years,’ referring to the years of the Most High’s right hand."
+    },
+    {
+     "m": "e",
+     "ref": "77:13",
+     "text": "The Hebrew phrase can mean ‘in holiness’ or ‘in the sanctuary.’"
     }
    ],
-   "title": "For the music director, for Jeduthun.{a} By Asaph. A psalm.",
+   "title": "For the music leader, according to Jeduthun. Of Asaph. A psalm.{a}",
    "subheads": {
     "1": "Awake at Night",
     "4": "Has God Forgotten Me?",
@@ -8940,366 +9017,341 @@
    "verses": [
     {
      "v": 1,
-     "text": "My people, listen to my teaching.{b}\nPay close attention to my words."
+     "text": "Pay attention, my people, to my instruction;\nbend your ears to what I say."
     },
     {
      "v": 2,
-     "text": "My mouth will open with a story.\nI will pour out puzzles from long ago,{c}"
+     "text": "I will open my mouth to tell a parable;\nI will bring out riddles from long ago,"
     },
     {
      "v": 3,
-     "text": "things we have heard and learned,\nwhich our ancestors told us."
+     "text": "things we have heard and learned,\nthings our ancestors told us."
     },
     {
      "v": 4,
-     "text": "We will not hide them from their children.\nWe will tell the next generation\nabout Yahweh’s praiseworthy deeds and his power,\nand the wonders he did."
+     "text": "We will not hide them from their children. To the generation to come\nwe will recount Yahweh’s praiseworthy deeds,\nhis might and the wonders he has done."
     },
     {
      "v": 5,
-     "text": "He set up a reminder in Jacob\nand made a law for Israel.\nHe ordered our ancestors\nto pass it on to their children,"
+     "text": "He established a testimony in Jacob and set instruction in Israel,\nwhich he commanded our ancestors to make known to their children,"
     },
     {
      "v": 6,
-     "text": "so that the generation after them would know it,\nthe children still to be born,\nand these in turn would pass it to theirs."
+     "text": "so that the next generation would know, children not yet born,\nwho in turn would arise and tell their own children."
     },
     {
      "v": 7,
-     "text": "Then they would put their hope in God,\nand not forget what God has done.\nThey would keep his commands."
+     "text": "Then they would place their confidence in God,\nnot forget what God had done, and keep his commandments."
     },
     {
      "v": 8,
-     "text": "They would not copy their ancestors,\na stubborn people who would not listen,\npeople whose hearts were not steady,\nwhose spirits were not loyal to God."
+     "text": "They would not be like their ancestors, a stubborn and defiant generation,\nwhose hearts were not steady and whose spirits were not faithful to God."
     },
     {
      "v": 9,
-     "text": "The men of Ephraim carried bows and were armed{d},\nbut on the day of battle they turned and fled."
+     "text": "The Ephraimites, armed and equipped with bows,\nturned back on the day of battle.{b}"
     },
     {
      "v": 10,
-     "text": "They did not honor God’s agreement,\nand they refused to live by his law."
+     "text": "They did not keep God’s covenant\nand refused to walk in his instruction."
     },
     {
      "v": 11,
-     "text": "They forgot what he had done,\nand the wonders he had shown them."
+     "text": "They forgot what he had done\nand the wonders he had shown them."
     },
     {
      "v": 12,
-     "text": "While their ancestors watched, he did wonders\nin Egypt’s land, on the plain of Zoan.{e}"
+     "text": "He worked a wonder in front of their ancestors\nin the land of Egypt, in the fields of Zoan."
     },
     {
      "v": 13,
-     "text": "He cut the sea in two and walked them across.\nThe water piled up like a wall."
+     "text": "He split the sea and brought them through;\nhe made the waters stand like a heap."
     },
     {
      "v": 14,
-     "text": "In the daytime he led them with a cloud.\nAll night long he led them with firelight."
+     "text": "He guided them with a cloud by day,\nand all night long with the light of fire."
     },
     {
      "v": 15,
-     "text": "He split rocks in the desert\nand gave them water as if from the deep sea."
+     "text": "He split rocks in the wilderness\nand gave them water to drink as plentiful as the deep."
     },
     {
      "v": 16,
-     "text": "Streams came pouring from a cliff,\nand water ran down like rivers."
+     "text": "He brought streams out of the crag\nand made water flow down like rivers."
     },
     {
      "v": 17,
-     "text": "But they went on sinning against him,\nrebelling in the desert against the Most High."
+     "text": "Still they kept sinning against him,\nrebelling against the Most High in that dry land."
     },
     {
      "v": 18,
-     "text": "Inside they tested God\nby insisting on the food they wanted."
+     "text": "In their hearts they put God to the test\nby demanding food for their appetites."
     },
     {
      "v": 19,
-     "text": "They talked against God. They said,\n“Can God set a table in the desert?"
+     "text": "They spoke against God, asking,\n“Can God set a table in the wilderness?"
     },
     {
      "v": 20,
-     "text": "Yes, he hit the rock, and water gushed out.\nStreams poured down.\nBut can he give bread as well?\nCan he supply meat to his people?”"
+     "text": "Look, he hit the rock and water gushed out; streams flooded down.\nBut can he give bread too? Can he provide meat for his people?”"
     },
     {
      "v": 21,
-     "text": "When Yahweh heard this, he was angry.\nA fire blazed against Jacob,\nand his anger flared against Israel,"
+     "text": "So Yahweh heard and was furious; fire flared up against Jacob,\nand anger rose against Israel,"
     },
     {
      "v": 22,
-     "text": "They did not believe God,\nand they did not rely on him to save them."
+     "text": "because they did not believe God\nor trust in his saving help."
     },
     {
      "v": 23,
-     "text": "Still, he gave an order to the clouds above\nand opened the doors of heaven."
+     "text": "Yet he commanded the skies above\nand opened the doors of heaven."
     },
     {
      "v": 24,
-     "text": "He rained down manna for them to eat\nand gave them grain from heaven."
+     "text": "He rained manna down for them to eat\nand gave them grain from heaven."
     },
     {
      "v": 25,
-     "text": "People ate angels’ bread.{f}\nHe sent more food than they could finish."
+     "text": "Human beings ate the bread of the mighty;\nhe sent them food until they had their fill.{c}"
     },
     {
      "v": 26,
-     "text": "He stirred up the east wind in the sky\nand drove the south wind with his power."
+     "text": "He made the east wind move through the heavens\nand drove the south wind by his power."
     },
     {
      "v": 27,
-     "text": "He rained meat on them like dust,\nand birds like the sand of the sea."
+     "text": "He rained meat on them like dust,\nwinged birds as numerous as the sand of the seas."
     },
     {
      "v": 28,
-     "text": "He let them fall inside their camp,\nright beside their tents."
+     "text": "He made them fall within the camp,\nall around their dwellings."
     },
     {
      "v": 29,
-     "text": "They ate and ate until they were full,\nbecause he gave them what they craved."
+     "text": "They ate and had more than enough,\nfor he gave them what they craved."
     },
     {
      "v": 30,
-     "text": "But they had not yet given up their craving.\nMeat was still between their teeth"
+     "text": "Their craving had not left them;\nthe food was still in their mouths"
     },
     {
      "v": 31,
-     "text": "when God’s anger flared against them.\nHe killed the strongest of them\nand struck down Israel’s young men.{g}"
+     "text": "when God’s anger rose against them. He killed some of their strongest\nand brought down Israel’s young men."
     },
     {
      "v": 32,
-     "text": "Even so, they kept sinning.\nThey did not believe his wonders."
+     "text": "Despite all of this, they still sinned\nand would not believe in his wonders."
     },
     {
      "v": 33,
-     "text": "So he ended their days like a puff of air,\nand their years in sudden terror."
+     "text": "So he brought their days to an end in emptiness\nand their years in sudden terror."
     },
     {
      "v": 34,
-     "text": "Whenever he killed some, the rest looked for him.\nThey turned back and eagerly searched for God."
+     "text": "When he killed some of them, they sought him;\nthey turned back and sought God eagerly."
     },
     {
      "v": 35,
-     "text": "They remembered that God was their rock,\nand that God Most High was the one who bought them back."
+     "text": "They remembered that God was their rock\nand God Most High was their redeemer."
     },
     {
      "v": 36,
-     "text": "But they flattered him with their mouths\nand lied to him with their tongues."
+     "text": "But their mouths flattered him,\nand they lied to him with their tongues."
     },
     {
      "v": 37,
-     "text": "Their hearts were not firm toward him.\nThey did not stay true to his agreement."
+     "text": "Their hearts were not steady with him,\nand they were not faithful to his covenant."
     },
     {
      "v": 38,
-     "text": "Yet he was full of tenderness.\nHe forgave their guilt and did not destroy them.\nTime after time he held back his anger\nand refused to unleash all his fury."
+     "text": "Yet he was compassionate: he covered their guilt and did not destroy them.\nTime and again he held back his anger rather than rousing all his fury."
     },
     {
      "v": 39,
-     "text": "He recalled that they were only flesh,\na wind that blows past and never returns."
+     "text": "He remembered that they were flesh,\na passing breath that does not come back."
     },
     {
      "v": 40,
-     "text": "How many times they rebelled against him in the desert\nand made him sad in the wasteland!"
+     "text": "How often they rebelled against him in the wilderness\nand grieved him in the wasteland!"
     },
     {
      "v": 41,
-     "text": "Over and over they tested God\nand hurt{h} the Holy One of Israel."
+     "text": "Again and again they put God to the test\nand pained the Holy One of Israel.{d}"
     },
     {
      "v": 42,
-     "text": "They did not remember his power,\nor the day he bought them back from the enemy,"
+     "text": "They did not remember his hand of power\nor the day he ransomed them from the enemy,"
     },
     {
      "v": 43,
-     "text": "when he did his signs in Egypt\nand his wonders in the fields of Zoan."
+     "text": "when he set his signs in Egypt\nand his wonders in the fields of Zoan."
     },
     {
      "v": 44,
-     "text": "Their rivers became blood,\nand they could not drink from their streams."
+     "text": "He turned their Nile channels and streams to blood,\nso that they could not drink from them."
     },
     {
      "v": 45,
-     "text": "Swarms of flies came and ate them up.\nFrogs came and ruined them."
+     "text": "He sent swarms that consumed them\nand frogs that brought them ruin."
     },
     {
      "v": 46,
-     "text": "Their crops went to grasshoppers,\nand what they had worked for went to the locusts."
+     "text": "He gave their crops to the devouring locust\nand what they had worked for to the swarming locust.{e}"
     },
     {
      "v": 47,
-     "text": "Hail destroyed their vines,\nand frost destroyed their fig trees.{i}"
+     "text": "He destroyed their vines with hail\nand their sycamore figs with ice.{f}"
     },
     {
      "v": 48,
-     "text": "He gave their cattle to the hail,\nand their herds to lightning."
+     "text": "He handed their cattle over to hail\nand their herds to bolts of fire."
     },
     {
      "v": 49,
-     "text": "He let loose on them his burning anger,\nhis fury, rage, and trouble,\na team of messengers who bring disaster."
+     "text": "He unleashed his blazing anger against them, fury, indignation and distress,\na company of messengers bringing calamity.{g}"
     },
     {
      "v": 50,
-     "text": "He cleared a path for his anger.\nHe gave no rescue from death,\nbut handed their lives over to plague."
+     "text": "He made a path for his anger and did not spare their lives from death;\nhe gave their lives over to plague."
     },
     {
      "v": 51,
-     "text": "He struck down the oldest son in every Egyptian home,\nthe first of their strength, in the tents of Ham.{j}"
+     "text": "He struck every firstborn in Egypt,\nthe first of their strength in the tents of Ham."
     },
     {
      "v": 52,
-     "text": "Next he led out his own people like sheep\nand guided them through the desert like a flock."
+     "text": "But he led his people out like sheep\nand guided them like a flock in the wilderness."
     },
     {
      "v": 53,
-     "text": "He led them safely, with nothing to fear,\nwhile the sea closed over their enemies."
+     "text": "He guided them to safety and they were not afraid;\nthe sea covered their enemies."
     },
     {
      "v": 54,
-     "text": "He brought them to the edge of his holy land,\nto this mountain, which his right hand had won."
+     "text": "He brought them to his holy territory,\nto this mountain his right hand had acquired."
     },
     {
      "v": 55,
-     "text": "He drove nations out ahead of them.\nHe gave them their inheritance with a measuring line\nand settled the tribes of Israel in their tents."
+     "text": "He drove out nations before them and measured out an inheritance for them;\nhe settled the tribes of Israel in the others’ tents."
     },
     {
      "v": 56,
-     "text": "But they put God Most High to the test and fought against him.\nThey did not keep his reminders."
+     "text": "Yet they tested and defied God Most High\nand did not keep his testimonies."
     },
     {
      "v": 57,
-     "text": "They turned away and were as unfaithful as their ancestors.\nThey twisted like a warped bow."
+     "text": "They turned away and proved faithless like their ancestors;\nthey veered like a bow that would not shoot straight."
     },
     {
      "v": 58,
-     "text": "They made him angry with their hilltop altars.\nThey made him jealous with their carved idols."
+     "text": "Their high places provoked his anger;\ntheir carved images made him jealous."
     },
     {
      "v": 59,
-     "text": "When God heard it, he was furious.\nHe completely turned his back on Israel."
+     "text": "God heard and was furious;\nhe rejected Israel outright."
     },
     {
      "v": 60,
-     "text": "He gave up his home at Shiloh,{k}\nthe tent he had set up among people,"
+     "text": "He abandoned his dwelling at Shiloh,\nthe tent he had pitched among human beings."
     },
     {
      "v": 61,
-     "text": "and handed over his strength{l} to be captured,\nhis glory into enemy hands."
+     "text": "He handed his strength over into captivity\nand his splendor into an enemy’s hand.{h}"
     },
     {
      "v": 62,
-     "text": "He gave his people to the sword\nand was furious with those who were his own."
+     "text": "He handed his people over to the sword\nand was furious with his own inheritance."
     },
     {
      "v": 63,
-     "text": "Flames swallowed their young men,\nand no wedding songs were sung for their young women."
+     "text": "Fire consumed their young men,\nand their young women had no wedding songs."
     },
     {
      "v": 64,
-     "text": "Swords cut down their priests,\nand their widows could not cry.{m}"
+     "text": "Their priests fell by the sword,\nand their widows did not weep."
     },
     {
      "v": 65,
-     "text": "Then the Lord woke up like someone from sleep,\nlike a strong man shouting from too much wine."
+     "text": "Then my Lord awoke as someone waking from sleep,\nas a warrior shouting under the effect of wine.{i}"
     },
     {
      "v": 66,
-     "text": "He drove his enemies back.\nHe gave them shame that would last."
+     "text": "He struck his enemies and drove them back;\nhe put them to lasting shame."
     },
     {
      "v": 67,
-     "text": "He turned down Joseph’s tents\nand passed over the tribe of Ephraim."
+     "text": "He rejected Joseph’s tent\nand did not choose the tribe of Ephraim."
     },
     {
      "v": 68,
-     "text": "His pick was Judah,\nand beloved Mount Zion."
+     "text": "He chose the tribe of Judah,\nMount Zion, which he loved."
     },
     {
      "v": 69,
-     "text": "He built his holy place like the heights,{n}\nlike the earth, which he set up to last forever."
+     "text": "He built his sanctuary like the heights,\nlike the earth he had set on its foundations forever."
     },
     {
      "v": 70,
-     "text": "He picked out his servant David\nand took him from the sheep pens."
+     "text": "He chose his servant David\nand took him from the sheepfolds."
     },
     {
      "v": 71,
-     "text": "From following the nursing sheep he brought him\nto be shepherd of Jacob, his people,\nand of Israel, his own inheritance."
+     "text": "He brought him from following the nursing ewes\nto shepherd Jacob his people and Israel his inheritance."
     },
     {
      "v": 72,
-     "text": "David led them as a shepherd, with a heart of integrity,\nand guided them with skillful hands."
+     "text": "David shepherded them with an upright heart\nand guided them with skillful hands."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "78 title",
-     "text": "This is a long teaching psalm that tells Israel’s story from the exodus to David. Compare Psalms 105 and 106. Maskil is a word of uncertain meaning."
+     "text": "WLC 78:1 combines the heading and the opening verse. Maskil is an uncertain title term associated with understanding or instruction."
     },
     {
      "m": "b",
-     "ref": "78:1",
-     "text": "Hebrew torah, “teaching.”"
+     "ref": "78:9",
+     "text": "The Hebrew does not identify the particular battle. This historical recital retains the order and named details of the psalm without filling them in from other books."
     },
     {
      "m": "c",
-     "ref": "78:2",
-     "text": "Matthew 13:35 quotes this verse."
+     "ref": "78:25",
+     "text": "Hebrew calls this ‘bread of the mighty.’ It does not explicitly identify the mighty ones as angels."
     },
     {
      "m": "d",
-     "ref": "78:9",
-     "text": "Hebrew “armed ones, shooters of the bow.”"
+     "ref": "78:41",
+     "text": "The unusual Hebrew verb has been understood as causing pain or provoking; the line does not specify a different offense from the repeated testing."
     },
     {
      "m": "e",
-     "ref": "78:12",
-     "text": "Zoan is a city in the eastern Nile delta. It is also called Tanis."
+     "ref": "78:46",
+     "text": "The Hebrew uses two words for crop-devouring insects. Their precise species or stages are uncertain; both images are kept."
     },
     {
      "m": "f",
-     "ref": "78:25",
-     "text": "Or “the bread of angels,” as the Septuagint has it."
+     "ref": "78:47",
+     "text": "The word rendered ‘ice’ is rare and uncertain; alternatives include frost or another form of destructive precipitation. The first clause explicitly names hail."
     },
     {
      "m": "g",
-     "ref": "78:31",
-     "text": "Compare Numbers 11:31–34."
+     "ref": "78:49",
+     "text": "The Hebrew speaks of messengers associated with evils or calamities, without settling whether they are morally evil or sent to bring calamity."
     },
     {
      "m": "h",
-     "ref": "78:41",
-     "text": "Or “made angry” or “set limits on.” The meaning of the Hebrew word is uncertain."
+     "ref": "78:61",
+     "text": "‘His strength’ and ‘his splendor’ are the psalm’s expressions. In the Shiloh context they likely refer to the ark, which this verse does not expressly name."
     },
     {
      "m": "i",
-     "ref": "78:47",
-     "text": "The meaning of the Hebrew word is uncertain."
-    },
-    {
-     "m": "j",
-     "ref": "78:51",
-     "text": "Ham is a poetic name for Egypt. See Genesis 10:6."
-    },
-    {
-     "m": "k",
-     "ref": "78:60",
-     "text": "Compare 1 Samuel 4 and Jeremiah 7:12–14."
-    },
-    {
-     "m": "l",
-     "ref": "78:61",
-     "text": "This means the ark of the agreement. Compare Psalm 132:8."
-    },
-    {
-     "m": "m",
-     "ref": "78:64",
-     "text": "Compare 1 Samuel 4:11 and 4:19–22."
-    },
-    {
-     "m": "n",
-     "ref": "78:69",
-     "text": "Or “like the high heavens.”"
+     "ref": "78:65",
+     "text": "The comparison is to a waking sleeper and a warrior stirred by wine; it is figurative, not a claim that God literally slept or drank."
     }
    ],
-   "title": "A maskil by Asaph.{a}",
+   "title": "A maskil of Asaph.{a}",
    "subheads": {
     "1": "Lessons From the Past",
     "5": "Teach the Next Generation",
@@ -9323,75 +9375,75 @@
    "verses": [
     {
      "v": 1,
-     "text": "God, foreign nations have marched into the land that is yours.\nThey have made your holy temple unclean\nand left Jerusalem a pile of stones."
+     "text": "God, nations have invaded your inheritance. They have defiled your holy temple\nand left Jerusalem in heaps of rubble."
     },
     {
      "v": 2,
-     "text": "The bodies of your servants\nlie there as food for the birds of the sky,\nand the flesh of your faithful people feeds wild animals."
+     "text": "They gave the bodies of your servants as food to the birds of the sky\nand the flesh of your faithful ones to wild animals."
     },
     {
      "v": 3,
-     "text": "Their blood ran like water\nall around Jerusalem,\nand no one was left to bury them."
+     "text": "They poured out their blood like water around Jerusalem,\nwith no one to bury the dead."
     },
     {
      "v": 4,
-     "text": "Our neighbors look down on us.\nEveryone around us laughs and sneers."
+     "text": "We have become a disgrace to our neighbors,\nmocked and ridiculed by those around us."
     },
     {
      "v": 5,
-     "text": "How long, Yahweh? Will you stay angry for good?\nWill your jealous fury keep burning like a fire?"
+     "text": "How long, Yahweh? Will you be angry forever?\nWill your jealousy burn like fire?"
     },
     {
      "v": 6,
-     "text": "Pour your rage out on nations that have never known you,\non kingdoms that never pray to you by name."
+     "text": "Pour your wrath on the nations that do not know you\nand on the kingdoms that do not call on your name."
     },
     {
      "v": 7,
-     "text": "They have devoured Jacob\nand wrecked his home."
+     "text": "For they have devoured Jacob\nand left his home desolate.{b}"
     },
     {
      "v": 8,
-     "text": "Do not charge us with the guilt of our ancestors.{a}\nLet your tender love hurry to meet us,\nbecause we have sunk so low."
+     "text": "Do not hold the guilt of earlier generations against us.\nLet your compassion hurry to meet us, for we have been brought very low.{c}"
     },
     {
      "v": 9,
-     "text": "Help us, God who saves us,\nfor the honor of your name.\nRescue us and wipe away our sins\nfor your name’s sake."
+     "text": "Help us, God of our rescue, for the glory of your name.\nDeliver us and atone for our sins for your name’s sake."
     },
     {
      "v": 10,
-     "text": "Why should the nations ask,\n“Where is their God?”\nShow the nations, right in front of us,\nthat you pay back those who shed your servants’ blood."
+     "text": "Why should the nations say, “Where is their God?”\nIn our sight, let the nations see justice for the blood of your servants that was shed."
     },
     {
      "v": 11,
-     "text": "Let the sighs of the prisoners reach you.\nWith your great strength,\nkeep alive those who are marked for death.{b}"
+     "text": "Let the prisoners’ groans reach you;\nby the greatness of your arm, preserve those marked for death."
     },
     {
      "v": 12,
-     "text": "Pay our neighbors back seven times over,{c}\nfor the insults they hurled at you, Lord."
+     "text": "Pay our neighbors back sevenfold into their laps\nfor the insults they aimed at you, my Lord."
     },
     {
      "v": 13,
-     "text": "Then we, your people, the sheep of your pasture,\nwill thank you forever.\nFrom one generation to the next, we will tell your praise."
+     "text": "Then we, your people, the sheep of your pasture, will thank you forever;\nfrom one generation to the next we will tell of your praise."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "79:8",
-     "text": "Or “our own earlier wrongs.”"
+     "ref": "79 title",
+     "text": "WLC 79:1 combines the superscription with the opening verse."
     },
     {
      "m": "b",
-     "ref": "79:11",
-     "text": "Hebrew “the sons of death.”"
+     "ref": "79:7",
+     "text": "The Hebrew starts with a singular verb (‘he has devoured’) and then has a plural verb; the nations in verse 6 supply the collective sense here."
     },
     {
      "m": "c",
-     "ref": "79:12",
-     "text": "Hebrew “into their lap,” the fold of a robe used as a pocket."
+     "ref": "79:8",
+     "text": "The Hebrew can mean the guilt of those who came before or former acts of guilt. The prayer asks not to be charged with it."
     }
    ],
-   "title": "A psalm of Asaph.",
+   "title": "A psalm of Asaph.{a}",
    "subheads": {
     "1": "Foreigners in God’s Land",
     "5": "How Long, Yahweh?",
@@ -9412,114 +9464,119 @@
    "verses": [
     {
      "v": 1,
-     "text": "Shepherd of Israel, hear us,\nyou who lead Joseph as a flock.\nYou who sit on the throne above the winged guardians,{a} shine out"
+     "text": "Give ear, Shepherd of Israel, you who lead Joseph like a flock.\nShine forth, you who are enthroned upon the cherubim.{b}"
     },
     {
      "v": 2,
-     "text": "in front of Ephraim, Benjamin, and Manasseh.\nCall up your strength\nand come to save us."
+     "text": "Before Ephraim, Benjamin, and Manasseh, stir up your might\nand come to save us."
     },
     {
      "v": 3,
-     "text": "Bring us back, God.\nLet your face glow, and we will be rescued.{b}"
+     "text": "God, restore us;\nmake your face shine, so that we may be saved."
     },
     {
      "v": 4,
-     "text": "Yahweh, God of Armies,\nhow long will you be angry when your people pray?"
+     "text": "Yahweh, God of armies, how long will your anger smoke\nagainst the prayer of your people?"
     },
     {
      "v": 5,
-     "text": "You fed them bread made of tears\nand gave them tears to drink by the bowlful.{c}"
+     "text": "You fed them bread made of tears\nand gave them tears to drink by the full measure.{c}"
     },
     {
      "v": 6,
-     "text": "You let our neighbors fight over us,\nand our enemies laugh among themselves."
+     "text": "You have made us a bone of contention to our neighbors;\nour enemies mock us among themselves."
     },
     {
      "v": 7,
-     "text": "God of Armies, bring us back.\nLet your face glow, and we will be rescued."
+     "text": "God of armies, restore us;\nmake your face shine, so that we may be saved."
     },
     {
      "v": 8,
-     "text": "You pulled up a vine in Egypt.\nYou pushed out nations and planted it in their place."
+     "text": "You brought a vine out of Egypt;\nyou drove out nations and planted it."
     },
     {
      "v": 9,
-     "text": "You cleared the ground for it.\nIt sank deep roots and covered the land."
+     "text": "You cleared the ground before it;\nit took root and filled the land."
     },
     {
      "v": 10,
-     "text": "Its shade covered the mountains,\nand its branches covered the giant cedars.{d}"
+     "text": "Its shade covered the mountains,\nand its branches covered the mighty cedars.{d}"
     },
     {
      "v": 11,
-     "text": "It sent its branches to the Sea\nand its shoots to the River.{e}"
+     "text": "It sent its branches out as far as the sea\nand its shoots as far as the River."
     },
     {
      "v": 12,
-     "text": "Why did you knock down its walls,\nso that everyone walking by picks its fruit?"
+     "text": "Why did you break down its walls,\nso that everyone passing by can pluck from it?"
     },
     {
      "v": 13,
-     "text": "Wild pigs from the forest tear at it,\nand field animals graze on it."
+     "text": "A boar from the forest gnaws at it,\nand creatures of the field feed on it."
     },
     {
      "v": 14,
-     "text": "God of Armies, please return!\nLook down from heaven and notice.\nLook after this vine,"
+     "text": "God of armies, please turn back! Look down from heaven and see;\ncome and tend this vine,"
     },
     {
      "v": 15,
-     "text": "the root{f} that your own right hand set in the ground,\nthe young branch you made strong for yourself."
+     "text": "the stock your right hand planted\nand the son you made strong for yourself.{e}"
     },
     {
      "v": 16,
-     "text": "It has been chopped down and burned.\nMay they be destroyed when you frown at them."
+     "text": "It is burned with fire and cut down;\nat the rebuke of your face, they perish.{f}"
     },
     {
      "v": 17,
-     "text": "Put your hand on the man beside you,\nthe human being you made strong for yourself."
+     "text": "Let your hand rest on the man at your right hand,\non the human son you made strong for yourself."
     },
     {
      "v": 18,
-     "text": "After that we will not walk away from you.\nRevive us, and we will cry out your name."
+     "text": "Then we will not turn away from you;\ngive us life and we will call on your name."
     },
     {
      "v": 19,
-     "text": "Yahweh, God of Armies, bring us back.\nLet your face glow, and we will be rescued."
+     "text": "Yahweh, God of armies, restore us;\nmake your face shine, so that we may be saved.{g}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "80:1",
-     "text": "These are the winged figures over the ark of the agreement. Compare Exodus 25:18–22."
+     "ref": "80 title",
+     "text": "WLC 80:1 is the superscription; WLC 80:2–20 maps to reader 80:1–19. ‘Lilies’ is an uncertain musical direction. ‘A testimony’ may be part of that direction or a separate designation."
     },
     {
      "m": "b",
-     "ref": "80:3",
-     "text": "This chorus comes back, a little fuller each time, in verses 7 and 19."
+     "ref": "80:1",
+     "text": "Hebrew says ‘the one seated on the cherubim.’ That is throne imagery; the verse does not give a location."
     },
     {
      "m": "c",
      "ref": "80:5",
-     "text": "Hebrew shalish, “a third,” a measure of about a third of an ephah."
+     "text": "The Hebrew names a measure of uncertain size; ‘full measure’ retains the quantity image without inventing a unit conversion."
     },
     {
      "m": "d",
      "ref": "80:10",
-     "text": "Hebrew “the cedars of God.”"
+     "text": "Hebrew ‘cedars of God’ may emphasize enormous cedars. The text does not name their location."
     },
     {
      "m": "e",
-     "ref": "80:11",
-     "text": "The Sea is the Mediterranean, and the River is the Euphrates."
+     "ref": "80:15",
+     "text": "The Hebrew says ‘son’; within the vine imagery it may suggest a shoot, but verse 17 uses a related human expression. The wording retains the distinction."
     },
     {
      "m": "f",
-     "ref": "80:15",
-     "text": "The meaning of the Hebrew word is uncertain."
+     "ref": "80:16",
+     "text": "The first clauses describe the vine, then the Hebrew switches to plural ‘they perish.’ It does not make the plural referent explicit."
+    },
+    {
+     "m": "g",
+     "ref": "80:19",
+     "text": "The refrain retains its three Hebrew forms of address: ‘God’ at reader 80:3, ‘God of armies’ at 80:7, and ‘Yahweh, God of armies’ here."
     }
    ],
-   "title": "For the music director, to the tune “Lilies.” A reminder. By Asaph. A psalm.",
+   "title": "For the music leader. According to “Lilies.” A testimony. Of Asaph. A psalm.{a}",
    "subheads": {
     "1": "Shepherd of Israel",
     "3": "Bring Us Back",
