@@ -1,0 +1,420 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "ot",
+ "sourceNote": "Psalms 96–100: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. Raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2; Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. 48 Hebrew records map to 48 stable numbered verses; first records of Psalms 98 and 100 also contain separate once-only titles. Psalms 96, 97, 99 are untitled. No Selah. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "96:1–13",
+    "reader": "96:1–13",
+    "verseOffset": 0
+   },
+   {
+    "source": "97:1–12",
+    "reader": "97:1–12",
+    "verseOffset": 0
+   },
+   {
+    "source": "98:1",
+    "sourcePart": 1,
+    "reader": "98:intro",
+    "field": "title",
+    "position": "before reader 98:1"
+   },
+   {
+    "source": "98:1",
+    "sourcePart": 2,
+    "reader": "98:1"
+   },
+   {
+    "source": "98:2–9",
+    "reader": "98:2–9",
+    "verseOffset": 0
+   },
+   {
+    "source": "99:1–9",
+    "reader": "99:1–9",
+    "verseOffset": 0
+   },
+   {
+    "source": "100:1",
+    "sourcePart": 1,
+    "reader": "100:intro",
+    "field": "title",
+    "position": "before reader 100:1"
+   },
+   {
+    "source": "100:1",
+    "sourcePart": 2,
+    "reader": "100:1"
+   },
+   {
+    "source": "100:2–5",
+    "reader": "100:2–5",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 96,
+   "paras": [
+    1,
+    7,
+    10
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Sing Yahweh a song that is new;\nlet the whole earth sing to Yahweh."
+    },
+    {
+     "v": 2,
+     "text": "Sing to Yahweh and bless his name;\ntell the good news of his rescue day after day."
+    },
+    {
+     "v": 3,
+     "text": "Tell the nations of his glory;\ntell every people what wonders he has done."
+    },
+    {
+     "v": 4,
+     "text": "Yahweh is great and deserves the highest praise;\nhe is more to be feared than all the gods."
+    },
+    {
+     "v": 5,
+     "text": "All the gods of the peoples are worthless idols,\nbut Yahweh made the heavens."
+    },
+    {
+     "v": 6,
+     "text": "Splendor and majesty stand before him;\nstrength and beauty fill his sanctuary.{a}"
+    },
+    {
+     "v": 7,
+     "text": "Give Yahweh his due, you families of the peoples;\ngive him the honor due for his glory and strength."
+    },
+    {
+     "v": 8,
+     "text": "Give Yahweh the glory his name deserves;\ncarry an offering into his courtyards.{b}"
+    },
+    {
+     "v": 9,
+     "text": "Bow down to Yahweh in holy splendor;{c}\ntremble before him, all the earth."
+    },
+    {
+     "v": 10,
+     "text": "Say among the nations, “Yahweh reigns!”\nThe world stands firm; it will not totter.\nHe will judge the peoples fairly."
+    },
+    {
+     "v": 11,
+     "text": "Let the heavens be glad and the earth rejoice;\nlet the sea roar with all it holds."
+    },
+    {
+     "v": 12,
+     "text": "Let the field celebrate with everything in it;\nthen all the trees of the forest will sing for joy"
+    },
+    {
+     "v": 13,
+     "text": "before Yahweh, for he is coming.\nHe is coming to judge the earth;\nhe will judge the world rightly\nand the peoples with faithfulness.{d}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "96:6",
+     "text": "Psalm 96 says strength and beauty are in Yahweh’s sanctuary; the parallel in 1 Chronicles 16:27 speaks of strength and joy in his place."
+    },
+    {
+     "m": "b",
+     "ref": "96:8",
+     "text": "The Hebrew says to enter his courtyards; 1 Chronicles 16:29 says to come before him."
+    },
+    {
+     "m": "c",
+     "ref": "96:9",
+     "text": "The Hebrew phrase can also be read as ‘in holy attire’; this rendering leaves the source’s image of holy splendor open."
+    },
+    {
+     "m": "d",
+     "ref": "96:13",
+     "text": "The psalm repeats that Yahweh is coming and closes with righteousness and faithfulness. The parallel in 1 Chronicles 16:33 does not include these final lines."
+    }
+   ],
+   "subheads": {
+    "1": "A New Song",
+    "7": "Give Yahweh the Glory",
+    "10": "He Is Coming to Judge"
+   }
+  },
+  {
+   "n": 97,
+   "paras": [
+    1,
+    7,
+    10
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh reigns! Let the earth rejoice;\nlet the many coastlands be glad.{a}"
+    },
+    {
+     "v": 2,
+     "text": "Cloud and deep darkness surround him;\nrighteousness and justice are the footing of his throne."
+    },
+    {
+     "v": 3,
+     "text": "Fire goes before him\nand burns up his enemies all around."
+    },
+    {
+     "v": 4,
+     "text": "His lightning lit up the world;\nthe earth saw it and shook."
+    },
+    {
+     "v": 5,
+     "text": "Mountains melted like wax before Yahweh,\nbefore the Lord of all the earth."
+    },
+    {
+     "v": 6,
+     "text": "The heavens proclaimed his righteousness;\nall the peoples saw his glory."
+    },
+    {
+     "v": 7,
+     "text": "Let all who serve carved images be ashamed,\nall who boast in worthless idols.\nBow down to him, all you gods!{b}"
+    },
+    {
+     "v": 8,
+     "text": "Zion heard and was glad;\nthe daughters of Judah rejoiced\nbecause of your judgments, Yahweh.{c}"
+    },
+    {
+     "v": 9,
+     "text": "For you, Yahweh, are the Most High over all the earth,\nlifted far above all gods."
+    },
+    {
+     "v": 10,
+     "text": "You who love Yahweh, hate evil!\nHe guards the lives of his faithful ones;\nhe rescues them from the grip of the wicked."
+    },
+    {
+     "v": 11,
+     "text": "Light is sown for the righteous,\nand joy for those whose hearts are upright.{d}"
+    },
+    {
+     "v": 12,
+     "text": "Rejoice in Yahweh, you who are righteous;\ngive thanks as you remember his holy name.{e}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "97:1",
+     "text": "The Hebrew can refer to islands or to distant coastlands."
+    },
+    {
+     "m": "b",
+     "ref": "97:7",
+     "text": "The Hebrew has ‘gods’ here and in verse 9; verse 7 uses a different, dismissive word for the idols in its preceding line."
+    },
+    {
+     "m": "c",
+     "ref": "97:8",
+     "text": "‘Daughters of Judah’ is a poetic expression that can refer to the towns of Judah as well as evoke their people."
+    },
+    {
+     "m": "d",
+     "ref": "97:11",
+     "text": "The pinned Hebrew reads ‘light is sown.’ The planting image is retained."
+    },
+    {
+     "m": "e",
+     "ref": "97:12",
+     "text": "Literally ‘give thanks to the remembrance of his holiness’; this can refer to recalling or invoking his holy name."
+    }
+   ],
+   "subheads": {
+    "1": "Yahweh Is King",
+    "7": "Idols Are Shamed",
+    "10": "Light for the Good"
+   }
+  },
+  {
+   "n": 98,
+   "paras": [
+    1,
+    4,
+    7
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Sing a new song to Yahweh,\nfor he has done wonders.\nHis right hand and his holy arm\nhave won the victory for him.{a}"
+    },
+    {
+     "v": 2,
+     "text": "Yahweh has made his saving work known;\nhe has shown his righteousness before the eyes of the nations.{b}"
+    },
+    {
+     "v": 3,
+     "text": "He remembered his steadfast love and his faithfulness to the house of Israel;\nthe farthest reaches of the earth saw how our God saved."
+    },
+    {
+     "v": 4,
+     "text": "Raise a shout to Yahweh, all the earth!\nBreak out in joyful song and make music!"
+    },
+    {
+     "v": 5,
+     "text": "Make music to Yahweh with the lyre,\nwith the lyre and the sound of singing."
+    },
+    {
+     "v": 6,
+     "text": "With trumpets and the sound of the ram’s horn,\nshout before Yahweh the King!"
+    },
+    {
+     "v": 7,
+     "text": "Let the sea roar with all it holds;\nlet the world and all who live in it join in."
+    },
+    {
+     "v": 8,
+     "text": "Let the rivers clap their hands;\nlet the mountains sing for joy together"
+    },
+    {
+     "v": 9,
+     "text": "before Yahweh, for he is coming to judge the earth.\nHe will judge the world rightly\nand the peoples with fairness."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "98:1",
+     "text": "The Hebrew says his right hand and holy arm secured deliverance for him; victory is the sense in context."
+    },
+    {
+     "m": "b",
+     "ref": "98:2",
+     "text": "The Hebrew word can mean righteousness or justice. Here it is what Yahweh makes visible through his saving work."
+    }
+   ],
+   "title": "A psalm.",
+   "subheads": {
+    "1": "Yahweh Has Won",
+    "4": "Make Music for the King",
+    "7": "Let the Sea Roar"
+   }
+  },
+  {
+   "n": 99,
+   "paras": [
+    1,
+    6
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh reigns; let the peoples tremble!\nHe sits enthroned above the cherubim;{a}\nlet the earth shake!"
+    },
+    {
+     "v": 2,
+     "text": "Yahweh is great in Zion;\nhe is exalted over all peoples."
+    },
+    {
+     "v": 3,
+     "text": "Let them thank you for your great and awe-inspiring name:\nhe is holy!{b}"
+    },
+    {
+     "v": 4,
+     "text": "The King is strong and loves justice.\nYou established fairness;\nyou brought justice and righteousness to Jacob.{c}"
+    },
+    {
+     "v": 5,
+     "text": "Exalt Yahweh our God;\nbow down at his footstool.\nHe is holy!"
+    },
+    {
+     "v": 6,
+     "text": "Moses and Aaron were among his priests;\nSamuel was among those who called on his name.\nThey called to Yahweh, and he answered them."
+    },
+    {
+     "v": 7,
+     "text": "From a pillar of cloud he spoke to them;\nthey kept his testimonies and the statute he gave them."
+    },
+    {
+     "v": 8,
+     "text": "Yahweh our God, you answered them.\nYou were a God who forgave them,\nyet you held them to account for their deeds.{d}"
+    },
+    {
+     "v": 9,
+     "text": "Exalt Yahweh our God;\nbow down at his holy mountain,\nfor Yahweh our God is holy."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "99:1",
+     "text": "The source calls them cherubim and does not describe their appearance or explicitly name the ark here."
+    },
+    {
+     "m": "b",
+     "ref": "99:3",
+     "text": "‘He is holy’ can grammatically refer to Yahweh or, in this line, to his name. Verse 9 explicitly names Yahweh as holy."
+    },
+    {
+     "m": "c",
+     "ref": "99:4",
+     "text": "The compressed opening literally speaks of ‘the strength of a king’ and loving justice; the line is read here as acclaiming the just King. ‘Jacob’ is the people descended from Jacob."
+    },
+    {
+     "m": "d",
+     "ref": "99:8",
+     "text": "Forgiveness and accountability appear together; the Hebrew does not list the deeds or identify another group."
+    }
+   ],
+   "subheads": {
+    "1": "Yahweh Is King, and Holy",
+    "6": "Moses, Aaron, and Samuel"
+   }
+  },
+  {
+   "n": 100,
+   "paras": [
+    1
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Shout joyfully to Yahweh, all the earth!"
+    },
+    {
+     "v": 2,
+     "text": "Serve Yahweh with gladness;\ncome before him with a joyful song."
+    },
+    {
+     "v": 3,
+     "text": "Know that Yahweh is God.\nHe made us, and we belong to him;{b}\nwe are his people, the sheep he tends in his pasture."
+    },
+    {
+     "v": 4,
+     "text": "Enter his gates with thanksgiving,\nhis courtyards with praise.\nGive thanks to him; bless his name!"
+    },
+    {
+     "v": 5,
+     "text": "For Yahweh is good;\nhis steadfast love lasts forever,\nand his faithfulness from one generation to the next."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "100 title",
+     "text": "The Hebrew heading can refer to thanksgiving or to a thanksgiving offering; it shares its opening record with the first line of the psalm."
+    },
+    {
+     "m": "b",
+     "ref": "100:3",
+     "text": "The Masoretic reading tradition (qere) has ‘and we are his,’ followed here. The written consonants (ketiv) read ‘and not we,’ understood as ‘not we ourselves’ in the preceding statement of who made us."
+    }
+   ],
+   "title": "A psalm for thanksgiving.{a}",
+   "subheads": {
+    "1": "Enter With Thanks"
+   }
+  }
+ ]
+}
