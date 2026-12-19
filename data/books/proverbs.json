@@ -2,7 +2,7 @@
  "id": "proverbs",
  "name": "Proverbs",
  "division": "Old Testament",
- "sourceNote": "Proverbs reader 1–15: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Prov.xml. Raw SHA-256 964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161; Git blob c999b67fd1b44bb9474ee9a2b2d66c2453ffdd90. All 440 WLC records map one-to-one to stable numbered reader verses. Proverbs 1:1 remains numbered as the source’s Solomon attribution; no title is added and the existing display headings remain separate. The collection notice ‘Proverbs of Solomon’ remains inside numbered Proverbs 10:1 and is not a separate display title. The source workflow for reader chapters 16–31 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Proverbs reader 1–20: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Prov.xml. Raw SHA-256 964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161; Git blob c999b67fd1b44bb9474ee9a2b2d66c2453ffdd90. All 584 WLC records map one-to-one to stable numbered reader verses. Proverbs 1:1 remains numbered as the source’s Solomon attribution; no title is added and the existing display headings remain separate. The collection notice ‘Proverbs of Solomon’ remains inside numbered Proverbs 10:1 and is not a separate display title. The source workflow for reader chapters 21–31 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -79,6 +79,31 @@
    {
     "source": "15:1–33",
     "reader": "15:1–33",
+    "verseOffset": 0
+   },
+   {
+    "source": "16:1–33",
+    "reader": "16:1–33",
+    "verseOffset": 0
+   },
+   {
+    "source": "17:1–28",
+    "reader": "17:1–28",
+    "verseOffset": 0
+   },
+   {
+    "source": "18:1–24",
+    "reader": "18:1–24",
+    "verseOffset": 0
+   },
+   {
+    "source": "19:1–29",
+    "reader": "19:1–29",
+    "verseOffset": 0
+   },
+   {
+    "source": "20:1–30",
+    "reader": "20:1–30",
     "verseOffset": 0
    }
   ]
@@ -2413,142 +2438,157 @@
    "verses": [
     {
      "v": 1,
-     "text": "People make plans in their hearts,\nbut the right words to say come from Yahweh.{a}"
+     "text": "People arrange the thoughts of their hearts,\nbut the tongue’s answer comes from Yahweh."
     },
     {
      "v": 2,
-     "text": "To himself, everyone’s behavior looks clean,\nbut Yahweh tests what is inside."
+     "text": "All a person’s ways seem pure in their own eyes,\nbut Yahweh weighs the spirit."
     },
     {
      "v": 3,
-     "text": "Hand your work over to Yahweh,\nand your plans will succeed."
+     "text": "Roll what you do onto Yahweh,\nand your plans will be established.{a}"
     },
     {
      "v": 4,
-     "text": "Yahweh made everything with a purpose,\neven the wicked, who are meant for the day of trouble."
+     "text": "Yahweh has made everything answer to its end,\neven the wicked for a day of calamity.{b}"
     },
     {
      "v": 5,
-     "text": "Yahweh is disgusted by every proud heart.\nBe certain that none of them will escape punishment."
+     "text": "Yahweh detests every proud heart;\nbe sure of this: it will not go unpunished."
     },
     {
      "v": 6,
-     "text": "Faithful love and truth wipe away guilt,\nand respect for Yahweh keeps people from evil."
+     "text": "By steadfast love and faithfulness guilt is atoned for,\nand by reverence for Yahweh people turn away from evil."
     },
     {
      "v": 7,
-     "text": "When Yahweh is pleased with how someone lives,\nhe can even make that person’s enemies friendly."
+     "text": "When Yahweh is pleased with a person’s ways,\nhe makes even their enemies live at peace with them."
     },
     {
      "v": 8,
-     "text": "A small income earned honestly\nis better than a large one earned unfairly."
+     "text": "Better a little with righteousness\nthan great income without justice."
     },
     {
      "v": 9,
-     "text": "A person’s mind designs his course,\nbut Yahweh decides where he steps."
+     "text": "A person’s heart plans a course,\nbut Yahweh makes their steps firm."
     },
     {
      "v": 10,
-     "text": "A king speaks with the voice of a judge.\nHe must not make unfair rulings."
+     "text": "An oracle is on the lips of a king;\nwhen he gives judgment, his mouth must not betray justice.{c}"
     },
     {
      "v": 11,
-     "text": "Yahweh owns honest scales and balances.\nHe made every weight in the bag."
+     "text": "An honest weighing beam and balances belong to Yahweh;\nevery stone weight in the pouch is his work."
     },
     {
      "v": 12,
-     "text": "Kings hate wrongdoing,\nbecause a throne stands firm on what is right."
+     "text": "Kings detest the practice of wrongdoing,\nfor a throne is established by righteousness."
     },
     {
      "v": 13,
-     "text": "Kings like to hear honest speech.\nThey love anyone who speaks the truth."
+     "text": "Righteous lips delight kings;\na king loves those who speak straight."
     },
     {
      "v": 14,
-     "text": "A king’s anger can mean a death sentence,\nbut a wise person can calm it down."
+     "text": "A king’s fury sends messengers of death,\nbut a wise person can appease it."
     },
     {
      "v": 15,
-     "text": "A king’s smiling face means life.\nHis favor is like a spring rain cloud."
+     "text": "In the light of a king’s face there is life;\nhis favor is like a cloud bringing the late rain."
     },
     {
      "v": 16,
-     "text": "How much better to get wisdom than gold!\nChoosing understanding beats choosing silver."
+     "text": "How much better to get wisdom than fine gold!\nGetting understanding is to be preferred to silver."
     },
     {
      "v": 17,
-     "text": "The road of honest people curves away from evil.\nWhoever watches the road protects his life."
+     "text": "The highway of the upright turns away from evil;\nwhoever guards their course preserves their life."
     },
     {
      "v": 18,
-     "text": "Pride comes right before a crash.\nA stuck-up attitude comes before a tumble."
+     "text": "Pride goes before ruin,\nand a haughty spirit before a fall."
     },
     {
      "v": 19,
-     "text": "Better to be low and humble among the poor\nthan to split stolen goods with the proud."
+     "text": "Better to be humble in spirit among the poor\nthan to divide spoil with the proud."
     },
     {
      "v": 20,
-     "text": "Anyone who thinks about a matter carefully will do well.\nWhoever trusts Yahweh is blessed."
+     "text": "Whoever gives careful attention to a matter finds good;\nhow fortunate is the one who trusts Yahweh!"
     },
     {
      "v": 21,
-     "text": "A wise heart earns the name “understanding.”\nPleasant words make teaching more convincing."
+     "text": "Someone wise at heart is called discerning,\nand sweetness of speech increases what is learned."
     },
     {
      "v": 22,
-     "text": "Understanding is a spring of life for the one who has it,\nbut fools are punished by their own foolishness."
+     "text": "Good sense is a spring of life to those who have it,\nbut the discipline of fools is folly.{d}"
     },
     {
      "v": 23,
-     "text": "A wise heart guides what the mouth says\nand makes the lips more convincing."
+     "text": "A wise heart makes the mouth thoughtful\nand makes the lips better at teaching."
     },
     {
      "v": 24,
-     "text": "Kind words are like honey from the comb.\nThey are sweet to the soul and healthy for the body."
+     "text": "Pleasant words are like honeycomb,\nsweet to the soul and healing to the bones."
     },
     {
      "v": 25,
-     "text": "One road seems right to a person,\nyet it ends in death."
+     "text": "There is a road that seems right to a person,\nbut in the end it is a set of roads to death."
     },
     {
      "v": 26,
-     "text": "A worker’s hunger works for him,\nbecause his stomach pushes him to keep going."
+     "text": "A laborer’s appetite works for him;\nhis mouth presses him on."
     },
     {
      "v": 27,
-     "text": "A worthless person digs up trouble.\nHis speech burns like fire."
+     "text": "A scoundrel digs up trouble,\nand what is on his lips is like scorching fire."
     },
     {
      "v": 28,
-     "text": "A twisted person spreads fighting,\nand a gossip splits up close friends."
+     "text": "A dishonest person spreads strife,\nand a whisperer parts close friends."
     },
     {
      "v": 29,
-     "text": "A violent person lures his neighbor\nonto a road that is not good."
+     "text": "A violent person lures a neighbor\nand leads them onto a bad road."
     },
     {
      "v": 30,
-     "text": "One who winks is planning something crooked.\nOne who bites his lips has already done the harm."
+     "text": "Whoever narrows his eyes is plotting deceit;\nwhoever pinches his lips is bringing harm to pass."
     },
     {
      "v": 31,
-     "text": "Gray hair is a glorious crown.\nIt is earned by living right."
+     "text": "Gray hair is a splendid crown;\nit is found on the road of righteousness."
     },
     {
      "v": 32,
-     "text": "Patience is stronger than a soldier.\nSelf-control is worth more than conquering a city."
+     "text": "Better to be slow to anger than mighty,\nbetter to master one’s spirit than to take a city."
     },
     {
      "v": 33,
-     "text": "People throw dice to decide,\nbut every outcome comes from Yahweh."
+     "text": "The lot is cast into the lap,\nbut every decision it gives is from Yahweh."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "16:1",
-     "text": "The Septuagint does not have verses 1, 3, 4, and 6 in this form. Forms of verses 6–9 also appear at the end of chapter 15."
+     "ref": "16:3",
+     "text": "The Hebrew pictures rolling one’s deeds onto Yahweh; the following line speaks of plans being made firm."
+    },
+    {
+     "m": "b",
+     "ref": "16:4",
+     "text": "The Hebrew can mean ‘for its purpose,’ ‘for its answer,’ or ‘for its outcome.’ The line does not explain the mechanism of the wicked person’s actions."
+    },
+    {
+     "m": "c",
+     "ref": "16:10",
+     "text": "‘Oracle’ preserves the strong Hebrew word about royal speech; the following clause speaks of the king not acting unfaithfully when judging."
+    },
+    {
+     "m": "d",
+     "ref": "16:22",
+     "text": "The phrase can describe the correction fools receive through their own folly or the folly of the instruction they give. No single relation is forced."
     }
    ]
   },
@@ -2560,137 +2600,152 @@
    "verses": [
     {
      "v": 1,
-     "text": "A dry piece of bread eaten in peace\nis better than a home packed with feast food{a} and fighting."
+     "text": "Better a dry morsel with quiet\nthan a house full of feasting and strife.{a}"
     },
     {
      "v": 2,
-     "text": "A sensible servant will take charge over a child who brings shame,\nand will share the family property with the other sons."
+     "text": "A sensible servant will rule over a son who brings shame\nand share the inheritance among the brothers."
     },
     {
      "v": 3,
-     "text": "Silver is tested in a pot and gold in a furnace,\nbut Yahweh is the one who tests hearts."
+     "text": "The crucible is for silver and the furnace for gold,\nbut Yahweh tests hearts."
     },
     {
      "v": 4,
-     "text": "An evildoer pays close attention to wicked talk.\nA liar listens to a destructive tongue."
+     "text": "An evildoer listens to harmful lips;\na liar pays attention to a tongue bent on ruin."
     },
     {
      "v": 5,
-     "text": "Whoever makes fun of poor people insults their Maker.\nAnyone who gloats over a disaster will be punished."
+     "text": "Whoever mocks the poor insults their Maker;\nwhoever rejoices in calamity will not go unpunished."
     },
     {
      "v": 6,
-     "text": "Grandchildren are a crown for the aged,\nand children take pride in their parents.{b}"
+     "text": "Grandchildren are the crown of the old,\nand parents are the glory of their children."
     },
     {
      "v": 7,
-     "text": "Fancy words do not fit a fool,\nand lies fit a leader even less."
+     "text": "Fine speech does not suit a scoundrel,\nmuch less lying lips a noble person."
     },
     {
      "v": 8,
-     "text": "To the person who gives it, a bribe looks like a magic charm.\nIt seems to work wherever he turns."
+     "text": "A bribe looks like a prized stone to its possessor;\nwherever he turns, he has success.{b}"
     },
     {
      "v": 9,
-     "text": "Whoever forgives a wrong builds friendship.\nWhoever keeps bringing it up pulls close friends apart."
+     "text": "Whoever covers an offense seeks love;\nwhoever brings up a matter again parts close friends."
     },
     {
      "v": 10,
-     "text": "One word of correction sinks deeper into a person with understanding\nthan a hundred whips into a fool."
+     "text": "A rebuke sinks deeper into someone with discernment\nthan a hundred blows into a fool."
     },
     {
      "v": 11,
-     "text": "An evil person wants nothing but revolt,\nso a cruel messenger will be sent against him."
+     "text": "A rebel seeks nothing but harm,\nand a cruel messenger will be sent against him.{c}"
     },
     {
      "v": 12,
-     "text": "Better to run into a mother bear whose cubs were stolen\nthan to meet a fool who is acting foolish."
+     "text": "Better to meet a bear robbed of her cubs\nthan a fool in the midst of folly."
     },
     {
      "v": 13,
-     "text": "If anyone returns evil for good,\nevil will never leave his home."
+     "text": "If someone repays good with harm,\nharm will not depart from their house."
     },
     {
      "v": 14,
-     "text": "The start of a fight is like a crack in a dam.\nQuit before the quarrel bursts out."
+     "text": "Starting a quarrel is like letting water loose;\nleave off before the dispute bursts out."
     },
     {
      "v": 15,
-     "text": "Letting the guilty go free and punishing the innocent:\nYahweh hates them both."
+     "text": "Acquitting the wicked and condemning the righteous—\nYahweh detests them both."
     },
     {
      "v": 16,
-     "text": "What use is money in a fool’s hand?\nHe wants to buy wisdom but has no mind to learn it.{c}"
+     "text": "Why does a fool have money in his hand to buy wisdom,\nwhen he has no mind for it?"
     },
     {
      "v": 17,
-     "text": "A friend loves at every moment.\nA brother is born to help in hard times."
+     "text": "A friend loves at every season,\nand a brother is born for adversity."
     },
     {
      "v": 18,
-     "text": "A person with no sense shakes hands on a deal\nand promises to cover a neighbor’s debt."
+     "text": "A person lacking sense strikes hands\nand gives a pledge in the presence of a neighbor."
     },
     {
      "v": 19,
-     "text": "Anyone who loves sin loves fighting.\nWhoever makes his doorway tall is begging for a crash."
+     "text": "Whoever loves wrongdoing loves a quarrel;\nwhoever raises his doorway high is seeking ruin.{d}"
     },
     {
      "v": 20,
-     "text": "A twisted heart finds nothing good.\nA deceitful tongue lands in trouble."
+     "text": "A crooked heart finds no good,\nand the one with a twisted tongue falls into trouble."
     },
     {
      "v": 21,
-     "text": "Having a fool for a child brings sorrow.\nThe father of a dull person has no joy."
+     "text": "Whoever fathers a fool fathers sorrow for himself;\nthe father of a scoundrel finds no joy."
     },
     {
      "v": 22,
-     "text": "A cheerful heart works like good medicine,\nbut a crushed spirit saps strength."
+     "text": "A joyful heart does good like medicine,\nbut a crushed spirit dries up the bones.{e}"
     },
     {
      "v": 23,
-     "text": "A wicked person slips a bribe out of his clothing{d}\nto twist the course of justice."
+     "text": "The wicked take a bribe from the folds of a garment\nto turn the course of justice aside."
     },
     {
      "v": 24,
-     "text": "A person with understanding keeps wisdom in front of him,\nbut a fool’s eyes wander to the far ends of the earth."
+     "text": "Wisdom is right before the face of the discerning;\na fool’s eyes are at the ends of the earth."
     },
     {
      "v": 25,
-     "text": "A foolish child brings grief to his father\nand bitter pain to the mother who bore him."
+     "text": "A foolish son brings anger to his father\nand bitterness to the woman who bore him."
     },
     {
      "v": 26,
-     "text": "It is not good to fine an innocent person,\nor to flog leaders because they were honest."
+     "text": "It is not good to fine the righteous,\nor to strike nobles for uprightness.{f}"
     },
     {
      "v": 27,
-     "text": "Whoever uses few words has knowledge.\nA person with a cool temper has understanding."
+     "text": "Whoever holds back words has knowledge;\na cool spirit belongs to a person of understanding.{g}"
     },
     {
      "v": 28,
-     "text": "Even fools seem wise if they stay quiet.\nThey seem smart if they keep their mouths closed."
+     "text": "Even a fool who keeps quiet is considered wise;\none who closes his lips is taken for discerning."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "17:1",
-     "text": "Literally “sacrifices.” People ate the meat at sacrifice meals."
+     "text": "The Hebrew also allows ‘sacrificial feasts’; the contrast is between a dry bit of food with peace and abundant food with strife."
     },
     {
      "m": "b",
-     "ref": "17:6",
-     "text": "The Septuagint adds, “The faithful own a whole world of wealth, but the unfaithful do not own a single coin.”"
+     "ref": "17:8",
+     "text": "The proverb reports how the bribe looks in the eyes of its possessor. It is not approval of bribery; verse 23 names the corruption of justice."
     },
     {
      "m": "c",
-     "ref": "17:16",
-     "text": "The Septuagint adds, “Whoever builds his house high is looking for ruin. Whoever turns away from learning will fall into trouble.”"
+     "ref": "17:11",
+     "text": "The terse first line can describe a rebel pursuing harm or an evildoer pursuing rebellion. The cruel messenger is not identified."
     },
     {
      "m": "d",
-     "ref": "17:23",
-     "text": "Literally “from the chest,” meaning from a fold in his clothing."
+     "ref": "17:19",
+     "text": "The high doorway may symbolize pretension, but the concrete doorway image is retained."
+    },
+    {
+     "m": "e",
+     "ref": "17:22",
+     "text": "The Hebrew term in the first line is unusual, often understood as medicine, healing or relief."
+    },
+    {
+     "m": "f",
+     "ref": "17:26",
+     "text": "The final Hebrew phrase can mean striking nobles for being upright or striking them contrary to justice. The rendering follows the first possibility."
+    },
+    {
+     "m": "g",
+     "ref": "17:27",
+     "text": "The written Hebrew has ‘cool of spirit,’ followed here. The Masoretic reading tradition instead has ‘precious of spirit.’"
     }
    ]
   },
@@ -2702,121 +2757,121 @@
    "verses": [
     {
      "v": 1,
-     "text": "A loner chases his own wishes.\nHe lashes out at every piece of good advice.{a}"
+     "text": "A person who isolates himself pursues his own desire\nand breaks out against all good judgment.{a}"
     },
     {
      "v": 2,
-     "text": "A fool does not enjoy understanding.\nHe only enjoys sharing his own opinions."
+     "text": "A fool takes no pleasure in understanding,\nonly in airing what is in his heart."
     },
     {
      "v": 3,
-     "text": "When the wicked come, scorn comes too,\nand shame brings insults."
+     "text": "When wickedness comes, contempt also comes,\nand with disgrace comes reproach."
     },
     {
      "v": 4,
-     "text": "The words from a person’s mouth are deep water.\nThe source of wisdom is a rushing stream."
+     "text": "The words of a person’s mouth are deep waters;\nthe spring of wisdom is a flowing stream."
     },
     {
      "v": 5,
-     "text": "It is wrong to take the side of a guilty person\nor to deny justice to the innocent in court."
+     "text": "It is not good to show favor to the wicked\nand so turn aside the righteous in judgment."
     },
     {
      "v": 6,
-     "text": "A fool’s words walk him into a fight.\nHis mouth is asking for a beating."
+     "text": "A fool’s lips enter into strife,\nand his mouth calls out for blows."
     },
     {
      "v": 7,
-     "text": "A fool’s mouth is what ruins him.\nHis lips are a trap for his own life."
+     "text": "A fool’s mouth is his ruin;\nhis lips are a snare for his life."
     },
     {
      "v": 8,
-     "text": "A gossip’s words are like delicious snacks.\nThey sink deep into a person’s insides."
+     "text": "A whisperer’s words are like morsels eagerly swallowed;\nthey go down into the innermost parts of the belly.{b}"
     },
     {
      "v": 9,
-     "text": "Anyone who is lazy at work\nis a close relative of someone who wrecks things."
+     "text": "Whoever is slack in his work\nis a brother to one who destroys."
     },
     {
      "v": 10,
-     "text": "The name of Yahweh is a strong tower.\nGood people run into it and are safe."
+     "text": "Yahweh’s name is a tower of strength;\nthe righteous run into it and are beyond reach."
     },
     {
      "v": 11,
-     "text": "A rich person thinks his wealth is a strong city.\nIn his mind it is a tall wall."
+     "text": "A rich person’s wealth is his fortified city,\nlike a high wall in his own imagination."
     },
     {
      "v": 12,
-     "text": "A heart grows proud just before a fall,\nand humility comes before honor."
+     "text": "Before a person’s ruin the heart grows proud;\nbefore honor comes humility."
     },
     {
      "v": 13,
-     "text": "Replying before you have listened\nis foolish and shameful."
+     "text": "Whoever answers before listening\nshows folly and brings shame on himself."
     },
     {
      "v": 14,
-     "text": "A strong spirit can get a person through illness,\nbut who can bear a broken spirit?"
+     "text": "A person’s spirit can carry him through illness;\nbut who can bear a crushed spirit?"
     },
     {
      "v": 15,
-     "text": "A mind with understanding gains knowledge,\nand the ears of the wise go looking for it."
+     "text": "A discerning heart acquires knowledge,\nand the ear of the wise seeks it out."
     },
     {
      "v": 16,
-     "text": "A gift can open doors for a person\nand bring him in front of important people."
+     "text": "A person’s gift opens room for him\nand leads him into the presence of the great."
     },
     {
      "v": 17,
-     "text": "The first person to tell his side sounds right\nuntil the other comes and asks questions."
+     "text": "The first to state his case seems in the right,\nuntil the other party comes and examines him."
     },
     {
      "v": 18,
-     "text": "Drawing lots ends arguments\nand settles things between strong rivals."
+     "text": "A lot brings quarrels to an end\nand separates powerful opponents."
     },
     {
      "v": 19,
-     "text": "A brother who has been hurt is tougher to win back than a walled city.\nArguments are like the bars on a fortress gate.{b}"
+     "text": "An offended brother is harder to win than a fortified town,\nand quarrels are like the bars of a palace.{c}"
     },
     {
      "v": 20,
-     "text": "A person’s stomach is filled by what his mouth says.\nHe is satisfied with the harvest of his lips."
+     "text": "From the fruit of a person’s mouth their belly is filled;\nthey are filled by what their lips produce."
     },
     {
      "v": 21,
-     "text": "Life and death are in the tongue’s power.\nThose who enjoy talking will eat the crop it grows."
+     "text": "Death and life are in the power of the tongue;\nwhoever loves using it will eat its fruit."
     },
     {
      "v": 22,
-     "text": "A man who finds a wife has found something good,\nand he has gained Yahweh’s favor.{c}"
+     "text": "Whoever finds a wife finds something good\nand gains favor from Yahweh."
     },
     {
      "v": 23,
-     "text": "A poor man begs for mercy,\nbut a rich man answers with harsh words.{d}"
+     "text": "A poor person speaks in pleas,\nbut a rich person answers harshly."
     },
     {
      "v": 24,
-     "text": "A person with many friends may be ruined,\nbut some friends stick closer than family."
+     "text": "A person with many companions may come to ruin,\nbut there is a friend who sticks closer than a brother.{d}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "18:1",
-     "text": "The Hebrew of this verse is uncertain."
+     "text": "The last verb describes breaking out or quarreling; the line can be construed as rejecting sound judgment or fighting against it."
     },
     {
      "m": "b",
-     "ref": "18:19",
-     "text": "The Hebrew of this verse is hard to read."
+     "ref": "18:8",
+     "text": "The rare word can be read as choice morsels eagerly swallowed or as something that wounds deeply. The next line preserves the Hebrew image of reaching the belly’s inner chambers."
     },
     {
      "m": "c",
-     "ref": "18:22",
-     "text": "The Septuagint adds, “Whoever sends away a good wife sends away something good. Whoever keeps an unfaithful wife is foolish and ungodly.”"
+     "ref": "18:19",
+     "text": "The terse first line compares an offended brother with a fortified town. ‘Harder to win’ supplies the implied comparison."
     },
     {
      "m": "d",
-     "ref": "18:23",
-     "text": "The Septuagint does not have verses 23–24 and 19:1–2."
+     "ref": "18:24",
+     "text": "The first line is difficult: ‘come to ruin’ follows one sense of the verb; some construe it as conduct among companions."
     }
    ]
   },
@@ -2828,136 +2883,151 @@
    "verses": [
     {
      "v": 1,
-     "text": "A poor person who lives honestly\nis better off than a fool who speaks crookedly."
+     "text": "Better a poor person who walks with integrity\nthan someone with twisted lips who is a fool."
     },
     {
      "v": 2,
-     "text": "Eagerness without knowledge is not good.\nRushing along makes a person miss the turn."
+     "text": "Desire without knowledge is no good;\nwhoever hurries with their feet goes wrong.{a}"
     },
     {
      "v": 3,
-     "text": "A person’s own foolishness ruins his life,\nand then his heart is angry at Yahweh."
+     "text": "A person’s own folly twists their way,\nand then their heart rages against Yahweh."
     },
     {
      "v": 4,
-     "text": "Money brings in lots of friends,\nbut a poor person’s friend walks away."
+     "text": "Wealth adds many friends;\na poor person is separated from even a friend."
     },
     {
      "v": 5,
-     "text": "A lying witness will be found guilty.\nOne who breathes out lies will not get off."
+     "text": "A false witness will not go unpunished;\nwhoever breathes lies will not escape."
     },
     {
      "v": 6,
-     "text": "Many people try to win a generous person’s favor,\nand everybody is a friend to one who gives gifts."
+     "text": "Many seek the favor of a generous person,\nand everyone is a friend to someone who gives gifts."
     },
     {
      "v": 7,
-     "text": "Even a poor person’s relatives hate him.\nHow much more his friends stay away!\nHe begs them with words, but they are gone.{a}"
+     "text": "All the brothers of a poor person reject him;\nhow much more do his friends keep away from him!\nHe pursues them with words, but they are not there.{b}"
     },
     {
      "v": 8,
-     "text": "Whoever gains good sense loves his own life.\nWhoever holds on to understanding will find success."
+     "text": "Whoever acquires good sense loves his own life;\nwhoever keeps understanding finds good."
     },
     {
      "v": 9,
-     "text": "A lying witness will be found guilty.\nOne who breathes out lies will be destroyed."
+     "text": "A false witness will not go unpunished;\nwhoever breathes lies will perish."
     },
     {
      "v": 10,
-     "text": "A life of luxury is not right for a fool,\nand it is worse for a slave to rule over princes."
+     "text": "Luxury is not fitting for a fool,\nmuch less for a servant to rule over princes."
     },
     {
      "v": 11,
-     "text": "Good sense helps a person stay patient,\nand overlooking an insult is to his credit."
+     "text": "Good sense makes a person slow to anger;\nit is his glory to overlook an offense."
     },
     {
      "v": 12,
-     "text": "A king’s rage sounds like a lion roaring,\nbut his approval is as refreshing as morning dew on grass."
+     "text": "A king’s rage is like the roar of a young lion;\nhis favor is like dew on the grass."
     },
     {
      "v": 13,
-     "text": "A foolish son is a disaster for his father.\nA wife who nags is like a leaky roof that never stops dripping."
+     "text": "A foolish son brings ruin on his father,\nand a wife’s quarrels are a steady dripping."
     },
     {
      "v": 14,
-     "text": "Parents leave behind houses and money,\nbut a sensible wife is a gift from Yahweh."
+     "text": "House and wealth are an inheritance from parents,\nbut a sensible wife is from Yahweh."
     },
     {
      "v": 15,
-     "text": "Laziness brings on deep sleep,\nand a person who does nothing goes hungry."
+     "text": "Laziness drops a person into deep sleep,\nand an idle appetite goes hungry."
     },
     {
      "v": 16,
-     "text": "Whoever follows the command protects his life.\nWhoever is careless about how he lives will die."
+     "text": "Whoever keeps the command guards their life;\nwhoever is heedless of their ways will die.{c}"
     },
     {
      "v": 17,
-     "text": "Whoever is kind to the poor is making Yahweh a loan,\nand Yahweh will pay him back for it."
+     "text": "Whoever shows kindness to the poor lends to Yahweh,\nand he will repay the kindness."
     },
     {
      "v": 18,
-     "text": "Discipline your child while there is hope,\nand never aim at his destruction.{b}"
+     "text": "Correct your son while there is hope;\ndo not set your heart on his death.{d}"
     },
     {
      "v": 19,
-     "text": "A hothead will have to pay the penalty.\nSave him once, and you will be doing it over and over."
+     "text": "A person of great fury will bear a penalty;\nif you rescue him, you will only have to do it again."
     },
     {
      "v": 20,
-     "text": "Listen to advice and accept correction,\nso that you will be wise later in life."
+     "text": "Listen to advice and accept correction,\nso that you become wise in days to come."
     },
     {
      "v": 21,
-     "text": "A person’s heart holds many plans,\nbut only Yahweh’s purpose will stand."
+     "text": "There are many plans in a person’s heart,\nbut Yahweh’s counsel is what will stand."
     },
     {
      "v": 22,
-     "text": "What people want from others is faithful love,{c}\nand being poor is better than being a liar."
+     "text": "What is desired in a person is steadfast kindness;\na poor person is better than a liar.{e}"
     },
     {
      "v": 23,
-     "text": "Respect for Yahweh leads to life.\nA person who has it rests easy, and harm does not touch him."
+     "text": "Reverence for Yahweh leads to life;\na person rests satisfied, untouched by harm."
     },
     {
      "v": 24,
-     "text": "The lazy person reaches into the bowl\nbut is too weary to lift food to his mouth."
+     "text": "The sluggard buries his hand in the dish,\nbut will not even bring it back to his mouth."
     },
     {
      "v": 25,
-     "text": "Beat a mocker, and the simple will gain some sense.\nCorrect an understanding person, and he will learn more."
+     "text": "Strike a mocker, and the inexperienced learn prudence;\nrebuke someone discerning, and he gains understanding."
     },
     {
      "v": 26,
-     "text": "Whoever steals from his father and throws out his mother\nis a child who causes shame and disgrace."
+     "text": "Whoever plunders his father and drives away his mother\nis a son who causes shame and disgrace."
     },
     {
      "v": 27,
-     "text": "My child, if you quit hearing correction,\nyou will wander off from the things you know."
+     "text": "Stop listening to correction, my son,\nand you will stray from words of knowledge.{f}"
     },
     {
      "v": 28,
-     "text": "A worthless witness makes fun of justice,\nand the mouth of the wicked gulps down evil."
+     "text": "A scoundrel of a witness mocks justice;\nthe mouth of the wicked gulps down wrongdoing."
     },
     {
      "v": 29,
-     "text": "Punishments are ready for mockers,\nand whips for the backs of fools."
+     "text": "Judgments are prepared for mockers,\nand blows for the backs of fools."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "19:7",
-     "text": "The third line is uncertain. It may be a piece of a lost saying. The Septuagint has a longer text here."
+     "ref": "19:2",
+     "text": "The Hebrew ‘soul’ can be read as desire, appetite or the person as a whole. The image of hurried feet is kept."
     },
     {
      "m": "b",
-     "ref": "19:18",
-     "text": "Or “do not wish for his death,” meaning do not discipline him in a rage. Or “do not be set on ruining him” by neglecting him."
+     "ref": "19:7",
+     "text": "The first two lines speak of absent friends. The abrupt final line follows the written negative ‘not’; the Masoretic reading tradition instead gives ‘to him,’ leaving the relation of the words uncertain."
     },
     {
      "m": "c",
+     "ref": "19:16",
+     "text": "The Masoretic reading tradition has ‘will die,’ followed here; the written form can be read ‘will be put to death.’ ‘Their ways’ refers to the person’s conduct."
+    },
+    {
+     "m": "d",
+     "ref": "19:18",
+     "text": "The Hebrew cautions literally against lifting one’s soul toward causing his death. It sets a limit, not a method of discipline."
+    },
+    {
+     "m": "e",
      "ref": "19:22",
-     "text": "Or “A person’s greed is his shame.”"
+     "text": "The first line can mean kindness is what is desirable in a person or that a person desires steadfast kindness."
+    },
+    {
+     "m": "f",
+     "ref": "19:27",
+     "text": "The Hebrew has a terse command to stop listening followed by an infinitive ‘to stray.’ This rendering treats the second line as the consequence of stopping."
     }
    ]
   },
@@ -2969,145 +3039,160 @@
    "verses": [
     {
      "v": 1,
-     "text": "Wine makes people mock, and beer makes them brawl.\nNo one who is fooled by them is wise."
+     "text": "Wine is a mocker; strong drink is a brawler.\nWhoever is led astray by it is not wise."
     },
     {
      "v": 2,
-     "text": "A king’s rage roars like a young lion.\nWhoever makes him angry risks his life."
+     "text": "A king’s menace is like the roar of a young lion;\nwhoever provokes him puts his life at risk."
     },
     {
      "v": 3,
-     "text": "Staying out of fights brings honor to a person,\nbut every fool is quick to quarrel."
+     "text": "It is an honor to stay out of a quarrel,\nbut any fool can break into one."
     },
     {
      "v": 4,
-     "text": "A lazy farmer will not plow in the fall.\nAt harvest he looks for a crop and finds none."
+     "text": "The sluggard does not plow because of the cold;\nhe looks for something at harvest, and there is nothing."
     },
     {
      "v": 5,
-     "text": "Plans inside a person are like deep water in a well,\nbut someone with insight can draw them out."
+     "text": "Counsel in a person’s heart is deep water,\nbut a person of understanding draws it out."
     },
     {
      "v": 6,
-     "text": "Plenty of people boast about their loyalty,\nbut who can find a person who is truly reliable?"
+     "text": "Many people proclaim their own kindness,\nbut who can find a faithful person?"
     },
     {
      "v": 7,
-     "text": "A good person lives honestly.\nHis children are blessed after him!"
+     "text": "The righteous walk in their integrity;\nfortunate are their children after them."
     },
     {
      "v": 8,
-     "text": "A king sitting on his judge’s throne\nseparates out all evil with a look."
+     "text": "A king sitting on the throne of judgment\nwinnows every wrong with his eyes."
     },
     {
      "v": 9,
-     "text": "Who can say, “I have cleaned up my heart.\nI am free from my sin”?{a}"
+     "text": "Who can say, “I have made my heart clean;\nI am pure from my sin”?"
     },
     {
      "v": 10,
-     "text": "Using one weight to buy and another to sell, or two sizes of measuring cup,{b}\nis something Yahweh hates."
+     "text": "One weight for this and another for that, one measure for this and another for that—\nYahweh detests them both.{a}"
     },
     {
      "v": 11,
-     "text": "Even a child shows by his actions\nwhether his behavior is clean and honest."
+     "text": "Even a youth makes himself known by what he does,\nwhether his conduct is pure and right.{b}"
     },
     {
      "v": 12,
-     "text": "Hearing ears and seeing eyes\nwere both made by Yahweh."
+     "text": "The ear that hears and the eye that sees—\nYahweh made them both."
     },
     {
      "v": 13,
-     "text": "Do not fall in love with sleep, or poverty will find you.\nKeep your eyes open and you will have food to spare."
+     "text": "Do not love sleep or you will grow poor;\nopen your eyes, and you will have plenty of bread."
     },
     {
      "v": 14,
-     "text": "“It is no good, no good,” says the buyer.\nThen he walks off and brags about the deal.{c}"
+     "text": "“Bad, bad,” says the buyer,\nbut after walking away he boasts about it."
     },
     {
      "v": 15,
-     "text": "Gold and jewels are easy to find,\nbut lips that speak with knowledge are a rare treasure."
+     "text": "There is gold, and there are plenty of gems,\nbut lips that speak knowledge are a precious vessel."
     },
     {
      "v": 16,
-     "text": "Take the coat of a man who promised to cover a stranger’s debt.\nKeep it as a deposit if he backs a foreign woman’s loan.{d}"
+     "text": "Take the garment of someone who guarantees a stranger’s debt;\nhold him as security for outsiders.{c}"
     },
     {
      "v": 17,
-     "text": "Food won by cheating tastes sweet at first,\nbut later the mouth is full of gravel."
+     "text": "Bread got by deceit tastes sweet to a person,\nbut afterward his mouth fills with gravel."
     },
     {
      "v": 18,
-     "text": "Plans succeed when people get advice.\nFight a war only with good direction."
+     "text": "Plans hold firm with advice;\nwith sound guidance wage war."
     },
     {
      "v": 19,
-     "text": "A gossip goes around telling secrets,\nso stay away from a person who talks too much."
+     "text": "A gossip who goes around uncovers secrets;\ndo not associate with someone who lets his lips run loose."
     },
     {
      "v": 20,
-     "text": "People who insult their father or mother\nwill see their lamp snuffed out in pitch darkness."
+     "text": "Whoever curses his father or mother\nwill have his lamp go out in deepest darkness."
     },
     {
      "v": 21,
-     "text": "Property grabbed quickly at the start\nwill not be blessed in the end."
+     "text": "An inheritance hastily acquired at the start\nwill not be blessed in the end.{d}"
     },
     {
      "v": 22,
-     "text": "Do not announce, “I will repay that wrong myself.”\nWait for Yahweh, and he will rescue you."
+     "text": "Do not say, “I will pay back the harm.”\nWait for Yahweh, and he will save you."
     },
     {
      "v": 23,
-     "text": "Yahweh hates it when people use two different weights,\nand cheating scales are wrong."
+     "text": "Yahweh detests unequal weights,\nand a rigged balance is not good."
     },
     {
      "v": 24,
-     "text": "Yahweh directs a person’s steps.\nSo how can anyone understand his own road?"
+     "text": "A person’s steps are from Yahweh;\nhow, then, can anyone understand their course?"
     },
     {
      "v": 25,
-     "text": "It is a trap to promise something to God in a rush\nand think about the promise only afterward."
+     "text": "It is a trap to blurt out, “Holy!”\nand only afterward to examine the vows.{e}"
     },
     {
      "v": 26,
-     "text": "A wise king separates out the wicked\nand rolls the threshing wheel across them."
+     "text": "A wise king winnows the wicked\nand brings the wheel back over them.{f}"
     },
     {
      "v": 27,
-     "text": "The human spirit is a lamp from Yahweh.\nIt shines into every hidden part of a person."
+     "text": "A person’s breath is Yahweh’s lamp,\nsearching all the innermost chambers."
     },
     {
      "v": 28,
-     "text": "Faithful love and truth protect a king,\nand love keeps his throne steady."
+     "text": "Steadfast love and faithfulness guard a king,\nand by steadfast love he upholds his throne."
     },
     {
      "v": 29,
-     "text": "Young men are proud of their strength,\nand old men are honored for their gray hair."
+     "text": "The glory of the young is their strength;\nthe splendor of the old is gray hair."
     },
     {
      "v": 30,
-     "text": "Wounds that hurt can scrub out evil,\nand a beating goes deep inside a person."
+     "text": "Wounding blows scour away evil;\nstrokes reach the innermost parts.{g}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "20:9",
-     "text": "In the Septuagint, verses 20–22 come here, and verses 14–19 are missing."
+     "ref": "20:10",
+     "text": "The Hebrew repeats ‘stone and stone, ephah and ephah,’ an idiom for having different weights or measures for different transactions."
     },
     {
      "m": "b",
-     "ref": "20:10",
-     "text": "Literally “a stone and a stone, an ephah and an ephah.” This means one set of weights and measures for buying and another for selling. An ephah was a dry measure of about 3/5 bushel (22 liters)."
+     "ref": "20:11",
+     "text": "An alternative sense is whether the youth disguises himself by his deeds; the distinction between outward actions and genuine conduct is close to the surface either way."
     },
     {
      "m": "c",
-     "ref": "20:14",
-     "text": "The Septuagint does not have verses 14–19."
+     "ref": "20:16",
+     "text": "The final phrase is compact and can mean taking a pledge from the guarantor on behalf of outsiders. The source does not name a different claimant."
     },
     {
      "m": "d",
-     "ref": "20:16",
-     "text": "Or “a foreigner,” following another way of reading the Hebrew. Compare 27:13."
+     "ref": "20:21",
+     "text": "This follows the Masoretic reading tradition associated with haste. The written form is difficult and may suggest unfavorable or dishonorable acquisition."
+    },
+    {
+     "m": "e",
+     "ref": "20:25",
+     "text": "The rare verb can mean saying ‘Holy!’ rashly; it can also be read in terms of devouring what is consecrated. The next line refers to examining vows too late."
+    },
+    {
+     "m": "f",
+     "ref": "20:26",
+     "text": "The wheel follows the winnowing image of separating grain. The Hebrew does not specify a literal punishment or mode of use."
+    },
+    {
+     "m": "g",
+     "ref": "20:30",
+     "text": "The Hebrew has a textual distinction between a verb, ‘scours,’ in the written form and a noun, ‘scouring,’ in the reading tradition. The compact parallel presents a hard ancient image, not directions for inflicting injury."
     }
    ]
   },
