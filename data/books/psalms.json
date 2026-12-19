@@ -2,7 +2,7 @@
  "id": "psalms",
  "name": "Psalms",
  "division": "Old Testament",
- "sourceNote": "Psalms reader 1–60: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 922 Hebrew records are represented in 880 stable numbered reader verses and 55 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. WLC 37:1 splits into a title and reader verse 1. WLC 36:1 and 38:1–40:1 (the first record of each of Psalms 38–40) are standalone titles. Psalms 41, 42, 44 and 45 have standalone WLC titles; Psalm 43 remains a separate untitled psalm. Psalm 41 ends Book One. Psalm 42 retains the reader’s Book Two heading separately from the WLC superscription. Psalms 46–49 have standalone WLC titles; WLC 50:1 is split into its title and reader verse 1. WLC Psalms 51, 52 and 54 have two source records in each superscription; Psalms 53 and 55 have one. WLC Psalms 56–59 use one source record in each superscription, and Psalm 60 uses two. The source workflow for reader chapters 61–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Psalms reader 1–65: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 981 Hebrew records are represented in 934 stable numbered reader verses and 60 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. WLC 37:1 splits into a title and reader verse 1. WLC 36:1 and 38:1–40:1 (the first record of each of Psalms 38–40) are standalone titles. Psalms 41, 42, 44 and 45 have standalone WLC titles; Psalm 43 remains a separate untitled psalm. Psalm 41 ends Book One. Psalm 42 retains the reader’s Book Two heading separately from the WLC superscription. Psalms 46–49 have standalone WLC titles; WLC 50:1 is split into its title and reader verse 1. WLC Psalms 51, 52 and 54 have two source records in each superscription; Psalms 53 and 55 have one. WLC Psalms 56–59 use one source record in each superscription, and Psalm 60 uses two. The first WLC record of each Psalm 61–65 is a standalone title. The source workflow for reader chapters 66–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -756,6 +756,61 @@
     "source": "60:3–14",
     "reader": "60:1–12",
     "verseOffset": -2
+   },
+   {
+    "source": "61:1",
+    "reader": "61:intro",
+    "field": "title",
+    "position": "before reader 61:1"
+   },
+   {
+    "source": "61:2–9",
+    "reader": "61:1–8",
+    "verseOffset": -1
+   },
+   {
+    "source": "62:1",
+    "reader": "62:intro",
+    "field": "title",
+    "position": "before reader 62:1"
+   },
+   {
+    "source": "62:2–13",
+    "reader": "62:1–12",
+    "verseOffset": -1
+   },
+   {
+    "source": "63:1",
+    "reader": "63:intro",
+    "field": "title",
+    "position": "before reader 63:1"
+   },
+   {
+    "source": "63:2–12",
+    "reader": "63:1–11",
+    "verseOffset": -1
+   },
+   {
+    "source": "64:1",
+    "reader": "64:intro",
+    "field": "title",
+    "position": "before reader 64:1"
+   },
+   {
+    "source": "64:2–11",
+    "reader": "64:1–10",
+    "verseOffset": -1
+   },
+   {
+    "source": "65:1",
+    "reader": "65:intro",
+    "field": "title",
+    "position": "before reader 65:1"
+   },
+   {
+    "source": "65:2–14",
+    "reader": "65:1–13",
+    "verseOffset": -1
    }
   ]
  },
@@ -6801,39 +6856,55 @@
    "verses": [
     {
      "v": 1,
-     "text": "Hear my cry, God.\nListen to my prayer."
+     "text": "Hear my cry, God;\ngive your attention to my prayer."
     },
     {
      "v": 2,
-     "text": "From the far edge of the earth I call to you,\nwhile my heart grows weak.\nLead me to a rock that is higher than I can climb,"
+     "text": "From the far edge of the earth I call to you as my heart grows faint.\nLead me to the rock that rises higher than I can reach."
     },
     {
      "v": 3,
-     "text": "because you have been my shelter,\na mighty tower against my enemy."
+     "text": "You have been my shelter,\na strong tower against the enemy."
     },
     {
      "v": 4,
-     "text": "Let me stay in your tent for all time.\nLet me take cover under your wings.\nSelah"
+     "text": "Let me live in your tent forever;\nlet me take refuge under the cover of your wings.\nSelah{b}"
     },
     {
      "v": 5,
-     "text": "You, God, have heard my promises.\nYou gave me what belongs to those who fear your name."
+     "text": "For you, God, have heard my vows;\nyou have given the inheritance of those who revere your name.{c}"
     },
     {
      "v": 6,
-     "text": "Add more days to the king’s days.\nMay his years go on for generations."
+     "text": "Add days to the king’s life;\nmay his years stretch through generation after generation."
     },
     {
      "v": 7,
-     "text": "May he sit on his throne in God’s presence forever.\nSend faithful love and truth to protect him."
+     "text": "May he sit enthroned before God forever;\nappoint faithful love and truth to guard him."
     },
     {
      "v": 8,
-     "text": "Then I will sing praise to your name always\nand keep my promises day after day."
+     "text": "Then I will sing to your name always,\nfulfilling my vows day after day."
     }
    ],
-   "notes": [],
-   "title": "For the music director, on stringed instruments. By David.",
+   "notes": [
+    {
+     "m": "a",
+     "ref": "61 title",
+     "text": "WLC 61:1 is the superscription; reader 61:1–8 maps to WLC 61:2–9. The stringed accompaniment has no specific instrument named."
+    },
+    {
+     "m": "b",
+     "ref": "61:4",
+     "text": "Selah is a Hebrew performance marking of uncertain meaning."
+    },
+    {
+     "m": "c",
+     "ref": "61:5",
+     "text": "Hebrew speaks of ‘the inheritance of those who revere your name’; the person receiving it is implied, and the inheritance is not described here."
+    }
+   ],
+   "title": "For the music leader, with stringed music. Of David.{a}",
    "subheads": {
     "1": "From the Ends of the Earth",
     "5": "A Prayer for the King"
@@ -6851,66 +6922,76 @@
    "verses": [
     {
      "v": 1,
-     "text": "My soul waits quietly{a} for God alone.\nMy rescue comes from him."
+     "text": "Only before God is my soul quiet;\nmy deliverance comes from him."
     },
     {
      "v": 2,
-     "text": "He alone is my rock and my savior,\nmy high fortress. I will not be badly shaken."
+     "text": "He alone is my rock, my rescue, my fortress;\nI will not be greatly shaken."
     },
     {
      "v": 3,
-     "text": "How long will all of you attack one man\nand try to knock him down,\nlike a leaning wall or a wobbly fence?"
+     "text": "How long will all of you attack a man to bring him down,\nlike a leaning wall, a fence about to give way?{b}"
     },
     {
      "v": 4,
-     "text": "They plan only to push him off his high place.\nThey enjoy telling lies.\nTheir mouths say blessings,\nbut inside they curse.\nSelah"
+     "text": "They plot only to push him down from his high place;\nthey delight in lies.\nTheir mouths give blessings, but inwardly they curse.\nSelah{c}"
     },
     {
      "v": 5,
-     "text": "My soul, wait quietly for God alone,\nfor my hope comes from no one else."
+     "text": "Be still before God alone, my soul,\nfor my hope comes from him."
     },
     {
      "v": 6,
-     "text": "He alone is my rock and my savior,\nmy high fortress. I will not be shaken."
+     "text": "He alone is my rock, my rescue, my fortress;\nI will not be shaken."
     },
     {
      "v": 7,
-     "text": "My rescue and my honor depend on God.\nMy strong rock and my hiding place are in God."
+     "text": "My rescue and honor depend on God;\nmy rock of strength and my shelter are in God."
     },
     {
      "v": 8,
-     "text": "Trust him at all times, people.\nOpen your hearts before him.\nGod is a shelter for us.\nSelah"
+     "text": "People, trust him at all times; pour out your hearts before him.\nGod is our refuge.\nSelah"
     },
     {
      "v": 9,
-     "text": "Ordinary people are only a breath.\nImportant people are a lie.\nOn a scale they rise up.\nAll of them together weigh less than a breath."
+     "text": "Ordinary people are only a breath, and people of rank are a deception.\nOn the scales they rise; together they weigh less than a breath."
     },
     {
      "v": 10,
-     "text": "Do not trust in stealing money.\nDo not put empty hope in robbery.\nIf your riches grow, do not set your heart on them."
+     "text": "Do not put your trust in extortion or pin empty hopes on robbery.\nIf riches grow, do not set your heart on them."
     },
     {
      "v": 11,
-     "text": "God has spoken once.\nTwice I have heard it:\npower belongs to God,"
+     "text": "God has spoken once; twice I have heard this:\nstrength belongs to God,{d}"
     },
     {
      "v": 12,
-     "text": "and faithful love belongs to you, Lord.\nYou pay each person back for what he has done.{b}"
+     "text": "and faithful love belongs to you, my Lord,\nfor you repay each person according to what they have done."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "62:1",
-     "text": "Or “waits in stillness.” The same word is in verse 5."
+     "ref": "62 title",
+     "text": "WLC 62:1 is the superscription; reader 62:1–12 maps to WLC 62:2–13. The Hebrew associates the performance with Jeduthun without specifying his role."
     },
     {
      "m": "b",
-     "ref": "62:12",
-     "text": "Compare Matthew 16:27 and Romans 2:6."
+     "ref": "62:3",
+     "text": "The verbs are difficult. The pointed Hebrew can be read as attackers coming to kill or bring down the man; other readings apply the leaning-wall image to the attackers rather than their target."
+    },
+    {
+     "m": "c",
+     "ref": "62:4",
+     "text": "Selah is an uncertain Hebrew performance marking; it returns at reader 62:8."
+    },
+    {
+     "m": "d",
+     "ref": "62:11",
+     "text": "‘Once … twice’ is a Hebrew numerical saying. Divine strength is named here and faithful love in the following verse."
     }
    ],
-   "title": "For the music director, for Jeduthun. A psalm of David.",
+   "title": "For the music leader, according to Jeduthun. A psalm of David.{a}",
    "subheads": {
     "1": "Quiet Before God",
     "3": "A Leaning Wall",
@@ -6929,57 +7010,67 @@
    "verses": [
     {
      "v": 1,
-     "text": "God, you are my God. I search hard for you.\nMy soul thirsts for you.\nMy whole body aches for you,\nlike dry, worn-out land with no water."
+     "text": "God, you are my God; I seek you eagerly.\nI thirst for you with my whole being; my body longs for you\nin a dry, weary land with no water.{b}"
     },
     {
      "v": 2,
-     "text": "That is why I have gazed at you in the sanctuary,\nhoping to see your might and glory."
+     "text": "So I have looked upon you in the sanctuary,\nto see your strength and your glory."
     },
     {
      "v": 3,
-     "text": "Your steady love is worth more than life,\nso my lips will praise you."
+     "text": "Your faithful love is better than life,\nso my lips will praise you."
     },
     {
      "v": 4,
-     "text": "I will bless you as long as I live.\nI will raise my hands and pray in your name."
+     "text": "So I will bless you as long as I live;\nin your name I will lift up my hands."
     },
     {
      "v": 5,
-     "text": "I will be as full as after a rich feast,\nand my mouth will sing joyful praise to you,"
+     "text": "I will be satisfied as with the richest food,\nand my mouth will praise you with joyful lips."
     },
     {
      "v": 6,
-     "text": "when I remember you on my bed\nand think of you during the night hours."
+     "text": "When I remember you on my bed,\nI meditate on you through the watches of the night."
     },
     {
      "v": 7,
-     "text": "You have always come to my aid,\nand under your wings’ shade I sing for joy."
+     "text": "You have been my help;\nin the shadow of your wings I shout for joy."
     },
     {
      "v": 8,
-     "text": "I stay close to you.\nYour right hand keeps me from falling."
+     "text": "I cling to you with my whole being;\nyour right hand holds me up."
     },
     {
      "v": 9,
-     "text": "But those who are out to ruin my life\nwill sink to the deepest parts of the earth."
+     "text": "But those who seek my life to destroy it\nwill go into the depths of the earth."
     },
     {
      "v": 10,
-     "text": "The sword will get them.\nJackals will feast on them."
+     "text": "They will be handed over to the sword\nand will become food for jackals.{c}"
     },
     {
      "v": 11,
-     "text": "But the king will rejoice in God.\nAll who make promises in his name will celebrate,\nwhile liars have their mouths shut."
+     "text": "But the king will rejoice in God; everyone who swears by him will exult,\nfor the mouths of those who speak lies will be shut."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "63 title",
-     "text": "See 1 Samuel 22:5, 1 Samuel 23:14, and 2 Samuel 15:23–28."
+     "text": "WLC 63:1 is the superscription; reader 63:1–11 maps to WLC 63:2–12. The heading gives the wilderness of Judah but no more specific location or event."
+    },
+    {
+     "m": "b",
+     "ref": "63:1",
+     "text": "The first verb can suggest seeking at dawn or seeking eagerly; the thirst image does not specify a time."
+    },
+    {
+     "m": "c",
+     "ref": "63:10",
+     "text": "The Hebrew word may denote jackals or foxes. The verse preserves the psalm’s prediction without elaborating."
     }
    ],
-   "title": "A psalm of David, when he was in the desert of Judah.{a}",
+   "title": "A psalm of David, when he was in the wilderness of Judah.{a}",
    "subheads": {
     "1": "Thirsty for God",
     "5": "Satisfied",
@@ -6995,53 +7086,63 @@
    "verses": [
     {
      "v": 1,
-     "text": "God, hear my complaint.\nKeep my life safe from the terror of the enemy."
+     "text": "Hear my voice, God, as I make my complaint;\nguard my life from the terror of the enemy."
     },
     {
      "v": 2,
-     "text": "Hide me from the secret plots of evil people,\nfrom the noisy mob of wrongdoers."
+     "text": "Hide me from the secret counsel of evildoers\nand the throng of those who cause harm."
     },
     {
      "v": 3,
-     "text": "Their tongues are sharpened like swords.\nTheir bitter words are aimed like arrows,"
+     "text": "They sharpen their tongues like swords;\nthey aim bitter words like arrows"
     },
     {
      "v": 4,
-     "text": "shooting from hiding at the innocent.\nThey shoot suddenly and feel no fear."
+     "text": "to strike the innocent from a hiding place;\nthey strike suddenly and without fear."
     },
     {
      "v": 5,
-     "text": "They cheer each other on in their evil plan.\nThey talk about setting traps in secret.\nThey say, “Who will notice?”{a}"
+     "text": "They encourage one another in their evil plan.\nThey talk of hiding snares and say, “Who will see them?”"
     },
     {
      "v": 6,
-     "text": "They search out crimes and say,\n“We have a perfect plot!”\nThe mind and heart of a person go deep."
+     "text": "They seek out ways to do wrong: “We have worked out a plan, thoroughly worked it out!”\nA person’s inner thoughts and heart run deep.{b}"
     },
     {
      "v": 7,
-     "text": "But God will let fly an arrow at them.\nAll at once they will be hurt."
+     "text": "But God shoots an arrow at them;\nthey are suddenly struck."
     },
     {
      "v": 8,
-     "text": "Their own tongues will make them trip.\nEveryone watching them will gasp and look away."
+     "text": "Their own tongues make them stumble;\neveryone who sees them recoils.{c}"
     },
     {
      "v": 9,
-     "text": "Then everyone will be afraid.\nThey will tell what God has done\nand think carefully about his work."
+     "text": "Then everyone will stand in awe and tell what God has done;\nthey will ponder his work with understanding."
     },
     {
      "v": 10,
-     "text": "Good people will be glad in Yahweh\nand hide in him.\nAll who are honest in heart will boast."
+     "text": "Let the righteous rejoice in Yahweh and take shelter in him;\nlet all whose hearts are upright boast."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "64:5",
-     "text": "The Hebrew says “see them.” Some Hebrew copies and the Syriac say “see us.”"
+     "ref": "64 title",
+     "text": "WLC 64:1 is the superscription; reader 64:1–10 maps to WLC 64:2–11."
+    },
+    {
+     "m": "b",
+     "ref": "64:6",
+     "text": "The Hebrew repeats the root ‘search’ in a difficult phrase and shifts briefly to a first-person plural, reflected here as the plotters’ reported words."
+    },
+    {
+     "m": "c",
+     "ref": "64:8",
+     "text": "The Hebrew changes number and leaves some pronouns compressed. The rendering understands their tongues as implicated in their downfall; the last verb may describe spectators recoiling or shaking their heads."
     }
    ],
-   "title": "For the music director. A psalm of David.",
+   "title": "For the music leader. A psalm of David.{a}",
    "subheads": {
     "1": "Hide Me From Plotters",
     "7": "God Shoots Back"
@@ -7057,70 +7158,80 @@
    "verses": [
     {
      "v": 1,
-     "text": "Praise is waiting for you{a} in Zion, God,\nand promises will be kept to you."
+     "text": "To you, God, silence is praise in Zion,\nand to you vows will be fulfilled.{b}"
     },
     {
      "v": 2,
-     "text": "You hear prayers,\nso everyone will come to you."
+     "text": "You who hear prayer,\nto you all flesh will come."
     },
     {
      "v": 3,
-     "text": "My wrongs are too much for me,\nbut you wipe away our sins."
+     "text": "My wrongdoings have overwhelmed me;\nyou yourself atone for our rebellions."
     },
     {
      "v": 4,
-     "text": "Happy is the one you pick out and welcome,\nto live in your courtyards.\nYour house will fill us with good things,\nyour holy temple."
+     "text": "How fortunate the one you choose and bring near to live in your courts!\nMay we be filled with the goodness of your house, the holiness of your temple.{c}"
     },
     {
      "v": 5,
-     "text": "You answer us with awesome acts of justice,\nGod who saves us.\nYou are the hope of everyone on earth\nand of those far away on the seas."
+     "text": "With deeds that inspire awe you answer us in righteousness, God of our rescue,\nhope of the farthest corners of the earth and of distant seas."
     },
     {
      "v": 6,
-     "text": "By his power he set the mountains in place,\ndressed in strength."
+     "text": "You set the mountains firm by your power,\nclothed in might."
     },
     {
      "v": 7,
-     "text": "He quiets the roar of the seas,\nthe pounding of the waves,\nand the uproar of the nations."
+     "text": "You quiet the roar of the seas, the roar of their waves,\nand the uproar of the peoples."
     },
     {
      "v": 8,
-     "text": "People at the far edges of the earth are amazed at your signs.\nYou make the east and the west shout for joy."
+     "text": "Those who live at earth’s farthest edges stand in awe of your signs;\nyou make the places where morning and evening emerge shout for joy.{d}"
     },
     {
      "v": 9,
-     "text": "You visit the land and water it.\nYou make it rich and full.\nGod’s river is brimming with water.\nYou provide grain for people,\nbecause this is how you ready the soil."
+     "text": "You attend to the land and water it; you enrich it abundantly.\nGod’s stream is full of water. You prepare the people’s grain,\nfor this is how you prepare the land."
     },
     {
      "v": 10,
-     "text": "You soak the plowed rows.\nYou flatten the ridges.\nYou soften the soil with rain,\nand you bless the plants that sprout."
+     "text": "You soak its furrows and settle its ridges;\nyou soften it with showers and bless what sprouts."
     },
     {
      "v": 11,
-     "text": "You crown the year with your goodness,\nand your wagon trails overflow with plenty.{b}"
+     "text": "You crown the year with your goodness;\nthe tracks you leave drip with abundance."
     },
     {
      "v": 12,
-     "text": "The desert pastures overflow,\nand the hills wear joy like a coat."
+     "text": "The pastures of the wilderness drip with it,\nand the hills put on joy."
     },
     {
      "v": 13,
-     "text": "The meadows are clothed with flocks.\nThe valleys are blanketed in grain.\nEverything shouts and sings for joy."
+     "text": "The meadows put on flocks, and the valleys wrap themselves in grain;\nthey shout for joy, they even sing."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "65:1",
-     "text": "The Hebrew vowels say “Silence is praise to you.” The Septuagint says “Praise is right for you.”"
+     "ref": "65 title",
+     "text": "WLC 65:1 is the superscription; reader 65:1–13 maps to WLC 65:2–14."
     },
     {
      "m": "b",
-     "ref": "65:11",
-     "text": "Hebrew “drip with fat.” The picture is the wheel tracks of God’s chariot pouring out plenty as it passes."
+     "ref": "65:1",
+     "text": "The pointed WLC reads ‘silence’ alongside ‘praise.’ The connection can also be understood as praise waiting silently for God in Zion."
+    },
+    {
+     "m": "c",
+     "ref": "65:4",
+     "text": "The Hebrew moves from a chosen individual living in the courts to ‘we’ being filled with goodness. That change is retained."
+    },
+    {
+     "m": "d",
+     "ref": "65:8",
+     "text": "The Hebrew speaks of the ‘outgoings’ of morning and evening. The line can picture the places where they emerge or personify dawn and dusk themselves."
     }
    ],
-   "title": "For the music director. A psalm of David. A song.",
+   "title": "For the music leader. A psalm of David. A song.{a}",
    "subheads": {
     "1": "Praise in Zion",
     "5": "God of the Whole Earth",
