@@ -2,7 +2,7 @@
  "id": "psalms",
  "name": "Psalms",
  "division": "Old Testament",
- "sourceNote": "Psalms reader 1–70: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 1088 Hebrew records are represented in 1037 stable numbered reader verses and 65 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. WLC 37:1 splits into a title and reader verse 1. WLC 36:1 and 38:1–40:1 (the first record of each of Psalms 38–40) are standalone titles. Psalms 41, 42, 44 and 45 have standalone WLC titles; Psalm 43 remains a separate untitled psalm. Psalm 41 ends Book One. Psalm 42 retains the reader’s Book Two heading separately from the WLC superscription. Psalms 46–49 have standalone WLC titles; WLC 50:1 is split into its title and reader verse 1. WLC Psalms 51, 52 and 54 have two source records in each superscription; Psalms 53 and 55 have one. WLC Psalms 56–59 use one source record in each superscription, and Psalm 60 uses two. The first WLC record of each Psalm 61–65 is a standalone title. WLC 66:1 divides into the title and reader verse 1; the first WLC record of each of Psalms 67–70 is a standalone title. The source workflow for reader chapters 71–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Psalms reader 1–75: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 1194 Hebrew records are represented in 1142 stable numbered reader verses and 69 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. WLC 37:1 splits into a title and reader verse 1. WLC 36:1 and 38:1–40:1 (the first record of each of Psalms 38–40) are standalone titles. Psalms 41, 42, 44 and 45 have standalone WLC titles; Psalm 43 remains a separate untitled psalm. Psalm 41 ends Book One. Psalm 42 retains the reader’s Book Two heading separately from the WLC superscription. Psalms 46–49 have standalone WLC titles; WLC 50:1 is split into its title and reader verse 1. WLC Psalms 51, 52 and 54 have two source records in each superscription; Psalms 53 and 55 have one. WLC Psalms 56–59 use one source record in each superscription, and Psalm 60 uses two. The first WLC record of each Psalm 61–65 is a standalone title. WLC 66:1 divides into the title and reader verse 1; the first WLC record of each of Psalms 67–70 is a standalone title. Psalm 71 is untitled; WLC 72:1, 73:1 and 74:1 split into titles and reader verse 1. WLC 75:1 is a standalone title. Psalm 72:18–20 retains the numbered doxology and postscript, and the Book Three display heading at Psalm 73 remains separate from its Hebrew title. The source workflow for reader chapters 76–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -871,6 +871,73 @@
    {
     "source": "70:2–6",
     "reader": "70:1–5",
+    "verseOffset": -1
+   },
+   {
+    "source": "71:1–24",
+    "reader": "71:1–24",
+    "verseOffset": 0
+   },
+   {
+    "source": "72:1",
+    "reader": "72:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 72:1"
+   },
+   {
+    "source": "72:1",
+    "reader": "72:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "72:2–20",
+    "reader": "72:2–20",
+    "verseOffset": 0
+   },
+   {
+    "source": "73:1",
+    "reader": "73:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 73:1"
+   },
+   {
+    "source": "73:1",
+    "reader": "73:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "73:2–28",
+    "reader": "73:2–28",
+    "verseOffset": 0
+   },
+   {
+    "source": "74:1",
+    "reader": "74:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 74:1"
+   },
+   {
+    "source": "74:1",
+    "reader": "74:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "74:2–23",
+    "reader": "74:2–23",
+    "verseOffset": 0
+   },
+   {
+    "source": "75:1",
+    "reader": "75:intro",
+    "field": "title",
+    "position": "before reader 75:1"
+   },
+   {
+    "source": "75:2–11",
+    "reader": "75:1–10",
     "verseOffset": -1
    }
   ]
@@ -7991,121 +8058,116 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh, I run to you for safety.{a}\nNever let me be shamed."
+     "text": "In you, Yahweh, I have found shelter;\nnever let me be put to shame."
     },
     {
      "v": 2,
-     "text": "Because you do right, rescue me and set me free.\nLean down, hear me, and save me."
+     "text": "In your righteousness, rescue me and bring me to safety;\nbend your ear toward me and save me."
     },
     {
      "v": 3,
-     "text": "Be a rock where I can live,\na place I can always go.\nYou have ordered my rescue,\nbecause you are my rock and my fortress."
+     "text": "Be a rock where I can live, somewhere I can always come.\nYou have given the command to save me, for you are my cliff and my fortress."
     },
     {
      "v": 4,
-     "text": "My God, snatch me from the wicked,\nfrom the grip of cruel and unfair people."
+     "text": "My God, get me out of the hand of the wicked,\nout of the grip of those who act unjustly and cruelly."
     },
     {
      "v": 5,
-     "text": "You are my hope, Lord Yahweh,\nmy trust since I was a boy."
+     "text": "You are my hope, my Lord Yahweh;\nyou have been my trust since I was young."
     },
     {
      "v": 6,
-     "text": "I have leaned on you since before I was born.\nYou are the one who took me from my mother’s body.{b}\nI will always praise you."
+     "text": "I have leaned on you since the womb; you brought me out of my mother’s body.\nYou are the one I praise continually.{a}"
     },
     {
      "v": 7,
-     "text": "Many people see me as a warning sign,\nbut you are my strong shelter."
+     "text": "To many I have become a sign of something extraordinary,\nbut you are my strong refuge.{b}"
     },
     {
      "v": 8,
-     "text": "My mouth is full of praise for you,\nand of your splendor all day long."
+     "text": "My mouth is full of your praise\nand speaks of your splendor all day long."
     },
     {
      "v": 9,
-     "text": "Do not toss me out in my old age.\nDo not desert me when my strength fails."
+     "text": "Do not cast me off in my old age;\nwhen my strength is spent, do not leave me."
     },
     {
      "v": 10,
-     "text": "My enemies are talking about me.\nThose who watch for a chance to kill me plot together."
+     "text": "For my enemies talk about me,\nand those watching for my life make plans together."
     },
     {
      "v": 11,
-     "text": "They say, “God has left him.\nChase him and grab him,\nbecause no one will save him.”"
+     "text": "They say, “God has left him. Go after him and catch him;\nthere is no one to rescue him.”"
     },
     {
      "v": 12,
-     "text": "God, do not keep your distance.\nMy God, run to help me.{c}"
+     "text": "God, do not stay far from me.\nMy God, hurry to my help."
     },
     {
      "v": 13,
-     "text": "May those who accuse me be shamed and finished.\nMay those who want to hurt me\nbe wrapped in insults and disgrace."
+     "text": "May those who accuse me end in shame and ruin;\nmay those bent on harming me be clothed with insults and disgrace."
     },
     {
      "v": 14,
-     "text": "But I will keep hoping always,\nand praise you more and more."
+     "text": "But I will keep on hoping\nand add to all the praise I give you."
     },
     {
      "v": 15,
-     "text": "My mouth will tell of your goodness\nand your acts of rescue all day,\nthough there are more than I can count."
+     "text": "My mouth will tell of your righteousness and your rescue all day,\nthough they are beyond my counting."
     },
     {
      "v": 16,
-     "text": "I will come in the power of the Lord Yahweh.\nYour goodness, and yours alone, is what I will mention."
+     "text": "I will come speaking of the mighty acts of my Lord Yahweh;\nI will celebrate your righteousness, yours alone."
     },
     {
      "v": 17,
-     "text": "God, you have been my teacher from my youth,\nand even now I tell of your wonders."
+     "text": "God, you have taught me since my youth;\nto this day I declare your wonders."
     },
     {
      "v": 18,
-     "text": "Now that I am old, with gray in my hair,\nGod, do not leave me,\nuntil I tell this generation about your strong arm,\nand everyone to come about your power."
+     "text": "Even when I am old and gray, God, do not leave me,\nuntil I tell another generation of your strong arm,\nand all who are coming of your might."
     },
     {
      "v": 19,
-     "text": "Your goodness, God, reaches the heights.\nYou have done great things.\nGod, who can compare with you?"
+     "text": "Your righteousness, God, reaches to the heights.\nYou have done great things; God, who is like you?"
     },
     {
      "v": 20,
-     "text": "You let me go through{d} many bitter troubles,\nbut you will bring me back to life.\nFrom the deep places of the earth\nyou will lift me up again."
+     "text": "You have made me see many bitter troubles, but you will give me life again;\nyou will bring me back up from the depths of the earth.{c}"
     },
     {
      "v": 21,
-     "text": "You will make me greater than before\nand comfort me again."
+     "text": "Increase my honor\nand turn again to comfort me."
     },
     {
      "v": 22,
-     "text": "My harp will praise you too,\nfor you are faithful, my God.\nMy lyre will make music for you,\nHoly One of Israel."
+     "text": "I, in turn, will thank you with the harp for your faithfulness, my God;\nI will make music to you on the lyre, Holy One of Israel."
     },
     {
      "v": 23,
-     "text": "My lips will sing out loud when I make music for you,\nand so will my soul, which you bought back."
+     "text": "My lips will shout for joy when I make music to you,\nand so will the life within me that you have ransomed."
     },
     {
      "v": 24,
-     "text": "My tongue will talk about your goodness all day,\nbecause those who wanted to hurt me\nhave been shamed and disgraced."
+     "text": "All day my tongue will speak of your righteousness,\nfor those who sought my harm have been ashamed and disgraced."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "71:1",
-     "text": "This psalm has no title. Verses 1–3 are very close to Psalm 31:1–3."
+     "ref": "71:6",
+     "text": "The rare Hebrew participle is taken here in the sense of bringing the child out from its mother. The preceding line already speaks of lifelong dependence."
     },
     {
      "m": "b",
-     "ref": "71:6",
-     "text": "Or “who cut my cord.” The Hebrew word is uncertain."
+     "ref": "71:7",
+     "text": "The Hebrew word can mean a wonder, portent or sign; it does not specify what others made of the speaker."
     },
     {
      "m": "c",
-     "ref": "71:12",
-     "text": "Some Hebrew copies spell this word differently."
-    },
-    {
-     "m": "d",
      "ref": "71:20",
-     "text": "Some Hebrew copies say “us” here and in the next lines."
+     "text": "The WLC reading tradition has singular ‘me’ in the first two clauses, whereas the consonantal forms there are plural ‘us.’ The final clause has ‘me.’"
     }
    ],
    "subheads": {
@@ -8129,123 +8191,128 @@
    "verses": [
     {
      "v": 1,
-     "text": "God, give the king your sense of what is fair,\nand the king’s son your own goodness."
+     "text": "Give the king your judgments, God,\nand your righteousness to the king’s son."
     },
     {
      "v": 2,
-     "text": "Let him judge your people with honesty\nand your poor people with fairness."
+     "text": "May he judge your people with righteousness\nand your poor with justice."
     },
     {
      "v": 3,
-     "text": "May the mountains bring peace to the people,\nand the hills bring goodness."
+     "text": "May the mountains bring peace to the people,\nand the hills do so through righteousness."
     },
     {
      "v": 4,
-     "text": "May he defend the poor among the people,\nrescue the children of the needy,\nand crush the one who bullies them."
+     "text": "May he give justice to the poor among the people,\nrescue the children of the needy, and crush the oppressor."
     },
     {
      "v": 5,
-     "text": "May people honor you{b} for as long as the sun shines,\nand for as long as the moon, through every age."
+     "text": "May they revere you while the sun lasts\nand as long as there is a moon, generation after generation.{b}"
     },
     {
      "v": 6,
-     "text": "May he be like rain on a freshly cut field,\nlike showers that soak the ground."
+     "text": "May he come down like rain on mown grass,\nlike showers that water the earth."
     },
     {
      "v": 7,
-     "text": "May good people thrive in his time,\nand may peace be everywhere until the moon is no more."
+     "text": "May the righteous flourish in his days,\nwith abundant peace until the moon is no more."
     },
     {
      "v": 8,
-     "text": "May his rule reach from sea to sea,\nand from the River{c} to the ends of the earth."
+     "text": "May he rule from sea to sea\nand from the River to the ends of the earth.{c}"
     },
     {
      "v": 9,
-     "text": "May tribes of the desert kneel before him,\nand his enemies lick the dust."
+     "text": "May desert dwellers bow before him\nand his enemies lick the dust."
     },
     {
      "v": 10,
-     "text": "May the kings of Tarshish and the faraway coasts\nbring him gifts.\nMay the kings of Sheba and Seba\nhand over presents."
+     "text": "May the kings of Tarshish and the coastlands bring tribute;\nmay the kings of Sheba and Seba bring gifts."
     },
     {
      "v": 11,
-     "text": "May every king bow to him,\nand every nation serve him."
+     "text": "May all kings bow to him\nand all nations serve him."
     },
     {
      "v": 12,
-     "text": "He saves the needy who call for help,\nthe poor, and anyone with no helper."
+     "text": "For he rescues the needy who cry out\nand the poor who have no one to help them."
     },
     {
      "v": 13,
-     "text": "He feels sorry for the weak and needy,\nand he saves the lives of the needy."
+     "text": "He has compassion on the weak and the needy\nand saves the lives of those in need."
     },
     {
      "v": 14,
-     "text": "He buys their lives back from cruelty and violence,\nand their blood is precious to him."
+     "text": "He ransoms their lives from oppression and violence;\ntheir blood is precious in his eyes."
     },
     {
      "v": 15,
-     "text": "Long live the king! May Sheba’s gold be given to him.\nMay people pray for him constantly\nand bless him all day long."
+     "text": "May he live; may gold from Sheba be given to him.\nMay prayer be made for him continually;\nmay people bless him all day long.{d}"
     },
     {
      "v": 16,
-     "text": "May the land overflow with grain,\nwaving on the mountaintops.\nMay its crops rustle like the trees of Lebanon,\nand may city people bloom like grass on the earth."
+     "text": "May grain abound in the land, even on the mountaintops.\nMay its fruit sway like Lebanon, and may people blossom from the city like the grass of the earth.{e}"
     },
     {
      "v": 17,
-     "text": "May his name last forever.\nMay his fame{d} go on as long as the sun shines.\nMay every nation be blessed through him,{e}\nand call him happy."
+     "text": "May his name last forever and thrive as long as the sun.\nMay people bless themselves by him; may all nations call him blessed.{f}"
     },
     {
      "v": 18,
-     "text": "Blessed be Yahweh God, Israel’s God,\nwho alone does wonders."
+     "text": "Blessed be Yahweh God, the God of Israel,\nwho alone does wondrous things."
     },
     {
      "v": 19,
-     "text": "May his glorious name be praised forever.\nMay his glory fill every corner of the earth.\nAmen and amen.{f}"
+     "text": "Blessed be his glorious name forever!\nMay his glory fill all the earth. Amen and amen.{g}"
     },
     {
      "v": 20,
-     "text": "Here end the prayers of David, Jesse’s son.{g}"
+     "text": "The prayers of David son of Jesse end here.{h}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "72 title",
-     "text": "Or “For Solomon.” This is a prayer for the king. It closes Book Two."
+     "text": "WLC 72:1 first gives the superscription and then reader verse 1. The Hebrew can be read ‘of Solomon’ or ‘for Solomon’; the preposition alone does not settle authorship."
     },
     {
      "m": "b",
      "ref": "72:5",
-     "text": "The Hebrew says “may they fear you.” The Septuagint says “may he last.”"
+     "text": "The WLC reads ‘they will revere you’ and names both sun and moon in the duration imagery."
     },
     {
      "m": "c",
      "ref": "72:8",
-     "text": "The River is the Euphrates."
+     "text": "The Hebrew says ‘the River’; the Euphrates is a likely reference but is not named in the verse."
     },
     {
      "m": "d",
-     "ref": "72:17",
-     "text": "Some Hebrew copies say “may his name sprout.”"
+     "ref": "72:15",
+     "text": "The Hebrew shifts among singular verbs without naming each actor. The first request is understood of the king, and the giving, intercession and blessing are left without a particular named agent."
     },
     {
      "m": "e",
-     "ref": "72:17",
-     "text": "Compare Genesis 12:3 and 22:18."
+     "ref": "72:16",
+     "text": "The opening Hebrew grain term is rare; abundance on high ground and flourishing like the grasses are retained."
     },
     {
      "m": "f",
-     "ref": "72:19",
-     "text": "Verses 18–19 are the blessing that ends Book Two of the Psalms. Compare 41:13, 89:52, 106:48, and Psalm 150."
+     "ref": "72:17",
+     "text": "The rare verb for the name can suggest continuing, thriving, or being perpetuated. ‘Bless themselves by him’ can also be understood in the passive sense, ‘be blessed in him.’"
     },
     {
      "m": "g",
+     "ref": "72:19",
+     "text": "Verses 18–19 form the doxology that closes Book Two; they remain numbered source verses."
+    },
+    {
+     "m": "h",
      "ref": "72:20",
-     "text": "This note closes an earlier collection of David’s psalms. Some psalms of David come after it, such as 86, 101, 103, 108–110, and 138–145."
+     "text": "This is the Hebrew postscript to the collection ending here, not a statement that no additional psalms attributed to David follow in the Psalter."
     }
    ],
-   "title": "By Solomon.{a}",
+   "title": "Of Solomon.{a}",
    "subheads": {
     "1": "A King Who Is Fair",
     "5": "Like Rain on a Field",
@@ -8268,167 +8335,142 @@
    "verses": [
     {
      "v": 1,
-     "text": "God is truly good to Israel,\nto those with clean hearts."
+     "text": "Surely God is good to Israel,\nto those whose hearts are pure."
     },
     {
      "v": 2,
-     "text": "But my feet almost went off the path.{b}\nMy steps nearly slid away."
+     "text": "But my feet had nearly slipped;\nmy steps had almost slid out from under me."
     },
     {
      "v": 3,
-     "text": "I envied the proud\nwhen I saw how the wicked do well."
+     "text": "For I envied the boastful\nwhen I saw the ease of the wicked."
     },
     {
      "v": 4,
-     "text": "They have no pain until they die.{c}\nTheir bodies are healthy and fat."
+     "text": "They have no painful bonds at their death,\nand their bodies are well fed.{b}"
     },
     {
      "v": 5,
-     "text": "They do not share the hard work of ordinary people.\nThey are not hit with trouble like others."
+     "text": "They do not share the troubles others know\nor suffer as other people do."
     },
     {
      "v": 6,
-     "text": "So pride hangs on them like a necklace,\nand violence covers them like a robe."
+     "text": "So they wear pride like a necklace;\nviolence wraps around them like a garment."
     },
     {
      "v": 7,
-     "text": "Their eyes bulge from so much fat.{d}\nTheir hearts spill over with plans."
+     "text": "Their eyes bulge with fat;\nthe imaginings of their hearts overflow."
     },
     {
      "v": 8,
-     "text": "They mock and speak with spite.\nFrom high places they talk of crushing people."
+     "text": "They mock and speak maliciously of oppression;\nthey talk from on high."
     },
     {
      "v": 9,
-     "text": "They aim their mouths at the sky,\nand their tongues strut across the earth."
+     "text": "They set their mouths against heaven,\nand their tongues range over the earth."
     },
     {
      "v": 10,
-     "text": "So God’s people turn to them,{e}\nand drink up all the water they offer.{f}"
+     "text": "So his people turn back here,\nand waters in plenty are drained for them.{c}"
     },
     {
      "v": 11,
-     "text": "They say, “How could God find out?\nDoes the Most High know a thing?”"
+     "text": "They say, “How would God know?\nDoes the Most High know anything?”"
     },
     {
      "v": 12,
-     "text": "Look at them: this is what the wicked are like.\nThey are always comfortable and keep piling up riches."
+     "text": "Look, this is how the wicked are:\nalways at ease, piling up wealth."
     },
     {
      "v": 13,
-     "text": "It was pointless, then, to keep my heart clean\nand to wash my hands to show I was innocent."
+     "text": "Surely I have kept my heart clean for nothing\nand washed my hands in innocence for nothing."
     },
     {
      "v": 14,
-     "text": "I am hit all day long,\nand I am corrected every morning."
+     "text": "All day I have been afflicted;\nevery morning brings another rebuke."
     },
     {
      "v": 15,
-     "text": "If I had said, “I will talk this way,”\nI would have betrayed your children’s generation."
+     "text": "If I had said, “I will talk this way,”\nI would have betrayed the generation of your children."
     },
     {
      "v": 16,
-     "text": "When I tried to figure it out,\nit was too hard for me,"
+     "text": "I tried to make sense of it,\nbut it was a burden in my eyes,"
     },
     {
      "v": 17,
-     "text": "until I went into God’s holy places.{g}\nThen I understood where they end up."
+     "text": "until I entered God’s sanctuaries\nand understood where their path ends."
     },
     {
      "v": 18,
-     "text": "You put them on slippery ground.\nYou throw them down to ruin."
+     "text": "Surely you put them on slippery ground;\nyou bring them down to ruin."
     },
     {
      "v": 19,
-     "text": "How quickly they are wiped out!\nTerrors sweep them completely away."
+     "text": "How suddenly they become a wasteland,\nswept away, brought to an end by terrors!"
     },
     {
      "v": 20,
-     "text": "Like a dream when someone wakes up, Lord,\nwhen you get up, you will despise the shadows they were."
+     "text": "Like a dream when someone wakes, my Lord,\nwhen you rouse yourself you hold their image in contempt.{d}"
     },
     {
      "v": 21,
-     "text": "When my heart was bitter\nand I felt stabbed deep inside,{h}"
+     "text": "When my heart turned bitter\nand I was pierced deep inside,"
     },
     {
      "v": 22,
-     "text": "I was foolish and understood nothing.\nI was like an animal toward you."
+     "text": "I was senseless and understood nothing;\nI was like an animal before you."
     },
     {
      "v": 23,
-     "text": "Still, I am always with you.\nYou hold my right hand."
+     "text": "Yet I remain with you continually;\nyou have taken hold of my right hand."
     },
     {
      "v": 24,
-     "text": "You will guide me with your advice,\nand then take me into glory.{i}"
+     "text": "You guide me with your counsel,\nand afterward you will take me with honor.{e}"
     },
     {
      "v": 25,
-     "text": "Whom do I have in heaven besides you?\nNothing on earth is what I want besides you."
+     "text": "Whom do I have in heaven?\nWith you beside me I desire nothing on earth."
     },
     {
      "v": 26,
-     "text": "My body and my heart may fail,\nyet God remains the rock{j} of my heart, and my share forever."
+     "text": "My flesh and my heart may fail;\nGod is the rock of my heart and my portion forever."
     },
     {
      "v": 27,
-     "text": "Look! Those who keep far from you will be lost.\nYou destroy all who are unfaithful to you."
+     "text": "See, those far from you perish;\nyou put an end to everyone who is unfaithful to you."
     },
     {
      "v": 28,
-     "text": "But for me, being near God is good.\nI have made the Lord Yahweh my hiding place,\nso I can tell about everything you do."
+     "text": "But as for me, being near God is good;\nI have made my Lord Yahweh my shelter,\nso that I may tell of all your works."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "73 title",
-     "text": "Book Three of the Psalms begins here and ends with the blessing at 89:52. Psalms 73–83 are a group credited to Asaph, a Levite singer David put in charge. See 1 Chronicles 15:17 and 25:1."
+     "text": "WLC 73:1 combines the Asaph superscription with the opening line. Book Three is a separate reader display heading, not part of the Hebrew superscription."
     },
     {
      "m": "b",
-     "ref": "73:2",
-     "text": "Some Hebrew copies use different forms of both verbs. The meaning is the same."
+     "ref": "73:4",
+     "text": "The Hebrew ‘bonds at their death’ is difficult; some interpret the line as describing an easy death, while others understand it more generally as being untroubled."
     },
     {
      "m": "c",
-     "ref": "73:4",
-     "text": "Or, dividing the Hebrew differently, “they have no pain; their bodies are healthy and fat.”"
+     "ref": "73:10",
+     "text": "The WLC reading tradition reads ‘his people return here.’ The Hebrew does not identify clearly whose people they are or explain the waters being drained."
     },
     {
      "m": "d",
-     "ref": "73:7",
-     "text": "The Hebrew says “from fat.” The Septuagint and the Syriac say “their sin comes out of fat.”"
+     "ref": "73:20",
+     "text": "The phrase ba'ir may mean ‘when you rouse yourself’; the consonants can also be understood as ‘in the city.’ The verse speaks of the fate of their image like a vanished dream."
     },
     {
      "m": "e",
-     "ref": "73:10",
-     "text": "This follows the written Hebrew. The reading in the margin says “he brings his people back here.”"
-    },
-    {
-     "m": "f",
-     "ref": "73:10",
-     "text": "The meaning of the Hebrew in this verse is uncertain."
-    },
-    {
-     "m": "g",
-     "ref": "73:17",
-     "text": "Or “God’s holy things.”"
-    },
-    {
-     "m": "h",
-     "ref": "73:21",
-     "text": "Hebrew “kidneys,” where feelings were thought to live."
-    },
-    {
-     "m": "i",
      "ref": "73:24",
-     "text": "Or “take me to glory.”"
-    },
-    {
-     "m": "j",
-     "ref": "73:26",
-     "text": "Hebrew tsur, “rock.”"
+     "text": "The compressed phrase can be understood ‘afterward with honor’ or ‘afterward to glory.’ The Hebrew does not specify the time or place of the taking."
     }
    ],
    "heading": "Book Three (Psalms 73–89)",
@@ -8455,132 +8497,132 @@
    "verses": [
     {
      "v": 1,
-     "text": "God, why have you thrown us away for good?\nWhy does your anger smoke against the sheep you feed?"
+     "text": "Why, God, have you rejected us forever?\nWhy does your anger smoke against the sheep of your pasture?"
     },
     {
      "v": 2,
-     "text": "Remember the people you bought long ago,\nthe family you set free as your own,\nMount Zion, where you have made your home."
+     "text": "Remember your community, which you acquired long ago,\nthe tribe you redeemed as your inheritance,\nMount Zion, where you made your home."
     },
     {
      "v": 3,
-     "text": "Walk over to the ruins that never end,\neverything the enemy has wrecked in the holy place."
+     "text": "Lift your steps toward these enduring ruins,\ntoward all the damage the enemy did in the sanctuary."
     },
     {
      "v": 4,
-     "text": "Your enemies roared in the middle of your meeting place.\nThey set up their own flags there as signs."
+     "text": "Your foes roared within your meeting place;\nthey set up their own signs as the signs there."
     },
     {
      "v": 5,
-     "text": "They looked like men swinging axes\nup into a thick grove of trees.{b}"
+     "text": "They appeared like people raising axes\nin a thicket of trees.{b}"
     },
     {
      "v": 6,
-     "text": "Now they smash all its carved panels{c}\nwith hatchets and hammers."
+     "text": "And now, together, they smash its carved work\nwith hatchets and hammers."
     },
     {
      "v": 7,
-     "text": "They set your holy place on fire.\nThey made the home of your name unholy by tearing it to the ground."
+     "text": "They set your sanctuary on fire;\nthey defiled the dwelling of your name down to the ground."
     },
     {
      "v": 8,
-     "text": "They said to themselves, “Let’s flatten them all.”\nThey burned every place in the land where God was worshiped."
+     "text": "They said in their hearts, “Let us crush them all together.”\nThey burned every meeting place of God in the land.{c}"
     },
     {
      "v": 9,
-     "text": "We cannot see any signs.\nNo prophet is left,\nand none of us knows how long it will go on."
+     "text": "We do not see our signs. There is no prophet anymore,\nand none of us knows how long this will last."
     },
     {
      "v": 10,
-     "text": "God, how long will the enemy taunt you?\nWill the foe insult your name without end?"
+     "text": "How long, God, will the foe taunt you?\nWill the enemy despise your name forever?"
     },
     {
      "v": 11,
-     "text": "Why do you keep your hand back, your right hand?\nPull it out from the fold of your robe{d} and finish them!"
+     "text": "Why do you keep back your hand, your right hand?\nTake it from the folds of your garment and make an end!{d}"
     },
     {
      "v": 12,
-     "text": "Yet God has been my King since long ago,\nbringing rescue to the earth."
+     "text": "Yet God has been my king from long ago,\nbringing rescue in the midst of the earth."
     },
     {
      "v": 13,
-     "text": "With your power you divided the sea.\nThe heads of the sea monsters in the waters were smashed by you."
+     "text": "You broke apart the sea by your strength;\nyou smashed the heads of the sea monsters on the waters."
     },
     {
      "v": 14,
-     "text": "You crushed the heads of Leviathan.{e}\nYou handed him over as meat for desert people.{f}"
+     "text": "You crushed the heads of Leviathan\nand gave him as food to the dwellers of the wilderness.{e}"
     },
     {
      "v": 15,
-     "text": "You cut open springs and streams.\nYou dried up rivers that never ran dry."
+     "text": "You split open springs and streams;\nyou dried up rivers that flowed continually."
     },
     {
      "v": 16,
-     "text": "Day belongs to you, and so does night.\nThe moon{g} and sun were set in place by you."
+     "text": "The day is yours, and the night is yours;\nyou set the light and the sun in place.{f}"
     },
     {
      "v": 17,
-     "text": "You marked every border of the earth.\nBoth summer and winter came from you."
+     "text": "You set all the boundaries of the earth;\nyou made summer and winter."
     },
     {
      "v": 18,
-     "text": "Remember this, Yahweh: the enemy insults you,\nand a foolish people sneers at your name."
+     "text": "Remember this, Yahweh: an enemy has mocked you,\nand a foolish people has despised your name."
     },
     {
      "v": 19,
-     "text": "Do not hand your dove’s life to wild beasts.\nDo not forget your poor people’s lives forever."
+     "text": "Do not hand the life of your dove over to a wild beast;\ndo not forget the life of your afflicted people forever.{g}"
     },
     {
      "v": 20,
-     "text": "Remember your agreement,\nbecause the dark corners of the land are full of violent hideouts."
+     "text": "Look to the covenant,\nfor the dark places of the land are filled with haunts of violence."
     },
     {
      "v": 21,
-     "text": "Do not let the crushed go home shamed.\nLet the poor and needy praise your name."
+     "text": "Do not let the oppressed turn back in disgrace;\nlet the poor and needy praise your name."
     },
     {
      "v": 22,
-     "text": "Get up, God, and argue your own case.\nRemember how fools mock you every day."
+     "text": "Rise up, God, and plead your own case.\nRemember how the fool taunts you all day long."
     },
     {
      "v": 23,
-     "text": "Do not forget the shouting of your enemies,\nthe roar of those who rise against you, which never stops."
+     "text": "Do not forget the voice of your foes,\nthe noise of those who rise against you, going up continually."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "74 title",
-     "text": "This is a cry about the destruction of the temple, most likely by the Babylonians in 587 BC. See 2 Kings 25:8–9. For maskil, see Psalm 32."
+     "text": "WLC 74:1 combines the superscription and reader verse 1. Maskil is a title term of uncertain meaning, often connected with insight or instruction."
     },
     {
      "m": "b",
      "ref": "74:5",
-     "text": "The meaning of the Hebrew is uncertain."
+     "text": "The Hebrew is compressed; the raised axes in a thicket provide the comparison for the following destruction."
     },
     {
      "m": "c",
-     "ref": "74:6",
-     "text": "Some Hebrew copies spell this word differently."
+     "ref": "74:8",
+     "text": "The same Hebrew root can denote a meeting place or an appointed time. The line speaks of burning places and does not specify a later institutional form."
     },
     {
      "m": "d",
      "ref": "74:11",
-     "text": "This follows the margin note in the Hebrew. The written text says “your law.”"
+     "text": "Literally ‘from inside your bosom, make an end.’ The Hebrew leaves the object unstated; taking the hand from the garment is implied."
     },
     {
      "m": "e",
      "ref": "74:14",
-     "text": "Leviathan is a many-headed sea serpent, a picture of chaos. Compare Job 41 and Isaiah 27:1."
+     "text": "The last phrase can refer to wilderness dwellers or wilderness creatures; the word ‘people’ is present in Hebrew."
     },
     {
      "m": "f",
-     "ref": "74:14",
-     "text": "Or “to the creatures of the desert.”"
+     "ref": "74:16",
+     "text": "The first word for light can mean a luminary. The Hebrew does not explicitly name the moon in this line."
     },
     {
      "m": "g",
-     "ref": "74:16",
-     "text": "Hebrew “the light,” probably the moon."
+     "ref": "74:19",
+     "text": "The Hebrew repeats a word related to ‘life’ and ‘living creature’; the dove is the vulnerable figure in the first line."
     }
    ],
    "title": "A maskil of Asaph.{a}",
@@ -8604,63 +8646,73 @@
    "verses": [
     {
      "v": 1,
-     "text": "God, we are thanking you, thanking you, for your name is close.{a}\nPeople tell about your wonderful deeds."
+     "text": "We thank you, God, we thank you. Your name is near;\npeople tell of your wondrous deeds."
     },
     {
      "v": 2,
-     "text": "“When the time I have picked arrives,\nI will judge with fairness."
+     "text": "“When I choose the appointed time,\nI myself will judge fairly."
     },
     {
      "v": 3,
-     "text": "When the earth and all its people shake,\nI am the one who holds its pillars firm.\nSelah"
+     "text": "The earth and everyone living on it may melt away,\nbut I am the one who sets its pillars firm.\nSelah{b}"
     },
     {
      "v": 4,
-     "text": "I tell the proud, ‘Stop bragging.’\nI tell the wicked, ‘Do not raise your horn.{b}"
+     "text": "I say to the boastful, ‘Do not boast,’\nand to the wicked, ‘Do not raise your horn."
     },
     {
      "v": 5,
-     "text": "Do not raise your horn high\nor talk with your head held stiff.’”"
+     "text": "Do not raise your horn high;\ndo not speak with a stiff neck.’”{c}"
     },
     {
      "v": 6,
-     "text": "Promotion does not arrive from the sunrise or the sunset,\nor from the wilderness.{c}"
+     "text": "For exaltation comes neither from the east nor from the west,\nnor from the wilderness.{d}"
     },
     {
      "v": 7,
-     "text": "It is God who judges.\nHe pulls one person down and lifts another up."
+     "text": "God is the judge;\nhe brings one person low and raises another."
     },
     {
      "v": 8,
-     "text": "Yahweh holds a cup in his hand.\nThe wine in it foams and is spiced,\nand he pours it out."
+     "text": "There is a cup in Yahweh’s hand, filled with foaming, mixed wine.\nHe pours from it, and all the wicked of the earth must drink it down to its dregs."
     },
     {
      "v": 9,
-     "text": "But I will tell about it forever.\nI will sing praise to the God of Jacob."
+     "text": "But I will declare these things forever;\nI will make music to the God of Jacob."
     },
     {
      "v": 10,
-     "text": "“I will chop off every horn the wicked have,\nbut I will raise up the horns of the good.”"
+     "text": "“I will cut off all the horns of the wicked,\nbut the horns of the righteous will be lifted high.”{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "75:1",
-     "text": "The Hebrew says “your name is near.” The Septuagint says “we will call on your name.”"
+     "ref": "75 title",
+     "text": "WLC 75:1 is the superscription; WLC 75:2–11 map to reader 75:1–10. ‘Do Not Destroy’ is likely a musical direction."
     },
     {
      "m": "b",
-     "ref": "75:4",
-     "text": "A horn pictures strength and pride. See also verses 5 and 10."
+     "ref": "75:3",
+     "text": "Selah is a Hebrew performance marking of uncertain meaning."
     },
     {
      "m": "c",
+     "ref": "75:5",
+     "text": "The horn pictures strength or status. Hebrew speaks literally of an insolent or stiff neck."
+    },
+    {
+     "m": "d",
      "ref": "75:6",
-     "text": "Or “from the desert of the mountains.”"
+     "text": "The last Hebrew word can mean ‘mountains’ or ‘raising up.’ This reading takes it as ‘raising up,’ with its contrast in verse 7, rather than adding a direction not in the Hebrew."
+    },
+    {
+     "m": "e",
+     "ref": "75:10",
+     "text": "The first-person speaker is not explicitly named in this verse; the line can be read as another divine pronouncement."
     }
    ],
-   "title": "For the music director, to the tune “Do Not Destroy.” A psalm of Asaph. A song.",
+   "title": "For the music leader. According to “Do Not Destroy.” A psalm of Asaph. A song.{a}",
    "subheads": {
     "1": "Thanks to God",
     "2": "God Says, I Will Judge",
