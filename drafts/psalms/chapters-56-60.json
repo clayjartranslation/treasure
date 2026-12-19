@@ -1,0 +1,532 @@
+{
+  "id": "psalms",
+  "name": "Psalms",
+  "division": "Old Testament",
+  "sourceNote": "Psalms 56–60: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4, raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2. All 70 Hebrew records map to 64 stable numbered reader verses and five once-only titles. Psalms 56–59 use one Hebrew record for their title; Psalm 60 uses two. All five Selah markings are retained, including the internal marking at reader 57:3.",
+  "sourceVerseMap": {
+    "basis": "WLC (Open Scriptures OSIS)",
+    "ranges": [
+      {
+        "source": "56:1",
+        "reader": "56:intro",
+        "field": "title",
+        "position": "before reader 56:1"
+      },
+      {
+        "source": "56:2–14",
+        "reader": "56:1–13",
+        "verseOffset": -1
+      },
+      {
+        "source": "57:1",
+        "reader": "57:intro",
+        "field": "title",
+        "position": "before reader 57:1"
+      },
+      {
+        "source": "57:2–12",
+        "reader": "57:1–11",
+        "verseOffset": -1
+      },
+      {
+        "source": "58:1",
+        "reader": "58:intro",
+        "field": "title",
+        "position": "before reader 58:1"
+      },
+      {
+        "source": "58:2–12",
+        "reader": "58:1–11",
+        "verseOffset": -1
+      },
+      {
+        "source": "59:1",
+        "reader": "59:intro",
+        "field": "title",
+        "position": "before reader 59:1"
+      },
+      {
+        "source": "59:2–18",
+        "reader": "59:1–17",
+        "verseOffset": -1
+      },
+      {
+        "source": "60:1–2",
+        "reader": "60:intro",
+        "field": "title",
+        "position": "before reader 60:1"
+      },
+      {
+        "source": "60:3–14",
+        "reader": "60:1–12",
+        "verseOffset": -2
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "n": 56,
+      "paras": [
+        1,
+        5,
+        8,
+        12
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Show me mercy, God, for a mortal hounds me;\nall day long my attacker presses in."
+        },
+        {
+          "v": 2,
+          "text": "Those who watch for my downfall hound me all day;\nso many fight against me with pride.{b}"
+        },
+        {
+          "v": 3,
+          "text": "On the day I am afraid,\nI will place my trust in you."
+        },
+        {
+          "v": 4,
+          "text": "In God, whose word I praise, in God I trust; I will not be afraid.\nWhat can flesh and blood do to me?"
+        },
+        {
+          "v": 5,
+          "text": "All day long they twist what I say;\nevery thought they have about me means harm."
+        },
+        {
+          "v": 6,
+          "text": "They gather and hide, watching my footsteps\nas they lie in wait for my life."
+        },
+        {
+          "v": 7,
+          "text": "Can they escape despite their wrongdoing?\nIn your anger bring down the peoples, God!{c}"
+        },
+        {
+          "v": 8,
+          "text": "You have counted my wanderings. Gather my tears in your wineskin;\nare they not in your record?{d}"
+        },
+        {
+          "v": 9,
+          "text": "Then my enemies will turn back on the day I call out.\nThis I know: God is for me."
+        },
+        {
+          "v": 10,
+          "text": "In God I praise the word;\nin Yahweh I praise the word."
+        },
+        {
+          "v": 11,
+          "text": "In God I trust; I will not be afraid.\nWhat can a human being do to me?"
+        },
+        {
+          "v": 12,
+          "text": "I owe you the vows I made, God;\nI will bring you offerings of thanks."
+        },
+        {
+          "v": 13,
+          "text": "For you have rescued my life from death and kept my feet from stumbling,\nso I can walk before God in the light of the living."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "56 title",
+          "text": "WLC 56:1 is the superscription; reader 56:1–13 maps to WLC 56:2–14. ‘The Silent Dove of Distant Places’ is one reading of an uncertain musical phrase. Miktam is an uncertain title term. Gath recalls 1 Samuel 21."
+        },
+        {
+          "m": "b",
+          "ref": "56:2",
+          "text": "The last word, marom, can denote height or acting from on high; ‘with pride’ is an interpretive reading. It can also be understood as an address to the Most High."
+        },
+        {
+          "m": "c",
+          "ref": "56:7",
+          "text": "The first Hebrew line is compressed (‘on account of wrongdoing, escape for them’). It is understood here as an indignant question, though it can also be taken as a plea that they not escape."
+        },
+        {
+          "m": "d",
+          "ref": "56:8",
+          "text": "Hebrew plays on similar sounds for wandering and wineskin. The container is a skin bottle; the record suggests tears are counted, not forgotten."
+        }
+      ],
+      "title": "For the music leader. According to “The Silent Dove of Distant Places.” A miktam of David, when the Philistines seized him in Gath.{a}",
+      "subheads": {
+        "1": "When I Am Afraid",
+        "5": "They Twist My Words",
+        "8": "You Count My Tears",
+        "12": "I Owe You Thanks"
+      }
+    },
+    {
+      "n": 57,
+      "paras": [
+        1,
+        4,
+        7
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Show me mercy, God, show me mercy, for I have taken shelter in you.\nIn the shadow of your wings I will shelter until the danger passes."
+        },
+        {
+          "v": 2,
+          "text": "I call to God Most High,\nto God who carries things through for me."
+        },
+        {
+          "v": 3,
+          "text": "May he send help from heaven and save me, putting my pursuer to shame.\nSelah\nMay God send his faithful love and truth.{b}"
+        },
+        {
+          "v": 4,
+          "text": "I lie down among lions, among men burning with rage;\ntheir teeth are spears and arrows; their tongues are sharp swords.{c}"
+        },
+        {
+          "v": 5,
+          "text": "Rise high above the heavens, God;\nlet your glory be over all the earth."
+        },
+        {
+          "v": 6,
+          "text": "They set a net for my feet, and my spirit bowed low.\nThey dug a pit ahead of me and fell into it themselves.\nSelah"
+        },
+        {
+          "v": 7,
+          "text": "My heart is steady, God; my heart is steady.\nI will sing and make music."
+        },
+        {
+          "v": 8,
+          "text": "Wake up, my glory! Wake up, harp and lyre!\nI will wake the dawn.{d}"
+        },
+        {
+          "v": 9,
+          "text": "I will thank you among the peoples, my Lord;\nI will sing of you among the nations."
+        },
+        {
+          "v": 10,
+          "text": "Your faithful love reaches as high as the heavens,\nand your truth as high as the clouds."
+        },
+        {
+          "v": 11,
+          "text": "Rise high above the heavens, God;\nlet your glory be over all the earth."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "57 title",
+          "text": "WLC 57:1 is the superscription; reader 57:1–11 maps to WLC 57:2–12. ‘Do Not Destroy’ is probably a musical direction; miktam is uncertain. The cave is not named."
+        },
+        {
+          "m": "b",
+          "ref": "57:3",
+          "text": "Selah is a Hebrew performance marking of uncertain function; it falls inside this verse and returns at verse 6. The abrupt clause about the pursuer can also be read as reporting the pursuer’s taunt."
+        },
+        {
+          "m": "c",
+          "ref": "57:4",
+          "text": "The Hebrew describes ‘burning’ people among whom the speaker lies. The lion and weapon language is figurative."
+        },
+        {
+          "m": "d",
+          "ref": "57:8",
+          "text": "‘My glory’ represents the singing self; the following line names the instruments and pictures waking the dawn."
+        }
+      ],
+      "title": "For the music leader. According to “Do Not Destroy.” A miktam of David, when he fled from Saul into the cave.{a}",
+      "subheads": {
+        "1": "Safe Under Your Wings",
+        "4": "Among Lions",
+        "7": "My Heart Is Steady"
+      }
+    },
+    {
+      "n": 58,
+      "paras": [
+        1,
+        3,
+        6,
+        10
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Do you, in silence, truly speak what is right?\nDo you judge fairly, you human beings?{b}"
+        },
+        {
+          "v": 2,
+          "text": "No, in your hearts you devise injustice;\non earth your hands weigh out violence."
+        },
+        {
+          "v": 3,
+          "text": "The wicked are estranged from the womb;\nfrom birth they go astray, speaking lies."
+        },
+        {
+          "v": 4,
+          "text": "Their venom is like a snake’s venom,\nlike a deaf cobra that closes its ear"
+        },
+        {
+          "v": 5,
+          "text": "and will not listen to the voices of charmers,\neven to the most skillful caster of spells."
+        },
+        {
+          "v": 6,
+          "text": "God, break the teeth in their mouths!\nYahweh, smash the fangs of the young lions!"
+        },
+        {
+          "v": 7,
+          "text": "Let them drain away like running water;\nwhen one draws his bow, let his arrows be cut short.{c}"
+        },
+        {
+          "v": 8,
+          "text": "Let them be like a snail that melts away as it goes,\nlike a stillborn child who never sees the sun."
+        },
+        {
+          "v": 9,
+          "text": "Before your pots feel the heat of the thornbush,\nwhether green or burning, he will sweep it away in a whirlwind.{d}"
+        },
+        {
+          "v": 10,
+          "text": "The righteous will rejoice when they see justice done;\nthey will wash their feet in the blood of the wicked.{e}"
+        },
+        {
+          "v": 11,
+          "text": "Then people will say, “There really is a reward for the righteous;\nthere really is a God who judges on earth.”"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "58 title",
+          "text": "WLC 58:1 is the superscription; reader 58:1–11 maps to WLC 58:2–12. ‘Do Not Destroy’ is likely a musical direction; miktam is an uncertain title term."
+        },
+        {
+          "m": "b",
+          "ref": "58:1",
+          "text": "The pointed WLC reads a word meaning ‘silence.’ Other readings understand the addressees to be rulers or heavenly beings. The verse asks whether justice is spoken and practiced."
+        },
+        {
+          "m": "c",
+          "ref": "58:7",
+          "text": "The singular archer and plural imagery are abrupt in Hebrew. The rendering follows the WLC reading tradition ‘his arrows’ without naming the archer."
+        },
+        {
+          "m": "d",
+          "ref": "58:9",
+          "text": "The brief Hebrew line is difficult; the wording retains the pots, thorns and sudden sweeping away. ‘Green or burning’ is one possible sense of the contrast."
+        },
+        {
+          "m": "e",
+          "ref": "58:10",
+          "text": "Hebrew speaks of seeing vengeance and then uses this stark poetic image; the speaker is rejoicing at judgment, not issuing a command."
+        }
+      ],
+      "title": "For the music leader. According to “Do Not Destroy.” A miktam of David.{a}",
+      "subheads": {
+        "1": "Do You Judge Fairly?",
+        "3": "Poison Like a Snake",
+        "6": "Break Their Teeth",
+        "10": "There Is a God Who Judges"
+      }
+    },
+    {
+      "n": 59,
+      "paras": [
+        1,
+        6,
+        11,
+        14,
+        16
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Rescue me from my enemies, my God;\nset me out of reach of those rising against me."
+        },
+        {
+          "v": 2,
+          "text": "Rescue me from those who do evil;\nsave me from people who shed blood."
+        },
+        {
+          "v": 3,
+          "text": "Look, fierce men lie in wait for my life and gather against me,\nnot because of any rebellion or sin of mine, Yahweh."
+        },
+        {
+          "v": 4,
+          "text": "I have done no wrong, but they hurry to take their positions.\nWake to meet me and see what is happening."
+        },
+        {
+          "v": 5,
+          "text": "You, Yahweh God of armies, God of Israel, awake to call all the nations to account;\nhave no pity on any treacherous evildoer.\nSelah{b}"
+        },
+        {
+          "v": 6,
+          "text": "They come back at evening, growling like dogs\nas they circle the city."
+        },
+        {
+          "v": 7,
+          "text": "Listen to what pours from their mouths. Swords are on their lips,\nfor they say, “Who can hear us?”"
+        },
+        {
+          "v": 8,
+          "text": "But you, Yahweh, laugh at them;\nyou scoff at all the nations."
+        },
+        {
+          "v": 9,
+          "text": "In the face of his strength I watch for you,\nfor God is my fortress.{c}"
+        },
+        {
+          "v": 10,
+          "text": "My God of faithful love will come to meet me;\nGod will let me look upon those who watch for my downfall.{d}"
+        },
+        {
+          "v": 11,
+          "text": "Do not kill them, or my people may forget.\nScatter them by your power and bring them down, my Lord, our shield."
+        },
+        {
+          "v": 12,
+          "text": "The words on their lips are the sin of their mouths. Let them be caught in their pride\nfor the curses and lies they speak."
+        },
+        {
+          "v": 13,
+          "text": "Bring them to an end in fury, bring them to an end until they are gone.\nLet it be known to the ends of the earth that God rules in Jacob.\nSelah"
+        },
+        {
+          "v": 14,
+          "text": "They come back at evening, growling like dogs\nas they circle the city."
+        },
+        {
+          "v": 15,
+          "text": "They roam about looking for food;\nif they are not satisfied, they stay the night.{e}"
+        },
+        {
+          "v": 16,
+          "text": "But I will sing of your strength; at dawn I will shout for joy about your faithful love.\nYou have been my fortress, my place of escape in the day of my trouble."
+        },
+        {
+          "v": 17,
+          "text": "My strength, I will make music to you,\nbecause God is my fortress, my God of faithful love."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "59 title",
+          "text": "WLC 59:1 is the superscription; reader 59:1–17 maps to WLC 59:2–18. ‘Do Not Destroy’ is likely a musical direction; miktam is an uncertain title term. The incident recalls 1 Samuel 19:11."
+        },
+        {
+          "m": "b",
+          "ref": "59:5",
+          "text": "Selah is a Hebrew performance marking of uncertain meaning, repeated at verse 13."
+        },
+        {
+          "m": "c",
+          "ref": "59:9",
+          "text": "The WLC has ‘his strength’ here, in contrast to ‘my strength’ at verse 17. ‘In the face of’ supplies a link to the preceding opponents without changing the pronoun."
+        },
+        {
+          "m": "d",
+          "ref": "59:10",
+          "text": "‘My God of faithful love’ follows the WLC reading tradition; the written form has ‘his faithful love.’ The last line does not say precisely what the speaker will see."
+        },
+        {
+          "m": "e",
+          "ref": "59:15",
+          "text": "The final Hebrew verb as pointed can mean spending the night or staying the night. Some understand it as grumbling in the context of hungry dogs."
+        }
+      ],
+      "title": "For the music leader. According to “Do Not Destroy.” A miktam of David, when Saul sent men to watch the house and kill him.{a}",
+      "subheads": {
+        "1": "Rescue Me From My Enemies",
+        "6": "Dogs at Night",
+        "11": "Do Not Kill Them Yet",
+        "14": "Dogs Again",
+        "16": "I Will Sing of Your Strength"
+      }
+    },
+    {
+      "n": 60,
+      "paras": [
+        1,
+        5,
+        9
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "God, you rejected us and broke through our defenses.\nYou were angry; restore us now."
+        },
+        {
+          "v": 2,
+          "text": "You made the earth shake and split it open.\nHeal its cracks, for it is tottering."
+        },
+        {
+          "v": 3,
+          "text": "You made your people see hard times;\nyou gave us wine that makes us stagger."
+        },
+        {
+          "v": 4,
+          "text": "You gave those who revere you a banner to raise\nfor the sake of truth.\nSelah{b}"
+        },
+        {
+          "v": 5,
+          "text": "So that those you love may be rescued,\nsave with your right hand and answer me.{c}"
+        },
+        {
+          "v": 6,
+          "text": "God has spoken in his holiness:\n“I will exult; I will divide up Shechem and measure out the Valley of Succoth."
+        },
+        {
+          "v": 7,
+          "text": "Gilead is mine, and Manasseh is mine. Ephraim is my helmet,\nand Judah is my ruler’s staff."
+        },
+        {
+          "v": 8,
+          "text": "Moab is my washbasin. I will throw my sandal over Edom.\nPhilistia, shout in triumph over me!”{d}"
+        },
+        {
+          "v": 9,
+          "text": "Who will bring me into the fortified city?\nWho has led me as far as Edom?"
+        },
+        {
+          "v": 10,
+          "text": "Have you not rejected us, God?\nYou no longer go out with our armies, God."
+        },
+        {
+          "v": 11,
+          "text": "Give us help against the enemy,\nfor human help cannot save us."
+        },
+        {
+          "v": 12,
+          "text": "With God we will act with strength,\nand he will tread down our enemies."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "60 title",
+          "text": "WLC 60:1–2 forms the superscription; reader 60:1–12 maps to WLC 60:3–14. ‘Lily of the Testimony’ is likely a musical direction; miktam is uncertain. The superscription names Joab and twelve thousand; compare the distinct records in 2 Samuel 8 and 1 Chronicles 18 without harmonizing them."
+        },
+        {
+          "m": "b",
+          "ref": "60:4",
+          "text": "The WLC reads ‘for the sake of truth’; another reading takes the last term as a bow rather than truth. Selah is an uncertain Hebrew performance marking."
+        },
+        {
+          "m": "c",
+          "ref": "60:5",
+          "text": "The WLC reading tradition says ‘answer me’; the written form can read ‘answer us.’"
+        },
+        {
+          "m": "d",
+          "ref": "60:8",
+          "text": "The WLC has an imperative addressed to Philistia, ‘shout in triumph over me,’ in contrast to related wording at Psalm 108:9. Its force may be ironic."
+        }
+      ],
+      "title": "For the music leader. According to “Lily of the Testimony.” A miktam of David, for teaching: when he fought Aram-naharaim and Aram-zobah, and Joab returned and struck down twelve thousand of Edom in the Valley of Salt.{a}",
+      "subheads": {
+        "1": "You Have Rejected Us",
+        "5": "Save Us With Your Right Hand",
+        "9": "With God We Will Win"
+      }
+    }
+  ]
+}
