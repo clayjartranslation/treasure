@@ -2,7 +2,7 @@
  "id": "psalms",
  "name": "Psalms",
  "division": "Old Testament",
- "sourceNote": "Psalms reader 1–30: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 406 Hebrew records are represented in 392 stable numbered reader verses and 27 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. The source workflow for reader chapters 31–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Psalms reader 1–35: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 515 Hebrew records are represented in 499 stable numbered reader verses and 31 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. The source workflow for reader chapters 36–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -414,6 +414,67 @@
     "source": "30:2–13",
     "reader": "30:1–12",
     "verseOffset": -1
+   },
+   {
+    "source": "31:1",
+    "reader": "31:intro",
+    "field": "title",
+    "position": "before reader 31:1"
+   },
+   {
+    "source": "31:2–25",
+    "reader": "31:1–24",
+    "verseOffset": -1
+   },
+   {
+    "source": "32:1",
+    "reader": "32:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 32:1"
+   },
+   {
+    "source": "32:1",
+    "reader": "32:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "32:2–11",
+    "reader": "32:2–11",
+    "verseOffset": 0
+   },
+   {
+    "source": "33:1–22",
+    "reader": "33:1–22",
+    "verseOffset": 0
+   },
+   {
+    "source": "34:1",
+    "reader": "34:intro",
+    "field": "title",
+    "position": "before reader 34:1"
+   },
+   {
+    "source": "34:2–23",
+    "reader": "34:1–22",
+    "verseOffset": -1
+   },
+   {
+    "source": "35:1",
+    "reader": "35:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 35:1"
+   },
+   {
+    "source": "35:1",
+    "reader": "35:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "35:2–28",
+    "reader": "35:2–28",
+    "verseOffset": 0
    }
   ]
  },
@@ -3190,119 +3251,134 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh, you are where I run to be safe.\nNever let me be put to shame.\nRescue me, since you are just."
+     "text": "I have taken shelter in you, Yahweh; never let me be put to shame.\nIn your righteousness, get me out of danger."
     },
     {
      "v": 2,
-     "text": "Lean down and listen to me.\nHurry and rescue me.\nBe a solid rock for me,\na fort that keeps me safe."
+     "text": "Bend your ear toward me and rescue me quickly.\nBe my rock of refuge, the fortress that keeps me safe."
     },
     {
      "v": 3,
-     "text": "You are my cliff and my fortress.\nSo lead me and guide me, because of who you are."
+     "text": "You are my cliff and my fortress;\nfor the sake of your name, lead me and show me the way."
     },
     {
      "v": 4,
-     "text": "Pull me out of the net they hid for me,\nsince you are where I am safe."
+     "text": "Pull me out of the net they hid for me,\nfor you are my refuge."
     },
     {
      "v": 5,
-     "text": "I put my spirit into your hands.{a}\nYou have set me free, Yahweh, God of truth."
+     "text": "I entrust my spirit to your hand;\nyou have ransomed me, Yahweh, God of faithfulness."
     },
     {
      "v": 6,
-     "text": "I cannot stand people who hold on to worthless idols,{b}\nbut I trust in Yahweh."
+     "text": "I hate those who cling to empty falsehoods;\nas for me, I trust Yahweh.{b}"
     },
     {
      "v": 7,
-     "text": "I will be glad and celebrate your faithful love,\nbecause you noticed my suffering.\nYou understood how hard it was for my soul,"
+     "text": "I will exult and be glad in your faithful love,\nbecause you saw my suffering and knew the distress I was in."
     },
     {
      "v": 8,
-     "text": "and you did not give me into the enemy’s hands.\nYou put my feet down in open space."
+     "text": "You did not hand me over to an enemy;\nyou gave my feet room to stand in the open."
     },
     {
      "v": 9,
-     "text": "Yahweh, take pity on me, because I am in trouble.\nMy eyes are tired from crying,\nand my soul and body are tired too."
+     "text": "Show me mercy, Yahweh, for I am in distress.\nGrief has worn out my eye, my very self, and my body."
     },
     {
      "v": 10,
-     "text": "My life is used up by sadness,\nand my years by groaning.\nMy strength is failing because of my sin.{c}\nMy bones are wasting away."
+     "text": "My life is spent in sorrow and my years in sighing.\nMy strength gives way because of my guilt, and my bones grow weak.{c}"
     },
     {
      "v": 11,
-     "text": "With all my enemies around, people sneer at me.\nMy neighbors are the worst.\nMy friends are afraid of me.\nThose who see me out in the street hurry away."
+     "text": "I am an object of insult to all my foes, especially a disgrace to my neighbors;\nmy acquaintances dread seeing me. Those who spot me outdoors run from me."
     },
     {
      "v": 12,
-     "text": "I am forgotten like a dead person.\nI am like a smashed pot."
+     "text": "I have slipped from their minds like someone dead;\nI am like a vessel that has been lost."
     },
     {
      "v": 13,
-     "text": "I have heard many people whispering.\nThere is terror everywhere.\nThey gather and plot against me.\nThey plan to take my life."
+     "text": "I hear many whispering against me: terror all around!\nThey plot together against me, scheming to take my life."
     },
     {
      "v": 14,
-     "text": "But I trusted you, Yahweh.\nI said, “You are my God.”"
+     "text": "But I put my trust in you, Yahweh;\nI say, “You are my God.”"
     },
     {
      "v": 15,
-     "text": "My times are in your hands.\nSave me from the enemies who chase me."
+     "text": "The times of my life are in your hand;\nrescue me from my enemies and those pursuing me."
     },
     {
      "v": 16,
-     "text": "Make your face shine on your servant.\nSave me, because you love me faithfully."
+     "text": "Let your face shine on your servant;\nsave me with your faithful love."
     },
     {
      "v": 17,
-     "text": "Yahweh, do not let me be shamed, since I call on you.\nLet the wicked be shamed.\nLet them lie silent in the grave."
+     "text": "Yahweh, do not let me be shamed, for I have called to you.\nLet the wicked be ashamed and fall silent in Sheol.{d}"
     },
     {
      "v": 18,
-     "text": "Let lying lips be shut tight.\nThey speak with pride and contempt\nagainst people who do right."
+     "text": "Let lying lips be silenced,\nthe lips that speak shamelessly against the innocent with pride and contempt."
     },
     {
      "v": 19,
-     "text": "What a store of goodness you keep\nfor people who fear you!\nYou hand it out in full view of everyone\nto those who run to you for safety."
+     "text": "How great is the goodness you have stored up for those who revere you!\nIn plain sight of others you show it to those who take shelter in you."
     },
     {
      "v": 20,
-     "text": "You tuck them away in the cover of your presence\nfrom human plots.\nYou keep them safe inside a shelter\nfrom fighting tongues."
+     "text": "You hide them in your presence, away from human plots;\nyou shelter them from the strife of accusing tongues.{e}"
     },
     {
      "v": 21,
-     "text": "Blessed be Yahweh,\nbecause he showed me amazing faithful love\nwhen I was in a city under attack."
+     "text": "Blessed be Yahweh!\nHe showed me astonishing faithful love in a city under siege.{f}"
     },
     {
      "v": 22,
-     "text": "In my panic I said,\n“You can no longer see me.”\nBut you heard my pleading voice\nwhen I called to you."
+     "text": "In my alarm I said, “I have been cut off from your sight.”\nYet you heard my pleading when I cried to you for help."
     },
     {
      "v": 23,
-     "text": "Love Yahweh, all his faithful people!\nYahweh protects the faithful,\nbut he pays back in full anyone who acts with pride."
+     "text": "Love Yahweh, all who are faithful to him!\nYahweh guards the faithful, but pays back the arrogant in full."
     },
     {
      "v": 24,
-     "text": "Be strong and brave in your hearts,\nall of you who wait for Yahweh."
+     "text": "Be strong and let your hearts take courage,\nall you who wait in hope for Yahweh."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "31:5",
-     "text": "Jesus said these words as he died. See Luke 23:46."
+     "ref": "31 title",
+     "text": "WLC 31:1 is the title; its verses 2–25 map to reader 31:1–24."
     },
     {
      "m": "b",
      "ref": "31:6",
-     "text": "Hebrew “vanities of emptiness.” The Septuagint and some Hebrew copies say this. The standard Hebrew text says “I hate.”"
+     "text": "The WLC has the psalmist say ‘I hate’; ‘empty falsehoods’ may refer to idols."
     },
     {
      "m": "c",
      "ref": "31:10",
-     "text": "The Septuagint and the Syriac say “because of my suffering.”"
+     "text": "The WLC reads ‘because of my guilt’; the line gives no specific offense."
+    },
+    {
+     "m": "d",
+     "ref": "31:17",
+     "text": "Sheol is the realm of the dead."
+    },
+    {
+     "m": "e",
+     "ref": "31:20",
+     "text": "The word rendered ‘plots’ is difficult; the following line describes strife caused by speech."
+    },
+    {
+     "m": "f",
+     "ref": "31:21",
+     "text": "The phrase can also mean ‘in a fortified city.’ The Hebrew does not name the city."
     }
    ],
-   "title": "For the music director. A psalm of David.",
+   "title": "For the music leader. A psalm of David.{a}",
    "subheads": {
     "1": "My Rock and My Fortress",
     "9": "Pity Me",
@@ -3321,69 +3397,74 @@
    "verses": [
     {
      "v": 1,
-     "text": "Happy is the person whose wrongdoing is forgiven,\nwhose sin is wiped from sight.{b}"
+     "text": "How fortunate those are whose rebellion has been lifted away,\nwhose sin has been covered!"
     },
     {
      "v": 2,
-     "text": "Happy is the person whose guilt Yahweh does not hold against him,\nand whose spirit has no trickery."
+     "text": "How fortunate the person whose guilt Yahweh does not count against them,\nand whose spirit has no deceit!"
     },
     {
      "v": 3,
-     "text": "When I said nothing about my sin, my bones wasted away\nwhile I groaned all day."
+     "text": "When I stayed silent, my bones wasted away\nas I groaned all day long."
     },
     {
      "v": 4,
-     "text": "Day and night your hand pressed down on me.\nMy strength dried up like a field in a summer drought.{c}\nSelah"
+     "text": "Your hand lay heavy on me day and night;\nmy vigor dried up as in the heat of summer.\nSelah{b}"
     },
     {
      "v": 5,
-     "text": "Then I told you my sin\nand did not hide my guilt.\nI said, “I will admit my rebellion to Yahweh.”\nAnd you forgave my guilt and sin.\nSelah"
+     "text": "I made my sin known to you and did not cover up my guilt.\nI said, “I will confess my rebellions to Yahweh,”\nand you lifted away the guilt of my sin.\nSelah"
     },
     {
      "v": 6,
-     "text": "So let every loyal person pray to you\nwhile you can still be found.{d}\nWhen a flood of water rises,\nit will not touch them."
+     "text": "That is why all who are faithful should pray to you while you can be found.\nEven when mighty waters surge, they will not reach them.{c}"
     },
     {
      "v": 7,
-     "text": "You are my hiding place.\nYou keep me out of trouble.\nYou wrap me in shouts of rescue.\nSelah"
+     "text": "You are a hiding place for me; you guard me from distress.\nYou surround me with cries of deliverance.\nSelah"
     },
     {
      "v": 8,
-     "text": "I will teach you and show you the road to take.\nI will advise you, and my eye will be on you."
+     "text": "I will give you insight and teach you the road you should take;\nI will counsel you with my eye on you.{d}"
     },
     {
      "v": 9,
-     "text": "Do not act like a horse or a mule that has no sense.\nThey must be held in line with a bit and bridle,\nor they will not stay close to you."
+     "text": "Do not be like a horse or mule with no understanding,\nwhich needs a bit and bridle to hold it in check\nor it will not come near you.{e}"
     },
     {
      "v": 10,
-     "text": "The wicked have many sorrows,\nbut faithful love surrounds the person who trusts Yahweh."
+     "text": "The wicked have many sorrows;\nfaithful love surrounds whoever trusts in Yahweh."
     },
     {
      "v": 11,
-     "text": "Celebrate in Yahweh and be glad, you who do right.\nSing for joy, all who have honest hearts."
+     "text": "Be glad in Yahweh and celebrate, you who do what is right!\nShout for joy, all whose hearts are honest!"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "32 title",
-     "text": "Hebrew maskil. Its meaning is uncertain. It is in thirteen psalm titles. It may mean “a skillful psalm” or “a teaching psalm.” Verse 8 uses a word from the same root: “I will teach you.”"
+     "text": "WLC 32:1 gives both the heading and verse 1. Maskil is a Hebrew title term of uncertain meaning, possibly connected to insight or instruction."
     },
     {
      "m": "b",
-     "ref": "32:1",
-     "text": "Romans 4:7–8 quotes verses 1–2."
+     "ref": "32:4",
+     "text": "The Hebrew uses difficult imagery about vigor or moisture changing in summer drought. Selah marks an uncertain feature of performance; it recurs in verses 5 and 7."
     },
     {
      "m": "c",
-     "ref": "32:4",
-     "text": "The meaning of the Hebrew is uncertain."
+     "ref": "32:6",
+     "text": "Hebrew ‘at a time of finding’; it does not explicitly say who or what is found."
     },
     {
      "m": "d",
-     "ref": "32:6",
-     "text": "Hebrew “at a time of finding.” The meaning is uncertain."
+     "ref": "32:8",
+     "text": "The speaker is not identified; this may be Yahweh’s response or instruction from the psalmist."
+    },
+    {
+     "m": "e",
+     "ref": "32:9",
+     "text": "The last clause is compressed; it may describe why the restraint is needed or what the restraint prevents."
     }
    ],
    "title": "By David. A maskil.{a}",
@@ -3405,98 +3486,103 @@
    "verses": [
     {
      "v": 1,
-     "text": "Shout for joy to Yahweh, you who do right.\nPraise looks good on honest people."
+     "text": "Cry out with joy in Yahweh, you who do what is right!\nPraise is fitting for people of integrity."
     },
     {
      "v": 2,
-     "text": "Thank Yahweh with the lyre.\nPlay to him on the ten-string harp."
+     "text": "Thank Yahweh to the sound of the lyre;\nmake music to him on a ten-stringed harp."
     },
     {
      "v": 3,
-     "text": "Sing him a brand-new song.\nPlay well, and shout out loud."
+     "text": "Sing him a song no one has sung before;\nplay with skill and raise a joyful shout."
     },
     {
      "v": 4,
-     "text": "Yahweh’s word is true,\nand everything he does can be trusted."
+     "text": "Yahweh’s word is right,\nand he is faithful in everything he does."
     },
     {
      "v": 5,
-     "text": "He loves justice and fairness.\nYahweh’s faithful love fills the whole earth."
+     "text": "He loves righteousness and justice;\nthe earth is full of Yahweh’s faithful love."
     },
     {
      "v": 6,
-     "text": "Yahweh spoke, and the skies were made.\nThe breath of his mouth made every star."
+     "text": "Yahweh spoke the heavens into being;\nhis breath brought forth all the stars that fill them.{a}"
     },
     {
      "v": 7,
-     "text": "He heaps up the ocean water like a pile.{a}\nHe puts the deep seas in storerooms."
+     "text": "He gathers the sea waters as into a mound;\nhe puts the ocean depths in storehouses.{b}"
     },
     {
      "v": 8,
-     "text": "Let the whole earth fear Yahweh.\nLet everyone in the world be in awe of him."
+     "text": "Let all the earth revere Yahweh;\nlet everyone who inhabits the world stand in awe of him."
     },
     {
      "v": 9,
-     "text": "He spoke, and it happened.\nHe gave an order, and it stood there."
+     "text": "He spoke, and it came to be;\nhe gave the command, and it stood."
     },
     {
      "v": 10,
-     "text": "Yahweh wrecks the plans of nations.\nHe ruins what the peoples have in mind."
+     "text": "Yahweh brings the nations’ counsel to nothing\nand frustrates the designs of whole peoples."
     },
     {
      "v": 11,
-     "text": "Yahweh’s plans stand forever,\nand so do the purposes of his heart, age after age."
+     "text": "Yahweh’s counsel stands forever;\nwhat he sets his heart on endures from one generation to the next."
     },
     {
      "v": 12,
-     "text": "Joyful is the country that has Yahweh as its God,\nthe people he picked to belong to him."
+     "text": "How fortunate the nation whose God is Yahweh,\nthe people he chose for his own inheritance!"
     },
     {
      "v": 13,
-     "text": "From heaven Yahweh gazes down\nand spots every person alive."
+     "text": "From heaven Yahweh looks down\nand sees all humankind."
     },
     {
      "v": 14,
-     "text": "From the home where he sits, he looks out\nover everyone who lives on earth."
+     "text": "From the place where he dwells\nhe watches everyone who lives on earth."
     },
     {
      "v": 15,
-     "text": "He formed the heart of every one of them,\nand he understands all they do."
+     "text": "He shapes all their hearts\nand understands everything they do."
     },
     {
      "v": 16,
-     "text": "No king wins because his army is big.\nNo warrior escapes because he is strong."
+     "text": "No king is saved by the size of his army;\nno warrior escapes because of his great strength."
     },
     {
      "v": 17,
-     "text": "Hoping that a horse will save you is a joke.\nWith all its strength, it cannot rescue anyone."
+     "text": "A horse gives false hope of rescue;\neven its great strength cannot save."
     },
     {
      "v": 18,
-     "text": "Look, Yahweh’s eyes are on those who fear him,\non those who count on his faithful love."
+     "text": "Look, Yahweh watches over those who revere him,\nthose who put their hope in his faithful love,"
     },
     {
      "v": 19,
-     "text": "He will save their lives from death\nand keep them alive when food runs out."
+     "text": "to snatch them back from death\nand keep them alive through famine."
     },
     {
      "v": 20,
-     "text": "We are waiting for Yahweh.\nHe is our helper and our shield."
+     "text": "We wait for Yahweh with our whole being;\nhe is our help and our shield."
     },
     {
      "v": 21,
-     "text": "Our hearts are glad because of him,\nfor we trust his holy name."
+     "text": "Our hearts are glad in him,\nfor we have trusted in his holy name."
     },
     {
      "v": 22,
-     "text": "Yahweh, may your faithful love rest on us,\njust as we have put our hope in you."
+     "text": "Let your faithful love rest on us, Yahweh,\nas we put our hope in you."
     }
    ],
    "notes": [
     {
      "m": "a",
+     "ref": "33:6",
+     "text": "Hebrew ‘all their host,’ picturing the multitude of heavenly bodies."
+    },
+    {
+     "m": "b",
      "ref": "33:7",
-     "text": "Some ancient versions say “as in a leather bag.”"
+     "text": "The WLC likens the gathered waters to a heap or mound."
     }
    ],
    "subheads": {
@@ -3518,126 +3604,116 @@
    "verses": [
     {
      "v": 1,
-     "text": "I will bless Yahweh at all times.\nHis praise will always be on my lips."
+     "text": "I will bless Yahweh at all times;\nmy mouth will never stop praising him.{b}"
     },
     {
      "v": 2,
-     "text": "I will boast about Yahweh.\nLet the humble listen and rejoice."
+     "text": "Yahweh is the one I boast about;\nlet the lowly hear it and rejoice."
     },
     {
      "v": 3,
-     "text": "Declare with me how great Yahweh is.\nTogether let us make his name high."
+     "text": "Speak of Yahweh’s greatness with me;\nlet us lift up his name together."
     },
     {
      "v": 4,
-     "text": "I searched for Yahweh, and he replied.\nHe freed me from everything I feared."
+     "text": "I sought Yahweh and he answered me;\nhe took me out of all that terrified me."
     },
     {
      "v": 5,
-     "text": "Those who looked to him lit up with joy,{b}\nand their faces were never ashamed."
+     "text": "Those who look to him shine with joy;\ntheir faces will not be covered with shame."
     },
     {
      "v": 6,
-     "text": "This poor man called out, and Yahweh heard him.\nHe saved him from every trouble."
+     "text": "This poor man cried out, and Yahweh heard him;\nhe saved him from all his troubles."
     },
     {
      "v": 7,
-     "text": "Yahweh’s angel makes camp around those who fear him\nand saves them."
+     "text": "Yahweh’s messenger camps around those who revere him\nand pulls them out of danger."
     },
     {
      "v": 8,
-     "text": "Taste and see how good Yahweh is.{c}\nHappy is the person who hides in him."
+     "text": "Taste for yourselves and see how good Yahweh is!\nHow fortunate is the person who takes shelter in him."
     },
     {
      "v": 9,
-     "text": "Fear Yahweh, you who are his holy people,\nbecause those who fear him lack nothing."
+     "text": "Revere Yahweh, you who are set apart for him;\nthose who revere him will not go without."
     },
     {
      "v": 10,
-     "text": "Young lions may go without and grow hungry,\nbut those who look for Yahweh will not miss out on any good thing."
+     "text": "Young lions grow poor and go hungry,\nbut those who seek Yahweh will not lack any good thing."
     },
     {
      "v": 11,
-     "text": "Come, children, and listen to me.\nI will teach you to fear Yahweh."
+     "text": "Come, children, and listen to me;\nI will teach you what it means to revere Yahweh."
     },
     {
      "v": 12,
-     "text": "Who among you wants to enjoy life\nand see many good days?{d}"
+     "text": "Who wants to live\nand loves having days in which to see good?"
     },
     {
      "v": 13,
-     "text": "Hold back your tongue from harmful talk,\nand keep your lips from deceiving anyone."
+     "text": "Guard your tongue against evil\nand keep your lips from speaking deceit."
     },
     {
      "v": 14,
-     "text": "Walk away from evil and do good.\nChase after peace and go get it."
+     "text": "Turn your back on evil and do good;\nseek peace and go after it."
     },
     {
      "v": 15,
-     "text": "Yahweh’s eyes are on those who do right,\nand his ears hear their cries."
+     "text": "Yahweh’s eyes are on those who do right,\nand his ears are open to their cry."
     },
     {
      "v": 16,
-     "text": "Yahweh turns against those who do evil.\nHe wipes out even the memory of them from the earth."
+     "text": "Yahweh sets his face against those who do evil,\nto wipe out the very memory of them from the earth."
     },
     {
      "v": 17,
-     "text": "When good people cry out,{e} Yahweh hears.\nHe rescues them from every trouble."
+     "text": "They cried out and Yahweh heard;\nhe rescued them from all their troubles.{c}"
     },
     {
      "v": 18,
-     "text": "Yahweh is close to people with broken hearts.\nHe rescues those whose spirits are crushed."
+     "text": "Yahweh is near those whose hearts are broken;\nhe saves those whose spirits are crushed."
     },
     {
      "v": 19,
-     "text": "A good person may have many troubles,\nbut Yahweh rescues him from every one."
+     "text": "Those who do right face many troubles,\nbut Yahweh rescues them from every one."
     },
     {
      "v": 20,
-     "text": "He protects every bone in his body.\nNot a single one will be snapped.{f}"
+     "text": "He guards all their bones;\nnot a single one is broken.{d}"
     },
     {
      "v": 21,
-     "text": "Evil will be the death of the wicked,\nand those who hate good people will be punished."
+     "text": "Evil will bring death to the wicked,\nand those who hate the righteous will answer for it."
     },
     {
      "v": 22,
-     "text": "Yahweh buys back the lives of his servants.\nNo one who hides in him will have to pay."
+     "text": "Yahweh buys back the lives of his servants;\nno one who takes shelter in him will be held guilty."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "34 title",
-     "text": "This psalm is an acrostic. Each verse begins with the next letter of the Hebrew alphabet. The letter waw has no verse, and verse 22 stands outside the pattern, as in Psalm 25. The title points to 1 Samuel 21:10–15, where the king is called Achish. Abimelech may have been a title for Philistine kings, as in Genesis 20 and 26."
+     "text": "WLC 34:1 is the historical heading; its verses 2–23 map to reader 34:1–22. The title says Abimelech; 1 Samuel 21 names Achish. The names are not harmonized here."
     },
     {
      "m": "b",
-     "ref": "34:5",
-     "text": "Some Hebrew copies, the Septuagint, and the Syriac say, “Look to him and be bright with joy, and your faces will never be ashamed.”"
+     "ref": "34:1",
+     "text": "The Hebrew poem follows an irregular alphabetic pattern. Its original verse order is retained without trying to recreate the initials in English."
     },
     {
      "m": "c",
-     "ref": "34:8",
-     "text": "Compare 1 Peter 2:3."
+     "ref": "34:17",
+     "text": "The Hebrew does not repeat the subject; the righteous of verse 15 are a likely antecedent."
     },
     {
      "m": "d",
-     "ref": "34:12",
-     "text": "1 Peter 3:10–12 quotes verses 12–16."
-    },
-    {
-     "m": "e",
-     "ref": "34:17",
-     "text": "Hebrew “They cry.”"
-    },
-    {
-     "m": "f",
      "ref": "34:20",
-     "text": "Compare John 19:36."
+     "text": "The Hebrew continues the preceding description of Yahweh’s protection of the righteous person."
     }
    ],
-   "title": "By David, when he pretended to be out of his mind in front of Abimelech.{a} Abimelech threw him out, and he left.",
+   "title": "By David, when he changed his behavior before Abimelech, who drove him away, and he left.{a}",
    "subheads": {
     "1": "Praise at All Times",
     "4": "The Angel Guards Those Who Fear Him",
@@ -3659,150 +3735,150 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh, take on those who take me on.\nFight those who fight me."
+     "text": "Yahweh, take up my case against those who accuse me;\ncontend with those who fight me."
     },
     {
      "v": 2,
-     "text": "Pick up your small shield and your large one,\nand stand up to help me."
+     "text": "Take hold of shield and large shield;\nrise to my aid."
     },
     {
      "v": 3,
-     "text": "Pull out your spear and battle-ax{a} against those chasing me.\nTell me, “I am the one who saves you.”"
+     "text": "Draw the spear and block the way of those pursuing me.\nTell me deep within, “I am the one who saves you.”{b}"
     },
     {
      "v": 4,
-     "text": "Let those who hunt for my life\nbe shamed and embarrassed.\nLet those who plan to hurt me\nturn back in confusion."
+     "text": "Let those after my life be disgraced and humiliated;\nlet those who plan to harm me retreat in shame."
     },
     {
      "v": 5,
-     "text": "Let them be like husks in the wind,\nwith Yahweh’s angel driving them on."
+     "text": "Let them be like chaff swept before the wind,\nwith Yahweh’s messenger driving them away."
     },
     {
      "v": 6,
-     "text": "Let their path be dark and slippery,\nwith Yahweh’s angel chasing them."
+     "text": "Let their path be dark and slippery,\nwith Yahweh’s messenger in pursuit."
     },
     {
      "v": 7,
-     "text": "They hid their net in a pit for me, though I did nothing.\nThey dug a trap for my life, though I did nothing."
+     "text": "Without cause they hid a net for me in a pit;\nwithout cause they dug to take my life."
     },
     {
      "v": 8,
-     "text": "Let disaster hit him by surprise.\nLet the net he hid catch him.\nLet him fall into that same disaster."
+     "text": "Let ruin catch him unawares; let the net he hid catch him;\nlet him fall into ruin himself.{c}"
     },
     {
      "v": 9,
-     "text": "Then I will celebrate in Yahweh\nand be thrilled that he saves me."
+     "text": "Then my whole being will exult in Yahweh\nand rejoice in the rescue he brings."
     },
     {
      "v": 10,
-     "text": "Every bone in my body will say,\n“Yahweh, no one compares to you!\nYou rescue the weak from people far stronger.\nYou rescue the poor and needy from those who rob them.”"
+     "text": "Every bone in me will say, “Yahweh, who is like you?\nYou rescue the weak from those too strong for them,\nthe weak and needy from those who rob them.”"
     },
     {
      "v": 11,
-     "text": "Witnesses who lie take the stand.\nThey quiz me about matters I know nothing of."
+     "text": "Malicious witnesses come forward;\nthey question me about things I know nothing about."
     },
     {
      "v": 12,
-     "text": "They repay my kindness with cruelty,\nand leave me feeling empty and alone.{b}"
+     "text": "They pay me back with evil for good\nand leave my soul bereft."
     },
     {
      "v": 13,
-     "text": "But when they were ill, I put on sackcloth.\nI humbled myself by going without food.\nMy prayer came back to me unanswered.{c}"
+     "text": "But when they were sick, I put on sackcloth;\nI humbled myself by fasting, and my prayer returned to my breast.{d}"
     },
     {
      "v": 14,
-     "text": "I walked about as sad as if I had lost a friend or brother.\nI bent low in sorrow,\nlike someone crying for his mother."
+     "text": "I went about as though grieving a friend or a brother;\nI bowed down in sorrow as if mourning my mother."
     },
     {
      "v": 15,
-     "text": "But when I limped, they gathered and cheered.\nAttackers I did not know came together against me.\nThey tore at me and would not stop."
+     "text": "But when I stumbled, they were delighted and gathered together.\nAttackers gathered against me without my knowing;\nthey tore at me and would not stop.{e}"
     },
     {
      "v": 16,
-     "text": "Like ungodly clowns who mock for a piece of cake,{d}\nthey gritted their teeth at me."
+     "text": "With profane mockery they jeered at me\nand ground their teeth against me.{f}"
     },
     {
      "v": 17,
-     "text": "Lord, how long will you just look on?\nSave my life from their ruin,\nmy precious life{e} from these lions."
+     "text": "My Lord, how long will you watch?\nBring my life back from their destruction, my only life from the young lions."
     },
     {
      "v": 18,
-     "text": "I will thank you in the large assembly.\nAmong a huge crowd, I will praise you."
+     "text": "I will thank you in the great assembly\nand praise you among a mighty crowd."
     },
     {
      "v": 19,
-     "text": "Do not let my enemies celebrate over me without cause.\nDo not let people who hate me for nothing wink at each other.{f}"
+     "text": "Do not let those who are my enemies without cause rejoice over me;\ndo not let those who hate me for nothing wink at each other."
     },
     {
      "v": 20,
-     "text": "They do not talk of peace.\nThey plot lies\nagainst quiet people in the land."
+     "text": "They do not speak for peace;\nthey devise deceit against the quiet people of the land."
     },
     {
      "v": 21,
-     "text": "They opened their mouths wide at me and said,\n“Ha! Ha! We saw it ourselves!”"
+     "text": "They opened their mouths wide against me, saying,\n“Aha! Aha! We saw it with our own eyes!”"
     },
     {
      "v": 22,
-     "text": "You have seen it, Yahweh, so do not stay quiet.\nLord, do not stand far from me."
+     "text": "You have seen it, Yahweh; do not stay silent.\nMy Lord, do not stay far away from me."
     },
     {
      "v": 23,
-     "text": "Wake up and stand up for my rights,\nfor my case, my God and my Lord."
+     "text": "Wake up! Rise to give me justice,\nmy God and my Lord, rise to plead my case."
     },
     {
      "v": 24,
-     "text": "Yahweh my God, say I am in the right, since you are fair.\nDo not let them cheer over me."
+     "text": "Give judgment for me according to your righteousness, Yahweh my God;\ndo not let them gloat over me."
     },
     {
      "v": 25,
-     "text": "Do not let them think, “Ha, we got what we wanted!”\nDo not let them say, “We swallowed him whole.”"
+     "text": "Do not let them think, “Aha! Just what we wanted!”\nDo not let them say, “We swallowed him up.”"
     },
     {
      "v": 26,
-     "text": "May all who are happy about my trouble\nbe ashamed and confused.\nMay those who put themselves above me\nbe wrapped in shame and disgrace."
+     "text": "Let all those who rejoice over my trouble be ashamed and humiliated together;\nlet those who make themselves great at my expense be clothed with shame and disgrace."
     },
     {
      "v": 27,
-     "text": "May those who want me proved right\nshout for joy and be glad.\nMay they always say,\n“Yahweh is great! He is pleased when his servant is well!”"
+     "text": "Let those who want to see me vindicated shout and rejoice;\nlet them keep saying, “Great is Yahweh, who delights in his servant’s well-being.”"
     },
     {
      "v": 28,
-     "text": "Then my tongue will tell of your goodness\nand your praise all day long."
+     "text": "Then my tongue will tell of your righteousness\nand speak your praise all day long."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "35:3",
-     "text": "Or “and block the way.”"
+     "ref": "35 title",
+     "text": "WLC 35:1 gives both the title and verse 1."
     },
     {
      "m": "b",
-     "ref": "35:12",
-     "text": "Hebrew “loss of children to my soul.”"
+     "ref": "35:3",
+     "text": "The Hebrew can be read as a command to close or block; some instead understand the word as a second weapon."
     },
     {
      "m": "c",
-     "ref": "35:13",
-     "text": "Maybe it means he prayed with his head down on his chest, or that his prayer did no good."
+     "ref": "35:8",
+     "text": "The Hebrew shifts from plural opponents to a singular figure without identifying that person."
     },
     {
      "m": "d",
-     "ref": "35:16",
-     "text": "The meaning of the Hebrew is uncertain."
+     "ref": "35:13",
+     "text": "Literally the prayer ‘returns to my breast’; the image is difficult and its precise sense uncertain."
     },
     {
      "m": "e",
-     "ref": "35:17",
-     "text": "Hebrew “my only one,” as in Psalm 22:20."
+     "ref": "35:15",
+     "text": "The identity of the people who gathered is uncertain; ‘attackers’ reflects the hostile action in the verse."
     },
     {
      "m": "f",
-     "ref": "35:19",
-     "text": "Compare John 15:25, “They hated me for no reason.”"
+     "ref": "35:16",
+     "text": "The Hebrew description of the scoffers is difficult; the wording does not settle the specific kind or setting of the mockery."
     }
    ],
-   "title": "By David.",
+   "title": "By David.{a}",
    "subheads": {
     "1": "Fight My Fights",
     "4": "Let Their Traps Catch Them",
