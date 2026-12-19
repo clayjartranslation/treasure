@@ -2,7 +2,7 @@
  "id": "proverbs",
  "name": "Proverbs",
  "division": "Old Testament",
- "sourceNote": "Proverbs reader 1–10: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Prov.xml. Raw SHA-256 964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161; Git blob c999b67fd1b44bb9474ee9a2b2d66c2453ffdd90. All 288 WLC records map one-to-one to stable numbered reader verses. Proverbs 1:1 remains numbered as the source’s Solomon attribution; no title is added and the existing display headings remain separate. The collection notice ‘Proverbs of Solomon’ remains inside numbered Proverbs 10:1 and is not a separate display title. The source workflow for reader chapters 11–31 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Proverbs reader 1–15: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Prov.xml. Raw SHA-256 964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161; Git blob c999b67fd1b44bb9474ee9a2b2d66c2453ffdd90. All 440 WLC records map one-to-one to stable numbered reader verses. Proverbs 1:1 remains numbered as the source’s Solomon attribution; no title is added and the existing display headings remain separate. The collection notice ‘Proverbs of Solomon’ remains inside numbered Proverbs 10:1 and is not a separate display title. The source workflow for reader chapters 16–31 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -54,6 +54,31 @@
    {
     "source": "10:1–32",
     "reader": "10:1–32",
+    "verseOffset": 0
+   },
+   {
+    "source": "11:1–31",
+    "reader": "11:1–31",
+    "verseOffset": 0
+   },
+   {
+    "source": "12:1–28",
+    "reader": "12:1–28",
+    "verseOffset": 0
+   },
+   {
+    "source": "13:1–25",
+    "reader": "13:1–25",
+    "verseOffset": 0
+   },
+   {
+    "source": "14:1–35",
+    "reader": "14:1–35",
+    "verseOffset": 0
+   },
+   {
+    "source": "15:1–33",
+    "reader": "15:1–33",
     "verseOffset": 0
    }
   ]
@@ -1600,159 +1625,144 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh is disgusted by cheating scales,\nbut he is pleased by an accurate weight.{a}"
+     "text": "Yahweh detests a rigged balance,\nbut an honest stone weight delights him."
     },
     {
      "v": 2,
-     "text": "Pride arrives, and shame follows close behind.\nWisdom stays with the humble."
+     "text": "When arrogance comes, disgrace comes with it;\nwisdom is with the modest."
     },
     {
      "v": 3,
-     "text": "Honesty guides decent people.\nCrooked dealing destroys the unfaithful."
+     "text": "The integrity of the upright guides them;\nthe crookedness of the treacherous ruins them."
     },
     {
      "v": 4,
-     "text": "Money cannot help on the day of judgment,\nbut doing right saves a life from death.{b}"
+     "text": "Wealth does no good on the day of wrath,\nbut righteousness rescues from death."
     },
     {
      "v": 5,
-     "text": "A blameless person’s goodness keeps his road straight,\nbut the wicked trip over their own evil."
+     "text": "The righteousness of the blameless keeps their road straight;\nthe wicked fall by their own wickedness."
     },
     {
      "v": 6,
-     "text": "The goodness of honest people sets them free,\nbut the unfaithful get caught by their own greed."
+     "text": "The righteousness of the upright rescues them;\nthe treacherous are caught by what they crave."
     },
     {
      "v": 7,
-     "text": "When a wicked person dies, his hope dies with him.\nWhat he expected from his power is lost.{c}"
+     "text": "When a wicked person dies, his hope perishes;\nthe expectation of the powerful comes to nothing.{a}"
     },
     {
      "v": 8,
-     "text": "A good person is pulled out of trouble,\nand a wicked one steps into it instead."
+     "text": "The righteous are pulled out of trouble,\nand the wicked come into it in their place."
     },
     {
      "v": 9,
-     "text": "A godless person ruins his neighbor with words,\nbut good people escape through what they know."
+     "text": "The godless ruin their neighbors with their mouths,\nbut the righteous escape through knowledge."
     },
     {
      "v": 10,
-     "text": "When good people succeed, the whole city celebrates.\nWhen the wicked die, people cheer."
+     "text": "When things go well for the righteous, a town rejoices;\nwhen the wicked perish, it shouts for joy."
     },
     {
      "v": 11,
-     "text": "A city is lifted up by the blessing of honest people.\nThe words of the wicked pull it to the ground."
+     "text": "By the blessing of the upright a town is lifted up,\nbut by the mouth of the wicked it is torn down."
     },
     {
      "v": 12,
-     "text": "Putting down your neighbor shows a lack of sense.\nA person with understanding keeps quiet."
+     "text": "Whoever despises a neighbor lacks sense;\na person of understanding keeps quiet."
     },
     {
      "v": 13,
-     "text": "A gossip wanders about telling secrets.\nA trustworthy person keeps things private."
+     "text": "A gossip goes about uncovering confidences,\nbut someone trustworthy keeps a matter covered."
     },
     {
      "v": 14,
-     "text": "A nation with no direction collapses.\nWith many advisers, it is safe."
+     "text": "Without sound direction a people falls;\ndeliverance comes through many counselors."
     },
     {
      "v": 15,
-     "text": "Anyone who guarantees a stranger’s loan will be hurt.\nAnyone who refuses such deals stays safe."
+     "text": "Whoever guarantees a stranger’s debt will suffer for it;\nwhoever refuses to seal a pledge with a handshake is secure."
     },
     {
      "v": 16,
-     "text": "A kind woman earns respect.\nRuthless men gather wealth.{d}"
+     "text": "A gracious woman takes hold of honor,\nbut ruthless men take hold of wealth."
     },
     {
      "v": 17,
-     "text": "A merciful person does himself a favor.\nA cruel person damages his own body."
+     "text": "A kind person does himself good;\na cruel person brings trouble on his own flesh."
     },
     {
      "v": 18,
-     "text": "The pay of a wicked person is an illusion.\nThe one who plants goodness gets a real reward."
+     "text": "The wicked earn a deceptive wage,\nbut whoever sows righteousness earns a dependable reward."
     },
     {
      "v": 19,
-     "text": "Doing right leads firmly to life.\nChasing evil leads to death."
+     "text": "Steadfast righteousness leads to life,\nbut the pursuit of evil leads to death."
     },
     {
      "v": 20,
-     "text": "Yahweh is disgusted by twisted hearts,\nbut he is pleased with those whose lives are blameless."
+     "text": "Yahweh detests crooked hearts;\nthose whose way is blameless delight him."
     },
     {
      "v": 21,
-     "text": "You can be sure of this: the guilty will not escape punishment,\nbut the children of good people will go free."
+     "text": "Be sure of this: an evildoer will not go unpunished,\nbut the children of the righteous will escape.{b}"
     },
     {
      "v": 22,
-     "text": "A pig with a gold ring in its nose\nis like a beautiful woman with no good sense."
+     "text": "Like a gold ring in a pig’s snout\nis a beautiful woman without good judgment."
     },
     {
      "v": 23,
-     "text": "Good people want only what is good.\nThe wicked can expect only anger."
+     "text": "The desire of the righteous leads only to good;\nthe expectation of the wicked ends in wrath."
     },
     {
      "v": 24,
-     "text": "One person gives freely and ends up with more.\nAnother saves too much and ends up poor."
+     "text": "One gives freely and gains even more;\nanother withholds what is due and ends up in want."
     },
     {
      "v": 25,
-     "text": "Generous people will do well.\nThose who bring others refreshment will find refreshment themselves."
+     "text": "A generous person is well supplied;\nwhoever gives water will be given water in turn."
     },
     {
      "v": 26,
-     "text": "People curse a man who hoards his grain,\nbut they bless the one who sells it."
+     "text": "People curse the one who holds back grain,\nbut blessing comes on the head of the one who sells it."
     },
     {
      "v": 27,
-     "text": "Whoever searches for good finds approval.\nWhoever goes looking for evil will have it find him."
+     "text": "Whoever is eager for good seeks favor;\nwhoever looks for harm will have it come upon him."
     },
     {
      "v": 28,
-     "text": "Those who trust their money will fall,\nbut good people will thrive like green leaves."
+     "text": "Whoever trusts in wealth will fall;\nthe righteous will flourish like green leaves."
     },
     {
      "v": 29,
-     "text": "Whoever brings trouble to his family will inherit only wind.\nThe fool will end up working for the wise."
+     "text": "Whoever brings trouble on his household inherits wind,\nand the fool becomes servant to the wise at heart."
     },
     {
      "v": 30,
-     "text": "The result of good living is a tree of life,\nand a wise person wins others over.{e}"
+     "text": "The fruit of the righteous is a tree of life,\nand the wise person wins people.{c}"
     },
     {
      "v": 31,
-     "text": "If good people are paid back on earth,\nhow much more the wicked and the sinful!{f}"
+     "text": "If the righteous receive their due on earth,\nhow much more the wicked and the sinner!"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "11:1",
-     "text": "Literally “a full stone.” Weights were stones that merchants carried in a bag."
+     "ref": "11:7",
+     "text": "The Hebrew word in the second line is unusual in context. ‘The powerful’ is one traditional understanding; it may instead refer to hope associated with wickedness or its resources."
     },
     {
      "m": "b",
-     "ref": "11:4",
-     "text": "The Septuagint does not have this verse."
+     "ref": "11:21",
+     "text": "‘Hand to hand’ is the literal opening. It is understood here as emphatic assurance; the precise force is uncertain."
     },
     {
      "m": "c",
-     "ref": "11:7",
-     "text": "Or “what he expected from his wealth.” The Hebrew is not certain."
-    },
-    {
-     "m": "d",
-     "ref": "11:16",
-     "text": "The Septuagint makes this longer: “A kind wife brings glory to her husband, but a woman who hates what is right brings shame. Lazy people end up in need, but hard workers hold on to wealth.”"
-    },
-    {
-     "m": "e",
      "ref": "11:30",
-     "text": "Or “takes lives.” The Septuagint says “but the lives of lawbreakers are cut short.”"
-    },
-    {
-     "m": "f",
-     "ref": "11:31",
-     "text": "The Septuagint says, “If the righteous are barely saved, where will the ungodly and the sinner be seen?” This is the form quoted in 1 Peter 4:18."
+     "text": "Literally ‘one who takes lives/persons is wise.’ The phrase can describe winning people over or securing lives; the line itself specifies neither a religious conversion nor a method."
     }
    ]
   },
@@ -1764,147 +1774,147 @@
    "verses": [
     {
      "v": 1,
-     "text": "Whoever loves to be corrected loves to learn.\nWhoever hates a warning is stupid as an animal."
+     "text": "Whoever loves correction loves knowledge;\nwhoever hates being rebuked has no sense."
     },
     {
      "v": 2,
-     "text": "Yahweh approves of a good person,\nbut he condemns anyone who makes sneaky plans."
+     "text": "A good person gains Yahweh’s favor,\nbut he condemns a person who schemes."
     },
     {
      "v": 3,
-     "text": "Evil never makes a person secure,\nbut the roots of good people will not be pulled up."
+     "text": "No one is made secure through wickedness;\nthe root of the righteous will not be shaken."
     },
     {
      "v": 4,
-     "text": "A strong wife is a crown to her husband.\nA wife who shames him is like rot in his bones."
+     "text": "A capable wife is her husband’s crown,\nbut one who brings shame is like rot in his bones."
     },
     {
      "v": 5,
-     "text": "Good people make fair plans.\nThe wicked give deceitful advice."
+     "text": "The plans of the righteous are just;\nthe strategies of the wicked are deceitful."
     },
     {
      "v": 6,
-     "text": "The words of the wicked wait like hunters to spill blood.\nThe words of honest people save lives."
+     "text": "The words of the wicked lie in wait for blood,\nbut the mouth of the upright delivers them.{a}"
     },
     {
      "v": 7,
-     "text": "Knock down the wicked and they are gone,\nbut the family of good people stays standing."
+     "text": "Turn the wicked over, and they are gone;\nthe house of the righteous will stand."
     },
     {
      "v": 8,
-     "text": "People praise someone for having good sense.\nThey look down on someone with a warped mind."
+     "text": "A person is praised for good judgment;\na twisted mind will be held in contempt."
     },
     {
      "v": 9,
-     "text": "It is better to be ordinary and have a servant\nthan to act important and go without food."
+     "text": "Better to be of little account and have a servant\nthan to put on airs and have no bread.{b}"
     },
     {
      "v": 10,
-     "text": "A good person knows what his animals need.\nEven the mercy of the wicked has cruelty in it."
+     "text": "The righteous know what their animals need;\neven the mercies of the wicked are cruel."
     },
     {
      "v": 11,
-     "text": "Those who farm their land will have plenty to eat.\nThose who chase empty dreams lack sense.{a}"
+     "text": "Whoever works their soil will have plenty of bread;\nwhoever chases empty things lacks sense."
     },
     {
      "v": 12,
-     "text": "The wicked want what crooks have caught.\nThe roots of good people bear fruit.{b}"
+     "text": "The wicked covet the catch of evildoers,\nbut the root of the righteous yields fruit.{c}"
     },
     {
      "v": 13,
-     "text": "An evil trap is set by a sinful tongue,\nbut a good person gets out of trouble.{c}"
+     "text": "Evil is caught in the trap set by sinful speech;\nthe righteous get out of trouble."
     },
     {
      "v": 14,
-     "text": "A person’s words bring good things to eat,\nand the work of his hands comes back to reward him."
+     "text": "The fruit of a person’s mouth fills them with good;\nwhat a person’s hands have done comes back to them."
     },
     {
      "v": 15,
-     "text": "Fools think their own way is right.\nWise people take advice."
+     "text": "A fool’s road seems right in his own eyes;\nthe wise listen to advice."
     },
     {
      "v": 16,
-     "text": "A fool shows his anger right away.\nA sensible person shrugs off an insult."
+     "text": "A fool’s irritation is known that same day;\na prudent person overlooks an insult."
     },
     {
      "v": 17,
-     "text": "An honest witness tells what is right.\nA lying witness tells what cheats."
+     "text": "Whoever breathes truth tells what is right;\na false witness tells deceit."
     },
     {
      "v": 18,
-     "text": "Thoughtless words cut like swords,\nbut wise people’s words bring healing."
+     "text": "Some speak rashly, like thrusts of a sword;\nthe tongue of the wise brings healing."
     },
     {
      "v": 19,
-     "text": "Honest words last forever.\nA lying tongue lasts a moment."
+     "text": "Truthful lips will stand forever;\na lying tongue lasts only a moment."
     },
     {
      "v": 20,
-     "text": "Deceit fills the minds of those who plot evil,\nwhile those who work for peace have joy."
+     "text": "Deceit is in the heart of those who plot harm;\nthose who counsel peace have joy."
     },
     {
      "v": 21,
-     "text": "Nothing bad happens to good people,\nbut the wicked have trouble piled up."
+     "text": "No harm befalls the righteous;\nthe wicked are full of trouble."
     },
     {
      "v": 22,
-     "text": "Yahweh is disgusted by lying lips,\nbut he enjoys people who keep their word."
+     "text": "Yahweh detests lying lips;\npeople who act faithfully delight him."
     },
     {
      "v": 23,
-     "text": "A clever person keeps his knowledge to himself.\nA foolish heart blurts out its foolishness."
+     "text": "A prudent person keeps knowledge to himself;\nthe heart of fools broadcasts folly."
     },
     {
      "v": 24,
-     "text": "Hard workers will be in charge.\nLazy people will be put to forced labor."
+     "text": "Diligent hands will rule;\na slack hand will be put to forced labor."
     },
     {
      "v": 25,
-     "text": "Worry weighs a person down,\nbut a kind word lifts him up."
+     "text": "Anxiety weighs down a person’s heart;\na good word makes it glad."
     },
     {
      "v": 26,
-     "text": "A good person gives guidance to a friend.{d}\nThe way of the wicked leads them off track."
+     "text": "The righteous guide their neighbors,\nbut the way of the wicked leads them astray.{d}"
     },
     {
      "v": 27,
-     "text": "A lazy person does not cook what he hunts,\nbut a hard worker holds valuable treasure.{e}"
+     "text": "A lazy person does not roast his game;\ndiligence is a person’s precious possession.{e}"
     },
     {
      "v": 28,
-     "text": "Life is found on the path of goodness.\nAlong that road there is no death.{f}"
+     "text": "In the path of righteousness is life,\nand on its track there is no death.{f}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "12:11",
-     "text": "The Septuagint adds, “Whoever enjoys banquets of wine will leave shame in his own fortress.”"
+     "ref": "12:6",
+     "text": "The final ‘them’ can refer to people in danger from wicked speech or to the upright themselves."
     },
     {
      "m": "b",
-     "ref": "12:12",
-     "text": "The Hebrew of this verse is hard to read."
+     "ref": "12:9",
+     "text": "The Hebrew reads ‘and has a servant.’ Another interpretation is ‘and serves himself’; both contrast low status with an empty show of honor."
     },
     {
      "m": "c",
-     "ref": "12:13",
-     "text": "The Septuagint adds, “A person with a gentle look will be pitied, but one who fights at the gates hurts souls.”"
+     "ref": "12:12",
+     "text": "The first noun may refer to a catch, a net or a secure place. The righteous root literally ‘gives,’ understood as yielding fruit."
     },
     {
      "m": "d",
      "ref": "12:26",
-     "text": "Or “A good person looks for his own pasture.” The Hebrew is uncertain."
+     "text": "The first verb has been read as guiding one’s neighbor or examining and choosing companions carefully."
     },
     {
      "m": "e",
      "ref": "12:27",
-     "text": "The Hebrew of this verse is hard to read."
+     "text": "The first verb may mean ‘roast’ or ‘catch,’ and the second clause is terse. This reading contrasts game left unprepared with the value of diligence."
     },
     {
      "m": "f",
      "ref": "12:28",
-     "text": "Or “but the road of that path leads to death,” following some old copies."
+     "text": "The pinned Hebrew has the negative ‘no death’; the second line is read as a restatement about the same path."
     }
    ]
   },
@@ -1916,130 +1926,135 @@
    "verses": [
     {
      "v": 1,
-     "text": "A wise child takes a father’s training to heart,\nbut a mocker pays no attention to a warning."
+     "text": "A wise son takes his father’s correction,\nbut a mocker does not listen to rebuke."
     },
     {
      "v": 2,
-     "text": "Good words feed a person well,\nbut the unfaithful have an appetite for violence."
+     "text": "From the fruit of his mouth a person eats well,\nbut the appetite of the treacherous is for violence."
     },
     {
      "v": 3,
-     "text": "Guarding your mouth protects your life.\nTalking without thinking leads to ruin."
+     "text": "Whoever guards his mouth preserves his life;\nwhoever opens his lips wide brings ruin on himself."
     },
     {
      "v": 4,
-     "text": "The lazy want everything and get nothing,\nbut hard workers are fully satisfied."
+     "text": "A sluggard craves and gets nothing;\nthe diligent have their appetite satisfied."
     },
     {
      "v": 5,
-     "text": "Good people hate lies.\nThe wicked bring a stink and a shame."
+     "text": "The righteous hate a lying word;\nthe wicked cause disgrace and make themselves shameful."
     },
     {
      "v": 6,
-     "text": "Doing right protects the person who is honest,\nand doing wrong knocks down the sinner.{a}"
+     "text": "Righteousness guards the one whose way is blameless;\nwickedness overturns the sinner."
     },
     {
      "v": 7,
-     "text": "One person acts rich and has nothing.\nAnother acts poor and has a fortune."
+     "text": "One pretends to be rich and has nothing;\nanother pretends to be poor and has great wealth."
     },
     {
      "v": 8,
-     "text": "A wealthy man may buy back his life with a payment,\nbut nobody even threatens a poor man."
+     "text": "A person’s riches can ransom his life,\nbut a poor person hears no threat.{a}"
     },
     {
      "v": 9,
-     "text": "The light of good people glows bright,\nbut the lamp of the wicked is put out.{b}"
+     "text": "The light of the righteous shines with joy;\nthe lamp of the wicked goes out."
     },
     {
      "v": 10,
-     "text": "Pride produces only fights,\nbut wisdom comes to those who take advice."
+     "text": "Arrogance yields only a quarrel;\nwisdom is with those who take advice."
     },
     {
      "v": 11,
-     "text": "Money earned in an empty way dwindles,\nbut money saved bit by bit grows."
+     "text": "Wealth gained from empty striving dwindles;\nwhoever gathers it a handful at a time increases it.{b}"
     },
     {
      "v": 12,
-     "text": "When hope is put off too long, the heart gets sick.\nWhen a wish comes true, it is like a tree of life."
+     "text": "Hope dragged out makes the heart sick;\na desire fulfilled is a tree of life."
     },
     {
      "v": 13,
-     "text": "Whoever laughs at instruction will pay the price.\nWhoever honors a command will be given a reward.{c}"
+     "text": "Whoever despises a word brings ruin on himself;\nwhoever respects a command will be rewarded.{c}"
     },
     {
      "v": 14,
-     "text": "The teaching of wise people is a spring of life.\nIt helps you avoid the traps of death."
+     "text": "The instruction of the wise is a spring of life,\nturning people away from deadly traps."
     },
     {
      "v": 15,
-     "text": "Good sense wins approval,\nbut the road of the unfaithful is rough.{d}"
+     "text": "Good judgment wins favor;\nthe way of the treacherous is hard.{d}"
     },
     {
      "v": 16,
-     "text": "Every sensible person acts with knowledge,\nbut a fool displays his foolishness."
+     "text": "Every prudent person acts with knowledge;\na fool spreads out his folly for all to see."
     },
     {
      "v": 17,
-     "text": "A wicked messenger lands in trouble,\nbut a reliable one brings healing."
+     "text": "A wicked messenger falls into trouble;\na faithful envoy brings healing."
     },
     {
      "v": 18,
-     "text": "Whoever ignores correction ends up poor and ashamed.\nWhoever welcomes it is honored."
+     "text": "Poverty and disgrace come to anyone who rejects correction;\nwhoever takes a rebuke to heart will be honored."
     },
     {
      "v": 19,
-     "text": "A wish come true is sweet to the soul,\nbut fools refuse to leave evil behind."
+     "text": "Desire fulfilled is sweet to the soul;\nfools detest turning away from evil."
     },
     {
      "v": 20,
-     "text": "Walk with wise people and you will become wise.\nBefriend fools and you will be hurt."
+     "text": "Walk with the wise and become wise;\nthe companion of fools will come to harm."
     },
     {
      "v": 21,
-     "text": "Trouble chases sinners,\nbut good people are repaid with good things."
+     "text": "Disaster pursues sinners;\ngood will repay the righteous."
     },
     {
      "v": 22,
-     "text": "Good people leave an inheritance for their grandchildren.\nThe property of sinners ends up with the just."
+     "text": "A good person leaves an inheritance to grandchildren;\na sinner’s wealth is stored up for the righteous."
     },
     {
      "v": 23,
-     "text": "A poor person’s plowed ground may give plenty of food,\nbut injustice sweeps some of it away.{e}"
+     "text": "The unplowed land of the poor can yield much food,\nbut it can be swept away through injustice.{e}"
     },
     {
      "v": 24,
-     "text": "Whoever will not discipline his child does not love him.\nWhoever loves his child takes care to correct him."
+     "text": "Whoever withholds the rod hates his son;\nwhoever loves him is diligent to correct him.{f}"
     },
     {
      "v": 25,
-     "text": "Good people eat until they are full,\nbut the stomach of the wicked stays empty."
+     "text": "The righteous eat until satisfied;\nthe stomach of the wicked stays empty."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "13:6",
-     "text": "The Septuagint does not have this verse."
+     "ref": "13:8",
+     "text": "The second clause says the poor person hears no rebuke or threat; the contrast suggests that lack of wealth may spare someone a demand for ransom."
     },
     {
      "m": "b",
-     "ref": "13:9",
-     "text": "The Septuagint adds, “Deceitful souls wander off into sins, but good people show pity and mercy.”"
+     "ref": "13:11",
+     "text": "The noun can suggest vanity, breath or fleeting means. ‘By the hand’ in the second line can picture gradual gathering."
     },
     {
      "m": "c",
      "ref": "13:13",
-     "text": "The Septuagint adds, “A deceitful child will have nothing good, but a wise servant will do well, and his way will be made straight.”"
+     "text": "The two verbs can have a legal or payment nuance: the one who rejects a word is liable, while the one who honors a command receives recompense."
     },
     {
      "m": "d",
      "ref": "13:15",
-     "text": "Or “lasts.” The Hebrew is uncertain. The Septuagint says “ends in destruction.”"
+     "text": "The word rendered ‘hard’ can also mean enduring or unyielding."
     },
     {
      "m": "e",
      "ref": "13:23",
-     "text": "The Hebrew of this verse is hard to read."
+     "text": "The terse second clause does not say exactly what perishes or is swept away. It may refer to the food or to a person affected by injustice."
+    },
+    {
+     "m": "f",
+     "ref": "13:24",
+     "text": "The proverb uses the ancient image of the rod and calls for attentive correction; it does not describe how to administer it."
     }
    ]
   },
@@ -2051,180 +2066,185 @@
    "verses": [
     {
      "v": 1,
-     "text": "Wise women make their homes strong,{a}\nbut Folly tears her own down with her bare hands."
+     "text": "A wise woman builds her house;\na foolish one tears it down with her own hands.{a}"
     },
     {
      "v": 2,
-     "text": "A person who lives honestly respects Yahweh.\nA person with crooked ways despises him."
+     "text": "Whoever walks uprightly reveres Yahweh;\nwhoever twists his ways despises him."
     },
     {
      "v": 3,
-     "text": "A fool’s talk is a stick that beats his own pride,{b}\nbut the speech of the wise protects them."
+     "text": "In a fool’s mouth is a rod of pride;\nthe lips of the wise keep them safe.{b}"
     },
     {
      "v": 4,
-     "text": "With no oxen, the feed box stays clean,\nbut a strong ox brings in a big harvest."
+     "text": "Without oxen the feed trough stays clean,\nbut the strength of an ox brings an abundant harvest."
     },
     {
      "v": 5,
-     "text": "A truthful witness does not lie.\nA false witness breathes out lies."
+     "text": "A faithful witness will not lie;\na false witness breathes out lies."
     },
     {
      "v": 6,
-     "text": "A mocker searches for wisdom and finds none.\nFor a person with understanding, knowledge comes easily."
+     "text": "A mocker looks for wisdom and finds none;\nknowledge comes readily to someone with discernment."
     },
     {
      "v": 7,
-     "text": "Walk away from a fool.\nYou will not hear any knowledge on his lips."
+     "text": "Leave the presence of a fool;\nyou will not find lips that speak knowledge there."
     },
     {
      "v": 8,
-     "text": "The wisdom of a sensible person is to know where he is headed.\nThe foolishness of fools is cheating."
+     "text": "The wisdom of the prudent is to understand their way;\nthe folly of fools is deceit."
     },
     {
      "v": 9,
-     "text": "Fools laugh off their guilt,{c}\nbut honest people share good will."
+     "text": "Guilt mocks fools,\nbut favor is found among the upright.{c}"
     },
     {
      "v": 10,
-     "text": "Each heart knows its own bitter pain,\nand no outsider can share its joy."
+     "text": "The heart knows its own bitterness;\na stranger cannot share in its joy."
     },
     {
      "v": 11,
-     "text": "The home of the wicked will be destroyed,\nbut the tent of honest people will thrive."
+     "text": "The house of the wicked will be destroyed;\nthe tent of the upright will flourish."
     },
     {
      "v": 12,
-     "text": "One road seems right to a person,\nyet it ends in death."
+     "text": "There is a road that seems right to a person,\nbut in the end it is a set of roads to death."
     },
     {
      "v": 13,
-     "text": "Even while laughing, a heart may ache,\nand happiness can end in sadness."
+     "text": "Even in laughter the heart can hurt,\nand joy may end in sorrow."
     },
     {
      "v": 14,
-     "text": "Unfaithful people get all they deserve from their own paths.\nGood people get what they deserve from theirs.{d}"
+     "text": "Those who turn aside in heart will have their fill of their ways,\nand a good person will have their fill of their own deeds.{d}"
     },
     {
      "v": 15,
-     "text": "A simple person believes anything.\nA sensible person looks at each step."
+     "text": "The inexperienced believe every word;\nthe prudent consider their steps."
     },
     {
      "v": 16,
-     "text": "A wise person is careful and avoids evil.\nA fool is careless and feels sure of himself."
+     "text": "The wise are cautious and turn away from evil;\nthe fool rushes ahead, sure of himself."
     },
     {
      "v": 17,
-     "text": "Someone with a short temper acts foolishly,\nand a person who plots is hated."
+     "text": "A hot-tempered person acts foolishly,\nand a schemer is hated."
     },
     {
      "v": 18,
-     "text": "Simple people are given foolishness as their inheritance.\nSensible people wear knowledge as a crown."
+     "text": "The inexperienced inherit folly;\nthe prudent are crowned with knowledge."
     },
     {
      "v": 19,
-     "text": "The evil will kneel before the good.\nThe wicked will stand waiting at the doors of the righteous."
+     "text": "Evil people bow before the good,\nand the wicked at the gates of the righteous."
     },
     {
      "v": 20,
-     "text": "Even his neighbor avoids a poor man,\nbut a rich man has friends by the dozen."
+     "text": "The poor are hated even by their neighbors;\nthose who love the rich are many."
     },
     {
      "v": 21,
-     "text": "Looking down on a neighbor is a sin.\nHappy is the person who shows kindness to the poor."
+     "text": "Whoever despises a neighbor sins;\nfortunate is the one who shows kindness to the poor."
     },
     {
      "v": 22,
-     "text": "Surely those who plot evil go astray.\nThose who plan good earn faithful love and trust."
+     "text": "Do those who plot evil not go astray?\nSteadfast love and faithfulness come to those who plan good."
     },
     {
      "v": 23,
-     "text": "All hard work brings a profit.\nMere talk brings only poverty."
+     "text": "There is profit in every kind of hard work;\nmere talk leads only to want."
     },
     {
      "v": 24,
-     "text": "Wealth is a crown for the wise.\nThe foolishness of fools stays foolishness.{e}"
+     "text": "The crown of the wise is their wealth;\nthe folly of fools is folly."
     },
     {
      "v": 25,
-     "text": "A truthful witness saves lives.\nOne who breathes out lies is a cheat."
+     "text": "A truthful witness saves lives;\none who breathes out lies is deceitful."
     },
     {
      "v": 26,
-     "text": "Respect for Yahweh gives strong safety,\nand it gives a refuge to a person’s children."
+     "text": "There is strong confidence in reverence for Yahweh,\nand his children will have a refuge.{e}"
     },
     {
      "v": 27,
-     "text": "Respect for Yahweh is a spring of life.\nIt helps you dodge the traps of death."
+     "text": "Reverence for Yahweh is a spring of life,\nturning people away from deadly traps."
     },
     {
      "v": 28,
-     "text": "A ruler gets glory from a large population.\nWithout subjects, a prince is ruined."
+     "text": "A king’s glory is in a numerous people;\nwithout subjects a ruler comes to ruin."
     },
     {
      "v": 29,
-     "text": "A patient person has great understanding.\nA hothead shows off his foolishness."
+     "text": "Whoever is slow to anger has much understanding;\nwhoever is quick-tempered displays folly."
     },
     {
      "v": 30,
-     "text": "A peaceful heart keeps the body alive,\nbut jealousy makes the bones rot."
+     "text": "A calm heart gives life to the body;\nenvy is rot in the bones."
     },
     {
      "v": 31,
-     "text": "Whoever crushes the poor insults the God who made them.\nWhoever shows kindness to those in need gives God honor."
+     "text": "Whoever oppresses the poor insults their Maker;\nwhoever shows kindness to the needy honors him."
     },
     {
      "v": 32,
-     "text": "The wicked are knocked down by their own evil,\nbut good people find shelter even when they die.{f}"
+     "text": "The wicked are driven down by their own evil;\nthe righteous take refuge even in death.{f}"
     },
     {
      "v": 33,
-     "text": "Wisdom rests quietly in the heart of a person with understanding,\nbut among fools she has to make herself known.{g}"
+     "text": "Wisdom rests in the heart of the discerning;\neven among fools she becomes known.{g}"
     },
     {
      "v": 34,
-     "text": "Doing right lifts up a nation,\nbut sin brings shame on any people."
+     "text": "Righteousness lifts up a nation,\nbut sin is a disgrace to peoples.{h}"
     },
     {
      "v": 35,
-     "text": "A king is pleased with a servant who acts wisely,\nbut his anger lands on one who brings shame."
+     "text": "A king favors a servant who acts wisely;\nhis anger falls on one who brings shame."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "14:1",
-     "text": "Or “Wisdom builds her house.” The plural form of the word wisdom can show honor, as in 9:1."
+     "text": "The Hebrew can personify women’s wisdom and folly or contrast a wise woman with a foolish one."
     },
     {
      "m": "b",
      "ref": "14:3",
-     "text": "Or “a branch of pride.”"
+     "text": "The difficult image ‘rod of pride’ may describe a fool’s speech that punishes or exposes the speaker."
     },
     {
      "m": "c",
      "ref": "14:9",
-     "text": "Or “Guilt laughs at fools.” The Hebrew is uncertain."
+     "text": "The singular verb can make ‘guilt’ or ‘guilt offering’ the subject. Another way to read the contrast is that fools mock guilt or making amends."
     },
     {
      "m": "d",
      "ref": "14:14",
-     "text": "Or “and a good person gets satisfied from what he does.”"
+     "text": "The short clause says literally ‘and from upon him a good person’; ‘their own deeds’ is supplied in parallel with the first line."
     },
     {
      "m": "e",
-     "ref": "14:24",
-     "text": "The Septuagint says, “The crown of wise people is a clever mind, but the work of fools is evil.”"
+     "ref": "14:26",
+     "text": "‘His children’ could refer to the children of the one who fears Yahweh or to those who belong to Yahweh."
     },
     {
      "m": "f",
      "ref": "14:32",
-     "text": "Hebrew bemoto (“in his death”). Many scholars read betummo (“in his honesty”) by switching two letters. The Septuagint says “in his own holiness.”"
+     "text": "The pinned WLC reads ‘in his death.’ The contrast does not specify the precise sense of refuge in death."
     },
     {
      "m": "g",
      "ref": "14:33",
-     "text": "The Septuagint and some other old copies say, “but in the heart of fools she is not known.”"
+     "text": "The second clause in the pinned Hebrew reads positively, ‘it becomes known’; no negative is added."
+    },
+    {
+     "m": "h",
+     "ref": "14:34",
+     "text": "The rare sense of chesed read here is ‘disgrace,’ not the usual ‘steadfast love.’ The pinned source marks a distinct lexical use."
     }
    ]
   },
@@ -2236,167 +2256,152 @@
    "verses": [
     {
      "v": 1,
-     "text": "Calm words cool down a rage,\nbut cutting words fire up anger."
+     "text": "A gentle answer turns fury aside,\nbut a hurtful word makes anger rise."
     },
     {
      "v": 2,
-     "text": "Wise people make knowledge attractive when they speak.\nFools let foolishness bubble out."
+     "text": "The tongue of the wise makes good use of knowledge;\nthe mouth of fools pours out folly."
     },
     {
      "v": 3,
-     "text": "Yahweh’s eyes are on every place,\nwatching both bad people and good."
+     "text": "Yahweh’s eyes are in every place,\nwatching the evil and the good."
     },
     {
      "v": 4,
-     "text": "Kind speech is a tree of life.\nTwisted speech breaks a person’s spirit."
+     "text": "A healing tongue is a tree of life,\nbut a twisted tongue breaks the spirit."
     },
     {
      "v": 5,
-     "text": "A fool rejects his father’s training.\nAnyone who accepts correction shows good sense."
+     "text": "A fool scorns his father’s correction;\nwhoever takes rebuke to heart becomes prudent."
     },
     {
      "v": 6,
-     "text": "Great treasure fills the home of a good person,\nbut the income of the wicked brings trouble."
+     "text": "The house of the righteous holds great wealth;\nthere is trouble in what the wicked gain."
     },
     {
      "v": 7,
-     "text": "Wise lips spread knowledge around.\nThe hearts of fools do not."
+     "text": "The lips of the wise scatter knowledge,\nbut the hearts of fools are not like that."
     },
     {
      "v": 8,
-     "text": "Yahweh is disgusted by the offerings of the wicked,\nbut honest people’s prayers make him glad."
+     "text": "Yahweh detests the sacrifice of the wicked;\nthe prayer of the upright delights him."
     },
     {
      "v": 9,
-     "text": "Yahweh hates the way the wicked live,\nbut he loves anyone who chases after what is right."
+     "text": "Yahweh detests the way of the wicked,\nbut loves whoever pursues righteousness."
     },
     {
      "v": 10,
-     "text": "Cruel punishment waits for anyone who leaves the right road.\nAnyone who hates correction will die."
+     "text": "Harsh correction awaits whoever abandons the path;\nwhoever hates rebuke will die."
     },
     {
      "v": 11,
-     "text": "Even the grave and the place of ruin{a} are open to Yahweh.\nSo human hearts are no secret to him!"
+     "text": "Sheol and Destruction lie open before Yahweh;\nhow much more the hearts of human beings!{a}"
     },
     {
      "v": 12,
-     "text": "A mocker hates being corrected.\nHe will not visit wise people."
+     "text": "A mocker does not love those who correct him;\nhe will not go to the wise."
     },
     {
      "v": 13,
-     "text": "A happy heart puts a smile on the face,\nbut a sad heart breaks the spirit."
+     "text": "A joyful heart brightens the face;\nheartache crushes the spirit."
     },
     {
      "v": 14,
-     "text": "A sensible mind goes after knowledge.\nThe mouth of a fool feeds on foolishness."
+     "text": "A discerning heart seeks knowledge;\nthe mouths of fools feed on folly.{b}"
     },
     {
      "v": 15,
-     "text": "Every day is hard when you are poor,\nbut a cheerful heart is like a never-ending party."
+     "text": "All the days of the afflicted are hard;\na cheerful heart has a continual feast."
     },
     {
      "v": 16,
-     "text": "A little with respect for Yahweh\nbeats a fortune with worry."
+     "text": "Better to have little with reverence for Yahweh\nthan great wealth with turmoil in it."
     },
     {
      "v": 17,
-     "text": "A plate of vegetables with love\nis better than steak with hate."
+     "text": "Better a meal of greens where there is love\nthan a fattened ox with hatred beside it."
     },
     {
      "v": 18,
-     "text": "A hothead starts fights.\nA patient person ends them.{b}"
+     "text": "A hot-tempered person stirs up strife;\none slow to anger quiets a quarrel."
     },
     {
      "v": 19,
-     "text": "The road of a lazy person is blocked with thorns.\nThe road of an honest person is a smooth highway."
+     "text": "The path of a sluggard is like a thorn hedge;\nthe road of the upright is a clear highway."
     },
     {
      "v": 20,
-     "text": "A wise child makes a father happy,\nbut a foolish person looks down on his mother."
+     "text": "A wise son makes his father glad;\na fool despises his mother."
     },
     {
      "v": 21,
-     "text": "Foolishness makes people with no sense happy.\nA person with understanding walks straight ahead."
+     "text": "Folly gives joy to those who lack sense,\nbut those who understand walk a straight course."
     },
     {
      "v": 22,
-     "text": "Plans fail without advice.\nWith many advisers, they succeed."
+     "text": "Plans fail where there is no consultation;\nwith many advisers they stand."
     },
     {
      "v": 23,
-     "text": "People enjoy giving a fitting answer.\nA word at just the right time is wonderful!"
+     "text": "A person finds joy in a good answer;\nhow good is a word at the right time!"
     },
     {
      "v": 24,
-     "text": "For the wise, the path of life goes up,\nso they stay away from the grave below."
+     "text": "The road of life goes upward for the discerning,\nturning them away from Sheol below."
     },
     {
      "v": 25,
-     "text": "Yahweh knocks down the proud person’s house,\nbut he marks the border of the widow’s land."
+     "text": "Yahweh tears down the house of the proud,\nbut sets the widow’s boundary firmly in place."
     },
     {
      "v": 26,
-     "text": "Yahweh hates evil plans,\nbut kind words are clean in his sight."
+     "text": "Yahweh detests evil plans,\nbut gracious words are pure.{c}"
     },
     {
      "v": 27,
-     "text": "Someone greedy for gain brings trouble to his family.\nSomeone who refuses bribes will live.{c}"
+     "text": "Whoever grasps after dishonest gain troubles his household;\nwhoever hates bribes will live."
     },
     {
      "v": 28,
-     "text": "Good people think before they reply.\nThe wicked pour out evil with their mouths.{d}"
+     "text": "The heart of the righteous ponders how to answer;\nthe mouth of the wicked pours out evil."
     },
     {
      "v": 29,
-     "text": "Yahweh stays far away from the wicked,\nyet he hears the prayers of good people.{e}"
+     "text": "Yahweh is far from the wicked,\nbut he hears the prayer of the righteous."
     },
     {
      "v": 30,
-     "text": "A sparkle in the eyes makes the heart glad,\nand good news puts strength in the body."
+     "text": "Bright eyes gladden the heart;\ngood news brings strength to the bones."
     },
     {
      "v": 31,
-     "text": "Anyone who listens to correction that gives life\nwill feel at home among wise people.{f}"
+     "text": "An ear that listens to life-giving correction\nwill make its home among the wise."
     },
     {
      "v": 32,
-     "text": "Ignoring instruction means throwing your life away.\nListening to a warning builds good sense."
+     "text": "Whoever shrugs off correction despises his own life;\nwhoever listens to rebuke gains good sense."
     },
     {
      "v": 33,
-     "text": "Respect for Yahweh teaches wisdom,\nand humility comes before honor."
+     "text": "Reverence for Yahweh is instruction in wisdom,\nand humility comes before honor."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "15:11",
-     "text": "Hebrew Abaddon, “destruction.” It is another name for the place of the dead, paired with Sheol."
+     "text": "Sheol is the realm of the dead; the Hebrew Abaddon means ‘Destruction.’ Both are named."
     },
     {
      "m": "b",
-     "ref": "15:18",
-     "text": "The Septuagint adds, “A person who is slow to anger puts out arguments, but a godless person stirs them up.”"
+     "ref": "15:14",
+     "text": "The Masoretic reading tradition (qere) has ‘mouth’; the written consonants (ketiv) can be read as ‘face.’ The reading tradition is followed here."
     },
     {
      "m": "c",
-     "ref": "15:27",
-     "text": "The Septuagint adds, “Giving to the poor and dealing faithfully wash sins away. Respect for the Lord makes everyone turn from evil.” This is a form of 16:6."
-    },
-    {
-     "m": "d",
-     "ref": "15:28",
-     "text": "The Septuagint adds, “The ways of good people are acceptable to the Lord, and even enemies become friends through them.” This is a form of 16:7."
-    },
-    {
-     "m": "e",
-     "ref": "15:29",
-     "text": "The Septuagint adds, “A small income with justice is better than large crops with injustice. Let a person’s heart think rightly, so that God will straighten his steps.” These are forms of 16:8–9."
-    },
-    {
-     "m": "f",
-     "ref": "15:31",
-     "text": "The Septuagint does not have this verse."
+     "ref": "15:26",
+     "text": "The last phrase can mean ‘gracious words are pure,’ or refer to gracious words of people who are pure."
     }
    ]
   },
