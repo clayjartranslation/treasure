@@ -2,7 +2,7 @@
  "id": "psalms",
  "name": "Psalms",
  "division": "Old Testament",
- "sourceNote": "Psalms reader 1–50: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 780 Hebrew records are represented in 752 stable numbered reader verses and 45 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. WLC 37:1 splits into a title and reader verse 1. WLC 36:1 and 38:1–40:1 (the first record of each of Psalms 38–40) are standalone titles. Psalms 41, 42, 44 and 45 have standalone WLC titles; Psalm 43 remains a separate untitled psalm. Psalm 41 ends Book One. Psalm 42 retains the reader’s Book Two heading separately from the WLC superscription. Psalms 46–49 have standalone WLC titles; WLC 50:1 is split into its title and reader verse 1. The source workflow for reader chapters 51–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Psalms reader 1–55: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 852 Hebrew records are represented in 816 stable numbered reader verses and 50 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. WLC 37:1 splits into a title and reader verse 1. WLC 36:1 and 38:1–40:1 (the first record of each of Psalms 38–40) are standalone titles. Psalms 41, 42, 44 and 45 have standalone WLC titles; Psalm 43 remains a separate untitled psalm. Psalm 41 ends Book One. Psalm 42 retains the reader’s Book Two heading separately from the WLC superscription. Psalms 46–49 have standalone WLC titles; WLC 50:1 is split into its title and reader verse 1. WLC Psalms 51, 52 and 54 have two source records in each superscription; Psalms 53 and 55 have one. The source workflow for reader chapters 56–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -646,6 +646,61 @@
     "source": "50:2–23",
     "reader": "50:2–23",
     "verseOffset": 0
+   },
+   {
+    "source": "51:1–2",
+    "reader": "51:intro",
+    "field": "title",
+    "position": "before reader 51:1"
+   },
+   {
+    "source": "51:3–21",
+    "reader": "51:1–19",
+    "verseOffset": -2
+   },
+   {
+    "source": "52:1–2",
+    "reader": "52:intro",
+    "field": "title",
+    "position": "before reader 52:1"
+   },
+   {
+    "source": "52:3–11",
+    "reader": "52:1–9",
+    "verseOffset": -2
+   },
+   {
+    "source": "53:1",
+    "reader": "53:intro",
+    "field": "title",
+    "position": "before reader 53:1"
+   },
+   {
+    "source": "53:2–7",
+    "reader": "53:1–6",
+    "verseOffset": -1
+   },
+   {
+    "source": "54:1–2",
+    "reader": "54:intro",
+    "field": "title",
+    "position": "before reader 54:1"
+   },
+   {
+    "source": "54:3–9",
+    "reader": "54:1–7",
+    "verseOffset": -2
+   },
+   {
+    "source": "55:1",
+    "reader": "55:intro",
+    "field": "title",
+    "position": "before reader 55:1"
+   },
+   {
+    "source": "55:2–24",
+    "reader": "55:1–23",
+    "verseOffset": -1
    }
   ]
  },
@@ -5758,99 +5813,114 @@
    "verses": [
     {
      "v": 1,
-     "text": "Show me kindness, God, out of your faithful love.\nIn your great tenderness\nerase the wrong things I have done."
+     "text": "Show me mercy, God, in keeping with your faithful love.\nIn your great compassion, wipe away my acts of rebellion."
     },
     {
      "v": 2,
-     "text": "Scrub me clean of my guilt,\nand make me pure from my sin."
+     "text": "Wash me thoroughly of my guilt\nand cleanse me of my sin."
     },
     {
      "v": 3,
-     "text": "I know the wrong I have done,\nand my sin is always in front of me."
+     "text": "I know how I have rebelled;\nmy sin is always before me."
     },
     {
      "v": 4,
-     "text": "Against you, and you alone, I have sinned.\nI did what you see as evil.\nSo your words prove right,\nand your verdict is fair.{b}"
+     "text": "It is against you, you alone, that I have sinned; I did what you see as evil.\nSo you are right when you speak your verdict,\nand blameless when you judge.{b}"
     },
     {
      "v": 5,
-     "text": "Look, I was guilty from the moment I was born.\nI was sinful from the time my mother carried me."
+     "text": "Look, I was born in guilt;\nmy mother conceived me in sin.{c}"
     },
     {
      "v": 6,
-     "text": "Look, you want truth deep inside a person,\nand in the secret places you teach me wisdom."
+     "text": "Look, you desire truth in the hidden depths;\nteach me wisdom in the secret places within."
     },
     {
      "v": 7,
-     "text": "Clean me with hyssop,{c} and I will be clean.\nWash me, and I will be whiter than snow."
+     "text": "Purify me with hyssop, and I will be clean.\nWash me, and I will be whiter than snow.{d}"
     },
     {
      "v": 8,
-     "text": "Let me hear happiness and joy again.\nLet the bones you broke dance."
+     "text": "Let me hear gladness and joy;\nlet the bones you have crushed celebrate again."
     },
     {
      "v": 9,
-     "text": "Do not look at my sins any longer,\nand wipe away all my guilt."
+     "text": "Turn your face away from my sins\nand wipe away all my wrongdoing."
     },
     {
      "v": 10,
-     "text": "Make a clean heart in me, God,\nand put a new, steady spirit inside me."
+     "text": "Make a pure heart for me, God;\nrenew a steady spirit deep within me."
     },
     {
      "v": 11,
-     "text": "Do not banish me from where you are,\nand keep your Holy Spirit with me."
+     "text": "Do not send me away from your presence,\nand do not take your holy spirit away from me."
     },
     {
      "v": 12,
-     "text": "Bring back the joy that comes from your saving me,\nand sustain me with a willing spirit."
+     "text": "Bring back the joy of your rescue;\nlet a willing spirit sustain me.{e}"
     },
     {
      "v": 13,
-     "text": "Then I will teach rebels your ways,\nand sinners will return to you."
+     "text": "Then I will teach rebels your ways,\nand sinners will turn back to you."
     },
     {
      "v": 14,
-     "text": "Free me from the guilt of spilling blood, God,\nGod who saves me,\nand my tongue will sing out about your goodness."
+     "text": "Save me from bloodguilt, God, the God who rescues me,\nand I will sing aloud of your righteousness.{f}"
     },
     {
      "v": 15,
-     "text": "Lord, open my lips,\nand my mouth will tell your praise."
+     "text": "My Lord, open my lips,\nand my mouth will declare your praise."
     },
     {
      "v": 16,
-     "text": "You do not enjoy sacrifices, or I would bring them.\nA burnt offering does not please you."
+     "text": "You do not delight in sacrifice, or I would give it;\nyou take no pleasure in a burnt offering."
     },
     {
      "v": 17,
-     "text": "The sacrifice that God wants is a broken spirit.\nA broken and crushed heart, God, you will never look down on."
+     "text": "The sacrifice God wants is a broken spirit.\nA heart broken and crushed, God, you will not despise."
     },
     {
      "v": 18,
-     "text": "In your kindness, do good for Zion.\nRebuild the walls of Jerusalem."
+     "text": "In your favor, do good to Zion;\nbuild up Jerusalem’s walls."
     },
     {
      "v": 19,
-     "text": "Then right sacrifices will please you,\nthe burnt offerings and whole offerings.\nThen bulls will be placed on your altar."
+     "text": "Then you will take pleasure in right sacrifices, in burnt and whole offerings;\nthen bulls will be offered on your altar."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "51 title",
-     "text": "See 2 Samuel 11–12. In the Hebrew text the title counts as verses 1–2, so the Hebrew verse numbers in this psalm are two higher than the numbers here."
+     "text": "WLC 51:1–2 forms the superscription; reader 51:1–19 maps to WLC 51:3–21. The title refers to the events told in 2 Samuel 11–12."
     },
     {
      "m": "b",
      "ref": "51:4",
-     "text": "Paul quotes this verse from the Septuagint in Romans 3:4: “so that you are proved right in your words and win when you are judged.”"
+     "text": "The confession is addressed to God. It does not erase the harm to people described in the narrative behind the superscription."
     },
     {
      "m": "c",
+     "ref": "51:5",
+     "text": "The first-person Hebrew describes sin reaching back to conception and birth; it does not state what wrongdoing the mother committed."
+    },
+    {
+     "m": "d",
      "ref": "51:7",
-     "text": "Hyssop is a small bushy plant. It was used to sprinkle water and blood in cleansing rituals. See Exodus 12:22, Leviticus 14:4–7, and Numbers 19:18."
+     "text": "Hyssop is a plant used in ritual cleansing, as in Leviticus 14 and Numbers 19."
+    },
+    {
+     "m": "e",
+     "ref": "51:12",
+     "text": "Hebrew ‘a willing spirit.’ Its possessor is not specified; it may refer to the speaker’s renewed willingness or to God’s sustaining disposition."
+    },
+    {
+     "m": "f",
+     "ref": "51:14",
+     "text": "Hebrew ‘bloods,’ an expression for bloodshed or bloodguilt."
     }
    ],
-   "title": "For the music director. A psalm of David, when the prophet Nathan came to him after he had slept with Bathsheba.{a}",
+   "title": "For the music leader. A psalm of David, when Nathan the prophet came to him after David had slept with Bathsheba.{a}",
    "subheads": {
     "1": "Wash Me Clean",
     "10": "Make My Heart New",
@@ -5867,59 +5937,64 @@
    "verses": [
     {
      "v": 1,
-     "text": "Strong man, why boast of your evil?\nAll day long God is faithful to those who are loyal.{b}"
+     "text": "Why boast about evil, mighty man?\nGod’s faithful love lasts all day long.{b}"
     },
     {
      "v": 2,
-     "text": "Your tongue plans ruin\nlike a sharp razor, you master of lies."
+     "text": "Your tongue plans destruction;\nyou work deceit with a tongue like a sharpened razor."
     },
     {
      "v": 3,
-     "text": "You prefer evil to good,\nand lies to the truth.\nSelah"
+     "text": "You love evil more than good,\nlying more than speaking what is right.\nSelah{c}"
     },
     {
      "v": 4,
-     "text": "You love every word that destroys,\nyou lying tongue."
+     "text": "You love every word that devours,\nyou deceitful tongue."
     },
     {
      "v": 5,
-     "text": "God will tear you down for good.\nHe will snatch you up and rip you out of your tent.\nHe will pull you out of the land of the living.\nSelah"
+     "text": "God in turn will tear you down forever, pull you away from your tent,\nand uproot you from the land of the living.\nSelah"
     },
     {
      "v": 6,
-     "text": "Good people will see it and be afraid.\nThey will laugh at that man and say,"
+     "text": "Those who do right will see this and stand in awe;\nthey will laugh at him and say,"
     },
     {
      "v": 7,
-     "text": "“Look at the man who would not make God his fortress.\nHe trusted his great wealth\nand grew strong by doing harm!”{c}"
+     "text": "“Look at the man who would not make God his refuge!\nHe trusted in his great riches\nand made himself strong through his destructive ways.”{d}"
     },
     {
      "v": 8,
-     "text": "But I am like a green olive tree growing in God’s house.\nI trust in God’s faithful love for all time."
+     "text": "But I am like a flourishing olive tree in God’s house;\nI trust in God’s faithful love forever and ever."
     },
     {
      "v": 9,
-     "text": "For what you have done I will give thanks forever.\nI will wait for your name, because it is good,\nin the presence of your faithful people."
+     "text": "I will thank you forever because you have acted.\nI will wait in hope for your name, for it is good,\nin the presence of those who are faithful to you."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "52 title",
-     "text": "See 1 Samuel 21:1–9 and 22:9–19. The Hebrew text counts the title as verses 1–2."
+     "text": "WLC 52:1–2 forms the superscription; reader 52:1–9 maps to WLC 52:3–11. Maskil is an uncertain title term associated with instruction or understanding. The title recalls 1 Samuel 21–22."
     },
     {
      "m": "b",
      "ref": "52:1",
-     "text": "Hebrew “God’s chesed is all the day.” The Syriac says “against the godly.”"
+     "text": "The WLC sets God’s enduring faithful love against the opening boast; the second line is not another charge against the mighty man."
     },
     {
      "m": "c",
+     "ref": "52:3",
+     "text": "Selah is an uncertain performance marking, here and in verse 5."
+    },
+    {
+     "m": "d",
      "ref": "52:7",
-     "text": "Or “by his own wishes,” following the Syriac and the Aramaic translation."
+     "text": "The unusual final phrase may mean putting confidence in destructive conduct or seeking strength in riches that bring ruin."
     }
    ],
-   "title": "For the music director. A maskil of David, when Doeg the Edomite went to Saul and told him, “David has come to Ahimelech’s house.”{a}",
+   "title": "For the music leader. A maskil of David, when Doeg the Edomite went and told Saul, “David has come to Ahimelech’s house.”{a}",
    "subheads": {
     "1": "Why Brag About Evil?",
     "5": "God Will Pull You Down",
@@ -5935,47 +6010,42 @@
    "verses": [
     {
      "v": 1,
-     "text": "Fools tell themselves, “There is no God.”\nThey are rotten and do horrible wrongs.\nNobody does good."
+     "text": "The fool tells himself, “There is no God.”\nThey have grown corrupt and committed repulsive acts of injustice;\nnot one does any good."
     },
     {
      "v": 2,
-     "text": "From heaven God looks down\non the human family.\nHe is checking to see if anyone is wise,\nif anyone is searching for God."
+     "text": "God looks down from heaven on humankind\nto find anyone who has insight, anyone who seeks God."
     },
     {
      "v": 3,
-     "text": "Everyone has turned back. Together they have gone bad.\nNobody does good.\nNot even one."
+     "text": "Every one of them has turned back; together they have become foul.\nNot one of them does what is good, not a single one."
     },
     {
      "v": 4,
-     "text": "Do these evildoers know nothing?\nThey eat up my people as they eat bread,\nand they never call on God."
+     "text": "Have these wrongdoers learned nothing?\nThey eat up my people as they eat bread,\nand they never call on God."
     },
     {
      "v": 5,
-     "text": "They were gripped by fear there,\nwhere there was nothing to fear!{b}\nGod scattered the bones of those who camped against you.\nYou shamed them, because God turned them down."
+     "text": "There they shook with terror where there was nothing to fear,\nfor God scattered the bones of those who camped against you.\nYou put them to shame, because God rejected them.{b}"
     },
     {
      "v": 6,
-     "text": "If only Israel’s rescue would come from Zion!\nWhen God brings his people back from captivity,{c}\nJacob will celebrate and Israel will be glad."
+     "text": "If only Israel’s deliverance would come from Zion!\nWhen God restores his people’s fortunes,\nlet Jacob celebrate and Israel rejoice."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "53 title",
-     "text": "Hebrew mahalat. It may be a tune name, or a word for “sickness” or “sorrow.” It is also in Psalm 88. This psalm is almost the same as Psalm 14, but it uses “God” (Elohim) where Psalm 14 uses “Yahweh.”"
+     "text": "WLC 53:1 is the superscription; WLC 53:2–7 maps to reader 53:1–6. Mahalath is probably a musical direction, but its meaning is uncertain. Maskil is an uncertain title term."
     },
     {
      "m": "b",
      "ref": "53:5",
-     "text": "Compare Psalm 14:5–6, which reads differently."
-    },
-    {
-     "m": "c",
-     "ref": "53:6",
-     "text": "Or “brings back the captives of his people,” as in Psalm 14:7."
+     "text": "This psalm resembles Psalm 14 but is not the same. The pinned Psalm 53 uses ‘God’ in places where Psalm 14 uses ‘Yahweh,’ and here speaks of the terror and the scattering of the besiegers’ bones rather than of God with the righteous and the poor finding refuge."
     }
    ],
-   "title": "For the music director, to the tune “Mahalath.”{a} A maskil of David.",
+   "title": "For the music leader. According to Mahalath. A maskil of David.{a}",
    "subheads": {
     "1": "There Is No Good Person",
     "4": "Terror Where There Was No Reason"
@@ -5990,56 +6060,61 @@
    "verses": [
     {
      "v": 1,
-     "text": "God, rescue me by your name,\nand clear me by your power."
+     "text": "God, save me by your name;\nby your might, give judgment in my favor."
     },
     {
      "v": 2,
-     "text": "God, hear my prayer.\nListen to what I say."
+     "text": "God, hear my prayer;\nlisten to the words I am saying."
     },
     {
      "v": 3,
-     "text": "Strangers{b} have risen up against me,\nand cruel men are after my life.\nThey give no thought to God.\nSelah"
+     "text": "Strangers have risen against me; ruthless people seek my life.\nThey have not set God before them.\nSelah{b}"
     },
     {
      "v": 4,
-     "text": "Look, God is the one who helps me.\nThe Lord is the one who holds up my life.{c}"
+     "text": "See, God helps me;\nmy Lord is among those who keep me alive.{c}"
     },
     {
      "v": 5,
-     "text": "He will turn the evil back on my enemies.{d}\nBecause you are true, put an end to them."
+     "text": "He will turn the harm back on those who lie in wait for me.\nIn your faithfulness, put an end to them.{d}"
     },
     {
      "v": 6,
-     "text": "I will bring you a freewill offering.\nI will thank your name, Yahweh, because it is good."
+     "text": "I will freely bring a sacrifice to you;\nYahweh, I will thank your name, for it is good."
     },
     {
      "v": 7,
-     "text": "He has saved me from every trouble,\nand I have looked my enemies in the eye."
+     "text": "He has rescued me from every trouble,\nand my own eyes have looked upon my enemies.{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "54 title",
-     "text": "Hebrew neginot. See 1 Samuel 23:19 and 26:1. The Hebrew text counts the title as verses 1–2."
+     "text": "WLC 54:1–2 forms the superscription; WLC 54:3–9 maps to reader 54:1–7. Maskil is an uncertain title term. The superscription recalls 1 Samuel 23:19 and 26:1."
     },
     {
      "m": "b",
      "ref": "54:3",
-     "text": "Some Hebrew copies and the Aramaic translation say “proud men,” as in Psalm 86:14."
+     "text": "The WLC reads ‘strangers.’ Selah is a Hebrew performance marking of uncertain meaning."
     },
     {
      "m": "c",
      "ref": "54:4",
-     "text": "Or “the Lord is among those who hold up my life.”"
+     "text": "The Hebrew places ‘my Lord’ among those who support the speaker’s life."
     },
     {
      "m": "d",
      "ref": "54:5",
-     "text": "A note in the Hebrew margin has this reading. The main text has “The evil will return to my enemies.”"
+     "text": "The WLC reading tradition reads ‘he will turn back’ with God as agent; the written form can read ‘the harm will return.’"
+    },
+    {
+     "m": "e",
+     "ref": "54:7",
+     "text": "The Hebrew says only that the speaker’s eye saw or looked on the enemies; it does not name the result here."
     }
    ],
-   "title": "For the music director, with stringed instruments.{a} A maskil of David, when the people of Ziph went to Saul and said, “David is hiding among us, isn’t he?”",
+   "title": "For the music leader, with stringed instruments. A maskil of David, when the people of Ziph came to Saul and said, “Isn’t David hiding among us?”{a}",
    "subheads": {
     "1": "Save Me by Your Name",
     "4": "God Is My Helper"
@@ -6059,120 +6134,135 @@
    "verses": [
     {
      "v": 1,
-     "text": "God, hear my prayer.\nDo not hide from my plea."
+     "text": "Listen to my prayer, God;\ndo not hide yourself from my plea for mercy."
     },
     {
      "v": 2,
-     "text": "Pay attention to me and answer.\nI cannot settle down. I moan as I complain"
+     "text": "Pay attention to me and answer me.\nI am restless in my complaining, and I can only groan,"
     },
     {
      "v": 3,
-     "text": "because of the enemy’s shouting\nand the wicked person’s pressure.\nThey pour trouble down on me\nand attack me with fury."
+     "text": "because of the enemy’s voice, because of the pressure of the wicked.\nThey bring trouble down upon me and fiercely oppose me in anger."
     },
     {
      "v": 4,
-     "text": "My heart twists inside my chest.\nThe fears of death have fallen on me."
+     "text": "My heart writhes within me,\nand the terrors of death have fallen on me."
     },
     {
      "v": 5,
-     "text": "Fear and shaking have come over me,\nand horror covers me like a blanket."
+     "text": "Fear and trembling have seized me,\nand horror has covered me."
     },
     {
      "v": 6,
-     "text": "I thought, “I wish I could grow wings like a dove!\nThen I would fly off and be at rest."
+     "text": "I said, “If only I had wings like a dove!\nI would fly away and settle somewhere safe."
     },
     {
      "v": 7,
-     "text": "I would go far, far away\nand stay in the wilderness.\nSelah"
+     "text": "Look, I would wander far away\nand spend the night in the wilderness.\nSelah{b}"
     },
     {
      "v": 8,
-     "text": "I would hurry to a hiding place\naway from the howling wind and storm.”"
+     "text": "I would hurry to find a place to escape\nthe driving wind and storm.”"
     },
     {
      "v": 9,
-     "text": "Lord, confuse them and make their speech a muddle.{a}\nI have seen violence and fighting in the city."
+     "text": "Confound them, my Lord, and divide their speech,\nfor I have seen violence and strife in the city.{c}"
     },
     {
      "v": 10,
-     "text": "Day and night they walk their rounds along its walls,\nand evil and trouble live inside it."
+     "text": "Day and night they make their rounds on its walls;\ntrouble and harm are within it."
     },
     {
      "v": 11,
-     "text": "Destruction is in the middle of it.\nCruelty and cheating never leave its market square."
+     "text": "Destruction is in its midst;\noppression and deceit never leave its public square."
     },
     {
      "v": 12,
-     "text": "It was not an enemy who insulted me.\nI could have put up with that.\nIt was not someone who hated me who stood tall against me.\nI could have hidden from him."
+     "text": "It is not an enemy taunting me, or I could bear it.\nIt is not someone who hates me making himself great against me,\nor I could hide from him."
     },
     {
      "v": 13,
-     "text": "It was you, someone just like me,\nmy close friend, whom I knew well."
+     "text": "But it is you, a man like me,\nmy companion and my close friend!"
     },
     {
      "v": 14,
-     "text": "We used to share sweet talks together.\nWe walked with the crowd into God’s house."
+     "text": "We used to share intimate counsel together\nand walk among the crowd in the house of God."
     },
     {
      "v": 15,
-     "text": "Let death surprise them.\nLet them go down alive into the grave.{b}\nEvil lives in their homes, right in the middle of them."
+     "text": "May death come upon them; may they go down alive into Sheol,\nfor evil is in their homes and within them.{d}"
     },
     {
      "v": 16,
-     "text": "But I cry out to God,\nand Yahweh will rescue me."
+     "text": "But I will call to God,\nand Yahweh will save me."
     },
     {
      "v": 17,
-     "text": "At sunrise, at noon, and at sunset\nI grumble and groan,\nand he hears my voice."
+     "text": "Evening, morning, and noon I moan and groan,\nand he hears my voice."
     },
     {
      "v": 18,
-     "text": "He bought my life back and gave me peace\nfrom the battle against me,\nthough so many are against me."
+     "text": "He has brought me back to peace from the conflict against me,\nfor many were arrayed against me.{e}"
     },
     {
      "v": 19,
-     "text": "God will hear and answer them.\nHe is the one who has sat on his throne since long ago.\nSelah\nThey never change,\nand they do not fear God."
+     "text": "God will hear and answer them, he who has sat enthroned from of old.\nSelah\nThey do not change their ways and do not fear God.{f}"
     },
     {
      "v": 20,
-     "text": "That man{c} raised his hands against those at peace with him.\nHe broke his agreement."
+     "text": "He laid hands on those who were at peace with him;\nhe violated his covenant."
     },
     {
      "v": 21,
-     "text": "His speech was smoother than cream,\nbut war was in his heart.\nHis words were softer than oil,\nbut they were drawn swords."
+     "text": "His mouth was smoother than butter, but his heart was at war.\nHis words were softer than oil, yet they were drawn swords."
     },
     {
      "v": 22,
-     "text": "Hand your burden{d} to Yahweh, and he will hold you up.\nHe will never let good people fall."
+     "text": "Lay what weighs on you on Yahweh; he will sustain you.\nHe will never let the righteous be shaken.{g}"
     },
     {
      "v": 23,
-     "text": "But you, God, will push them down\ninto the pit of ruin.\nMurderers and liars\nwill not live half as long as they could.\nBut I will trust in you."
+     "text": "You, God, will bring them down to the pit of ruin.\nThose who shed blood and practice deceit will not live out half their days.\nBut I will trust in you."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "55:9",
-     "text": "Compare Genesis 11:1–9."
+     "ref": "55 title",
+     "text": "WLC 55:1 is the superscription; WLC 55:2–24 maps to reader 55:1–23. Maskil is an uncertain title term."
     },
     {
      "m": "b",
-     "ref": "55:15",
-     "text": "Compare Numbers 16:30–33. Some Hebrew copies say, “Let death surprise them.” Others say, “Let ruins come on them.”"
+     "ref": "55:7",
+     "text": "Selah is a Hebrew performance marking of uncertain meaning; it also occurs within reader verse 19."
     },
     {
      "m": "c",
-     "ref": "55:20",
-     "text": "Hebrew “He.”"
+     "ref": "55:9",
+     "text": "The opening imperative literally means ‘swallow’; in parallel with dividing speech it is taken here as a plea to confound opponents."
     },
     {
      "m": "d",
+     "ref": "55:15",
+     "text": "The opening follows the WLC reading tradition. Sheol is the realm of the dead."
+    },
+    {
+     "m": "e",
+     "ref": "55:18",
+     "text": "The compressed last phrase literally says ‘for in many they were with me’; it may describe numerous opposing participants or support alongside the speaker."
+    },
+    {
+     "m": "f",
+     "ref": "55:19",
+     "text": "Selah falls within this Hebrew verse after God’s ancient enthronement. The phrase ‘no changes’ can refer to unchanging conduct or to the absence of reversals."
+    },
+    {
+     "m": "g",
      "ref": "55:22",
-     "text": "Or “what he has given you.” Compare 1 Peter 5:7."
+     "text": "The rare noun rendered ‘what weighs on you’ can refer to a burden, lot, or what is given to a person."
     }
    ],
-   "title": "For the music director, with stringed instruments. A maskil of David.",
+   "title": "For the music leader, with stringed instruments. A maskil of David.{a}",
    "subheads": {
     "1": "Listen to My Prayer",
     "4": "Wings Like a Dove",
