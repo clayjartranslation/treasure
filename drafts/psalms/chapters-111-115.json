@@ -1,0 +1,375 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "ot",
+ "sourceNote": "Psalms reader 111–115: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. Raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2; Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Direct mapping: 55 records to 55 stable numbered verses, no separate source title and no Selah. Praise Yah remains numbered at 111:1, 112:1, 113:1 and 9, and 115:18. Psalms 111–112 follow source Hebrew acrostic line order; Psalms 114 and 115 remain separate as in the pinned Hebrew. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "111:1–10",
+    "reader": "111:1–10",
+    "verseOffset": 0
+   },
+   {
+    "source": "112:1–10",
+    "reader": "112:1–10",
+    "verseOffset": 0
+   },
+   {
+    "source": "113:1–9",
+    "reader": "113:1–9",
+    "verseOffset": 0
+   },
+   {
+    "source": "114:1–8",
+    "reader": "114:1–8",
+    "verseOffset": 0
+   },
+   {
+    "source": "115:1–18",
+    "reader": "115:1–18",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 111,
+   "paras": [
+    1
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Praise Yah!{a}\nI will thank Yahweh with all my heart\namong the upright gathered in assembly."
+    },
+    {
+     "v": 2,
+     "text": "Yahweh’s works are great;\neveryone who delights in them studies them closely."
+    },
+    {
+     "v": 3,
+     "text": "What he does is splendid and majestic;\nhis righteousness lasts forever."
+    },
+    {
+     "v": 4,
+     "text": "He made sure his wonders would be remembered;\nYahweh is gracious and compassionate."
+    },
+    {
+     "v": 5,
+     "text": "He provided food for those who fear him;\nhe remembers his covenant forever."
+    },
+    {
+     "v": 6,
+     "text": "He showed his people what his power could do\nby giving them the inheritance of nations."
+    },
+    {
+     "v": 7,
+     "text": "What his hands do is faithful and just;\nevery instruction he gives can be trusted."
+    },
+    {
+     "v": 8,
+     "text": "They stand firm forever and ever,\nestablished with faithfulness and uprightness."
+    },
+    {
+     "v": 9,
+     "text": "He sent deliverance to his people;\nhe ordained his covenant forever.\nHoly and awe-inspiring is his name."
+    },
+    {
+     "v": 10,
+     "text": "Wisdom begins with fearing Yahweh;\neveryone who puts his instructions into practice gains good understanding.{b}\nHis praise lasts forever."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "111:1",
+     "text": "Praise Yah is the first expression of the numbered verse and stands before the Hebrew acrostic. The poetic lines that follow begin successively with the 22 letters of the Hebrew alphabet; English preserves their order rather than making a new acrostic."
+    },
+    {
+     "m": "b",
+     "ref": "111:10",
+     "text": "The Hebrew says ‘all who do them.’ This rendering takes the plural as referring to Yahweh’s instructions mentioned in verse 7."
+    }
+   ],
+   "subheads": {
+    "1": "Great Are Yahweh’s Works"
+   }
+  },
+  {
+   "n": 112,
+   "paras": [
+    1
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Praise Yah!{a}\nHow fortunate is anyone who fears Yahweh\nand finds great delight in his commands."
+    },
+    {
+     "v": 2,
+     "text": "Their descendants will be mighty in the land;\nthe generation of the upright will be blessed."
+    },
+    {
+     "v": 3,
+     "text": "Wealth and riches are in their house;\ntheir righteousness lasts forever."
+    },
+    {
+     "v": 4,
+     "text": "Light rises in darkness for the upright;\nthey are gracious, compassionate and righteous.{b}"
+    },
+    {
+     "v": 5,
+     "text": "Good comes to one who gives generously and lends,\nwho manages their affairs with justice."
+    },
+    {
+     "v": 6,
+     "text": "Such a person will never be shaken;\nthe righteous will be remembered forever."
+    },
+    {
+     "v": 7,
+     "text": "They are not afraid of bad news;\ntheir heart is steady, trusting Yahweh."
+    },
+    {
+     "v": 8,
+     "text": "Their heart stands firm and they do not fear,\nuntil they look upon their adversaries."
+    },
+    {
+     "v": 9,
+     "text": "They give freely to the poor;\ntheir righteousness lasts forever;\ntheir horn is lifted high in honor.{c}"
+    },
+    {
+     "v": 10,
+     "text": "The wicked see it and grow angry;\nthey grind their teeth and melt away;\nthe desires of the wicked come to nothing."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "112:1",
+     "text": "Praise Yah precedes the 22 successive Hebrew alphabet initials, as in Psalm 111. The English keeps the source’s line order without adding new initials."
+    },
+    {
+     "m": "b",
+     "ref": "112:4",
+     "text": "In the compressed Hebrew, ‘gracious, compassionate, and righteous’ can describe the upright person or be read in relation to the light or its giver. The adjectives echo Psalm 111:4."
+    },
+    {
+     "m": "c",
+     "ref": "112:9",
+     "text": "A raised horn is an image of strength and honor, retained here."
+    }
+   ],
+   "subheads": {
+    "1": "Happy Are Those Who Respect Yahweh"
+   }
+  },
+  {
+   "n": 113,
+   "paras": [
+    1,
+    5
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Praise Yah!\nPraise him, you servants of Yahweh!\nPraise Yahweh’s name!"
+    },
+    {
+     "v": 2,
+     "text": "May Yahweh’s name be blessed\nfrom now on and forever."
+    },
+    {
+     "v": 3,
+     "text": "From where the sun rises to where it sets,\nYahweh’s name is to be praised."
+    },
+    {
+     "v": 4,
+     "text": "Yahweh is high above every nation;\nhis glory is above the heavens."
+    },
+    {
+     "v": 5,
+     "text": "Who is like Yahweh our God,\nwho sits enthroned so high"
+    },
+    {
+     "v": 6,
+     "text": "yet stoops to look\non the heavens and the earth?"
+    },
+    {
+     "v": 7,
+     "text": "He raises the poor from the dust\nand lifts the needy from the refuse heap,"
+    },
+    {
+     "v": 8,
+     "text": "to seat them beside nobles,\nbeside the nobles of his own people."
+    },
+    {
+     "v": 9,
+     "text": "He gives the woman who has had no children a place in the home\nas a joyful mother of children.\nPraise Yah!"
+    }
+   ],
+   "notes": [],
+   "subheads": {
+    "1": "Praise Yahweh’s Name",
+    "5": "Who Is Like Yahweh?"
+   }
+  },
+  {
+   "n": 114,
+   "paras": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "When Israel went out of Egypt,\nwhen the house of Jacob left a people whose speech was strange to them,"
+    },
+    {
+     "v": 2,
+     "text": "Judah became his sanctuary\nand Israel his domain.{a}"
+    },
+    {
+     "v": 3,
+     "text": "The sea saw and ran away;\nthe Jordan turned back."
+    },
+    {
+     "v": 4,
+     "text": "Mountains skipped like rams,\nhills like young sheep."
+    },
+    {
+     "v": 5,
+     "text": "What made you run away, sea?\nJordan, why did you turn back?"
+    },
+    {
+     "v": 6,
+     "text": "Mountains, why did you skip like rams,\nand you hills like young sheep?"
+    },
+    {
+     "v": 7,
+     "text": "Tremble, earth, before the Lord,\nbefore the God of Jacob,"
+    },
+    {
+     "v": 8,
+     "text": "who turns rock into a pool of water\nand flint into springs."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "114:2",
+     "text": "The Hebrew poem does not yet name the one whose sanctuary and domain they become; verse 7 names the Lord as the God of Jacob."
+    }
+   ],
+   "subheads": {
+    "1": "When Israel Left Egypt",
+    "5": "Why Did You Run?"
+   }
+  },
+  {
+   "n": 115,
+   "paras": [
+    1,
+    4,
+    9,
+    12,
+    16
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Not to us, Yahweh, not to us,\nbut to your name give glory,\nbecause of your steadfast love and your faithfulness."
+    },
+    {
+     "v": 2,
+     "text": "Why should the nations say,\n“Where is their God now?”"
+    },
+    {
+     "v": 3,
+     "text": "Our God is in heaven;\nhe does whatever he chooses."
+    },
+    {
+     "v": 4,
+     "text": "Their idols are silver and gold,\nmade by human hands."
+    },
+    {
+     "v": 5,
+     "text": "They have mouths but never speak,\neyes but never see,"
+    },
+    {
+     "v": 6,
+     "text": "ears but never hear,\nnoses but never smell."
+    },
+    {
+     "v": 7,
+     "text": "With their hands they cannot feel,\nwith their feet they cannot walk,\nand not a sound comes from their throats."
+    },
+    {
+     "v": 8,
+     "text": "May their makers become like them,\nas may everyone who trusts in them.{a}"
+    },
+    {
+     "v": 9,
+     "text": "Israel, trust Yahweh!\nHe is their help and their shield."
+    },
+    {
+     "v": 10,
+     "text": "House of Aaron, trust Yahweh!\nHe is their help and their shield."
+    },
+    {
+     "v": 11,
+     "text": "You who fear Yahweh, trust Yahweh!\nHe is their help and their shield."
+    },
+    {
+     "v": 12,
+     "text": "Yahweh remembers us and will bless us.\nHe will bless the house of Israel;\nhe will bless the house of Aaron."
+    },
+    {
+     "v": 13,
+     "text": "He will bless those who fear Yahweh,\nthe small together with the great."
+    },
+    {
+     "v": 14,
+     "text": "May Yahweh increase your numbers,\nyours and your children’s."
+    },
+    {
+     "v": 15,
+     "text": "May you be blessed by Yahweh,\nwho made heaven and earth."
+    },
+    {
+     "v": 16,
+     "text": "The heavens belong to Yahweh;\nhe has given the earth to humankind."
+    },
+    {
+     "v": 17,
+     "text": "The dead do not praise Yah,\nnor does anyone who goes down to silence.{b}"
+    },
+    {
+     "v": 18,
+     "text": "But we will bless Yah\nfrom now on and forever.\nPraise Yah!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "115:8",
+     "text": "The Hebrew verb can express either a wish (as here) or a prospective result: their makers will become like them."
+    },
+    {
+     "m": "b",
+     "ref": "115:17",
+     "text": "‘Silence’ describes the realm to which the dead descend. The psalm keeps Yah and Yahweh distinct where these forms appear."
+    }
+   ],
+   "subheads": {
+    "1": "Give Glory to Your Name",
+    "4": "Idols Cannot Help",
+    "9": "Trust Yahweh",
+    "12": "Yahweh Will Bless Us"
+   }
+  }
+ ]
+}
