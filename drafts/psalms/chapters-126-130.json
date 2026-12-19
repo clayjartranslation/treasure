@@ -1,0 +1,348 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "ot",
+ "sourceNote": "Psalms reader 126–130: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. Raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2; Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. All 33 Hebrew records map to 33 stable numbered reader verses. The first record of each psalm divides into its separately stored source title and numbered verse 1. Psalm 127 retains its Solomon attribution. No Selah or Praise Yah refrain. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "126:1",
+    "sourcePart": 1,
+    "reader": "126:intro",
+    "field": "title",
+    "position": "before reader 126:1"
+   },
+   {
+    "source": "126:1",
+    "sourcePart": 2,
+    "reader": "126:1"
+   },
+   {
+    "source": "126:2–6",
+    "reader": "126:2–6",
+    "verseOffset": 0
+   },
+   {
+    "source": "127:1",
+    "sourcePart": 1,
+    "reader": "127:intro",
+    "field": "title",
+    "position": "before reader 127:1"
+   },
+   {
+    "source": "127:1",
+    "sourcePart": 2,
+    "reader": "127:1"
+   },
+   {
+    "source": "127:2–5",
+    "reader": "127:2–5",
+    "verseOffset": 0
+   },
+   {
+    "source": "128:1",
+    "sourcePart": 1,
+    "reader": "128:intro",
+    "field": "title",
+    "position": "before reader 128:1"
+   },
+   {
+    "source": "128:1",
+    "sourcePart": 2,
+    "reader": "128:1"
+   },
+   {
+    "source": "128:2–6",
+    "reader": "128:2–6",
+    "verseOffset": 0
+   },
+   {
+    "source": "129:1",
+    "sourcePart": 1,
+    "reader": "129:intro",
+    "field": "title",
+    "position": "before reader 129:1"
+   },
+   {
+    "source": "129:1",
+    "sourcePart": 2,
+    "reader": "129:1"
+   },
+   {
+    "source": "129:2–8",
+    "reader": "129:2–8",
+    "verseOffset": 0
+   },
+   {
+    "source": "130:1",
+    "sourcePart": 1,
+    "reader": "130:intro",
+    "field": "title",
+    "position": "before reader 130:1"
+   },
+   {
+    "source": "130:1",
+    "sourcePart": 2,
+    "reader": "130:1"
+   },
+   {
+    "source": "130:2–8",
+    "reader": "130:2–8",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 126,
+   "paras": [
+    1,
+    4
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "When Yahweh restored Zion’s fortunes,\nwe were like people dreaming.{a}"
+    },
+    {
+     "v": 2,
+     "text": "Then laughter filled our mouths\nand shouts of joy filled our tongues.\nThen people among the nations said,\n“Yahweh has done great things for them!”"
+    },
+    {
+     "v": 3,
+     "text": "Yahweh has done great things for us;\nwe were full of joy."
+    },
+    {
+     "v": 4,
+     "text": "Restore our fortunes, Yahweh,\nlike streams in the Negev.{b}"
+    },
+    {
+     "v": 5,
+     "text": "Those who sow in tears\nwill reap with shouts of joy."
+    },
+    {
+     "v": 6,
+     "text": "The one who goes out weeping,\ncarrying seed to sow,\nwill surely come back with shouts of joy,\ncarrying sheaves.{c}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "126:1",
+     "text": "The Hebrew expression can describe restored fortunes or the return of captives. The broader wording leaves the historical occasion open."
+    },
+    {
+     "m": "b",
+     "ref": "126:4",
+     "text": "The Hebrew names the Negev, where dry streambeds can fill with water; the place name and stream image are retained."
+    },
+    {
+     "m": "c",
+     "ref": "126:6",
+     "text": "The exact meaning of the word attached to seed is uncertain. The rendering preserves the scene of seed going out to be sown and sheaves being carried back."
+    }
+   ],
+   "title": "A song of ascents.",
+   "subheads": {
+    "1": "Like Dreamers",
+    "4": "Sowing in Tears"
+   }
+  },
+  {
+   "n": 127,
+   "paras": [
+    1,
+    3
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Unless Yahweh builds the house,\nits builders work on it for nothing.\nUnless Yahweh guards the city,\nthe watchman stays awake for nothing."
+    },
+    {
+     "v": 2,
+     "text": "It is no use rising early and sitting up late,\neating bread gained by painful toil;\nhe gives sleep to those he loves.{a}"
+    },
+    {
+     "v": 3,
+     "text": "Look, children are an inheritance from Yahweh;\nthe fruit of the womb is a reward."
+    },
+    {
+     "v": 4,
+     "text": "Like arrows in the hand of a warrior\nare children born in one’s youth."
+    },
+    {
+     "v": 5,
+     "text": "How fortunate is the man who fills his quiver with them!\nThey will not be put to shame\nwhen they speak with enemies at the gate.{b}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "127:2",
+     "text": "The terse final clause can also be read as God giving to his beloved ‘in sleep’ or ‘while they sleep.’ The first reading makes sleep itself the gift."
+    },
+    {
+     "m": "b",
+     "ref": "127:5",
+     "text": "The Hebrew plural leaves the subject of ‘they’ open. The city gate was a place for public dealings; the psalm says they speak there, not that they shoot arrows."
+    }
+   ],
+   "title": "A song of ascents. Of Solomon.",
+   "subheads": {
+    "1": "Unless Yahweh Builds the House",
+    "3": "Children Are a Gift"
+   }
+  },
+  {
+   "n": 128,
+   "paras": [
+    1,
+    5
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "How fortunate is everyone who fears Yahweh\nand walks in his ways!"
+    },
+    {
+     "v": 2,
+     "text": "You will eat what your hands have worked for;\nyou will be happy, and it will go well with you."
+    },
+    {
+     "v": 3,
+     "text": "Your wife will be like a fruitful vine in the inner rooms of your house;\nyour children like olive shoots around your table."
+    },
+    {
+     "v": 4,
+     "text": "Look, this is how the man who fears Yahweh\nwill be blessed."
+    },
+    {
+     "v": 5,
+     "text": "May Yahweh bless you from Zion,\nand may you see Jerusalem prosper\nall the days of your life."
+    },
+    {
+     "v": 6,
+     "text": "May you see your children’s children.\nPeace be upon Israel!"
+    }
+   ],
+   "notes": [],
+   "title": "A song of ascents.",
+   "subheads": {
+    "1": "Happy Are Those Who Respect Yahweh",
+    "5": "May You See Your Grandchildren"
+   }
+  },
+  {
+   "n": 129,
+   "paras": [
+    1,
+    5
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "“They have harassed me often since my youth,”\nlet Israel say it now."
+    },
+    {
+     "v": 2,
+     "text": "“They have harassed me often since my youth,\nyet they have not overcome me.”"
+    },
+    {
+     "v": 3,
+     "text": "The plowmen plowed over my back;\nthey made their furrows long."
+    },
+    {
+     "v": 4,
+     "text": "Yahweh is righteous;\nhe cut through the cords of the wicked."
+    },
+    {
+     "v": 5,
+     "text": "May all who hate Zion be put to shame\nand driven back."
+    },
+    {
+     "v": 6,
+     "text": "May they be like grass on rooftops,\nwhich dries up before it can be pulled.{a}"
+    },
+    {
+     "v": 7,
+     "text": "No reaper fills a hand with it,\nand no one gathering sheaves fills an armful."
+    },
+    {
+     "v": 8,
+     "text": "And those who pass by do not say,\n“Yahweh’s blessing be on you!\nWe bless you in Yahweh’s name.”"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "129:6",
+     "text": "The Hebrew verb is difficult; the grass may wither before it is pulled up, or before it grows or comes up fully. The next line says it yields an inadequate harvest."
+    }
+   ],
+   "title": "A song of ascents.",
+   "subheads": {
+    "1": "They Have Not Won",
+    "5": "Like Grass on a Roof"
+   }
+  },
+  {
+   "n": 130,
+   "paras": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "From the depths I call to you, Yahweh."
+    },
+    {
+     "v": 2,
+     "text": "Lord, hear my voice!\nLet your ears pay attention to my pleas for mercy."
+    },
+    {
+     "v": 3,
+     "text": "If you kept track of wrongs, Yah,\nwho could stand, Lord?{a}"
+    },
+    {
+     "v": 4,
+     "text": "But forgiveness is with you,\nso that you may be held in reverence."
+    },
+    {
+     "v": 5,
+     "text": "I wait for Yahweh; my whole being waits,\nand I put my hope in his word."
+    },
+    {
+     "v": 6,
+     "text": "My whole being waits for the Lord,\nmore than watchmen wait for morning,\nmore than watchmen wait for morning."
+    },
+    {
+     "v": 7,
+     "text": "Israel, hope in Yahweh,\nfor steadfast love is with Yahweh,\nand with him is abundant redemption."
+    },
+    {
+     "v": 8,
+     "text": "He himself will redeem Israel\nfrom all its wrongs."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "130:3",
+     "text": "The Hebrew uses Yah, the short form of the divine name, alongside Adonai (‘Lord’). Distinct forms are kept in verses 3 and 6."
+    }
+   ],
+   "title": "A song of ascents.",
+   "subheads": {
+    "1": "From the Deep",
+    "3": "With You There Is Forgiveness",
+    "5": "I Wait for Yahweh",
+    "7": "Hope in Yahweh"
+   }
+  }
+ ]
+}
