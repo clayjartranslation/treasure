@@ -1,0 +1,1243 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "ot",
+ "sourceNote": "Psalms reader 116–120: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. Raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2; Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. 233 WLC records map to 233 stable numbered verses; WLC 120:1 splits into a separate once-only source title and reader verse 120:1. Psalms 116–119 have no separate source title. Psalm 119 preserves its 22 Hebrew acrostic sections of eight verses, existing display subheads and verse-local lineation; no invented English initials. Praise Yah stays numbered at 116:19 and 117:2. No Selah. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "116:1–19",
+    "reader": "116:1–19",
+    "verseOffset": 0
+   },
+   {
+    "source": "117:1–2",
+    "reader": "117:1–2",
+    "verseOffset": 0
+   },
+   {
+    "source": "118:1–29",
+    "reader": "118:1–29",
+    "verseOffset": 0
+   },
+   {
+    "source": "119:1–176",
+    "reader": "119:1–176",
+    "verseOffset": 0
+   },
+   {
+    "source": "120:1",
+    "sourcePart": 1,
+    "reader": "120:intro",
+    "field": "title",
+    "position": "before reader 120:1"
+   },
+   {
+    "source": "120:1",
+    "sourcePart": 2,
+    "reader": "120:1"
+   },
+   {
+    "source": "120:2–7",
+    "reader": "120:2–7",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 116,
+   "paras": [
+    1,
+    5,
+    8,
+    12
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "I love Yahweh, for he hears my voice,\nmy pleas for mercy.{a}"
+    },
+    {
+     "v": 2,
+     "text": "He bent his ear toward me;\nI will call on him for as long as I live."
+    },
+    {
+     "v": 3,
+     "text": "Death’s cords wrapped around me;\nthe straits of Sheol closed in on me.\nI met distress and sorrow."
+    },
+    {
+     "v": 4,
+     "text": "Then I called on Yahweh’s name:\n“Please, Yahweh, rescue my life!”"
+    },
+    {
+     "v": 5,
+     "text": "Yahweh is gracious and righteous;\nour God shows compassion."
+    },
+    {
+     "v": 6,
+     "text": "Yahweh guards the inexperienced;\nI was brought low, and he saved me."
+    },
+    {
+     "v": 7,
+     "text": "Return to your rest, my soul,\nfor Yahweh has been good to you."
+    },
+    {
+     "v": 8,
+     "text": "You pulled my life back from death,\nmy eyes from tears\nand my feet from stumbling."
+    },
+    {
+     "v": 9,
+     "text": "I will walk in Yahweh’s presence\nin the lands of the living."
+    },
+    {
+     "v": 10,
+     "text": "I believed, even when I said,\n“I am suffering deeply.”{b}"
+    },
+    {
+     "v": 11,
+     "text": "In my alarm I said,\n“Everyone is false.”"
+    },
+    {
+     "v": 12,
+     "text": "What can I give back to Yahweh\nfor all the good he has done for me?"
+    },
+    {
+     "v": 13,
+     "text": "I will raise the cup of deliverance\nand call on Yahweh’s name."
+    },
+    {
+     "v": 14,
+     "text": "I will fulfill my vows to Yahweh\nin the presence of all his people."
+    },
+    {
+     "v": 15,
+     "text": "The death of his faithful ones\nis costly in Yahweh’s sight.{c}"
+    },
+    {
+     "v": 16,
+     "text": "Please, Yahweh, I am indeed your servant!\nI am your servant, the son of your servant woman;\nyou have untied my bonds."
+    },
+    {
+     "v": 17,
+     "text": "I will offer you a thanksgiving sacrifice\nand call on Yahweh’s name."
+    },
+    {
+     "v": 18,
+     "text": "I will fulfill my vows to Yahweh\nin the presence of all his people,"
+    },
+    {
+     "v": 19,
+     "text": "in the courts of Yahweh’s house,\nin the heart of Jerusalem.\nPraise Yah!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "116:1",
+     "text": "The Hebrew opens ‘I love, for Yahweh hears’; Yahweh is understood as the object of love in this context."
+    },
+    {
+     "m": "b",
+     "ref": "116:10",
+     "text": "The Hebrew can connect believing and speaking as ‘I believed, even when I spoke’ or ‘I believed, so I spoke.’ The rendering connects the words about suffering to the act of speaking."
+    },
+    {
+     "m": "c",
+     "ref": "116:15",
+     "text": "The Hebrew adjective can mean precious, valuable, or costly. The line presents the death of Yahweh’s faithful as weighty in his sight, not as something he welcomes."
+    }
+   ],
+   "subheads": {
+    "1": "He Heard Me",
+    "5": "Yahweh Is Kind",
+    "8": "You Saved Me from Death",
+    "12": "What Can I Give Back?"
+   }
+  },
+  {
+   "n": 117,
+   "paras": [
+    1
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Praise Yahweh, all nations!\nAcclaim him, all peoples!"
+    },
+    {
+     "v": 2,
+     "text": "For his steadfast love toward us is strong,\nand Yahweh’s faithfulness lasts forever.\nPraise Yah!"
+    }
+   ],
+   "notes": [],
+   "subheads": {
+    "1": "Praise Yahweh"
+   }
+  },
+  {
+   "n": 118,
+   "paras": [
+    1,
+    5,
+    10,
+    15,
+    19,
+    25
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Give thanks to Yahweh, for he is good;\nhis steadfast love lasts forever."
+    },
+    {
+     "v": 2,
+     "text": "Let Israel say,\n“His steadfast love lasts forever.”"
+    },
+    {
+     "v": 3,
+     "text": "Let the house of Aaron say,\n“His steadfast love lasts forever.”"
+    },
+    {
+     "v": 4,
+     "text": "Let those who fear Yahweh say,\n“His steadfast love lasts forever.”"
+    },
+    {
+     "v": 5,
+     "text": "From a tight place I called to Yah;\nYah answered me in a wide-open place.{a}"
+    },
+    {
+     "v": 6,
+     "text": "Yahweh is for me; I will not fear.\nWhat can a human being do to me?"
+    },
+    {
+     "v": 7,
+     "text": "Yahweh is for me, among those who help me;\nI will look on those who hate me."
+    },
+    {
+     "v": 8,
+     "text": "It is better to take shelter in Yahweh\nthan to put your trust in people."
+    },
+    {
+     "v": 9,
+     "text": "It is better to take shelter in Yahweh\nthan to put your trust in nobles."
+    },
+    {
+     "v": 10,
+     "text": "All the nations surrounded me;\nin Yahweh’s name I cut them off.{b}"
+    },
+    {
+     "v": 11,
+     "text": "They surrounded me, yes, surrounded me;\nin Yahweh’s name I cut them off."
+    },
+    {
+     "v": 12,
+     "text": "They surrounded me like bees,\nbut went out like a fire of thorns;\nin Yahweh’s name I cut them off."
+    },
+    {
+     "v": 13,
+     "text": "You shoved me hard to make me fall,\nbut Yahweh helped me.{c}"
+    },
+    {
+     "v": 14,
+     "text": "Yah is my strength and my song;\nhe has become my deliverance.{d}"
+    },
+    {
+     "v": 15,
+     "text": "Shouts of joy and victory ring out in the tents of the righteous:\n“Yahweh’s right hand does mighty deeds!"
+    },
+    {
+     "v": 16,
+     "text": "Yahweh’s right hand is raised high;\nYahweh’s right hand does mighty deeds!”"
+    },
+    {
+     "v": 17,
+     "text": "I will not die; I will live\nand tell what Yah has done."
+    },
+    {
+     "v": 18,
+     "text": "Yah disciplined me severely,\nbut he did not hand me over to death."
+    },
+    {
+     "v": 19,
+     "text": "Open the gates of righteousness for me;\nI will enter them and give thanks to Yah."
+    },
+    {
+     "v": 20,
+     "text": "This is Yahweh’s gate;\nthe righteous will enter through it."
+    },
+    {
+     "v": 21,
+     "text": "I thank you because you answered me\nand became my deliverance."
+    },
+    {
+     "v": 22,
+     "text": "The stone the builders rejected\nhas become the foremost stone at the corner.{e}"
+    },
+    {
+     "v": 23,
+     "text": "This came from Yahweh;\nit is a wonder in our eyes."
+    },
+    {
+     "v": 24,
+     "text": "This is the day Yahweh has made;\nlet us be glad and rejoice in it."
+    },
+    {
+     "v": 25,
+     "text": "Please, Yahweh, save us!\nPlease, Yahweh, grant success!{f}"
+    },
+    {
+     "v": 26,
+     "text": "Blessed is the one who comes in Yahweh’s name.\nWe bless you from Yahweh’s house."
+    },
+    {
+     "v": 27,
+     "text": "Yahweh is God; he has given us light.\nBind the festival offering with cords,\nup to the horns of the altar.{g}"
+    },
+    {
+     "v": 28,
+     "text": "You are my God, and I will thank you;\nmy God, I will lift you high."
+    },
+    {
+     "v": 29,
+     "text": "Give thanks to Yahweh, for he is good;\nhis steadfast love lasts forever."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "118:5",
+     "text": "Yah, the short form of the divine name, occurs twice. The Hebrew contrasts a narrow place of distress with a broad place."
+    },
+    {
+     "m": "b",
+     "ref": "118:10",
+     "text": "The exact sense of the repeated Hebrew verb in verses 10–12 is debated, with ‘cut off’ and ‘repel’ among the readings. The same wording is retained all three times."
+    },
+    {
+     "m": "c",
+     "ref": "118:13",
+     "text": "The Hebrew abruptly uses a singular ‘you’ without naming the addressee. The change of address is retained."
+    },
+    {
+     "m": "d",
+     "ref": "118:14",
+     "text": "The Hebrew noun has been rendered ‘song,’ ‘praise,’ and ‘might’; this retains ‘song.’ The opening recalls Exodus 15:2."
+    },
+    {
+     "m": "e",
+     "ref": "118:22",
+     "text": "The Hebrew expression is literally ‘head of the corner.’ The image does not settle the stone’s exact architectural placement."
+    },
+    {
+     "m": "f",
+     "ref": "118:25",
+     "text": "The first plea contains the Hebrew words behind the later expression ‘Hosanna.’ Here those words retain their force as a request for rescue."
+    },
+    {
+     "m": "g",
+     "ref": "118:27",
+     "text": "The compact Hebrew can describe binding a festival offering with cords or forming a festal procession with branches. The horns of the altar are named in either reading."
+    }
+   ],
+   "subheads": {
+    "1": "His Love Lasts Forever",
+    "5": "Yahweh Is on My Side",
+    "10": "Surrounded",
+    "15": "Songs of Victory",
+    "19": "The Gates of Yahweh",
+    "25": "Blessed Is He Who Comes"
+   }
+  },
+  {
+   "n": 119,
+   "paras": [
+    1,
+    9,
+    17,
+    25,
+    33,
+    41,
+    49,
+    57,
+    65,
+    73,
+    81,
+    89,
+    97,
+    105,
+    113,
+    121,
+    129,
+    137,
+    145,
+    153,
+    161,
+    169
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "How fortunate are those whose way is blameless,\nwho walk by Yahweh’s instruction!"
+    },
+    {
+     "v": 2,
+     "text": "How fortunate are those who keep his testimonies\nand seek him with all their heart!"
+    },
+    {
+     "v": 3,
+     "text": "They do no wrong;\nthey walk in his ways."
+    },
+    {
+     "v": 4,
+     "text": "You commanded your precepts\nto be kept with care."
+    },
+    {
+     "v": 5,
+     "text": "If only my ways were firmly set\nto keep your statutes!"
+    },
+    {
+     "v": 6,
+     "text": "Then I would not be ashamed\nas I look closely at all your commands."
+    },
+    {
+     "v": 7,
+     "text": "I will thank you with an upright heart\nas I learn your righteous judgments."
+    },
+    {
+     "v": 8,
+     "text": "I will keep your statutes;\ndo not abandon me completely."
+    },
+    {
+     "v": 9,
+     "text": "How can a young person keep a clean course?\nBy watching it according to your word."
+    },
+    {
+     "v": 10,
+     "text": "I have sought you with my whole heart;\ndo not let me stray from your commands."
+    },
+    {
+     "v": 11,
+     "text": "I have stored your promise in my heart\nso that I might not sin against you."
+    },
+    {
+     "v": 12,
+     "text": "Blessed are you, Yahweh;\nteach me your statutes."
+    },
+    {
+     "v": 13,
+     "text": "My lips have recounted\nevery judgment you have spoken."
+    },
+    {
+     "v": 14,
+     "text": "I have rejoiced in the way your testimonies show\nas much as in every kind of wealth."
+    },
+    {
+     "v": 15,
+     "text": "I will reflect on your precepts\nand pay attention to your paths."
+    },
+    {
+     "v": 16,
+     "text": "I will delight in your statutes;\nI will not forget your word."
+    },
+    {
+     "v": 17,
+     "text": "Deal generously with your servant, so that I may live\nand keep your word."
+    },
+    {
+     "v": 18,
+     "text": "Open my eyes so that I can see\nwonders in your instruction."
+    },
+    {
+     "v": 19,
+     "text": "I am a foreigner on the earth;\ndo not hide your commands from me."
+    },
+    {
+     "v": 20,
+     "text": "My soul is worn down with longing\nfor your judgments at all times."
+    },
+    {
+     "v": 21,
+     "text": "You rebuke the arrogant, the accursed,\nwho stray from your commands."
+    },
+    {
+     "v": 22,
+     "text": "Roll away my disgrace and contempt,\nfor I have kept your testimonies."
+    },
+    {
+     "v": 23,
+     "text": "Even when rulers sit and speak against me,\nyour servant reflects on your statutes."
+    },
+    {
+     "v": 24,
+     "text": "Your testimonies are indeed my delight;\nthey are my counselors."
+    },
+    {
+     "v": 25,
+     "text": "My soul clings to the dust;\nrestore me to life according to your word."
+    },
+    {
+     "v": 26,
+     "text": "I told you about the paths I have taken, and you answered me;\nteach me your statutes."
+    },
+    {
+     "v": 27,
+     "text": "Help me understand the way of your precepts,\nand I will reflect on your wonders."
+    },
+    {
+     "v": 28,
+     "text": "My soul melts with sorrow;\nraise me up according to your word."
+    },
+    {
+     "v": 29,
+     "text": "Turn me away from the path of deceit;\nin your grace give me your instruction."
+    },
+    {
+     "v": 30,
+     "text": "I have chosen the path of faithfulness;\nI have set your judgments before me."
+    },
+    {
+     "v": 31,
+     "text": "I cling to your testimonies;\nYahweh, do not put me to shame."
+    },
+    {
+     "v": 32,
+     "text": "I will run along the path of your commands,\nfor you make room in my heart.{a}"
+    },
+    {
+     "v": 33,
+     "text": "Teach me, Yahweh, the way of your statutes,\nand I will keep it to the end.{b}"
+    },
+    {
+     "v": 34,
+     "text": "Give me understanding so that I can keep your instruction\nand guard it with my whole heart."
+    },
+    {
+     "v": 35,
+     "text": "Lead me along the track of your commands,\nfor I delight in it."
+    },
+    {
+     "v": 36,
+     "text": "Turn my heart toward your testimonies\nand away from dishonest gain."
+    },
+    {
+     "v": 37,
+     "text": "Turn my eyes away from what is worthless;\nkeep me alive in your way."
+    },
+    {
+     "v": 38,
+     "text": "Confirm to your servant your promise,\nwhich leads to reverence for you.{c}"
+    },
+    {
+     "v": 39,
+     "text": "Turn away the disgrace I dread,\nfor your judgments are good."
+    },
+    {
+     "v": 40,
+     "text": "See how I long for your precepts!\nGive me life in your righteousness."
+    },
+    {
+     "v": 41,
+     "text": "Let your steadfast love come to me, Yahweh,\nand your salvation as you have promised."
+    },
+    {
+     "v": 42,
+     "text": "Then I can answer the one who taunts me,\nfor I trust your word."
+    },
+    {
+     "v": 43,
+     "text": "Do not strip every word of truth from my mouth,\nfor I wait in hope for your judgments."
+    },
+    {
+     "v": 44,
+     "text": "I will keep your instruction always,\nforever and ever."
+    },
+    {
+     "v": 45,
+     "text": "I will walk in a broad place,\nfor I have sought out your precepts."
+    },
+    {
+     "v": 46,
+     "text": "I will speak about your testimonies before kings\nand will not be ashamed."
+    },
+    {
+     "v": 47,
+     "text": "I take delight in your commands,\nwhich I love."
+    },
+    {
+     "v": 48,
+     "text": "I lift my hands toward your commands, which I love,\nand I will reflect on your statutes."
+    },
+    {
+     "v": 49,
+     "text": "Remember the word you gave your servant,\nfor you made me hope in it."
+    },
+    {
+     "v": 50,
+     "text": "This is my comfort in my suffering:\nyour promise gives me life."
+    },
+    {
+     "v": 51,
+     "text": "The arrogant mock me without restraint,\nbut I have not turned from your instruction."
+    },
+    {
+     "v": 52,
+     "text": "I remember your judgments from long ago, Yahweh,\nand take comfort."
+    },
+    {
+     "v": 53,
+     "text": "Burning anger takes hold of me\nbecause the wicked abandon your instruction."
+    },
+    {
+     "v": 54,
+     "text": "Your statutes have become my songs\nwherever I dwell as a stranger."
+    },
+    {
+     "v": 55,
+     "text": "I remember your name, Yahweh, in the night,\nand I keep your instruction."
+    },
+    {
+     "v": 56,
+     "text": "This has fallen to me\nbecause I have kept your precepts.{d}"
+    },
+    {
+     "v": 57,
+     "text": "Yahweh is my portion;\nI have said that I will keep your words."
+    },
+    {
+     "v": 58,
+     "text": "I have appealed for your favor with my whole heart;\nbe gracious to me as you promised."
+    },
+    {
+     "v": 59,
+     "text": "I have thought about my ways\nand turned my feet toward your testimonies."
+    },
+    {
+     "v": 60,
+     "text": "I hurried and did not delay\nto keep your commands."
+    },
+    {
+     "v": 61,
+     "text": "The ropes of the wicked closed around me,\nbut I did not forget your instruction."
+    },
+    {
+     "v": 62,
+     "text": "At midnight I rise to thank you\nfor your righteous judgments."
+    },
+    {
+     "v": 63,
+     "text": "I am a companion of everyone who fears you,\nof those who keep your precepts."
+    },
+    {
+     "v": 64,
+     "text": "The earth is filled with your steadfast love, Yahweh;\nteach me your statutes."
+    },
+    {
+     "v": 65,
+     "text": "You have done good to your servant, Yahweh,\njust as you said."
+    },
+    {
+     "v": 66,
+     "text": "Teach me good judgment and knowledge,\nfor I trust your commands."
+    },
+    {
+     "v": 67,
+     "text": "Before I suffered I went astray;\nnow I keep your promise."
+    },
+    {
+     "v": 68,
+     "text": "You are good and what you do is good;\nteach me your statutes."
+    },
+    {
+     "v": 69,
+     "text": "The arrogant smear me with lies,\nbut I keep your precepts with my whole heart."
+    },
+    {
+     "v": 70,
+     "text": "Their hearts are thick and unfeeling,\nbut I delight in your instruction.{e}"
+    },
+    {
+     "v": 71,
+     "text": "It was good for me to suffer,\nso that I might learn your statutes."
+    },
+    {
+     "v": 72,
+     "text": "The instruction from your mouth is worth more to me\nthan thousands in gold and silver."
+    },
+    {
+     "v": 73,
+     "text": "Your hands made and fashioned me;\ngive me understanding so that I can learn your commands."
+    },
+    {
+     "v": 74,
+     "text": "Those who fear you will see me and rejoice,\nfor I have put my hope in your word."
+    },
+    {
+     "v": 75,
+     "text": "I know, Yahweh, that your judgments are right\nand that in faithfulness you brought suffering on me."
+    },
+    {
+     "v": 76,
+     "text": "Let your steadfast love comfort me\nas you promised your servant."
+    },
+    {
+     "v": 77,
+     "text": "Let your compassion reach me so that I may live,\nfor your instruction is my delight."
+    },
+    {
+     "v": 78,
+     "text": "Let the arrogant be put to shame because they wronged me with lies;\nI will reflect on your precepts."
+    },
+    {
+     "v": 79,
+     "text": "Let those who fear you turn to me,\nthose who know your testimonies."
+    },
+    {
+     "v": 80,
+     "text": "Let my heart be blameless in regard to your statutes,\nso that I will not be ashamed."
+    },
+    {
+     "v": 81,
+     "text": "My soul is spent waiting for your salvation;\nI hope in your word."
+    },
+    {
+     "v": 82,
+     "text": "My eyes are worn out looking for your promise.\nI ask, “When will you comfort me?”"
+    },
+    {
+     "v": 83,
+     "text": "I have become like a wineskin in smoke,\nyet I have not forgotten your statutes.{f}"
+    },
+    {
+     "v": 84,
+     "text": "How many days does your servant have?\nWhen will you judge those who pursue me?"
+    },
+    {
+     "v": 85,
+     "text": "The arrogant dug pits for me,\ncontrary to your instruction."
+    },
+    {
+     "v": 86,
+     "text": "All your commands are trustworthy.\nThey pursue me with lies; help me!"
+    },
+    {
+     "v": 87,
+     "text": "They nearly put an end to me on earth,\nbut I did not abandon your precepts."
+    },
+    {
+     "v": 88,
+     "text": "Give me life in keeping with your steadfast love,\nand I will keep the testimony of your mouth."
+    },
+    {
+     "v": 89,
+     "text": "Forever, Yahweh,\nyour word stands firm in heaven."
+    },
+    {
+     "v": 90,
+     "text": "Your faithfulness lasts through every generation;\nyou established the earth, and it stands."
+    },
+    {
+     "v": 91,
+     "text": "By your judgments they stand to this day,\nfor everything serves you.{g}"
+    },
+    {
+     "v": 92,
+     "text": "Had your instruction not been my delight,\nI would have perished in my suffering."
+    },
+    {
+     "v": 93,
+     "text": "I will never forget your precepts,\nfor by them you have given me life."
+    },
+    {
+     "v": 94,
+     "text": "I belong to you; save me,\nfor I have sought your precepts."
+    },
+    {
+     "v": 95,
+     "text": "The wicked wait to destroy me,\nbut I will consider your testimonies."
+    },
+    {
+     "v": 96,
+     "text": "I have seen an end to all perfection,\nbut your command reaches exceedingly far.{h}"
+    },
+    {
+     "v": 97,
+     "text": "How I love your instruction!\nIt is what I ponder all day."
+    },
+    {
+     "v": 98,
+     "text": "Your command makes me wiser than my enemies,\nfor it is always with me."
+    },
+    {
+     "v": 99,
+     "text": "I have gained more insight than all my teachers,\nfor your testimonies are what I ponder."
+    },
+    {
+     "v": 100,
+     "text": "I understand more than elders,\nfor I keep your precepts."
+    },
+    {
+     "v": 101,
+     "text": "I have held my feet back from every evil path,\nso that I may keep your word."
+    },
+    {
+     "v": 102,
+     "text": "I have not turned away from your judgments,\nfor you yourself have taught me."
+    },
+    {
+     "v": 103,
+     "text": "How sweet your promise tastes to me,\nsweeter than honey in my mouth!"
+    },
+    {
+     "v": 104,
+     "text": "Your precepts give me understanding;\nthat is why I hate every path of deceit."
+    },
+    {
+     "v": 105,
+     "text": "Your word is a lamp for my feet\nand a light along my path."
+    },
+    {
+     "v": 106,
+     "text": "I have sworn an oath, and I will keep it,\nto observe your righteous judgments."
+    },
+    {
+     "v": 107,
+     "text": "I have suffered greatly;\nYahweh, give me life according to your word."
+    },
+    {
+     "v": 108,
+     "text": "Please accept the offerings I freely speak, Yahweh,\nand teach me your judgments."
+    },
+    {
+     "v": 109,
+     "text": "My life is always in my hands,\nbut I have not forgotten your instruction.{i}"
+    },
+    {
+     "v": 110,
+     "text": "The wicked laid a snare for me,\nbut I have not wandered from your precepts."
+    },
+    {
+     "v": 111,
+     "text": "Your testimonies are my inheritance forever,\nfor they are the joy of my heart."
+    },
+    {
+     "v": 112,
+     "text": "I have turned my heart toward carrying out your statutes,\nforever, to the very end.{j}"
+    },
+    {
+     "v": 113,
+     "text": "I hate divided loyalties,\nbut I love your instruction.{k}"
+    },
+    {
+     "v": 114,
+     "text": "You are my hiding place and my shield;\nI put my hope in your word."
+    },
+    {
+     "v": 115,
+     "text": "Get away from me, you evildoers,\nso that I may keep my God’s commands."
+    },
+    {
+     "v": 116,
+     "text": "Support me according to your promise so that I may live;\ndo not let what I hope for put me to shame."
+    },
+    {
+     "v": 117,
+     "text": "Hold me up, and I will be safe;\nI will keep my attention on your statutes."
+    },
+    {
+     "v": 118,
+     "text": "You reject all who stray from your statutes,\nfor their deceit is falsehood."
+    },
+    {
+     "v": 119,
+     "text": "You remove all the wicked of the earth like dross;\nthat is why I love your testimonies."
+    },
+    {
+     "v": 120,
+     "text": "My flesh shudders in dread of you;\nI am afraid of your judgments."
+    },
+    {
+     "v": 121,
+     "text": "I have done what is just and right;\ndo not leave me to my oppressors."
+    },
+    {
+     "v": 122,
+     "text": "Guarantee your servant’s welfare;\ndo not let the arrogant oppress me."
+    },
+    {
+     "v": 123,
+     "text": "My eyes are worn out waiting for your salvation\nand for your righteous promise."
+    },
+    {
+     "v": 124,
+     "text": "Deal with your servant according to your steadfast love\nand teach me your statutes."
+    },
+    {
+     "v": 125,
+     "text": "I am your servant; give me understanding\nso that I may know your testimonies."
+    },
+    {
+     "v": 126,
+     "text": "It is time for Yahweh to act;\nthey have broken your instruction.{l}"
+    },
+    {
+     "v": 127,
+     "text": "That is why I love your commands more than gold,\nmore than the finest gold."
+    },
+    {
+     "v": 128,
+     "text": "That is why I regard every one of your precepts as right;\nI hate every path of deceit."
+    },
+    {
+     "v": 129,
+     "text": "Your testimonies are wonderful;\nthat is why I keep them with my whole being."
+    },
+    {
+     "v": 130,
+     "text": "The opening of your words gives light;\nit gives discernment to the inexperienced.{m}"
+    },
+    {
+     "v": 131,
+     "text": "I open my mouth and pant,\nfor I long for your commands."
+    },
+    {
+     "v": 132,
+     "text": "Turn toward me and be gracious to me,\nas is your way with those who love your name."
+    },
+    {
+     "v": 133,
+     "text": "Steady my steps by your promise;\ndo not let any wrong rule me."
+    },
+    {
+     "v": 134,
+     "text": "Redeem me from human oppression,\nand I will keep your precepts."
+    },
+    {
+     "v": 135,
+     "text": "Let your face shine on your servant\nand teach me your statutes."
+    },
+    {
+     "v": 136,
+     "text": "Streams of water run from my eyes\nbecause people do not keep your instruction."
+    },
+    {
+     "v": 137,
+     "text": "You are righteous, Yahweh,\nand your judgments are upright."
+    },
+    {
+     "v": 138,
+     "text": "You have issued your testimonies with righteousness\nand complete faithfulness."
+    },
+    {
+     "v": 139,
+     "text": "My zeal consumes me,\nbecause my enemies have forgotten your words."
+    },
+    {
+     "v": 140,
+     "text": "Your promise has been thoroughly refined,\nand your servant loves it."
+    },
+    {
+     "v": 141,
+     "text": "I am small and despised,\nbut I have not forgotten your precepts."
+    },
+    {
+     "v": 142,
+     "text": "Your righteousness is right forever,\nand your instruction is true."
+    },
+    {
+     "v": 143,
+     "text": "Distress and anguish have found me,\nbut your commands are my delight."
+    },
+    {
+     "v": 144,
+     "text": "Your testimonies are righteous forever;\ngive me understanding so that I may live."
+    },
+    {
+     "v": 145,
+     "text": "I call with my whole heart; answer me, Yahweh!\nI will keep your statutes."
+    },
+    {
+     "v": 146,
+     "text": "I call to you; save me,\nand I will keep your testimonies."
+    },
+    {
+     "v": 147,
+     "text": "I rise before dawn and cry for help;\nI put my hope in your words."
+    },
+    {
+     "v": 148,
+     "text": "My eyes are open before the night watches,\nso I can reflect on your promise."
+    },
+    {
+     "v": 149,
+     "text": "Hear my voice according to your steadfast love;\nYahweh, give me life according to your judgment."
+    },
+    {
+     "v": 150,
+     "text": "Those who pursue evil designs draw near;\nthey are far from your instruction."
+    },
+    {
+     "v": 151,
+     "text": "You, Yahweh, are near,\nand all your commands are true."
+    },
+    {
+     "v": 152,
+     "text": "Long ago I learned from your testimonies\nthat you established them forever."
+    },
+    {
+     "v": 153,
+     "text": "Look at my suffering and rescue me,\nfor I have not forgotten your instruction."
+    },
+    {
+     "v": 154,
+     "text": "Plead my case and redeem me;\ngive me life according to your promise."
+    },
+    {
+     "v": 155,
+     "text": "Salvation is far from the wicked,\nfor they have not sought your statutes."
+    },
+    {
+     "v": 156,
+     "text": "Your compassion is abundant, Yahweh;\ngive me life according to your judgments."
+    },
+    {
+     "v": 157,
+     "text": "I have many pursuers and foes,\nbut I have not turned away from your testimonies."
+    },
+    {
+     "v": 158,
+     "text": "I look at the treacherous and recoil\nbecause they do not keep your promise."
+    },
+    {
+     "v": 159,
+     "text": "See how I love your precepts;\nYahweh, give me life according to your steadfast love."
+    },
+    {
+     "v": 160,
+     "text": "The sum of your word is truth,\nand each of your righteous judgments lasts forever.{n}"
+    },
+    {
+     "v": 161,
+     "text": "Rulers have pursued me without cause,\nbut it is your words that make my heart tremble."
+    },
+    {
+     "v": 162,
+     "text": "I rejoice over your promise\nlike someone who finds great spoil."
+    },
+    {
+     "v": 163,
+     "text": "I hate and abhor deceit,\nbut I love your instruction."
+    },
+    {
+     "v": 164,
+     "text": "Seven times a day I praise you\nfor your righteous judgments."
+    },
+    {
+     "v": 165,
+     "text": "Those who love your instruction enjoy great peace;\nnothing makes them stumble."
+    },
+    {
+     "v": 166,
+     "text": "I wait in hope for your salvation, Yahweh,\nand I carry out your commands."
+    },
+    {
+     "v": 167,
+     "text": "My soul keeps your testimonies,\nand I love them deeply."
+    },
+    {
+     "v": 168,
+     "text": "I keep your precepts and your testimonies,\nfor all my ways lie before you."
+    },
+    {
+     "v": 169,
+     "text": "Let my cry come before you, Yahweh;\ngive me understanding according to your word."
+    },
+    {
+     "v": 170,
+     "text": "Let my plea come before you;\nrescue me according to your promise."
+    },
+    {
+     "v": 171,
+     "text": "Let praise pour from my lips,\nfor you teach me your statutes."
+    },
+    {
+     "v": 172,
+     "text": "Let my tongue answer with your promise,\nfor all your commands are right."
+    },
+    {
+     "v": 173,
+     "text": "Let your hand be there to help me,\nfor I have chosen your precepts."
+    },
+    {
+     "v": 174,
+     "text": "I long for your salvation, Yahweh,\nand your instruction is my delight."
+    },
+    {
+     "v": 175,
+     "text": "Let me live so that I can praise you,\nand let your judgments help me."
+    },
+    {
+     "v": 176,
+     "text": "I have wandered like a lost sheep;\nseek your servant, for I have not forgotten your commands."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "119:32",
+     "text": "Literally, ‘you enlarge my heart.’ The image can suggest greater understanding or freedom to act."
+    },
+    {
+     "m": "b",
+     "ref": "119:33",
+     "text": "The Hebrew expression at the end of the verse can be understood as ‘to the end’ or ‘as a consequence.’ The same expression recurs at verse 112."
+    },
+    {
+     "m": "c",
+     "ref": "119:38",
+     "text": "The Hebrew relation between the promise and fearing Yahweh is compressed; ‘which leads to reverence for you’ is one reading."
+    },
+    {
+     "m": "d",
+     "ref": "119:56",
+     "text": "The Hebrew leaves ‘this’ unspecified; it may look back to the comfort and practice described in the preceding lines."
+    },
+    {
+     "m": "e",
+     "ref": "119:70",
+     "text": "The Hebrew compares their heart to fat. The description is of dullness or insensitivity, not a medical claim."
+    },
+    {
+     "m": "f",
+     "ref": "119:83",
+     "text": "The Hebrew image is a skin container exposed to smoke. It conveys the speaker’s worn condition without specifying a particular method of storage."
+    },
+    {
+     "m": "g",
+     "ref": "119:91",
+     "text": "The Hebrew uses the plural ‘they stand’; the preceding verses name heaven and earth, but this line leaves the subject unstated."
+    },
+    {
+     "m": "h",
+     "ref": "119:96",
+     "text": "The first phrase may refer to perfection, completeness, or all things coming to an end. It contrasts what has a limit with the reach of the command."
+    },
+    {
+     "m": "i",
+     "ref": "119:109",
+     "text": "Literally, ‘my life is continually in my palm’; the idiom describes living in danger."
+    },
+    {
+     "m": "j",
+     "ref": "119:112",
+     "text": "The closing Hebrew word may mean ‘to the end’ or ‘for the reward/consequence.’ This rendering follows the first option, also used at verse 33."
+    },
+    {
+     "m": "k",
+     "ref": "119:113",
+     "text": "The Hebrew describes people or thoughts that are divided or wavering; the rendering emphasizes divided loyalty."
+    },
+    {
+     "m": "l",
+     "ref": "119:126",
+     "text": "The Hebrew can be read as ‘it is time for Yahweh to act’ or as ‘it is time to act for Yahweh.’"
+    },
+    {
+     "m": "m",
+     "ref": "119:130",
+     "text": "The Hebrew can refer to an opening or an unfolding of words; it images light and understanding coming through them."
+    },
+    {
+     "m": "n",
+     "ref": "119:160",
+     "text": "The Hebrew ‘head’ of your word can mean its beginning, its chief point, or its sum. ‘Sum’ fits the following affirmation about each judgment."
+    }
+   ],
+   "subheads": {
+    "1": "Aleph — Happy Are Those Who Follow Yahweh",
+    "9": "Beth — Keeping My Way Clean",
+    "17": "Gimel — Open My Eyes",
+    "25": "Daleth — Lift Me Up",
+    "33": "He — Teach Me the Way",
+    "41": "Waw — Let Your Love Reach Me",
+    "49": "Zayin — Your Promise Gives Me Hope",
+    "57": "Heth — Yahweh Is My Share",
+    "65": "Teth — Hard Times Taught Me",
+    "73": "Yodh — You Made Me",
+    "81": "Kaph — I Am Worn Out Waiting",
+    "89": "Lamedh — Your Word Stands Forever",
+    "97": "Mem — How I Love Your Teaching",
+    "105": "Nun — A Lamp for My Feet",
+    "113": "Samekh — My Hiding Place",
+    "121": "Ayin — It Is Time to Act",
+    "129": "Pe — Your Words Give Light",
+    "137": "Tsadhe — You Are Right, Yahweh",
+    "145": "Qoph — I Cry Out at Dawn",
+    "153": "Resh — Look at My Trouble",
+    "161": "Sin — Great Peace",
+    "169": "Taw — Look for Me"
+   }
+  },
+  {
+   "n": 120,
+   "paras": [
+    1,
+    3,
+    5
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "In my distress I called to Yahweh,\nand he answered me."
+    },
+    {
+     "v": 2,
+     "text": "Yahweh, rescue my life from lying lips\nand a deceitful tongue."
+    },
+    {
+     "v": 3,
+     "text": "What will be given to you, and what more will be added,\nyou deceitful tongue?"
+    },
+    {
+     "v": 4,
+     "text": "A warrior’s sharp arrows\nand glowing coals of the broom bush.{b}"
+    },
+    {
+     "v": 5,
+     "text": "Woe is me! I live as a foreigner in Meshech;\nI dwell among the tents of Kedar.{c}"
+    },
+    {
+     "v": 6,
+     "text": "I have lived too long\namong people who hate peace."
+    },
+    {
+     "v": 7,
+     "text": "I am for peace,\nbut when I speak, they are for war."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "120 title",
+     "text": "The Hebrew heading is ‘A song of ascents.’ It introduces Psalms 120–134. The title itself does not name Jerusalem or specify the occasion."
+    },
+    {
+     "m": "b",
+     "ref": "120:4",
+     "text": "The Hebrew names the broom bush in its image of glowing coals."
+    },
+    {
+     "m": "c",
+     "ref": "120:5",
+     "text": "Meshech and Kedar point to different regions; the poem names both as images of living as a foreigner. It does not say how the speaker traveled between them."
+    }
+   ],
+   "title": "A song of ascents.{a}",
+   "subheads": {
+    "1": "Rescue Me from Liars",
+    "3": "Too Long Among Haters of Peace"
+   }
+  }
+ ]
+}
