@@ -2,7 +2,7 @@
  "id": "psalms",
  "name": "Psalms",
  "division": "Old Testament",
- "sourceNote": "Psalms reader 1–65: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 981 Hebrew records are represented in 934 stable numbered reader verses and 60 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. WLC 37:1 splits into a title and reader verse 1. WLC 36:1 and 38:1–40:1 (the first record of each of Psalms 38–40) are standalone titles. Psalms 41, 42, 44 and 45 have standalone WLC titles; Psalm 43 remains a separate untitled psalm. Psalm 41 ends Book One. Psalm 42 retains the reader’s Book Two heading separately from the WLC superscription. Psalms 46–49 have standalone WLC titles; WLC 50:1 is split into its title and reader verse 1. WLC Psalms 51, 52 and 54 have two source records in each superscription; Psalms 53 and 55 have one. WLC Psalms 56–59 use one source record in each superscription, and Psalm 60 uses two. The first WLC record of each Psalm 61–65 is a standalone title. The source workflow for reader chapters 66–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Psalms reader 1–70: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 1088 Hebrew records are represented in 1037 stable numbered reader verses and 65 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. WLC 37:1 splits into a title and reader verse 1. WLC 36:1 and 38:1–40:1 (the first record of each of Psalms 38–40) are standalone titles. Psalms 41, 42, 44 and 45 have standalone WLC titles; Psalm 43 remains a separate untitled psalm. Psalm 41 ends Book One. Psalm 42 retains the reader’s Book Two heading separately from the WLC superscription. Psalms 46–49 have standalone WLC titles; WLC 50:1 is split into its title and reader verse 1. WLC Psalms 51, 52 and 54 have two source records in each superscription; Psalms 53 and 55 have one. WLC Psalms 56–59 use one source record in each superscription, and Psalm 60 uses two. The first WLC record of each Psalm 61–65 is a standalone title. WLC 66:1 divides into the title and reader verse 1; the first WLC record of each of Psalms 67–70 is a standalone title. The source workflow for reader chapters 71–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -810,6 +810,67 @@
    {
     "source": "65:2–14",
     "reader": "65:1–13",
+    "verseOffset": -1
+   },
+   {
+    "source": "66:1",
+    "reader": "66:intro",
+    "field": "title",
+    "sourcePart": 1,
+    "position": "before reader 66:1"
+   },
+   {
+    "source": "66:1",
+    "reader": "66:1",
+    "sourcePart": 2
+   },
+   {
+    "source": "66:2–20",
+    "reader": "66:2–20",
+    "verseOffset": 0
+   },
+   {
+    "source": "67:1",
+    "reader": "67:intro",
+    "field": "title",
+    "position": "before reader 67:1"
+   },
+   {
+    "source": "67:2–8",
+    "reader": "67:1–7",
+    "verseOffset": -1
+   },
+   {
+    "source": "68:1",
+    "reader": "68:intro",
+    "field": "title",
+    "position": "before reader 68:1"
+   },
+   {
+    "source": "68:2–36",
+    "reader": "68:1–35",
+    "verseOffset": -1
+   },
+   {
+    "source": "69:1",
+    "reader": "69:intro",
+    "field": "title",
+    "position": "before reader 69:1"
+   },
+   {
+    "source": "69:2–37",
+    "reader": "69:1–36",
+    "verseOffset": -1
+   },
+   {
+    "source": "70:1",
+    "reader": "70:intro",
+    "field": "title",
+    "position": "before reader 70:1"
+   },
+   {
+    "source": "70:2–6",
+    "reader": "70:1–5",
     "verseOffset": -1
    }
   ]
@@ -7250,103 +7311,113 @@
    "verses": [
     {
      "v": 1,
-     "text": "Everyone on earth, cheer for God!"
+     "text": "Raise a shout to God, all the earth!"
     },
     {
      "v": 2,
-     "text": "Sing about the glory of his name.\nMake his praise glorious."
+     "text": "Sing of the glory of his name;\nmake his praise glorious."
     },
     {
      "v": 3,
-     "text": "Tell God, “Your deeds are awesome!\nYour power is so great that your enemies pretend to obey you."
+     "text": "Say to God, “How awe-inspiring are your deeds!\nSo great is your strength that your enemies cringe before you.{b}"
     },
     {
      "v": 4,
-     "text": "The whole earth bows to you.\nThey sing to you.\nThey sing about your name.”\nSelah"
+     "text": "All the earth bows before you and makes music to you;\nthey sing to your name.”\nSelah{c}"
     },
     {
      "v": 5,
-     "text": "Come and look at what God has done.\nHe is awe-inspiring in how he treats human beings."
+     "text": "Come and see the works of God,\nwhose deeds among human beings inspire awe."
     },
     {
      "v": 6,
-     "text": "He changed the sea into dry land.\nOur people walked through the river.{a}\nWe celebrated him there."
+     "text": "He changed the sea to dry ground; they went through the river on foot.\nThere let us rejoice in him.{d}"
     },
     {
      "v": 7,
-     "text": "By his might he rules forever.\nHis eyes keep a lookout over the nations.\nLet rebels not lift themselves up.{b}\nSelah"
+     "text": "He rules forever by his might; his eyes keep watch on the nations.\nLet those who rebel not raise themselves up.\nSelah"
     },
     {
      "v": 8,
-     "text": "Peoples, bless our God.\nLet the sound of his praise be heard."
+     "text": "Bless our God, you peoples;\nmake the sound of his praise heard."
     },
     {
      "v": 9,
-     "text": "He preserves our lives\nand does not let our feet slip."
+     "text": "He has kept us among the living\nand has not let our feet slip."
     },
     {
      "v": 10,
-     "text": "God, you put us through a test.\nYou have refined us as people refine silver."
+     "text": "For you tested us, God;\nyou refined us as silver is refined."
     },
     {
      "v": 11,
-     "text": "You led us into a trap.\nYou put a heavy load on our backs."
+     "text": "You brought us into a trap;\nyou laid a crushing burden on our backs."
     },
     {
      "v": 12,
-     "text": "You let men ride over our heads.\nWe walked through flames and floods,\nand then you brought us out into abundance.{c}"
+     "text": "You let people ride over our heads; we went through fire and water,\nbut you brought us out to a place of abundance.{e}"
     },
     {
      "v": 13,
-     "text": "I will enter your house with burnt offerings\nand keep every promise I made to you,"
+     "text": "I will come into your house with burnt offerings;\nI will fulfill my vows to you,"
     },
     {
      "v": 14,
-     "text": "the promises my lips made\nand my mouth spoke when I was in trouble."
+     "text": "the vows my lips uttered,\nthe words my mouth spoke in my distress."
     },
     {
      "v": 15,
-     "text": "I will offer you fat animals as burnt offerings,\nwith the smoke of rams.\nI will offer bulls and goats.\nSelah"
+     "text": "I will offer you rich burnt offerings, with the smoke of rams;\nI will offer cattle along with male goats.\nSelah"
     },
     {
      "v": 16,
-     "text": "Everyone who fears God, come and hear,\nand I will describe what he has done for my life."
+     "text": "Come and listen, all you who revere God,\nand I will tell you what he has done for me."
     },
     {
      "v": 17,
-     "text": "I cried to him aloud,\nand praise was ready on my tongue."
+     "text": "I called to him aloud,\nand praise was already on my tongue."
     },
     {
      "v": 18,
-     "text": "If I had held on to sin in my heart,\nthe Lord would not have listened."
+     "text": "Had I harbored wrongdoing in my heart,\nmy Lord would not have listened."
     },
     {
      "v": 19,
-     "text": "But God really did listen.\nHe gave my prayer his attention."
+     "text": "But God did hear;\nhe paid attention to my prayer."
     },
     {
      "v": 20,
-     "text": "Blessed be God,\nwho did not turn my prayer away\nor take his faithful love from me."
+     "text": "Blessed be God, who did not turn away my prayer\nor withhold his faithful love from me."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "66:6",
-     "text": "Compare Exodus 14:21–22 and Joshua 3:14–17."
+     "ref": "66 title",
+     "text": "WLC 66:1 combines the title with the start of reader verse 1. The title is given once, before the verse."
     },
     {
      "m": "b",
-     "ref": "66:7",
-     "text": "Some Hebrew copies spell this word differently. The meaning is the same."
+     "ref": "66:3",
+     "text": "Hebrew can suggest enemies feigning submission rather than yielding sincerely."
     },
     {
      "m": "c",
+     "ref": "66:4",
+     "text": "Selah is a Hebrew performance marking of uncertain meaning. It also occurs at reader 66:7 and 66:15."
+    },
+    {
+     "m": "d",
+     "ref": "66:6",
+     "text": "The sea and the river are named generically in the Hebrew. The imagery can recall the crossings of the sea and the Jordan."
+    },
+    {
+     "m": "e",
      "ref": "66:12",
-     "text": "The Hebrew says “to plenty.” The Septuagint, the Syriac, and Jerome say “to a place of rest.”"
+     "text": "Hebrew ‘ride over our heads’ pictures subjection; the final word denotes fullness or abundance."
     }
    ],
-   "title": "For the music director. A song. A psalm.",
+   "title": "For the music leader. A song. A psalm.{a}",
    "subheads": {
     "1": "Shout to God",
     "5": "Come and See",
@@ -7364,41 +7435,46 @@
    "verses": [
     {
      "v": 1,
-     "text": "May God have pity on us and bless us,\nand let his face shine on us.{a}\nSelah"
+     "text": "May God show us favor and bless us;\nmay he make his face shine upon us.\nSelah{b}"
     },
     {
      "v": 2,
-     "text": "Then everyone on earth will know your ways,\nand every nation will see how you save."
+     "text": "Then your way will be known on earth\nand your saving help among all nations."
     },
     {
      "v": 3,
-     "text": "Let the peoples thank you, God.\nLet all the peoples thank you."
+     "text": "May the peoples thank you, God;\nmay every people thank you."
     },
     {
      "v": 4,
-     "text": "Let the nations be glad and sing out loud,\nbecause you judge the peoples fairly\nand lead the nations of the earth.\nSelah"
+     "text": "Let the nations be glad and shout for joy, for you judge the peoples fairly\nand guide the nations on earth.\nSelah"
     },
     {
      "v": 5,
-     "text": "Let the peoples thank you, God.\nLet all the peoples thank you."
+     "text": "May the peoples thank you, God;\nmay every people thank you."
     },
     {
      "v": 6,
-     "text": "The earth has given its harvest.\nGod, our own God, blesses us."
+     "text": "The land has given its harvest;\nmay God, our own God, bless us."
     },
     {
      "v": 7,
-     "text": "May God bless us,\nand may all the far corners of the earth fear him."
+     "text": "May God bless us,\nand may all the farthest reaches of the earth stand in awe of him."
     }
    ],
    "notes": [
     {
      "m": "a",
+     "ref": "67 title",
+     "text": "WLC 67:1 is the title; WLC 67:2–8 maps to reader 67:1–7."
+    },
+    {
+     "m": "b",
      "ref": "67:1",
-     "text": "This echoes the priests’ blessing in Numbers 6:24–26."
+     "text": "The Hebrew blessing recalls Numbers 6:24–26. Selah is an uncertain performance marking; it returns at reader 67:4."
     }
    ],
-   "title": "For the music director, with stringed instruments. A psalm. A song.",
+   "title": "For the music leader, with stringed instruments. A psalm. A song.{a}",
    "subheads": {
     "1": "May God Bless Us",
     "6": "The Harvest"
@@ -7420,233 +7496,228 @@
    "verses": [
     {
      "v": 1,
-     "text": "God stands up, and his enemies scatter.\nThose who hate him run from his face.{a}"
+     "text": "May God rise up and his enemies scatter;\nmay those who hate him flee from his face."
     },
     {
      "v": 2,
-     "text": "As smoke is blown off by the wind, blow them off.\nAs wax melts near a fire,\nlet the wicked be lost before God."
+     "text": "Drive them away as smoke is driven away.\nAs wax melts before a fire, let the wicked perish before God."
     },
     {
      "v": 3,
-     "text": "But let good people be glad and celebrate in front of God.\nLet them burst with joy."
+     "text": "But let the righteous be glad and exult before God;\nlet them celebrate with joy."
     },
     {
      "v": 4,
-     "text": "Sing to God. Make music for his name.\nBuild a road for the one who rides across the deserts.{b}\nHis name is Yah.{c} Celebrate in front of him."
+     "text": "Sing to God; make music to his name.\nClear a road for the rider through the desert plains.\nYah is his name; rejoice before him.{b}"
     },
     {
      "v": 5,
-     "text": "In his holy home, God\nis a father to orphans and a defender of widows."
+     "text": "Father of the fatherless and defender of widows\nis God in his holy dwelling."
     },
     {
      "v": 6,
-     "text": "God gives lonely people a family to live with.\nHe leads prisoners out to a good life,\nbut rebels live in a scorched land."
+     "text": "God gives those who are alone a home and leads prisoners out into well-being;\nbut those who rebel live in a parched land.{c}"
     },
     {
      "v": 7,
-     "text": "God, when you went out in front of your people,\nwhen you marched across the wasteland,\nSelah"
+     "text": "God, when you went out before your people,\nwhen you marched through the wasteland,\nSelah{d}"
     },
     {
      "v": 8,
-     "text": "the earth shook, and the sky poured rain\nin front of God, the God of Sinai,{d}\nin front of God, the God of Israel."
+     "text": "the earth shook and the heavens poured down before God, the One of Sinai,\nbefore God, the God of Israel.{e}"
     },
     {
      "v": 9,
-     "text": "You poured out generous rain, God.\nYour tired land was made new by you."
+     "text": "You sent abundant rain, God;\nwhen your inheritance was exhausted, you made it firm again."
     },
     {
      "v": 10,
-     "text": "Your flock{e} settled there.\nGod, from your goodness you gave to the poor."
+     "text": "Your own people settled in it;\nout of your goodness, God, you made provision for the poor.{f}"
     },
     {
      "v": 11,
-     "text": "The Lord gives the order.\nA huge army of women bring the news:{f}"
+     "text": "My Lord gives the word;\nthe women who announce the news are a great company."
     },
     {
      "v": 12,
-     "text": "“Kings and their armies run away, run away!”\nThe woman at home divides up what was taken."
+     "text": "“The kings of armies flee! They flee!\nThe woman at home divides the spoil.”"
     },
     {
      "v": 13,
-     "text": "Even while you lie down among the sheep pens,{g}\na dove’s wings are covered with silver,\nand her feathers shine with green-gold."
+     "text": "Though you lie among the sheepfolds,\na dove’s wings are covered with silver,\nits pinions with gleaming gold.{g}"
     },
     {
      "v": 14,
-     "text": "When Shaddai{h} scattered the kings there,\nit snowed on Zalmon.{i}"
+     "text": "When the Almighty scattered kings there,\nit snowed on Zalmon.{h}"
     },
     {
      "v": 15,
-     "text": "Bashan’s mountain is a mountain of God.\nBashan’s mountain has many peaks."
+     "text": "A mountain of God is Mount Bashan,\na mountain of many peaks is Mount Bashan."
     },
     {
      "v": 16,
-     "text": "Why are you jealous, you mountains with many peaks,\nof the mountain God chose as his home?\nYes, Yahweh will live there forever."
+     "text": "Why do you look askance, you many-peaked mountains,\nat the mountain God desired for his dwelling?\nYes, Yahweh will live there forever."
     },
     {
      "v": 17,
-     "text": "God’s chariots number tens of thousands and thousands more.\nThe Lord is among them. Sinai has come into the holy place.{j}"
+     "text": "God’s chariots are tens of thousands, thousands upon thousands;\nmy Lord is among them, Sinai in the sanctuary.{i}"
     },
     {
      "v": 18,
-     "text": "You climbed up high and led captives away.\nYou received gifts from people,\neven from rebels, so that Yah God could live there.{k}"
+     "text": "You went up on high, leading captives away;\nyou received gifts among people, even among rebels,\nso that Yah God might dwell there.{j}"
     },
     {
      "v": 19,
-     "text": "Blessed be the Lord, who carries us{l} every day.\nHe is the God who saves us.\nSelah"
+     "text": "Blessed be my Lord! Day after day he bears our burden for us,\nthe God who saves us.\nSelah"
     },
     {
      "v": 20,
-     "text": "Our God is a God who rescues.\nYahweh the Lord holds the ways out of death."
+     "text": "Our God is a God of rescues;\nto Yahweh, my Lord, belong the ways out from death."
     },
     {
      "v": 21,
-     "text": "Surely God will smash the heads of his enemies,\nthe hairy scalps of those who keep walking in guilt."
+     "text": "But God will crush the heads of his enemies,\nthe hairy scalp of the one who goes on in guilt."
     },
     {
      "v": 22,
-     "text": "The Lord has said, “I will bring them back out of Bashan.\nI will bring them up from the ocean floor,"
+     "text": "My Lord said, “I will bring them back from Bashan;\nI will bring them back from the depths of the sea,"
     },
     {
      "v": 23,
-     "text": "so you can dip your foot in blood,{m}\nand your dogs’ tongues can have a share of the enemy.”"
+     "text": "so that your foot may strike in blood,\nand the tongues of your dogs may have their share of your enemies.”{k}"
     },
     {
      "v": 24,
-     "text": "Your parades are seen, God,\nthe parades of my God and King into the holy place."
+     "text": "People have seen your procession, God,\nthe procession of my God, my king, in the sanctuary."
     },
     {
      "v": 25,
-     "text": "Singers go first, and musicians come last.\nYoung women playing tambourines are in the middle."
+     "text": "The singers are in front, the musicians follow,\nwith young women playing tambourines among them."
     },
     {
      "v": 26,
-     "text": "“Bless God in the great gatherings.\nBless Yahweh, you who come from Israel’s spring.”"
+     "text": "“Bless God in the assemblies;\nbless Yahweh, you who spring from Israel.”"
     },
     {
      "v": 27,
-     "text": "There is little Benjamin, leading the way.\nThere are the princes of Judah with their crowd,\nthe princes of Zebulun and the princes of Naphtali."
+     "text": "There is little Benjamin, leading them; there are the leaders of Judah in their throng,\nthe leaders of Zebulun and the leaders of Naphtali.{l}"
     },
     {
      "v": 28,
-     "text": "Your God has ordered your strength.{n}\nShow that strength now, God, the way you did for us in the past."
+     "text": "Your God has commanded your strength.\nShow your strength, God, you who acted on our behalf.{m}"
     },
     {
      "v": 29,
-     "text": "Because of your temple above Jerusalem,\nkings will bring you gifts."
+     "text": "Because of your temple above Jerusalem,\nkings will bring gifts to you."
     },
     {
      "v": 30,
-     "text": "Rebuke the beast in the reeds,{o}\nthe herd of bulls and the calves of the nations.\nThey stomp on those who love silver.{p}\nScatter the peoples who enjoy war."
+     "text": "Rebuke the beast among the reeds, the herd of bulls among the calves of the peoples,\nthe one groveling with pieces of silver.\nHe has scattered the peoples who delight in war.{n}"
     },
     {
      "v": 31,
-     "text": "Messengers will come from Egypt.\nCush{q} will hurry to lift her hands to God."
+     "text": "Nobles will come from Egypt;\nCush will hasten to stretch out its hands to God.{o}"
     },
     {
      "v": 32,
-     "text": "Kingdoms of the earth, sing to God.\nMake music for the Lord.\nSelah"
+     "text": "Kingdoms of the earth, sing to God;\nmake music to my Lord,\nSelah"
     },
     {
      "v": 33,
-     "text": "He rides in the ancient heavens.\nHear it: his voice rolls out, a mighty voice."
+     "text": "to the rider in the ancient heavens of heavens.\nListen! He sends out his voice, a voice of power."
     },
     {
      "v": 34,
-     "text": "Give God the credit for his power.\nHis majesty rests on Israel,\nand his strength is in the clouds."
+     "text": "Give God the credit for his strength.\nHis majesty is over Israel and his strength in the clouds."
     },
     {
      "v": 35,
-     "text": "God, you are awesome in your holy place.\nIsrael’s God gives power and strength to his people.\nPraise God!"
+     "text": "God inspires awe from your sanctuaries; the God of Israel himself gives strength and might to the people.\nBlessed be God!{p}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "68:1",
-     "text": "Compare Numbers 10:35, the cry when the ark set out."
+     "ref": "68 title",
+     "text": "WLC 68:1 is the title; WLC 68:2–36 maps to reader 68:1–35."
     },
     {
      "m": "b",
      "ref": "68:4",
-     "text": "Or “praise him who rides on the clouds.” Hebrew ‘arabot means “desert plains.” Compare verse 33."
+     "text": "The WLC word for the place of riding can mean desert plains; another understanding is ‘clouds.’ Yah is the short divine name found in the Hebrew here and in verse 18."
     },
     {
      "m": "c",
-     "ref": "68:4",
-     "text": "Yah is the short form of the name Yahweh. Compare Exodus 15:2."
+     "ref": "68:6",
+     "text": "The word rendered ‘into well-being’ is rare; it can indicate prosperity or a successful passage out."
     },
     {
      "m": "d",
-     "ref": "68:8",
-     "text": "Or “even Sinai shook.” Compare Judges 5:4–5."
+     "ref": "68:7",
+     "text": "Selah is a Hebrew performance marking of uncertain meaning, here and in verses 19 and 32."
     },
     {
      "m": "e",
-     "ref": "68:10",
-     "text": "Hebrew chayyah, “living thing.” It may mean “your flock” or “your people.”"
+     "ref": "68:8",
+     "text": "Hebrew has the compressed phrase ‘this Sinai.’ The rendering takes it as a designation of God, without inserting a second shaking event."
     },
     {
      "m": "f",
-     "ref": "68:11",
-     "text": "The Hebrew word for the bringers of news is feminine. Compare Exodus 15:20 and 1 Samuel 18:6."
+     "ref": "68:10",
+     "text": "Hebrew ‘your living creatures’ can refer collectively to the people or community dwelling in the land."
     },
     {
      "m": "g",
      "ref": "68:13",
-     "text": "The meaning of the Hebrew word is uncertain. Compare Judges 5:16."
+     "text": "The imagery is compressed. ‘Sheepfolds’ is one sense of the rare word; ‘saddlebags’ and ‘hearthstones’ are also proposed. The Hebrew does not explain the dove image."
     },
     {
      "m": "h",
      "ref": "68:14",
-     "text": "Shaddai is the name often translated “the Almighty.”"
+     "text": "The Hebrew mentions snow on Zalmon but does not explain what links it to the kings’ dispersal."
     },
     {
      "m": "i",
-     "ref": "68:14",
-     "text": "Zalmon is a hill near Shechem (Judges 9:48). Another reading is “it snowed in the dark.” The verse is hard to read."
+     "ref": "68:17",
+     "text": "The concluding phrase is literally ‘Sinai in the sanctuary.’ It is retained because the relationship expressed is uncertain."
     },
     {
      "m": "j",
-     "ref": "68:17",
-     "text": "Or “the Lord has come from Sinai into the holy place,” with a small change to the Hebrew."
+     "ref": "68:18",
+     "text": "The Hebrew says ‘received gifts,’ not ‘gave gifts.’ Compare the later wording in Ephesians 4:8. The last clause’s location is not specified by name."
     },
     {
      "m": "k",
-     "ref": "68:18",
-     "text": "Ephesians 4:8 quotes this line as “he gave gifts to people,” like the Aramaic translation and the Syriac."
+     "ref": "68:23",
+     "text": "The Hebrew literally associates the foot with striking and blood. A common reading understands a foot wading or being dipped; the line remains compressed."
     },
     {
      "m": "l",
-     "ref": "68:19",
-     "text": "Or “who carries our loads.”"
+     "ref": "68:27",
+     "text": "The terms applied to Benjamin’s role and Judah’s group are difficult; the rendering understands the tribes as participants in the procession."
     },
     {
      "m": "m",
-     "ref": "68:23",
-     "text": "The Hebrew says “crush.” The Septuagint and the Syriac say “dip your foot.”"
+     "ref": "68:28",
+     "text": "The WLC begins ‘your God has commanded your strength’ and then turns to address God directly."
     },
     {
      "m": "n",
-     "ref": "68:28",
-     "text": "The Hebrew says “has ordered your strength.” The Septuagint, the Syriac, and some Hebrew copies say “Order your strength, God.”"
+     "ref": "68:30",
+     "text": "The cattle and reed-beast images and the silver phrase are difficult; the Hebrew does not name the peoples symbolized by them. The final clause switches from an appeal to a statement."
     },
     {
      "m": "o",
-     "ref": "68:30",
-     "text": "This is probably Egypt, pictured as a crocodile or hippopotamus."
+     "ref": "68:31",
+     "text": "The rare word rendered ‘nobles’ may refer to envoys. Cush is the place named in the Hebrew."
     },
     {
      "m": "p",
-     "ref": "68:30",
-     "text": "Or “until each one gives in with bars of silver.” The Hebrew is very hard."
-    },
-    {
-     "m": "q",
-     "ref": "68:31",
-     "text": "Cush is the upper Nile region, south of Egypt."
+     "ref": "68:35",
+     "text": "The WLC shifts abruptly between addressing God (‘your sanctuaries’) and speaking about the God of Israel. The English retains that shift."
     }
    ],
-   "title": "For the music director. By David. A psalm. A song.",
+   "title": "For the music leader. Of David. A psalm. A song.{a}",
    "subheads": {
     "1": "God Stands Up",
     "4": "Father of Orphans",
@@ -7673,192 +7744,187 @@
    "verses": [
     {
      "v": 1,
-     "text": "Help me, God,\nfor the flood has risen to my chin.{a}"
+     "text": "Save me, God,\nfor the waters have risen to my throat.{b}"
     },
     {
      "v": 2,
-     "text": "I am stuck in thick mud\nwhere I find no footing.\nI have slipped into the depths,\nand the current is carrying me off."
+     "text": "I have sunk into deep mud with nowhere to stand.\nI have come into deep water, and the current has swept over me."
     },
     {
      "v": 3,
-     "text": "I am worn out from shouting. My throat is dry.\nMy eyes give out as I wait for my God."
+     "text": "I am worn out from calling; my throat is parched.\nMy eyes have grown dim waiting for my God."
     },
     {
      "v": 4,
-     "text": "More people hate me for no reason{b}\nthan I have hairs on my head.\nStrong enemies who lie about me want to destroy me.\nMust I give back\nwhat I never stole?"
+     "text": "Those who hate me without cause outnumber the hairs on my head.\nMy enemies are strong, determined to destroy me on false grounds.\nMust I pay back what I did not steal?"
     },
     {
      "v": 5,
-     "text": "God, you know how senseless I have been,\nand none of my wrongs are secret from you."
+     "text": "God, you know my foolishness;\nmy guilt is not hidden from you."
     },
     {
      "v": 6,
-     "text": "May no one waiting on you be disgraced because of what happens to me,\nLord Yahweh of Armies.\nMay no one searching for you be embarrassed through me,\nGod of Israel."
+     "text": "My Lord, Yahweh of armies, do not let those who wait for you be put to shame because of me.\nGod of Israel, do not let those who seek you be humiliated because of me."
     },
     {
      "v": 7,
-     "text": "I have put up with insults for your sake,\nand shame has covered my face."
+     "text": "For your sake I have borne insults;\ndisgrace has covered my face."
     },
     {
      "v": 8,
-     "text": "My own brothers treat me like a stranger,\nand my mother’s sons treat me like an outsider."
+     "text": "I have become a stranger to my brothers,\na foreigner to my own mother’s sons."
     },
     {
      "v": 9,
-     "text": "My love for your house has eaten me up,{c}\nand the insults of those who insult you have landed on me.{d}"
+     "text": "Zeal for your house has consumed me,\nand insults aimed at you have fallen on me."
     },
     {
      "v": 10,
-     "text": "When I cried and went without food,\npeople used it to make fun of me."
+     "text": "I wept and fasted with my whole being,\nand that itself brought me insults.{c}"
     },
     {
      "v": 11,
-     "text": "When I put on sackcloth,\nthey turned me into a joke."
+     "text": "I dressed myself in sackcloth\nand became a byword to them."
     },
     {
      "v": 12,
-     "text": "People sitting at the town gate gossip about me,\nand drunks make up songs to mock me."
+     "text": "Those who sit at the gate talk about me;\nI am the subject of drunkards’ songs."
     },
     {
      "v": 13,
-     "text": "To you I direct my prayer, Yahweh,\nin the season of your favor.\nGod, because your faithful love is so great,\nanswer me with your sure rescue."
+     "text": "But my prayer is to you, Yahweh, at a time of favor.\nGod, by your great faithful love answer me with your sure help.{d}"
     },
     {
      "v": 14,
-     "text": "Drag me out of this muck so that I do not go under.\nKeep me away from those who hate me,\nand out of the deep water."
+     "text": "Pull me out of the mud; do not let me sink.\nLet me be rescued from those who hate me and from the deep waters."
     },
     {
      "v": 15,
-     "text": "Do not let the flood roll over me,\nthe deep gulp me down,\nor the pit close its mouth above me."
+     "text": "Do not let the torrent sweep over me or the deep swallow me;\ndo not let the pit shut its mouth over me."
     },
     {
      "v": 16,
-     "text": "Answer me, Yahweh, since your faithful love is so good.\nBecause you are so tender, turn toward me."
+     "text": "Answer me, Yahweh, for your faithful love is good;\nin your great compassion, turn toward me."
     },
     {
      "v": 17,
-     "text": "Do not turn your face from your servant.\nTrouble is crushing me. Answer me fast!"
+     "text": "Do not hide your face from your servant;\nI am in distress, so answer me quickly."
     },
     {
      "v": 18,
-     "text": "Come near and buy me back.\nFree me, since my enemies are all around."
+     "text": "Come near and redeem my life;\nbuy me back because of my enemies."
     },
     {
      "v": 19,
-     "text": "You know what I put up with in insults,\nmy shame and humiliation.\nEvery one of my enemies is in your view."
+     "text": "You know my insults, shame, and disgrace;\nall my adversaries are before you."
     },
     {
      "v": 20,
-     "text": "Insults have crushed my heart, and I feel ill.\nI hoped someone would feel sorry for me, but no one did.\nI hoped for comforters, but I found none."
+     "text": "Insults have broken my heart, and I am sick at heart.\nI looked for someone to sympathize, but there was no one;\nfor people to comfort me, but I found none."
     },
     {
      "v": 21,
-     "text": "They mixed poison{e} into my meal,\nand for my thirst they offered me sour wine.{f}"
+     "text": "They put poison in my food,\nand when I was thirsty they gave me sour wine to drink.{e}"
     },
     {
      "v": 22,
-     "text": "Let their table in front of them become a trap,\nand their safe times become a snare.{g}"
+     "text": "Let the table before them become a trap;\nlet it become a snare when they feel secure.{f}"
     },
     {
      "v": 23,
-     "text": "Let their eyes go dark so they cannot see,\nand let their backs shake all the time."
+     "text": "Let their eyes grow dark so they cannot see,\nand make their loins tremble continually."
     },
     {
      "v": 24,
-     "text": "Pour your fury out on them,\nand let your burning anger catch them."
+     "text": "Pour out your indignation on them;\nlet your burning anger overtake them."
     },
     {
      "v": 25,
-     "text": "Let their camp turn into ruins.\nLet no one live in their tents.{h}"
+     "text": "Let their camp become deserted;\nlet no one live in their tents."
     },
     {
      "v": 26,
-     "text": "They go after the one you hurt,\nand they gossip about the pain of the ones you wounded."
+     "text": "For they pursue the one you have struck\nand recount the pain of those you have wounded."
     },
     {
      "v": 27,
-     "text": "Pile guilt on top of their guilt.\nLet them have no part in your goodness."
+     "text": "Charge them with guilt upon guilt;\ndo not let them enter into your righteousness.{g}"
     },
     {
      "v": 28,
-     "text": "May their names be scratched out of the book of life,\nand kept off the list of good people."
+     "text": "Let them be erased from the book of the living;\nlet them not be written down with the righteous."
     },
     {
      "v": 29,
-     "text": "But I am poor and in pain.\nGod, may your saving help set me high out of reach."
+     "text": "But I am poor and in pain;\nmay your saving help, God, lift me out of reach."
     },
     {
      "v": 30,
-     "text": "My song will praise God’s name,\nand my thanks will honor him."
+     "text": "I will praise God’s name with a song;\nI will magnify him with thanksgiving."
     },
     {
      "v": 31,
-     "text": "This will please Yahweh more than an ox,\nmore than a young bull with horns and split hooves."
+     "text": "That will please Yahweh more than an ox,\nmore than a bull with horns and hooves."
     },
     {
      "v": 32,
-     "text": "The poor have seen it and are glad.\nYou who search for God, let your hearts revive."
+     "text": "Let the lowly see and rejoice!\nYou who seek God, may your hearts come alive!"
     },
     {
      "v": 33,
-     "text": "Yahweh listens to the needy\nand does not look down on his people in chains."
+     "text": "For Yahweh listens to the needy\nand does not despise his prisoners."
     },
     {
      "v": 34,
-     "text": "Let heaven and earth praise him,\nwith the seas and everything that moves in them."
+     "text": "Let heaven and earth praise him,\nthe seas and everything that moves in them."
     },
     {
      "v": 35,
-     "text": "Yes, God will rescue Zion\nand rebuild the towns of Judah.\nHis people will settle there and own it."
+     "text": "For God will save Zion and rebuild the towns of Judah;\npeople will live there and take possession of it."
     },
     {
      "v": 36,
-     "text": "The children of his servants will inherit it,\nand those who love his name will make their homes there."
+     "text": "The descendants of his servants will inherit it,\nand those who love his name will live in it."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "69:1",
-     "text": "Hebrew nephesh, used here in its basic meaning, “throat” or “neck.”"
+     "ref": "69 title",
+     "text": "WLC 69:1 is the superscription; WLC 69:2–37 maps to reader 69:1–36. ‘Lilies’ is a musical direction of uncertain function."
     },
     {
      "m": "b",
-     "ref": "69:4",
-     "text": "John 15:25 quotes this line."
+     "ref": "69:1",
+     "text": "Hebrew ‘waters have come to the nefesh,’ which can picture water at the throat or life itself in danger."
     },
     {
      "m": "c",
-     "ref": "69:9",
-     "text": "John 2:17 quotes this line."
+     "ref": "69:10",
+     "text": "The Hebrew compresses weeping, fasting, and the self; fasting is part of the lament, not a separate cause invented for it."
     },
     {
      "m": "d",
-     "ref": "69:9",
-     "text": "Romans 15:3 quotes this line."
+     "ref": "69:13",
+     "text": "The WLC leaves ‘time of favor’ in a compressed phrase; it can be understood as asking for a favorable time or praying in one."
     },
     {
      "m": "e",
      "ref": "69:21",
-     "text": "Hebrew rosh, a bitter, poisonous plant. The Septuagint says “gall.”"
+     "text": "Hebrew rosh denotes a poisonous or bitter substance; its precise plant or substance is not identified. The drink is sour wine or vinegar."
     },
     {
      "m": "f",
-     "ref": "69:21",
-     "text": "Compare Matthew 27:34, Matthew 27:48, and John 19:28–29."
+     "ref": "69:22",
+     "text": "The phrase translated ‘when they feel secure’ is difficult; other readings take it as a reference to companions or recompense."
     },
     {
      "m": "g",
-     "ref": "69:22",
-     "text": "Or “and their peace offerings a snare.” Romans 11:9–10 quotes verses 22–23 from the Septuagint."
-    },
-    {
-     "m": "h",
-     "ref": "69:25",
-     "text": "Acts 1:20 quotes this verse."
+     "ref": "69:27",
+     "text": "Hebrew literally says ‘do not let them come into your righteousness’; it may refer to receiving vindication or the benefit of God’s righteousness."
     }
    ],
-   "title": "For the music director, to the tune “Lilies.” By David.",
+   "title": "For the music leader. According to “Lilies.” Of David.{a}",
    "subheads": {
     "1": "Sinking in Deep Water",
     "5": "Insulted for Your Sake",
@@ -7877,33 +7943,38 @@
    "verses": [
     {
      "v": 1,
-     "text": "God, hurry to save me!\nYahweh, hurry to help me!"
+     "text": "God, come to rescue me!\nYahweh, hurry to help me!{b}"
     },
     {
      "v": 2,
-     "text": "May those who are after my life\nbe ashamed and confused.\nMay those who enjoy my pain\nbe pushed back in disgrace."
+     "text": "Let those who seek my life be ashamed and humiliated;\nlet those who want to harm me turn back in disgrace."
     },
     {
      "v": 3,
-     "text": "May those who say “Ha! Ha!”\nturn back, paid in shame."
+     "text": "Let them turn back on account of their shame,\nthose who say, “Aha! Aha!”"
     },
     {
      "v": 4,
-     "text": "May all who search for you\nbe glad and joyful in you.\nMay those who love your saving help\nkeep saying, “God is great!”"
+     "text": "Let all who seek you rejoice and be glad in you;\nlet those who love your rescue always say, “Great is God!”"
     },
     {
      "v": 5,
-     "text": "I am poor and in need.\nGod, come quickly to me!\nYou are the one who helps and frees me.\nYahweh, do not be late."
+     "text": "But I am poor and needy. God, hurry to me!\nYou are my help and my deliverer.\nYahweh, do not delay!"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "70 title",
-     "text": "Compare the title of Psalm 38. This psalm is very close to Psalm 40:13–17. In the Hebrew numbering the title is verse 1, so the Hebrew has six verses."
+     "text": "WLC 70:1 is the title; WLC 70:2–6 maps to reader 70:1–5. ‘To bring to remembrance’ does not specify an object."
+    },
+    {
+     "m": "b",
+     "ref": "70:1",
+     "text": "Psalm 70 parallels reader 40:13–17 but follows its own Hebrew. Here God is addressed first, the taunting opponents are asked to turn back, verse 4 says ‘Great is God,’ and verse 5 asks God to hurry and ends by addressing Yahweh. These are not harmonized with Psalm 40."
     }
    ],
-   "title": "For the music director. By David. To bring to mind.{a}",
+   "title": "For the music leader. Of David. To bring to remembrance.{a}",
    "subheads": {
     "1": "Hurry, God"
    }
