@@ -1,0 +1,558 @@
+{
+  "id": "psalms",
+  "name": "Psalms",
+  "division": "Old Testament",
+  "sourceNote": "Psalms 81–85: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4, raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2. All 71 Hebrew records map to 67 stable numbered reader verses and five once-only superscriptions. WLC 82:1 splits into title and reader verse 1; Psalms 81 and 83–85 have standalone title records. All six Selah markings retained.",
+  "sourceVerseMap": {
+    "basis": "WLC (Open Scriptures OSIS)",
+    "ranges": [
+      {
+        "source": "81:1",
+        "reader": "81:intro",
+        "field": "title",
+        "position": "before reader 81:1"
+      },
+      {
+        "source": "81:2–17",
+        "reader": "81:1–16",
+        "verseOffset": -1
+      },
+      {
+        "source": "82:1",
+        "reader": "82:intro",
+        "field": "title",
+        "sourcePart": 1,
+        "position": "before reader 82:1"
+      },
+      {
+        "source": "82:1",
+        "reader": "82:1",
+        "sourcePart": 2
+      },
+      {
+        "source": "82:2–8",
+        "reader": "82:2–8",
+        "verseOffset": 0
+      },
+      {
+        "source": "83:1",
+        "reader": "83:intro",
+        "field": "title",
+        "position": "before reader 83:1"
+      },
+      {
+        "source": "83:2–19",
+        "reader": "83:1–18",
+        "verseOffset": -1
+      },
+      {
+        "source": "84:1",
+        "reader": "84:intro",
+        "field": "title",
+        "position": "before reader 84:1"
+      },
+      {
+        "source": "84:2–13",
+        "reader": "84:1–12",
+        "verseOffset": -1
+      },
+      {
+        "source": "85:1",
+        "reader": "85:intro",
+        "field": "title",
+        "position": "before reader 85:1"
+      },
+      {
+        "source": "85:2–14",
+        "reader": "85:1–13",
+        "verseOffset": -1
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "n": 81,
+      "paras": [
+        1,
+        6,
+        8,
+        11
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Sing aloud to God, our strength!\nRaise a shout to the God of Jacob!"
+        },
+        {
+          "v": 2,
+          "text": "Strike up the music and sound the tambourine,\nthe sweet-sounding lyre together with the harp."
+        },
+        {
+          "v": 3,
+          "text": "Sound the ram’s horn at the new moon\nand at the full moon, for our festival day.{b}"
+        },
+        {
+          "v": 4,
+          "text": "For this is a statute for Israel,\na ruling of the God of Jacob."
+        },
+        {
+          "v": 5,
+          "text": "He set it as a testimony in Joseph when he went out against the land of Egypt.\nI hear a language I do not know:{c}"
+        },
+        {
+          "v": 6,
+          "text": "“I took the burden from his shoulder;\nhis hands were freed from the basket."
+        },
+        {
+          "v": 7,
+          "text": "In your distress you called, and I rescued you. I answered you from thunder’s hiding place;\nI tested you at the waters of Meribah.\nSelah{d}"
+        },
+        {
+          "v": 8,
+          "text": "Listen, my people, and I will warn you.\nIsrael, if only you would listen to me!"
+        },
+        {
+          "v": 9,
+          "text": "No strange god is to be among you;\nyou must not bow down to a foreign god."
+        },
+        {
+          "v": 10,
+          "text": "I am Yahweh your God, who brought you up from the land of Egypt.\nOpen your mouth wide, and I will fill it."
+        },
+        {
+          "v": 11,
+          "text": "But my people would not listen to my voice;\nIsrael wanted nothing to do with me."
+        },
+        {
+          "v": 12,
+          "text": "So I gave them over to their stubborn hearts,\nto follow their own plans."
+        },
+        {
+          "v": 13,
+          "text": "If only my people would listen to me,\nif Israel would walk in my ways!"
+        },
+        {
+          "v": 14,
+          "text": "I would soon bring their enemies low\nand turn my hand against their foes."
+        },
+        {
+          "v": 15,
+          "text": "Those who hate Yahweh would cringe before him,\nand their time would last forever.{e}"
+        },
+        {
+          "v": 16,
+          "text": "He would feed him with the finest wheat;\nfrom the rock I would satisfy you with honey.”{f}"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "81 title",
+          "text": "WLC 81:1 is the superscription; WLC 81:2–17 maps to reader 81:1–16. Gittith is an uncertain musical term, possibly an instrument or tune."
+        },
+        {
+          "m": "b",
+          "ref": "81:3",
+          "text": "The rare Hebrew term keseh is commonly understood as ‘full moon’; the festival is not named explicitly."
+        },
+        {
+          "m": "c",
+          "ref": "81:5",
+          "text": "The Hebrew first says ‘when he went out over/against the land of Egypt’ without naming that clause’s subject, then shifts to ‘I hear.’ The start of the divine speech can be placed at different points; it is clear by the next verse."
+        },
+        {
+          "m": "d",
+          "ref": "81:7",
+          "text": "Selah is a Hebrew performance marking of uncertain meaning."
+        },
+        {
+          "m": "e",
+          "ref": "81:15",
+          "text": "Hebrew ‘their time would be forever’; it does not explicitly identify their time as prosperity, duration, or punishment."
+        },
+        {
+          "m": "f",
+          "ref": "81:16",
+          "text": "The Hebrew shifts from third-person ‘he would feed him’ to first-person ‘I would satisfy you.’ The shift is retained rather than smoothed away."
+        }
+      ],
+      "title": "For the music leader. According to the Gittith. Of Asaph.{a}",
+      "subheads": {
+        "1": "A Festival Song",
+        "6": "God Reminds Israel",
+        "8": "If Only You Would Listen",
+        "11": "What I Would Have Done"
+      }
+    },
+    {
+      "n": 82,
+      "paras": [
+        1,
+        5,
+        6,
+        8
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "God stands in the divine assembly;\nin the midst of gods he gives judgment:{b}"
+        },
+        {
+          "v": 2,
+          "text": "“How long will you judge unjustly\nand show favor to the wicked?\nSelah{c}"
+        },
+        {
+          "v": 3,
+          "text": "Give justice to the weak and the fatherless;\nvindicate the afflicted and the destitute."
+        },
+        {
+          "v": 4,
+          "text": "Bring the weak and needy to safety;\nrescue them from the hand of the wicked.”"
+        },
+        {
+          "v": 5,
+          "text": "They know nothing and understand nothing. They walk about in darkness;\nall the earth’s foundations are shaken.{d}"
+        },
+        {
+          "v": 6,
+          "text": "“I said, ‘You are gods,\nall of you sons of the Most High.’{e}"
+        },
+        {
+          "v": 7,
+          "text": "Yet you will die like mortals\nand fall like any one of the rulers.”"
+        },
+        {
+          "v": 8,
+          "text": "Rise up, God, and judge the earth,\nfor you will take possession of all the nations."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "82 title",
+          "text": "WLC 82:1 combines the superscription and the opening verse. The title appears once, separately from the assembly scene."
+        },
+        {
+          "m": "b",
+          "ref": "82:1",
+          "text": "Hebrew uses elohim for God who presides and for the figures among whom he judges. ‘Gods’ is retained; interpretations include divine beings and human rulers or judges, but the verse does not resolve their identity."
+        },
+        {
+          "m": "c",
+          "ref": "82:2",
+          "text": "Selah is a Hebrew performance marking of uncertain meaning."
+        },
+        {
+          "m": "d",
+          "ref": "82:5",
+          "text": "The Hebrew shifts to third-person description without naming a speaker. The quotation marks mark one possible reading, treating this verse as an aside rather than asserting a new speaker."
+        },
+        {
+          "m": "e",
+          "ref": "82:6",
+          "text": "The Hebrew first person resumes without independently identifying the speaker. ‘Sons of the Most High’ is retained; the next line contrasts their title with their mortality."
+        }
+      ],
+      "title": "A psalm of Asaph.{a}",
+      "subheads": {
+        "1": "God Judges the Judges",
+        "6": "You Will Die Like Anyone"
+      }
+    },
+    {
+      "n": 83,
+      "paras": [
+        1,
+        5,
+        9,
+        13
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "God, do not stay silent!\nDo not hold your peace or remain still, O God."
+        },
+        {
+          "v": 2,
+          "text": "Look, your enemies are in uproar;\nthose who hate you have raised their heads."
+        },
+        {
+          "v": 3,
+          "text": "They devise a secret plot against your people\nand conspire against those you shelter."
+        },
+        {
+          "v": 4,
+          "text": "They say, “Come, let us erase them as a nation,\nso that the name of Israel is remembered no more.”"
+        },
+        {
+          "v": 5,
+          "text": "They conspire with one mind\nand make a pact against you:"
+        },
+        {
+          "v": 6,
+          "text": "the tents of Edom and the Ishmaelites,\nMoab and the Hagrites,"
+        },
+        {
+          "v": 7,
+          "text": "Gebal, Ammon, and Amalek,\nPhilistia with the inhabitants of Tyre."
+        },
+        {
+          "v": 8,
+          "text": "Even Assyria has joined them;\nthey have become a strong arm for the descendants of Lot.\nSelah{b}"
+        },
+        {
+          "v": 9,
+          "text": "Treat them as you treated Midian,\nas you treated Sisera and Jabin at the Kishon stream,"
+        },
+        {
+          "v": 10,
+          "text": "who perished at Endor\nand became dung for the ground.{c}"
+        },
+        {
+          "v": 11,
+          "text": "Make their nobles like Oreb and Zeeb\nand all their princes like Zebah and Zalmunna,"
+        },
+        {
+          "v": 12,
+          "text": "who said, “Let us take possession\nof God’s pastures for ourselves.”"
+        },
+        {
+          "v": 13,
+          "text": "My God, make them like something rolling in the whirlwind,\nlike dry straw before the wind.{d}"
+        },
+        {
+          "v": 14,
+          "text": "As fire sets a forest ablaze\nand flames scorch the mountains,"
+        },
+        {
+          "v": 15,
+          "text": "so pursue them with your tempest\nand fill them with terror in your storm."
+        },
+        {
+          "v": 16,
+          "text": "Cover their faces with shame\nso that they may seek your name, Yahweh."
+        },
+        {
+          "v": 17,
+          "text": "May they be ashamed and terrified forever;\nmay they be disgraced and perish."
+        },
+        {
+          "v": 18,
+          "text": "Let them know that you alone, whose name is Yahweh,\nare Most High over all the earth."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "83 title",
+          "text": "WLC 83:1 is the superscription; WLC 83:2–19 maps to reader 83:1–18."
+        },
+        {
+          "m": "b",
+          "ref": "83:8",
+          "text": "‘Strong arm’ expresses support. The descendants of Lot include Moab and Ammon in Genesis 19. Selah is a performance marking of uncertain meaning."
+        },
+        {
+          "m": "c",
+          "ref": "83:10",
+          "text": "The psalm names Endor alongside earlier victories. It does not say exactly which of the foes named in the preceding verse are included in the plural. No other location is substituted."
+        },
+        {
+          "m": "d",
+          "ref": "83:13",
+          "text": "Hebrew literally ‘like a wheel.’ The picture may be a rolling object or a plant blown along by the wind."
+        }
+      ],
+      "title": "A song. A psalm of Asaph.{a}",
+      "subheads": {
+        "1": "Do Not Be Silent",
+        "5": "A Plot Against Your People",
+        "9": "As You Did to Midian",
+        "13": "Let Them Know You Are the Most High"
+      }
+    },
+    {
+      "n": 84,
+      "paras": [
+        1,
+        5,
+        8,
+        10
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "How lovely are your dwelling places,\nYahweh of armies!"
+        },
+        {
+          "v": 2,
+          "text": "My whole being longs, even faints, for Yahweh’s courts;\nmy heart and my body cry out with joy to the living God."
+        },
+        {
+          "v": 3,
+          "text": "Even a bird has found a home, a swallow a nest where she can place her chicks,\nby your altars, Yahweh of armies, my king and my God.{b}"
+        },
+        {
+          "v": 4,
+          "text": "How fortunate those who live in your house!\nThey will keep praising you.\nSelah{c}"
+        },
+        {
+          "v": 5,
+          "text": "How fortunate those who find their strength in you,\nwith highways in their hearts.{d}"
+        },
+        {
+          "v": 6,
+          "text": "Passing through the Valley of Baca, they make it a place of springs;\nthe early rain also covers it with blessings.{e}"
+        },
+        {
+          "v": 7,
+          "text": "They go onward from strength to strength;\neach appears before God in Zion."
+        },
+        {
+          "v": 8,
+          "text": "Yahweh, God of armies, hear my prayer!\nGive ear, God of Jacob.\nSelah"
+        },
+        {
+          "v": 9,
+          "text": "Look on our shield, God;\nlook upon the face of the one you anointed.{f}"
+        },
+        {
+          "v": 10,
+          "text": "One day in your courts is better than a thousand.\nI would rather stand at the threshold of my God’s house\nthan live in the tents of wickedness."
+        },
+        {
+          "v": 11,
+          "text": "For Yahweh God is a sun and a shield; Yahweh gives favor and honor.\nHe withholds no good thing from those who walk with integrity."
+        },
+        {
+          "v": 12,
+          "text": "Yahweh of armies,\nhow fortunate the person who trusts in you!"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "84 title",
+          "text": "WLC 84:1 is the superscription; WLC 84:2–13 maps to reader 84:1–12. Gittith is an uncertain musical term."
+        },
+        {
+          "m": "b",
+          "ref": "84:3",
+          "text": "The Hebrew places the bird and nest beside the mention of the altars, with no explicit preposition; ‘by’ is a plausible link."
+        },
+        {
+          "m": "c",
+          "ref": "84:4",
+          "text": "Selah is a Hebrew performance marking of uncertain meaning, repeated at reader 84:8."
+        },
+        {
+          "m": "d",
+          "ref": "84:5",
+          "text": "The Hebrew leaves the destination of the highways unstated here; the pilgrims appear in Zion in verse 7."
+        },
+        {
+          "m": "e",
+          "ref": "84:6",
+          "text": "Baca may be a place name or evoke weeping or a kind of tree; the psalm does not locate the valley. The WLC is pointed ‘blessings’; ‘pools’ is another reading of the consonants."
+        },
+        {
+          "m": "f",
+          "ref": "84:9",
+          "text": "‘Our shield’ may describe the anointed one, as the parallel line suggests, or address God directly."
+        }
+      ],
+      "title": "For the music leader. According to the Gittith. A psalm of the sons of Korah.{a}",
+      "subheads": {
+        "1": "How Lovely Is Your Home",
+        "5": "The Road to Zion",
+        "8": "Better Is One Day"
+      }
+    },
+    {
+      "n": 85,
+      "paras": [
+        1,
+        4,
+        8,
+        10
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Yahweh, you showed favor to your land;\nyou restored Jacob’s fortunes."
+        },
+        {
+          "v": 2,
+          "text": "You lifted away your people’s guilt\nand covered all their sin.\nSelah{b}"
+        },
+        {
+          "v": 3,
+          "text": "You held back all your fury;\nyou turned away from your burning anger."
+        },
+        {
+          "v": 4,
+          "text": "Restore us, God of our rescue,\nand put an end to your displeasure with us."
+        },
+        {
+          "v": 5,
+          "text": "Will you be angry with us forever?\nWill you draw out your anger through every generation?"
+        },
+        {
+          "v": 6,
+          "text": "Will you not give us life again,\nso your people can rejoice in you?"
+        },
+        {
+          "v": 7,
+          "text": "Show us your faithful love, Yahweh,\nand give us your saving help."
+        },
+        {
+          "v": 8,
+          "text": "Let me hear what God Yahweh will say. He will speak peace to his people, to those faithful to him;\nlet them not go back to folly."
+        },
+        {
+          "v": 9,
+          "text": "His saving help is surely near to those who revere him,\nso that glory may dwell in our land."
+        },
+        {
+          "v": 10,
+          "text": "Faithful love and truth meet;\nrighteousness and peace kiss each other."
+        },
+        {
+          "v": 11,
+          "text": "Truth springs up from the earth,\nand righteousness looks down from heaven."
+        },
+        {
+          "v": 12,
+          "text": "Yahweh will give what is good,\nand our land will give its harvest."
+        },
+        {
+          "v": 13,
+          "text": "Righteousness will walk before him\nand make a road for his steps.{c}"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "85 title",
+          "text": "WLC 85:1 is the superscription; WLC 85:2–14 maps to reader 85:1–13."
+        },
+        {
+          "m": "b",
+          "ref": "85:2",
+          "text": "Selah is a Hebrew performance marking of uncertain meaning."
+        },
+        {
+          "m": "c",
+          "ref": "85:13",
+          "text": "The last Hebrew line is compressed: ‘set for a way his steps.’ It can be understood as righteousness preparing a path or making his footprints a path."
+        }
+      ],
+      "title": "For the music leader. A psalm of the sons of Korah.{a}",
+      "subheads": {
+        "1": "Yahweh Forgave",
+        "4": "Revive Us Again",
+        "8": "Love and Truth Meet"
+      }
+    }
+  ]
+}
