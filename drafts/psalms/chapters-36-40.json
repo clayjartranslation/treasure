@@ -1,0 +1,736 @@
+{
+  "id": "psalms",
+  "name": "Psalms",
+  "division": "Old Testament",
+  "sourceNote": "Psalms 36–40: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4, raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2. All 108 Hebrew records map to 104 stable reader verses and five once-only titles. Psalm 37 splits its opening record; Psalms 36 and 38–40 have standalone Hebrew titles. Both Psalm 39 Selah markings retained. Psalm 40 is rendered from its own Hebrew, not substituted from Psalm 70.",
+  "sourceVerseMap": {
+    "basis": "WLC (Open Scriptures OSIS)",
+    "ranges": [
+      {
+        "source": "36:1",
+        "reader": "36:intro",
+        "field": "title",
+        "position": "before reader 36:1"
+      },
+      {
+        "source": "36:2–13",
+        "reader": "36:1–12",
+        "verseOffset": -1
+      },
+      {
+        "source": "37:1",
+        "reader": "37:intro",
+        "field": "title",
+        "sourcePart": 1,
+        "position": "before reader 37:1"
+      },
+      {
+        "source": "37:1",
+        "reader": "37:1",
+        "sourcePart": 2
+      },
+      {
+        "source": "37:2–40",
+        "reader": "37:2–40",
+        "verseOffset": 0
+      },
+      {
+        "source": "38:1",
+        "reader": "38:intro",
+        "field": "title",
+        "position": "before reader 38:1"
+      },
+      {
+        "source": "38:2–23",
+        "reader": "38:1–22",
+        "verseOffset": -1
+      },
+      {
+        "source": "39:1",
+        "reader": "39:intro",
+        "field": "title",
+        "position": "before reader 39:1"
+      },
+      {
+        "source": "39:2–14",
+        "reader": "39:1–13",
+        "verseOffset": -1
+      },
+      {
+        "source": "40:1",
+        "reader": "40:intro",
+        "field": "title",
+        "position": "before reader 40:1"
+      },
+      {
+        "source": "40:2–18",
+        "reader": "40:1–17",
+        "verseOffset": -1
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "n": 36,
+      "paras": [
+        1,
+        5,
+        10
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Rebellion speaks concerning the wicked deep in my heart:\nthere is no fear of God before their eyes.{b}"
+        },
+        {
+          "v": 2,
+          "text": "It flatters them in their own eyes,\nso that they fail to recognize their guilt and hate it.{c}"
+        },
+        {
+          "v": 3,
+          "text": "Their mouths speak mischief and deceit;\nthey have stopped acting wisely and doing good."
+        },
+        {
+          "v": 4,
+          "text": "They plot harm on their beds;\nthey set themselves on a road that is not good\nand refuse to reject evil."
+        },
+        {
+          "v": 5,
+          "text": "Yahweh, your faithful love reaches the heavens;\nyour faithfulness reaches the clouds."
+        },
+        {
+          "v": 6,
+          "text": "Your righteousness is like the mighty mountains;\nyour judgments are like the vast deep.\nYou, Yahweh, save people and animals alike.{d}"
+        },
+        {
+          "v": 7,
+          "text": "How precious is your faithful love, God!\nPeople take shelter in the shadow of your wings."
+        },
+        {
+          "v": 8,
+          "text": "They drink their fill of the abundance of your house,\nand you give them water from your river of delights."
+        },
+        {
+          "v": 9,
+          "text": "With you is the spring from which life flows;\nin your light we see light."
+        },
+        {
+          "v": 10,
+          "text": "Keep extending your faithful love to those who know you,\nand your righteousness to those whose hearts are upright."
+        },
+        {
+          "v": 11,
+          "text": "Do not let the foot of the proud overtake me\nor the hand of the wicked drive me away."
+        },
+        {
+          "v": 12,
+          "text": "There lie those who worked evil, fallen;\nthey have been knocked down and cannot rise."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "36 title",
+          "text": "WLC 36:1 is the heading; WLC 36:2–13 map to reader 36:1–12."
+        },
+        {
+          "m": "b",
+          "ref": "36:1",
+          "text": "The pointed WLC reads ‘my heart,’ not ‘his heart.’ The brief opening is difficult; it presents rebellion as speaking and then describes the wicked."
+        },
+        {
+          "m": "c",
+          "ref": "36:2",
+          "text": "The Hebrew does not name who flatters and compresses the final phrase about finding guilt and hating. The rendering takes rebellion as the flatterer, continuing verse 1."
+        },
+        {
+          "m": "d",
+          "ref": "36:6",
+          "text": "Hebrew ‘mountains of God,’ which may express immense size or grandeur."
+        }
+      ],
+      "title": "For the music leader. By David, Yahweh’s servant.{a}",
+      "subheads": {
+        "1": "The Wicked Plan Evil",
+        "5": "Your Faithful Love Is Huge",
+        "10": "Keep Loving Those Who Know You"
+      }
+    },
+    {
+      "n": 37,
+      "paras": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        21,
+        23,
+        25,
+        27,
+        30,
+        32,
+        34,
+        35,
+        37,
+        39
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Do not burn with anger over evildoers\nor envy those who act unjustly."
+        },
+        {
+          "v": 2,
+          "text": "Like grass they will soon wither;\nlike green shoots they will fade."
+        },
+        {
+          "v": 3,
+          "text": "Trust Yahweh and do good;\nlive in the land and feed on faithfulness.{b}"
+        },
+        {
+          "v": 4,
+          "text": "Find your delight in Yahweh,\nand he will grant what your heart asks for."
+        },
+        {
+          "v": 5,
+          "text": "Put the road you take in Yahweh’s hands;\ntrust him, and he will act."
+        },
+        {
+          "v": 6,
+          "text": "He will bring your righteousness into the light\nand make justice for you shine like the midday sun."
+        },
+        {
+          "v": 7,
+          "text": "Be still before Yahweh and wait for him;\ndo not burn with anger when someone’s plans succeed,\neven when that person carries out schemes."
+        },
+        {
+          "v": 8,
+          "text": "Let go of anger and turn away from rage;\ndo not get worked up: it only leads to harm."
+        },
+        {
+          "v": 9,
+          "text": "For evildoers will be cut off,\nbut those who wait for Yahweh will inherit the land."
+        },
+        {
+          "v": 10,
+          "text": "A little longer and the wicked will be gone;\nlook closely where they stood, and they will not be there."
+        },
+        {
+          "v": 11,
+          "text": "But the lowly will inherit the land\nand take delight in abundant peace."
+        },
+        {
+          "v": 12,
+          "text": "The wicked plot against the righteous\nand grind their teeth at them."
+        },
+        {
+          "v": 13,
+          "text": "My Lord laughs at the wicked,\nfor he sees that their day is coming."
+        },
+        {
+          "v": 14,
+          "text": "The wicked draw swords and bend their bows\nto bring down the poor and needy\nand kill those who walk uprightly."
+        },
+        {
+          "v": 15,
+          "text": "Their own swords will turn against their hearts,\nand their bows will break."
+        },
+        {
+          "v": 16,
+          "text": "The little a righteous person has is better\nthan the wealth of many who do wrong."
+        },
+        {
+          "v": 17,
+          "text": "For the power of the wicked will be broken,\nbut Yahweh holds the righteous up.{c}"
+        },
+        {
+          "v": 18,
+          "text": "Yahweh knows the days of people of integrity,\nand their inheritance will last forever."
+        },
+        {
+          "v": 19,
+          "text": "They will not be put to shame when times are bad;\nwhen famine comes, they will have enough to eat."
+        },
+        {
+          "v": 20,
+          "text": "But the wicked will perish; Yahweh’s enemies will be like the splendor of the pastures:\nthey vanish, they vanish like smoke.{d}"
+        },
+        {
+          "v": 21,
+          "text": "The wicked borrow and do not pay back,\nbut the righteous show kindness and give."
+        },
+        {
+          "v": 22,
+          "text": "Those he blesses will inherit the land;\nthose he curses will be cut off."
+        },
+        {
+          "v": 23,
+          "text": "Yahweh makes a person’s steps firm\nand takes delight in that person’s way.{e}"
+        },
+        {
+          "v": 24,
+          "text": "Though they fall, they will not be thrown down,\nfor Yahweh supports them by the hand."
+        },
+        {
+          "v": 25,
+          "text": "I was young once, and now I am old,\nyet I have not seen the righteous abandoned\nor their children out looking for bread."
+        },
+        {
+          "v": 26,
+          "text": "They are always gracious and ready to lend,\nand their children are a blessing."
+        },
+        {
+          "v": 27,
+          "text": "Turn away from evil and do good;\nthen you will dwell in the land always."
+        },
+        {
+          "v": 28,
+          "text": "For Yahweh loves justice and does not abandon those faithful to him.\nThey are guarded forever,\nbut the offspring of the wicked are cut off."
+        },
+        {
+          "v": 29,
+          "text": "The righteous will inherit the land\nand live on it forever."
+        },
+        {
+          "v": 30,
+          "text": "The righteous person’s mouth speaks wisdom,\nand their tongue speaks what is just."
+        },
+        {
+          "v": 31,
+          "text": "The instruction of their God is in their heart;\ntheir steps do not slip."
+        },
+        {
+          "v": 32,
+          "text": "The wicked lie in wait for the righteous\nand seek to take their lives."
+        },
+        {
+          "v": 33,
+          "text": "Yahweh will not leave them in the hands of the wicked\nor condemn them when they are brought to judgment."
+        },
+        {
+          "v": 34,
+          "text": "Wait for Yahweh and keep to his way.\nHe will raise you up to inherit the land;\nyou will see the wicked cut off."
+        },
+        {
+          "v": 35,
+          "text": "I saw a ruthless, wicked man\nspreading like a thriving native tree.{f}"
+        },
+        {
+          "v": 36,
+          "text": "Then he passed on, and there he was no more;\nI looked for him but could not find him."
+        },
+        {
+          "v": 37,
+          "text": "Watch the person of integrity and take note of the upright,\nfor there is a future for the person of peace.{g}"
+        },
+        {
+          "v": 38,
+          "text": "But rebels will all be destroyed together;\nthe future of the wicked will be cut off."
+        },
+        {
+          "v": 39,
+          "text": "The rescue of the righteous comes from Yahweh;\nhe is their refuge in a time of trouble."
+        },
+        {
+          "v": 40,
+          "text": "Yahweh helps them and brings them to safety;\nhe rescues them from the wicked and saves them\nbecause they take shelter in him."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "37 title",
+          "text": "Hebrew 37:1 includes both the title and reader verse 1. The acrostic follows the Hebrew alphabet with irregularities; the English retains the source sequence."
+        },
+        {
+          "m": "b",
+          "ref": "37:3",
+          "text": "Literally ‘feed on faithfulness,’ also understood as living securely or tending faithfulness."
+        },
+        {
+          "m": "c",
+          "ref": "37:17",
+          "text": "Hebrew ‘the arms of the wicked,’ picturing their ability to act."
+        },
+        {
+          "m": "d",
+          "ref": "37:20",
+          "text": "The Hebrew image ‘splendor of the pastures’ is difficult. The text does not specify what burns or disappears."
+        },
+        {
+          "m": "e",
+          "ref": "37:23",
+          "text": "The pointing and context allow Yahweh to be understood as the one who delights; the second line does not expressly name its subject."
+        },
+        {
+          "m": "f",
+          "ref": "37:35",
+          "text": "The Hebrew uses the image of something native and flourishing; it does not name a tree species."
+        },
+        {
+          "m": "g",
+          "ref": "37:37",
+          "text": "Hebrew ‘latter end,’ which can mean future, outcome or posterity; verse 38 repeats the same term."
+        }
+      ],
+      "title": "By David.{a}",
+      "subheads": {
+        "1": "Do Not Worry About Evil People",
+        "3": "Trust and Enjoy Yahweh",
+        "5": "Hand Your Way to Yahweh",
+        "7": "Be Still and Wait",
+        "10": "The Wicked Will Be Gone",
+        "12": "Their Own Swords Will Cut Them",
+        "14": "The Little That Good People Have",
+        "18": "Yahweh Knows Their Days",
+        "20": "The Wicked Disappear",
+        "21": "Giving and Borrowing",
+        "23": "Yahweh Holds Them Up",
+        "25": "Never Seen Them Begging",
+        "27": "He Does Not Leave His Faithful",
+        "30": "Wisdom on Their Lips",
+        "32": "He Will Not Let Them Be Condemned",
+        "34": "Wait and Watch",
+        "35": "Gone Like a Dream",
+        "37": "A Future for the Peaceful",
+        "39": "Yahweh Is Their Fortress"
+      }
+    },
+    {
+      "n": 38,
+      "paras": [
+        1,
+        3,
+        9,
+        13,
+        17,
+        21
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Yahweh, do not correct me in your anger\nor discipline me in your fury."
+        },
+        {
+          "v": 2,
+          "text": "Your arrows have struck me,\nand your hand has come down on me."
+        },
+        {
+          "v": 3,
+          "text": "Because of your anger, my body has no soundness;\nbecause of my sin, my bones have no peace."
+        },
+        {
+          "v": 4,
+          "text": "My wrongs have risen over my head;\nthey weigh on me like a load too heavy to carry."
+        },
+        {
+          "v": 5,
+          "text": "My wounds have become foul and festered\nbecause of my foolishness."
+        },
+        {
+          "v": 6,
+          "text": "I am bent over and bowed down low;\nall day I go about in mourning."
+        },
+        {
+          "v": 7,
+          "text": "My sides burn with pain;\nthere is no soundness in my body.{b}"
+        },
+        {
+          "v": 8,
+          "text": "I am numb and utterly crushed;\nmy heart’s anguish makes me groan aloud."
+        },
+        {
+          "v": 9,
+          "text": "My Lord, all I long for lies before you;\nmy sighs are not hidden from you."
+        },
+        {
+          "v": 10,
+          "text": "My heart pounds, my strength has left me,\nand even the light of my eyes is gone."
+        },
+        {
+          "v": 11,
+          "text": "Those who love me and my friends keep back from my affliction;\nmy relatives stand far away."
+        },
+        {
+          "v": 12,
+          "text": "Those who want my life set snares;\nthose who want to harm me talk of ruin\nand mull over deceit all day long."
+        },
+        {
+          "v": 13,
+          "text": "But I am like a deaf person who cannot hear,\nlike someone unable to speak who does not open their mouth."
+        },
+        {
+          "v": 14,
+          "text": "I have become like a person who does not hear\nand has no response to give."
+        },
+        {
+          "v": 15,
+          "text": "For I wait for you, Yahweh;\nyou will answer, my Lord and my God."
+        },
+        {
+          "v": 16,
+          "text": "I said, “Do not let them gloat over me,\nthose who exalt themselves against me when my foot slips.”"
+        },
+        {
+          "v": 17,
+          "text": "I am about to stumble,\nand my pain is always before me."
+        },
+        {
+          "v": 18,
+          "text": "I confess my guilt;\nI am troubled by my sin."
+        },
+        {
+          "v": 19,
+          "text": "But my enemies are vigorous and strong;\nmany hate me without cause.{c}"
+        },
+        {
+          "v": 20,
+          "text": "Those who reward good with evil accuse me\nbecause I pursue what is good."
+        },
+        {
+          "v": 21,
+          "text": "Do not abandon me, Yahweh;\ndo not stay far from me, my God."
+        },
+        {
+          "v": 22,
+          "text": "Come quickly to my help,\nmy Lord, my deliverance!"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "38 title",
+          "text": "WLC 38:1 is the standalone heading; verses 2–23 map to reader 38:1–22. ‘To bring to remembrance’ does not specify what or whom."
+        },
+        {
+          "m": "b",
+          "ref": "38:7",
+          "text": "The Hebrew associates the pain with the sides or loins and does not identify a disease."
+        },
+        {
+          "m": "c",
+          "ref": "38:19",
+          "text": "WLC literally ‘my enemies are alive, strong.’ The rendering expresses vigorous life; the next line separately says the hatred is without cause."
+        }
+      ],
+      "title": "A psalm of David, to bring to remembrance.{a}",
+      "subheads": {
+        "1": "Heavy With Guilt",
+        "3": "Sick and Bent Over",
+        "9": "Friends Stand Far Off",
+        "13": "Like One Who Cannot Hear",
+        "17": "Do Not Leave Me"
+      }
+    },
+    {
+      "n": 39,
+      "paras": [
+        1,
+        4,
+        7,
+        12
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "I said, “I will watch the way I live so my tongue does not lead me into sin.\nI will keep a muzzle on my mouth while the wicked stand before me.”"
+        },
+        {
+          "v": 2,
+          "text": "I fell silent and said nothing, not even what was good;\nmy pain grew worse.{b}"
+        },
+        {
+          "v": 3,
+          "text": "My heart grew hot within me. As I brooded, the fire burned;\nthen I spoke:"
+        },
+        {
+          "v": 4,
+          "text": "“Yahweh, let me know where my life ends and how many days I have;\nlet me understand how fleeting I am.”"
+        },
+        {
+          "v": 5,
+          "text": "See, you have measured my days in handbreadths;\nmy lifetime is nothing beside you.\nEven standing firm, every human being is only a breath.\nSelah{c}"
+        },
+        {
+          "v": 6,
+          "text": "People go about like shadows and make a great fuss over nothing;\nthey pile up wealth without knowing who will gather it."
+        },
+        {
+          "v": 7,
+          "text": "And now, my Lord, what am I waiting for?\nMy hope rests in you."
+        },
+        {
+          "v": 8,
+          "text": "Rescue me from all my rebellions;\ndo not make me the object of fools’ insults."
+        },
+        {
+          "v": 9,
+          "text": "I am silent; I do not open my mouth,\nbecause you are the one who has done it."
+        },
+        {
+          "v": 10,
+          "text": "Take your blow away from me;\nthe force of your hand is wearing me out."
+        },
+        {
+          "v": 11,
+          "text": "When you rebuke someone to correct their guilt,\nyou make what they treasure waste away as if eaten by a moth.\nEvery human being is only a breath.\nSelah"
+        },
+        {
+          "v": 12,
+          "text": "Hear my prayer, Yahweh, and listen to my cry for help.\nDo not stay silent at my tears,\nfor I live with you as a foreign guest, a temporary resident like all my ancestors."
+        },
+        {
+          "v": 13,
+          "text": "Look away from me so I can smile again\nbefore I go away and am no more."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "39 title",
+          "text": "WLC 39:1 is the standalone heading; verses 2–14 map to reader 39:1–13. Jeduthun follows the WLC reading tradition."
+        },
+        {
+          "m": "b",
+          "ref": "39:2",
+          "text": "Hebrew ‘I was silent from good.’ It may mean withholding good speech or silence that brought no good."
+        },
+        {
+          "m": "c",
+          "ref": "39:5",
+          "text": "A handbreadth is the width of four fingers held together. Selah is an uncertain performance marking; it recurs in verse 11."
+        }
+      ],
+      "title": "For the music leader, for Jeduthun. A psalm of David.{a}",
+      "subheads": {
+        "1": "Guarding My Tongue",
+        "4": "Life Is a Breath",
+        "7": "My Hope Is in You",
+        "12": "A Stranger With You"
+      }
+    },
+    {
+      "n": 40,
+      "paras": [
+        1,
+        4,
+        6,
+        9,
+        11,
+        13
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "I waited and waited for Yahweh;\nhe leaned toward me and heard my cry for help."
+        },
+        {
+          "v": 2,
+          "text": "He brought me up from a roaring pit, out of the muddy mire.\nHe put my feet on rock and steadied my steps.{b}"
+        },
+        {
+          "v": 3,
+          "text": "He put a new song in my mouth, a song of praise for our God.\nMany will see, stand in awe, and trust Yahweh."
+        },
+        {
+          "v": 4,
+          "text": "How fortunate the person who makes Yahweh their trust,\nwho does not turn to the proud or to those who stray into falsehood."
+        },
+        {
+          "v": 5,
+          "text": "Yahweh my God, you have done many wonders, and your plans are for us.\nNo one compares with you.\nI would tell of them and speak of them, but there are too many to count."
+        },
+        {
+          "v": 6,
+          "text": "You did not desire sacrifice and offering; you dug out ears for me.\nYou did not ask for burnt offerings or offerings for sin.{c}"
+        },
+        {
+          "v": 7,
+          "text": "Then I said, “Here I am; I have come.\nIn the scroll it is written about me.{d}"
+        },
+        {
+          "v": 8,
+          "text": "I delight to do what you desire, my God;\nyour instruction is deep within me.”"
+        },
+        {
+          "v": 9,
+          "text": "I proclaimed the good news of righteousness in the great assembly.\nLook, I do not hold back my lips. Yahweh, you know that."
+        },
+        {
+          "v": 10,
+          "text": "I have not hidden your righteousness in my heart;\nI have told of your faithfulness and the rescue you give.\nI have not kept your faithful love and truth from the great assembly."
+        },
+        {
+          "v": 11,
+          "text": "As for you, Yahweh, do not withhold your compassion from me;\nmay your faithful love and truth always guard me."
+        },
+        {
+          "v": 12,
+          "text": "Troubles beyond counting have surrounded me; my wrongs have overtaken me, and I cannot see.\nThey outnumber the hairs on my head; my courage has failed me."
+        },
+        {
+          "v": 13,
+          "text": "Be willing to rescue me, Yahweh;\nYahweh, hurry to help me!{e}"
+        },
+        {
+          "v": 14,
+          "text": "Let those who seek to end my life be ashamed and humiliated together;\nlet those who delight in my harm turn back in disgrace."
+        },
+        {
+          "v": 15,
+          "text": "Let those who taunt me, “Aha! Aha!”\nbe appalled on account of their shame."
+        },
+        {
+          "v": 16,
+          "text": "Let all who seek you rejoice and be glad in you;\nlet those who love your rescue always say, “Great is Yahweh!”"
+        },
+        {
+          "v": 17,
+          "text": "But I am poor and needy; my Lord gives thought to me.\nYou are my help and the one who delivers me.\nMy God, do not delay!"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "40 title",
+          "text": "WLC 40:1 is the standalone heading; verses 2–18 map to reader 40:1–17."
+        },
+        {
+          "m": "b",
+          "ref": "40:2",
+          "text": "The first pit phrase can suggest roaring or tumult, or a pit of destruction; the next phrase explicitly pictures mud."
+        },
+        {
+          "m": "c",
+          "ref": "40:6",
+          "text": "The Hebrew says ‘you dug ears for me,’ a vivid expression often understood as giving the ability to hear and heed. It is not the Greek ‘a body you prepared for me’ later quoted in Hebrews 10:5."
+        },
+        {
+          "m": "d",
+          "ref": "40:7",
+          "text": "The phrase can mean ‘written about me’ or ‘prescribed for me.’ The scroll is not identified."
+        },
+        {
+          "m": "e",
+          "ref": "40:13",
+          "text": "Reader 40:13–17 parallels Psalm 70 but is not identical. In WLC 40:14, 17 and 18, the text has ‘Be willing, Yahweh,’ ‘Great is Yahweh,’ and ‘my Lord gives thought to me’; WLC 70:2, 5 and 6 instead have ‘God, to rescue me,’ ‘Great is God,’ and ‘God, hurry to me.’ Psalm 40 is not rewritten to match Psalm 70."
+        }
+      ],
+      "title": "For the music leader. A psalm of David.{a}",
+      "subheads": {
+        "1": "Yahweh Pulled Me Up",
+        "4": "Happy Are Those Who Trust",
+        "6": "Obedience, Not Sacrifices",
+        "9": "I Told the Good News",
+        "11": "Do Not Hold Back",
+        "13": "Hurry to Help Me"
+      }
+    }
+  ]
+}
