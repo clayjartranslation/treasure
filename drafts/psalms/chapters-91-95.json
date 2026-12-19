@@ -1,0 +1,484 @@
+{
+  "id": "psalms",
+  "name": "Psalms",
+  "division": "Old Testament",
+  "sourceNote": "Psalms 91–95: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4, raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2. All 71 Hebrew records map to 70 stable numbered reader verses and one once-only superscription. WLC 92:1 is the standalone Sabbath title; Psalms 91 and 93–95 have no source superscription and retain direct 1:1 numbering. No Selah occurs in this batch.",
+  "sourceVerseMap": {
+    "basis": "WLC (Open Scriptures OSIS)",
+    "ranges": [
+      {
+        "source": "91:1–16",
+        "reader": "91:1–16",
+        "verseOffset": 0
+      },
+      {
+        "source": "92:1",
+        "reader": "92:intro",
+        "field": "title",
+        "position": "before reader 92:1"
+      },
+      {
+        "source": "92:2–16",
+        "reader": "92:1–15",
+        "verseOffset": -1
+      },
+      {
+        "source": "93:1–5",
+        "reader": "93:1–5",
+        "verseOffset": 0
+      },
+      {
+        "source": "94:1–23",
+        "reader": "94:1–23",
+        "verseOffset": 0
+      },
+      {
+        "source": "95:1–11",
+        "reader": "95:1–11",
+        "verseOffset": 0
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "n": 91,
+      "paras": [
+        1,
+        3,
+        9,
+        14
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Whoever lives in the shelter of the Most High\nspends the night in the shadow of the Almighty."
+        },
+        {
+          "v": 2,
+          "text": "I say to Yahweh, “My refuge and my fortress,\nmy God, in whom I trust!”{a}"
+        },
+        {
+          "v": 3,
+          "text": "For he will pull you free from the birdcatcher’s trap\nand from deadly pestilence."
+        },
+        {
+          "v": 4,
+          "text": "He will cover you with his feathers; you will take refuge under his wings.\nHis faithfulness is your shield and surrounding defense.{b}"
+        },
+        {
+          "v": 5,
+          "text": "You will not fear the terror of the night,\nnor the arrow that flies by day,"
+        },
+        {
+          "v": 6,
+          "text": "nor the pestilence that prowls in darkness,\nnor the destruction that ravages at noon."
+        },
+        {
+          "v": 7,
+          "text": "A thousand may fall at your side and ten thousand at your right hand,\nbut it will not come near you."
+        },
+        {
+          "v": 8,
+          "text": "You will only look with your own eyes\nand see the wicked receive what they have earned."
+        },
+        {
+          "v": 9,
+          "text": "For you, Yahweh, are my refuge.\nYou have made the Most High your dwelling.{c}"
+        },
+        {
+          "v": 10,
+          "text": "No harm will befall you;\nno plague will come near your tent."
+        },
+        {
+          "v": 11,
+          "text": "He will give his angels orders concerning you,\nto guard you wherever you go."
+        },
+        {
+          "v": 12,
+          "text": "They will carry you in their hands,\nso that your foot does not strike a stone."
+        },
+        {
+          "v": 13,
+          "text": "You will step on the lion and the cobra;\nyou will trample the young lion and the serpent.{d}"
+        },
+        {
+          "v": 14,
+          "text": "“Because he has set his love on me, I will rescue him;\nI will set him out of reach, because he knows my name.{e}"
+        },
+        {
+          "v": 15,
+          "text": "He will call to me and I will answer him. I will be with him in trouble;\nI will pull him free and give him honor."
+        },
+        {
+          "v": 16,
+          "text": "I will satisfy him with a long life\nand let him see my saving help.”"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "91:2",
+          "text": "The WLC has first-person ‘I say,’ after the third-person opening. The address shifts to ‘you’ in verse 3 and to God’s own first-person assurance in verses 14–16."
+        },
+        {
+          "m": "b",
+          "ref": "91:4",
+          "text": "The rare second defensive term can denote a wall, rampart or surrounding shield. The parallel line speaks of a large shield."
+        },
+        {
+          "m": "c",
+          "ref": "91:9",
+          "text": "The Hebrew moves from an address to Yahweh, ‘you … my refuge,’ to a statement that someone has made the Most High their dwelling. The two lines retain that change of address."
+        },
+        {
+          "m": "d",
+          "ref": "91:13",
+          "text": "The first snake word can denote a cobra or another venomous snake; the second, tannin, can denote a large serpent or monster. The Hebrew separately names a lion and a young lion."
+        },
+        {
+          "m": "e",
+          "ref": "91:14",
+          "text": "The speaker now speaks as God, referring to ‘my name’ and using ‘he’ for the person being protected."
+        }
+      ],
+      "subheads": {
+        "1": "Safe in the Shadow",
+        "3": "No Need to Fear",
+        "9": "Angels Will Guard You",
+        "14": "Yahweh Speaks"
+      }
+    },
+    {
+      "n": 92,
+      "paras": [
+        1,
+        5,
+        10,
+        12
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "It is good to thank Yahweh\nand to sing to your name, Most High,"
+        },
+        {
+          "v": 2,
+          "text": "to tell of your faithful love in the morning\nand your faithfulness through the nights,"
+        },
+        {
+          "v": 3,
+          "text": "with an instrument of ten strings, with a harp,\nwith the resonant sound of a lyre."
+        },
+        {
+          "v": 4,
+          "text": "For you have made me glad by what you do, Yahweh;\nat the work of your hands I shout for joy."
+        },
+        {
+          "v": 5,
+          "text": "How great are your works, Yahweh;\nhow deep your thoughts!"
+        },
+        {
+          "v": 6,
+          "text": "The senseless person does not know it,\nand the fool does not understand this:"
+        },
+        {
+          "v": 7,
+          "text": "when the wicked sprout like grass and all evildoers blossom,\nthey are headed for destruction forever."
+        },
+        {
+          "v": 8,
+          "text": "But you are on high forever, Yahweh."
+        },
+        {
+          "v": 9,
+          "text": "Look, your enemies, Yahweh! Look, your enemies will perish;\nall who do evil will be scattered."
+        },
+        {
+          "v": 10,
+          "text": "You have lifted up my horn like that of a wild ox;\nI have been drenched with fresh oil.{b}"
+        },
+        {
+          "v": 11,
+          "text": "My eye has looked on those who watched for my downfall;\nmy ears have heard about the evildoers who rose against me.{c}"
+        },
+        {
+          "v": 12,
+          "text": "The righteous grow like a date palm;\nthey rise like a cedar in Lebanon."
+        },
+        {
+          "v": 13,
+          "text": "Planted in Yahweh’s house,\nthey flourish in the courts of our God."
+        },
+        {
+          "v": 14,
+          "text": "Even in old age they still bear fruit;\nthey remain full of sap and green,"
+        },
+        {
+          "v": 15,
+          "text": "to declare that Yahweh is upright.\nHe is my rock, and there is no injustice in him."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "92 title",
+          "text": "WLC 92:1 is the standalone Sabbath superscription; WLC 92:2–16 maps to reader 92:1–15."
+        },
+        {
+          "m": "b",
+          "ref": "92:10",
+          "text": "The wild ox’s horn pictures strength. The second clause speaks of fresh oil, often associated with anointing or refreshment."
+        },
+        {
+          "m": "c",
+          "ref": "92:11",
+          "text": "The Hebrew says what the eyes and ears observed without explicitly naming the outcome; the translation avoids adding a specific fate."
+        }
+      ],
+      "title": "A psalm. A song for the Sabbath day.{a}",
+      "subheads": {
+        "1": "A Good Thing to Do",
+        "5": "The Wicked Are Like Grass",
+        "10": "The Good Grow Like Palm Trees"
+      }
+    },
+    {
+      "n": 93,
+      "paras": [
+        1
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Yahweh reigns and is clothed in majesty. Yahweh clothes himself in strength, binding it around him.\nThe world stands firm; it cannot be shaken."
+        },
+        {
+          "v": 2,
+          "text": "Your throne has stood firm from long ago;\nyou are from eternity."
+        },
+        {
+          "v": 3,
+          "text": "The rivers have risen, Yahweh; the rivers have lifted their voices.\nThe rivers lift up their pounding waves."
+        },
+        {
+          "v": 4,
+          "text": "Mightier than the roar of abundant waters, mightier than the breakers of the sea,\nYahweh is mighty on high.{a}"
+        },
+        {
+          "v": 5,
+          "text": "Your testimonies are utterly reliable; holiness is fitting for your house,\nYahweh, for days without end."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "93:4",
+          "text": "The tightly packed Hebrew repeats ‘mighty’ in describing the breakers and Yahweh; the comparison puts Yahweh above their roar."
+        }
+      ],
+      "subheads": {
+        "1": "Yahweh Reigns"
+      }
+    },
+    {
+      "n": 94,
+      "paras": [
+        1,
+        8,
+        12,
+        16
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Yahweh, God of vengeance,\nGod of vengeance, shine forth!"
+        },
+        {
+          "v": 2,
+          "text": "Rise up, judge of the earth;\ngive the arrogant what they have earned."
+        },
+        {
+          "v": 3,
+          "text": "How long will the wicked, Yahweh,\nhow long will the wicked celebrate?"
+        },
+        {
+          "v": 4,
+          "text": "Arrogant words pour out of them;\nall evildoers boast about themselves."
+        },
+        {
+          "v": 5,
+          "text": "They crush your people, Yahweh,\nand oppress your own inheritance."
+        },
+        {
+          "v": 6,
+          "text": "They kill the widow and the foreign resident,\nand murder those who have no father."
+        },
+        {
+          "v": 7,
+          "text": "They say, “Yah does not see;\nthe God of Jacob takes no notice.”"
+        },
+        {
+          "v": 8,
+          "text": "Understand, you senseless among the people!\nYou fools, when will you learn?"
+        },
+        {
+          "v": 9,
+          "text": "Does the one who planted the ear not hear?\nDoes the one who formed the eye not see?"
+        },
+        {
+          "v": 10,
+          "text": "Will the one who disciplines nations not correct,\nthe one who teaches humankind knowledge?"
+        },
+        {
+          "v": 11,
+          "text": "Yahweh knows the thoughts of human beings;\nthey are nothing but breath."
+        },
+        {
+          "v": 12,
+          "text": "How fortunate the person whom you discipline, Yah,\nwhom you teach from your instruction,"
+        },
+        {
+          "v": 13,
+          "text": "giving them quiet in days of trouble\nuntil a pit is dug for the wicked."
+        },
+        {
+          "v": 14,
+          "text": "For Yahweh will not abandon his people\nor leave his own inheritance."
+        },
+        {
+          "v": 15,
+          "text": "Judgment will return to righteousness,\nand everyone upright in heart will follow it.{a}"
+        },
+        {
+          "v": 16,
+          "text": "Who will stand up for me against evildoers?\nWho will take my side against those who do harm?"
+        },
+        {
+          "v": 17,
+          "text": "Had Yahweh not helped me,\nI would soon have made my home in silence.{b}"
+        },
+        {
+          "v": 18,
+          "text": "When I said, “My foot is slipping,”\nyour faithful love, Yahweh, held me up."
+        },
+        {
+          "v": 19,
+          "text": "When anxious thoughts multiplied within me,\nyour comforts brought me joy."
+        },
+        {
+          "v": 20,
+          "text": "Can a throne that works ruin be your ally,\na throne that makes trouble by decree?{c}"
+        },
+        {
+          "v": 21,
+          "text": "They band together against the life of the righteous\nand condemn innocent people to death."
+        },
+        {
+          "v": 22,
+          "text": "But Yahweh has become my fortress,\nand my God is the rock where I take shelter."
+        },
+        {
+          "v": 23,
+          "text": "He will turn their wrongdoing back on them and bring them to an end through their own evil;\nYahweh our God will bring them to an end."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "94:15",
+          "text": "The phrase literally says that judgment returns ‘to righteousness’; those whose hearts are upright follow the restored judgment."
+        },
+        {
+          "m": "b",
+          "ref": "94:17",
+          "text": "‘Silence’ here suggests the silence of death rather than simply a quiet room."
+        },
+        {
+          "m": "c",
+          "ref": "94:20",
+          "text": "‘Throne’ represents a ruling authority. The Hebrew describes its wrongdoing taking shape through a decree or statute."
+        }
+      ],
+      "subheads": {
+        "1": "God of Justice, Shine Out",
+        "8": "Can the One Who Made the Ear Not Hear?",
+        "12": "Happy Is the One You Teach",
+        "16": "Who Will Stand With Me?"
+      }
+    },
+    {
+      "n": 95,
+      "paras": [
+        1,
+        6
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Come, let us sing aloud to Yahweh!\nLet us shout for joy to the rock who saves us!"
+        },
+        {
+          "v": 2,
+          "text": "Let us come before him with thanksgiving\nand shout to him with songs of praise."
+        },
+        {
+          "v": 3,
+          "text": "For Yahweh is a great God,\na great king above all gods."
+        },
+        {
+          "v": 4,
+          "text": "The depths of the earth are in his hand;\nthe mountain peaks belong to him as well."
+        },
+        {
+          "v": 5,
+          "text": "The sea is his, for he made it,\nand his hands shaped the dry land."
+        },
+        {
+          "v": 6,
+          "text": "Come, let us bow down in worship;\nlet us kneel before Yahweh, our maker."
+        },
+        {
+          "v": 7,
+          "text": "For he is our God, and we are the people he tends, the flock under his hand.\nIf only you would listen to his voice today!{a}"
+        },
+        {
+          "v": 8,
+          "text": "“Do not harden your hearts as at Meribah,\nas on the day at Massah in the wilderness,{b}"
+        },
+        {
+          "v": 9,
+          "text": "where your ancestors tested me and put me to the proof,\neven though they had seen what I did."
+        },
+        {
+          "v": 10,
+          "text": "For forty years I loathed that generation. I said, ‘They are a people whose hearts go astray;\nthey have not learned my ways.’"
+        },
+        {
+          "v": 11,
+          "text": "So in my anger I swore,\n‘They will not enter my rest.’”{c}"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "95:7",
+          "text": "The Hebrew opens the last line with ‘today, if you listen.’ It can function as a wish or as a lead-in to the warning that follows."
+        },
+        {
+          "m": "b",
+          "ref": "95:8",
+          "text": "Meribah and Massah are place names meaning ‘quarreling’ and ‘testing.’ Both occur in the account in Exodus 17. The voice of Yahweh is evident from the first-person words that follow."
+        },
+        {
+          "m": "c",
+          "ref": "95:11",
+          "text": "The Hebrew uses an oath formula beginning with ‘if’; it emphatically denies entry rather than expressing uncertainty."
+        }
+      ],
+      "subheads": {
+        "1": "Come and Sing",
+        "6": "Do Not Harden Your Hearts"
+      }
+    }
+  ]
+}
