@@ -1,0 +1,788 @@
+{
+  "id": "psalms",
+  "name": "Psalms",
+  "division": "Old Testament",
+  "sourceNote": "Psalms 86–90: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4, raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2. All 113 Hebrew records map to 111 stable numbered reader verses and five once-only superscriptions. WLC 86:1, 87:1 and 90:1 split into title and verse 1; WLC 88:1 and 89:1 are standalone titles. Psalm 89:52 retains the numbered Book Three doxology, and the Book Four display heading remains separate from Psalm 90’s Moses superscription. Eight Selah markings retained.",
+  "sourceVerseMap": {
+    "basis": "WLC (Open Scriptures OSIS)",
+    "ranges": [
+      {
+        "source": "86:1",
+        "reader": "86:intro",
+        "field": "title",
+        "sourcePart": 1,
+        "position": "before reader 86:1"
+      },
+      {
+        "source": "86:1",
+        "reader": "86:1",
+        "sourcePart": 2
+      },
+      {
+        "source": "86:2–17",
+        "reader": "86:2–17",
+        "verseOffset": 0
+      },
+      {
+        "source": "87:1",
+        "reader": "87:intro",
+        "field": "title",
+        "sourcePart": 1,
+        "position": "before reader 87:1"
+      },
+      {
+        "source": "87:1",
+        "reader": "87:1",
+        "sourcePart": 2
+      },
+      {
+        "source": "87:2–7",
+        "reader": "87:2–7",
+        "verseOffset": 0
+      },
+      {
+        "source": "88:1",
+        "reader": "88:intro",
+        "field": "title",
+        "position": "before reader 88:1"
+      },
+      {
+        "source": "88:2–19",
+        "reader": "88:1–18",
+        "verseOffset": -1
+      },
+      {
+        "source": "89:1",
+        "reader": "89:intro",
+        "field": "title",
+        "position": "before reader 89:1"
+      },
+      {
+        "source": "89:2–53",
+        "reader": "89:1–52",
+        "verseOffset": -1
+      },
+      {
+        "source": "90:1",
+        "reader": "90:intro",
+        "field": "title",
+        "sourcePart": 1,
+        "position": "before reader 90:1"
+      },
+      {
+        "source": "90:1",
+        "reader": "90:1",
+        "sourcePart": 2
+      },
+      {
+        "source": "90:2–17",
+        "reader": "90:2–17",
+        "verseOffset": 0
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "n": 86,
+      "paras": [
+        1,
+        6,
+        11,
+        14
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Bend your ear toward me, Yahweh; answer me,\nfor I am poor and in need."
+        },
+        {
+          "v": 2,
+          "text": "Guard my life, for I am faithful to you.\nYou are my God; save your servant who trusts in you."
+        },
+        {
+          "v": 3,
+          "text": "Show me favor, my Lord,\nfor I call to you all day long."
+        },
+        {
+          "v": 4,
+          "text": "Bring joy to the life of your servant,\nfor to you, my Lord, I lift up my whole being."
+        },
+        {
+          "v": 5,
+          "text": "For you, my Lord, are good and ready to forgive,\nabounding in faithful love toward everyone who calls to you."
+        },
+        {
+          "v": 6,
+          "text": "Give ear to my prayer, Yahweh;\nlisten to my pleas for mercy."
+        },
+        {
+          "v": 7,
+          "text": "On my day of trouble I call to you,\nfor you will answer me."
+        },
+        {
+          "v": 8,
+          "text": "Among the gods there is no one like you, my Lord;\nthere is nothing like what you have done."
+        },
+        {
+          "v": 9,
+          "text": "All the nations you made will come and bow before you, my Lord;\nthey will honor your name."
+        },
+        {
+          "v": 10,
+          "text": "For you are great and do wonders;\nyou alone are God."
+        },
+        {
+          "v": 11,
+          "text": "Teach me your way, Yahweh, so I may walk in your truth.\nGive me an undivided heart that reveres your name.{b}"
+        },
+        {
+          "v": 12,
+          "text": "I will thank you with my whole heart, my Lord and my God;\nI will honor your name forever."
+        },
+        {
+          "v": 13,
+          "text": "Your faithful love toward me is great;\nyou rescued my life from the depths of Sheol.{c}"
+        },
+        {
+          "v": 14,
+          "text": "God, arrogant people have risen against me, and a band of violent men seeks my life;\nthey pay no regard to you."
+        },
+        {
+          "v": 15,
+          "text": "But you, my Lord, are a God who is compassionate and gracious,\nslow to anger and rich in faithful love and truth."
+        },
+        {
+          "v": 16,
+          "text": "Turn toward me and show me favor. Give your strength to your servant;\nsave the son of your servant woman."
+        },
+        {
+          "v": 17,
+          "text": "Show me a sign of your goodness, so that those who hate me may see it and be ashamed,\nfor you, Yahweh, have helped me and comforted me."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "86 title",
+          "text": "WLC 86:1 combines the David prayer heading and reader verse 1."
+        },
+        {
+          "m": "b",
+          "ref": "86:11",
+          "text": "Hebrew ‘unite my heart’; the speaker asks for a whole, rather than divided, commitment to God."
+        },
+        {
+          "m": "c",
+          "ref": "86:13",
+          "text": "Sheol is the realm of the dead; the phrase says ‘lowest Sheol.’"
+        }
+      ],
+      "title": "A prayer of David.{a}",
+      "subheads": {
+        "1": "I Am Poor and Need You",
+        "6": "There Is No God Like You",
+        "11": "Teach Me Your Way",
+        "14": "Proud Men Are After Me"
+      }
+    },
+    {
+      "n": 87,
+      "paras": [
+        1,
+        4
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "His foundation is on holy mountains.{b}"
+        },
+        {
+          "v": 2,
+          "text": "Yahweh loves the gates of Zion\nmore than all of Jacob’s dwelling places."
+        },
+        {
+          "v": 3,
+          "text": "Glorious things are said about you,\ncity of God.\nSelah{c}"
+        },
+        {
+          "v": 4,
+          "text": "“I will name Rahab and Babylon among those who know me.\nLook: Philistia and Tyre, along with Cush.\nThis one was born there.”{d}"
+        },
+        {
+          "v": 5,
+          "text": "And of Zion it will be said, “This one and that one were born in her.”\nThe Most High himself will establish her."
+        },
+        {
+          "v": 6,
+          "text": "Yahweh will count as he writes down the peoples:\n“This one was born there.”\nSelah"
+        },
+        {
+          "v": 7,
+          "text": "Singers and dancers alike say,\n“All my springs are in you.”{e}"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "87 title",
+          "text": "WLC 87:1 combines the sons of Korah superscription and the start of reader verse 1."
+        },
+        {
+          "m": "b",
+          "ref": "87:1",
+          "text": "The first line names neither the owner of ‘his foundation’ nor the city outright. The following line identifies Zion and names Yahweh."
+        },
+        {
+          "m": "c",
+          "ref": "87:3",
+          "text": "Selah is a Hebrew performance marking of uncertain meaning; it recurs in reader verse 6."
+        },
+        {
+          "m": "d",
+          "ref": "87:4",
+          "text": "Rahab is commonly understood here as a poetic name for Egypt. The first-person speaker appears to be God. ‘There’ could refer to the peoples’ places of origin or to Zion as their place of belonging; the Hebrew leaves it unstated."
+        },
+        {
+          "m": "e",
+          "ref": "87:7",
+          "text": "The Hebrew is compressed and has no stated verb of speaking. The reading understands singers and dancers to voice the last line; the ‘springs’ may picture sources of life or joy."
+        }
+      ],
+      "title": "Of the sons of Korah. A psalm. A song.{a}",
+      "subheads": {
+        "1": "The City Yahweh Loves",
+        "4": "Born in Zion"
+      }
+    },
+    {
+      "n": 88,
+      "paras": [
+        1,
+        3,
+        8,
+        13
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Yahweh, God who saves me,\nI cry out by day and in the night before you."
+        },
+        {
+          "v": 2,
+          "text": "Let my prayer come before you;\nbend your ear to my cry."
+        },
+        {
+          "v": 3,
+          "text": "My life is filled with troubles;\nI have drawn near to Sheol.{b}"
+        },
+        {
+          "v": 4,
+          "text": "I am reckoned among those going down to the pit;\nI have become like a man with no strength."
+        },
+        {
+          "v": 5,
+          "text": "I am left among the dead, like the slain who lie in a grave,\npeople you remember no longer, cut off from your hand."
+        },
+        {
+          "v": 6,
+          "text": "You have set me in the deepest pit,\nin darkness, in the depths."
+        },
+        {
+          "v": 7,
+          "text": "Your fury weighs heavily on me;\nyou have afflicted me with all your breaking waves.\nSelah{c}"
+        },
+        {
+          "v": 8,
+          "text": "You have driven my acquaintances away from me; you have made me abhorrent to them.\nI am shut in and cannot get out."
+        },
+        {
+          "v": 9,
+          "text": "My eyes grow weak from suffering. I call to you, Yahweh, every day;\nI spread out my hands to you."
+        },
+        {
+          "v": 10,
+          "text": "Do you work wonders for the dead?\nDo the departed shades rise to thank you?\nSelah{d}"
+        },
+        {
+          "v": 11,
+          "text": "Is your faithful love recounted in the grave,\nyour faithfulness in Abaddon?{e}"
+        },
+        {
+          "v": 12,
+          "text": "Are your wonders known in the darkness,\nyour righteousness in the land of forgetting?"
+        },
+        {
+          "v": 13,
+          "text": "But I cry to you for help, Yahweh;\nin the morning my prayer comes before you."
+        },
+        {
+          "v": 14,
+          "text": "Yahweh, why do you reject me?\nWhy do you hide your face from me?"
+        },
+        {
+          "v": 15,
+          "text": "I have been afflicted and near death from my youth;\nI bear your terrors and am at a loss.{f}"
+        },
+        {
+          "v": 16,
+          "text": "Your bursts of fury have swept over me;\nyour terrors have brought me to an end."
+        },
+        {
+          "v": 17,
+          "text": "Like water they surround me all day long;\nthey close in on me from every side."
+        },
+        {
+          "v": 18,
+          "text": "You have put loved one and friend far away from me;\nmy acquaintances are darkness.{g}"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "88 title",
+          "text": "WLC 88:1 is the standalone heading; WLC 88:2–19 maps to reader 88:1–18. It names both the sons of Korah and Heman the Ezrahite. Mahalath Leannoth is left as an uncertain musical direction; Maskil is an uncertain title term associated with understanding."
+        },
+        {
+          "m": "b",
+          "ref": "88:3",
+          "text": "Sheol is the realm of the dead."
+        },
+        {
+          "m": "c",
+          "ref": "88:7",
+          "text": "Selah is a Hebrew performance marking of uncertain meaning, repeated in verse 10."
+        },
+        {
+          "m": "d",
+          "ref": "88:10",
+          "text": "Hebrew rephaim here means the departed shades, not the people of that name in other settings."
+        },
+        {
+          "m": "e",
+          "ref": "88:11",
+          "text": "Abaddon means ‘Destruction,’ used here for the realm of death in parallel with the grave."
+        },
+        {
+          "m": "f",
+          "ref": "88:15",
+          "text": "The final Hebrew verb is rare and uncertain; being at a loss, helpless or stunned are possible senses."
+        },
+        {
+          "m": "g",
+          "ref": "88:18",
+          "text": "Literally ‘my acquaintances, darkness.’ The terse last line can identify darkness as the speaker’s only acquaintance or describe the loss of acquaintances into darkness."
+        }
+      ],
+      "title": "A song. A psalm of the sons of Korah. For the music leader, according to Mahalath Leannoth. A maskil of Heman the Ezrahite.{a}",
+      "subheads": {
+        "1": "Yahweh, I Cry Day and Night",
+        "3": "Close to the Grave",
+        "8": "Friends Gone",
+        "13": "Why Do You Hide From Me?"
+      }
+    },
+    {
+      "n": 89,
+      "paras": [
+        1,
+        3,
+        5,
+        15,
+        19,
+        30,
+        38,
+        46,
+        49,
+        52
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "I will sing of Yahweh’s faithful love forever;\nmy mouth will make your faithfulness known from generation to generation."
+        },
+        {
+          "v": 2,
+          "text": "For I have said, “Faithful love will be built up forever;\nyou will establish your faithfulness in the heavens.”"
+        },
+        {
+          "v": 3,
+          "text": "“I have made a covenant with my chosen one;\nI have sworn to my servant David:"
+        },
+        {
+          "v": 4,
+          "text": "I will establish your offspring forever\nand build up your throne from generation to generation.”\nSelah{b}"
+        },
+        {
+          "v": 5,
+          "text": "The heavens praise your wonder, Yahweh,\nand your faithfulness in the assembly of the holy ones."
+        },
+        {
+          "v": 6,
+          "text": "Who in the skies can be compared with Yahweh?\nWho among the divine beings is like Yahweh?{c}"
+        },
+        {
+          "v": 7,
+          "text": "God is held in great awe in the council of the holy ones,\nfeared above all who are around him."
+        },
+        {
+          "v": 8,
+          "text": "Yahweh, God of armies, who is as mighty as you, Yah?\nYour faithfulness surrounds you."
+        },
+        {
+          "v": 9,
+          "text": "You rule the surging sea;\nwhen its waves rise, you still them."
+        },
+        {
+          "v": 10,
+          "text": "You crushed Rahab like one slain;\nwith your strong arm you scattered your enemies.{d}"
+        },
+        {
+          "v": 11,
+          "text": "The heavens are yours, and the earth is yours;\nyou founded the world and everything that fills it."
+        },
+        {
+          "v": 12,
+          "text": "You created north and south;\nTabor and Hermon shout for joy at your name."
+        },
+        {
+          "v": 13,
+          "text": "Your arm is mighty;\nyour hand is strong, your right hand lifted high."
+        },
+        {
+          "v": 14,
+          "text": "Righteousness and justice are the foundation of your throne;\nfaithful love and truth go before your face."
+        },
+        {
+          "v": 15,
+          "text": "How fortunate the people who know the joyful shout!\nYahweh, they walk in the light of your face."
+        },
+        {
+          "v": 16,
+          "text": "They celebrate in your name all day long\nand are lifted high by your righteousness."
+        },
+        {
+          "v": 17,
+          "text": "You are the glory of their strength;\nby your favor our horn rises high.{e}"
+        },
+        {
+          "v": 18,
+          "text": "For our shield belongs to Yahweh,\nour king to the Holy One of Israel."
+        },
+        {
+          "v": 19,
+          "text": "Long ago you spoke in a vision to your faithful ones:\n“I have laid help upon a mighty man;\nI have raised up one chosen from the people.{f}"
+        },
+        {
+          "v": 20,
+          "text": "I found David my servant;\nI anointed him with my holy oil."
+        },
+        {
+          "v": 21,
+          "text": "My hand will remain firm with him;\nmy arm will give him strength."
+        },
+        {
+          "v": 22,
+          "text": "No enemy will exact tribute from him,\nand no wrongdoer will oppress him.{g}"
+        },
+        {
+          "v": 23,
+          "text": "I will crush his adversaries before him\nand strike down those who hate him."
+        },
+        {
+          "v": 24,
+          "text": "My faithfulness and faithful love will be with him;\nin my name his horn will be lifted high."
+        },
+        {
+          "v": 25,
+          "text": "I will set his hand over the sea\nand his right hand over the rivers."
+        },
+        {
+          "v": 26,
+          "text": "He will call out to me, ‘You are my Father,\nmy God, the rock who saves me.’"
+        },
+        {
+          "v": 27,
+          "text": "I in turn will make him my firstborn,\nthe highest of the kings of the earth."
+        },
+        {
+          "v": 28,
+          "text": "I will keep my faithful love for him forever,\nand my covenant with him will stand firm."
+        },
+        {
+          "v": 29,
+          "text": "I will establish his offspring for all time\nand his throne as long as the heavens last."
+        },
+        {
+          "v": 30,
+          "text": "If his sons abandon my instruction\nand do not walk by my judgments,"
+        },
+        {
+          "v": 31,
+          "text": "if they profane my statutes\nand do not keep my commandments,"
+        },
+        {
+          "v": 32,
+          "text": "I will call their rebellion to account with the rod\nand their guilt with blows."
+        },
+        {
+          "v": 33,
+          "text": "But I will not withdraw my faithful love from him\nor deal falsely in my faithfulness."
+        },
+        {
+          "v": 34,
+          "text": "I will not profane my covenant\nor change what has come from my lips."
+        },
+        {
+          "v": 35,
+          "text": "Once and for all I have sworn by my holiness;\nI will not lie to David."
+        },
+        {
+          "v": 36,
+          "text": "His offspring will endure forever,\nand his throne will be before me like the sun."
+        },
+        {
+          "v": 37,
+          "text": "Like the moon it will stand firm forever,\na faithful witness in the sky.”\nSelah{h}"
+        },
+        {
+          "v": 38,
+          "text": "But you have cast him off and rejected him;\nyou have been furious with your anointed."
+        },
+        {
+          "v": 39,
+          "text": "You have spurned the covenant with your servant\nand profaned his crown in the dust."
+        },
+        {
+          "v": 40,
+          "text": "You have broken through all his walls;\nyou have brought his fortresses to ruin."
+        },
+        {
+          "v": 41,
+          "text": "Everyone passing by has plundered him;\nhe has become a disgrace to his neighbors."
+        },
+        {
+          "v": 42,
+          "text": "You have lifted up the right hand of his foes;\nyou have made all his enemies glad."
+        },
+        {
+          "v": 43,
+          "text": "You have even turned back the edge of his sword\nand have not held him up in battle."
+        },
+        {
+          "v": 44,
+          "text": "You have brought his splendor to an end\nand thrown his throne to the ground."
+        },
+        {
+          "v": 45,
+          "text": "You have cut short the days of his youth\nand covered him in shame.\nSelah"
+        },
+        {
+          "v": 46,
+          "text": "How long, Yahweh? Will you hide forever?\nWill your fury burn like fire?"
+        },
+        {
+          "v": 47,
+          "text": "Remember how brief my life is;\nfor what futility have you created all humankind?"
+        },
+        {
+          "v": 48,
+          "text": "Who can live without seeing death?\nCan anyone rescue their life from the grasp of Sheol?\nSelah"
+        },
+        {
+          "v": 49,
+          "text": "Where are your former acts of faithful love, my Lord,\nthose you swore to David in your faithfulness?"
+        },
+        {
+          "v": 50,
+          "text": "Remember, my Lord, how your servants have been insulted;\nI carry close to my heart the taunts of so many peoples.{i}"
+        },
+        {
+          "v": 51,
+          "text": "Your enemies have mocked you, Yahweh;\nthey have mocked the footsteps of your anointed."
+        },
+        {
+          "v": 52,
+          "text": "Blessed be Yahweh forever!\nAmen and amen.{j}"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "89 title",
+          "text": "WLC 89:1 is the standalone heading; WLC 89:2–53 maps to reader 89:1–52. Ethan the Ezrahite is named; Maskil is an uncertain title term associated with understanding."
+        },
+        {
+          "m": "b",
+          "ref": "89:4",
+          "text": "Selah is a Hebrew performance marking of uncertain meaning; it recurs in reader verses 37, 45 and 48."
+        },
+        {
+          "m": "c",
+          "ref": "89:6",
+          "text": "Hebrew ‘sons of gods’ or ‘sons of divine beings,’ a phrase for the heavenly company described here."
+        },
+        {
+          "m": "d",
+          "ref": "89:10",
+          "text": "Rahab is a poetic figure of opposition associated here with the sea; the psalm does not identify it as a specific historical nation in this verse."
+        },
+        {
+          "m": "e",
+          "ref": "89:17",
+          "text": "The horn pictures strength or status. ‘Our horn rises’ follows the WLC reading tradition."
+        },
+        {
+          "m": "f",
+          "ref": "89:19",
+          "text": "The WLC reads the plural ‘your faithful ones.’ The vision is not attributed here to one named prophet."
+        },
+        {
+          "m": "g",
+          "ref": "89:22",
+          "text": "The expression can refer to exacting a debt or to gaining an advantage through deception; it does not identify an actual debt."
+        },
+        {
+          "m": "h",
+          "ref": "89:37",
+          "text": "The moon may be the faithful witness, or the witness may be another figure in the sky; the Hebrew does not explicitly connect the phrases with ‘as.’"
+        },
+        {
+          "m": "i",
+          "ref": "89:50",
+          "text": "The Hebrew final words are compressed (‘all, many peoples’). The insults in the opening clause supply what the speaker carries."
+        },
+        {
+          "m": "j",
+          "ref": "89:52",
+          "text": "This numbered blessing with the double Amen closes Book Three. It stays within Psalm 89 as its final reader verse."
+        }
+      ],
+      "title": "A maskil of Ethan the Ezrahite.{a}",
+      "subheads": {
+        "1": "I Will Sing of Yahweh’s Faithful Love",
+        "3": "The Promise to David",
+        "5": "No One Is Like Yahweh",
+        "15": "Happy Are His People",
+        "19": "The King He Chose",
+        "30": "If His Children Stray",
+        "38": "But Now You Have Rejected Him",
+        "46": "How Long, Yahweh?",
+        "49": "Where Is Your Old Love?"
+      }
+    },
+    {
+      "n": 90,
+      "paras": [
+        1,
+        3,
+        7,
+        13
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "My Lord, you have been our dwelling place\nthrough every generation."
+        },
+        {
+          "v": 2,
+          "text": "Before the mountains were born, before you brought forth the earth and the world,\nfrom eternity to eternity, you are God."
+        },
+        {
+          "v": 3,
+          "text": "You turn mortals back to dust\nand say, “Return, children of Adam.”{b}"
+        },
+        {
+          "v": 4,
+          "text": "For a thousand years in your eyes are like yesterday when it passes,\nlike a single watch in the night."
+        },
+        {
+          "v": 5,
+          "text": "You sweep them away; they are like sleep.\nIn the morning they are like grass that springs up:"
+        },
+        {
+          "v": 6,
+          "text": "in the morning it blooms and sprouts;\nby evening it withers and dries up.{c}"
+        },
+        {
+          "v": 7,
+          "text": "We are consumed by your anger,\nand your fury terrifies us."
+        },
+        {
+          "v": 8,
+          "text": "You have set our wrongs before you,\nour hidden things in the light of your face."
+        },
+        {
+          "v": 9,
+          "text": "All our days have slipped away under your indignation;\nwe finish our years like a sigh."
+        },
+        {
+          "v": 10,
+          "text": "Our years amount to seventy, or eighty if we have strength;\nyet their best is toil and trouble.\nThey are quickly gone, and we fly away.{d}"
+        },
+        {
+          "v": 11,
+          "text": "Who knows the force of your anger,\nor grasps your fury in proportion to the awe you are due?{e}"
+        },
+        {
+          "v": 12,
+          "text": "Teach us to count our days rightly,\nso that we may gain a heart of wisdom."
+        },
+        {
+          "v": 13,
+          "text": "Turn back, Yahweh! How long?\nHave compassion on your servants."
+        },
+        {
+          "v": 14,
+          "text": "Fill us in the morning with your faithful love,\nso that we may shout for joy and be glad all our days."
+        },
+        {
+          "v": 15,
+          "text": "Make us glad for as many days as you afflicted us,\nfor the years in which we have seen trouble."
+        },
+        {
+          "v": 16,
+          "text": "Let your work be seen by your servants,\nand your splendor by their children."
+        },
+        {
+          "v": 17,
+          "text": "May the kindness of my Lord, our God, rest upon us.\nMake the work of our hands stand firm for us;\nyes, make the work of our hands stand firm."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "90 title",
+          "text": "WLC 90:1 combines the Moses superscription with the first numbered verse. The existing Book Four display heading is separate from that superscription."
+        },
+        {
+          "m": "b",
+          "ref": "90:3",
+          "text": "The rare Hebrew noun can suggest dust, crushing or a crushed state. ‘Children of Adam’ also means human beings."
+        },
+        {
+          "m": "c",
+          "ref": "90:6",
+          "text": "The Hebrew repeats the verb given as ‘springs up’ in verse 5; the term can express renewing or passing away. The contrast is between fresh morning growth and evening withering."
+        },
+        {
+          "m": "d",
+          "ref": "90:10",
+          "text": "Seventy and eighty describe ordinary human lifespan in the poem, not a promise or upper limit. The noun rendered ‘best’ can also mean pride or what people boast of."
+        },
+        {
+          "m": "e",
+          "ref": "90:11",
+          "text": "The final Hebrew line has compressed wording about fear and fury. It places the force of God’s anger in relation to the awe due him."
+        }
+      ],
+      "heading": "Book Four (Psalms 90–106)",
+      "title": "A prayer of Moses, the man of God.{a}",
+      "subheads": {
+        "1": "You Are Our Home",
+        "3": "Our Days Are Like Grass",
+        "7": "Teach Us to Count Our Days",
+        "13": "Make Our Work Last"
+      }
+    }
+  ]
+}
