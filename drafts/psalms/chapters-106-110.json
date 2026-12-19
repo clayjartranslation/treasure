@@ -1,0 +1,848 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "ot",
+ "sourceNote": "Psalms reader 106–110: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. Raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2; Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. 143 WLC records map to 142 stable numbered verses and three separate titles. WLC 108:1 is a standalone title; WLC 108:2–14 maps to reader 108:1–13. WLC 109:1 and 110:1 split into title and reader verse 1. Psalms 106 and 107 are untitled; Book Five is a separate display heading at Psalm 107. Retain numbered Praise Yah at 106:1 and 106:48, with the numbered Book Four doxology in 106:48. No Selah. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "106:1–48",
+    "reader": "106:1–48",
+    "verseOffset": 0
+   },
+   {
+    "source": "107:1–43",
+    "reader": "107:1–43",
+    "verseOffset": 0
+   },
+   {
+    "source": "108:1",
+    "reader": "108:intro",
+    "field": "title",
+    "position": "before reader 108:1"
+   },
+   {
+    "source": "108:2–14",
+    "reader": "108:1–13",
+    "verseOffset": -1
+   },
+   {
+    "source": "109:1",
+    "sourcePart": 1,
+    "reader": "109:intro",
+    "field": "title",
+    "position": "before reader 109:1"
+   },
+   {
+    "source": "109:1",
+    "sourcePart": 2,
+    "reader": "109:1"
+   },
+   {
+    "source": "109:2–31",
+    "reader": "109:2–31",
+    "verseOffset": 0
+   },
+   {
+    "source": "110:1",
+    "sourcePart": 1,
+    "reader": "110:intro",
+    "field": "title",
+    "position": "before reader 110:1"
+   },
+   {
+    "source": "110:1",
+    "sourcePart": 2,
+    "reader": "110:1"
+   },
+   {
+    "source": "110:2–7",
+    "reader": "110:2–7",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 106,
+   "paras": [
+    1,
+    4,
+    6,
+    13,
+    19,
+    24,
+    28,
+    32,
+    34,
+    40,
+    44,
+    47,
+    48
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Praise Yah!\nGive thanks to Yahweh, because he is good;\nhis steadfast love never ends."
+    },
+    {
+     "v": 2,
+     "text": "Who can recount Yahweh’s mighty acts\nor give voice to all his praise?"
+    },
+    {
+     "v": 3,
+     "text": "How fortunate are those who uphold justice,\nwho always do what is right!"
+    },
+    {
+     "v": 4,
+     "text": "Remember me, Yahweh, when you favor your people;\ncome to my aid when you bring deliverance."
+    },
+    {
+     "v": 5,
+     "text": "Let me see your chosen people prosper,\nshare the joy of your nation\nand join your inheritance in celebrating."
+    },
+    {
+     "v": 6,
+     "text": "We have sinned just as our ancestors did;\nwe have done wrong and acted wickedly."
+    },
+    {
+     "v": 7,
+     "text": "Our ancestors in Egypt did not grasp your wonders.\nThey forgot your many acts of steadfast love\nand rebelled by the sea, at the Sea of Reeds.{a}"
+    },
+    {
+     "v": 8,
+     "text": "Yet he saved them for the sake of his name,\nto make his might known."
+    },
+    {
+     "v": 9,
+     "text": "He rebuked the Sea of Reeds, and it dried up;\nhe led them through the depths as through a desert."
+    },
+    {
+     "v": 10,
+     "text": "He saved them from the grip of those who hated them\nand rescued them from the enemy’s hand."
+    },
+    {
+     "v": 11,
+     "text": "The waters covered their foes;\nnot one of them remained."
+    },
+    {
+     "v": 12,
+     "text": "Then they trusted what he said\nand sang his praise."
+    },
+    {
+     "v": 13,
+     "text": "They soon forgot what he had done\nand did not wait for his counsel."
+    },
+    {
+     "v": 14,
+     "text": "They let their cravings take over in the wilderness\nand put God to the test in the wasteland."
+    },
+    {
+     "v": 15,
+     "text": "He gave them what they asked for,\nbut sent a wasting sickness among them.{b}"
+    },
+    {
+     "v": 16,
+     "text": "In the camp they grew jealous of Moses\nand of Aaron, the one set apart for Yahweh."
+    },
+    {
+     "v": 17,
+     "text": "The earth opened and swallowed Dathan\nand covered Abiram’s company."
+    },
+    {
+     "v": 18,
+     "text": "Fire blazed through their company;\nflames consumed the wicked."
+    },
+    {
+     "v": 19,
+     "text": "At Horeb they made a calf\nand bowed down to a cast image."
+    },
+    {
+     "v": 20,
+     "text": "They traded away their glory\nfor the likeness of a grass-eating ox.{c}"
+    },
+    {
+     "v": 21,
+     "text": "They forgot God their savior,\nwho had done great things in Egypt,"
+    },
+    {
+     "v": 22,
+     "text": "wonders in the land of Ham\nand awesome deeds at the Sea of Reeds."
+    },
+    {
+     "v": 23,
+     "text": "He said he would destroy them.\nBut Moses, his chosen one, stood in the breach before him\nto turn his wrath away from destroying them."
+    },
+    {
+     "v": 24,
+     "text": "They rejected the desirable land\nand did not trust his word."
+    },
+    {
+     "v": 25,
+     "text": "They grumbled in their tents\nand would not heed Yahweh’s voice."
+    },
+    {
+     "v": 26,
+     "text": "So he raised his hand in an oath\nto make them fall in the wilderness,"
+    },
+    {
+     "v": 27,
+     "text": "to make their descendants fall among the nations\nand scatter them through the lands."
+    },
+    {
+     "v": 28,
+     "text": "They attached themselves to Baal of Peor\nand ate sacrifices offered to the dead.{d}"
+    },
+    {
+     "v": 29,
+     "text": "They provoked him by what they did,\nand a plague broke out among them."
+    },
+    {
+     "v": 30,
+     "text": "Then Phinehas stood up and intervened,\nand the plague stopped.{e}"
+    },
+    {
+     "v": 31,
+     "text": "It was counted to him as righteousness\nthrough all generations, forever."
+    },
+    {
+     "v": 32,
+     "text": "They provoked anger at the waters of Meribah,\nand trouble came to Moses because of them."
+    },
+    {
+     "v": 33,
+     "text": "They defied his spirit,\nand he spoke rashly.{f}"
+    },
+    {
+     "v": 34,
+     "text": "They did not destroy the peoples\nYahweh had spoken to them about."
+    },
+    {
+     "v": 35,
+     "text": "They mingled with the nations\nand learned to do what they did."
+    },
+    {
+     "v": 36,
+     "text": "They served their idols,\nand those idols became a trap for them."
+    },
+    {
+     "v": 37,
+     "text": "They sacrificed their sons and daughters\nto demons."
+    },
+    {
+     "v": 38,
+     "text": "They shed innocent blood, that of their sons and daughters,\nwhom they sacrificed to the idols of Canaan;\nthe blood polluted the land."
+    },
+    {
+     "v": 39,
+     "text": "Their deeds made them unclean;\ntheir conduct was unfaithful."
+    },
+    {
+     "v": 40,
+     "text": "Yahweh’s anger burned against his people,\nand he came to loathe his own inheritance."
+    },
+    {
+     "v": 41,
+     "text": "He handed them over to the nations;\nthose who hated them ruled over them."
+    },
+    {
+     "v": 42,
+     "text": "Their enemies oppressed them,\nand they were brought low under their power."
+    },
+    {
+     "v": 43,
+     "text": "He rescued them many times,\nbut they rebelled and followed their own counsel\nand sank low because of their wrongs."
+    },
+    {
+     "v": 44,
+     "text": "Yet he saw their distress\nwhen he heard them cry out."
+    },
+    {
+     "v": 45,
+     "text": "For their sake he remembered his covenant\nand relented in keeping with his abundant steadfast love."
+    },
+    {
+     "v": 46,
+     "text": "He caused all who held them captive\nto show them compassion."
+    },
+    {
+     "v": 47,
+     "text": "Save us, Yahweh our God,\nand gather us from among the nations,\nso we can thank your holy name\nand take pride in praising you."
+    },
+    {
+     "v": 48,
+     "text": "Blessed be Yahweh, the God of Israel,\nfrom everlasting to everlasting.\nLet all the people say, “Amen!”\nPraise Yah!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "106:7",
+     "text": "The Hebrew name Yam Suf is retained here as Sea of Reeds, traditionally called the Red Sea in many English editions."
+    },
+    {
+     "m": "b",
+     "ref": "106:15",
+     "text": "The Hebrew says he sent ‘leanness’ into their persons or lives; a wasting illness is the sense adopted here."
+    },
+    {
+     "m": "c",
+     "ref": "106:20",
+     "text": "The pinned Hebrew reads ‘their glory.’ In the context it can describe God as the glory they abandoned."
+    },
+    {
+     "m": "d",
+     "ref": "106:28",
+     "text": "The Hebrew calls these ‘sacrifices of the dead.’ It does not specify whether ‘the dead’ means dead beings or lifeless gods."
+    },
+    {
+     "m": "e",
+     "ref": "106:30",
+     "text": "‘Intervened’ leaves open the scope of the Hebrew verb; the psalm says the intervention halted the plague without describing what he did."
+    },
+    {
+     "m": "f",
+     "ref": "106:33",
+     "text": "The Hebrew ‘his spirit’ could refer to Yahweh or Moses. Moses is the one who speaks rashly in the immediate context."
+    }
+   ],
+   "subheads": {
+    "1": "Praise Yahweh",
+    "6": "We Have Sinned Like Our Parents",
+    "13": "Forgetting Yahweh in the Desert",
+    "19": "The Calf at Horeb",
+    "24": "Complaining Instead of Trusting",
+    "28": "Baal of Peor",
+    "32": "Trouble at Meribah",
+    "34": "Learning Bad Ways",
+    "40": "He Heard Them Anyway",
+    "47": "Save Us"
+   }
+  },
+  {
+   "n": 107,
+   "paras": [
+    1,
+    4,
+    10,
+    17,
+    23,
+    33,
+    39
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Give thanks to Yahweh, because he is good;\nhis steadfast love never ends."
+    },
+    {
+     "v": 2,
+     "text": "Let those Yahweh has redeemed say so,\nthose he redeemed from the enemy’s hand"
+    },
+    {
+     "v": 3,
+     "text": "and gathered out of the lands,\nfrom east and west, from north and sea.{a}"
+    },
+    {
+     "v": 4,
+     "text": "Some wandered in a desert wasteland;\nthey found no road to a town where they could settle."
+    },
+    {
+     "v": 5,
+     "text": "Hungry and thirsty,\ntheir strength ebbed away."
+    },
+    {
+     "v": 6,
+     "text": "Then they cried to Yahweh in their distress,\nand he rescued them from their troubles."
+    },
+    {
+     "v": 7,
+     "text": "He led them by a direct road\nto a town where they could settle."
+    },
+    {
+     "v": 8,
+     "text": "Let them thank Yahweh for his steadfast love\nand for the wonders he does for humankind."
+    },
+    {
+     "v": 9,
+     "text": "He satisfied those who longed for relief\nand filled the hungry with good things."
+    },
+    {
+     "v": 10,
+     "text": "Some sat in darkness and deep shadow,\nprisoners in misery and iron,"
+    },
+    {
+     "v": 11,
+     "text": "because they defied the words of God\nand scorned the counsel of the Most High."
+    },
+    {
+     "v": 12,
+     "text": "He brought them low with hard labor;\nthey stumbled, and no one helped."
+    },
+    {
+     "v": 13,
+     "text": "Then they cried to Yahweh in their distress,\nand he saved them from their troubles."
+    },
+    {
+     "v": 14,
+     "text": "He brought them out of darkness and deep shadow\nand snapped their chains."
+    },
+    {
+     "v": 15,
+     "text": "Let them thank Yahweh for his steadfast love\nand for the wonders he does for humankind."
+    },
+    {
+     "v": 16,
+     "text": "He broke bronze doors\nand cut through iron bars."
+    },
+    {
+     "v": 17,
+     "text": "Some were fools because of their rebellious ways;\nthey suffered for their wrongs."
+    },
+    {
+     "v": 18,
+     "text": "They lost all taste for food\nand drew near the gates of death."
+    },
+    {
+     "v": 19,
+     "text": "Then they cried to Yahweh in their distress,\nand he saved them from their troubles."
+    },
+    {
+     "v": 20,
+     "text": "He sent his word and healed them;\nhe delivered them from their pits of ruin.{b}"
+    },
+    {
+     "v": 21,
+     "text": "Let them thank Yahweh for his steadfast love\nand for the wonders he does for humankind."
+    },
+    {
+     "v": 22,
+     "text": "Let them bring thanksgiving offerings\nand tell of what he has done with joyful singing."
+    },
+    {
+     "v": 23,
+     "text": "Some went down to the sea in ships,\nworking out on the great waters."
+    },
+    {
+     "v": 24,
+     "text": "They saw what Yahweh had done\nand his wonders in the deep."
+    },
+    {
+     "v": 25,
+     "text": "At his word a storm wind rose\nand drove the waves high."
+    },
+    {
+     "v": 26,
+     "text": "They rose to the sky and plunged to the depths;\ntheir courage melted away in their danger."
+    },
+    {
+     "v": 27,
+     "text": "They reeled and staggered like someone drunk;\nall their skill was swallowed up."
+    },
+    {
+     "v": 28,
+     "text": "Then they cried to Yahweh in their distress,\nand he brought them out of their troubles."
+    },
+    {
+     "v": 29,
+     "text": "He turned the storm into stillness,\nand the waves fell quiet."
+    },
+    {
+     "v": 30,
+     "text": "They were glad when the waters grew quiet,\nand he guided them to the harbor they longed for."
+    },
+    {
+     "v": 31,
+     "text": "Let them thank Yahweh for his steadfast love\nand for the wonders he does for humankind."
+    },
+    {
+     "v": 32,
+     "text": "Let them exalt him in the assembly of the people\nand praise him in the council of elders."
+    },
+    {
+     "v": 33,
+     "text": "He turns rivers into desert\nand springs into parched ground,"
+    },
+    {
+     "v": 34,
+     "text": "fruitful land into salt flats,\nbecause its inhabitants have done evil."
+    },
+    {
+     "v": 35,
+     "text": "He turns desert into pools of water\nand dry land into springs."
+    },
+    {
+     "v": 36,
+     "text": "There he settles the hungry,\nand they establish a town to live in."
+    },
+    {
+     "v": 37,
+     "text": "They sow fields and plant vineyards\nand gather the harvest they yield."
+    },
+    {
+     "v": 38,
+     "text": "He blesses them, and they grow very numerous;\nhe does not let their livestock dwindle."
+    },
+    {
+     "v": 39,
+     "text": "Then their numbers fall and they are brought low\nby oppression, calamity and grief."
+    },
+    {
+     "v": 40,
+     "text": "He pours contempt on nobles\nand lets them wander in a trackless waste."
+    },
+    {
+     "v": 41,
+     "text": "But he lifts the needy out of hardship\nand makes their families numerous like flocks."
+    },
+    {
+     "v": 42,
+     "text": "The upright see this and rejoice;\nall injustice shuts its mouth."
+    },
+    {
+     "v": 43,
+     "text": "Whoever is wise, take these things to heart\nand consider Yahweh’s acts of steadfast love."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "107:3",
+     "text": "The Hebrew says ‘from the sea’ for the fourth direction; the wording does not say ‘south.’"
+    },
+    {
+     "m": "b",
+     "ref": "107:20",
+     "text": "The Hebrew plural may refer to pits or to the destructive conditions from which Yahweh rescued them."
+    }
+   ],
+   "heading": "Book Five (Psalms 107–150)",
+   "subheads": {
+    "1": "Thank Yahweh for Saving You",
+    "4": "Lost in the Desert",
+    "10": "Prisoners",
+    "17": "The Sick",
+    "23": "Sailors in a Storm",
+    "33": "He Changes the Land"
+   }
+  },
+  {
+   "n": 108,
+   "paras": [
+    1,
+    6,
+    10
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "My heart is steady, God;\nI will sing and make music with all that is glorious in me.{a}"
+    },
+    {
+     "v": 2,
+     "text": "Wake up, harp and lyre!\nI will wake the dawn."
+    },
+    {
+     "v": 3,
+     "text": "I will thank you among the peoples, Yahweh,\nand sing of you among the nations."
+    },
+    {
+     "v": 4,
+     "text": "Your steadfast love is great above the heavens;\nyour faithfulness reaches the clouds.{b}"
+    },
+    {
+     "v": 5,
+     "text": "Rise above the heavens, God;\nlet your splendor cover all the earth."
+    },
+    {
+     "v": 6,
+     "text": "So the people you love may be rescued,\nsave with your right hand and answer me."
+    },
+    {
+     "v": 7,
+     "text": "God has spoken in his holiness:\n“I will rejoice, divide up Shechem\nand measure out the Valley of Succoth."
+    },
+    {
+     "v": 8,
+     "text": "Gilead is mine, and Manasseh is mine;\nEphraim guards my head,\nand Judah is my ruler’s staff."
+    },
+    {
+     "v": 9,
+     "text": "Moab is my washbasin;\nover Edom I will cast my sandal;\nover Philistia I will raise my shout of triumph.”{c}"
+    },
+    {
+     "v": 10,
+     "text": "Who will lead me to the fortified city?\nWho has guided me as far as Edom?"
+    },
+    {
+     "v": 11,
+     "text": "Haven’t you rejected us, God?\nYou no longer go out with our armies."
+    },
+    {
+     "v": 12,
+     "text": "Help us against the foe;\nrescue by human hands is useless."
+    },
+    {
+     "v": 13,
+     "text": "With God we will act with strength,\nand he will trample our foes."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "108:1",
+     "text": "Literally ‘also my glory.’ Its syntax is compressed; it is read here as part of the speaker responding in song. Psalm 57:8 separately calls on ‘my glory’ to wake up."
+    },
+    {
+     "m": "b",
+     "ref": "108:4",
+     "text": "The Hebrew here says ‘above the heavens’; Psalm 57:10 describes the steadfast love reaching ‘as high as the heavens.’"
+    },
+    {
+     "m": "c",
+     "ref": "108:9",
+     "text": "Here the first-person speaker declares a shout over Philistia. Psalm 60:8 has a different verb form addressed to Philistia."
+    }
+   ],
+   "title": "A song. A psalm of David.",
+   "subheads": {
+    "1": "A Steady Heart",
+    "6": "Help Us Against Our Enemy"
+   }
+  },
+  {
+   "n": 109,
+   "paras": [
+    1,
+    6,
+    20,
+    26
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "God whom I praise, do not stay silent."
+    },
+    {
+     "v": 2,
+     "text": "Wicked and deceitful mouths have opened against me;\nthey have addressed me with lying tongues."
+    },
+    {
+     "v": 3,
+     "text": "They surrounded me with words of hatred\nand fought me for no reason."
+    },
+    {
+     "v": 4,
+     "text": "They accuse me in return for my love,\nbut I give myself to prayer.{a}"
+    },
+    {
+     "v": 5,
+     "text": "They repay me with harm for good\nand hatred for my love."
+    },
+    {
+     "v": 6,
+     "text": "Appoint a wicked person over him;\nlet an accuser stand at his right hand.{b}"
+    },
+    {
+     "v": 7,
+     "text": "When he is tried, let him be found guilty,\nand let his prayer count against him as sin."
+    },
+    {
+     "v": 8,
+     "text": "Let his days be few;\nlet another take his office."
+    },
+    {
+     "v": 9,
+     "text": "Let his children become fatherless\nand his wife a widow."
+    },
+    {
+     "v": 10,
+     "text": "Let his children roam about and beg,\nseeking what they need away from their ruined homes."
+    },
+    {
+     "v": 11,
+     "text": "Let a creditor seize all he has;\nlet strangers plunder what he worked for."
+    },
+    {
+     "v": 12,
+     "text": "Let no one continue to show him kindness\nor have pity on his fatherless children."
+    },
+    {
+     "v": 13,
+     "text": "Let his descendants be cut off;\nmay their name be erased in the next generation."
+    },
+    {
+     "v": 14,
+     "text": "May the guilt of his ancestors be remembered before Yahweh,\nand may his mother’s sin not be erased."
+    },
+    {
+     "v": 15,
+     "text": "Let those wrongs remain before Yahweh always,\nand let him cut off their memory from the earth."
+    },
+    {
+     "v": 16,
+     "text": "For he did not remember to show kindness;\nhe persecuted the poor, the needy and the brokenhearted\nto put them to death."
+    },
+    {
+     "v": 17,
+     "text": "He loved to curse, so let the curse come upon him.\nHe took no pleasure in blessing, so let it keep far from him.{c}"
+    },
+    {
+     "v": 18,
+     "text": "He wore cursing like his own clothes;\nit went inside him like water\nand into his bones like oil."
+    },
+    {
+     "v": 19,
+     "text": "Let it be like clothing he wraps around himself,\nlike a belt he wears all the time."
+    },
+    {
+     "v": 20,
+     "text": "Let this be the reward from Yahweh for my accusers,\nfor those who speak evil against my life.{d}"
+    },
+    {
+     "v": 21,
+     "text": "But you, Yahweh my Lord, act for me for the sake of your name.\nBecause your steadfast love is good, rescue me."
+    },
+    {
+     "v": 22,
+     "text": "I am poor and needy,\nand my heart is wounded within me."
+    },
+    {
+     "v": 23,
+     "text": "I fade like a shadow as it lengthens;\nI am shaken off like a locust."
+    },
+    {
+     "v": 24,
+     "text": "My knees give way from fasting;\nmy body has grown thin from loss of flesh."
+    },
+    {
+     "v": 25,
+     "text": "I have become an object of scorn to them.\nWhen they see me, they shake their heads."
+    },
+    {
+     "v": 26,
+     "text": "Help me, Yahweh my God;\nsave me according to your steadfast love."
+    },
+    {
+     "v": 27,
+     "text": "Let them know it was your hand,\nthat you, Yahweh, have done this."
+    },
+    {
+     "v": 28,
+     "text": "They may curse, but you will bless.\nWhen they rise against me, let them be put to shame,\nand let your servant rejoice."
+    },
+    {
+     "v": 29,
+     "text": "Let my accusers put on disgrace\nand wrap themselves in shame like a cloak."
+    },
+    {
+     "v": 30,
+     "text": "I will give Yahweh abundant thanks aloud;\namong the many I will praise him."
+    },
+    {
+     "v": 31,
+     "text": "For he stands at the right hand of the needy\nto save the needy from those who would condemn them to death."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "109:4",
+     "text": "Literally ‘but I am prayer,’ an emphatic poetic expression of giving oneself to prayer."
+    },
+    {
+     "m": "b",
+     "ref": "109:6",
+     "text": "The Hebrew moves to a singular target without identifying a new speaker. Verses 6–19 have been read either as the psalmist’s appeal or as words attributed to his accusers. No quote or speaker label is added here."
+    },
+    {
+     "m": "c",
+     "ref": "109:17",
+     "text": "The Hebrew verb forms can tell of the curse and blessing as outcomes; the surrounding petitions can also give the lines the sense of wishes, as rendered here."
+    },
+    {
+     "m": "d",
+     "ref": "109:20",
+     "text": "The Hebrew connects this recompense with the speaker’s accusers. The verse does not explicitly label the speaker of verses 6–19."
+    }
+   ],
+   "title": "For the music director. A psalm of David.",
+   "subheads": {
+    "1": "Lies Against Me",
+    "6": "What My Enemies Say",
+    "20": "Help Me",
+    "26": "Rescue Me"
+   }
+  },
+  {
+   "n": 110,
+   "paras": [
+    1,
+    5
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh’s declaration to my lord:{a}\n“Sit at my right hand\nuntil I make your enemies a footstool for your feet.”"
+    },
+    {
+     "v": 2,
+     "text": "Yahweh will extend your strong scepter from Zion.\nRule in the midst of your enemies!"
+    },
+    {
+     "v": 3,
+     "text": "Your people will offer themselves willingly on the day you muster your strength.\nIn holy splendor, from the womb of dawn,\nthe dew of your youth is yours.{b}"
+    },
+    {
+     "v": 4,
+     "text": "Yahweh has sworn and will not change his mind:\n“You are a priest forever\nin the order of Melchizedek.”{c}"
+    },
+    {
+     "v": 5,
+     "text": "The Lord is at your right hand;\nhe will crush kings on the day of his anger.{d}"
+    },
+    {
+     "v": 6,
+     "text": "He will judge among the nations and leave the field full of the dead;\nhe will crush a head over a wide land.{e}"
+    },
+    {
+     "v": 7,
+     "text": "He will drink from a stream along the way;\ntherefore he will lift his head."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "110:1",
+     "text": "‘My lord’ represents Hebrew la’adoni, the title by which this speaker addresses the recipient of Yahweh’s declaration. It differs from the Masoretic pointing of ‘the Lord’ in verse 5."
+    },
+    {
+     "m": "b",
+     "ref": "110:3",
+     "text": "The Hebrew is unusually compressed. The line about dew can describe the addressee’s youth, or poetically evoke the young people who join him. The source image of dawn’s womb is retained."
+    },
+    {
+     "m": "c",
+     "ref": "110:4",
+     "text": "The Hebrew expression rendered ‘in the order of’ is difficult and can also be understood as ‘according to the manner of’; Melchizedek remains the named reference."
+    },
+    {
+     "m": "d",
+     "ref": "110:5",
+     "text": "Here the Hebrew points the title as Adonai, ‘the Lord.’ The right-hand positions in verses 1 and 5 are kept as stated rather than being harmonized."
+    },
+    {
+     "m": "e",
+     "ref": "110:6",
+     "text": "The Hebrew has singular ‘head’; this could mean a ruler or use the singular collectively. The line does not name the ruler or territory."
+    }
+   ],
+   "title": "A psalm of David.",
+   "subheads": {
+    "1": "Sit at My Right Hand",
+    "5": "The Lord Is at Your Right Side"
+   }
+  }
+ ]
+}
