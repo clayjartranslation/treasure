@@ -148,7 +148,7 @@ function mockModel(state, hooks) {
   const src = read('js/ask.js');
   assert.ok(!/https?:\/\//.test(src), 'ask.js must not name any server');
   assert.ok(!/XMLHttpRequest|WebSocket|sendBeacon|EventSource|importScripts/.test(src));
-  assert.deepStrictEqual(src.match(/import\(.*?\.href\)/g), ['import(new URL(WEBLLM_PATH, base).href)'], 'the only import is the same-site WebLLM runtime');
+  assert.deepStrictEqual(src.match(/import\(.*?\.href\)/g), ['import(new URL(WEBLLM_PATH, base).href)', 'import(new URL(TRANSFORMERS_PATH, base).href)'], 'the only imports are the same-site WebLLM and transformers.js runtimes');
   assert.strictEqual((src.match(/fetch\(/g) || []).length, 1, 'one fetch, for this site\'s own data files');
   assert.ok(src.includes("getJSON('data/books.json')"));
 
@@ -165,7 +165,9 @@ function mockModel(state, hooks) {
   assert.strictEqual((await A.detectTier({ gpu: gpu(256 * 1024 * 1024), deviceMemory: 8 })).id, 'qwen06b');
   assert.strictEqual((await A.detectTier({ gpu: gpu(64 * 1024 * 1024), WebAssembly: wasm })).id, 'wasm');
   assert.strictEqual((await A.detectTier({ gpu: { requestAdapter: async () => null }, WebAssembly: wasm, deviceMemory: 8 })).id, 'wasm');
-  assert.strictEqual((await A.detectTier({ WebAssembly: wasm, deviceMemory: 2 })).id, 'search');
+  // b2c: the small CPU model may run on 2 GB devices; 1 GB devices stay on verse search.
+  assert.strictEqual((await A.detectTier({ WebAssembly: wasm, deviceMemory: 2 })).id, 'wasm');
+  assert.strictEqual((await A.detectTier({ WebAssembly: wasm, deviceMemory: 1 })).id, 'search');
   assert.strictEqual((await A.detectTier({})).id, 'search');
   assert.strictEqual((await A.detectTier({ LanguageModel: { availability: async () => { throw new Error('x'); } } })).id, 'search');
   ['qwen4b', 'qwen17b', 'qwen06b', 'wasm'].forEach((id) => assert.ok(A.TIERS[id].mb > 0 && /\d/.test(A.TIERS[id].size), id + ' shows its download size'));
@@ -567,14 +569,247 @@ function mockModel(state, hooks) {
     assert.strictEqual((await A.prepareQwenEngine({ tierId: 'qwen06b', gpu: gpuFor(true), loadRuntime: pre.load, signal: already.signal })).reason, 'aborted');
     assert.strictEqual(pre.loads, 0);
 
-    // The WASM tier is still not switched on in this preview.
-    const wasmPage = await openPage({ noGpu: true, wasm: true, mem: 8 });
-    if (wasmPage.p.nodes.askTier.innerHTML.includes('CPU')) {
-      click(wasmPage.p.nodes.askEnable);
-      click(wasmPage.p.nodes.askYes);
+    // ----- b2c: WebAssembly CPU fallback, loaded only after its own consent Download click -----
+    assert.strictEqual(A.TRANSFORMERS_PATH, 'js/vendor/transformers.min.js');
+    assert.strictEqual(A.WASM_MODEL, 'HuggingFaceTB/SmolLM2-135M-Instruct');
+    ['js/vendor/transformers.min.js', 'js/vendor/ort-wasm-simd-threaded.mjs', 'js/vendor/ort-wasm-simd-threaded.wasm'].forEach((f) => {
+      assert.ok(fs.existsSync(path.join(root, f)), f + ' is served from this site');
+      assert.ok(!read('sw.js').includes(path.basename(f)), f + ' is not in the service worker precache');
+    });
+    assert.ok(!read('sw.js').includes('vendor/'), 'no runtime is in the service worker precache');
+    assert.ok(A.TIERS.wasm.mb > 0 && /185 MB/.test(A.TIERS.wasm.size) && /15 MB/.test(A.TIERS.wasm.size), 'the CPU tier shows its download size');
+    assert.ok(A.wasmSupported(WebAssembly) && !A.wasmSupported(undefined) && !A.wasmSupported({}));
+    assert.ok(A.wasmTierOk({ WebAssembly }) && !A.wasmTierOk({ WebAssembly, deviceMemory: 1 }) && !A.wasmTierOk({}));
+
+    // Fake transformers.js runtime. Records every argument and setting it gets.
+    function fakeTf(hooks) {
+      hooks = hooks || {};
+      const rec = { loads: 0, calls: [], inputs: [], disposed: 0 };
+      const gen = async (messages, opts) => {
+        rec.inputs.push({ messages, opts });
+        if (hooks.smokeError) throw new Error('smoke failed');
+        const content = hooks.reply == null ? 'ready' : hooks.reply;
+        return [{ generated_text: [{ role: 'user', content: 'x' }, { role: 'assistant', content }] }];
+      };
+      gen.dispose = async () => { rec.disposed += 1; };
+      rec.runtime = {
+        env: { backends: { onnx: { wasm: {} } } },
+        pipeline(task, model, opts) {
+          rec.calls.push({ task, model, opts, env: JSON.parse(JSON.stringify(rec.runtime.env)), localModels: rec.runtime.env.allowLocalModels, wasmCache: rec.runtime.env.useWasmCache });
+          (hooks.progress || []).forEach((p) => opts.progress_callback(p));
+          if (hooks.loadError) return Promise.reject(new Error(hooks.loadError));
+          if (hooks.hangLoad) return new Promise((resolve) => { rec.finishLoad = () => resolve(gen); });
+          return Promise.resolve(gen);
+        },
+      };
+      rec.load = async () => { rec.loads += 1; if (hooks.runtimeError) throw new Error('offline'); return rec.runtime; };
+      return rec;
+    }
+
+    async function openCpuPage(opts) {
+      opts = opts || {};
+      const rt = fakeRuntime(opts.gpuHooks);
+      const tf = fakeTf(opts.hooks);
+      const p = pageDom();
+      p.doc.baseURI = 'https://example.invalid/site/ask.html';
+      const w = {
+        AbortController,
+        navigator: { deviceMemory: opts.mem == null ? 8 : opts.mem, gpu: opts.noGpu ? undefined : gpuFor(true) },
+        fetch: async () => { throw new Error('offline'); },
+        clayJarLoadWebLLM: rt.load,
+        clayJarLoadTransformers: tf.load,
+      };
+      if (opts.wasm !== false) w.WebAssembly = WebAssembly;
+      if (opts.fakeGpuLost) w.navigator.gpu = { requestAdapter: async () => ({ limits: { maxBufferSize: 2 * 1024 ** 3, maxStorageBufferBindingSize: 2 * 1024 ** 3 }, features: new Set(['shader-f16']) }) };
+      A.start(w, p.doc);
       await tick();
-      assert.strictEqual(wasmPage.rt.loads, 0);
-      assert.ok(wasmPage.p.nodes.askTier.innerHTML.includes('not switched on in this preview yet'));
+      return { p, rt, tf, w };
+    }
+
+    // Loader checks.
+    {
+      const tf = fakeTf({ progress: [
+        { status: 'progress', file: 'onnx/model_q4.onnx', loaded: 91e6, total: 182e6, progress: 50 },
+        { status: 'progress', file: 'tokenizer.json', loaded: 2e6, total: 2e6, progress: 100 },
+      ] });
+      const seen = [];
+      const res = await A.prepareWasmModel({ WebAssembly, baseURI: 'https://example.invalid/site/ask.html', loadRuntime: tf.load, question: SECRET, prompt: SECRET, onProgress: (n) => seen.push(n) });
+      assert.strictEqual(res.ok, true, res.reason);
+      assert.strictEqual(tf.calls.length, 1);
+      assert.strictEqual(tf.calls[0].task, 'text-generation');
+      assert.strictEqual(tf.calls[0].model, A.WASM_MODEL);
+      assert.strictEqual(tf.calls[0].opts.device, 'wasm', 'the CPU path never asks for WebGPU');
+      assert.strictEqual(tf.calls[0].opts.dtype, 'q4');
+      assert.strictEqual(tf.calls[0].localModels, false);
+      assert.strictEqual(tf.calls[0].wasmCache, false, 'no blob: runtime URL, which the CSP blocks');
+      assert.deepStrictEqual(tf.calls[0].env.backends.onnx.wasm.wasmPaths, {
+        mjs: 'https://example.invalid/site/js/vendor/ort-wasm-simd-threaded.mjs',
+        wasm: 'https://example.invalid/site/js/vendor/ort-wasm-simd-threaded.wasm',
+      }, 'ONNX Runtime files come from this site, not a CDN');
+      assert.strictEqual(tf.calls[0].env.backends.onnx.wasm.numThreads, 1);
+      assert.ok(seen.length >= 1 && seen.every((n) => n >= 0 && n <= 1), JSON.stringify(seen));
+      assert.ok(Math.abs(seen[seen.length - 1] - 93 / 184) < 0.01, 'progress combines the files: ' + seen);
+      assert.deepStrictEqual(tf.inputs.map((x) => x.messages[0].content), [A.SMOKE_PROMPT], 'only the fixed smoke prompt reaches the CPU model');
+      assert.ok(!JSON.stringify(tf.inputs).includes(SECRET) && !JSON.stringify(tf.calls.map((c) => c.model)).includes(SECRET));
+      assert.strictEqual(res.reply, 'ready');
+
+      const noWasm = fakeTf();
+      assert.strictEqual((await A.prepareWasmModel({ loadRuntime: noWasm.load })).reason, 'no-wasm');
+      assert.strictEqual(noWasm.loads, 0, 'no runtime download when WebAssembly is missing');
+      const bad = fakeTf({ loadError: 'QuotaExceededError' });
+      const badRes = await A.prepareWasmModel({ WebAssembly, baseURI: 'https://example.invalid/site/ask.html', loadRuntime: bad.load });
+      assert.strictEqual(badRes.ok, false);
+      assert.strictEqual(badRes.reason, 'load-failed');
+      const rtBad = fakeTf({ runtimeError: true });
+      assert.strictEqual((await A.prepareWasmModel({ WebAssembly, baseURI: 'https://example.invalid/site/ask.html', loadRuntime: rtBad.load })).reason, 'runtime-failed');
+      const smokeBad = fakeTf({ smokeError: true });
+      const smokeRes = await A.prepareWasmModel({ WebAssembly, baseURI: 'https://example.invalid/site/ask.html', loadRuntime: smokeBad.load });
+      assert.strictEqual(smokeRes.reason, 'smoke-failed');
+      assert.strictEqual(smokeBad.disposed, 1, 'a model that fails its check is released');
+      const pre = new AbortController();
+      pre.abort();
+      const preTf = fakeTf();
+      assert.strictEqual((await A.prepareWasmModel({ WebAssembly, baseURI: 'https://example.invalid/site/ask.html', loadRuntime: preTf.load, signal: pre.signal })).reason, 'aborted');
+      assert.strictEqual(preTf.loads, 0);
+      // Cancel while loading: returns aborted, and a model that finishes later is released.
+      const hang = fakeTf({ hangLoad: true });
+      const ac = new AbortController();
+      const pending = A.prepareWasmModel({ WebAssembly, baseURI: 'https://example.invalid/site/ask.html', loadRuntime: hang.load, signal: ac.signal });
+      await tick();
+      ac.abort();
+      assert.strictEqual((await pending).reason, 'aborted');
+      hang.finishLoad();
+      await tick();
+      assert.strictEqual(hang.disposed, 1, 'a CPU model that finishes after Cancel is released');
+    }
+
+    // No WebGPU: the CPU tier is offered, and nothing loads before the consent Download click.
+    {
+      const c = await openCpuPage({ noGpu: true });
+      assert.ok(c.p.nodes.askTier.innerHTML.includes('SmolLM2 135M (CPU)') && c.p.nodes.askTier.innerHTML.includes('WebAssembly'), c.p.nodes.askTier.innerHTML);
+      await submit(c.p, SECRET);
+      click(c.p.nodes.askEnable);
+      await tick();
+      assert.strictEqual(c.p.nodes.askConsent.hidden, false);
+      assert.ok(c.p.nodes.askConsent.innerHTML.includes('185 MB'), 'consent shows the CPU download size');
+      assert.strictEqual(c.tf.loads, 0, 'opening consent must not load the CPU runtime');
+      click(c.p.nodes.askNo);
+      await tick();
+      assert.strictEqual(c.tf.loads, 0, 'Not now must not load the CPU runtime');
+      assert.ok(c.p.nodes.askTier.innerHTML.includes('Nothing was downloaded'));
+      click(c.p.nodes.askEnable);
+      click(c.p.nodes.askYes);
+      await tick();
+      assert.strictEqual(c.tf.loads, 1, 'the CPU runtime loads after Download');
+      assert.strictEqual(c.rt.loads, 0, 'the WebGPU runtime is not loaded on the CPU path');
+      assert.ok(/^On-device AI ready\.?$/.test(c.p.nodes.askStatus.textContent), c.p.nodes.askStatus.textContent);
+      assert.ok(c.p.nodes.askTier.innerHTML.includes('On-device AI ready'), c.p.nodes.askTier.innerHTML);
+      await submit(c.p, SECRET);
+      await submit(c.p, SECRET, true);
+      assert.strictEqual(c.tf.inputs.length, 1, 'questions and prayers do not reach the CPU model');
+      assert.ok(!JSON.stringify(c.tf.inputs).includes(SECRET));
+    }
+
+    // No WebGPU and no WebAssembly: search only.
+    {
+      const n = await openCpuPage({ noGpu: true, wasm: false });
+      assert.ok(n.p.nodes.askTier.innerHTML.includes('verse search'), n.p.nodes.askTier.innerHTML);
+      assert.ok(!n.p.nodes.askEnable);
+      assert.strictEqual(n.tf.loads, 0);
+    }
+
+    // CPU progress and Cancel.
+    {
+      const c = await openCpuPage({ noGpu: true, hooks: { progress: [{ status: 'progress', file: 'onnx/model_q4.onnx', loaded: 42, total: 100 }], hangLoad: true } });
+      click(c.p.nodes.askEnable);
+      click(c.p.nodes.askYes);
+      await tick();
+      assert.ok(c.p.nodes.askStatus.textContent.includes('42%'), c.p.nodes.askStatus.textContent);
+      assert.ok(c.p.nodes.askCancel, 'Cancel is shown while downloading');
+      click(c.p.nodes.askCancel);
+      await tick();
+      assert.ok(c.p.nodes.askStatus.textContent.includes('Download canceled'), c.p.nodes.askStatus.textContent);
+      assert.ok(c.p.nodes.askTier.innerHTML.includes('verse search'));
+      c.tf.finishLoad();
+      await tick();
+      assert.strictEqual(c.tf.disposed, 1);
+      assert.ok(c.p.nodes.askStatus.textContent.includes('Download canceled'), 'a late finish does not change the canceled state');
+      assert.ok(c.p.nodes.askTier.innerHTML.includes('askEnableWasm'), 'reader can try the CPU model again after cancel');
+    }
+
+    // CPU load failure: search-only fallback.
+    {
+      const c = await openCpuPage({ noGpu: true, hooks: { loadError: 'out of memory' } });
+      click(c.p.nodes.askEnable);
+      click(c.p.nodes.askYes);
+      await tick();
+      assert.ok(c.p.nodes.askTier.innerHTML.includes('could not start on this device') && c.p.nodes.askTier.innerHTML.includes('verse search'), c.p.nodes.askTier.innerHTML);
+      assert.ok(!c.p.nodes.askEnableWasm);
+      await submit(c.p, 'forgiveness');
+    }
+
+    // WebGPU load failure: offer the CPU model with a separate consent showing its size.
+    for (const hooks of [{ loadError: true }, { smokeError: true }, { runtimeError: true }]) {
+      const g = await openCpuPage({ gpuHooks: hooks });
+      assert.ok(g.p.nodes.askTier.innerHTML.includes('Qwen3 4B'), g.p.nodes.askTier.innerHTML);
+      click(g.p.nodes.askEnable);
+      click(g.p.nodes.askYes);
+      await tick();
+      assert.strictEqual(g.rt.loads, 1);
+      assert.ok(g.p.nodes.askTier.innerHTML.includes('could not start on this device'), g.p.nodes.askTier.innerHTML);
+      assert.ok(g.p.nodes.askEnableWasm, 'CPU option offered after a WebGPU failure');
+      assert.strictEqual(g.tf.loads, 0, 'the CPU runtime does not load by itself');
+      click(g.p.nodes.askEnableWasm);
+      g.p.nodes.askYes.disabled = false; // the mock reuses the button node; a real page rebuilds it
+      await tick();
+      assert.ok(g.p.nodes.askConsent.innerHTML.includes('SmolLM2 135M (CPU)') && g.p.nodes.askConsent.innerHTML.includes('185 MB'), g.p.nodes.askConsent.innerHTML);
+      assert.strictEqual(g.tf.loads, 0);
+      click(g.p.nodes.askNo);
+      await tick();
+      assert.strictEqual(g.tf.loads, 0);
+      assert.ok(g.p.nodes.askTier.innerHTML.includes('verse search') && !g.p.nodes.askTier.innerHTML.includes('askEnableWasm'), 'declining the CPU offer leaves verse search');
+    }
+    {
+      const g = await openCpuPage({ gpuHooks: { loadError: true } });
+      click(g.p.nodes.askEnable);
+      click(g.p.nodes.askYes);
+      await tick();
+      click(g.p.nodes.askEnableWasm);
+      g.p.nodes.askYes.disabled = false; // the mock reuses the button node; a real page rebuilds it
+      click(g.p.nodes.askYes);
+      await tick();
+      assert.strictEqual(g.tf.loads, 1);
+      assert.ok(g.p.nodes.askTier.innerHTML.includes('On-device AI ready'), g.p.nodes.askTier.innerHTML);
+    }
+    // WebGPU missing at load time (adapter lost): treated as a failure, CPU offered.
+    {
+      const g = await openCpuPage({});
+      g.w.navigator.gpu = { requestAdapter: async () => null };
+      click(g.p.nodes.askEnable);
+      click(g.p.nodes.askYes);
+      await tick();
+      assert.strictEqual(g.rt.loads, 0);
+      assert.ok(g.p.nodes.askEnableWasm, g.p.nodes.askTier.innerHTML);
+    }
+    // Canceling the WebGPU download does not push the CPU download.
+    {
+      const g = await openCpuPage({ gpuHooks: { hangLoad: true } });
+      click(g.p.nodes.askEnable);
+      click(g.p.nodes.askYes);
+      await tick();
+      click(g.p.nodes.askCancel);
+      await tick();
+      assert.ok(g.p.nodes.askStatus.textContent.includes('Download canceled'));
+      assert.ok(!g.p.nodes.askTier.innerHTML.includes('askEnableWasm'), 'no CPU offer after the reader canceled');
+      g.rt.finishLoad && g.rt.finishLoad();
+    }
+    // WebGPU failure on a device without WebAssembly: plain search-only fallback.
+    {
+      const g = await openCpuPage({ gpuHooks: { loadError: true }, wasm: false });
+      click(g.p.nodes.askEnable);
+      click(g.p.nodes.askYes);
+      await tick();
+      assert.ok(g.p.nodes.askTier.innerHTML.includes('verse search') && !g.p.nodes.askTier.innerHTML.includes('askEnableWasm'), g.p.nodes.askTier.innerHTML);
     }
   }
 

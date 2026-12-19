@@ -7,7 +7,13 @@
    After the same consent, a WebGPU device can load Qwen3 4B / 1.7B / 0.6B with WebLLM
    (js/vendor/web-llm.js, loaded from this site only then); the model files come from
    Hugging Face (mlc-ai) and the compiled model library from raw.githubusercontent.com (mlc-ai).
-   That model is also only checked with the fixed smoke prompt. The WASM tier is detected only. */
+   That model is also only checked with the fixed smoke prompt.
+   b2c: when WebGPU is missing, or the WebGPU load fails (not when the reader cancels it),
+   the reader can agree to a separate consent showing the download size and load a small
+   CPU model (SmolLM2 135M, 4-bit ONNX) through WebAssembly with transformers.js and
+   ONNX Runtime Web (js/vendor/, loaded from this site only then); the model files come
+   from Hugging Face. It is also only checked with the fixed smoke prompt. If WebAssembly
+   is missing or the CPU load fails, Ask and Prayer use verse search and Scripture prayer. */
 (function (root, factory) {
   var api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
@@ -28,7 +34,7 @@
     qwen4b: { id: 'qwen4b', name: 'Qwen3 4B', engine: 'WebGPU', mb: 2300, size: 'about 2.3 GB' },
     qwen17b: { id: 'qwen17b', name: 'Qwen3 1.7B', engine: 'WebGPU', mb: 1000, size: 'about 1 GB' },
     qwen06b: { id: 'qwen06b', name: 'Qwen3 0.6B', engine: 'WebGPU', mb: 450, size: 'about 450 MB' },
-    wasm: { id: 'wasm', name: 'Qwen3 0.6B (CPU)', engine: 'WebAssembly', mb: 600, size: 'about 600 MB' },
+    wasm: { id: 'wasm', name: 'SmolLM2 135M (CPU)', engine: 'WebAssembly', mb: 200, size: 'about 200 MB (a 185 MB model plus a 15 MB runtime from this site)' },
     search: { id: 'search', name: 'Verse search only', engine: 'none', mb: 0, size: 'no download' },
   };
 
@@ -219,7 +225,7 @@
         if (pick) return tier(pick, { f16: !!(adapter.features && adapter.features.has && adapter.features.has('shader-f16')) });
       }
     }
-    if (env.WebAssembly && typeof env.WebAssembly.instantiate === 'function' && (!mem || mem >= 4)) return tier('wasm');
+    if (wasmTierOk(env)) return tier('wasm');
     return tier('search');
   }
 
@@ -396,6 +402,161 @@
     return { ok: true, fallback: false, reason: '', modelId: modelId, reply: reply.trim(), engine: engine };
   }
 
+  // ----- b2c: WebAssembly CPU fallback (transformers.js + ONNX Runtime Web), loaded only after consent -----
+  // Small CPU model: SmolLM2 135M Instruct, 4-bit ONNX (q4), about 185 MB of model files from Hugging Face.
+  var WASM_MODEL = 'HuggingFaceTB/SmolLM2-135M-Instruct';
+  var WASM_DTYPE = 'q4';
+  // The runtime is fetched from this site only: transformers.js 4.3.2 and ONNX Runtime Web 1.31 (about 15 MB).
+  var TRANSFORMERS_PATH = 'js/vendor/transformers.min.js';
+  var ORT_WASM_MJS = 'js/vendor/ort-wasm-simd-threaded.mjs';
+  var ORT_WASM_BIN = 'js/vendor/ort-wasm-simd-threaded.wasm';
+
+  function wasmSupported(WA) {
+    return !!(WA && typeof WA.instantiate === 'function');
+  }
+
+  // A smaller CPU model fits in less memory than the old 600 MB tier, so 2 GB devices may use it.
+  function wasmTierOk(env) {
+    var mem = +env.deviceMemory || 0;
+    return wasmSupported(env.WebAssembly) && (!mem || mem >= 2);
+  }
+
+  function loadTransformers(doc) {
+    var base = (doc && doc.baseURI) || '/';
+    return import(new URL(TRANSFORMERS_PATH, base).href);
+  }
+
+  function wasmFallbackText(reason) {
+    if (reason === 'aborted') return 'Download canceled. Ask and Prayer use verse search.';
+    return 'The on-device AI helper could not start on this device, so Ask and Prayer use verse search. Nothing you type leaves this device.';
+  }
+
+  function disposeGenerator(gen) {
+    if (!gen || typeof gen.dispose !== 'function') return;
+    try { Promise.resolve(gen.dispose()).catch(function () {}); } catch (e) { /* already gone */ }
+  }
+
+  // WebLLM's untilAborted unloads engines; this one disposes transformers.js pipelines instead.
+  function untilAbortedGen(promise, signal) {
+    if (!signal) return promise;
+    return new Promise(function (resolve, reject) {
+      var onAbort = function () {
+        promise.then(disposeGenerator, function () {});
+        var err = new Error('aborted');
+        err.name = 'AbortError';
+        reject(err);
+      };
+      if (signal.aborted) { onAbort(); return; }
+      signal.addEventListener('abort', onAbort, { once: true });
+      promise.then(resolve, reject);
+    });
+  }
+
+  // Combine per-file download reports into one 0..1 value.
+  function wasmProgressTracker(onProgress) {
+    var files = {};
+    return function (p) {
+      if (!p || typeof p !== 'object' || !p.file) return;
+      var f = files[p.file] || (files[p.file] = { loaded: 0, total: 0 });
+      if (p.status === 'progress') {
+        if (+p.total > 0) f.total = +p.total;
+        if (+p.loaded >= 0) f.loaded = +p.loaded;
+      } else if (p.status === 'done') {
+        if (f.total > 0) f.loaded = f.total;
+        else if (f.loaded > 0) f.total = f.loaded;
+      }
+      var loaded = 0;
+      var total = 0;
+      Object.keys(files).forEach(function (k) {
+        if (files[k].total > 0) { loaded += Math.min(files[k].loaded, files[k].total); total += files[k].total; }
+      });
+      if (total > 0 && typeof onProgress === 'function') {
+        try { onProgress(clampProgress(loaded / total)); } catch (e) { /* a display error must not stop the load */ }
+      }
+    };
+  }
+
+  function wasmReplyText(out) {
+    var g = out && out[0] && out[0].generated_text;
+    if (typeof g === 'string') return g;
+    if (Array.isArray(g) && g.length) {
+      var last = g[g.length - 1];
+      if (typeof last === 'string') return last;
+      if (last && typeof last.content === 'string') return last.content;
+    }
+    return '';
+  }
+
+  // Load the small CPU model on this device and run only the fixed smoke prompt.
+  // env: { WebAssembly, baseURI, loadRuntime(), signal, onProgress(loaded 0..1) }. Never receives reader text.
+  async function prepareWasmModel(env) {
+    env = env || {};
+    var signal = env.signal;
+    function stopped(gen) {
+      disposeGenerator(gen);
+      return { ok: false, fallback: true, reason: 'aborted' };
+    }
+    function failed(reason, gen) {
+      disposeGenerator(gen);
+      return { ok: false, fallback: true, reason: reason };
+    }
+    if (signal && signal.aborted) return stopped();
+    if (!wasmSupported(env.WebAssembly)) return failed('no-wasm');
+    var T;
+    try { T = await untilAbortedGen(Promise.resolve().then(function () { return env.loadRuntime(); }), signal); } catch (e1) {
+      return signal && signal.aborted ? stopped() : failed('runtime-failed');
+    }
+    if (!T || typeof T.pipeline !== 'function' || !T.env) return failed('runtime-failed');
+    if (signal && signal.aborted) return stopped();
+    var base = env.baseURI || '/';
+    try {
+      // Model files come only from Hugging Face. The ONNX Runtime files come only from this site,
+      // never from the default CDN. The WASM cache is off because it loads the runtime through a
+      // blob: URL, which ask.html's security policy does not allow.
+      T.env.allowLocalModels = false;
+      T.env.allowRemoteModels = true;
+      T.env.useBrowserCache = true;
+      T.env.useWasmCache = false;
+      var wasmEnv = T.env.backends && T.env.backends.onnx && T.env.backends.onnx.wasm;
+      if (!wasmEnv) return failed('runtime-failed');
+      wasmEnv.wasmPaths = {
+        mjs: new URL(ORT_WASM_MJS, base).href,
+        wasm: new URL(ORT_WASM_BIN, base).href,
+      };
+      wasmEnv.numThreads = 1;
+      wasmEnv.proxy = false;
+    } catch (e2) {
+      return failed('runtime-failed');
+    }
+    var track = wasmProgressTracker(env.onProgress);
+    var gen;
+    try {
+      gen = await untilAbortedGen(Promise.resolve().then(function () {
+        return T.pipeline('text-generation', WASM_MODEL, {
+          device: 'wasm',
+          dtype: WASM_DTYPE,
+          progress_callback: function (p) { if (!(signal && signal.aborted)) track(p); },
+        });
+      }), signal);
+    } catch (e3) {
+      return signal && signal.aborted ? stopped() : failed('load-failed');
+    }
+    if (signal && signal.aborted) return stopped(gen);
+    if (typeof gen !== 'function') return failed('load-failed', gen);
+    var reply;
+    try {
+      var out = await untilAbortedGen(Promise.resolve().then(function () {
+        return gen([{ role: 'user', content: SMOKE_PROMPT }], { max_new_tokens: 8, do_sample: false });
+      }), signal);
+      reply = wasmReplyText(out);
+    } catch (e4) {
+      return signal && signal.aborted ? stopped() : failed('smoke-failed', gen);
+    }
+    if (signal && signal.aborted) return stopped(gen);
+    if (typeof reply !== 'string' || !reply.trim()) return failed('empty', gen);
+    return { ok: true, fallback: false, reason: '', modelId: WASM_MODEL, reply: reply.trim(), generator: gen };
+  }
+
   // ----- Browser page -----
   function start(win, doc) {
     var $ = function (s) { return doc.querySelector(s); };
@@ -413,6 +574,13 @@
     var qwenEngine = null;
     var qwenReason = '';
     var qwenPct = -1;
+    var wasmPhase = '';
+    var wasmAbort = null;
+    var wasmGen = null;
+    var wasmReason = '';
+    var wasmPct = -1;
+    var wasmOffered = false; // the CPU option is offered after a WebGPU failure
+    var wasmDeclined = false;
 
     function status(t) { $('#askStatus').textContent = t; }
 
@@ -500,13 +668,30 @@
     }
 
     function showTier() {
-      if (nanoState === 'starting' || qwenPhase === 'working') return;
+      if (nanoState === 'starting' || qwenPhase === 'working' || wasmPhase === 'working') return;
       var t = detected;
       var box = $('#askTier');
       if (!t) return;
       var qwen = isQwenTier(t.id);
+      var offer = wasmOffered && !wasmDeclined;
+      // b2c: the CPU (WebAssembly) model, chosen directly or offered after a WebGPU failure.
+      if (wasmPhase) {
+        var wl;
+        if (wasmPhase === 'ready') {
+          wl = '<p class="ask-note"><strong>On-device AI ready.</strong> The CPU model stays on this device. In this preview, Ask and Prayer still use verse search.</p>';
+        } else if (wasmPhase === 'canceled') {
+          wl = '<p class="ask-note">' + esc(wasmFallbackText('aborted')) + '</p><p><button class="btn" type="button" id="askEnableWasm">Try the CPU model…</button></p>';
+        } else {
+          wl = '<p>' + esc(wasmFallbackText(wasmReason)) + '</p>';
+        }
+        box.innerHTML = wl;
+        bindWasmOffer();
+        focusTier();
+        return;
+      }
       if (qwen && qwenPhase === 'fallback') {
-        box.innerHTML = '<p>' + esc(qwenFallbackText(qwenReason)) + '</p>';
+        box.innerHTML = '<p>' + esc(qwenFallbackText(qwenReason)) + '</p>' + (offer ? wasmOfferHtml() : '');
+        if (offer) bindWasmOffer();
         focusTier();
         return;
       }
@@ -530,12 +715,13 @@
       var line = '<p>This device could run <strong>' + esc(t.name) + '</strong> (' + esc(t.engine) + '). Download: ' + esc(t.size) + '.</p>';
       if (qwen && qwenPhase === 'ready') line += '<p class="ask-note"><strong>On-device AI ready.</strong> It stays on this device. In this preview, Ask and Prayer still use verse search.</p>';
       else if (qwen && qwenPhase === 'canceled') line += '<p class="ask-note">' + esc(qwenFallbackText('aborted')) + '</p><p><button class="btn" type="button" id="askEnable">Use on-device AI…</button></p>';
+      else if (t.id === 'wasm' && consent === 'no') line += '<p class="ask-note">No problem. Nothing was downloaded. Ask and Prayer use verse search.</p>';
       else if (consent === 'yes') line += '<p class="ask-note">Thank you. The on-device model is not switched on in this preview yet, so nothing was downloaded. Answers use verse search for now.</p>';
       else if (consent === 'no') line += '<p class="ask-note">No problem. Nothing was downloaded. Ask and Prayer use verse search.</p>';
       else line += '<p><button class="btn" type="button" id="askEnable">Use on-device AI…</button></p>';
       box.innerHTML = line;
       var b = $('#askEnable');
-      if (b) b.addEventListener('click', openConsent);
+      if (b) b.addEventListener('click', function () { openConsent(); });
     }
 
     function finishNano(result) {
@@ -568,6 +754,8 @@
       qwenPhase = phase;
       qwenReason = reason || '';
       qwenAbort = null;
+      // b2c: a failed WebGPU load (not a cancel) can offer the CPU model, with its own consent.
+      if (phase === 'fallback' && wasmCpuAvailable()) wasmOffered = true;
       if (phase === 'ready') status('On-device AI ready.');
       else if (phase === 'canceled' || phase === 'fallback') status(qwenFallbackText(phase === 'canceled' ? 'aborted' : reason));
       else status('');
@@ -681,8 +869,108 @@
       handle.done.then(finishNano, function () { finishNano({ ok: false, reason: 'failed' }); });
     }
 
-    function openConsent() {
-      var t = detected;
+    function wasmCpuAvailable() {
+      var nav = win.navigator || {};
+      return wasmTierOk({ WebAssembly: win.WebAssembly, deviceMemory: nav.deviceMemory });
+    }
+
+    function wasmOfferHtml() {
+      var w = TIERS.wasm;
+      return '<p class="ask-note">You can try a smaller on-device model that runs on this device’s processor instead: <strong>' +
+        esc(w.name) + '</strong> (' + esc(w.engine) + '). Download: ' + esc(w.size) + '.</p>' +
+        '<p><button class="btn" type="button" id="askEnableWasm">Try the CPU model…</button></p>';
+    }
+
+    function bindWasmOffer() {
+      var b = $('#askEnableWasm');
+      if (b) b.addEventListener('click', function () { openConsent(tier('wasm')); });
+    }
+
+    function endWasm(phase, reason) {
+      wasmPhase = phase;
+      wasmReason = reason || '';
+      wasmAbort = null;
+      if (phase === 'ready') status('On-device AI ready.');
+      else if (phase === 'canceled' || phase === 'fallback') status(wasmFallbackText(phase === 'canceled' ? 'aborted' : reason));
+      else status('');
+      showTier();
+      var box = $('#askTier');
+      if (box && phase && box.setAttribute) {
+        box.setAttribute('tabindex', '-1');
+        if (box.focus) box.focus();
+      }
+    }
+
+    function showWasmProgress(loaded) {
+      if (wasmPhase !== 'working') return;
+      var pct = Math.round(loaded * 100);
+      var bar = $('#askProgress');
+      var work = $('#askWork');
+      if (bar) {
+        bar.hidden = false;
+        bar.value = loaded;
+        bar.textContent = pct + '%';
+      }
+      var label = pct >= 100 ? 'Finishing the on-device model…' : 'Downloading the on-device model… ' + pct + '%';
+      if (work) work.textContent = label;
+      if (pct !== 100 && wasmPct >= 0 && pct - wasmPct < 5) return;
+      wasmPct = pct;
+      status(label);
+    }
+
+    // Called only from the consent "Download" button, and only for the CPU (WebAssembly) tier.
+    function startWasm() {
+      if (wasmPhase === 'working') return;
+      disposeGenerator(wasmGen);
+      wasmGen = null;
+      var controller;
+      try { controller = new win.AbortController(); } catch (e) {
+        endWasm('fallback', 'unsupported');
+        return;
+      }
+      wasmAbort = controller;
+      wasmPhase = 'working';
+      wasmPct = -1;
+      $('#askTier').innerHTML = '<p id="askWork">Downloading the on-device model… 0%</p>' +
+        '<progress class="ask-progress" id="askProgress" max="1" value="0" aria-labelledby="askWork">0%</progress>' +
+        '<p class="ask-actions"><button class="btn ghost" type="button" id="askCancel">Cancel</button></p>';
+      $('#askCancel').addEventListener('click', function () {
+        if (wasmAbort) wasmAbort.abort();
+        status('Canceling the download…');
+      });
+      $('#askCancel').focus();
+      status('Downloading the on-device model… 0%');
+      prepareWasmModel({
+        WebAssembly: win.WebAssembly,
+        baseURI: doc.baseURI,
+        loadRuntime: function () { return typeof win.clayJarLoadTransformers === 'function' ? win.clayJarLoadTransformers() : loadTransformers(doc); },
+        signal: controller.signal,
+        onProgress: showWasmProgress,
+      }).then(function (result) {
+        if (wasmAbort !== controller) return;
+        if (controller.signal.aborted || (result && result.reason === 'aborted')) {
+          disposeGenerator(result && result.generator);
+          wasmGen = null;
+          endWasm('canceled', 'aborted');
+          return;
+        }
+        if (result && result.ok) {
+          wasmGen = result.generator;
+          endWasm('ready');
+          return;
+        }
+        wasmGen = null;
+        endWasm('fallback', result && result.reason);
+      }).catch(function () {
+        if (wasmAbort !== controller) return;
+        wasmGen = null;
+        endWasm(controller.signal.aborted ? 'canceled' : 'fallback');
+      });
+    }
+
+    // t is the CPU tier when the reader chose "Try the CPU model…"; otherwise the detected tier.
+    function openConsent(t) {
+      t = t && t.id === 'wasm' ? t : detected;
       var box = $('#askConsent');
       box.innerHTML = '<h2 id="askConsentTitle">Download the AI helper?</h2>' +
         '<p>' + esc(t.name) + ' runs on this device. ' + (t.ready ? 'It is already on this device.' : 'It needs a one-time download of ' + esc(t.size) + '. Wi-Fi is recommended.') + '</p>' +
@@ -695,12 +983,19 @@
         this.disabled = true;
         consent = 'yes';
         box.hidden = true;
+        if (t.id === 'wasm') { startWasm(); return; }
         if (detected && detected.id === 'nano') { armNano(); return; }
         if (detected && isQwenTier(detected.id)) { startQwen(); return; }
         showTier();
       });
-      $('#askNo').addEventListener('click', function () { consent = 'no'; box.hidden = true; showTier(); });
+      $('#askNo').addEventListener('click', function () {
+        box.hidden = true;
+        if (t.id === 'wasm' && wasmOffered) { wasmDeclined = true; showTier(); return; }
+        consent = 'no';
+        showTier();
+      });
     }
+
 
     function setMode(m) {
       mode = m;
@@ -736,6 +1031,13 @@
     isQwenTier: isQwenTier,
     qwenModelId: qwenModelId,
     prepareQwenEngine: prepareQwenEngine,
+    prepareWasmModel: prepareWasmModel,
+    wasmSupported: wasmSupported,
+    wasmTierOk: wasmTierOk,
+    wasmFallbackText: wasmFallbackText,
+    wasmProgressTracker: wasmProgressTracker,
+    WASM_MODEL: WASM_MODEL,
+    TRANSFORMERS_PATH: TRANSFORMERS_PATH,
     qwenFallbackText: qwenFallbackText,
     WEBLLM_PATH: WEBLLM_PATH,
     nanoStatusMessage: nanoStatusMessage,
