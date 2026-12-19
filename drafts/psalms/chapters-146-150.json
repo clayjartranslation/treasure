@@ -1,0 +1,401 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "ot",
+ "sourceNote": "Psalms reader 146–150: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. Raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2; Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. All 59 Hebrew records map to 59 stable numbered reader verses: no separate source titles and no Selah. Each of Psalms 146–150 opens and closes with numbered Praise Yah; Psalm 150:6 has a separate initial call to all that breathes in addition to the final Praise Yah. Psalm 150 retains the named instruments, dancing, and the two descriptions of cymbals. No additional psalm is inserted. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "146:1–10",
+    "reader": "146:1–10",
+    "verseOffset": 0
+   },
+   {
+    "source": "147:1–20",
+    "reader": "147:1–20",
+    "verseOffset": 0
+   },
+   {
+    "source": "148:1–14",
+    "reader": "148:1–14",
+    "verseOffset": 0
+   },
+   {
+    "source": "149:1–9",
+    "reader": "149:1–9",
+    "verseOffset": 0
+   },
+   {
+    "source": "150:1–6",
+    "reader": "150:1–6",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 146,
+   "paras": [
+    1,
+    3,
+    5,
+    10
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Praise Yah!\nMy soul, praise Yahweh!"
+    },
+    {
+     "v": 2,
+     "text": "I will praise Yahweh all my life;\nI will sing to my God as long as I draw breath."
+    },
+    {
+     "v": 3,
+     "text": "Do not put your trust in nobles,\nin a mortal who cannot bring deliverance."
+    },
+    {
+     "v": 4,
+     "text": "His breath goes out; he returns to his soil.\nThat very day his plans come to nothing.{a}"
+    },
+    {
+     "v": 5,
+     "text": "How fortunate is the one whose help is the God of Jacob,\nwhose hope rests on Yahweh their God,"
+    },
+    {
+     "v": 6,
+     "text": "who made heaven and earth,\nthe sea and everything in them,\nand who keeps faith forever."
+    },
+    {
+     "v": 7,
+     "text": "He secures justice for the oppressed\nand gives bread to the hungry.\nYahweh releases prisoners."
+    },
+    {
+     "v": 8,
+     "text": "Yahweh opens the eyes of the blind.\nYahweh straightens those who are bowed down.\nYahweh loves the righteous."
+    },
+    {
+     "v": 9,
+     "text": "Yahweh guards those living as foreigners.\nHe sustains the orphan and widow,\nbut he frustrates the path of the wicked."
+    },
+    {
+     "v": 10,
+     "text": "Yahweh will reign forever,\nyour God, Zion, through every generation.\nPraise Yah!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "146:4",
+     "text": "The Hebrew noun occurs only here and is usually understood as plans or intentions. ‘Breath’ is the same term that can also mean wind or spirit."
+    }
+   ],
+   "subheads": {
+    "1": "Praise Yahweh, My Soul",
+    "3": "Do Not Trust Princes",
+    "5": "Happy Are Those Who Hope in Yahweh",
+    "10": "Yahweh Will Rule Forever"
+   }
+  },
+  {
+   "n": 147,
+   "paras": [
+    1,
+    7,
+    12,
+    19
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Praise Yah!\nIt is good to make music to our God;\npraise is pleasant and fitting."
+    },
+    {
+     "v": 2,
+     "text": "Yahweh rebuilds Jerusalem;\nhe gathers Israel’s scattered people."
+    },
+    {
+     "v": 3,
+     "text": "He heals the brokenhearted\nand bandages their wounds."
+    },
+    {
+     "v": 4,
+     "text": "He sets the number of the stars;\nhe calls them all by name."
+    },
+    {
+     "v": 5,
+     "text": "Our Lord is great and mighty in power;\nhis understanding is beyond measure."
+    },
+    {
+     "v": 6,
+     "text": "Yahweh lifts up the humble\nand brings the wicked down to the ground."
+    },
+    {
+     "v": 7,
+     "text": "Respond to Yahweh with thanksgiving;\nmake music to our God with the lyre."
+    },
+    {
+     "v": 8,
+     "text": "He covers the sky with clouds,\nprovides rain for the earth\nand makes grass grow on the mountains."
+    },
+    {
+     "v": 9,
+     "text": "He gives the animals their food,\nand the young ravens theirs when they call."
+    },
+    {
+     "v": 10,
+     "text": "He takes no pleasure in the strength of the horse\nor delight in the legs of a man."
+    },
+    {
+     "v": 11,
+     "text": "Yahweh delights in those who fear him,\nthose who hope in his steadfast love."
+    },
+    {
+     "v": 12,
+     "text": "Jerusalem, acclaim Yahweh!\nZion, praise your God!"
+    },
+    {
+     "v": 13,
+     "text": "He has made the bars of your gates strong\nand blessed your children within you."
+    },
+    {
+     "v": 14,
+     "text": "He makes your borders peaceful\nand fills you with the finest wheat."
+    },
+    {
+     "v": 15,
+     "text": "He sends his command to earth;\nhis word runs swiftly."
+    },
+    {
+     "v": 16,
+     "text": "He gives snow like wool\nand scatters frost like ashes."
+    },
+    {
+     "v": 17,
+     "text": "He throws down his ice like crumbs;\nwho can stand before his cold?{a}"
+    },
+    {
+     "v": 18,
+     "text": "He sends out his word and melts them;\nhe makes his wind blow, and the waters flow."
+    },
+    {
+     "v": 19,
+     "text": "He declares his word to Jacob,\nhis statutes and judgments to Israel."
+    },
+    {
+     "v": 20,
+     "text": "He has not done this for any other nation;\nthey have not known his judgments.\nPraise Yah!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "147:17",
+     "text": "The Hebrew compares the ice to broken bits or morsels. The poem does not specify hail here."
+    }
+   ],
+   "subheads": {
+    "1": "Sing Praises to Our God",
+    "7": "He Cares for the Earth",
+    "12": "Praise Yahweh, Jerusalem",
+    "19": "His Word to Israel"
+   }
+  },
+  {
+   "n": 148,
+   "paras": [
+    1,
+    5,
+    7,
+    13
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Praise Yah!\nPraise Yahweh from the heavens;\npraise him in the heights!"
+    },
+    {
+     "v": 2,
+     "text": "Praise him, all his messengers;\npraise him, all his hosts!"
+    },
+    {
+     "v": 3,
+     "text": "Praise him, sun and moon;\npraise him, all shining stars!"
+    },
+    {
+     "v": 4,
+     "text": "Praise him, highest heavens,\nand you waters above the heavens!"
+    },
+    {
+     "v": 5,
+     "text": "Let them praise Yahweh’s name,\nfor he gave the command and they were created."
+    },
+    {
+     "v": 6,
+     "text": "He established them forever and ever;\nhe set a decree that will not pass away.{a}"
+    },
+    {
+     "v": 7,
+     "text": "Praise Yahweh from the earth,\nyou great sea creatures and all depths,{b}"
+    },
+    {
+     "v": 8,
+     "text": "fire and hail, snow and mist,\nstorm wind that carries out his word,"
+    },
+    {
+     "v": 9,
+     "text": "mountains and all hills,\nfruit trees and all cedars,"
+    },
+    {
+     "v": 10,
+     "text": "wild animals and all livestock,\ncreeping creatures and birds on the wing,"
+    },
+    {
+     "v": 11,
+     "text": "kings of the earth and all peoples,\nprinces and all rulers of the earth,"
+    },
+    {
+     "v": 12,
+     "text": "young men and young women,\nthe old together with the young."
+    },
+    {
+     "v": 13,
+     "text": "Let them praise Yahweh’s name, for his name alone is exalted;\nhis majesty is above earth and heaven."
+    },
+    {
+     "v": 14,
+     "text": "He has lifted up a horn for his people,\nbringing praise to all his faithful ones,\nto Israel, the people close to him.{c}\nPraise Yah!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "148:6",
+     "text": "The final singular verb can be heard as the decree not passing away or as a boundary not being crossed. The decree is the subject in this rendering."
+    },
+    {
+     "m": "b",
+     "ref": "148:7",
+     "text": "The Hebrew can evoke great sea creatures or sea monsters. It is paired with ‘all depths’ and does not specify a species."
+    },
+    {
+     "m": "c",
+     "ref": "148:14",
+     "text": "A lifted horn is a concrete image of increased strength or honor. The Hebrew can connect ‘praise’ with the people receiving honor or with the faithful giving God praise."
+    }
+   ],
+   "subheads": {
+    "1": "Praise from the Heavens",
+    "7": "Praise from the Earth",
+    "13": "Let Them Praise Yahweh’s Name"
+   }
+  },
+  {
+   "n": 149,
+   "paras": [
+    1,
+    4
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Praise Yah!\nSing a new song to Yahweh;\nsing his praise in the assembly of the faithful."
+    },
+    {
+     "v": 2,
+     "text": "Let Israel rejoice in its Maker;\nlet Zion’s children exult in their King."
+    },
+    {
+     "v": 3,
+     "text": "Let them praise his name with dancing\nand make music to him with tambourine and lyre."
+    },
+    {
+     "v": 4,
+     "text": "Yahweh takes pleasure in his people;\nhe adorns the humble with deliverance."
+    },
+    {
+     "v": 5,
+     "text": "Let his faithful ones exult in honor;\nlet them shout for joy on their beds."
+    },
+    {
+     "v": 6,
+     "text": "Let the high praises of God be in their throats\nand a double-edged sword in their hands,"
+    },
+    {
+     "v": 7,
+     "text": "to execute vengeance on the nations\nand rebuke the peoples,"
+    },
+    {
+     "v": 8,
+     "text": "to bind their kings with chains\nand their nobles with iron restraints,"
+    },
+    {
+     "v": 9,
+     "text": "to carry out the judgment written against them.\nThis is an honor for all his faithful ones.{a}\nPraise Yah!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "149:9",
+     "text": "The Hebrew calls this a ‘written judgment’ but does not name its document or specify an occasion."
+    }
+   ],
+   "subheads": {
+    "1": "Sing a New Song",
+    "4": "Yahweh Takes Joy in His People"
+   }
+  },
+  {
+   "n": 150,
+   "paras": [
+    1,
+    3,
+    6
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Praise Yah!\nPraise God in his sanctuary;\npraise him in the expanse of his strength!{a}"
+    },
+    {
+     "v": 2,
+     "text": "Praise him for his mighty deeds;\npraise him as his immense greatness deserves!"
+    },
+    {
+     "v": 3,
+     "text": "Praise him with the blast of the ram’s horn;\npraise him with harp and lyre!"
+    },
+    {
+     "v": 4,
+     "text": "Praise him with tambourine and dance;\npraise him with strings and pipe!{b}"
+    },
+    {
+     "v": 5,
+     "text": "Praise him with ringing cymbals;\npraise him with resounding cymbals!"
+    },
+    {
+     "v": 6,
+     "text": "Let everything that breathes praise Yah!\nPraise Yah!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "150:1",
+     "text": "‘His sanctuary’ can evoke God’s holy place on earth or in heaven; the next line names the expanse associated with his power."
+    },
+    {
+     "m": "b",
+     "ref": "150:4",
+     "text": "The ancient instrument names are not exact matches for modern instruments. This rendering distinguishes the horn, harp, lyre, frame-drum-like tambourine, strings, pipe and cymbals, while retaining dancing separately."
+    }
+   ],
+   "subheads": {
+    "1": "Praise Him",
+    "6": "Let Everything Praise Yah"
+   }
+  }
+ ]
+}
