@@ -1,0 +1,536 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "ot",
+ "sourceNote": "Psalms reader 141–145: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. Raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2; Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. 66 WLC records map to 65 numbered verses and five separate source titles. WLC 142:1 stands alone as the title and WLC 142:2–8 corresponds to reader 142:1–7. WLC 141:1 and 143:1–145:1 split into title and reader verse 1. Selah remains at 143:6. Psalm 145 follows the pinned WLC acrostic without a Nun line and without adding verse text or numbers. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "141:1",
+    "sourcePart": 1,
+    "reader": "141:intro",
+    "field": "title",
+    "position": "before reader 141:1"
+   },
+   {
+    "source": "141:1",
+    "sourcePart": 2,
+    "reader": "141:1"
+   },
+   {
+    "source": "141:2–10",
+    "reader": "141:2–10",
+    "verseOffset": 0
+   },
+   {
+    "source": "142:1",
+    "reader": "142:intro",
+    "field": "title",
+    "position": "before reader 142:1"
+   },
+   {
+    "source": "142:2–8",
+    "reader": "142:1–7",
+    "verseOffset": -1
+   },
+   {
+    "source": "143:1",
+    "sourcePart": 1,
+    "reader": "143:intro",
+    "field": "title",
+    "position": "before reader 143:1"
+   },
+   {
+    "source": "143:1",
+    "sourcePart": 2,
+    "reader": "143:1"
+   },
+   {
+    "source": "143:2–12",
+    "reader": "143:2–12",
+    "verseOffset": 0
+   },
+   {
+    "source": "144:1",
+    "sourcePart": 1,
+    "reader": "144:intro",
+    "field": "title",
+    "position": "before reader 144:1"
+   },
+   {
+    "source": "144:1",
+    "sourcePart": 2,
+    "reader": "144:1"
+   },
+   {
+    "source": "144:2–15",
+    "reader": "144:2–15",
+    "verseOffset": 0
+   },
+   {
+    "source": "145:1",
+    "sourcePart": 1,
+    "reader": "145:intro",
+    "field": "title",
+    "position": "before reader 145:1"
+   },
+   {
+    "source": "145:1",
+    "sourcePart": 2,
+    "reader": "145:1"
+   },
+   {
+    "source": "145:2–21",
+    "reader": "145:2–21",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 141,
+   "paras": [
+    1,
+    3,
+    5,
+    8
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh, I call to you; hurry to me!\nListen to my voice when I call to you."
+    },
+    {
+     "v": 2,
+     "text": "May my prayer be set before you like incense,\nand my raised hands like the evening offering."
+    },
+    {
+     "v": 3,
+     "text": "Post a guard over my mouth, Yahweh;\nwatch the door of my lips."
+    },
+    {
+     "v": 4,
+     "text": "Do not let my heart turn to anything evil,\nto do wicked deeds with those who practice wrong;\ndo not let me eat their delicacies."
+    },
+    {
+     "v": 5,
+     "text": "Let a righteous person strike me in kindness and correct me;\nit is oil for the head; let my head not refuse it.\nEven now my prayer is against their evil deeds.{a}"
+    },
+    {
+     "v": 6,
+     "text": "When their judges are thrown down by the rock,\nthey will hear how pleasant my words are.{b}"
+    },
+    {
+     "v": 7,
+     "text": "As when someone plows and splits the earth,\nour bones have been scattered at the mouth of Sheol.{c}"
+    },
+    {
+     "v": 8,
+     "text": "My eyes are on you, Yahweh my Lord.\nIn you I take refuge; do not pour out my life.{d}"
+    },
+    {
+     "v": 9,
+     "text": "Keep me from the snare they have set for me\nand from the traps of those who do wrong."
+    },
+    {
+     "v": 10,
+     "text": "Let the wicked fall into their own nets together,\nwhile I pass through.{e}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "141:5",
+     "text": "The terse Hebrew compares a righteous person’s correction to oil on the head in this reading. The final words can connect the prayer to the evildoers’ deeds or their troubles."
+    },
+    {
+     "m": "b",
+     "ref": "141:6",
+     "text": "The Hebrew describes judges being let go or thrown down by the rock. The connection to the following line and the identity of those who hear are not explicit."
+    },
+    {
+     "m": "c",
+     "ref": "141:7",
+     "text": "The Hebrew has ‘our bones’; the sudden move to the plural is kept. The image likens the scattering to ground broken by plowing."
+    },
+    {
+     "m": "d",
+     "ref": "141:8",
+     "text": "Literally ‘do not pour out my life’; the prayer asks not to be left to die."
+    },
+    {
+     "m": "e",
+     "ref": "141:10",
+     "text": "The Hebrew has a singular possessive, literally ‘his nets’; the sense is the trap turning back on those who set it. The relation of ‘together’ to the clauses is also uncertain."
+    }
+   ],
+   "title": "A psalm of David.",
+   "subheads": {
+    "1": "Come Quickly to Me",
+    "3": "Guard My Mouth",
+    "5": "Let the Good Correct Me",
+    "8": "Keep Me from the Trap"
+   }
+  },
+  {
+   "n": 142,
+   "paras": [
+    1,
+    3,
+    5
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Aloud I cry to Yahweh;\naloud I plead with Yahweh for mercy."
+    },
+    {
+     "v": 2,
+     "text": "I pour out my complaint before him;\nI tell him what is troubling me."
+    },
+    {
+     "v": 3,
+     "text": "When my spirit grows faint within me, you know my path.\nOn the very road I walk,\nthey have hidden a snare for me."
+    },
+    {
+     "v": 4,
+     "text": "Look to my right and see: no one acknowledges me.\nI have lost all refuge;\nno one seeks my welfare.{b}"
+    },
+    {
+     "v": 5,
+     "text": "I cry to you, Yahweh.\nI say, “You are my refuge,\nmy portion in the land of the living.”"
+    },
+    {
+     "v": 6,
+     "text": "Pay attention to my cry, for I have been brought very low.\nRescue me from my pursuers,\nfor they are stronger than I am."
+    },
+    {
+     "v": 7,
+     "text": "Bring me out of confinement so that I may thank your name.\nThe righteous will gather around me,\nbecause you will be good to me.{c}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "142 title",
+     "text": "Maskil is a Hebrew term for a type of psalm, possibly an instructional or skillful composition. The heading says David was in a cave but does not name the cave."
+    },
+    {
+     "m": "b",
+     "ref": "142:4",
+     "text": "The Hebrew begins with apparent imperatives ‘look’ and ‘see,’ without an explicit addressee. The resulting scene is of the speaker without anyone to recognize or protect him."
+    },
+    {
+     "m": "c",
+     "ref": "142:7",
+     "text": "The verb used of the righteous may suggest surrounding or gathering around the speaker; the psalm does not identify the confinement more precisely."
+    }
+   ],
+   "title": "A maskil of David, when he was in the cave. A prayer.{a}",
+   "subheads": {
+    "1": "I Cry Out to Yahweh",
+    "3": "No One Cares for Me",
+    "5": "Bring Me Out of Prison"
+   }
+  },
+  {
+   "n": 143,
+   "paras": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh, hear my prayer;\nlisten to my pleas for mercy.\nAnswer me in your faithfulness, in your righteousness."
+    },
+    {
+     "v": 2,
+     "text": "Do not bring your servant to trial,\nfor no one living is righteous before you."
+    },
+    {
+     "v": 3,
+     "text": "The enemy has pursued my life\nand crushed me to the ground.\nHe has made me live in darkness\nlike those long dead."
+    },
+    {
+     "v": 4,
+     "text": "My spirit grows faint within me;\nmy heart is stunned inside me."
+    },
+    {
+     "v": 5,
+     "text": "I remember days long past;\nI ponder all that you have done\nand reflect on the work of your hands."
+    },
+    {
+     "v": 6,
+     "text": "I spread out my hands to you;\nmy soul is like thirsty ground before you.\nSelah."
+    },
+    {
+     "v": 7,
+     "text": "Hurry to answer me, Yahweh; my spirit is spent.\nDo not hide your face from me,\nor I will be like those going down to the pit."
+    },
+    {
+     "v": 8,
+     "text": "Let me hear of your steadfast love in the morning, for I trust you.\nShow me the road I should take,\nfor I lift up my soul to you."
+    },
+    {
+     "v": 9,
+     "text": "Rescue me from my enemies, Yahweh;\nI have hidden myself with you.{a}"
+    },
+    {
+     "v": 10,
+     "text": "Teach me to do your will, for you are my God.\nMay your good spirit lead me\non level ground."
+    },
+    {
+     "v": 11,
+     "text": "For your name’s sake, Yahweh, keep me alive;\nin your righteousness bring me out of trouble."
+    },
+    {
+     "v": 12,
+     "text": "In your steadfast love cut off my enemies\nand put an end to all who threaten my life,\nfor I am your servant."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "143:9",
+     "text": "The Hebrew verb means cover or conceal; in context the speaker seeks refuge with Yahweh."
+    }
+   ],
+   "title": "A psalm of David.",
+   "subheads": {
+    "1": "Hear My Prayer",
+    "3": "The Enemy Has Crushed Me",
+    "5": "I Remember the Old Days",
+    "7": "Answer Me Quickly",
+    "9": "Teach Me Your Will",
+    "11": "Keep Me Alive"
+   }
+  },
+  {
+   "n": 144,
+   "paras": [
+    1,
+    3,
+    5,
+    9,
+    12
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Blessed be Yahweh, my rock,\nwho trains my hands for combat\nand my fingers for battle."
+    },
+    {
+     "v": 2,
+     "text": "He is my steadfast love and my fortress,\nmy stronghold and my deliverer,\nmy shield, the one in whom I take refuge,\nwho brings my people under me.{a}"
+    },
+    {
+     "v": 3,
+     "text": "Yahweh, what is a human being that you take notice,\na mortal that you give them thought?"
+    },
+    {
+     "v": 4,
+     "text": "A human being is like a breath;\ntheir days are like a shadow passing by."
+    },
+    {
+     "v": 5,
+     "text": "Yahweh, bend the heavens and come down;\ntouch the mountains so they smoke."
+    },
+    {
+     "v": 6,
+     "text": "Flash your lightning and scatter them;\nsend your arrows and throw them into confusion."
+    },
+    {
+     "v": 7,
+     "text": "Reach down your hands from on high;\nsnatch me away and rescue me from the mighty waters,\nfrom the hand of foreigners"
+    },
+    {
+     "v": 8,
+     "text": "whose mouths speak falsehood\nand whose right hand is a hand of deceit.{b}"
+    },
+    {
+     "v": 9,
+     "text": "God, I will sing you a new song;\nI will play for you on a ten-stringed harp."
+    },
+    {
+     "v": 10,
+     "text": "You give victory to kings;\nyou snatch your servant David away from a deadly sword."
+    },
+    {
+     "v": 11,
+     "text": "Snatch me away and rescue me from the hand of foreigners,\nwhose mouths speak falsehood\nand whose right hand is a hand of deceit."
+    },
+    {
+     "v": 12,
+     "text": "May our sons be like plants grown tall in their youth,\nour daughters like corner pillars carved for a palace.{c}"
+    },
+    {
+     "v": 13,
+     "text": "May our storehouses be full, yielding every kind of produce;\nmay our flocks multiply by thousands,\nby tens of thousands in the open places."
+    },
+    {
+     "v": 14,
+     "text": "May our cattle be heavily laden.\nMay there be no breach, no going out\nand no cry of distress in our public squares.{d}"
+    },
+    {
+     "v": 15,
+     "text": "How fortunate are the people for whom it is so!\nHow fortunate are the people whose God is Yahweh!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "144:2",
+     "text": "The pinned Hebrew has the singular ‘my people’ in this line; the similar wording in Psalm 18:47 uses a plural."
+    },
+    {
+     "m": "b",
+     "ref": "144:8",
+     "text": "The right hand is identified with falsehood, possibly with false pledges. The source’s hand image is retained here and in verse 11."
+    },
+    {
+     "m": "c",
+     "ref": "144:12",
+     "text": "The Hebrew connects this description with a relative particle whose reach is unclear. Verses 12–14 are treated here as wishes for the speaker’s community, not as a confident change of speaker."
+    },
+    {
+     "m": "d",
+     "ref": "144:14",
+     "text": "The first phrase may describe cattle under loads or livestock bearing young; the terse ‘no going out’ may refer to no forced departure. The translation leaves its precise occasion open."
+    }
+   ],
+   "title": "Of David.",
+   "subheads": {
+    "1": "Yahweh, My Rock",
+    "3": "What Are People?",
+    "5": "Come Down and Rescue Me",
+    "9": "A New Song",
+    "12": "Happy Are the People Whose God Is Yahweh"
+   }
+  },
+  {
+   "n": 145,
+   "paras": [
+    1,
+    4,
+    8,
+    10,
+    14,
+    17,
+    21
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "I will lift you high, my God the King,\nand bless your name forever and ever."
+    },
+    {
+     "v": 2,
+     "text": "Every day I will bless you\nand praise your name forever and ever."
+    },
+    {
+     "v": 3,
+     "text": "Yahweh is great and most worthy of praise;\nhis greatness cannot be measured."
+    },
+    {
+     "v": 4,
+     "text": "One generation will praise your works to the next\nand tell of your mighty acts."
+    },
+    {
+     "v": 5,
+     "text": "I will reflect on your splendid, majestic glory\nand on the accounts of your wonders."
+    },
+    {
+     "v": 6,
+     "text": "People will speak of the power of your awe-inspiring deeds,\nand I will recount your greatness."
+    },
+    {
+     "v": 7,
+     "text": "They will pour out the memory of your abundant goodness\nand sing for joy over your righteousness."
+    },
+    {
+     "v": 8,
+     "text": "Yahweh is gracious and compassionate,\nslow to anger and great in steadfast love."
+    },
+    {
+     "v": 9,
+     "text": "Yahweh is good to all;\nhis compassion rests on all he has made."
+    },
+    {
+     "v": 10,
+     "text": "All you have made will thank you, Yahweh,\nand your faithful ones will bless you."
+    },
+    {
+     "v": 11,
+     "text": "They will speak of the glory of your kingdom\nand tell of your mighty power,"
+    },
+    {
+     "v": 12,
+     "text": "to make known to humankind his mighty acts\nand the majestic glory of his kingdom.{b}"
+    },
+    {
+     "v": 13,
+     "text": "Your kingdom is a kingdom for all ages,\nand your rule endures through every generation."
+    },
+    {
+     "v": 14,
+     "text": "Yahweh supports all who are falling\nand straightens all who are bowed down."
+    },
+    {
+     "v": 15,
+     "text": "The eyes of all look to you with expectation,\nand you give them their food at the proper time."
+    },
+    {
+     "v": 16,
+     "text": "You open your hand\nand satisfy the desire of every living thing."
+    },
+    {
+     "v": 17,
+     "text": "Yahweh is righteous in all his ways\nand faithful in all he does."
+    },
+    {
+     "v": 18,
+     "text": "Yahweh is near to all who call on him,\nall who call on him in truth."
+    },
+    {
+     "v": 19,
+     "text": "He fulfills the desire of those who fear him;\nhe hears their cry and saves them."
+    },
+    {
+     "v": 20,
+     "text": "Yahweh guards all who love him,\nbut he will destroy all the wicked."
+    },
+    {
+     "v": 21,
+     "text": "My mouth will speak Yahweh’s praise;\nlet all living creatures bless his holy name forever and ever."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "145 title",
+     "text": "This Hebrew alphabetic acrostic lacks a Nun line in the pinned WLC between verses 13 and 14. Some other textual witnesses attest a line there; this edition preserves the WLC sequence without adding a line or changing verse numbers."
+    },
+    {
+     "m": "b",
+     "ref": "145:12",
+     "text": "The Hebrew moves from addressing God as ‘you’ in verse 11 to speaking of ‘his’ might and kingdom here, then back to ‘your’ rule in verse 13. The shift is retained."
+    }
+   ],
+   "title": "A praise song of David.{a}",
+   "subheads": {
+    "1": "I Will Lift You Up",
+    "4": "One Generation to the Next",
+    "8": "Yahweh Is Kind and Merciful",
+    "10": "Your Kingdom Lasts Forever",
+    "14": "Yahweh Lifts the Fallen",
+    "17": "Yahweh Is Near"
+   }
+  }
+ ]
+}
