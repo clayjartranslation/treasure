@@ -2,7 +2,7 @@
  "id": "proverbs",
  "name": "Proverbs",
  "division": "Old Testament",
- "sourceNote": "Proverbs reader 1–5: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Prov.xml. Raw SHA-256 964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161; Git blob c999b67fd1b44bb9474ee9a2b2d66c2453ffdd90. All 140 WLC records map one-to-one to stable numbered reader verses. Proverbs 1:1 remains numbered as the source’s Solomon attribution; no title is added and the existing display headings remain separate. The source workflow for reader chapters 6–31 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Proverbs reader 1–10: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Prov.xml. Raw SHA-256 964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161; Git blob c999b67fd1b44bb9474ee9a2b2d66c2453ffdd90. All 288 WLC records map one-to-one to stable numbered reader verses. Proverbs 1:1 remains numbered as the source’s Solomon attribution; no title is added and the existing display headings remain separate. The collection notice ‘Proverbs of Solomon’ remains inside numbered Proverbs 10:1 and is not a separate display title. The source workflow for reader chapters 11–31 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -29,6 +29,31 @@
    {
     "source": "5:1–23",
     "reader": "5:1–23",
+    "verseOffset": 0
+   },
+   {
+    "source": "6:1–35",
+    "reader": "6:1–35",
+    "verseOffset": 0
+   },
+   {
+    "source": "7:1–27",
+    "reader": "7:1–27",
+    "verseOffset": 0
+   },
+   {
+    "source": "8:1–36",
+    "reader": "8:1–36",
+    "verseOffset": 0
+   },
+   {
+    "source": "9:1–18",
+    "reader": "9:1–18",
+    "verseOffset": 0
+   },
+   {
+    "source": "10:1–32",
+    "reader": "10:1–32",
     "verseOffset": 0
    }
   ]
@@ -789,185 +814,165 @@
    "verses": [
     {
      "v": 1,
-     "text": "My child, you may have promised to pay a neighbor’s debt.\nYou may have shaken hands on a loan for a stranger."
+     "text": "My son, if you pledged yourself for a neighbor,\nif you struck hands in a pledge to a stranger,"
     },
     {
      "v": 2,
-     "text": "If your own words have trapped you,\nand your own lips have caught you,"
+     "text": "you have been snared by what you said,\ncaptured by your own words."
     },
     {
      "v": 3,
-     "text": "here is what to do to get free, my child.\nYou are in your neighbor’s power,\nso go and beg{a} him without stopping."
+     "text": "Do this, then, my son, and get free,\nfor you have come into your neighbor’s power:\ngo, humble yourself, and press your neighbor hard.{a}"
     },
     {
      "v": 4,
-     "text": "Do not let yourself sleep.\nDo not let your eyes close."
+     "text": "Give your eyes no sleep\nand your eyelids no rest."
     },
     {
      "v": 5,
-     "text": "Slip out like a deer escaping a hunter,{b}\nlike a bird getting away from a trapper."
+     "text": "Get free like a gazelle from a grip,\nlike a bird from the hand of a trapper."
     },
     {
      "v": 6,
-     "text": "Lazy person, visit the ants.\nWatch what they do and learn."
+     "text": "Go to the ant, you sluggard;\nwatch how she lives and become wise."
     },
     {
      "v": 7,
-     "text": "They have no chief.\nThey have no boss or ruler."
+     "text": "She has no commander,\nno overseer or ruler,"
     },
     {
      "v": 8,
-     "text": "Still, they store up food in the summer\nand collect their supplies at harvest time.{c}"
+     "text": "yet she prepares her food in summer\nand gathers her provisions at harvest."
     },
     {
      "v": 9,
-     "text": "Lazy person, how long will you stay in bed?\nWhen will you get up?"
+     "text": "How long will you lie there, sluggard?\nWhen will you get up from your sleep?"
     },
     {
      "v": 10,
-     "text": "A short nap, a little rest,\na quick fold of the arms to relax,"
+     "text": "A little sleep, a little dozing,\na little folding of the hands to rest,"
     },
     {
      "v": 11,
-     "text": "and then poverty will arrive like a robber,\nand need will come like a man with a weapon.{d}"
+     "text": "and poverty will come upon you like a traveler,\nyour need like a man with a shield.{b}"
     },
     {
      "v": 12,
-     "text": "A worthless person,{e} a troublemaker,\ngoes around speaking lies."
+     "text": "A scoundrel, a man of wrongdoing,\ngoes about with twisted speech."
     },
     {
      "v": 13,
-     "text": "He winks with one eye, taps with his foot,\nand points with his finger."
+     "text": "He winks with his eyes, signals with his feet,\nand motions with his fingers."
     },
     {
      "v": 14,
-     "text": "His heart is twisted. He is always planning something bad.\nHe keeps starting arguments."
+     "text": "His heart is full of deceit; he is always plotting harm\nand spreading discord."
     },
     {
      "v": 15,
-     "text": "So disaster will hit him without warning.\nHe will be smashed in a moment, and no one can fix him."
+     "text": "That is why disaster will come on him suddenly;\nhe will break in an instant, with no healing."
     },
     {
      "v": 16,
-     "text": "Yahweh hates six things.\nSeven things are disgusting to him:{f}"
+     "text": "There are six things Yahweh hates,\nseven that he abhors:"
     },
     {
      "v": 17,
-     "text": "proud looks, a lying tongue,\nhands that kill innocent people,"
+     "text": "haughty eyes, a lying tongue,\nand hands that spill innocent blood;"
     },
     {
      "v": 18,
-     "text": "a heart that plans evil,\nfeet that hurry to do wrong,"
+     "text": "a heart that plots wrongdoing,\nfeet that hurry to run toward evil;"
     },
     {
      "v": 19,
-     "text": "a witness who tells lies with every breath,\nand anyone who starts fights among family."
+     "text": "a false witness who breathes lies,\nand one who sows discord among brothers."
     },
     {
      "v": 20,
-     "text": "My child, obey the command of your father.\nDo not throw away your mother’s teaching."
+     "text": "My son, keep your father’s commands\nand do not abandon your mother’s instruction."
     },
     {
      "v": 21,
-     "text": "Tie them to your heart for good.\nFasten them around your neck."
+     "text": "Bind them over your heart always;\nfasten them around your neck."
     },
     {
      "v": 22,
-     "text": "As you walk, they will lead you.\nAs you sleep, they will keep guard.\nAt dawn they will talk with you."
+     "text": "When you walk, her instruction will guide you;\nwhen you lie down, it will guard you;\nwhen you wake, it will speak with you.{c}"
     },
     {
      "v": 23,
-     "text": "The command is a lamp, and the teaching is a light.\nCorrection that trains you is the road to life."
+     "text": "A command is a lamp, instruction is a light,\nand corrections that train you are a road to life."
     },
     {
      "v": 24,
-     "text": "They will keep you away from an evil woman,{g}\naway from the slippery words of a stranger."
+     "text": "They keep you from a wicked woman,\nfrom the smooth tongue of the forbidden woman."
     },
     {
      "v": 25,
-     "text": "Never long for her looks in your heart.\nNever let her glances snare you."
+     "text": "Do not desire her beauty in your heart\nor let her catch you with her eyelids."
     },
     {
      "v": 26,
-     "text": "A woman who sells herself may cost a single loaf.\nA married woman, though, goes after a man’s whole life.{h}"
+     "text": "A prostitute costs as little as a loaf of bread,\nbut another man’s wife hunts for a precious life.{d}"
     },
     {
      "v": 27,
-     "text": "Can anyone carry fire in the lap of his robe\nwithout burning his clothes?"
+     "text": "Can someone scoop fire into his lap\nwithout burning his clothes?"
     },
     {
      "v": 28,
-     "text": "Can anyone step on burning coals\nand keep his feet unhurt?"
+     "text": "Can someone walk over hot coals\nwithout scorching his feet?"
     },
     {
      "v": 29,
-     "text": "It is the same for the man who sleeps with his neighbor’s wife.\nWhoever touches her will pay for it."
+     "text": "So it is with anyone who goes in to his neighbor’s wife:\nno one who touches her will go unpunished."
     },
     {
      "v": 30,
-     "text": "People do not hate a thief for stealing\nwhen he is starving and needs food."
+     "text": "People do not despise a thief who steals\nto feed himself when he is hungry."
     },
     {
      "v": 31,
-     "text": "When he is found out, he owes seven times the loss.\nHe could lose all that his family owns."
+     "text": "But if he is caught, he must pay back sevenfold;\nhe may have to give up all the wealth of his house."
     },
     {
      "v": 32,
-     "text": "Anyone who sleeps with another man’s wife lacks sense.\nHe wrecks himself."
+     "text": "The one who commits adultery lacks sense;\nwhoever does it destroys his own life."
     },
     {
      "v": 33,
-     "text": "He will get wounds and shame.\nHis disgrace will never be erased."
+     "text": "He will get wounds and disgrace,\nand his shame will not be wiped away."
     },
     {
      "v": 34,
-     "text": "A husband’s jealousy burns with anger.\nHe will show no mercy on the day he takes revenge."
+     "text": "For jealousy rouses a man’s fury;\nhe will show no mercy on the day he takes revenge."
     },
     {
      "v": 35,
-     "text": "No payment will satisfy him.\nHe will turn down your gifts, however large."
+     "text": "He will accept no compensation\nand will refuse even a large bribe."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "6:3",
-     "text": "Or “crush your pride and beg.”"
+     "text": "The final verb is unusual and can express urgently pressing, pleading with, or importuning the neighbor. The passage concerns a pledge or guarantee."
     },
     {
      "m": "b",
-     "ref": "6:5",
-     "text": "The Hebrew says “from the hand.” The words “of a hunter” come from the matching line and some old copies."
+     "ref": "6:11",
+     "text": "The Hebrew descriptions can be read as a traveler or prowler and a person armed with a shield. They picture need arriving unexpectedly."
     },
     {
      "m": "c",
-     "ref": "6:8",
-     "text": "The Septuagint adds, “Or go to the bee and see how hard she works. Kings and ordinary people use what she makes to stay healthy. Everyone wants it and honors her. She is weak, yet she is respected because she values wisdom.”"
+     "ref": "6:22",
+     "text": "The Hebrew uses feminine singular verbs here; the nearby feminine noun ‘instruction’ supplies the referent. Chapter 6 does not add a named speaker."
     },
     {
      "m": "d",
-     "ref": "6:11",
-     "text": "The Septuagint adds, “But if you work hard, your harvest will arrive like a spring of water, and poverty will run away like a poor runner.”"
-    },
-    {
-     "m": "e",
-     "ref": "6:12",
-     "text": "Hebrew adam beliyya’al, “a man of Belial.” Belial means worthless or wicked."
-    },
-    {
-     "m": "f",
-     "ref": "6:16",
-     "text": "This is a “six, then seven” saying. A similar pattern appears in 30:15–31."
-    },
-    {
-     "m": "g",
-     "ref": "6:24",
-     "text": "The Septuagint says “a married woman.”"
-    },
-    {
-     "m": "h",
      "ref": "6:26",
-     "text": "Or “For because of a woman who sells herself, a man is reduced to a loaf of bread.” This line is hard to read in Hebrew."
+     "text": "The first Hebrew clause is compact. It can contrast a prostitute’s price with risking one’s life through adultery, as rendered here, or describe someone reduced to a loaf of bread because of a prostitute."
     }
    ],
    "subheads": {
@@ -987,133 +992,138 @@
    "verses": [
     {
      "v": 1,
-     "text": "My child, hold on to what I say.\nStore my commands up inside you.{a}"
+     "text": "My son, keep my words\nand store my commands within you."
     },
     {
      "v": 2,
-     "text": "Follow my commands and you will live.\nProtect my teaching like the apple of your eye."
+     "text": "Keep my commands and live;\nguard my instruction like the pupil of your eye."
     },
     {
      "v": 3,
-     "text": "Wrap them around your fingers.\nWrite them on the tablet of your heart."
+     "text": "Bind them around your fingers;\nwrite them on the tablet of your heart."
     },
     {
      "v": 4,
-     "text": "Tell wisdom, “You are my sister.”\nCall understanding your close friend."
+     "text": "Say to Wisdom, “You are my sister,”\nand call Understanding your close relative,"
     },
     {
      "v": 5,
-     "text": "They will keep you away from an unfaithful woman,\nfrom the stranger with her smooth words."
+     "text": "so they keep you from the forbidden woman,\nfrom the outsider who makes her words smooth."
     },
     {
      "v": 6,
-     "text": "Once I stood at the window of my house\nand looked out through the shutters."
+     "text": "At the window of my house\nI looked out through my lattice."
     },
     {
      "v": 7,
-     "text": "I spotted a group of simple people.\nAmong the young men I noticed one\nwho had no sense."
+     "text": "Among the inexperienced I saw,\namong the young men I noticed,\na youth lacking good sense."
     },
     {
      "v": 8,
-     "text": "He was walking down the street near her corner,\nheading for her house."
+     "text": "He passed through the street near her corner\nand took the road to her house,"
     },
     {
      "v": 9,
-     "text": "It was twilight, as the day was ending,\nin the black of night."
+     "text": "at dusk, as daylight faded,\nin the deep darkness of night."
     },
     {
      "v": 10,
-     "text": "A woman came out to meet him.\nHer clothes were those of a woman who sells herself, and her plans were secret.{b}"
+     "text": "Look, a woman came to meet him,\ndressed like a prostitute and secretive at heart.{a}"
     },
     {
      "v": 11,
-     "text": "She was loud and wild.\nHer feet would not stay home."
+     "text": "She is loud and defiant;\nher feet do not stay at home."
     },
     {
      "v": 12,
-     "text": "One minute she was in the street, the next in the market.\nAt every corner she lay in wait."
+     "text": "Now in the street, now in the squares,\nshe waits at every corner."
     },
     {
      "v": 13,
-     "text": "She grabbed him and kissed him.\nWithout shame she told him,"
+     "text": "She caught hold of him and kissed him;\nwith a bold face she said to him,"
     },
     {
      "v": 14,
-     "text": "“I owed peace offerings,\nand today I kept my promises.{c}"
+     "text": "“I owed fellowship offerings;\ntoday I fulfilled my vows."
     },
     {
      "v": 15,
-     "text": "So I came out to find you.\nI looked for you everywhere, and here you are!"
+     "text": "That is why I came out to meet you,\nto seek you eagerly, and I found you."
     },
     {
      "v": 16,
-     "text": "I put fresh covers on my bed,\nbright cloth from Egypt."
+     "text": "I covered my couch with spreads,\nwith patterned linen from Egypt.{b}"
     },
     {
      "v": 17,
-     "text": "I have perfumed my bed\nwith myrrh, aloes, and cinnamon."
+     "text": "I perfumed my bed with myrrh,\naloes and cinnamon."
     },
     {
      "v": 18,
-     "text": "Come, let us enjoy love until morning.\nLet us have fun together."
+     "text": "Come, let us drink our fill of love till morning;\nlet us take our pleasure in love."
     },
     {
      "v": 19,
-     "text": "My husband is away from home.\nHis trip will take him far."
+     "text": "The man of the house is not home;\nhe has gone on a long journey."
     },
     {
      "v": 20,
-     "text": "He took a bag of coins along.\nHe plans to return at full moon.”"
+     "text": "He took the money pouch with him;\nhe will come home at the full moon.”{c}"
     },
     {
      "v": 21,
-     "text": "With so much talk she turned him her way.\nWith her smooth lips she pushed him along."
+     "text": "She bent him with all her persuasion;\nwith smooth lips she drew him away."
     },
     {
      "v": 22,
-     "text": "Right away he followed her,\nlike an ox heading to the butcher,\nlike a fool walking into chains.{d}"
+     "text": "At once he went after her\nlike an ox going to slaughter,\nlike someone in fetters going to a fool’s correction,{d}"
     },
     {
      "v": 23,
-     "text": "Soon an arrow would strike deep inside him.\nHe was a bird flying into a snare.\nHe never guessed that his life was on the line."
+     "text": "until an arrow strikes his liver,\nlike a bird rushing into a snare,\nnot knowing it will cost him his life."
     },
     {
      "v": 24,
-     "text": "So now, my children, listen to me.\nHear every word I say."
+     "text": "So now, sons, listen to me\nand pay attention to the words I speak."
     },
     {
      "v": 25,
-     "text": "Do not let your heart drift toward her roads.\nDo not wander onto her paths."
+     "text": "Do not let your heart turn onto her roads;\ndo not stray into her paths."
     },
     {
      "v": 26,
-     "text": "She has brought down many victims.\nHer list of dead men is long."
+     "text": "She has brought many down,\nand those she has slain are many.{e}"
     },
     {
      "v": 27,
-     "text": "Her house leads down to the grave.\nIts halls end in the rooms of death."
+     "text": "Her house is a road to Sheol,\nleading down to the chambers of death."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "7:1",
-     "text": "The Septuagint adds two lines: “My child, honor the Lord and you will be strong. Fear no one but him.”"
+     "ref": "7:10",
+     "text": "Literally the woman is ‘guarded/hidden of heart.’ The expression suggests that her inward intentions are not readily known."
     },
     {
      "m": "b",
-     "ref": "7:10",
-     "text": "Or “with a secret purpose” or “with a covered heart.”"
+     "ref": "7:16",
+     "text": "The Hebrew textile expressions are uncertain. The source names Egypt; the rendering reads the material as patterned linen."
     },
     {
      "m": "c",
-     "ref": "7:14",
-     "text": "The meat from a peace offering had to be eaten within a day or two (Leviticus 7:15–16). So she has food ready."
+     "ref": "7:20",
+     "text": "The time expression is commonly read as ‘full moon’ or a fixed appointed day. This rendering follows the moon reading."
     },
     {
      "m": "d",
      "ref": "7:22",
-     "text": "The Hebrew of this line is not certain. The Septuagint says, “like a dog into chains, or like a deer shot in the body with an arrow.”"
+     "text": "The Hebrew comparison after the ox is difficult. The pinned text refers to a fetter and the discipline of a fool. The next verse separately introduces the bird and snare."
+    },
+    {
+     "m": "e",
+     "ref": "7:26",
+     "text": "The last description can mean numerous or mighty; the parallel first line already says ‘many.’"
     }
    ],
    "subheads": {
@@ -1133,189 +1143,174 @@
    "verses": [
     {
      "v": 1,
-     "text": "Can you hear that? Wisdom is calling out.\nUnderstanding is raising her voice.{a}"
+     "text": "Is not Wisdom calling out?\nDoes not Understanding raise her voice?"
     },
     {
      "v": 2,
-     "text": "She takes her place on the hills beside the road,\nwhere the paths cross."
+     "text": "On high ground beside the road,\nat the meeting of the paths, she takes her stand."
     },
     {
      "v": 3,
-     "text": "Next to the gates that lead into town,\nright at the doorways, she shouts:"
+     "text": "Beside the gates at the entrance to the city,\nat the entryways, she cries out:"
     },
     {
      "v": 4,
-     "text": "“People, I am calling to you.\nMy voice reaches every human being."
+     "text": "“I call to you, people;\nmy voice goes out to humankind."
     },
     {
      "v": 5,
-     "text": "Simple people, learn to be sharp.\nFools, get some sense.{b}"
+     "text": "You who lack experience, learn good sense;\nyou fools, learn to use your minds."
     },
     {
      "v": 6,
-     "text": "Listen, because what I say is noble.\nMy lips speak what is right."
+     "text": "Listen, for I will speak worthy things;\nwhen I open my lips, what comes out is right."
     },
     {
      "v": 7,
-     "text": "My mouth tells the truth.\nMy lips cannot stand evil."
+     "text": "My mouth speaks truth;\nmy lips abhor wickedness."
     },
     {
      "v": 8,
-     "text": "Every word I speak is fair.\nNone of it is bent or twisted."
+     "text": "Everything I say is right;\nthere is nothing crooked or twisted in it."
     },
     {
      "v": 9,
-     "text": "To people with understanding, it is all clear.\nTo those who have found knowledge, it is correct."
+     "text": "It is all clear to those who understand\nand straight to those who find knowledge."
     },
     {
      "v": 10,
-     "text": "Choose my teaching over silver.\nChoose knowledge over the finest gold."
+     "text": "Take my instruction instead of silver,\nand knowledge rather than choice gold."
     },
     {
      "v": 11,
-     "text": "Wisdom is worth more than jewels.\nNo treasure can match her."
+     "text": "For Wisdom is better than gems;\nno desirable thing compares with her."
     },
     {
      "v": 12,
-     "text": "I, Wisdom, live next door to good sense.\nI am the one who finds knowledge and good judgment."
+     "text": "I, Wisdom, live with good sense;\nI find knowledge and discretion."
     },
     {
      "v": 13,
-     "text": "To respect Yahweh is to hate evil.\nI hate pride, bragging, wicked ways,\nand twisted talk."
+     "text": "Reverence for Yahweh means hating evil.\nPride, arrogance, the evil way\nand twisted speech I hate."
     },
     {
      "v": 14,
-     "text": "Advice and sound thinking belong to me.\nI am understanding, and I have power."
+     "text": "Counsel and sound judgment are mine.\nI am Understanding; strength is mine."
     },
     {
      "v": 15,
-     "text": "Kings rule because of me.\nRulers make fair laws with my help."
+     "text": "Through me kings reign\nand rulers enact what is just."
     },
     {
      "v": 16,
-     "text": "Princes lead with my help,\nand so do all the noble judges of the world.{c}"
+     "text": "Through me princes govern,\nand nobles, all who judge with justice.{a}"
     },
     {
      "v": 17,
-     "text": "I love those who love me.\nAnyone who searches for me eagerly will find me."
+     "text": "I love those who love me;\nthose who seek me earnestly find me."
     },
     {
      "v": 18,
-     "text": "Wealth and honor are mine to give,\nalong with lasting riches and right living."
+     "text": "Riches and honor are with me,\nlasting wealth and righteousness."
     },
     {
      "v": 19,
-     "text": "What I give is better than gold, even fine gold.\nWhat I earn beats the best silver."
+     "text": "My fruit is better than gold, even the finest gold;\nwhat I yield is better than choice silver."
     },
     {
      "v": 20,
-     "text": "I walk down the road of what is right,\nalong the middle of the paths of justice."
+     "text": "I walk on the road of righteousness,\namong the paths of justice,"
     },
     {
      "v": 21,
-     "text": "I give wealth to those who love me,\nand I fill up their storehouses.{d}"
+     "text": "to give those who love me a real inheritance\nand fill their storehouses."
     },
     {
      "v": 22,
-     "text": "Yahweh made me{e} at the very start of his work,\nbefore anything else he did long ago."
+     "text": "Yahweh acquired me at the beginning of his way,\nbefore his deeds of long ago.{b}"
     },
     {
      "v": 23,
-     "text": "I was set in place ages ago,{f}\nat the beginning, before the earth existed."
+     "text": "Long ago I was established,\nat the outset, before the earth began.{c}"
     },
     {
      "v": 24,
-     "text": "I was born when no deep seas existed,\nwhen no springs overflowed with water."
+     "text": "When there were no depths I was brought forth,\nwhen there were no springs heavy with water."
     },
     {
      "v": 25,
-     "text": "Before the mountains sank into place,\nbefore any hills, I was born."
+     "text": "Before the mountains were sunk into place,\nbefore the hills, I was brought forth,"
     },
     {
      "v": 26,
-     "text": "He had not made the land, the open country,\nor even the first bit of soil."
+     "text": "when he had not yet made earth or open country,\nor the first dust of the world."
     },
     {
      "v": 27,
-     "text": "I was present as he fixed the heavens above,\nas he drew a circle over the face of the deep."
+     "text": "When he established the heavens, I was there;\nwhen he marked a circle over the face of the deep,"
     },
     {
      "v": 28,
-     "text": "I was there when he made the clouds solid above,\nwhen he made the springs of the deep flow strong."
+     "text": "when he made the skies above firm,\nwhen the springs of the deep surged with strength,{d}"
     },
     {
      "v": 29,
-     "text": "I was there when he gave the sea its edge,\nso its waters would not go past his command,\nand when he marked out the foundations of the earth."
+     "text": "when he set the sea its boundary\nso the waters would not overstep his command,\nwhen he marked out the foundations of the earth,"
     },
     {
      "v": 30,
-     "text": "I stood next to him like a skilled builder.{g}\nEvery day I was his delight.\nI played in front of him all the time."
+     "text": "then I was beside him as a skilled worker.{e}\nI was a delight day after day,\nplaying before him at all times,"
     },
     {
      "v": 31,
-     "text": "I played over his world, the earth,\nand I found my joy in human beings."
+     "text": "playing in his inhabited world\nand delighting in humankind."
     },
     {
      "v": 32,
-     "text": "Now, my children, pay attention.\nHappy are those who stay on my paths."
+     "text": "So now, sons, listen to me;\nhow fortunate are those who keep my ways!"
     },
     {
      "v": 33,
-     "text": "Listen to this teaching, and become wise.\nNever brush it aside."
+     "text": "Hear instruction and become wise;\ndo not brush it aside."
     },
     {
      "v": 34,
-     "text": "Happy is the person who hears me,\nwho waits at my gates every day,\nwho stands guard at my doorposts."
+     "text": "How fortunate is the one who listens to me,\nwatching at my doors day after day,\nkeeping watch beside my doorposts!"
     },
     {
      "v": 35,
-     "text": "Whoever finds me finds life,\nand wins Yahweh’s approval."
+     "text": "For whoever finds me finds life\nand gains favor from Yahweh."
     },
     {
      "v": 36,
-     "text": "But anyone who misses me hurts himself.{h}\nEveryone who hates me loves death instead.”"
+     "text": "But whoever misses me harms his own life;\nall who hate me love death.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "8:1",
-     "text": "Wisdom speaks for herself in this whole chapter. See the note at 1:20 about her."
+     "ref": "8:16",
+     "text": "The Hebrew form in the pinned text is ‘justice’ or ‘righteousness’; it is not a geographic term here."
     },
     {
      "m": "b",
-     "ref": "8:5",
-     "text": "Literally “understand a heart.”"
+     "ref": "8:22",
+     "text": "The Hebrew verb qanah can mean acquire or possess; in origin language some read it as create or bring forth. ‘At the beginning’ can also be understood ‘as the first of his way.’ Personified Wisdom is speaking; the rendering does not settle the interpretive question."
     },
     {
      "m": "c",
-     "ref": "8:16",
-     "text": "Literally “all judges of righteousness.” The Septuagint and some other old copies say “of the earth.”"
+     "ref": "8:23",
+     "text": "The rare form can describe being established or installed; the context speaks of Wisdom before the earth."
     },
     {
      "m": "d",
-     "ref": "8:21",
-     "text": "The Septuagint adds, “If I tell you what happens each day, I will remember to tell about things from long ago.”"
+     "ref": "8:28",
+     "text": "The compact form can describe the springs becoming strong or God making them strong. This rendering uses the springs as the subject."
     },
     {
      "m": "e",
-     "ref": "8:22",
-     "text": "Hebrew qanani, from qanah. This word usually means “get” or “own” (see 4:5 and 4:7). In a few places it may mean “create” or “give birth to” (Genesis 14:19, 22; Deuteronomy 32:6). The Septuagint says “created me.”"
-    },
-    {
-     "m": "f",
-     "ref": "8:23",
-     "text": "Or “woven together” (compare Psalm 139:13), or “put in office.”"
-    },
-    {
-     "m": "g",
      "ref": "8:30",
-     "text": "Hebrew amon. Another reading, amun, means “a little child being raised.” The Septuagint says “fitting myself to him.”"
-    },
-    {
-     "m": "h",
-     "ref": "8:36",
-     "text": "Or “anyone who sins against me.”"
+     "text": "The Hebrew amon is uncertain: a skilled worker, a child brought up beside someone, or another intimate role has been proposed. The line keeps the next clauses’ delight and play separate."
     }
    ],
    "subheads": {
@@ -1335,107 +1330,97 @@
    "verses": [
     {
      "v": 1,
-     "text": "Wisdom has built a house for herself.\nShe has cut out seven pillars for it.{a}"
+     "text": "Wisdom has built her house;\nshe has hewn out her seven pillars."
     },
     {
      "v": 2,
-     "text": "She has prepared meat, mixed her wine,\nand laid out her table."
+     "text": "She has prepared her meat, mixed her wine,\nand laid her table."
     },
     {
      "v": 3,
-     "text": "She has sent her servant girls to call out\nfrom the highest places in town:"
+     "text": "She sent out her young women;\nshe calls from the heights of the city:"
     },
     {
      "v": 4,
-     "text": "“Whoever is simple, come on in!”\nTo those with no sense, she says,"
+     "text": "“Whoever lacks experience, turn in here!”\nTo anyone who lacks sense she says,"
     },
     {
      "v": 5,
-     "text": "“Come, eat my bread.\nDrink the wine I have blended."
+     "text": "“Come, eat my bread\nand drink the wine I have mixed."
     },
     {
      "v": 6,
-     "text": "Give up your simple ways and live.\nWalk on the road of understanding.”"
+     "text": "Leave your simple ways and live;\ngo forward on the road of understanding.”{a}"
     },
     {
      "v": 7,
-     "text": "Correct a mocker and you will get insults back.\nWarn a wicked person and you will get hurt."
+     "text": "Whoever corrects a mocker brings dishonor on himself;\nwhoever rebukes the wicked gets wounded.{b}"
     },
     {
      "v": 8,
-     "text": "Do not scold a mocker, or he will hate you.\nScold a wise person, and he will love you for it."
+     "text": "Do not rebuke a mocker, or he will hate you;\nrebuke the wise, and they will love you."
     },
     {
      "v": 9,
-     "text": "Teach a wise person and he will grow wiser still.\nInstruct a good person and he will learn more."
+     "text": "Give something to a wise person, and he will grow wiser;\nteach a righteous person, and he will add to his learning."
     },
     {
      "v": 10,
-     "text": "Respect for Yahweh is where wisdom begins.\nKnowing the Holy One{b} is what understanding means.{c}"
+     "text": "Reverence for Yahweh is the beginning of wisdom;\nknowledge of the Holy One is understanding.{c}"
     },
     {
      "v": 11,
-     "text": "Because of wisdom, you will have many more days,\nand years will be added to your life."
+     "text": "“For by me your days will be many,\nand years will be added to your life.{d}"
     },
     {
      "v": 12,
-     "text": "If you are wise, you gain from it yourself.\nIf you are a mocker, you alone pay the price.{d}"
+     "text": "If you become wise, you are wise for your own good;\nif you mock, you alone will bear it.”"
     },
     {
      "v": 13,
-     "text": "Lady Folly{e} is loud.\nShe is simple and knows nothing."
+     "text": "The woman Folly is loud,\ngullible and ignorant."
     },
     {
      "v": 14,
-     "text": "She sits at her own doorway.\nShe sits on a chair up on the town’s high ground."
+     "text": "She sits at her door,\non a seat above the heights of the city,"
     },
     {
      "v": 15,
-     "text": "She calls to everyone who passes by,\npeople who are minding their own business:"
+     "text": "calling out to those passing along the road,\nto people going straight on their way:"
     },
     {
      "v": 16,
-     "text": "“Anyone who is simple, come in here!”\nTo those with no sense, she says,"
+     "text": "“Whoever lacks experience, turn in here!”\nTo anyone who lacks sense she says,"
     },
     {
      "v": 17,
-     "text": "“Stolen water tastes sweet.\nFood eaten in secret is delicious.”"
+     "text": "“Stolen water is sweet,\nand bread eaten in secret is pleasant.”"
     },
     {
      "v": 18,
-     "text": "But the guest does not know the dead are there,\nand her visitors are already in the deep places of the grave.{f}"
+     "text": "But he does not know that the shades of the dead are there,\nthat her guests are in the depths of Sheol."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "9:1",
-     "text": "The seven pillars could mean a grand house, the seven days of creation, or the fullness of Wisdom’s work. People disagree."
+     "ref": "9:6",
+     "text": "The command leaves its object terse: ‘leave the simple’ or ‘leave simple ways.’ The latter is followed."
     },
     {
      "m": "b",
-     "ref": "9:10",
-     "text": "Hebrew qedoshim, a plural word. It may be a plural of greatness, or it may mean “holy ones.”"
+     "ref": "9:7",
+     "text": "The final word can refer to a blemish or injury; the compact phrase does not specify the exact form of harm."
     },
     {
      "m": "c",
      "ref": "9:10",
-     "text": "The Septuagint adds, “To know the law is the sign of a healthy mind.”"
+     "text": "The Hebrew form is plural in appearance, ‘holy ones.’ It can be an intensive designation for the Holy One, parallel to Yahweh; some take it as ‘holy things’ or a reference to holy beings."
     },
     {
      "m": "d",
-     "ref": "9:12",
-     "text": "The Septuagint adds three verses. They say that trusting in lies is like herding the wind and chasing flying birds, or like leaving your own vineyard and walking through a dry desert, picking up nothing with your hands."
-    },
-    {
-     "m": "e",
-     "ref": "9:13",
-     "text": "Literally “a woman of folly.” Folly is shown as a rival of Wisdom who invites the same guests (compare verses 4 and 16). The second line is uncertain. The Septuagint says, “and she does not know shame.”"
-    },
-    {
-     "m": "f",
-     "ref": "9:18",
-     "text": "The Septuagint adds, “Hurry away. Do not wait there or fix your eyes on her. If you do, you will cross over strange water. Stay away from strange water. Do not drink from a strange spring. Then you will live long, and years will be added to your life.”"
+     "ref": "9:11",
+     "text": "The Hebrew returns to first person (‘by me’), read here as Wisdom’s voice. There is no added speaker label."
     }
    ],
    "subheads": {
@@ -1452,158 +1437,158 @@
    "verses": [
     {
      "v": 1,
-     "text": "Proverbs of Solomon:{a}\nWise children make their father proud,\nbut foolish children bring their mother sorrow."
+     "text": "Proverbs of Solomon.\nA wise son makes his father glad;\na foolish son brings sorrow to his mother."
     },
     {
      "v": 2,
-     "text": "Treasure won by crime does no good,\nbut doing right saves a life from death."
+     "text": "Treasures gained by wrongdoing do no good,\nbut righteousness rescues from death."
     },
     {
      "v": 3,
-     "text": "Yahweh does not let good people starve,\nbut he blocks the greedy hopes of the wicked."
+     "text": "Yahweh will not let the righteous go hungry,\nbut he pushes away what the wicked crave.{a}"
     },
     {
      "v": 4,
-     "text": "Lazy hands bring poverty,\nbut busy hands bring wealth.{b}"
+     "text": "A slack hand brings poverty;\nthe hand of the diligent brings wealth."
     },
     {
      "v": 5,
-     "text": "Gathering crops in summer is the act of a wise child.\nSleeping through harvest is the act of a child who shames the family."
+     "text": "The son who gathers in summer acts wisely;\nthe son who sleeps through harvest brings shame."
     },
     {
      "v": 6,
-     "text": "Blessings crown the heads of good people,\nbut violence hides behind the words of the wicked.{c}"
+     "text": "Blessings are on the head of the righteous,\nbut the mouth of the wicked hides violence.{b}"
     },
     {
      "v": 7,
-     "text": "The memory of a good person is a blessing,\nbut the name of a wicked person rots away."
+     "text": "The memory of the righteous is a blessing;\nthe name of the wicked will rot."
     },
     {
      "v": 8,
-     "text": "A wise heart accepts orders,\nbut a fool who talks too much will fall flat."
+     "text": "Those wise at heart accept commands,\nbut fools who chatter will come to ruin."
     },
     {
      "v": 9,
-     "text": "Honest people walk without fear,\nbut people with crooked ways will be caught."
+     "text": "Whoever walks with integrity walks securely;\nwhoever twists his paths will be found out."
     },
     {
      "v": 10,
-     "text": "Whoever winks with an eye causes pain,\nand a fool who talks too much will fall flat.{d}"
+     "text": "Whoever winks an eye causes pain,\nand fools who chatter will come to ruin.{c}"
     },
     {
      "v": 11,
-     "text": "The words of good people are a spring that gives life,\nbut violence hides behind the words of the wicked."
+     "text": "The mouth of the righteous is a spring of life,\nbut the mouth of the wicked hides violence."
     },
     {
      "v": 12,
-     "text": "Hate starts fights,\nbut love covers over every wrong."
+     "text": "Hatred stirs up quarrels,\nbut love covers all offenses."
     },
     {
      "v": 13,
-     "text": "Wisdom shows up in the speech of people with understanding.\nA stick is the right tool for the back of one who lacks sense."
+     "text": "Wisdom turns up on the lips of those with discernment,\nbut a rod is for the back of those who lack sense."
     },
     {
      "v": 14,
-     "text": "Wise people save up what they learn,\nbut a fool’s mouth invites disaster."
+     "text": "The wise store up knowledge;\nthe mouth of a fool brings ruin near."
     },
     {
      "v": 15,
-     "text": "The rich have wealth as their walled city.\nThe poor have poverty as their ruin."
+     "text": "A rich person’s wealth is his fortified city;\nthe poverty of the poor is their ruin."
     },
     {
      "v": 16,
-     "text": "What good people earn gives them life.\nWhat the wicked earn leads them to sin."
+     "text": "What the righteous earn leads to life;\nwhat the wicked gain leads to sin."
     },
     {
      "v": 17,
-     "text": "Whoever accepts training walks the road to life.\nWhoever turns down correction leads others off track."
+     "text": "Whoever keeps instruction is on a path to life;\nwhoever abandons correction leads others astray.{d}"
     },
     {
      "v": 18,
-     "text": "A person who hides hate while smiling is a liar.\nA person who spreads gossip is a fool."
+     "text": "Whoever conceals hatred has lying lips,\nand whoever spreads slander is a fool."
     },
     {
      "v": 19,
-     "text": "Where there are many words, wrong is never far away.\nWhoever keeps his mouth shut shows good sense."
+     "text": "Where words are many, wrongdoing is not absent;\nwhoever holds back his lips acts wisely."
     },
     {
      "v": 20,
-     "text": "What good people say is like pure silver.\nThe thoughts of the wicked are worth little."
+     "text": "The tongue of the righteous is choice silver;\nthe heart of the wicked is worth little."
     },
     {
      "v": 21,
-     "text": "The words of good people nourish many.\nFools die because they have no sense."
+     "text": "The lips of the righteous feed many,\nbut fools die for lack of sense."
     },
     {
      "v": 22,
-     "text": "Yahweh’s blessing is what brings wealth,\nand hard work adds nothing to it.{e}"
+     "text": "Yahweh’s blessing brings wealth,\nand he adds no sorrow with it.{e}"
     },
     {
      "v": 23,
-     "text": "A fool thinks doing wrong is fun,\nbut a person with understanding finds wisdom fun."
+     "text": "Plotting evil is like a game to a fool;\nwisdom is the delight of a person with understanding."
     },
     {
      "v": 24,
-     "text": "What the wicked dread comes true for them.\nWhat the good long for is given to them."
+     "text": "What the wicked dread will come upon them;\nwhat the righteous desire will be granted."
     },
     {
      "v": 25,
-     "text": "After the storm blows past, the wicked are gone.\nThe good stand firm forever."
+     "text": "When the storm passes, the wicked are gone,\nbut the righteous are a lasting foundation."
     },
     {
      "v": 26,
-     "text": "Vinegar hurts the teeth, and smoke stings the eyes.\nA lazy messenger does the same to the one who sends him."
+     "text": "Like vinegar to teeth and smoke to eyes,\nso is the sluggard to those who send him."
     },
     {
      "v": 27,
-     "text": "Respect for Yahweh adds days to life,\nbut the wicked have their years cut short."
+     "text": "Reverence for Yahweh adds days,\nbut the years of the wicked will be cut short."
     },
     {
      "v": 28,
-     "text": "The hope of good people ends in joy,\nbut the wicked see their hopes come to nothing."
+     "text": "The righteous look forward to joy;\nthe hope of the wicked will perish."
     },
     {
      "v": 29,
-     "text": "Yahweh’s way is a fortress for honest people,\nbut it is ruin for those who do wrong."
+     "text": "Yahweh’s way is a stronghold for the blameless,\nbut ruin for those who do wrong."
     },
     {
      "v": 30,
-     "text": "Good people will never be shaken.\nThe wicked will not stay in the land."
+     "text": "The righteous will never be shaken,\nbut the wicked will not dwell in the land."
     },
     {
      "v": 31,
-     "text": "The mouth of a good person grows wise words,\nbut a twisted tongue will be cut out."
+     "text": "The mouth of the righteous bears wisdom like fruit,\nbut the tongue that twists things will be cut off."
     },
     {
      "v": 32,
-     "text": "The lips of a good person know what fits the moment,\nbut the mouth of the wicked knows nothing but crooked words."
+     "text": "The lips of the righteous know what is welcome;\nthe mouth of the wicked knows only twisted words."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "10:1",
-     "text": "Chapters 10:1–22:16 are a collection of mostly two-line sayings. There are 375 of them. That matches the number value of the Hebrew letters in the name Solomon (shlmh)."
+     "ref": "10:3",
+     "text": "The Hebrew noun can signify craving, desire, or the calamity bound up with it; the line leaves the outcome of the wicked’s craving in Yahweh’s hands."
     },
     {
      "m": "b",
-     "ref": "10:4",
-     "text": "The Septuagint adds, “A child who is taught will become wise and will make a fool his servant.”"
+     "ref": "10:6",
+     "text": "The Hebrew can also be read as violence covering the wicked person’s mouth. The same phrase is preserved in verses 6 and 11."
     },
     {
      "m": "c",
-     "ref": "10:6",
-     "text": "Or “but violence covers the mouth of the wicked.” The same line appears in verse 11."
+     "ref": "10:10",
+     "text": "The pinned Hebrew repeats the last line of verse 8. The repeated wording is retained."
     },
     {
      "m": "d",
-     "ref": "10:10",
-     "text": "The second line repeats verse 8b. The Septuagint says, “but a person who corrects boldly makes peace.”"
+     "ref": "10:17",
+     "text": "The final verb can mean cause someone to stray or, in context, go astray personally. The rendering keeps the causative possibility."
     },
     {
      "m": "e",
      "ref": "10:22",
-     "text": "Or “and he adds no sorrow to it.”"
+     "text": "The final phrase can also mean human toil adds nothing to the blessing, depending on which subject is understood."
     }
    ]
   },
