@@ -1,0 +1,842 @@
+{
+ "id": "psalms",
+ "name": "Psalms",
+ "division": "ot",
+ "sourceNote": "Psalms reader 101–105: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. Raw SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2; Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. 139 Hebrew records map to 138 stable numbered reader verses. WLC 101:1 and 103:1 split into separate title and reader verse 1; WLC 102:1 is a standalone title and 102:2–29 maps to reader 102:1–28. Psalms 104 and 105 are untitled; Praise Yah remains numbered at 104:35 and 105:45. No Selah. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "101:1",
+    "sourcePart": 1,
+    "reader": "101:intro",
+    "field": "title",
+    "position": "before reader 101:1"
+   },
+   {
+    "source": "101:1",
+    "sourcePart": 2,
+    "reader": "101:1"
+   },
+   {
+    "source": "101:2–8",
+    "reader": "101:2–8",
+    "verseOffset": 0
+   },
+   {
+    "source": "102:1",
+    "reader": "102:intro",
+    "field": "title",
+    "position": "before reader 102:1"
+   },
+   {
+    "source": "102:2–29",
+    "reader": "102:1–28",
+    "verseOffset": -1
+   },
+   {
+    "source": "103:1",
+    "sourcePart": 1,
+    "reader": "103:intro",
+    "field": "title",
+    "position": "before reader 103:1"
+   },
+   {
+    "source": "103:1",
+    "sourcePart": 2,
+    "reader": "103:1"
+   },
+   {
+    "source": "103:2–22",
+    "reader": "103:2–22",
+    "verseOffset": 0
+   },
+   {
+    "source": "104:1–35",
+    "reader": "104:1–35",
+    "verseOffset": 0
+   },
+   {
+    "source": "105:1–45",
+    "reader": "105:1–45",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 101,
+   "paras": [
+    1,
+    5
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "I will sing of steadfast love and justice;\nYahweh, I will make music to you."
+    },
+    {
+     "v": 2,
+     "text": "I will pay attention to the way of integrity.\nWhen will you come to me?\nI will live with an undivided heart inside my own house."
+    },
+    {
+     "v": 3,
+     "text": "I will set nothing vile before my eyes.\nI hate the deeds of those who turn aside;\ntheir ways will not cling to me."
+    },
+    {
+     "v": 4,
+     "text": "A crooked heart will stay far from me;\nI will have nothing to do with evil."
+    },
+    {
+     "v": 5,
+     "text": "I will put an end to anyone who secretly slanders a neighbor.\nI cannot put up with haughty eyes and an arrogant heart."
+    },
+    {
+     "v": 6,
+     "text": "I will look to the faithful of the land to live with me;\nthe one who walks with integrity will serve me."
+    },
+    {
+     "v": 7,
+     "text": "No one who practices deceit will live in my house;\nno liar will stand in my presence."
+    },
+    {
+     "v": 8,
+     "text": "Morning after morning I will put an end to the wicked of the land,\ncutting off all who do wrong from Yahweh’s city.{a}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "101:8",
+     "text": "The Hebrew uses forceful language for removing wrongdoers from Yahweh’s city. It does not describe a method or name the city here."
+    }
+   ],
+   "title": "By David. A psalm.",
+   "subheads": {
+    "1": "A Promise to Rule Well",
+    "5": "No Liars in My House"
+   }
+  },
+  {
+   "n": 102,
+   "paras": [
+    1,
+    3,
+    12,
+    18,
+    23
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Yahweh, hear my prayer;\nlet my cry for help reach you."
+    },
+    {
+     "v": 2,
+     "text": "Do not hide your face from me in my day of distress.\nBend your ear toward me;\nwhen I call, hurry to answer."
+    },
+    {
+     "v": 3,
+     "text": "My days vanish in smoke;\nmy bones burn like a hearth.{a}"
+    },
+    {
+     "v": 4,
+     "text": "My heart is struck down and dries out like grass;\nI forget to eat my bread."
+    },
+    {
+     "v": 5,
+     "text": "I groan so much\nthat my bones cling to my flesh."
+    },
+    {
+     "v": 6,
+     "text": "I am like a desert bird,\nlike an owl among ruins.{b}"
+    },
+    {
+     "v": 7,
+     "text": "I lie awake,\nlike a lone bird on a rooftop."
+    },
+    {
+     "v": 8,
+     "text": "My enemies taunt me all day;\nthose who mock me use my name in curses.{c}"
+    },
+    {
+     "v": 9,
+     "text": "I eat ashes like bread\nand mix my drink with tears,"
+    },
+    {
+     "v": 10,
+     "text": "because of your anger and fury:\nyou picked me up and threw me aside."
+    },
+    {
+     "v": 11,
+     "text": "My days are like a shadow stretching long;\nI dry up like grass."
+    },
+    {
+     "v": 12,
+     "text": "But you, Yahweh, sit enthroned forever;\nyour name is remembered through every generation."
+    },
+    {
+     "v": 13,
+     "text": "You will rise and have compassion on Zion.\nIt is time to show her favor; the appointed time has come."
+    },
+    {
+     "v": 14,
+     "text": "Your servants take pleasure in her stones;\neven her dust is dear to them."
+    },
+    {
+     "v": 15,
+     "text": "The nations will fear Yahweh’s name,\nand all the kings of the earth will fear your glory."
+    },
+    {
+     "v": 16,
+     "text": "For Yahweh will rebuild Zion\nand appear in his glory."
+    },
+    {
+     "v": 17,
+     "text": "He turns to the prayer of the destitute\nand does not despise their prayer."
+    },
+    {
+     "v": 18,
+     "text": "Let this be written for a generation yet to come;\nlet a people yet to be created praise Yah.{d}"
+    },
+    {
+     "v": 19,
+     "text": "He looked down from his holy height;\nYahweh looked from heaven to earth"
+    },
+    {
+     "v": 20,
+     "text": "to hear the prisoners groan\nand set free those marked for death,"
+    },
+    {
+     "v": 21,
+     "text": "so that Yahweh’s name may be told in Zion\nand his praise in Jerusalem"
+    },
+    {
+     "v": 22,
+     "text": "when peoples gather together\nand kingdoms come to serve Yahweh."
+    },
+    {
+     "v": 23,
+     "text": "He wore down my strength along the way;\nhe shortened my days.{e}"
+    },
+    {
+     "v": 24,
+     "text": "I say, “My God, do not take me away halfway through my days!\nYour years span generation after generation."
+    },
+    {
+     "v": 25,
+     "text": "Long ago you laid the earth’s foundation;\nthe heavens are the work of your hands."
+    },
+    {
+     "v": 26,
+     "text": "They will perish, but you will stand.\nAll of them will wear out like clothes;\nyou will change them like a garment, and they will pass away."
+    },
+    {
+     "v": 27,
+     "text": "But you are the same,\nand your years will never run out."
+    },
+    {
+     "v": 28,
+     "text": "The children of your servants will have a place to live;\ntheir descendants will stand secure before you.”"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "102:3",
+     "text": "The Hebrew comparison is to something burning, conventionally understood as a hearth or brazier."
+    },
+    {
+     "m": "b",
+     "ref": "102:6",
+     "text": "Both Hebrew bird names are uncertain. The second is often identified as an owl; the first may refer to a desert-dwelling bird such as a pelican."
+    },
+    {
+     "m": "c",
+     "ref": "102:8",
+     "text": "Literally, ‘by me they swear’; the expression is understood here as using the sufferer’s fate in a curse."
+    },
+    {
+     "m": "d",
+     "ref": "102:18",
+     "text": "Yah is the short form of the divine name; the source uses Yahweh in the next verse."
+    },
+    {
+     "m": "e",
+     "ref": "102:23",
+     "text": "The Masoretic reading tradition is ‘my strength’; the written consonants read ‘his strength.’ The prayer’s speaker and shortened days remain in view."
+    }
+   ],
+   "title": "A prayer of an afflicted person who grows faint and pours out a complaint before Yahweh.",
+   "subheads": {
+    "1": "Hear My Prayer",
+    "3": "Like a Lonely Bird",
+    "12": "But You Last Forever",
+    "18": "Write It for the Next Generation",
+    "23": "You Do Not Change"
+   }
+  },
+  {
+   "n": 103,
+   "paras": [
+    1,
+    6,
+    15,
+    19
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Bless Yahweh, my soul;\nlet everything within me bless his holy name."
+    },
+    {
+     "v": 2,
+     "text": "Bless Yahweh, my soul;\ndo not forget all he has done for you."
+    },
+    {
+     "v": 3,
+     "text": "He forgives all your wrongs\nand heals all your diseases."
+    },
+    {
+     "v": 4,
+     "text": "He buys back your life from the pit\nand crowns you with steadfast love and compassion."
+    },
+    {
+     "v": 5,
+     "text": "He fills you with good things;\nyour youth is renewed like an eagle’s.{a}"
+    },
+    {
+     "v": 6,
+     "text": "Yahweh does what is right\nand secures justice for all who are oppressed."
+    },
+    {
+     "v": 7,
+     "text": "He made his ways known to Moses\nand his deeds to the people of Israel."
+    },
+    {
+     "v": 8,
+     "text": "Yahweh is compassionate and gracious,\nslow to anger and rich in steadfast love."
+    },
+    {
+     "v": 9,
+     "text": "He will not keep accusing forever\nor hold on to his anger always."
+    },
+    {
+     "v": 10,
+     "text": "He has not dealt with us as our sins deserve\nor paid us back for our guilt."
+    },
+    {
+     "v": 11,
+     "text": "As high as the heavens rise above the earth,\nso strong is his steadfast love toward those who fear him."
+    },
+    {
+     "v": 12,
+     "text": "As far as the east lies from the west,\nthat is how far he has removed our rebellions from us."
+    },
+    {
+     "v": 13,
+     "text": "As a father shows compassion to his children,\nso Yahweh shows compassion to those who fear him."
+    },
+    {
+     "v": 14,
+     "text": "He knows how we were formed;\nhe remembers that we are dust."
+    },
+    {
+     "v": 15,
+     "text": "A person’s days are like grass;\na person blooms like a flower in the field."
+    },
+    {
+     "v": 16,
+     "text": "Then the wind passes over it, and it is gone;\nits own place no longer knows it."
+    },
+    {
+     "v": 17,
+     "text": "But Yahweh’s steadfast love lasts from everlasting to everlasting for those who fear him,\nand his righteousness reaches their grandchildren,"
+    },
+    {
+     "v": 18,
+     "text": "those who keep his covenant\nand remember his instructions and do them."
+    },
+    {
+     "v": 19,
+     "text": "Yahweh has set his throne in heaven;\nhis kingdom rules over everything."
+    },
+    {
+     "v": 20,
+     "text": "Bless Yahweh, you his messengers,\nyou mighty ones who carry out his word\nand heed the sound of his command."
+    },
+    {
+     "v": 21,
+     "text": "Bless Yahweh, all his armies,\nyou servants who carry out his will."
+    },
+    {
+     "v": 22,
+     "text": "Bless Yahweh, all his works,\neverywhere under his rule.\nBless Yahweh, my soul!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "103:5",
+     "text": "The Hebrew term after ‘fills with good things’ is difficult and has been understood in more than one way. ‘Fills you’ leaves the disputed expression open; the eagle describes renewed youth."
+    }
+   ],
+   "title": "By David.",
+   "subheads": {
+    "1": "Bless Yahweh, My Soul",
+    "6": "Compassionate and Kind",
+    "15": "Life Is Like Grass",
+    "19": "His Kingdom Rules Over All"
+   }
+  },
+  {
+   "n": 104,
+   "paras": [
+    1,
+    5,
+    10,
+    14,
+    19,
+    24,
+    31
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Bless Yahweh, my soul!\nYahweh my God, you are very great;\nyou wear splendor and majesty."
+    },
+    {
+     "v": 2,
+     "text": "You wrap yourself in light like a garment\nand stretch out the heavens like a tent cloth."
+    },
+    {
+     "v": 3,
+     "text": "You set the beams of your upper rooms in the waters,\nmake the clouds your chariot\nand ride on the wings of the wind."
+    },
+    {
+     "v": 4,
+     "text": "You make winds your messengers\nand blazing fire your servants.{a}"
+    },
+    {
+     "v": 5,
+     "text": "You set the earth on its foundations;\nit will never totter."
+    },
+    {
+     "v": 6,
+     "text": "You covered it with the deep like a garment;\nthe waters stood above the mountains."
+    },
+    {
+     "v": 7,
+     "text": "At your rebuke the waters fled;\nat the sound of your thunder they hurried away."
+    },
+    {
+     "v": 8,
+     "text": "Mountains rose, valleys sank\nto the place you appointed for them.{b}"
+    },
+    {
+     "v": 9,
+     "text": "You set a boundary the waters could not cross;\nthey will not return to cover the earth."
+    },
+    {
+     "v": 10,
+     "text": "You send springs into the ravines;\ntheir waters run between the mountains."
+    },
+    {
+     "v": 11,
+     "text": "They give water to every wild animal in the fields;\nwild donkeys quench their thirst."
+    },
+    {
+     "v": 12,
+     "text": "The birds of the sky live beside the springs;\ntheir calls sound among the branches."
+    },
+    {
+     "v": 13,
+     "text": "From your upper rooms you water the mountains;\nthe earth is satisfied with the fruit of your work."
+    },
+    {
+     "v": 14,
+     "text": "You grow grass for cattle\nand plants for people to cultivate,\nso they can bring food out of the earth:"
+    },
+    {
+     "v": 15,
+     "text": "wine to gladden the human heart,\noil to make the face shine,\nand bread to sustain the human heart."
+    },
+    {
+     "v": 16,
+     "text": "Yahweh’s trees drink their fill,\nthe cedars of Lebanon that he planted."
+    },
+    {
+     "v": 17,
+     "text": "There birds build their nests;\nthe stork makes its home in the cypresses.{c}"
+    },
+    {
+     "v": 18,
+     "text": "The high mountains are for wild goats;\nthe crags are a refuge for rock hyraxes.{d}"
+    },
+    {
+     "v": 19,
+     "text": "He made the moon to mark appointed times;\nthe sun knows when to set."
+    },
+    {
+     "v": 20,
+     "text": "You appoint darkness, and night comes;\nthen all the forest animals come out."
+    },
+    {
+     "v": 21,
+     "text": "Young lions roar for prey\nand seek their food from God."
+    },
+    {
+     "v": 22,
+     "text": "When the sun rises, they withdraw\nand lie down in their dens."
+    },
+    {
+     "v": 23,
+     "text": "Then people go out to their work\nand labor until evening."
+    },
+    {
+     "v": 24,
+     "text": "How many things you have made, Yahweh!\nYou made them all with wisdom;\nthe earth is full of what belongs to you.{e}"
+    },
+    {
+     "v": 25,
+     "text": "There is the sea, broad and vast,\nteeming with countless creatures, small and large."
+    },
+    {
+     "v": 26,
+     "text": "There the ships go to and fro,\nand there is Leviathan, whom you formed to play in it.{f}"
+    },
+    {
+     "v": 27,
+     "text": "All of them look to you\nto give them their food at the right time."
+    },
+    {
+     "v": 28,
+     "text": "You give it, and they gather it;\nyou open your hand, and they eat their fill of good things."
+    },
+    {
+     "v": 29,
+     "text": "When you hide your face, they panic.\nWhen you take away their breath, they die\nand go back to their dust."
+    },
+    {
+     "v": 30,
+     "text": "When you send out your breath, they are created,\nand you renew the face of the ground.{g}"
+    },
+    {
+     "v": 31,
+     "text": "May Yahweh’s glory last forever;\nmay Yahweh rejoice in what he has made."
+    },
+    {
+     "v": 32,
+     "text": "He looks at the earth and it trembles;\nhe touches the mountains and they smoke."
+    },
+    {
+     "v": 33,
+     "text": "I will sing to Yahweh as long as I live;\nI will make music to my God while I have breath."
+    },
+    {
+     "v": 34,
+     "text": "May my meditation please him;\nI will rejoice in Yahweh."
+    },
+    {
+     "v": 35,
+     "text": "May sinners vanish from the earth,\nand may the wicked be no more.\nBless Yahweh, my soul!\nPraise Yah!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "104:4",
+     "text": "The Hebrew can be read as winds serving as messengers or messengers made winds. This rendering follows the first reading in the surrounding weather imagery."
+    },
+    {
+     "m": "b",
+     "ref": "104:8",
+     "text": "The Hebrew can also be understood as the waters going up the mountains and down the valleys. This rendering takes mountains and valleys as the subjects of the verbs."
+    },
+    {
+     "m": "c",
+     "ref": "104:17",
+     "text": "The tree name is often rendered cypresses or firs; the Hebrew does not specify a modern species."
+    },
+    {
+     "m": "d",
+     "ref": "104:18",
+     "text": "The two Hebrew animal names are commonly identified with wild goats or ibexes and rock hyraxes."
+    },
+    {
+     "m": "e",
+     "ref": "104:24",
+     "text": "The last Hebrew term can denote possessions or things made or acquired. Its rendering here echoes the verse’s language of making."
+    },
+    {
+     "m": "f",
+     "ref": "104:26",
+     "text": "The final words can describe Leviathan playing in the sea or God playing with Leviathan. The source leaves the subject and referent open."
+    },
+    {
+     "m": "g",
+     "ref": "104:30",
+     "text": "The Hebrew uses the same word for the creatures’ breath in verse 29 and for what God sends here; ‘spirit’ is also possible here."
+    }
+   ],
+   "subheads": {
+    "1": "Yahweh, You Are Very Great",
+    "5": "The Waters and the Land",
+    "10": "Springs and Plants",
+    "14": "Food From the Earth",
+    "19": "Moon, Sun, Night, Day",
+    "24": "How Many Are Your Works",
+    "31": "May Yahweh Be Glad"
+   }
+  },
+  {
+   "n": 105,
+   "paras": [
+    1,
+    7,
+    12,
+    16,
+    23,
+    26,
+    37,
+    43
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Give thanks to Yahweh and call on his name;\ntell the peoples what he has done."
+    },
+    {
+     "v": 2,
+     "text": "Sing to him; make music to him;\nspeak of all his wonders."
+    },
+    {
+     "v": 3,
+     "text": "Take pride in his holy name;\nlet the hearts of those who seek Yahweh rejoice."
+    },
+    {
+     "v": 4,
+     "text": "Seek Yahweh and his strength;\nseek his presence continually."
+    },
+    {
+     "v": 5,
+     "text": "Remember the wonders he has done,\nhis signs and the judgments he pronounced,"
+    },
+    {
+     "v": 6,
+     "text": "you descendants of Abraham his servant,\nyou children of Jacob, his chosen ones."
+    },
+    {
+     "v": 7,
+     "text": "He is Yahweh our God;\nhis judgments reach throughout the earth."
+    },
+    {
+     "v": 8,
+     "text": "He remembers his covenant forever,\nthe word he commanded for a thousand generations,"
+    },
+    {
+     "v": 9,
+     "text": "the covenant he made with Abraham\nand the oath he swore to Isaac."
+    },
+    {
+     "v": 10,
+     "text": "He confirmed it to Jacob as a decree,\nto Israel as an everlasting covenant:"
+    },
+    {
+     "v": 11,
+     "text": "“To you I will give the land of Canaan,\nyour allotted inheritance.”"
+    },
+    {
+     "v": 12,
+     "text": "At the time they were few in number,\na small group living there as foreigners."
+    },
+    {
+     "v": 13,
+     "text": "They wandered from nation to nation,\nfrom one kingdom to another people."
+    },
+    {
+     "v": 14,
+     "text": "He let no one oppress them;\nfor their sake he rebuked kings:"
+    },
+    {
+     "v": 15,
+     "text": "“Do not touch those I have anointed,\nand do no harm to my prophets.”"
+    },
+    {
+     "v": 16,
+     "text": "He summoned famine against the land\nand broke its entire supply of bread.{a}"
+    },
+    {
+     "v": 17,
+     "text": "He sent a man ahead of them:\nJoseph was sold as a slave."
+    },
+    {
+     "v": 18,
+     "text": "They hurt his feet with shackles;\nhis life entered into iron.{b}"
+    },
+    {
+     "v": 19,
+     "text": "This lasted until what Joseph had said came true;\nYahweh’s word had put him to the test.{c}"
+    },
+    {
+     "v": 20,
+     "text": "The king sent word and released him;\nthe ruler of peoples set him free."
+    },
+    {
+     "v": 21,
+     "text": "He made Joseph master of his household\nand ruler over all his property,"
+    },
+    {
+     "v": 22,
+     "text": "to bind the king’s officials at will\nand teach his elders wisdom.{d}"
+    },
+    {
+     "v": 23,
+     "text": "Then Israel came to Egypt;\nJacob lived as a foreigner in the land of Ham.{e}"
+    },
+    {
+     "v": 24,
+     "text": "Yahweh made his people very fruitful\nand stronger than their enemies."
+    },
+    {
+     "v": 25,
+     "text": "He turned the Egyptians’ hearts to hate his people\nand deal craftily with his servants."
+    },
+    {
+     "v": 26,
+     "text": "He sent Moses his servant\nand Aaron, whom he had chosen."
+    },
+    {
+     "v": 27,
+     "text": "They performed his signs among them\nand wonders in the land of Ham."
+    },
+    {
+     "v": 28,
+     "text": "He sent darkness, and it grew dark;\nthey did not rebel against his words.{f}"
+    },
+    {
+     "v": 29,
+     "text": "He turned their waters into blood\nand killed their fish."
+    },
+    {
+     "v": 30,
+     "text": "Their land swarmed with frogs,\neven in the chambers of their kings."
+    },
+    {
+     "v": 31,
+     "text": "He spoke, and swarms came,\nwith gnats throughout their territory.{g}"
+    },
+    {
+     "v": 32,
+     "text": "He gave them hail for rain\nand flames of fire in their land."
+    },
+    {
+     "v": 33,
+     "text": "He struck their vines and fig trees\nand shattered the trees throughout their territory."
+    },
+    {
+     "v": 34,
+     "text": "He spoke, and locusts came,\nyoung locusts beyond counting.{h}"
+    },
+    {
+     "v": 35,
+     "text": "They ate every plant in the land\nand devoured the fruit of its soil."
+    },
+    {
+     "v": 36,
+     "text": "He struck down every firstborn in their land,\nthe first fruit of all their strength."
+    },
+    {
+     "v": 37,
+     "text": "He brought his people out with silver and gold;\nnot one of their tribes had anyone stumble."
+    },
+    {
+     "v": 38,
+     "text": "Egypt was glad when they left,\nbecause dread of them had fallen on the Egyptians."
+    },
+    {
+     "v": 39,
+     "text": "He spread a cloud as a covering\nand sent fire to light the night."
+    },
+    {
+     "v": 40,
+     "text": "They asked, and he brought quail;\nhe satisfied them with bread from heaven.{i}"
+    },
+    {
+     "v": 41,
+     "text": "He opened the rock, and water gushed out;\nit flowed through the dry places like a river."
+    },
+    {
+     "v": 42,
+     "text": "For he remembered his holy word\nand Abraham his servant."
+    },
+    {
+     "v": 43,
+     "text": "He led his people out with joy,\nhis chosen ones with shouts of delight."
+    },
+    {
+     "v": 44,
+     "text": "He gave them the lands of nations;\nthey inherited the fruits of other peoples’ labor,"
+    },
+    {
+     "v": 45,
+     "text": "so that they might keep his statutes\nand observe his instructions.\nPraise Yah!"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "105:16",
+     "text": "Literally, ‘he broke every staff of bread’: the image is of a broken support, here the supply of bread."
+    },
+    {
+     "m": "b",
+     "ref": "105:18",
+     "text": "The unusual Hebrew says Joseph’s life or person ‘entered iron’; it does not identify the bodily placement of the iron."
+    },
+    {
+     "m": "c",
+     "ref": "105:19",
+     "text": "The text does not explicitly name the speaker of ‘his word’ in the first line; the second line explicitly names Yahweh’s word."
+    },
+    {
+     "m": "d",
+     "ref": "105:22",
+     "text": "‘At will’ renders the Hebrew ‘by his person/soul,’ read here as Joseph’s discretion."
+    },
+    {
+     "m": "e",
+     "ref": "105:23",
+     "text": "‘Land of Ham’ is the psalm’s poetic designation for Egypt here and in verse 27."
+    },
+    {
+     "m": "f",
+     "ref": "105:28",
+     "text": "The pinned Hebrew reads ‘they did not rebel’ without naming the group in this line; the subject is left open."
+    },
+    {
+     "m": "g",
+     "ref": "105:31",
+     "text": "The Hebrew names two kinds of swarming pests, conventionally rendered swarms of flies and gnats or lice; the exact species are uncertain."
+    },
+    {
+     "m": "h",
+     "ref": "105:34",
+     "text": "The source uses two locust terms. ‘Young locusts’ reflects a common understanding of the second, without asserting a species."
+    },
+    {
+     "m": "i",
+     "ref": "105:40",
+     "text": "Hebrew uses a singular verb, literally ‘he asked,’ without naming its subject; the rendering understands it collectively of the people."
+    }
+   ],
+   "subheads": {
+    "1": "Tell What He Has Done",
+    "7": "Yahweh Keeps His Promise",
+    "12": "Joseph in Egypt",
+    "23": "Moses and the Plagues",
+    "37": "Out of Egypt"
+   }
+  }
+ ]
+}
