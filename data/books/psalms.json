@@ -2,7 +2,7 @@
  "id": "psalms",
  "name": "Psalms",
  "division": "Old Testament",
- "sourceNote": "Psalms reader 1–40: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 623 Hebrew records are represented in 603 stable numbered reader verses and 36 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. WLC 37:1 splits into a title and reader verse 1. WLC 36:1 and 38:1–40:1 (the first record of each of Psalms 38–40) are standalone titles. The source workflow for reader chapters 41–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Psalms reader 1–45: original thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14 (revision 2408955b1f3a1ea8acfdf5f51155674917e491b0, dated 2022-03-10). Raw wlc/Ps.xml SHA-256 fe55eef316a65fb0f46d833d526ca2fd722e86ff7339f1a39f0c5b7f9062ced2, Git blob 2da40d4bfc7d1772eccb6f49cf027f460b8be4f4. Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ps.xml. All 699 Hebrew records are represented in 675 stable numbered reader verses and 40 titles before reader verse 1. In Psalms 11, 14, and 15 the WLC first record contains both title and reader verse 1; WLC 13:6 is represented across existing reader verses 13:5–6. WLC 16:1 and 17:1 divide into title plus reader verse 1; the Psalm 18 title includes WLC 18:1 and the speech introduction from WLC 18:2, without duplicating that introduction in reader 18:1. WLC Psalms 21 and 22 open with unnumbered titles in the reader; WLC 23:1, 24:1, and 25:1 are split into a title and reader verse 1. WLC 26:1–29:1 (the first record of each of Psalms 26–29) divide into a title and reader verse 1. WLC 30:1 is the title; WLC 30:2–13 corresponds to reader 30:1–12. WLC 31:1 and 34:1 are standalone titles, WLC 32:1 and 35:1 each split into a title and reader verse 1, and Psalm 33 has no heading. WLC 37:1 splits into a title and reader verse 1. WLC 36:1 and 38:1–40:1 (the first record of each of Psalms 38–40) are standalone titles. Psalms 41, 42, 44 and 45 have standalone WLC titles; Psalm 43 remains a separate untitled psalm. Psalm 41 ends Book One. Psalm 42 retains the reader’s Book Two heading separately from the WLC superscription. The source workflow for reader chapters 46–150 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -535,6 +535,55 @@
    {
     "source": "40:2–18",
     "reader": "40:1–17",
+    "verseOffset": -1
+   },
+   {
+    "source": "41:1",
+    "reader": "41:intro",
+    "field": "title",
+    "position": "before reader 41:1"
+   },
+   {
+    "source": "41:2–14",
+    "reader": "41:1–13",
+    "verseOffset": -1
+   },
+   {
+    "source": "42:1",
+    "reader": "42:intro",
+    "field": "title",
+    "position": "before reader 42:1"
+   },
+   {
+    "source": "42:2–12",
+    "reader": "42:1–11",
+    "verseOffset": -1
+   },
+   {
+    "source": "43:1–5",
+    "reader": "43:1–5",
+    "verseOffset": 0
+   },
+   {
+    "source": "44:1",
+    "reader": "44:intro",
+    "field": "title",
+    "position": "before reader 44:1"
+   },
+   {
+    "source": "44:2–27",
+    "reader": "44:1–26",
+    "verseOffset": -1
+   },
+   {
+    "source": "45:1",
+    "reader": "45:intro",
+    "field": "title",
+    "position": "before reader 45:1"
+   },
+   {
+    "source": "45:2–18",
+    "reader": "45:1–17",
     "verseOffset": -1
    }
   ]
@@ -4623,85 +4672,90 @@
    "verses": [
     {
      "v": 1,
-     "text": "Happy is the one who thinks of the poor.\nYahweh will rescue him on a day of trouble."
+     "text": "How fortunate the one who pays attention to the vulnerable!\nWhen trouble comes, Yahweh will bring that person to safety."
     },
     {
      "v": 2,
-     "text": "Yahweh will guard him and preserve his life.\nHe will be called happy in the land,{a}\nand you will not leave him to his enemies’ desires."
+     "text": "May Yahweh guard them and keep them alive; may they be called blessed in the land.\nDo not hand them over to what their enemies want.{b}"
     },
     {
      "v": 3,
-     "text": "Yahweh will hold him up on his sickbed.\nYou will turn over his bed and heal him in his illness.{b}"
+     "text": "Yahweh will support them on their sickbed;\nin their illness you turn their bed around.{c}"
     },
     {
      "v": 4,
-     "text": "I said, “Yahweh, be kind to me.\nHeal me, for I have sinned against you.”"
+     "text": "I said, “Yahweh, have mercy on me.\nHeal me, for I have sinned against you.”"
     },
     {
      "v": 5,
-     "text": "My enemies say cruel things about me:\n“How long until he dies and his name is gone?”"
+     "text": "My enemies speak ill of me, saying,\n“When will he die and his name disappear?”"
     },
     {
      "v": 6,
-     "text": "If one of them comes to visit, his words are hollow.\nHis heart collects bad news,\nand he spreads it once he is outside."
+     "text": "If one of them comes to visit, he talks falsely and stores up malice in his heart;\nthen he goes outside and talks about me."
     },
     {
      "v": 7,
-     "text": "Everyone who hates me whispers about me.\nThey imagine the worst for me."
+     "text": "All those who hate me whisper together about me;\nthey imagine the worst for me."
     },
     {
      "v": 8,
-     "text": "They say, “Some terrible sickness{c} has taken hold of him.\nHe has lain down and will not get up again.”"
+     "text": "“Something deadly has settled on him,” they say.\n“Now that he lies down, he will not get up again.”{d}"
     },
     {
      "v": 9,
-     "text": "Even my close friend, the one I trusted,\nwho ate at my table,\nhas lifted his heel against me.{d}"
+     "text": "Even my close friend, the one I trusted, who ate my bread,\nhas raised his heel against me.{e}"
     },
     {
      "v": 10,
-     "text": "But you, Yahweh, be kind to me.\nRaise me up, and I will give them what they have earned."
+     "text": "But you, Yahweh, show me mercy and raise me up,\nso that I may repay them."
     },
     {
      "v": 11,
-     "text": "This is how I know you delight in me:\nmy enemy has not won against me."
+     "text": "This is how I know you delight in me:\nmy enemy does not raise a shout of victory over me."
     },
     {
      "v": 12,
-     "text": "You hold me up because I am honest,\nand you keep me in your presence forever."
+     "text": "You have upheld me in my integrity\nand set me in your presence forever."
     },
     {
      "v": 13,
-     "text": "Praise to Yahweh, Israel’s God,\nfrom age to age!\nAmen and Amen.{e}"
+     "text": "Blessed be Yahweh, the God of Israel, from eternity to eternity!\nAmen and amen.{f}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "41:2",
-     "text": "Some Hebrew copies say “and may he be called happy.”"
+     "ref": "41 title",
+     "text": "WLC 41:1 is the heading; WLC 41:2–14 map to reader 41:1–13."
     },
     {
      "m": "b",
-     "ref": "41:3",
-     "text": "Hebrew “you turn over all his bed in his sickness.”"
+     "ref": "41:2",
+     "text": "The WLC reading tradition has ‘be called blessed.’ The last line switches to direct address to Yahweh."
     },
     {
      "m": "c",
-     "ref": "41:8",
-     "text": "Hebrew “a thing of Belial,” meaning worthlessness or ruin."
+     "ref": "41:3",
+     "text": "The Hebrew speaks of turning the entire bed in illness, an image often understood as tending the sick person or reversing the illness."
     },
     {
      "m": "d",
-     "ref": "41:9",
-     "text": "Hebrew “the man of my peace.” Jesus applies this verse to Judas in John 13:18."
+     "ref": "41:8",
+     "text": "The Hebrew expression can indicate a destructive or deadly thing; no specific illness is named."
     },
     {
      "m": "e",
+     "ref": "41:9",
+     "text": "Raising the heel is an image of hostile betrayal by someone trusted."
+    },
+    {
+     "m": "f",
      "ref": "41:13",
-     "text": "This blessing ends Book One of the Psalms (Psalms 1–41). Each of the five books ends with a blessing like it (41:13, 72:18–19, 89:52, 106:48), and Psalm 150 ends the whole collection."
+     "text": "This blessing and double Amen close Book One of the Psalms. The source gives the words within Psalm 41; they are not a separate heading."
     }
    ],
-   "title": "For the music director. A psalm of David.",
+   "title": "For the music leader. A psalm of David.{a}",
    "subheads": {
     "1": "Kind to the Poor",
     "4": "Enemies in My Sickbed",
@@ -4719,73 +4773,88 @@
    "verses": [
     {
      "v": 1,
-     "text": "Like a deer that craves a stream of water,\nmy soul craves you, God."
+     "text": "As a deer longs for flowing streams,\nso my whole being longs for you, God."
     },
     {
      "v": 2,
-     "text": "The living God is who I thirst for.\nWhen can I go to see his face?"
+     "text": "I thirst for God, for the living God;\nwhen may I come and appear before God?{b}"
     },
     {
      "v": 3,
-     "text": "Tears are my only food by day and by night,\nwhile people keep asking me,\n“Where is your God?”"
+     "text": "Tears have been my food day and night\nwhile all day people ask me, “Where is your God?”"
     },
     {
      "v": 4,
-     "text": "This is what I remember as I pour out my heart:\nI used to walk along with the crowd,\nleading them to God’s house\nwith shouts of joy and praise,\na huge throng celebrating a holy day."
+     "text": "I remember these things and pour out my heart:\nI used to go with the crowd, leading them to God’s house\namid shouts of joy and thanks, a multitude keeping festival.{c}"
     },
     {
      "v": 5,
-     "text": "Why are you so low, my soul?\nWhy are you groaning inside me?\nHope in God! I will praise him once more,\nmy savior who is near.{b}"
+     "text": "Why do you sink so low, my soul? Why are you in turmoil within me?\nWait in hope for God; I will yet thank him\nfor the saving help that comes from his presence.{d}"
     },
     {
      "v": 6,
-     "text": "My God, my soul is low inside me.\nSo I think of you from the land of the Jordan,\nfrom the peaks of Hermon, from Mount Mizar.{c}"
+     "text": "My God, my soul sinks within me;\nso I remember you from the land of the Jordan,\nfrom the heights of Hermon, from Mount Mizar.{e}"
     },
     {
      "v": 7,
-     "text": "Deep waters call to deep waters\nin the roar of your waterfalls.\nEvery one of your breakers and waves\nhas rolled over me."
+     "text": "Deep calls to deep amid the roar of your waterfalls;\nall your breakers and waves have swept over me."
     },
     {
      "v": 8,
-     "text": "By day Yahweh sends out his faithful love,\nand at night I have his song with me,\na prayer to the God of my life."
+     "text": "By day Yahweh commands his faithful love;\nat night his song is with me, a prayer to the God of my life.{f}"
     },
     {
      "v": 9,
-     "text": "I say to God, my rock,\n“Why have you forgotten me?\nWhy must I walk about grieving\nwhile the enemy bullies me?”"
+     "text": "I say to God, my rock, “Why have you forgotten me?\nWhy must I go about mourning under the enemy’s oppression?”"
     },
     {
      "v": 10,
-     "text": "My enemies taunt me, and it feels like my bones are breaking.{d}\nAll day they ask me,\n“Where is your God?”"
+     "text": "My foes taunt me with words that crush my bones,\nasking all day long, “Where is your God?”"
     },
     {
      "v": 11,
-     "text": "Why are you so low, my soul?\nWhy are you groaning inside me?\nHope in God! I will praise him once more,\nmy savior and my God."
+     "text": "Why do you sink so low, my soul? Why are you in turmoil within me?\nWait in hope for God; I will yet thank him,\nmy rescuer, my God.{g}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "42 title",
-     "text": "This is the start of Book Two of the Psalms (Psalms 42–72). In Psalms 42–83 the name Yahweh appears much less often and the word “God” (Elohim) much more often than in the rest of the Psalms. Korah’s family were temple singers. See 1 Chronicles 6:31–37. Maskil is a word of uncertain meaning, perhaps “a skillful psalm.”"
+     "text": "WLC 42:1 is a standalone heading, and 42:2–12 map to reader 42:1–11. Maskil is an uncertain Hebrew title term associated with insight or instruction. Book Two begins here."
     },
     {
      "m": "b",
-     "ref": "42:5",
-     "text": "Hebrew “the saving acts of his face.” Some Hebrew copies, the Septuagint, and the Syriac move the first word of verse 6 here and read, “my savior and my God,” as in verse 11 and in 43:5."
+     "ref": "42:2",
+     "text": "The pointed verb means ‘appear’ or ‘be seen.’ Hebrew then says ‘the face of God,’ and the idiom means coming into God's presence."
     },
     {
      "m": "c",
-     "ref": "42:6",
-     "text": "Mount Mizar means “little mountain.” It is not known from anywhere else. The setting is the upper Jordan below Mount Hermon."
+     "ref": "42:4",
+     "text": "The Hebrew procession wording is difficult; it can describe leading the crowd or moving with it."
     },
     {
      "m": "d",
-     "ref": "42:10",
-     "text": "Or “like a sword in my bones.” The Hebrew is uncertain."
+     "ref": "42:5",
+     "text": "The WLC ends the refrain here with ‘the rescues of his face’; ‘my God’ opens the next verse. The repeated refrain at 42:11 and 43:5 has ‘the rescues of my face and my God.’"
+    },
+    {
+     "m": "e",
+     "ref": "42:6",
+     "text": "Hebrew plural ‘Hermons’ probably refers to the Hermon heights. Mount Mizar is not identified with certainty."
+    },
+    {
+     "m": "f",
+     "ref": "42:8",
+     "text": "‘His song’ follows the WLC reading tradition."
+    },
+    {
+     "m": "g",
+     "ref": "42:11",
+     "text": "Hebrew ‘the rescues of my face and my God,’ often understood as the one who saves me and lifts my face. This wording returns in Psalm 43."
     }
    ],
    "heading": "Book Two (Psalms 42–72)",
-   "title": "For the music director. A maskil of the sons of Korah.{a}",
+   "title": "For the music leader. A maskil of the sons of Korah.{a}",
    "subheads": {
     "1": "Thirsty for God",
     "5": "Why Am I So Low?",
@@ -4802,26 +4871,32 @@
    "verses": [
     {
      "v": 1,
-     "text": "Clear my name, God, and argue my case\nagainst a people who are not loyal.\nRescue me from the liar and the cheat."
+     "text": "Give judgment for me, God, and plead my case against a faithless nation;\ndeliver me from the deceitful and unjust."
     },
     {
      "v": 2,
-     "text": "You are the God who keeps me safe,\nso why have you pushed me away?\nWhy must I walk about grieving\nwhile the enemy bullies me?"
+     "text": "You are the God in whom I take refuge. Why have you rejected me?\nWhy must I go about mourning under the enemy’s oppression?"
     },
     {
      "v": 3,
-     "text": "Send out your light and your truth as my guides.\nMay they bring me up to your holy mountain,\nthe place where you live."
+     "text": "Send out your light and your truth; let them guide me.\nLet them bring me to your holy mountain, to the place where you dwell."
     },
     {
      "v": 4,
-     "text": "Then I will come to God’s altar,\nto God, my greatest delight.\nI will praise you with the harp,\nGod, my God."
+     "text": "Then I will go to God’s altar, to God, my greatest joy.\nI will thank you with the lyre, God, my God."
     },
     {
      "v": 5,
-     "text": "Why are you so low, my soul?\nWhy are you groaning inside me?\nHope in God! I will praise him once more,\nmy savior and my God."
+     "text": "Why do you sink so low, my soul? Why are you in turmoil within me?\nWait in hope for God; I will yet thank him,\nmy rescuer, my God.{a}"
     }
    ],
-   "notes": [],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "43:5",
+     "text": "This is the same refrain as reader Psalm 42:11. The recurring refrain and shared laments suggest a close literary relationship, but the pinned Hebrew presents these as separate psalms. Psalm 43 has no heading."
+    }
+   ],
    "subheads": {
     "1": "Defend Me",
     "3": "Lead Me to Your Mountain"
@@ -4839,132 +4914,132 @@
    "verses": [
     {
      "v": 1,
-     "text": "We heard the story, God, with our own ears.\nOur ancestors passed it down to us:\nthe deeds you did in their time,\nin days long gone."
+     "text": "God, we have heard with our own ears; our ancestors told us\nwhat you did in their days, in days long ago."
     },
     {
      "v": 2,
-     "text": "With your own hand you drove nations out\nand planted our ancestors in their place.\nYou crushed other peoples\nand let our ancestors spread out.{a}"
+     "text": "Your hand drove out nations and planted our ancestors;\nyou brought trouble on peoples and made our ancestors spread out.{b}"
     },
     {
      "v": 3,
-     "text": "They did not take the land by the edge of a sword.\nTheir own muscles did not give them the win.\nThe victory came from your right hand and your arm,\nand from the light of your face,\nbecause you loved them."
+     "text": "It was not by their sword that they took the land, nor did their own arm save them.\nIt was your right hand, your arm, and the light of your face,\nbecause you took delight in them."
     },
     {
      "v": 4,
-     "text": "You are my King, God.\nOrder victories{b} for Jacob."
+     "text": "You yourself are my king, God;\ncommand victories for Jacob!"
     },
     {
      "v": 5,
-     "text": "Through you we shove back those who attack us.\nBy your name we trample those who rise against us."
+     "text": "With you we push back our foes;\nthrough your name we tread down those who rise against us."
     },
     {
      "v": 6,
-     "text": "I do not trust in my bow,\nand my sword cannot give me the win."
+     "text": "I do not put my trust in my bow,\nand my sword will not save me."
     },
     {
      "v": 7,
-     "text": "You are the one who rescued us from our attackers.\nYou embarrassed those who hate us."
+     "text": "You have saved us from our enemies\nand put those who hate us to shame."
     },
     {
      "v": 8,
-     "text": "All day long we have praised God,\nand we will thank your name forever.\nSelah"
+     "text": "All day long we boast in God,\nand we will thank your name forever.\nSelah{c}"
     },
     {
      "v": 9,
-     "text": "But now you have turned us away and shamed us.\nOur armies march out without you."
+     "text": "Yet you have rejected and humiliated us;\nyou no longer go out with our armies."
     },
     {
      "v": 10,
-     "text": "You make us run from our attackers,\nand those who hate us take whatever they please."
+     "text": "You turn us back before the enemy,\nand those who hate us plunder as they please."
     },
     {
      "v": 11,
-     "text": "You gave us away like sheep for dinner,\nand you spread us out among the nations."
+     "text": "You hand us over like sheep for food\nand scatter us among the nations."
     },
     {
      "v": 12,
-     "text": "You sold your people for next to nothing,\nand you made no profit from the sale."
+     "text": "You sell your people for next to nothing;\nyou do not increase your wealth by what you charge."
     },
     {
      "v": 13,
-     "text": "Our neighbors now laugh at us.\nThose around us tease and sneer."
+     "text": "You make us a disgrace to our neighbors,\na laughingstock to all who surround us."
     },
     {
      "v": 14,
-     "text": "To the nations we have become a byword.\nPeoples toss their heads over us."
+     "text": "You make us a byword among the nations;\npeoples shake their heads at us."
     },
     {
      "v": 15,
-     "text": "My shame is in front of me all day,\nand disgrace covers my face,"
+     "text": "My humiliation is before me all day long,\nand the shame on my face covers me,"
     },
     {
      "v": 16,
-     "text": "at the sound of those who insult and curse me,\nand at the sight of my enemy getting even."
+     "text": "at the sound of the one who insults and reviles,\nat the sight of the enemy bent on revenge."
     },
     {
      "v": 17,
-     "text": "All this has happened to us,\nyet we have not forgotten you\nor broken faith with your agreement."
+     "text": "All this came on us, though we did not forget you\nor prove false to your covenant."
     },
     {
      "v": 18,
-     "text": "Our hearts have not turned back.\nOur feet have not left your path."
+     "text": "Our hearts did not turn back,\nnor did our steps stray from your path.{d}"
     },
     {
      "v": 19,
-     "text": "You crushed us and left us among jackals{c}\nand covered us with deep darkness."
+     "text": "Yet you crushed us in a haunt of jackals\nand covered us in deep darkness."
     },
     {
      "v": 20,
-     "text": "Had we forgotten our God’s name\nor reached out to a foreign god,"
+     "text": "If we had forgotten the name of our God\nor spread out our hands to a foreign god,"
     },
     {
      "v": 21,
-     "text": "Would God not find that out?\nHe knows what is hidden in every heart."
+     "text": "would God not find it out?\nAfter all, he knows what lies hidden in the heart."
     },
     {
      "v": 22,
-     "text": "But for your sake we are killed all day long.\nWe are treated like sheep for the butcher.{d}"
+     "text": "It is on your account that we face death all day long;\nwe are reckoned as sheep for slaughter."
     },
     {
      "v": 23,
-     "text": "Wake up! Why are you asleep, Lord?\nGet up! Do not push us away for good."
+     "text": "Wake up! Why are you sleeping, my Lord?\nRouse yourself; do not reject us forever."
     },
     {
      "v": 24,
-     "text": "Why are you hiding?\nWhy do you forget how we suffer and are bullied?"
+     "text": "Why do you hide your face\nand forget our suffering and oppression?"
     },
     {
      "v": 25,
-     "text": "We are sunk down in the dust.\nOur bodies are pressed to the ground."
+     "text": "We have sunk down to the dust;\nour bodies cling to the ground."
     },
     {
      "v": 26,
-     "text": "Get up and help us!\nBuy us back, because of your faithful love."
+     "text": "Rise and come to our aid;\nbuy us back for the sake of your faithful love."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "44:2",
-     "text": "Or “but you set them free.”"
+     "ref": "44 title",
+     "text": "WLC 44:1 is the heading; WLC 44:2–27 map to reader 44:1–26. Maskil is an uncertain Hebrew title term associated with insight or instruction."
     },
     {
      "m": "b",
-     "ref": "44:4",
-     "text": "The Hebrew says “victories.” The Septuagint and Syriac say, “You are my King and my God, who orders victories.”"
+     "ref": "44:2",
+     "text": "The terse Hebrew uses pronouns. The planting and spreading are understood here of the ancestors, while the dispossession and distress concern the other peoples."
     },
     {
      "m": "c",
-     "ref": "44:19",
-     "text": "The Hebrew says “jackals.” Some copies read “sea monster.”"
+     "ref": "44:8",
+     "text": "Selah is a Hebrew performance marking of uncertain meaning."
     },
     {
      "m": "d",
-     "ref": "44:22",
-     "text": "Romans 8:36 quotes this verse."
+     "ref": "44:18",
+     "text": "The first Hebrew negative can govern both parallel clauses, as rendered here; the second clause does not repeat it."
     }
    ],
-   "title": "For the music director. By the sons of Korah. A maskil.",
+   "title": "For the music leader. Of the sons of Korah. A maskil.{a}",
    "subheads": {
     "1": "What Our Ancestors Told Us",
     "4": "Victory Comes From You",
@@ -4985,101 +5060,96 @@
    "verses": [
     {
      "v": 1,
-     "text": "My heart overflows with a lovely theme.\nI recite my poem to the king.\nMy tongue is like the pen of a fast writer."
+     "text": "My heart overflows with good words. I recite my verses for the king;\nmy tongue is the pen of a skilled scribe."
     },
     {
      "v": 2,
-     "text": "You are better looking than any other man.\nKind words flow from your lips.\nThis shows that God has blessed you forever."
+     "text": "You are more handsome than any other man; grace has been poured on your lips.\nThat is why God has blessed you forever."
     },
     {
      "v": 3,
-     "text": "Strap your sword at your side, mighty one.\nPut on your glory and majesty."
+     "text": "Strap your sword at your side, mighty one,\nin your glory and splendor."
     },
     {
      "v": 4,
-     "text": "In your majesty, ride out to victory\nfor the sake of truth, humility, and fairness.{c}\nMay your right hand do astonishing things."
+     "text": "In your splendor ride to victory for truth, humility, and righteousness;\nlet your right hand teach you deeds that inspire awe.{b}"
     },
     {
      "v": 5,
-     "text": "Your sharp arrows pierce the king’s enemies through the heart.\nNations collapse beneath you."
+     "text": "Your arrows are sharp; peoples fall beneath you.\nThey strike the hearts of the king’s enemies."
     },
     {
      "v": 6,
-     "text": "Your throne, God, lasts forever and ever.{d}\nYour kingdom is ruled with a fair rod."
+     "text": "Your throne, O God, lasts forever and ever;\nthe scepter of your kingdom is a scepter of justice.{c}"
     },
     {
      "v": 7,
-     "text": "You love goodness and hate evil.\nSo God, your God, has poured the oil of joy\non you more than on your friends."
+     "text": "You love righteousness and hate wickedness.\nThat is why God, your God, has anointed you\nwith the oil of gladness beyond your companions."
     },
     {
      "v": 8,
-     "text": "All your robes smell of myrrh, aloes, and cassia.\nMusic from ivory palaces makes you glad."
+     "text": "Myrrh, aloes, and cassia scent all your garments;\nfrom ivory palaces, stringed instruments gladden you."
     },
     {
      "v": 9,
-     "text": "Daughters of kings are among your honored guests.\nThe queen stands on your right, wearing gold from Ophir."
+     "text": "Kings’ daughters are among the women you honor;\nat your right stands the queen in gold from Ophir."
     },
     {
      "v": 10,
-     "text": "Listen, daughter, think it over and pay attention.\nPut your own people and your father’s house behind you."
+     "text": "Listen, daughter, look and give ear;\nforget your people and your father’s household."
     },
     {
      "v": 11,
-     "text": "The king will long for your beauty.\nHe is your lord, so honor him."
+     "text": "Then the king will long for your beauty.\nHe is your lord; bow to him."
     },
     {
      "v": 12,
-     "text": "The people of Tyre will bring a gift.\nThe richest people will ask for your favor."
+     "text": "The daughter of Tyre comes with a gift;\nthe wealthy among the people will seek your favor.{d}"
     },
     {
      "v": 13,
-     "text": "The princess is dressed in splendor inside the palace.{e}\nHer gown is woven with gold."
+     "text": "Inside, the king’s daughter is splendid through and through;\nher dress is worked with gold."
     },
     {
      "v": 14,
-     "text": "In colorful clothes she is led to the king.\nHer bridesmaids follow behind her,\nand are brought to you."
+     "text": "In embroidered garments she is led to the king;\nher young companions, the maidens following her, are brought to you."
     },
     {
      "v": 15,
-     "text": "They are led along with happiness and joy.\nThey enter the king’s palace."
+     "text": "They are led in amid gladness and rejoicing;\nthey enter the king’s palace."
     },
     {
      "v": 16,
-     "text": "Your sons will follow your ancestors on the throne.\nYou will name them princes across the whole land."
+     "text": "Your sons will take the place of your fathers;\nyou will appoint them as princes throughout the land."
     },
     {
      "v": 17,
-     "text": "I will make your name remembered in every generation.\nSo the nations will praise you forever and ever."
+     "text": "I will keep your name in memory from generation to generation;\ntherefore peoples will praise you forever and ever."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "45 title",
-     "text": "Hebrew shoshannim, probably a tune name. It is also in the titles of Psalms 60, 69, and 80."
+     "text": "WLC 45:1 is the heading; verses 2–18 map to reader 45:1–17. ‘Lilies’ is probably a musical direction, although its function is uncertain. Maskil is an uncertain title term."
     },
     {
      "m": "b",
-     "ref": "45 title",
-     "text": "This is a song for a royal wedding. It speaks to the king (verses 2–9) and to his bride (verses 10–15)."
+     "ref": "45:4",
+     "text": "The Hebrew puts ‘humility’ and ‘righteousness’ close together; another possibility is ‘humble righteousness.’"
     },
     {
      "m": "c",
-     "ref": "45:4",
-     "text": "The Hebrew is unusual. It may mean “for truth and humble goodness.”"
+     "ref": "45:6",
+     "text": "Hebrew can be read as direct address (‘O God’), as rendered, or as describing the throne as divine or God-given. The next verse distinguishes ‘God, your God’ as the one who anoints."
     },
     {
      "m": "d",
-     "ref": "45:6",
-     "text": "This follows the Hebrew and the Septuagint, which call the king “God” (Elohim). Hebrews 1:8–9 quotes verses 6–7 about the Son. Other possible readings are “Your throne is God’s throne forever and ever,” or “Your throne is like God’s.”"
-    },
-    {
-     "m": "e",
-     "ref": "45:13",
-     "text": "Hebrew “within.”"
+     "ref": "45:12",
+     "text": "‘Daughter of Tyre’ personifies the city or its people, rather than necessarily identifying one woman."
     }
    ],
-   "title": "For the music director, to the tune “Lilies.”{a} By the sons of Korah. A maskil. A love song.{b}",
+   "title": "For the music leader. According to “Lilies.” Of the sons of Korah. A maskil. A love song.{a}",
    "subheads": {
     "1": "A Song for the King",
     "2": "You Are the Finest of Men",
