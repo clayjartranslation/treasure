@@ -2,7 +2,7 @@
  "id": "isaiah",
  "name": "Isaiah",
  "division": "Old Testament",
- "sourceNote": "Isaiah reader 1–55: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 1099 source records map to stable numbered reader verses. WLC 8:23 maps to reader 9:1 and WLC 9:1–20 maps to reader 9:2–21; other verses are direct. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. Isaiah 13:1, 14:28, and 15:1 retain their numbered pronouncement superscriptions. Isaiah 17:1 and 19:1 retain their numbered pronouncements. Isaiah 30:6 retains its numbered pronouncement. Isaiah 38:9 retains the numbered superscription for Hezekiah’s poem. Isaiah 36–39 follows this source’s wording and sequence where the parallel account in 2 Kings differs. The servant poem continues from 52:13 through 53:12 across stable reader chapter coordinates. The source workflow for reader chapters 56–66 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Isaiah reader 1–60: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 1189 source records map to stable numbered reader verses. WLC 8:23 maps to reader 9:1 and WLC 9:1–20 maps to reader 9:2–21; other verses are direct. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. Isaiah 13:1, 14:28, and 15:1 retain their numbered pronouncement superscriptions. Isaiah 17:1 and 19:1 retain their numbered pronouncements. Isaiah 30:6 retains its numbered pronouncement. Isaiah 38:9 retains the numbered superscription for Hezekiah’s poem. Isaiah 36–39 follows this source’s wording and sequence where the parallel account in 2 Kings differs. The servant poem continues from 52:13 through 53:12 across stable reader chapter coordinates. The source workflow for reader chapters 61–66 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -284,6 +284,31 @@
    {
     "source": "55:1–13",
     "reader": "55:1–13",
+    "verseOffset": 0
+   },
+   {
+    "source": "56:1–12",
+    "reader": "56:1–12",
+    "verseOffset": 0
+   },
+   {
+    "source": "57:1–21",
+    "reader": "57:1–21",
+    "verseOffset": 0
+   },
+   {
+    "source": "58:1–14",
+    "reader": "58:1–14",
+    "verseOffset": 0
+   },
+   {
+    "source": "59:1–21",
+    "reader": "59:1–21",
+    "verseOffset": 0
+   },
+   {
+    "source": "60:1–22",
+    "reader": "60:1–22",
     "verseOffset": 0
    }
   ]
@@ -7088,78 +7113,63 @@
    "verses": [
     {
      "v": 1,
-     "text": "This is what Yahweh says:\n“Be fair and do what is right.\nMy rescue is about to come,\nand my goodness is about to be shown."
+     "text": "This is what Yahweh says:\n“Guard justice and do what is right,\nfor my salvation is about to come, and my righteousness is about to be revealed."
     },
     {
      "v": 2,
-     "text": "Happy is the person who lives this way,\nwho holds on to it,\nwho keeps the Sabbath and does not treat it as common,\nand who stops his hand from doing wrong.”"
+     "text": "How fortunate the person who does this, the human being who holds on to it,\nwho keeps the Sabbath without profaning it and keeps their hands from doing any harm."
     },
     {
      "v": 3,
-     "text": "No foreigner who has joined Yahweh should think,\n“Yahweh will surely shut me out of his people.”\nNo eunuch should think,\n“Look at me. I am a withered tree.”"
+     "text": "Let no foreigner who has joined Yahweh say, ‘Yahweh will surely separate me from his people.’\nLet no eunuch say, ‘Look at me; I am a dry tree.’”"
     },
     {
      "v": 4,
-     "text": "This is what Yahweh says:\n“Eunuchs who keep my Sabbaths,\nchoose what pleases me,\nand hold tight to my covenant,"
+     "text": "For this is what Yahweh says to the eunuchs who keep my Sabbaths,\nchoose what pleases me and hold firmly to my covenant:"
     },
     {
      "v": 5,
-     "text": "will get something from me inside my house and walls.{a}\nIt is better than sons or daughters.\nI will give each one a name that lasts forever,\none that will never be erased."
+     "text": "“Within my house and walls I will give them a memorial and a name\nbetter than sons and daughters.\nI will give each an enduring name that will not be cut off.{a}"
     },
     {
      "v": 6,
-     "text": "Foreigners will join Yahweh to serve him,\nlove his name, and be his servants.\nThey will keep the Sabbath and not make it common,\nand they will hold tight to my covenant."
+     "text": "And the foreigners who join themselves to Yahweh to minister to him,\nto love Yahweh’s name and be his servants, all who keep the Sabbath without profaning it\nand hold firmly to my covenant,"
     },
     {
      "v": 7,
-     "text": "I will lead these people to my holy mountain\nand make them glad inside my house of prayer.\nTheir burnt offerings and sacrifices\nwill be welcome on my altar.\nMy house will be named a house of prayer\nfor every people.”{b}"
+     "text": "I will bring them to my holy mountain and make them glad in my house of prayer.\nTheir burnt offerings and sacrifices will be welcome at my altar.\nFor my house will be called a house of prayer for all peoples.”"
     },
     {
      "v": 8,
-     "text": "The Lord Yahweh, who brings home the scattered people of Israel, announces:\n“I will bring in still more people,\nbesides the ones already gathered.”"
+     "text": "The Lord Yahweh, who gathers Israel’s scattered ones, declares:\n“I will gather still others to Israel, besides those already gathered.”{b}"
     },
     {
      "v": 9,
-     "text": "Come and eat, all you wild animals,\nall you creatures of the forest!"
+     "text": "All you beasts of the field, come and eat, all you beasts of the forest!"
     },
     {
      "v": 10,
-     "text": "Israel’s lookouts are blind.{c}\nNone of them knows a thing.\nEvery one is a mute guard dog\nthat cannot bark.\nThey sprawl on the ground, dreaming,{d}\nand love to snooze."
+     "text": "Israel’s watchmen are all blind; none of them knows anything.\nThey are all mute dogs that cannot bark, dreaming, lying down, loving to doze."
     },
     {
      "v": 11,
-     "text": "They are greedy dogs\nthat never get enough.\nThese are the shepherds,\nand they understand nothing.\nThey all go their own way,\nevery one after what he can get."
+     "text": "The dogs are greedy, never knowing when they have had enough.\nThey are shepherds who do not know how to understand.\nThey have all turned to their own ways, each after his own gain, every last one."
     },
     {
      "v": 12,
-     "text": "“Come on,” each one says, “let me fetch some wine,{e}\nand we will fill up on beer.\nTomorrow will be like today,\nonly better.”"
+     "text": "“Come, I will fetch the wine! We will drink our fill of strong drink.\nTomorrow will be like today, only far greater!”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "56:5",
-     "text": "Hebrew yad vashem, “a hand and a name.” It means a memorial."
+     "text": "The Hebrew phrase literally says ‘a hand and a name.’ In this setting ‘hand’ can denote a lasting memorial; the verse shifts from ‘them’ to a singular recipient."
     },
     {
      "m": "b",
-     "ref": "56:7",
-     "text": "Jesus quotes this in Mark 11:17 when he clears the temple."
-    },
-    {
-     "m": "c",
-     "ref": "56:10",
-     "text": "Hebrew “watchman” is singular in the written text."
-    },
-    {
-     "m": "d",
-     "ref": "56:10",
-     "text": "The Hebrew word is uncertain. It may mean “panting” or “raving.”"
-    },
-    {
-     "m": "e",
-     "ref": "56:12",
-     "text": "Hebrew yayin, “wine.” Hebrew shekar means a strong drink such as beer."
+     "ref": "56:8",
+     "text": "Hebrew says ‘I will gather still more to him, to his gathered ones.’ Israel is the nearest named referent; the additional people are not named within this line."
     }
    ],
    "subheads": {
@@ -7180,119 +7190,119 @@
    "verses": [
     {
      "v": 1,
-     "text": "Good people die,\nand no one thinks about it.\nFaithful people are taken away,\nand no one sees\nthat they are being spared from the evil to come."
+     "text": "A righteous person dies and no one takes it to heart.\nFaithful people are gathered away and no one understands\nthat the righteous is gathered away from coming evil.{a}"
     },
     {
      "v": 2,
-     "text": "They go into peace.\nThose who lived honestly\nnow rest on their beds.{a}"
+     "text": "The one who walks an upright path enters peace;\nsuch people rest on their beds."
     },
     {
      "v": 3,
-     "text": "“But you, come here,\nyou children of a fortune-teller,\nyou offspring of an unfaithful man and a woman who sold herself."
+     "text": "But you, come here, children of a sorceress,\noffspring of an adulterer and of a woman who prostitutes herself!"
     },
     {
      "v": 4,
-     "text": "Whom do you think you are mocking?\nWho gets your sneers\nand your stuck-out tongue?\nAre you not rebels’ children,\na family of liars?"
+     "text": "Who is it you mock? At whom do you open your mouth wide and stick out your tongue?\nAren’t you children of rebellion, offspring of lies?"
     },
     {
      "v": 5,
-     "text": "You burn with desire among the oaks,{b}\nunder every leafy tree.\nYou kill your children in the ravines\nand under the overhanging rocks."
+     "text": "You inflame yourselves among the oaks, beneath every luxuriant tree,\nand slaughter children in the streambeds, under the clefts of rock.{b}"
     },
     {
      "v": 6,
-     "text": "Your share is with the smooth stones of the ravine.{c}\nThose, those are your lot.\nYou poured out drinks for them\nand brought them gifts of grain.\nDo you think that will make me calm?"
+     "text": "“The smooth stones of the streambed are your share; they, they are your lot.\nYou have poured out a drink offering to them and brought up a grain offering.\nAm I to accept that?{c}"
     },
     {
      "v": 7,
-     "text": "You made your bed\non a tall, high hill,\nand you climbed up there\nto offer sacrifices."
+     "text": "On a high, lofty mountain you made your bed;\nthere too you went up to offer a sacrifice."
     },
     {
      "v": 8,
-     "text": "You put up your symbol\nbehind the door and its frame.\nYou left me and stripped off your covers.\nYou climbed in and made the bed wide.\nYou struck a deal with those you love in that bed,\nand you looked at their nakedness.{d}"
+     "text": "Behind door and doorpost you set your reminder.\nAway from me, you exposed yourself and went up; you made your bed wide.\nYou struck a bargain for yourself with some of them, loved their bed\nand gazed on their nakedness.{d}"
     },
     {
      "v": 9,
-     "text": "You went to the king{e} with olive oil\nand used lots of perfume.\nYou sent your messengers far away.\nYou sank down as low as the grave."
+     "text": "You journeyed to the king with oil and piled up perfumes.\nYou sent envoys far away, lowering yourself as far as Sheol.{e}"
     },
     {
      "v": 10,
-     "text": "Your long road wore you out,\nbut you never said, ‘It is hopeless.’\nYou found fresh strength,\nso you did not give up."
+     "text": "All that travel wore you out, yet you did not say, ‘There is no hope.’\nYou found fresh strength in your hand, and so you did not wear out."
     },
     {
      "v": 11,
-     "text": "“Who scared you so much that you lied,\nforgot me,\nand never gave me a thought?\nIs it because I stayed silent so long\nthat you do not fear me?"
+     "text": "Whom did you dread and fear, that you told lies and did not remember me,\nor even take the matter to heart?\nHave I not kept quiet for a long time, so that you no longer fear me?"
     },
     {
      "v": 12,
-     "text": "I will tell about your good deeds,\nand they will do you no good."
+     "text": "I will expose your righteousness and your deeds; they will do you no good."
     },
     {
      "v": 13,
-     "text": "Go ahead and shout for help.\nLet your heap of idols rescue you!\nThe wind will lift every one away.\nOne puff will blow them off.\nBut whoever runs to me for safety will inherit the land\nand own my holy mountain.”"
+     "text": "When you cry out, let your collection of idols rescue you!\nThe wind will carry them all off; a mere breath will take them away.\nBut whoever takes refuge in me will inherit the land and possess my holy mountain.”"
     },
     {
      "v": 14,
-     "text": "Someone will say,\n“Build the road! Build it! Clear the way!{f}\nTake every stumbling block\nout of my people’s path.”"
+     "text": "Then someone will say, “Build it up, build it up! Clear a road.\nLift every obstacle from my people’s path.”"
     },
     {
      "v": 15,
-     "text": "The high and lofty One, who lives forever and whose name is holy, speaks:\n“I dwell on a high, holy height.\nYet I am also with the crushed and the humble.\nI give new life to the humble\nand new heart to the crushed."
+     "text": "For this is what the high and exalted one says, who dwells forever, whose name is Holy:\n“I dwell in a high and holy place, and also with the crushed and lowly in spirit,\nto revive the spirit of the lowly and the heart of those who have been crushed."
     },
     {
      "v": 16,
-     "text": "I will not accuse forever,\nand I will not stay angry for good.\nIf I did, people’s spirits would fail,\nthe very breath I made."
+     "text": "For I will not contend forever or stay angry without end;\notherwise the spirit would grow faint before me, the very breaths of life I made."
     },
     {
      "v": 17,
-     "text": "I was angry at their greedy sin.\nI hit them and hid my face in rage.\nBut they kept on turning away,\nfollowing the path their hearts chose."
+     "text": "I was angry over his ill-gotten gain and struck him.\nI hid myself and was angry, but he turned away and followed his own heart."
     },
     {
      "v": 18,
-     "text": "I have watched their conduct, yet I will heal them.\nI will lead them and bring comfort back\nto them and to their mourners."
+     "text": "I have seen his ways, yet I will heal him.\nI will lead him and restore comfort to him and to those who mourn for him,"
     },
     {
      "v": 19,
-     "text": "I will create praise on their lips.\nPeace, peace to those far off and those near,”\nsays Yahweh. “I will heal them.”"
+     "text": "creating the fruit of the lips.\nPeace, peace to the far and the near,” says Yahweh. “I will heal him.”{f}"
     },
     {
      "v": 20,
-     "text": "But wicked people are like the stormy sea,\nwhich can never rest.\nIts waves throw up mud and filth."
+     "text": "But the wicked are like a sea driven to and fro, unable to settle,\nwhose waters throw up mud and mire."
     },
     {
      "v": 21,
-     "text": "“The wicked will have no peace,” says my God."
+     "text": "“There is no peace for the wicked,” says my God."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "57:2",
-     "text": "Or “each one who walked in his honesty.”"
+     "ref": "57:1",
+     "text": "The Hebrew can mean that the righteous are taken away from evil or on account of evil. It does not specify a time or an event."
     },
     {
      "m": "b",
      "ref": "57:5",
-     "text": "Or “among the great trees” or “among the gods.”"
+     "text": "The Hebrew consonants rendered ‘oaks’ can also relate to ‘gods’ in a different reading. The luxuriant trees and streambeds are distinct images."
     },
     {
      "m": "c",
      "ref": "57:6",
-     "text": "Hebrew has a word play on “smooth stones” and “your share.”"
+     "text": "The smooth stones are inferred from ‘smooth things of the streambed.’ The line plays on the sounds of ‘smooth things’ and ‘your share.’ The last question may ask whether Yahweh will relent or be appeased."
     },
     {
      "m": "d",
      "ref": "57:8",
-     "text": "Hebrew “hand,” which may be a polite word for a private body part."
+     "text": "The Hebrew uses a rare and compressed expression at the end, literally ‘you saw a hand.’ It may be a sexual euphemism; the exact referent is uncertain."
     },
     {
      "m": "e",
      "ref": "57:9",
-     "text": "Hebrew melek, “king.” It may also be the god Molech. Compare Leviticus 18:21."
+     "text": "The WLC points the word as ‘the king’; the same consonants can name Molech in a different reading. Sheol is the realm of the dead."
     },
     {
      "m": "f",
-     "ref": "57:14",
-     "text": "Compare 40:3 and 62:10."
+     "ref": "57:19",
+     "text": "‘Fruit of the lips’ is an image for what the lips produce, such as a word of praise or peace. The repeated ‘peace’ is retained."
     }
    ],
    "subheads": {
@@ -7312,86 +7322,71 @@
    "verses": [
     {
      "v": 1,
-     "text": "“Shout as loud as you can. Do not hold back.\nMake your voice sound like a trumpet.{a}\nConfront my people with their rebellion,\nand the family of Jacob with their sins."
+     "text": "“Cry out with your whole voice; do not hold back!\nLift your voice like a ram’s horn.\nTell my people about their rebellion and Jacob’s house about their sins."
     },
     {
      "v": 2,
-     "text": "They come looking for me day after day.\nThey claim they want to learn my ways,\nlike a people who did right\nand never dropped their God’s rules.\nThey ask me for fair decisions\nand say they love having God near."
+     "text": "They seek me day after day, eager to know my ways,\nas though they were a nation that did what is right and never abandoned its God’s justice.\nThey ask me for just decisions; they delight in drawing near to God."
     },
     {
      "v": 3,
-     "text": "They ask, ‘Why did we fast if you do not see it?\nWhy did we go without food if you did not notice?’\nLook, on your fast day you do whatever you please\nand push your workers hard.{b}"
+     "text": "‘Why have we fasted, and you don’t see? Why have we humbled ourselves, and you take no notice?’\nLook, on your fast day you pursue your own interests and drive all your workers hard."
     },
     {
      "v": 4,
-     "text": "Look, your fasts end in fights and quarrels,\nand in punching each other with wicked fists.\nA fast like yours today\nwill never make your voice heard in heaven."
+     "text": "Look, you fast only to quarrel and fight and strike with a wicked fist.\nThe way you fast today will not make your voice heard on high."
     },
     {
      "v": 5,
-     "text": "Is this the kind of fast I want,\na day when people go without food?\nIs it bowing your head like a reed,\nand lying down in rough cloth and ashes?\nDo you call that a fast,\na day that pleases Yahweh?"
+     "text": "Is this the fast I would choose, a day for people to humble themselves?\nIs it for bowing one’s head like a rush and spreading out sackcloth and ashes?\nDo you call that a fast, a day Yahweh accepts?"
     },
     {
      "v": 6,
-     "text": "“This is the fast I want:\nto unlock the chains of injustice,\nto loosen the straps of the yoke,\nto set the oppressed free,{c}\nand to break every yoke."
+     "text": "Isn’t this the fast I choose:\nunfasten the shackles of wickedness, undo the straps of the yoke,\nlet the crushed go free and break every yoke?"
     },
     {
      "v": 7,
-     "text": "It is to share your food with hungry people,\nto bring poor homeless people into your house,\nto give clothes to someone you see without any,{d}\nand not to hide from your own relatives."
+     "text": "Is it not to share your bread with the hungry and bring the homeless poor into your house,\nto cover the naked when you see them, and not hide from your own flesh and blood?"
     },
     {
      "v": 8,
-     "text": "Then your light will break out like sunrise,\nand your healing will come fast.\nYour goodness will walk ahead of you,\nand Yahweh’s glory will protect your back.{e}"
+     "text": "Then your light will break out like dawn, and your healing will spring up speedily.\nYour righteousness will go before you, and Yahweh’s glory will guard your rear."
     },
     {
      "v": 9,
-     "text": "Then you will call out, and Yahweh will answer.\nYou will shout, and he will reply, ‘Here I am.’\nThrow away the yoke among you,\nthe pointing finger, and the nasty talk."
+     "text": "Then you will call and Yahweh will answer; you will cry for help and he will say, ‘Here I am.’\nIf you remove the yoke from among you, stop pointing fingers and speaking harm,"
     },
     {
      "v": 10,
-     "text": "Give your own food to the hungry\nand meet the needs of people in trouble.\nThen your light will dawn in the dark,\nand your gloom will turn bright as noon."
+     "text": "if you give yourself to the hungry and satisfy those who are afflicted,\nyour light will rise in the dark, and your gloom will be like noon.{a}"
     },
     {
      "v": 11,
-     "text": "Yahweh will always lead you.\nHe will fill you up in dry lands\nand make your bones strong.\nYou will be like a well-watered yard,\nlike a spring that never fails."
+     "text": "Yahweh will guide you continually and satisfy you in parched places.\nHe will strengthen your bones, and you will be like a watered garden\nor a spring whose waters never fail."
     },
     {
      "v": 12,
-     "text": "Your people will rebuild the ancient ruins.\nYou will set up the foundations that stood for ages.\nPeople will call you the one who fixes broken walls\nand makes the streets fit to live on."
+     "text": "Your people will rebuild ancient ruins; you will raise foundations from generation upon generation.\nThey will call you Repairer of the Breach, Restorer of Roads for People to Live Along."
     },
     {
      "v": 13,
-     "text": "“Suppose you stop trampling the Sabbath\nand doing what you like on my holy day.\nSuppose you call the Sabbath a joy\nand Yahweh’s holy day worthy of honor.\nSuppose you honor it by not doing your own business,\nnot chasing your own fun, and not talking idly."
+     "text": "If you keep your feet from trampling the Sabbath by pursuing your interests on my holy day,\nif you call the Sabbath a delight and Yahweh’s holy day worthy of honor,\nand honor it by not going your own ways, seeking your own interests or speaking your own words,{b}"
     },
     {
      "v": 14,
-     "text": "Then you will find joy in Yahweh.\nI will make you ride over the high places of the land\nand feed you from the inheritance of your ancestor Jacob.”\nThe mouth of Yahweh has spoken."
+     "text": "then you will take delight in Yahweh. I will have you ride on earth’s heights\nand feed you on the inheritance of Jacob your father.”\nYahweh’s mouth has spoken."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "58:1",
-     "text": "Hebrew shofar, a ram’s horn."
+     "ref": "58:10",
+     "text": "The Hebrew says to put forth one’s own life or self for the hungry, rather than merely referring to a food donation."
     },
     {
      "m": "b",
-     "ref": "58:3",
-     "text": "Or “collect all your debts.”"
-    },
-    {
-     "m": "c",
-     "ref": "58:6",
-     "text": "Jesus reads a line like this in Luke 4:18."
-    },
-    {
-     "m": "d",
-     "ref": "58:7",
-     "text": "The Great Isaiah Scroll adds “with a garment.”"
-    },
-    {
-     "m": "e",
-     "ref": "58:8",
-     "text": "Or “will be your rear guard.” Compare 52:12."
+     "ref": "58:13",
+     "text": "The opening literally speaks of turning one’s foot away from the Sabbath, an image of refraining from trampling or misusing the day. The final phrase ‘speak a word’ is read in parallel with pursuing one’s own ways and interests."
     }
    ],
    "subheads": {
@@ -7410,104 +7405,109 @@
    "verses": [
     {
      "v": 1,
-     "text": "Look, Yahweh’s arm is not too short to rescue,\nand his ear is not too dull to hear."
+     "text": "Look, Yahweh’s hand is not too short to save, nor is his ear too dull to hear."
     },
     {
      "v": 2,
-     "text": "It is your sins that have built a wall\nbetween you and your God.\nYour wrongs have hidden his face from you,\nso he does not listen."
+     "text": "Your wrongdoing has put a separation between you and your God.\nYour sins have hidden his face from you, so that he does not hear."
     },
     {
      "v": 3,
-     "text": "Your hands are stained with blood,\nand your fingers with guilt.\nYour lips tell lies,\nand your tongue mutters evil."
+     "text": "For your hands are stained with blood, your fingers with guilt.\nYour lips speak lies; your tongue mutters what is wrong."
     },
     {
      "v": 4,
-     "text": "No one calls for fair treatment.\nNo one pleads a case in good faith.\nThey trust in empty words and tell lies.\nThey plan trouble and give birth to wrong."
+     "text": "No one presents a case justly; no one goes to court honestly.\nThey rely on empty things and speak falsehood.\nThey conceive trouble and give birth to harm."
     },
     {
      "v": 5,
-     "text": "They hatch snake eggs\nand spin spider webs.\nWhoever eats their eggs dies,\nand when one is crushed, a viper hatches."
+     "text": "They hatch vipers’ eggs and weave spiders’ webs.\nWhoever eats their eggs dies, and from an egg that is crushed a viper hatches.{a}"
     },
     {
      "v": 6,
-     "text": "Their webs cannot become clothes,\nand they cannot dress in what they make.\nTheir deeds are wicked deeds,\nand their hands are full of violence."
+     "text": "Their webs will not become clothing; they cannot cover themselves with what they make.\nWhat they make is harmful, and the deeds their hands do are violent."
     },
     {
      "v": 7,
-     "text": "Their feet rush toward evil,\nand they hurry to spill blood of the innocent.\nTheir thoughts are wicked thoughts.\nRuin and wreckage mark their roads."
+     "text": "Their feet run to evil; they hurry to shed innocent blood.\nTheir plans are plans of wrongdoing. Ruin and devastation mark their roads."
     },
     {
      "v": 8,
-     "text": "They do not know the road to peace,\nand there is nothing fair along their paths.\nThey have made their roads twisted,\nand no one who walks them finds peace."
+     "text": "They know nothing of the road of peace; there is no justice in their tracks.\nThey twist their paths for themselves; no one who walks those paths knows peace."
     },
     {
      "v": 9,
-     "text": "This is why justice is far from us,\nand what is right does not catch up with us.\nWe hope for light, but see only dark.\nWe hope for brightness, but walk in shadows."
+     "text": "So justice is far from us, and righteousness does not reach us.\nWe wait for light, but there is darkness; for brightness, but we walk in gloom."
     },
     {
      "v": 10,
-     "text": "We feel along the wall like blind people,\nand grope around as if we had no eyes.\nAt midday we trip as though it were twilight.\nAmong the strong we look like dead men."
+     "text": "We feel along the wall like the blind; we grope like those who have no eyes.\nAt noon we stumble as if it were twilight, like the dead among the vigorous.{b}"
     },
     {
      "v": 11,
-     "text": "We all growl like bears\nand moan like doves.\nWe look for justice, but find none.\nRescue, we hope, but it stays far away."
+     "text": "We all growl like bears; we moan and moan like doves.\nWe wait for justice, but there is none; for salvation, but it is far from us."
     },
     {
      "v": 12,
-     "text": "Our rebellions pile up in front of you,\nand our sins speak against us.\nOur rebellions are always with us,\nand we know our guilt."
+     "text": "For our rebellions are many before you, and our sins testify against us.\nOur rebellions are with us; we know our wrongs:"
     },
     {
      "v": 13,
-     "text": "We have rebelled and lied about Yahweh.\nWe have turned away from our God.\nWe have talked of cruelty and treason,\nsaying lies our hearts made up."
+     "text": "rebelling and denying Yahweh, turning away from following our God,\ntalking oppression and revolt, conceiving lies in our hearts and giving them voice."
     },
     {
      "v": 14,
-     "text": "Justice has been shoved back,\nand what is right stands far away.\nTruth has stumbled in the public square,\nand honesty cannot get in."
+     "text": "Justice is driven back, and righteousness stands far away.\nTruth has stumbled in the public square, and what is right cannot get in."
     },
     {
      "v": 15,
-     "text": "Truth is missing,\nand anyone who avoids evil is robbed.\nYahweh saw this, and he was displeased\nthat there was no justice."
+     "text": "Truth is absent, and anyone who turns from evil makes himself a target.\nYahweh saw it, and it displeased him that there was no justice."
     },
     {
      "v": 16,
-     "text": "He saw that no one would help.\nHe was shocked that no one stepped in.\nSo his own arm brought the rescue,\nand his own goodness held him up."
+     "text": "He saw there was no one and was appalled that no one stepped in.\nThen his own arm brought him victory, and his righteousness supported him."
     },
     {
      "v": 17,
-     "text": "He put on goodness like armor\nand set the helmet of rescue on his head.{a}\nHe wore the clothes of payback\nand wrapped himself in passion like a coat."
+     "text": "He put on righteousness like armor and the helmet of salvation on his head.\nHe dressed in garments of vengeance and wrapped himself in zeal like a cloak."
     },
     {
      "v": 18,
-     "text": "He will pay people back for what they did:\nanger for his enemies and punishment for his foes.\nHe will repay even the far-off islands."
+     "text": "He will repay according to what they have done: fury for his foes,\nrecompense for his enemies. Even the coastlands will be repaid."
     },
     {
      "v": 19,
-     "text": "From the west people will fear the name of Yahweh,\nand from the sunrise they will fear his glory.\nHe will surge in like a flooded river,\ndriven by the wind of Yahweh.{b}"
+     "text": "From the west people will fear Yahweh’s name, and from the rising sun his glory.\nFor he will come like a pent-up river driven by Yahweh’s wind.{c}"
     },
     {
      "v": 20,
-     "text": "“A Redeemer will come to Zion,\nto those in Jacob who turn away from rebellion,” says Yahweh.{c}"
+     "text": "“A redeemer will come to Zion and to those in Jacob who turn from rebellion,” declares Yahweh."
     },
     {
      "v": 21,
-     "text": "“Here is my promise to them,” says Yahweh. “My Spirit is on you, and the words I put in your mouth will never leave your mouth. They will not leave the mouths of your children or grandchildren, from now on and forever,” says Yahweh."
+     "text": "“As for me, this is my covenant with them,” says Yahweh.\n“My spirit that is upon you and my words that I put in your mouth\nwill not leave your mouth, or the mouths of your children and your children’s children,\nfrom now and forever,” says Yahweh.{d}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "59:17",
-     "text": "Compare Ephesians 6:14-17 and 1 Thessalonians 5:8."
+     "ref": "59:5",
+     "text": "Hebrew uses two snake terms here; the exact species are not certain."
     },
     {
      "m": "b",
-     "ref": "59:19",
-     "text": "Or “when the enemy comes like a river, Yahweh’s Spirit will raise a flag against him.”"
+     "ref": "59:10",
+     "text": "The word rendered ‘the vigorous’ is rare; its possible meanings include well-fed or flourishing people, and other interpretations read a sense such as darkness or desolation."
     },
     {
      "m": "c",
-     "ref": "59:20",
-     "text": "Paul quotes verses 20-21 in Romans 11:26-27, close to the Greek Old Testament."
+     "ref": "59:19",
+     "text": "The WLC syntax also permits ‘when the enemy comes like a river, Yahweh’s spirit drives him back.’ The text here follows the reading that compares the coming one to a constricted river driven by Yahweh’s wind."
+    },
+    {
+     "m": "d",
+     "ref": "59:21",
+     "text": "The verse moves from the plural ‘them’ to a singular ‘you.’ It deliberately repeats ‘mouth’ for three generations."
     }
    ],
    "subheads": {
@@ -7529,118 +7529,118 @@
    "verses": [
     {
      "v": 1,
-     "text": "Rise up and shine, for your light has come,\nand Yahweh’s glory has dawned over you."
+     "text": "Rise and give light, for your light has come!\nYahweh’s glory has dawned upon you."
     },
     {
      "v": 2,
-     "text": "Darkness covers the earth,\nand thick darkness covers the peoples.\nBut Yahweh dawns over you,\nand his glory appears above you."
+     "text": "Look, darkness will cover the earth, and deep gloom the peoples.\nBut Yahweh will dawn over you, and his glory will appear above you."
     },
     {
      "v": 3,
-     "text": "Nations will come to your light,\nand kings to the bright sunrise over you."
+     "text": "Nations will walk by your light, and kings by the brightness of your dawn."
     },
     {
      "v": 4,
-     "text": "Raise your eyes and look around.\nEveryone is gathering. They are heading your way.\nYour sons are coming from far off,\nand your daughters are carried at the hip.{a}"
+     "text": "Lift your eyes and look around. They have all gathered; they are coming to you.\nYour sons come from far away; your daughters are carried at the hip."
     },
     {
      "v": 5,
-     "text": "Then you will see and beam with joy.\nYour heart will race and swell,\nbecause the wealth of the seas will be poured out for you,\nand the riches of nations will arrive."
+     "text": "Then you will see and glow; your heart will tremble and swell.\nFor the wealth of the sea will be turned toward you; the riches of nations will come to you."
     },
     {
      "v": 6,
-     "text": "Camel herds will blanket your land,\nyoung camels from Midian and Ephah.\nVisitors from Sheba will all arrive\nwith gold and frankincense,\nsinging the praises of Yahweh.{b}"
+     "text": "A multitude of camels will cover you, young camels of Midian and Ephah.\nThey all come from Sheba, carrying gold and frankincense and proclaiming Yahweh’s praises."
     },
     {
      "v": 7,
-     "text": "All the flocks of Kedar will be gathered to you.\nThe rams of Nebaioth will serve you.\nThey will go up on my altar and be welcome there,{c}\nand I will make my beautiful house more beautiful still."
+     "text": "All Kedar’s flocks will be gathered to you; the rams of Nebaioth will serve you.\nThey will be received with favor on my altar, and I will adorn my splendid house."
     },
     {
      "v": 8,
-     "text": "Who are these flying like clouds,\nlike doves heading for their nests?"
+     "text": "Who are these that fly like a cloud,\nlike doves to their openings in the wall?"
     },
     {
      "v": 9,
-     "text": "The islands look to me,\nand the big ships of Tarshish sail first.\nThey carry your children home from distant lands,\ntogether with silver and gold,\nto bring honor to the name of Yahweh your God,\nthe Holy One of Israel,\nwho has made you splendid."
+     "text": "For the coastlands wait for me, with the ships of Tarshish in the lead,\nto bring your children from far away, their silver and gold with them,\nfor the name of Yahweh your God, the Holy One of Israel, because he has made you splendid.{a}"
     },
     {
      "v": 10,
-     "text": "Foreigners will build up your walls,\nand their kings will work for you.\nI struck you in my anger,\nyet because I favor you I have shown pity."
+     "text": "“Foreigners will build your walls, and their kings will serve you.\nThough I struck you in my anger, I have had compassion on you in my favor."
     },
     {
      "v": 11,
-     "text": "Your gates will stand open all the time.\nThey will never be shut, day or night,\nso people can bring you the riches of the nations,\nwith their kings leading the parade.{d}"
+     "text": "Your gates will stand open continually; night and day they will never be shut.\nThe wealth of nations will be brought to you, their kings led in as well."
     },
     {
      "v": 12,
-     "text": "Any nation or kingdom\nthat will not serve you will perish.\nNations like that will be totally destroyed."
+     "text": "For the nation or kingdom that will not serve you will perish;\nsuch nations will be laid waste."
     },
     {
      "v": 13,
-     "text": "The glory of Lebanon will come to you:\nits cypress, fir and pine all together,\nto decorate my holy place.\nI will give honor to the place where my feet rest."
+     "text": "Lebanon’s glory will come to you: cypress, plane and box trees together,\nto beautify the place of my sanctuary; I will honor the place of my feet.{b}"
     },
     {
      "v": 14,
-     "text": "The children of those who beat you\nwill come to you bowing low.\nThose who looked down on you will bend at your feet.\nThey will name you City of Yahweh,\nZion of the Holy One of Israel."
+     "text": "The children of those who afflicted you will come bowing low;\nall who despised you will bend down at your feet.\nThey will call you Yahweh’s city, Zion of the Holy One of Israel."
     },
     {
      "v": 15,
-     "text": "You were deserted and hated,\nand no traveler came by.\nBut I will turn you into an everlasting pride,\na joy for every generation."
+     "text": "Instead of being forsaken and hated, with no one passing through,\nI will make you a lasting source of pride, a joy from generation to generation."
     },
     {
      "v": 16,
-     "text": "You will drink the milk of nations\nand be nursed by royal breasts.\nThen you will know that I, Yahweh, am your Savior,\nyour Redeemer, the Strong One of Jacob."
+     "text": "You will nurse on the milk of nations, and at the breast of kings.\nThen you will know that I, Yahweh, am your savior,\nyour redeemer, the Mighty One of Jacob.{c}"
     },
     {
      "v": 17,
-     "text": "Where there was bronze I will bring gold.\nWhere there was iron I will bring silver.\nWhere there was wood I will bring bronze,\nand iron where there were stones.\nI will make peace your guard\nand justice your boss."
+     "text": "In place of bronze I will bring gold; in place of iron, silver;\nin place of timber, bronze; in place of stones, iron.\nI will make Peace your overseer and Righteousness your taskmaster."
     },
     {
      "v": 18,
-     "text": "No more violence will be heard in your land,\nno more ruin or wreckage inside your borders.\nYou will call your walls Rescue\nand your gates Praise."
+     "text": "Violence will no longer be heard of in your land,\nnor devastation and ruin within your borders.\nYou will call your walls Salvation and your gates Praise."
     },
     {
      "v": 19,
-     "text": "The sun will not be your daylight anymore,\nand the moon will not give you light at night.{e}\nYahweh will be your light that never ends,\nand your God will be your glory."
+     "text": "The sun will no longer be your light by day, nor will the moon shine as your light.\nYahweh will be your everlasting light, and your God your glory."
     },
     {
      "v": 20,
-     "text": "Your sun will never set,\nand your moon will never fade,\nbecause Yahweh will be your light forever,\nand your days of sadness will be over."
+     "text": "Your sun will no longer set, and your moon will not withdraw.\nFor Yahweh will be your everlasting light, and your days of mourning will be over."
     },
     {
      "v": 21,
-     "text": "All your people will be good people.\nThey will own the land forever.\nThey are my own planting, my own handiwork,\nand they will show how great I am."
+     "text": "Your people will all be righteous; they will hold the land forever.\nThey are the shoot I planted, the work of my hands, to display my glory.{d}"
     },
     {
      "v": 22,
-     "text": "The smallest family will grow into a thousand,\nand the tiniest into a strong nation.\nI am Yahweh. When the time comes, I will do it quickly."
+     "text": "The smallest will become a thousand, the least a mighty nation.\nI am Yahweh. When its time comes, I will hasten it.”{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "60:4",
-     "text": "Hebrew “nursed on the side,” meaning carried at the side."
+     "ref": "60:9",
+     "text": "Tarshish is retained as a name. The expression can designate ships bound for Tarshish or a class of sea-going vessels."
     },
     {
      "m": "b",
-     "ref": "60:6",
-     "text": "Compare Matthew 2:11."
+     "ref": "60:13",
+     "text": "The three tree terms are the last three named in 41:19. Their exact species are uncertain; the same English names are used in both places."
     },
     {
      "m": "c",
-     "ref": "60:7",
-     "text": "The Hebrew of this line is hard. Some ancient copies read a little differently."
+     "ref": "60:16",
+     "text": "The Hebrew uses the image of a child being nursed to portray nations and kings sustaining Zion."
     },
     {
      "m": "d",
-     "ref": "60:11",
-     "text": "Compare Revelation 21:25-26."
+     "ref": "60:21",
+     "text": "The WLC reading tradition has ‘my planting,’ while the written form can be understood as ‘his planting.’ The first-person ‘my hands’ follows in either case."
     },
     {
      "m": "e",
-     "ref": "60:19",
-     "text": "Compare Revelation 21:23 and 22:5."
+     "ref": "60:22",
+     "text": "The Hebrew pairs an appointed time with hastening; both are retained rather than smoothing the tension away."
     }
    ],
    "subheads": {
