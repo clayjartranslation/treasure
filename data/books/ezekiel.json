@@ -2,8 +2,8 @@
  "id": "ezekiel",
  "name": "Ezekiel",
  "division": "Old Testament",
- "sourceNote": "Ezekiel reader 1–10: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ezek.xml. Raw SHA-256 90bf8adfa66b2f6695c702263fe668755c99c6afc386202c12de4f704f5d4e46; Git blob 2b9cdaab9f434201f69d5a0d747d8a567f4b9432. All 191 numbered source records map directly to stable reader verses without offsets. Existing editorial headings and paragraphs remain separate from the verse text. © 2026 Jose Santiago. All rights reserved. Reader chapters 11–48 remain the prior draft and are outside this source verification.",
- "sourceVerseMap": {"basis":"WLC (Open Scriptures OSIS)","ranges":[{"source":"1:1–28","reader":"1:1–28","verseOffset":0},{"source":"2:1–10","reader":"2:1–10","verseOffset":0},{"source":"3:1–27","reader":"3:1–27","verseOffset":0},{"source":"4:1–17","reader":"4:1–17","verseOffset":0},{"source":"5:1–17","reader":"5:1–17","verseOffset":0},{"source":"6:1–14","reader":"6:1–14","verseOffset":0},{"source":"7:1–27","reader":"7:1–27","verseOffset":0},{"source":"8:1–18","reader":"8:1–18","verseOffset":0},{"source":"9:1–11","reader":"9:1–11","verseOffset":0},{"source":"10:1–22","reader":"10:1–22","verseOffset":0}]},
+ "sourceNote": "Ezekiel reader 1–20: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ezek.xml. Raw SHA-256 90bf8adfa66b2f6695c702263fe668755c99c6afc386202c12de4f704f5d4e46; Git blob 2b9cdaab9f434201f69d5a0d747d8a567f4b9432. All 480 numbered source records map one-to-one to stable reader verses. WLC 21:1–5 map to reader 20:45–49; all other verses in this range map directly. Existing editorial headings and paragraphs remain separate from the verse text. © 2026 Jose Santiago. All rights reserved. Reader chapters 21–48 remain the prior draft and are outside this source verification.",
+ "sourceVerseMap": {"basis":"WLC (Open Scriptures OSIS)","ranges":[{"source":"1:1–28","reader":"1:1–28","verseOffset":0},{"source":"2:1–10","reader":"2:1–10","verseOffset":0},{"source":"3:1–27","reader":"3:1–27","verseOffset":0},{"source":"4:1–17","reader":"4:1–17","verseOffset":0},{"source":"5:1–17","reader":"5:1–17","verseOffset":0},{"source":"6:1–14","reader":"6:1–14","verseOffset":0},{"source":"7:1–27","reader":"7:1–27","verseOffset":0},{"source":"8:1–18","reader":"8:1–18","verseOffset":0},{"source":"9:1–11","reader":"9:1–11","verseOffset":0},{"source":"10:1–22","reader":"10:1–22","verseOffset":0},{"source":"11:1–25","reader":"11:1–25","verseOffset":0},{"source":"12:1–28","reader":"12:1–28","verseOffset":0},{"source":"13:1–23","reader":"13:1–23","verseOffset":0},{"source":"14:1–23","reader":"14:1–23","verseOffset":0},{"source":"15:1–8","reader":"15:1–8","verseOffset":0},{"source":"16:1–63","reader":"16:1–63","verseOffset":0},{"source":"17:1–24","reader":"17:1–24","verseOffset":0},{"source":"18:1–32","reader":"18:1–32","verseOffset":0},{"source":"19:1–14","reader":"19:1–14","verseOffset":0},{"source":"20:1–44","reader":"20:1–44","verseOffset":0},{"source":"21:1–5","reader":"20:45–49","verseOffset":44}]},
  "chapters": [
   {
    "n": 1,
@@ -1335,150 +1335,145 @@
    "verses": [
     {
      "v": 1,
-     "text": "The Spirit lifted me and set me down at the east gate of Yahweh’s house. Twenty-five men stood at its entrance. Among them I saw two leaders of the people: Jaazaniah son of Azzur{a} and Pelatiah{b} son of Benaiah.{c}"
+     "text": "A spirit lifted me and brought me to the east gate of Yahweh’s house, the gate that faces east. There were twenty-five men at the entrance. Among them I saw Jaazaniah son of Azzur and Pelatiah son of Benaiah, leaders of the people.{a}"
     },
     {
      "v": 2,
-     "text": "God told me, “Mortal one, these are the men who make wicked plans and give harmful advice in this city."
+     "text": "He said to me, “Mortal one, these are the men who are plotting trouble and giving bad advice in this city."
     },
     {
      "v": 3,
-     "text": "They say, ‘Building homes will happen soon. Think of this city as a kettle and ourselves as the choice meat inside.’{d}"
+     "text": "They say, ‘It is not time to build houses yet. This city is the cooking pot, and we are the meat.’{b}"
     },
     {
      "v": 4,
-     "text": "So speak against them. Prophesy, mortal one.”"
+     "text": "So prophesy against them. Prophesy, mortal one!”"
     },
     {
      "v": 5,
-     "text": "Then the Spirit of Yahweh came on me, and He said, “Give them this message from Yahweh. People of Israel, I know what you have said and what goes on in your minds."
+     "text": "Then Yahweh’s spirit came down upon me and said, “Say this: ‘This is what Yahweh says: That is what you say, house of Israel. I know what is going through your minds."
     },
     {
      "v": 6,
-     "text": "Many have died by your hands in this city. Its streets are piled with your victims."
+     "text": "You have caused many deaths in this city, and you have filled its streets with the dead."
     },
     {
      "v": 7,
-     "text": "So the Lord Yahweh says this: The dead you piled up inside the city are the meat, and the city is the pot. But I am going to drag you out of it."
+     "text": "Therefore this is what Lord Yahweh says: Those you killed and left in the city are the meat, and the city is the pot. But you will be brought out of it.{c}"
     },
     {
      "v": 8,
-     "text": "You were afraid of the sword, so I will bring the sword against you, says the Lord Yahweh."
+     "text": "You have feared the sword, and a sword is what I will bring against you, declares Lord Yahweh."
     },
     {
      "v": 9,
-     "text": "Out of the city I will haul you, and strangers will get you. I will carry out My punishments on you."
+     "text": "I will bring you out of this city and hand you over to foreigners. I will carry out judgments against you."
     },
     {
      "v": 10,
-     "text": "You will fall by the sword. At the edge of Israel’s land I will pass sentence on you. Then you will learn that I am Yahweh."
+     "text": "You will fall by the sword. At Israel’s border I will judge you, and you will know that I am Yahweh."
     },
     {
      "v": 11,
-     "text": "No, this city will not be your kettle, and you will not be the meat in it. Out at Israel’s border I will pass sentence on you."
+     "text": "This city will not be a pot for you, nor will you be meat inside it. At Israel’s border I will judge you.{d}"
     },
     {
      "v": 12,
-     "text": "You will learn that I am Yahweh. You did not follow My rules or keep My laws. You copied the nations around you instead.”{e}"
+     "text": "Then you will know that I am Yahweh. You have not lived by my statutes or carried out my rulings. Instead you have followed the rulings of the nations around you.’”"
     },
     {
      "v": 13,
-     "text": "While I was still speaking God’s message, Pelatiah son of Benaiah dropped dead. I fell on my face and cried out loudly, “Oh no, Lord Yahweh! Are You going to finish off everyone left in Israel?”"
+     "text": "As I prophesied, Pelatiah son of Benaiah died. I fell facedown and cried loudly, “Ah, Lord Yahweh! Are you putting an end to all who remain of Israel?”"
     },
     {
      "v": 14,
-     "text": "A message from Yahweh came to me."
+     "text": "Then Yahweh’s word came to me:"
     },
     {
      "v": 15,
-     "text": "“Mortal one, think of your brothers, your relatives,{f} and all the exiles of Israel. The people of Jerusalem say about them, ‘They are far from Yahweh. This land was given to us to own.’"
+     "text": "“Mortal one, it is your own brothers, your brothers, your kinsmen with a right of redemption, and the whole house of Israel to whom Jerusalem’s inhabitants have said, ‘Stay far away from Yahweh. This land was given to us to possess.’{e}"
     },
     {
      "v": 16,
-     "text": "So give them this answer from the Lord Yahweh: It is true that I sent them far away among the nations and scattered them through the lands. Yet I have been a little holy place{g} for them in the lands where they went."
+     "text": "Therefore say, ‘This is what Lord Yahweh says: Though I moved them far away among the nations and scattered them among the countries, I was a sanctuary for them in some measure in the lands where they had gone.’{f}"
     },
     {
      "v": 17,
-     "text": "Give them this answer too from the Lord Yahweh: From the nations I will round you up. From the lands where you were scattered I will bring you home. The land of Israel will be yours."
+     "text": "So say, ‘This is what Lord Yahweh says: I will gather you from the peoples and collect you from the countries where you were scattered, and I will give you the soil of Israel."
     },
     {
      "v": 18,
-     "text": "When they return, they will clear out every ugly idol and hateful thing."
+     "text": "They will go there and remove from it all its loathsome things and detestable practices."
     },
     {
      "v": 19,
-     "text": "I will give them one heart{h} and a new spirit within. The heart of stone I will take away, and a soft, living heart will take its place."
+     "text": "I will give them one heart and put a new spirit within you. I will take the heart of stone out of their bodies and give them a heart of flesh,{g}"
     },
     {
      "v": 20,
-     "text": "After that, My rules will guide their steps, and they will respect My laws. They will be My people, and I will be their God."
+     "text": "so that they will live by my statutes, keep my rulings, and carry them out. They will be my people, and I will be their God."
     },
     {
      "v": 21,
-     "text": "But some people long for ugly idols and hateful things. I will make them pay for what they do, says the Lord Yahweh.”"
+     "text": "But as for those whose hearts pursue their loathsome things and detestable practices, I will bring what they have done down upon their own heads,’ declares Lord Yahweh.”{h}"
     },
     {
      "v": 22,
-     "text": "Then the cherubim opened their wings, with the wheels at their sides. The glory of Israel’s God rose above them."
+     "text": "Then the cherubim lifted their wings, with the wheels beside them, and the glory of the God of Israel above them."
     },
     {
      "v": 23,
-     "text": "Yahweh’s glory went up and away from the city, and rested on the mountain to its east.{i}"
+     "text": "Yahweh’s glory went up from the middle of the city and stood over the mountain east of the city."
     },
     {
      "v": 24,
-     "text": "The Spirit lifted me up in the vision, by the Spirit of God, and took me to the exiles in Chaldea. Then the vision faded."
+     "text": "A spirit lifted me and brought me to Chaldea, to the exiles, in a vision by God’s spirit. Then the vision I was seeing rose away from me."
     },
     {
      "v": 25,
-     "text": "I told the exiles everything Yahweh had shown me."
+     "text": "I told the exiles all the things Yahweh had shown me."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "11:1",
-     "text": "Azzur means “helper.” This Jaazaniah is not the man in 8:11."
+     "text": "This is Jaazaniah son of Azzur, not Jaazaniah son of Shaphan in 8:11. This verse does not identify these twenty-five men as the men in 8:16."
     },
     {
      "m": "b",
-     "ref": "11:1",
-     "text": "Pelatiah means “Yahweh rescues.” This gives meaning to the cry in verse 13."
+     "ref": "11:3",
+     "text": "The opening Hebrew is compressed, literally ‘not near, building houses.’ It may deny that the time for building is near, or be punctuated as a question. The meat-and-pot saying is repeated and overturned in verses 7 and 11."
     },
     {
      "m": "c",
-     "ref": "11:1",
-     "text": "Benaiah means “Yahweh has built.”"
+     "ref": "11:7",
+     "text": "The Hebrew last clause has an unnamed third-person subject (‘he will bring [you] out’); verse 9 expressly uses Yahweh’s first-person ‘I will bring you out.’"
     },
     {
      "m": "d",
-     "ref": "11:3",
-     "text": "The Hebrew can also mean, “It is not time to build houses.” The pot picture shows that the leaders thought they were the best meat, safe inside the city."
+     "ref": "11:11",
+     "text": "The initial negative is understood to cover the second half of the image as well: the city will not be their pot, and they will not be its meat. Verse 7 has already identified the meat as the slain."
     },
     {
      "m": "e",
-     "ref": "11:12",
-     "text": "Verses 11–12 are not found in the Greek."
+     "ref": "11:15",
+     "text": "‘Right of redemption’ is kinship language, not an assertion that these relatives will themselves redeem the exiles. The repeated ‘your brothers’ and the quoted rejection are features of the Hebrew."
     },
     {
      "m": "f",
-     "ref": "11:15",
-     "text": "The Hebrew says “the men of your redemption.” These were relatives with the duty to buy back family land. See Leviticus 25:25. The Greek has “the men of your captivity.”"
+     "ref": "11:16",
+     "text": "The smallness term can mean ‘for a little while’ or ‘to a small extent.’ Yahweh is the sanctuary here in the lands of dispersion; the verse does not describe new physical sanctuaries."
     },
     {
      "m": "g",
-     "ref": "11:16",
-     "text": "Or “a holy place for a little while.”"
+     "ref": "11:19",
+     "text": "The pointed WLC has ‘one heart’ and shifts from ‘them’ to ‘within you’ and back. The pronoun shift is in the source, and ‘heart of flesh’ contrasts with stone."
     },
     {
      "m": "h",
-     "ref": "11:19",
-     "text": "Some Hebrew copies and the Greek have “another heart.” Others read “a heart not divided.”"
-    },
-    {
-     "m": "i",
-     "ref": "11:23",
-     "text": "This is the Mount of Olives."
+     "ref": "11:21",
+     "text": "The opening clause has an awkward repetition of ‘heart.’ It is taken to describe people whose hearts follow the loathsome objects and practices, in contrast with the previous promise."
     }
    ],
    "subheads": {
@@ -1501,127 +1496,147 @@
    "verses": [
     {
      "v": 1,
-     "text": "A message from Yahweh came to me."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 2,
-     "text": "“Mortal one, you live among rebels. Their eyes work, yet nothing registers. Their ears work, yet nothing sinks in. That is because they are rebels."
+     "text": "“Mortal one, you live among a rebellious house. They have eyes for seeing but do not see, and ears for hearing but do not hear. They are a rebellious house."
     },
     {
      "v": 3,
-     "text": "So prepare a bag as if you were being sent into exile. In broad daylight, with the people watching, leave your home for another place. They may catch on, although they are rebels."
+     "text": "As for you, mortal one, pack what you would take into exile. Go into exile in daylight in their sight. Go from where you are to another place in front of them. Perhaps they will see, though they are a rebellious house."
     },
     {
      "v": 4,
-     "text": "In the daytime, carry out your bag in front of them, like an exile’s bag. Then in the evening, go out yourself in front of them, like someone being taken away."
+     "text": "Bring out your things like baggage for exile, in daylight where they can see. Then go out yourself that evening in their sight, as people do when they go into exile."
     },
     {
      "v": 5,
-     "text": "With everyone looking on, break a hole in the wall and pass your things through it."
+     "text": "In their sight, dig through the wall and take your things out through it.{a}"
     },
     {
      "v": 6,
-     "text": "As they watch, hoist the bag to your shoulder and leave in the dark. Cover your face to keep the land out of sight. You are My warning sign to the house of Israel.”"
+     "text": "Carry them on your shoulder before their eyes and bring them out in the dark. Cover your face so you cannot see the land. I have made you a sign for the house of Israel.”"
     },
     {
      "v": 7,
-     "text": "I did exactly as I was told. In the daytime I carried my bag out, like an exile’s bag. In the evening I dug through the wall with my hands. In the dark I lifted the bag onto my shoulder and carried it out while they watched."
+     "text": "I did what I was commanded. By day I brought out my things as baggage for exile. In the evening I dug through the wall with my hand. I went out in the dark, carrying the baggage on my shoulder in front of them."
     },
     {
      "v": 8,
-     "text": "The next morning, a message from Yahweh came to me."
+     "text": "In the morning Yahweh’s word came to me:"
     },
     {
      "v": 9,
-     "text": "“Mortal one, did the rebel people of Israel ask you, ‘What are you doing?’"
+     "text": "“Mortal one, has not the house of Israel, that rebellious house, asked you, ‘What are you doing?’"
     },
     {
      "v": 10,
-     "text": "Tell them what the Lord Yahweh says: This message{a} concerns the prince in Jerusalem and every Israelite living in that city."
+     "text": "Tell them, ‘This is what Lord Yahweh says: This message concerns the ruler in Jerusalem and the whole house of Israel living there.’{b}"
     },
     {
      "v": 11,
-     "text": "Tell them, ‘I am a sign for you. Whatever I did, they will go through. Prisoners, hauled off to exile.’"
+     "text": "Say, ‘I am a sign for you. What I have done will be done to them. They will go into exile as captives.’"
     },
     {
      "v": 12,
-     "text": "The prince among them will shoulder his bag at dusk and slip out. A gap will be broken in the wall for his escape. His own face will be covered, so the land stays hidden from his eyes."
+     "text": "The ruler among them will shoulder his load and go out in the dark. They will dig through the wall to make a way out. He will cover his face so that he himself will not see the land with his eyes.{c}"
     },
     {
      "v": 13,
-     "text": "My net will fall over him, and My trap will close. I will bring him to Babylon, the land of the Chaldeans. His eyes will never see that land, and there he will die.{b}"
+     "text": "I will spread my net over him, and he will be caught in my trap. I will bring him to Babylon in the land of the Chaldeans. But he will not see it, and there he will die.{d}"
     },
     {
      "v": 14,
-     "text": "All who surround him, his helpers and his armies, I will scatter to every wind. I will chase them with a drawn sword."
+     "text": "I will scatter everyone around him to every wind, his supporters and all his troops, and I will draw a sword after them."
     },
     {
      "v": 15,
-     "text": "They will know that I am Yahweh once I spread them among the nations and sow them across the lands."
+     "text": "Then they will know that I am Yahweh when I disperse them among the nations and scatter them through the countries."
     },
     {
      "v": 16,
-     "text": "Yet a few I will keep alive through sword, hunger, and disease. Wherever they end up among the nations, they will confess all the hateful things they did. That is when they will know that I am Yahweh.”"
+     "text": "I will leave a few of them alive through sword, famine, and plague so that they can tell of all their detestable acts among the nations where they go. Then they will know that I am Yahweh.”"
     },
     {
      "v": 17,
-     "text": "A message from Yahweh came to me."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 18,
-     "text": "“Mortal one, eat your bread while you shake. Drink your water while you tremble and worry."
+     "text": "“Mortal one, eat your bread trembling, and drink your water with shaking and anxiety."
     },
     {
      "v": 19,
-     "text": "Then tell the people of the land that the Lord Yahweh says this about those living in Jerusalem, in Israel’s land: They will eat bread in fear and drink water in terror. Everything in their land will be taken away, since all its people have been so violent."
+     "text": "Tell the people of the land, ‘This is what Lord Yahweh says about Jerusalem’s inhabitants in the land of Israel: They will eat their bread in anxiety and drink their water in dismay. This will happen so that their land will be stripped of everything in it because of the violence of everyone living there.{e}"
     },
     {
      "v": 20,
-     "text": "Towns where people live will be ruined, and the land will become a desert. Then you will know that I am Yahweh.”"
+     "text": "The inhabited towns will be ruined and the land will become a waste. Then you will know that I am Yahweh.’”"
     },
     {
      "v": 21,
-     "text": "A message from Yahweh came to me."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 22,
-     "text": "“Mortal one, what is this proverb you repeat in Israel’s land? You say, ‘Time drags on, and no vision comes true.’"
+     "text": "“Mortal one, what is this saying you have about the soil of Israel: ‘The days keep dragging on, and every vision comes to nothing’?"
     },
     {
      "v": 23,
-     "text": "Tell them that the Lord Yahweh says: I will stop that proverb. Nobody in Israel will repeat it again. Say this instead: ‘The days are close. Every vision is about to happen."
+     "text": "Therefore tell them, ‘This is what Lord Yahweh says: I will put a stop to this saying. They will no longer use it as a proverb in Israel.’ Tell them instead, ‘The days have drawn near, and so has what every vision has spoken.’{f}"
     },
     {
      "v": 24,
-     "text": "There will be no more false visions, and no more smooth lies from fortune-tellers in Israel."
+     "text": "For there will no longer be any empty vision or flattering divination within the house of Israel."
     },
     {
      "v": 25,
-     "text": "I am Yahweh. When I speak, My word will happen, and it will not be put off. In your own days, you rebels, I will speak and I will do it, says the Lord Yahweh.’”"
+     "text": "For I, Yahweh, will speak the word I intend to speak, and it will be carried out without further delay. In your own days, rebellious house, I will speak a word and carry it out,” declares Lord Yahweh."
     },
     {
      "v": 26,
-     "text": "A message from Yahweh came to me."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 27,
-     "text": "“Mortal one, the people of Israel are saying, ‘The vision he sees is for a time far off. He prophesies about the distant future.’"
+     "text": "“Mortal one, look at what the house of Israel is saying: ‘The vision he sees is for many days from now. He is prophesying about times far away.’"
     },
     {
      "v": 28,
-     "text": "So tell them that the Lord Yahweh says: No more waiting for any of My words. Whatever I say will happen, says the Lord Yahweh.”"
+     "text": "Therefore tell them, ‘This is what Lord Yahweh says: None of my words will be put off any longer. The word I speak will be carried out,’ declares Lord Yahweh.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "12:10",
-     "text": "The Hebrew word is massa, which can mean “burden” or “message.” It plays on the bag that was carried, and on the word for prince, nasi, which means “one lifted up.”"
+     "ref": "12:5",
+     "text": "The object of ‘take out’ is not repeated in the Hebrew; the exile baggage from the preceding verse is understood. The wall act is a sign, as verse 6 states."
     },
     {
      "m": "b",
+     "ref": "12:10",
+     "text": "The introductory Hebrew names ‘the ruler’ and ‘this message’ in a compressed order. The passage does not name the ruler personally; the sign is then explained in verses 11–13."
+    },
+    {
+     "m": "c",
+     "ref": "12:12",
+     "text": "The ruler is singular, but the people who dig through the wall are unnamed and plural. The Hebrew says ‘through it,’ specifying the way through the wall; baggage is inferred from the earlier enactment, not named as an object of what is taken out."
+    },
+    {
+     "m": "d",
      "ref": "12:13",
-     "text": "King Zedekiah was blinded before he was taken to Babylon. See 2 Kings 25:7."
+     "text": "The verse says the ruler will not see Babylon, without stating a cause. It does not import a narrative explanation from another book."
+    },
+    {
+     "m": "e",
+     "ref": "12:19",
+     "text": "Yahweh’s audience here includes the people of the land, with Jerusalem’s inhabitants named in the message. The Hebrew connects the loss of what fills the land with the violence of all who live there."
+    },
+    {
+     "m": "f",
+     "ref": "12:23",
+     "text": "The last phrase is literally ‘the word of every vision,’ contrasted with the claim in verse 22 that every vision comes to nothing."
     }
    ],
    "subheads": {
@@ -1641,102 +1656,127 @@
    "verses": [
     {
      "v": 1,
-     "text": "A message from Yahweh came to me."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 2,
-     "text": "“Mortal one, speak against the prophets of Israel who make up messages from their own minds. Tell them to hear the word of Yahweh."
+     "text": "“Mortal one, prophesy against the prophets who are prophesying in Israel. Tell those who prophesy from their own hearts, ‘Hear Yahweh’s word."
     },
     {
      "v": 3,
-     "text": "This is what the Lord Yahweh says: How terrible for foolish prophets! They follow their own spirit and have seen nothing."
+     "text": "This is what Lord Yahweh says: Woe to the foolish prophets who follow their own spirit and have seen nothing."
     },
     {
      "v": 4,
-     "text": "Israel, your prophets are like wild dogs in a pile of ruins."
+     "text": "Your prophets, Israel, have become like foxes among ruins.{a}"
     },
     {
      "v": 5,
-     "text": "You never went up to the cracks in the wall. You never fixed the wall for Israel, so it could stand in the fight on the day of Yahweh."
+     "text": "You did not go up into the breaches or build a barrier around the house of Israel, so it could stand in battle on Yahweh’s day."
     },
     {
      "v": 6,
-     "text": "What they see is false, and their fortune-telling is a lie. They say, ‘Yahweh says,’ when Yahweh did not send them. Still they wait for their words to come true."
+     "text": "They see empty visions and give false divinations. They say, “Yahweh declares,” though Yahweh did not send them. Still they expect their word to come true."
     },
     {
      "v": 7,
-     "text": "You saw a false vision and told a lying fortune. You said, ‘Yahweh says,’ but I never spoke."
+     "text": "Was it not an empty vision that you saw and a false divination you spoke when you said, “Yahweh declares,” even though I had not spoken?’"
     },
     {
      "v": 8,
-     "text": "So the Lord Yahweh says: You have spoken lies and seen false things. Now I am against you, says the Lord Yahweh."
+     "text": "“Therefore this is what Lord Yahweh says: Because you speak empty words and see lies, look, I am against you, declares Lord Yahweh."
     },
     {
      "v": 9,
-     "text": "My hand will come down on prophets whose visions are false and whose fortunes are lies. They will have no seat in My people’s council. No record of Israel will carry their names. Their feet will never enter Israel’s land. Then you will know that I am the Lord Yahweh."
+     "text": "My hand will be against the prophets who see empty visions and give false divinations. They will not be in the council of my people. They will not be recorded in the register of the house of Israel, and they will not enter the soil of Israel. Then you will know that I am Lord Yahweh."
     },
     {
      "v": 10,
-     "text": "They have pulled My people off the path. They cry, ‘Peace,’ when there is no peace. Someone builds a flimsy wall, and they paint it with whitewash."
+     "text": "This is because, yes, because they led my people astray by saying, ‘Peace,’ when there was no peace. Someone builds a flimsy wall, and there they are smearing it with whitewash.{b}"
     },
     {
      "v": 11,
-     "text": "Tell those whitewashers that the wall will fall. A flooding rain will come. Great hailstones will drop, and a stormy wind will break loose."
+     "text": "Tell those smearing it with whitewash that it will fall. Rain will pour down. Hailstones, you will fall, and a storm wind will break loose!{c}"
     },
     {
      "v": 12,
-     "text": "When the wall falls, people will ask you, ‘Where is the whitewash you put on it?’"
+     "text": "When the wall has fallen, will people not say to you, ‘Where is the coating you smeared on it?’"
     },
     {
      "v": 13,
-     "text": "So the Lord Yahweh says: In My anger I will send a storm wind. In My rage there will be flooding rain and hailstones that destroy."
+     "text": "“Therefore this is what Lord Yahweh says: In my fury I will let a storm wind break loose. In my anger there will be pouring rain, and in my fury hailstones will bring it to ruin."
     },
     {
      "v": 14,
-     "text": "I will knock down the wall you covered with whitewash. I will flatten it, and its base will show. When it falls, you will die under it. Then you will know that I am Yahweh."
+     "text": "I will tear down the wall you smeared with whitewash and bring it to the ground. Its foundation will be exposed. It will fall, and you will perish inside the city. Then you will know that I am Yahweh.{d}"
     },
     {
      "v": 15,
-     "text": "I will finish My anger on the wall and on those who whitewashed it. Then I will say to you, ‘The wall is gone, and so are those who covered it."
+     "text": "I will spend my fury on the wall and on those who coated it with whitewash. I will tell you, ‘The wall is gone, and those who coated it are gone,"
     },
     {
      "v": 16,
-     "text": "These were the prophets of Israel who spoke to Jerusalem. They saw visions of peace for her, though no peace existed,’ says the Lord Yahweh.”"
+     "text": "the prophets of Israel who prophesied about Jerusalem and saw visions of peace for her where there was no peace,’ declares Lord Yahweh."
     },
     {
      "v": 17,
-     "text": "“Mortal one, now speak against the women among your people who prophesy from their own minds."
+     "text": "“As for you, mortal one, turn toward the women of your people who prophesy from their own hearts and prophesy against them."
     },
     {
      "v": 18,
-     "text": "Tell them what the Lord Yahweh says: Shame on you women who tie magic bands{a} around every wrist and make veils to fit heads of all sizes, so you can hunt souls! Do you think you can hunt down the lives of My people and still keep yours safe?"
+     "text": "Say, ‘This is what Lord Yahweh says: Woe to the women who sew pads for every joint of my arms and make coverings for heads of every height to hunt down lives! Will you hunt down the lives of my people and keep lives for yourselves?{e}"
     },
     {
      "v": 19,
-     "text": "For a few handfuls of barley and some crumbs of bread, you have brought shame on Me among My people. By your lies you have put to death some who should not die, and spared some who should not live. My people were happy to hear lies."
+     "text": "You have profaned me before my people for handfuls of barley and pieces of bread. By lying to my people who listen to lies, you put to death people who should not die and keep alive people who should not live.’"
     },
     {
      "v": 20,
-     "text": "So the Lord Yahweh says: I will fight your magic bands, the traps you use to catch people like birds. I will rip them from your arms and let your captives fly free."
+     "text": "“Therefore this is what Lord Yahweh says: Look, I am against the pads with which you hunt lives as if for flying prey. I will tear them off your arms and let the lives you hunt go free to fly away.{f}"
     },
     {
      "v": 21,
-     "text": "Your veils I will tear away, and out of your grasp I will pull My people. They will never be your prey again. Then you will know that I am Yahweh."
+     "text": "I will tear off your head coverings and rescue my people from your hands. They will be trapped in your hands no longer. Then you will know that I am Yahweh."
     },
     {
      "v": 22,
-     "text": "With lies you made honest people sad, though I had not hurt them. You cheered up the wicked, so they never turned from evil to save themselves."
+     "text": "Because you made the hearts of the righteous ache with lies, though I did not make them ache, and strengthened the hands of evildoers so that they would not turn from their evil ways and live,"
     },
     {
      "v": 23,
-     "text": "That is why your false visions and fortune-telling will end. I will pull My people free from your grip, and you will know that I am Yahweh.”"
+     "text": "you will no longer see empty visions or practice divination. I will rescue my people from your hands. Then you will know that I am Yahweh.”"
     }
    ],
    "notes": [
     {
      "m": "a",
+     "ref": "13:4",
+     "text": "The Hebrew animal name can denote foxes or jackals; the point here is their presence among ruins."
+    },
+    {
+     "m": "b",
+     "ref": "13:10",
+     "text": "The first wall noun can suggest a flimsy partition. The same uncertain word translated ‘whitewash’ occurs in verses 10–15 and may describe unsuitable plaster or a deceptive coating."
+    },
+    {
+     "m": "c",
+     "ref": "13:11",
+     "text": "The WLC directly addresses the large hailstones as ‘you.’ It does not name the subject of the storm wind’s breaking action more specifically here."
+    },
+    {
+     "m": "d",
+     "ref": "13:14",
+     "text": "The phrase ‘inside her’ uses a feminine suffix, while the preceding noun for wall is masculine. The rendering understands the city, Jerusalem in verse 16, without saying that the wall itself crushes anyone."
+    },
+    {
+     "m": "e",
      "ref": "13:18",
-     "text": "No one is sure what the Hebrew words for “bands” and “veils” mean. They were probably objects used for magic."
+     "text": "The wording for the pads, joints, and head coverings is rare. The WLC says ‘my hands/arms’ here but ‘your arms’ in verse 20; the difficult pronoun is kept. The text does not describe how these objects were used."
+    },
+    {
+     "m": "f",
+     "ref": "13:20",
+     "text": "The uncommon Hebrew repeatedly uses a term related to flying. The depiction of hunting and release is retained without naming a literal bird or explaining a practice."
     }
    ],
    "subheads": {
@@ -1753,102 +1793,122 @@
    "verses": [
     {
      "v": 1,
-     "text": "Some of Israel’s elders came and sat down in front of me."
+     "text": "Some of the elders of Israel came to me and sat before me."
     },
     {
      "v": 2,
-     "text": "Yahweh spoke to me again."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 3,
-     "text": "“Mortal one, these men have let idols settle in their hearts. They keep their sin right in front of them, ready to trip them. Why should I let them ask Me anything?"
+     "text": "“Mortal one, these men have set up their idols in their hearts and put in front of their faces the very thing that trips them into guilt. Should I really let them consult me?"
     },
     {
      "v": 4,
-     "text": "So speak to them. Tell them, ‘The Lord Yahweh says: Any Israelite who holds idols in his heart and keeps his sin before his eyes, and then comes to a prophet, will get his answer from Me. I, Yahweh, will answer him myself, and the answer will fit his pile of idols."
+     "text": "Therefore speak to them: ‘This is what Lord Yahweh says: When anyone in the house of Israel sets up idols in their heart and puts the thing that trips them into guilt before their face, and then comes to a prophet, I, Yahweh, will answer the one who comes in keeping with the many idols they have.{a}"
     },
     {
      "v": 5,
-     "text": "I will do this to win back the hearts of Israel’s people, for every one of them has drifted away from Me through his idols.’"
+     "text": "I will do this to lay hold of the house of Israel by the heart, for they have all estranged themselves from me by their idols.’"
     },
     {
      "v": 6,
-     "text": "“So tell the people of Israel, ‘The Lord Yahweh says: Turn back! Leave your idols, and turn from every one of your vile habits."
+     "text": "“Therefore tell the house of Israel, ‘This is what Lord Yahweh says: Turn back. Turn away from your idols, and turn your faces away from all your detestable acts."
     },
     {
      "v": 7,
-     "text": "Any Israelite, or any foreigner living with Israel, who pulls away from Me and holds idols in his heart, and who keeps his sin before his eyes and then comes to a prophet to ask Me a question, will get his answer from Me. I, Yahweh, will answer him Myself."
+     "text": "Anyone from the house of Israel or any foreign resident living in Israel may separate themselves from following me, set up their idols in their heart, and place in front of their face what trips them into guilt. If they then come to the prophet to inquire of me for themselves, I, Yahweh, will answer them myself."
     },
     {
      "v": 8,
-     "text": "I will turn against that man. I will make him a warning that people repeat as a saying. I will remove him from My people, and you will know that I am Yahweh."
+     "text": "I will set my face against that person, make them a warning sign and a byword, and cut them off from among my people. Then you will know that I am Yahweh."
     },
     {
      "v": 9,
-     "text": "“‘And if a prophet is fooled into giving an answer, it is I, Yahweh, who allowed that prophet to be fooled. I will raise My hand against him and destroy him from among My people Israel."
+     "text": "But if the prophet is enticed and gives a message, I, Yahweh, have enticed that prophet. I will stretch out my hand against him and destroy him from among my people Israel.{b}"
     },
     {
      "v": 10,
-     "text": "Both will carry their guilt. The prophet and the man who asked him will be equally guilty."
+     "text": "They will bear their guilt. The one who inquires and the prophet will bear the same guilt,"
     },
     {
      "v": 11,
-     "text": "Then Israel will stop wandering away from Me. They will stop making themselves unclean with their sins. They will be My people, and I will be their God, says the Lord Yahweh.’”"
+     "text": "so that the house of Israel will no longer wander away from me or make themselves unclean by all their rebellions. They will be my people, and I will be their God,’ declares Lord Yahweh.”"
     },
     {
      "v": 12,
-     "text": "Another message from Yahweh came to me."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 13,
-     "text": "“Mortal one, suppose a country sins against Me by turning from Me. I reach out My hand against it. I cut off its food supply and send hunger, so that people and animals die."
+     "text": "“Mortal one, suppose a land sinned against me by acting faithlessly, and I stretched out my hand against it, broke its staff of bread, sent famine into it, and cut off both people and animals from it.{c}"
     },
     {
      "v": 14,
-     "text": "Even if Noah, Daniel,{a} and Job lived there, their goodness would save only themselves, says the Lord Yahweh."
+     "text": "Even if these three men were in it, Noah, Daniel, and Job, their righteousness would deliver only their own lives,” declares Lord Yahweh.{d}"
     },
     {
      "v": 15,
-     "text": "“Or suppose wild animals roam that country. They leave it without children, and the land becomes so empty that nobody dares cross it, for fear of the beasts."
+     "text": "“Suppose I sent wild beasts through the land and they left it bereaved, so that it was a waste and no one could pass through because of the beasts."
     },
     {
      "v": 16,
-     "text": "I swear by My own life, says the Lord Yahweh, that those three men could not save even their own sons or daughters if they were there. Only they would be rescued, and the land would be a wasteland."
+     "text": "Even if those three men were there, as surely as I live, declares Lord Yahweh, they would not rescue sons or daughters. They alone would escape, and the land would become a waste."
     },
     {
      "v": 17,
-     "text": "“Or suppose war comes to that country at My command. ‘Let swords sweep across it!’ I say, and people and animals are cut down."
+     "text": "Or suppose I brought a sword against that land and said, ‘Sword, pass through the land,’ and cut off both people and animals from it."
     },
     {
      "v": 18,
-     "text": "I swear by My own life, says the Lord Yahweh, that those three men could not rescue sons or daughters there. Only they would be rescued."
+     "text": "Even if those three men were there, as surely as I live, declares Lord Yahweh, they would rescue neither sons nor daughters. They alone would escape."
     },
     {
      "v": 19,
-     "text": "“Or suppose I send a deadly sickness into that country and pour out My anger in blood, so that people and animals die."
+     "text": "Or suppose I sent a plague into that land and poured my fury out upon it in bloodshed, cutting off both people and animals from it."
     },
     {
      "v": 20,
-     "text": "As surely as I live, says the Lord Yahweh, Noah, Daniel, and Job could not save a son or a daughter. Their goodness would save only themselves.”"
+     "text": "Even if Noah, Daniel, and Job were there, as surely as I live, declares Lord Yahweh, they would rescue neither son nor daughter. By their righteousness they would rescue only their own lives."
     },
     {
      "v": 21,
-     "text": "This is what the Lord Yahweh says: It will be far worse when I send all four of My terrible punishments against Jerusalem: war, hunger, wild animals, and sickness. They will destroy people and animals alike."
+     "text": "“This is what Lord Yahweh says: How much more when I send my four severe judgments, sword, famine, wild beasts, and plague, against Jerusalem, to cut off both people and animals from her!"
     },
     {
      "v": 22,
-     "text": "Yet some survivors will be left there, sons and daughters who are led out. They will come to you, and you will see how they have lived and what they have done. Then you will be comforted about the disaster I brought on Jerusalem, about everything I did to it."
+     "text": "Yet some survivors will be brought out of her, sons and daughters. Look, they are coming out to you. You will see how they live and what they do, and you will find some comfort about the disaster I brought upon Jerusalem, about everything I brought upon her.{e}"
     },
     {
      "v": 23,
-     "text": "You will find comfort when you see their lives and actions. You will know that I did nothing to Jerusalem without a reason, says the Lord Yahweh."
+     "text": "They will comfort you when you see how they live and what they do. Then you will know that I did not do all I did to her without cause,” declares Lord Yahweh."
     }
    ],
    "notes": [
     {
      "m": "a",
+     "ref": "14:4",
+     "text": "The Masoretic reading tradition supplies ‘the one who comes’ in a compressed clause. The context links Yahweh’s personal answer to the abundance of the inquirer’s idols."
+    },
+    {
+     "m": "b",
+     "ref": "14:9",
+     "text": "The Hebrew uses the same verb for the prophet being enticed and Yahweh enticing him. It separately says that the prophet and the inquirer bear their guilt; it does not explain how the enticement works."
+    },
+    {
+     "m": "c",
+     "ref": "14:13",
+     "text": "‘Staff of bread’ describes bread as what sustains a person. Compare the same phrase in 4:16 and 5:16."
+    },
+    {
+     "m": "d",
      "ref": "14:14",
-     "text": "The Hebrew spelling is Danel (as also in 28:3). He was a righteous hero of ancient times, known from texts found at Ugarit. Jewish tradition connects him with the Daniel of the book of Daniel. The name means “God is my judge.”"
+     "text": "The WLC Masoretic reading tradition points the name as Daniel; the written consonants read Danel (without a yod). The verse names the figure without specifying which Daniel or Danel is intended. The same form recurs at 14:20."
+    },
+    {
+     "m": "e",
+     "ref": "14:22",
+     "text": "The comfort is connected with seeing the survivors’ conduct and recognizing in the next verse that the judgment had a cause; the Hebrew does not expressly say that these survivors’ conduct is righteous."
     }
    ],
    "subheads": {
@@ -1865,38 +1925,44 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh spoke to me again."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 2,
-     "text": "“Mortal one, is a grapevine’s wood worth more than the wood of any other tree in the forest?"
+     "text": "“Mortal one, how is vine wood better than any other wood, the vine branch that grows among the trees of the forest?"
     },
     {
      "v": 3,
-     "text": "Can anyone make something useful from it? Could you carve even a peg from it to hang a tool on?"
+     "text": "Is wood ever taken from it to make anything useful? Do people cut a peg from it to hang a vessel on?"
     },
     {
      "v": 4,
-     "text": "No. People toss it on the fire as fuel. The flames burn both ends, and the middle turns black. Is it good for anything then?"
+     "text": "Look, it is given to the fire for fuel. The fire burns both ends, and the middle is charred. Is it of any use for making anything?"
     },
     {
      "v": 5,
-     "text": "It was useless even when whole. Once flames have eaten it and left it scorched, surely nothing can be made from it!"
+     "text": "Even when it was whole, it could not be made into anything useful. How much less could it be used now that the fire has eaten into it and it is charred?"
     },
     {
      "v": 6,
-     "text": "So the Lord Yahweh says: I gave the vine’s wood to the fire as fuel. It was only one kind of tree among all the trees of the forest. I will do the same to the people of Jerusalem."
+     "text": "“Therefore this is what Lord Yahweh says: Just as I gave the vine wood among the forest trees to the fire as fuel, so I have given the people of Jerusalem over."
     },
     {
      "v": 7,
-     "text": "I will turn against them. They got out of one fire, but another fire will burn them up. Then, when My anger falls on them, you will know that I am Yahweh."
+     "text": "I will set my face against them. They will come out of the fire, but the fire will consume them. Then you will know that I am Yahweh, when I set my face against them.{a}"
     },
     {
      "v": 8,
-     "text": "I will make the land empty, because the people turned away from Me, says the Lord Yahweh.”"
+     "text": "I will make the land a waste because they have acted faithlessly,” declares Lord Yahweh."
     }
    ],
-   "notes": [],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "15:7",
+     "text": "The Hebrew calls both occurrences ‘the fire.’ Repeating it preserves the reversal: coming out of fire does not stop fire from consuming them."
+    }
+   ],
    "subheads": {
     "1": "The Useless Vine",
     "6": "Fuel for the Fire"
@@ -1918,317 +1984,362 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh spoke to me again."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 2,
-     "text": "“Mortal one, make Jerusalem face her disgusting deeds."
+     "text": "“Mortal one, tell Jerusalem what she has done that is detestable."
     },
     {
      "v": 3,
-     "text": "Tell her, ‘The Lord Yahweh says to Jerusalem: Canaan is where you began and where you were born. A man from the Amorites fathered you, and a Hittite woman gave you birth.{a}"
+     "text": "Say, ‘This is what Lord Yahweh says to Jerusalem: Your origins and your birth are in the land of the Canaanites. Your father was an Amorite and your mother a Hittite."
     },
     {
      "v": 4,
-     "text": "When your birth day came, no one cut the cord, washed you, rubbed you with salt, or wrapped you in cloths."
+     "text": "On the day you were born, your cord was not cut. No one washed you in water to clean you, rubbed you with salt, or wrapped you in cloth.{a}"
     },
     {
      "v": 5,
-     "text": "Nobody felt sorry enough to do any of this for you. You were unwanted, so someone threw you out into an open field right after you were born."
+     "text": "No one looked on you with enough pity to do any of that for you. On the day you were born you were thrown out into an open field, for your very life was despised."
     },
     {
      "v": 6,
-     "text": "“‘I walked past and saw you kicking in your blood. Lying there in that blood, you heard Me command, “Live!” Yes, “Live!” was My word to you in that bloody place.{b}"
+     "text": "I passed by and saw you struggling in your blood. I said to you, there in your blood, “Live!” I said to you, there in your blood, “Live!”{b}"
     },
     {
      "v": 7,
-     "text": "I caused you to grow as a field plant grows. You became tall and very lovely.{c} You reached young womanhood, yet you were completely bare."
+     "text": "I made you flourish like a plant in a field. You grew tall and reached full maturity. Your body developed and your hair grew, yet you were still naked and bare.{c}"
     },
     {
      "v": 8,
-     "text": "“‘Later I walked by again and saw that the time for love had come for you. I laid the edge of My robe over you and covered your body. I made a solemn promise and entered a covenant with you, says the Lord Yahweh, and you became Mine."
+     "text": "I passed by you again and looked. You had reached the time for love. I spread the edge of my garment over you and covered your nakedness. I swore an oath to you and entered into a covenant with you, declares Lord Yahweh, and you became mine."
     },
     {
      "v": 9,
-     "text": "I washed the blood from you with water and rubbed oil on your skin."
+     "text": "I washed you in water, rinsed away the blood, and rubbed you with oil."
     },
     {
      "v": 10,
-     "text": "I dressed you in colorful cloth and gave you sandals of fine leather.{d} I wrapped you in linen and covered you with silk."
+     "text": "I clothed you in embroidered cloth and gave you sandals of fine leather. I wrapped you in fine linen and covered you in costly fabric.{d}"
     },
     {
      "v": 11,
-     "text": "Then I gave you jewelry: bracelets for your wrists and a necklace."
+     "text": "I dressed you in jewelry. I put bracelets on your wrists and a necklace around your throat."
     },
     {
      "v": 12,
-     "text": "A jewel hung from your nose, rings from your ears, and a lovely crown rested on your head."
+     "text": "I put a ring in your nose, earrings in your ears, and a splendid crown on your head."
     },
     {
      "v": 13,
-     "text": "You wore gold and silver. Your clothes were linen, silk, and colorful cloth. Your food was the finest flour, along with honey and olive oil. You became very beautiful, and you ruled as a queen."
+     "text": "You wore gold and silver. Your clothing was fine linen, costly fabric, and embroidered cloth. You ate fine flour, honey, and oil. You grew exceedingly beautiful and attained royal standing."
     },
     {
      "v": 14,
-     "text": "The nations heard of you because of your beauty. It was flawless, for I had put My own glory on you, declares the Lord Yahweh."
+     "text": "Your fame for beauty spread among the nations. It was complete because of the splendor I gave you, declares Lord Yahweh."
     },
     {
      "v": 15,
-     "text": "“‘Yet you trusted in your own beauty. You used your fame to give yourself to other gods. You offered yourself to every person who walked by, and your beauty belonged to him.{e}"
+     "text": "But you trusted your beauty and used your fame to give yourself to others. You lavished your unfaithfulness on everyone who passed; your beauty was his.{e}"
     },
     {
      "v": 16,
-     "text": "You took some of your clothes and made bright little shrines. There you gave yourself to other gods. Such things should never happen."
+     "text": "You took some of your clothes and made bright patchwork shrines on the heights. There you gave yourself to others. Nothing like it had happened, and nothing like it should ever happen.{f}"
     },
     {
      "v": 17,
-     "text": "You took the beautiful jewelry that I had given you, made of My gold and silver. You made statues of men from it and gave yourself to them."
+     "text": "You took the splendid pieces of jewelry I gave you, made from my gold and silver, and made male images for yourself. With them you were unfaithful."
     },
     {
      "v": 18,
-     "text": "You put your colorful clothes on them. My oil and My incense were what you laid before them."
+     "text": "You took your embroidered clothes and covered the images, and you set my oil and incense before them.{g}"
     },
     {
      "v": 19,
-     "text": "I had given you food: the best flour, olive oil, and honey. You put it before those statues as a sweet smell. That is what you did, says the Lord Yahweh."
+     "text": "I had given you food to eat, fine flour, oil, and honey. You set my food before them as a pleasing aroma. That is what happened, declares Lord Yahweh."
     },
     {
      "v": 20,
-     "text": "“‘You took the sons and daughters you had borne for Me and killed them as food for those statues. Was your unfaithfulness not bad enough already?"
+     "text": "You took the sons and daughters you had borne to me and sacrificed them to be consumed by those idols. Was your unfaithfulness such a small thing?{h}"
     },
     {
      "v": 21,
-     "text": "You killed My children and handed them over, making them pass through fire for those statues."
+     "text": "You killed my children and handed them over, making them pass over to the idols."
     },
     {
      "v": 22,
-     "text": "In all your disgusting deeds and unfaithfulness, you never remembered your young days, when you lay bare and kicking in your blood."
+     "text": "In all your detestable acts and unfaithfulness, you did not remember your early days, when you were naked and bare and struggled in your blood."
     },
     {
      "v": 23,
-     "text": "“‘After all this evil you did (how sad for you, says the Lord Yahweh!), you set up a platform and a high place in every public square."
+     "text": "After all the evil you did, woe, woe to you, declares Lord Yahweh!"
     },
     {
      "v": 24,
-     "text": "You raised up your own mound there. Every public square had a high place of yours."
+     "text": "You built yourself a raised platform and set up an elevated shrine in every square.{i}"
     },
     {
      "v": 25,
-     "text": "At the head of every street you built a high place. You made your beauty something disgusting. You offered yourself to everyone who passed by, again and again."
+     "text": "At every street corner you built your shrine. You made your beauty repulsive, offering yourself to every passerby and multiplying your unfaithfulness."
     },
     {
      "v": 26,
-     "text": "You gave yourself to the Egyptians, your neighbors with strong desires.{f} You did it again and again to make Me angry."
+     "text": "You were unfaithful with your neighbors, the Egyptians, men of great flesh. You multiplied your unfaithfulness to provoke me to anger.{j}"
     },
     {
      "v": 27,
-     "text": "So I reached out My hand against you and made your land smaller. I gave you up to the Philistine women, who hate you. Even they were shocked at your shameful ways."
+     "text": "So I stretched out my hand against you and reduced what was assigned to you. I gave you over to those who hated you, the daughters of the Philistines, who were ashamed of your lewd ways."
     },
     {
      "v": 28,
-     "text": "You were never satisfied, so you gave yourself to the Assyrians too. Yet even with them you were left wanting more."
+     "text": "You gave yourself to the Assyrians because you were not satisfied. You gave yourself to them and were still not satisfied."
     },
     {
      "v": 29,
-     "text": "You went on to give yourself to Babylonia, the land of traders.{g} Even then you were not satisfied."
+     "text": "You carried your unfaithfulness further, to the trading land of Chaldea. Even that did not satisfy you.{k}"
     },
     {
      "v": 30,
-     "text": "“‘Your heart is so weak and burning,{h} says the Lord Yahweh, when you do all these things like a bold and shameless woman."
+     "text": "How weak your heart is, declares Lord Yahweh, when you do all this, acting like a brazen prostitute!{l}"
     },
     {
      "v": 31,
-     "text": "At the head of every street you built your platform, and in every square you made your high place. But you were not like other such women, because you refused to be paid."
+     "text": "When you built your platform at every street corner and made your shrine in every square, you were not like a prostitute: you treated payment with contempt."
     },
     {
      "v": 32,
-     "text": "You are a wife who cheats! You welcome strangers in place of your husband."
+     "text": "An adulterous wife takes strangers in place of her husband."
     },
     {
      "v": 33,
-     "text": "Other women receive gifts, but you were the one who gave gifts to every lover. You paid them to come to you from all around."
+     "text": "People give gifts to prostitutes, but you gave gifts to all your lovers. You bribed them to come to you from all around for your unfaithfulness."
     },
     {
      "v": 34,
-     "text": "You are the opposite of other women. Nobody chased you. You paid, and nobody paid you. You were the opposite."
+     "text": "You did the opposite of other women in your prostitution. No one sought you out. You gave the payment, and no payment was given to you. You did the reverse."
     },
     {
      "v": 35,
-     "text": "“‘So hear the word of Yahweh, unfaithful city."
+     "text": "Therefore, prostitute, hear Yahweh’s word."
     },
     {
      "v": 36,
-     "text": "The Lord Yahweh says: You poured out your desire,{i} and you showed your bare body to your lovers. You did it with your idols, and you gave them the blood of your children."
+     "text": "This is what Lord Yahweh says: You poured out your wealth and exposed yourself in your unfaithfulness with your lovers and with all your detestable idols. You gave those idols the blood of your children.{m}"
     },
     {
      "v": 37,
-     "text": "So now I will call together all your lovers, the ones you enjoyed, whether you loved them or hated them. They will come from every direction to stand against you. I will take off your clothes before them, and they will look at you, completely bare."
+     "text": "So I will gather all your lovers whom you pleased, all those you loved as well as those you hated. I will gather them against you from every side and expose your nakedness to them, so they see how completely you have been exposed."
     },
     {
      "v": 38,
-     "text": "I will judge you as the law judges women who cheat on their husbands or shed blood. I will bring on you the anger and jealous fury of blood."
+     "text": "I will judge you by the laws for adulterers and those who shed blood. I will bring upon you the blood judgment of fury and jealousy."
     },
     {
      "v": 39,
-     "text": "I will hand you over to them. They will pull down your platform and smash your high places. They will strip off your clothes and take your fine jewelry, leaving you with nothing on."
+     "text": "I will hand you over to them. They will tear down your platform and demolish your shrines. They will strip you of your clothes, take away your splendid jewelry, and leave you naked and bare."
     },
     {
      "v": 40,
-     "text": "A mob will come against you. Its people will stone you and hack you to pieces with swords."
+     "text": "They will bring a crowd against you and kill you with stones and swords."
     },
     {
      "v": 41,
-     "text": "They will burn down your houses and punish you while many women watch. I will stop your unfaithfulness, and you will never pay lovers again."
+     "text": "They will burn your houses and carry out judgments against you in the sight of many women. I will bring your prostitution to an end, and you will never pay for lovers again."
     },
     {
      "v": 42,
-     "text": "Then My anger against you will cool. My jealousy will leave you. I will be calm and no longer angry."
+     "text": "I will let my fury run its course upon you. My jealousy will turn away from you, and I will become quiet and will no longer be angry."
     },
     {
      "v": 43,
-     "text": "You did not remember your young days. You made Me furious with all this. So now I will make you pay for what you did, says the Lord Yahweh. Did you not add this shameful act to all your other disgusting deeds?"
+     "text": "Because you did not remember your early days and enraged me by doing all this, I have brought your conduct down upon your own head, declares Lord Yahweh. Did you not add this lewdness to all your detestable acts?{n}"
     },
     {
      "v": 44,
-     "text": "“‘Look, everyone who loves sayings will say about you: “Like mother, like daughter.”"
+     "text": "Look, everyone who uses proverbs will use this one about you: “Like mother, like daughter.”"
     },
     {
      "v": 45,
-     "text": "You are truly your mother’s daughter, for she hated her husband and her children. Your sisters hated their husbands and children too, and you are like them. Your mother came from the Hittites, and your father from the Amorites."
+     "text": "You are your mother’s daughter, who loathed her husband and her children. You are your sisters’ sister, who loathed their husbands and their children. Your mother was a Hittite and your father an Amorite."
     },
     {
      "v": 46,
-     "text": "Your older sister is Samaria. She and her daughters lived on your north side.{j} Your younger sister is Sodom. She and her daughters lived on your south side."
+     "text": "Your older sister is Samaria; she and her daughters live to your left. Your younger sister is Sodom; she and her daughters live to your right.{o}"
     },
     {
      "v": 47,
-     "text": "It was not enough for you to walk in their ways and copy their disgusting deeds. Very soon you were acting even worse than they did."
+     "text": "You did not stop at following their ways and doing what they did that was detestable. In very little time you became more corrupt than they were in all your ways.{p}"
     },
     {
      "v": 48,
-     "text": "As surely as I live, says the Lord Yahweh, your sister Sodom and her daughters never did anything like what you and your daughters have done."
+     "text": "As surely as I live, declares Lord Yahweh, your sister Sodom and her daughters never did what you and your daughters have done."
     },
     {
      "v": 49,
-     "text": "Here is the guilt of your sister Sodom: She and her daughters were proud. Food was plentiful and life was easy, but they never helped the poor and needy."
+     "text": "This was the guilt of your sister Sodom: she and her daughters had pride, plenty of food, and undisturbed ease, but she did not strengthen the hand of the poor and needy."
     },
     {
      "v": 50,
-     "text": "They became arrogant and did disgusting things before Me. So I took them away, as you have seen.{k}"
+     "text": "They grew arrogant and did what was detestable before me. I removed them when I saw it."
     },
     {
      "v": 51,
-     "text": "Samaria’s sins were not even half of yours. You have done more disgusting things than she did. Next to all your deeds, your sisters look good."
+     "text": "Samaria did not commit half your sins. You have done far more detestable things than they did. By all the detestable things you have done, you have made your sisters appear righteous."
     },
     {
      "v": 52,
-     "text": "Now you must carry your shame, for you spoke up for your sisters. Your sins were so much worse than theirs that they look better than you. So be ashamed and carry your shame, for you made your sisters look good."
+     "text": "You, too, must bear your disgrace, for you have made a case for your sisters. Your sins were so much more detestable than theirs that they appear more righteous than you. So be ashamed and bear your disgrace for making your sisters appear righteous.{q}"
     },
     {
      "v": 53,
-     "text": "“‘Yet I will bring them back from captivity: Sodom with her daughters, Samaria with her daughters, and you with them."
+     "text": "I will restore their fortunes, the fortunes of Sodom and her daughters, and the fortunes of Samaria and her daughters, and your fortunes among theirs,"
     },
     {
      "v": 54,
-     "text": "Then you will carry your shame and be embarrassed by all you did. In this you will comfort them."
+     "text": "so that you may bear your disgrace and be ashamed of everything you did, in becoming a comfort to them."
     },
     {
      "v": 55,
-     "text": "Sodom and Samaria, with their daughters, will be restored to what they once were. Your own turn will come as well, you and your daughters."
+     "text": "Your sisters Sodom and her daughters will return to what they were before, and Samaria and her daughters will return to what they were before. You and your daughters, too, will return to what you were before."
     },
     {
      "v": 56,
-     "text": "In your proud days you would not even speak your sister Sodom’s name."
+     "text": "Was not your sister Sodom an object of talk in your mouth when you were proud,{r}"
     },
     {
      "v": 57,
-     "text": "That was before your evil was uncovered. Now you are like her. The daughters of Edom{l} and all the people around her look down on you, as do the Philistine women and everyone around you."
+     "text": "before your own evil was exposed? Now you are scorned as in the time of the taunts of the daughters of Aram and all around her, and the daughters of the Philistines who despise you on every side.{s}"
     },
     {
      "v": 58,
-     "text": "You must carry the weight of your shameful deeds and disgusting acts, says Yahweh."
+     "text": "You must bear your lewdness and your detestable acts, declares Yahweh."
     },
     {
      "v": 59,
-     "text": "“‘The Lord Yahweh says: I will repay you for your own actions. You looked down on your promise and broke the covenant."
+     "text": "For this is what Lord Yahweh says: I will deal with you as you have dealt, because you despised the oath and broke the covenant."
     },
     {
      "v": 60,
-     "text": "Still, I will remember the covenant I made in your early days. I will set up a covenant with you that lasts forever, and then you will remember your ways."
+     "text": "Yet I myself will remember the covenant I made with you in your early days, and I will establish an enduring covenant for you."
     },
     {
      "v": 61,
-     "text": "Then you will remember your ways and be ashamed when you receive your sisters, both older and younger. I will give them to you as daughters, though not as part of your covenant."
+     "text": "You will remember your conduct and be ashamed when you receive your sisters, those older and younger than you. I will give them to you as daughters, but not on the basis of your covenant.{t}"
     },
     {
      "v": 62,
-     "text": "I Myself will set up My covenant with you, and you will know that I am Yahweh."
+     "text": "I myself will establish my covenant with you, and you will know that I am Yahweh."
     },
     {
      "v": 63,
-     "text": "You will remember and be ashamed. You will be too embarrassed to open your mouth, when I forgive you for everything you did, says the Lord Yahweh.’”"
+     "text": "So you will remember and be ashamed, and never open your mouth again because of your disgrace, when I make atonement for you for all you have done, declares Lord Yahweh.’”{u}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "16:3",
-     "text": "The Amorites and Hittites were among the peoples living in Canaan before Israel. The point is that Jerusalem’s beginnings were not Israelite."
+     "ref": "16:4",
+     "text": "The description lists care lacking at birth. A rare Hebrew word after ‘washed’ may mean ‘to clean’ or ‘to rub down.’"
     },
     {
      "m": "b",
      "ref": "16:6",
-     "text": "The Greek does not have the second “Live!”"
+     "text": "The command to live occurs twice in the pinned Hebrew; both occurrences are kept in this allegory about Jerusalem."
     },
     {
      "m": "c",
      "ref": "16:7",
-     "text": "The Hebrew is uncertain here. It may mean “you came to have the finest jewels.”"
+     "text": "A difficult phrase can mean reaching full maturity or attaining the finest adornment. The following clauses describe bodily development before the covenant scene."
     },
     {
      "m": "d",
      "ref": "16:10",
-     "text": "The Hebrew word is tahash, a fine leather. We do not know what animal it came from."
+     "text": "The leather is called tahash, which does not identify an animal securely. The precise material of the costly outer fabric is also uncertain."
     },
     {
      "m": "e",
      "ref": "16:15",
-     "text": "The Hebrew words “your beauty belonged to him” are uncertain."
+     "text": "The final Hebrew phrase, literally ‘his it was’ or ‘it became his,’ does not name the thing given. ‘Your beauty’ is taken from the opening of the verse."
     },
     {
      "m": "f",
-     "ref": "16:26",
-     "text": "Hebrew: “great of flesh,” a plain way of speaking of strong desire."
+     "ref": "16:16",
+     "text": "The final Hebrew is terse, literally ‘they have not come, and it will not be.’ It is read as an outcry about the unheard-of conduct rather than as a comment about visitors."
     },
     {
      "m": "g",
-     "ref": "16:29",
-     "text": "Hebrew: “the land of Canaan, Chaldea.” Here “Canaan” means “traders.”"
+     "ref": "16:18",
+     "text": "The Masoretic reading tradition uses ‘you set’ (feminine singular). The written form could instead read ‘I set.’"
     },
     {
      "m": "h",
-     "ref": "16:30",
-     "text": "Or “weak.” The Hebrew word is uncertain."
+     "ref": "16:20",
+     "text": "Verses 20–21 describe the killing of children as offerings in the allegory. Verse 21 says ‘make pass over’ without explicitly naming fire; chapter 20:31 does name fire in a related phrase."
     },
     {
      "m": "i",
-     "ref": "16:36",
-     "text": "The Hebrew word is nechosheth, which may mean “copper” (that is, money) or “desire.” It is uncertain."
+     "ref": "16:24",
+     "text": "The two Hebrew terms describe elevated structures. Their precise shapes and uses are uncertain; both recur in verses 25 and 31."
     },
     {
      "m": "j",
-     "ref": "16:46",
-     "text": "Hebrew: “on your left.” Facing east, the left side is north."
+     "ref": "16:26",
+     "text": "The Hebrew literally describes the Egyptians as ‘great of flesh,’ a sexualized expression in the city’s allegory. The text does not specify a particular political treaty here."
     },
     {
      "m": "k",
-     "ref": "16:50",
-     "text": "Or “as you saw.”"
+     "ref": "16:29",
+     "text": "The Hebrew describes Canaan and Chaldea together. ‘Canaan’ can also be associated with trade, and Chaldea is the direction expressly named here."
     },
     {
      "m": "l",
+     "ref": "16:30",
+     "text": "The Hebrew adjective for the heart is rare. ‘Weak’ preserves one defensible reading without introducing a physical diagnosis."
+    },
+    {
+     "m": "m",
+     "ref": "16:36",
+     "text": "The Hebrew word usually means ‘copper’ or ‘bronze,’ and can be understood here as wealth paid out. In this context some understand a sexual or bodily image instead."
+    },
+    {
+     "m": "n",
+     "ref": "16:43",
+     "text": "The Masoretic reading tradition addresses Jerusalem as ‘you’ in both disputed verbs. The last clause is rendered as a question; it could also be read as a statement about not committing further lewdness."
+    },
+    {
+     "m": "o",
+     "ref": "16:46",
+     "text": "The Hebrew keeps the figures to Jerusalem’s left and right. Facing east, left corresponds to north and right to south; the verse itself describes the sides."
+    },
+    {
+     "m": "p",
+     "ref": "16:47",
+     "text": "This is a difficult Hebrew transition beginning with ‘not’ and then the words ‘in a very little.’ The following comparative statement clearly depicts Jerusalem as more corrupt."
+    },
+    {
+     "m": "q",
+     "ref": "16:52",
+     "text": "The difficult verb rendered ‘made a case for’ can concern judging or pleading for someone. The verse repeats that by comparison Jerusalem has made the sisters appear in the right."
+    },
+    {
+     "m": "r",
+     "ref": "16:56",
+     "text": "The Hebrew opens with a negative that can be read as a question or as a statement that Sodom was not mentioned. The next verse contrasts Jerusalem’s former pride with present exposure."
+    },
+    {
+     "m": "s",
      "ref": "16:57",
-     "text": "Some ancient copies say “Edom.” The Hebrew text and the Greek say “Aram” (Syria). The two names differ by one similar letter."
+     "text": "The pinned WLC reads Aram, not Edom. The end of verse 56 and beginning of 57 form one sentence here; the description of the reproach is compressed."
+    },
+    {
+     "m": "t",
+     "ref": "16:61",
+     "text": "The wording ‘not from your covenant’ denies that the gift of the sisters as daughters follows from Jerusalem’s covenant. The preceding verses say Yahweh remembers and establishes his covenant."
+    },
+    {
+     "m": "u",
+     "ref": "16:63",
+     "text": "The final verb is the Hebrew term for making atonement or dealing with guilt. The act is explicitly Lord Yahweh’s."
     }
    ],
    "subheads": {
@@ -2253,121 +2364,121 @@
    "verses": [
     {
      "v": 1,
-     "text": "I received another word from Yahweh."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 2,
-     "text": "“Mortal one, put a riddle before Israel’s family, and tell them a story with a hidden meaning."
+     "text": "“Mortal one, put a riddle to the house of Israel and tell them a parable."
     },
     {
      "v": 3,
-     "text": "Tell them, ‘The Lord Yahweh says this:\nA huge eagle, with wide wings and long flight feathers,\nits coat bright with many colors,\nflew to Lebanon and seized the crown of a cedar."
+     "text": "Say, ‘This is what Lord Yahweh says: A great eagle with wide wings, long pinions, and many feathers of many colors came to Lebanon and took the top of the cedar."
     },
     {
      "v": 4,
-     "text": "He snapped off the highest young shoot\nand took it to a land where people buy and sell.\nThere, in a traders’ city, he set it in the ground."
+     "text": "He plucked off its highest shoot and took it to the land of Canaan. He set it down in a merchants’ city.{a}"
     },
     {
      "v": 5,
-     "text": "Next he took some seed from the land itself\nand put it in rich earth.\nHe placed it like a stream-side tree, next to plenty of water.{a}"
+     "text": "He took some of the land’s seed and put it in a field fit for sowing. He set it beside abundant waters, like a willow.{b}"
     },
     {
      "v": 6,
-     "text": "It sprang up and became a vine that spread out, but stayed short.\nIts branches bent toward that eagle,\nand its roots stayed under him.\nSo it grew into a vine, put out limbs, and sent up new shoots."
+     "text": "It grew and became a spreading vine low to the ground. Its branches turned toward the eagle, while its roots remained underneath it. It became a vine with branches that spread and shoots that reached out."
     },
     {
      "v": 7,
-     "text": "“‘After that, a second huge eagle arrived,\nwith wide wings and thick feathers.\nWatch: this vine turned its roots toward him.\nIt stretched its thin stems his way,\nleaving the bed where it had been set,\nhoping he would water it."
+     "text": "Then there was another great eagle with wide wings and many feathers. This vine bent its roots toward him and stretched out its branches to him so that he would water it from the beds where it was planted.{c}"
     },
     {
      "v": 8,
-     "text": "Yet that vine already stood in good earth beside plenty of water,\nable to grow limbs, grow fruit,\nand become a splendid vine.’"
+     "text": "It had been planted in a good field beside abundant waters, so that it could put out branches, bear fruit, and become a splendid vine.’"
     },
     {
      "v": 9,
-     "text": "“Now tell them, ‘The Lord Yahweh asks this: Can that vine do well? Will its roots not be yanked free and its fruit torn off, until every fresh leaf withers? You will not need a strong arm or a big crowd to pull it up, roots and all."
+     "text": "Say, ‘This is what Lord Yahweh says: Will it thrive? Will he not tear out its roots, strip off its fruit, and leave all its fresh leaves to wither? It will dry up. No strong arm or great company will be needed to lift it by the roots."
     },
     {
      "v": 10,
-     "text": "See, it has been planted a second time. Can it do well? When the wind from the east hits it, will it not wither completely—wither right in the bed where it first grew?’”"
+     "text": "Look, it is planted, but will it thrive? When the east wind touches it, will it not wither entirely? In the very beds where it grew, it will wither.’”"
     },
     {
      "v": 11,
-     "text": "Yahweh spoke to me once more."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 12,
-     "text": "“Speak to this stubborn family. Ask them, ‘Do you not understand this story?’ Then explain: ‘The king of Babylon marched into Jerusalem. He seized its king and its leaders and took them home with him to Babylon.{b}"
+     "text": "“Ask the rebellious house, ‘Do you not know what these things mean?’ Tell them, ‘The king of Babylon came to Jerusalem, took her king and her officials, and brought them back to Babylon to be with him."
     },
     {
      "v": 13,
-     "text": "From the royal family he picked one man{c} and made a binding promise with him, sealing it with a solemn curse. The strong men of the land he also took away,"
+     "text": "He took one of the royal descendants, made a covenant with him, and put him under oath. He took away the leading men of the land,"
     },
     {
      "v": 14,
-     "text": "so the kingdom would stay weak and would not rise up. It would live on only by keeping that promise."
+     "text": "so that the kingdom would remain low and not rise up. Its survival depended on keeping his covenant."
     },
     {
      "v": 15,
-     "text": "But that new king rebelled. Riders went from him to Egypt, asking for horses and a large army. Can he succeed? Can a man who acts this way go free? He broke the promise. Will he go free?"
+     "text": "But that king rebelled by sending his messengers to Egypt for horses and a large army. Will he succeed? Can someone who does such things escape? Can he break a covenant and still escape?"
     },
     {
      "v": 16,
-     "text": "“‘I swear by My own life, says the Lord Yahweh: Babylon is where he will die—right in the city of the ruler who gave him the crown. That is the ruler whose solemn curse he treated as nothing and whose promise he broke."
+     "text": "As surely as I live, declares Lord Yahweh, in the place of the king who made him king, whose oath he despised and whose covenant with him he broke, in Babylon itself he will die."
     },
     {
      "v": 17,
-     "text": "Pharaoh may bring a huge army and a great force, but he will not help that king in the fight, once dirt ramps are piled up and siege towers are built to take many lives."
+     "text": "Pharaoh will not help him in battle with a great army and a large company when siege ramps and walls are built to cut off many lives."
     },
     {
      "v": 18,
-     "text": "He treated the oath with contempt when he broke the promise. He had given his hand as a pledge, then did all this anyway. He will not get away."
+     "text": "He despised the oath and broke the covenant, though he had given his hand in pledge. He did all this and will not escape.’"
     },
     {
      "v": 19,
-     "text": "“‘So the Lord Yahweh says: I swear by My own life—that solemn curse of Mine that he treated as nothing, and My promise that he broke, I will make him pay for both."
+     "text": "“Therefore this is what Lord Yahweh says: ‘As surely as I live, it is my oath he despised and my covenant he broke. I will bring it down upon his own head."
     },
     {
      "v": 20,
-     "text": "My net will drop over him, and My snare will hold him fast. Once he is in Babylon, I will try him there for the way he betrayed Me."
+     "text": "I will spread my net over him, and he will be caught in my trap. I will bring him to Babylon and judge him there for his faithlessness toward me."
     },
     {
      "v": 21,
-     "text": "His best soldiers{d} in every group will die in battle, and anyone left alive will be scattered on every wind. That is how you will know Yahweh is the One who spoke.’"
+     "text": "All his fugitives in every division will fall by the sword. Those who remain will be scattered to every wind. Then you will know that I, Yahweh, have spoken.’{d}"
     },
     {
      "v": 22,
-     "text": "“The Lord Yahweh also says this:\nI Myself will break a small branch from the high crown of the cedar and set it in the ground.\nFrom the very top of its young growth I will take a tender shoot\nand, with My own hand, set that shoot on a mountain that stands very high."
+     "text": "“This is what Lord Yahweh says: ‘I myself will take part of the tall cedar’s crown and put it in place. From its highest shoots I will pluck a tender one, and I myself will plant it on a high, steep mountain."
     },
     {
      "v": 23,
-     "text": "Israel’s high mountain is where I will set it.\nLimbs will spread from it, fruit will grow on it,\nand it will stand as a great cedar.\nWinged creatures of every kind will make their home beneath it,\nresting in the shadow of its limbs."
+     "text": "I will plant it on Israel’s high mountain. It will grow branches, bear fruit, and become a majestic cedar. Every sort of bird, every winged creature, will live below it, sheltering in the shade of its branches."
     },
     {
      "v": 24,
-     "text": "Then every tree in the field will understand\nthat I, Yahweh, pull the tall tree down\nand lift the short tree up.\nA green tree I can wither,\nand a withered tree I can make thrive.\nI, Yahweh, have spoken, and I will carry it out.”"
+     "text": "All the trees of the field will know that I am Yahweh. I bring the tall tree down and raise the low tree up. I make the green tree wither and the dry tree flourish. I, Yahweh, have spoken, and I will act.’”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "17:5",
-     "text": "The Hebrew word rendered as a stream-side tree is uncertain."
+     "ref": "17:4",
+     "text": "The Hebrew names Canaan and a merchants’ city in the parable. Verse 12 identifies Babylon in the explanation; the parable’s place expression is retained rather than replaced."
     },
     {
      "m": "b",
-     "ref": "17:12",
-     "text": "This was when Nebuchadnezzar took King Jehoiachin away in 597 BC. See 2 Kings 24:10-17."
+     "ref": "17:5",
+     "text": "The last phrase is difficult. ‘Like a willow’ follows one reading of the tree term, while the plentiful water and seedbed are explicit."
     },
     {
      "m": "c",
-     "ref": "17:13",
-     "text": "That man was Zedekiah. See 2 Kings 24:17."
+     "ref": "17:7",
+     "text": "The Hebrew ends ‘from the beds of its planting,’ which may describe where the watering was sought or where the vine reached out from."
     },
     {
      "m": "d",
      "ref": "17:21",
-     "text": "Some ancient copies say “best soldiers.” The main Hebrew text says “fugitives.”"
+     "text": "The WLC points the word as ‘his fugitives.’ It has not been replaced by a different reading about picked troops."
     }
    ],
    "subheads": {
@@ -2392,138 +2503,168 @@
    "verses": [
     {
      "v": 1,
-     "text": "Another message from Yahweh came to me."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 2,
-     "text": "“Why do you keep repeating this old line about the land of Israel:\n‘Parents eat grapes that are still green,\nbut it is the children’s teeth that tingle’?"
+     "text": "“Why do you keep using this proverb about the soil of Israel: ‘Fathers eat unripe grapes, and the children’s teeth are set on edge’?{a}"
     },
     {
      "v": 3,
-     "text": "I swear by My own life, says the Lord Yahweh, you will stop using that saying in Israel."
+     "text": "As surely as I live, declares Lord Yahweh, you will not use this proverb in Israel anymore."
     },
     {
      "v": 4,
-     "text": "Listen: every life belongs to Me. The father’s life is Mine, and the child’s life is Mine too. Death comes to the person who sins, not to someone else."
+     "text": "Look, every life belongs to me. The father’s life and the son’s life belong to me alike. The person who sins is the one who will die."
     },
     {
      "v": 5,
-     "text": "“Picture a man who does what is right. He treats people fairly and lives the right way."
+     "text": "Suppose a man is righteous and does what is just and right."
     },
     {
      "v": 6,
-     "text": "Hill shrine meals are not for him. He will not lift his eyes toward the idols of Israel’s family. Another man’s wife is not someone he touches, and he keeps his distance from a woman during her monthly bleeding."
+     "text": "He does not eat on the mountains or raise his eyes to the idols of the house of Israel. He does not defile his neighbor’s wife or have relations with a woman during her period.{b}"
     },
     {
      "v": 7,
-     "text": "He cheats nobody. If he took a person’s coat as a promise to pay a debt, he gives it back. He does not steal. Hungry people receive food from him, and people with no clothes receive something to wear."
+     "text": "He mistreats no one. He returns what a borrower pledged for a debt and takes nothing by robbery. He shares his bread with the hungry and gives clothing to anyone who has none."
     },
     {
      "v": 8,
-     "text": "Interest is not what he charges when he lends, and he takes no extra fee. He refuses to do wrong, and when two people argue, he judges them fairly."
+     "text": "He does not lend at interest or take a surplus. He keeps his hand back from injustice and decides fairly in disputes between people.{c}"
     },
     {
      "v": 9,
-     "text": "He follows My rules and carefully keeps My decisions. A man like that is in the right. He will live, says the Lord Yahweh."
+     "text": "He lives by my statutes and keeps my rulings, acting faithfully. Such a man is righteous; he will surely live, declares Lord Yahweh."
     },
     {
      "v": 10,
-     "text": "“Now imagine that this same man fathers a son, a robber, a man who spills blood, and who does any of the things on this list—"
+     "text": "“Now suppose he fathers a violent son who sheds blood and does one or another of these wrongs,{d}"
     },
     {
      "v": 11,
-     "text": "things his father never did. This son eats at the hill shrines and sleeps with another man’s wife."
+     "text": "though the father did none of them. The son eats on the mountains and defiles his neighbor’s wife."
     },
     {
      "v": 12,
-     "text": "He crushes the poor and the needy. He steals. He keeps the coat that was left as a promise. He looks up to idols and does things I hate."
+     "text": "He mistreats the poor and needy, takes things by robbery, and does not return a pledge. He raises his eyes to idols and does what is detestable."
     },
     {
      "v": 13,
-     "text": "He lends for interest and charges a fee on top. Can a son like that live? He cannot. All these disgusting acts are his, and death will be his end. The blame for that death rests on him alone."
+     "text": "He lends at interest and takes a surplus. Will he live? He will not live. He has done all these detestable things. He will certainly be put to death, and he will bear the responsibility for his death."
     },
     {
      "v": 14,
-     "text": "“But suppose that wicked man also has a son. This son sees every sin his father committed. He sees them and refuses to copy them."
+     "text": "“But suppose he fathers a son who sees all the sins his father committed, takes notice, and does not do the same."
     },
     {
      "v": 15,
-     "text": "Meals at the hill shrines are not for him. Israel’s family idols do not catch his eye. Another man’s wife is not someone he touches."
+     "text": "He does not eat on the mountains or raise his eyes to the idols of the house of Israel. He does not defile his neighbor’s wife."
     },
     {
      "v": 16,
-     "text": "He cheats nobody. He does not keep a coat taken as a promise, and he does not steal. Hungry people receive food from him, and he covers anyone who lacks clothing."
+     "text": "He mistreats no one. He does not take anything in pledge or take things by robbery. He shares his bread with the hungry and clothes anyone who has none."
     },
     {
      "v": 17,
-     "text": "The poor he refuses to harm.{a} He takes no interest and no extra fee. He follows My decisions and walks in My rules. His father’s guilt will not cause his death. He will live."
+     "text": "He keeps his hand back from harming the poor. He takes no interest or surplus, carries out my rulings, and lives by my statutes. He will not die for his father’s guilt. He will surely live.{e}"
     },
     {
      "v": 18,
-     "text": "As for his father—that man squeezed people for money, robbed a fellow Israelite, and did what was evil among his own people. He will die for his own guilt."
+     "text": "As for his father, he extorted from others, robbed his brother, and did what was not good among his people. Look, he will die for his own guilt."
     },
     {
      "v": 19,
-     "text": "“Still you ask, ‘Why does the son not pay for what his father did?’ If that son has practiced fairness and honesty, kept all My rules, and lived by them, life will be his."
+     "text": "Yet you ask, ‘Why does the son not bear his father’s guilt?’ The son has done what is just and right, has kept all my statutes, and has carried them out. He will surely live."
     },
     {
      "v": 20,
-     "text": "It is the sinner who must die. A child will not bear a father’s guilt, and a father will not bear a child’s guilt. Each good person keeps the credit of his own right living, and each wicked person keeps the blame of his own evil."
+     "text": "The person who sins is the one who will die. A son will not bear his father’s guilt, and a father will not bear his son’s guilt. The righteousness of the righteous will be upon that person, and the wickedness of the wicked will be upon that person."
     },
     {
      "v": 21,
-     "text": "“But if a wicked person leaves behind every sin of his past, keeps all My rules, and begins to live with fairness and honesty, life will be his. Death will not be."
+     "text": "“But if the wicked person turns away from all the sins they have committed, observes all my statutes, and does what is just and right, they will surely live and not die."
     },
     {
      "v": 22,
-     "text": "None of the wrongs he once committed will be held against him. Because of the right things he now does, he will live."
+     "text": "None of the rebellions they committed will be remembered against them. They will live because of the righteousness they have practiced."
     },
     {
      "v": 23,
-     "text": "Do I enjoy it when a wicked person dies? asks the Lord Yahweh. Would I not far rather see him turn from his path and live?"
+     "text": "Do I really take pleasure in the death of a wicked person, declares Lord Yahweh? Would I not rather have that person turn from their ways and live?"
     },
     {
      "v": 24,
-     "text": "“But if a person who has been doing right walks away from it and starts doing wrong—the same hateful acts that wicked people do—can he live? The good he once did will not be added up in his favor. The betrayal he committed and the sins he did will be why he dies."
+     "text": "But if a righteous person turns from doing right and does wrong, doing all the detestable things the wicked do, will that person live? None of their righteous deeds will be remembered. For the faithlessness and sin they have committed, they will die."
     },
     {
      "v": 25,
-     "text": "“Yet you say, ‘The Lord’s path does not measure up.’ Listen, family of Israel: Is My path the crooked one? Or do your own paths fall short?"
+     "text": "Yet you say, ‘The Lord’s way is not fair.’ Listen, house of Israel: Is it my way that is not fair? Is it not your ways that lack fairness?"
     },
     {
      "v": 26,
-     "text": "When a person who has been doing right leaves that path and does wrong, he will die for it. The wrong he has done is why he dies."
+     "text": "When someone who is righteous turns from doing right and does wrong, and dies because of it, they die for the wrong they have done."
     },
     {
      "v": 27,
-     "text": "And when a wicked person walks away from the evil he once did and starts living with fairness and honesty, that turn will keep him alive."
+     "text": "But when someone wicked turns away from the wickedness they practiced and does what is just and right, they will keep their life."
     },
     {
      "v": 28,
-     "text": "He took a hard look at his life, left behind every sin he had done, and so life will be his. Death will not be."
+     "text": "Because they took notice and turned away from every rebellion they committed, they will surely live and not die."
     },
     {
      "v": 29,
-     "text": "Still Israel’s family says, ‘The Lord’s path is not just.’ Family of Israel, is the problem in My path? The unfairness sits in your paths, not Mine."
+     "text": "Yet the house of Israel says, ‘The Lord’s way is not fair.’ Is it my ways that are unfair, house of Israel? Is it not your own ways that lack fairness?"
     },
     {
      "v": 30,
-     "text": "“So I will judge you, family of Israel, each of you by how you have lived, says the Lord Yahweh. Turn around. Leave all the sins you have done, so that guilt will not bring you down."
+     "text": "So I will judge you, house of Israel, each according to their conduct, declares Lord Yahweh. Turn back, turn away from all your rebellions, so that guilt will not become something you stumble over."
     },
     {
      "v": 31,
-     "text": "Cast aside every rebellious act that has been yours, and let your heart be made new, and your spirit too. Family of Israel, why should you die?"
+     "text": "Throw off all the rebellions by which you have rebelled. Make yourselves a new heart and a new spirit. Why should you die, house of Israel?{f}"
     },
     {
      "v": 32,
-     "text": "I take no pleasure in anyone’s death, says the Lord Yahweh. So turn around, and live!”"
+     "text": "For I take no pleasure in anyone’s death, declares Lord Yahweh. Turn back and live!”{g}"
     }
    ],
    "notes": [
     {
      "m": "a",
+     "ref": "18:2",
+     "text": "The picture is of children feeling the sourness their fathers ate. The proverb is also reported in Jeremiah 31:29, but the present wording is drawn from Ezekiel."
+    },
+    {
+     "m": "b",
+     "ref": "18:6",
+     "text": "‘Eat on the mountains’ is a compressed expression in a list about worship and conduct. It is commonly understood of cultic meals; the numbered text keeps the Hebrew picture."
+    },
+    {
+     "m": "c",
+     "ref": "18:8",
+     "text": "The Hebrew names two kinds of gain in lending, interest and increase; the same pair recurs in verses 13 and 17."
+    },
+    {
+     "m": "d",
+     "ref": "18:10",
+     "text": "The ending of verse 10 is difficult and contains a word that can mean ‘brother.’ The next verse shifts from the righteous father to the son’s actual conduct."
+    },
+    {
+     "m": "e",
      "ref": "18:17",
-     "text": "The main Hebrew text says “from the poor.” The Greek says “from injustice.” Compare verse 8."
+     "text": "The pointed WLC says he kept his hand back ‘from the poor.’ ‘From harming’ supplies the implied deed without replacing ‘the poor’ with ‘injustice.’"
+    },
+    {
+     "m": "f",
+     "ref": "18:31",
+     "text": "Here the command says ‘make yourselves a new heart and a new spirit.’ The separate promise at Ezekiel 11:19 is not used to change that command or its subject."
+    },
+    {
+     "m": "g",
+     "ref": "18:32",
+     "text": "The Hebrew says ‘the death of the one who dies,’ broader than the reference to a wicked person’s death in verse 23."
     }
    ],
    "subheads": {
@@ -2547,81 +2688,86 @@
    "verses": [
     {
      "v": 1,
-     "text": "“Now you, lift up a funeral song for Israel’s princes,"
+     "text": "As for you, raise a lament over Israel’s rulers."
     },
     {
      "v": 2,
-     "text": "and say:\n‘Your mother was a lioness among the lions!\nShe rested among the young males\nand raised her cubs there."
+     "text": "Say:\n‘What was your mother? A lioness among lions!\nShe crouched among young lions and reared her cubs."
     },
     {
      "v": 3,
-     "text": "One cub she raised until he grew strong\nand took his place as a young lion.\nTearing prey became what he knew,\nand people were what he ate."
+     "text": "She reared one of her cubs until he became a young lion.\nHe learned to seize prey, and he devoured people."
     },
     {
      "v": 4,
-     "text": "Word of him reached other nations.\nTheir pit became his trap.\nWith hooks they marched him off\ninto Egypt.{a}"
+     "text": "The nations heard about him. He was caught in their pit,\nand they brought him with hooks to the land of Egypt.{a}"
     },
     {
      "v": 5,
-     "text": "“‘Once she realized hope was gone,\nand that waiting had produced nothing,\nshe chose another of her cubs\nand trained him as a young lion."
+     "text": "When she saw that her waiting had come to nothing and her hope was lost,\nshe took another of her cubs and made him a young lion."
     },
     {
      "v": 6,
-     "text": "Among the lions he moved,\na young lion in his own right.\nTearing prey became what he knew,\nand people were what he ate."
+     "text": "He prowled among lions and grew into a young lion.\nHe learned to seize prey, and he devoured people."
     },
     {
      "v": 7,
-     "text": "He attacked their strong places{b}\nand wrecked their towns.\nEverything in the land trembled\nwhen his roar rang out."
+     "text": "He knew his widows and laid their towns waste.\nThe land and all it held became desolate at the sound of his roar.{b}"
     },
     {
      "v": 8,
-     "text": "Around him, nation after nation\nrose from their territories.\nA net was thrown across his path,\nand their pit held him fast."
+     "text": "Nations from the districts around him came against him.\nThey spread their net over him, and he was caught in their pit."
     },
     {
      "v": 9,
-     "text": "Hooks went into him, and a cage closed around him,\nand off he was sent to Babylon’s king.{c}\nInside a fortress they held him,\nso that his roar would never again be heard\namong Israel’s hills."
+     "text": "They put him in a cage with hooks and brought him to the king of Babylon.\nThey took him into fortified places so that his voice would no longer be heard on Israel’s mountains.{c}"
     },
     {
      "v": 10,
-     "text": "“‘Your mother was also like a vine in your vineyard,{d}\nset in the ground beside the water.\nShe grew fruit and many branches\nbecause the water was plentiful."
+     "text": "Your mother was like a vine in your blood, planted by water.\nIt was fruitful and full of branches from the abundant waters.{d}"
     },
     {
      "v": 11,
-     "text": "Her branches were strong,\nstrong enough to be a king’s staff.\nShe rose high\nabove the thick leaves.\nEveryone could see how tall she was\nand how many limbs she had."
+     "text": "It had strong branches fit for rulers’ scepters.\nIt towered high among tangled growth,\nand its height and spreading branches were plain to see."
     },
     {
      "v": 12,
-     "text": "But in anger she was pulled up\nand thrown on the ground.\nThe wind from the east dried her fruit.\nHer strong limbs snapped off and withered,\nand fire burned them up."
+     "text": "But it was uprooted in fury and thrown to the ground.\nThe east wind dried up its fruit. Branches broke off and withered.\nFire devoured its strong stem."
     },
     {
      "v": 13,
-     "text": "Now her place is a desert planting,\nin ground that is dry and thirsty."
+     "text": "Now it is planted in the wilderness,\nin a dry and thirsty land."
     },
     {
      "v": 14,
-     "text": "Fire has come out from her main stem.\nIt has burned up her shoots and her fruit.\nNo strong branch is left,\nno staff for a king to hold.’\nThis song is a lament, and a lament is how it is used.”"
+     "text": "Fire has come from a stem of its own branches and consumed its fruit.\nNo strong stem is left, no scepter for ruling.’\nThis is a lament, and it has become a lament.{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "19:4",
-     "text": "This was King Jehoahaz. Pharaoh Neco took him to Egypt in 609 BC. See 2 Kings 23:31-34."
+     "text": "The figure is taken to Egypt in the lament. He is not named within the poem."
     },
     {
      "m": "b",
      "ref": "19:7",
-     "text": "The Hebrew says “He knew his widows.” A small change in the letters can mean “he tore down their strong places” or “he harmed their widows.”"
+     "text": "The pointed Hebrew says ‘he knew his widows.’ The clause is obscure. This leaves it visible instead of emending it to an action against palaces or adding an unstated act."
     },
     {
      "m": "c",
      "ref": "19:9",
-     "text": "This may be King Jehoiachin (2 Kings 24:8-15) or King Zedekiah (2 Kings 25:7)."
+     "text": "The location word can refer to forts or enclosed strongholds. The lament gives the king of Babylon but does not name the captor or the young lion personally."
     },
     {
      "m": "d",
      "ref": "19:10",
-     "text": "The Hebrew says “in your blood.” The wording is unclear. Many readers think it first said “in a vineyard.”"
+     "text": "The WLC reads ‘in your blood.’ This may point to kinship or another aspect of the allegory. The uncertain phrase remains rather than replacing it with ‘in your vineyard.’"
+    },
+    {
+     "m": "e",
+     "ref": "19:14",
+     "text": "The final sentence labels the piece as a lament within the numbered verse. The staff or stem that burns comes from the vine’s own branches."
     }
    ],
    "subheads": {
@@ -2643,231 +2789,246 @@
    "verses": [
     {
      "v": 1,
-     "text": "In the seventh year, on day ten of the fifth month (July–August),{a} a group of Israel’s elders came to ask Yahweh for guidance, and sat down facing me."
+     "text": "In the seventh year, in the fifth month, on the tenth day of the month, some of Israel’s elders came to consult Yahweh and sat down before me."
     },
     {
      "v": 2,
-     "text": "Yahweh spoke to me again."
+     "text": "Then Yahweh’s word came to me:"
     },
     {
      "v": 3,
-     "text": "“Mortal one, talk to Israel’s elders. Tell them, ‘The Lord Yahweh says: Did you come to ask Me for guidance? I swear by My own life that I will not answer you, says the Lord Yahweh.’"
+     "text": "“Mortal one, speak to Israel’s elders and tell them: This is what Lord Yahweh says: Have you come to consult me? As surely as I live, I will not let you consult me, declares Lord Yahweh."
     },
     {
      "v": 4,
-     "text": "“Will you put them on trial? Will you, mortal one? Then show them the disgusting things their ancestors did."
+     "text": "Will you judge them? Will you judge them, mortal one? Let them know the detestable things their ancestors did."
     },
     {
      "v": 5,
-     "text": "Tell them that the Lord Yahweh says: ‘When I chose Israel, I made a solemn promise to Jacob’s family. I raised My hand and revealed Myself to them in Egypt. I said, “I am Yahweh your God.”"
+     "text": "Tell them: This is what Lord Yahweh says: On the day I chose Israel, I raised my hand in an oath to the descendants of Jacob’s house. I made myself known to them in Egypt and raised my hand in an oath to them, saying, ‘I am Yahweh your God.’"
     },
     {
      "v": 6,
-     "text": "On that same day I promised to bring them out of Egypt. I would take them to a land I had searched out for them. It was rich with milk and honey, the finest of all lands."
+     "text": "That day I raised my hand in an oath to bring them out of Egypt into a land I had sought out for them, a land flowing with milk and honey, the finest of all lands."
     },
     {
      "v": 7,
-     "text": "I told them, “Each of you, get rid of the ugly idols you stare at. Do not make yourselves unclean with Egypt’s gods. I am Yahweh your God.”"
+     "text": "I told them, ‘Each of you, throw away the detestable things you have set your eyes on. Do not make yourselves unclean with Egypt’s idols. I am Yahweh your God.’"
     },
     {
      "v": 8,
-     "text": "“‘They rebelled, and they would not hear Me out. No one threw away his ugly idols. They did not leave Egypt’s gods behind. So I decided to let My anger pour out on them right there in Egypt."
+     "text": "But they rebelled against me and refused to listen. Not one of them threw away the detestable things they had set their eyes on, and they did not abandon Egypt’s idols. So I said I would pour out my fury on them and spend my anger on them there in Egypt."
     },
     {
      "v": 9,
-     "text": "Still, I held back, for My name’s sake. The nations around them had watched Me bring Israel out of that country, and I did not want My name treated as common in front of them."
+     "text": "But I acted for the sake of my name, so that it would not be dishonored before the nations they lived among. In the sight of those nations, I had made myself known to Israel as the one who would bring them out of Egypt.{a}"
     },
     {
      "v": 10,
-     "text": "I marched them away from Egypt and took them to the wilderness."
+     "text": "So I brought them out of Egypt and led them into the wilderness."
     },
     {
      "v": 11,
-     "text": "There I gave them My laws and taught them My decisions. Anyone who follows them will truly live."
+     "text": "I gave them my statutes and made my ordinances known to them. A person who puts them into practice will live by them."
     },
     {
      "v": 12,
-     "text": "My Sabbath days were another gift. Each one was meant to be a sign linking Me and them, a reminder to them that I am Yahweh, the One who makes them holy."
+     "text": "I also gave them my Sabbaths as a sign between me and them, so they would know that I am Yahweh, the one who makes them holy."
     },
     {
      "v": 13,
-     "text": "“‘Yet in the desert Israel’s people turned against Me. They would not follow My laws. They refused My decisions, even though following them gives life. They also made My Sabbaths very common. So I thought about pouring out My anger and ending them in the desert."
+     "text": "But the house of Israel rebelled against me in the wilderness. They did not live by my statutes; they rejected my ordinances, which give life to the person who puts them into practice. They treated my Sabbaths with utter contempt. So I said I would pour out my fury on them and put an end to them in the wilderness."
     },
     {
      "v": 14,
-     "text": "Once more My name made Me hold back. I did not want it dishonored among the nations that saw Me bring them out."
+     "text": "But I acted for the sake of my name, so that it would not be dishonored before the nations who had watched me bring them out."
     },
     {
      "v": 15,
-     "text": "But out in the desert I lifted My hand and swore an oath. They would not enter the country I had given them, that land of milk and honey, finest of all."
+     "text": "I also raised my hand in an oath to them in the wilderness that I would not bring them into the land I had given them, the land flowing with milk and honey, the finest of all lands."
     },
     {
      "v": 16,
-     "text": "They had refused My decisions and ignored My laws. They had made My Sabbaths common. Their hearts followed after their idols."
+     "text": "For they rejected my ordinances, did not live by my statutes, and profaned my Sabbaths. Their hearts were following their idols."
     },
     {
      "v": 17,
-     "text": "Even so, I felt sorry for them. I did not destroy them or finish them off in the desert."
+     "text": "Still, I looked on them with pity and spared them. I did not make an end of them in the wilderness."
     },
     {
      "v": 18,
-     "text": "“‘I spoke to their children in the desert. I said, “Do not live by your parents’ rules. Do not keep their customs. Do not make yourselves unclean with their idols."
+     "text": "In the wilderness I said to their children, ‘Do not live by your parents’ statutes or observe their ordinances. Do not make yourselves unclean with their idols."
     },
     {
      "v": 19,
-     "text": "I am Yahweh your God. Live by My laws. Keep My decisions and do them."
+     "text": "I am Yahweh your God. Live by my statutes and keep my ordinances by putting them into practice."
     },
     {
      "v": 20,
-     "text": "Treat My Sabbaths as holy. These days will mark the bond between us, and you will know that I, Yahweh, am your God.”"
+     "text": "Keep my Sabbaths holy. Let them be a sign between me and you, so you will know that I am Yahweh your God.’"
     },
     {
      "v": 21,
-     "text": "“‘But the children turned on Me too. They did not live by My laws. They were careless with My decisions, though those decisions give life to anyone who obeys. They made My Sabbaths common. So I thought about pouring out My anger on them in the desert until it was spent."
+     "text": "But the children rebelled against me. They did not live by my statutes or take care to put my ordinances into practice, though a person who puts them into practice will live by them. They profaned my Sabbaths. So I said I would pour out my fury on them and spend my anger on them in the wilderness."
     },
     {
      "v": 22,
-     "text": "Yet I pulled My hand back. I held off because of My name, so it would not be dishonored among the nations that had seen Me bring them out."
+     "text": "But I held back my hand and acted for the sake of my name, so that it would not be dishonored before the nations who had watched me bring them out."
     },
     {
      "v": 23,
-     "text": "But I also raised My hand in the desert and made another promise. I would send them far away and scatter them through many lands."
+     "text": "I also raised my hand in an oath to them in the wilderness that I would scatter them among the nations and disperse them through the lands."
     },
     {
      "v": 24,
-     "text": "They had not done what I decided was right. They had refused My laws and made My Sabbaths common. Their eyes were set on the idols their parents had made."
+     "text": "For they did not carry out my ordinances. They rejected my statutes, profaned my Sabbaths, and kept their eyes on their ancestors’ idols."
     },
     {
      "v": 25,
-     "text": "So I handed them rules that were not good and customs that could not bring life."
+     "text": "I, in turn, gave them statutes that were not good and ordinances by which they could not live.{b}"
     },
     {
      "v": 26,
-     "text": "I let their own gifts make them unclean, when they burned every first son in the fire.{b} I did it to horrify them, so they would know that I am Yahweh.’"
+     "text": "I made them unclean through their own offerings, when they made every firstborn pass over, so that I might leave them devastated and they might know that I am Yahweh.{c}"
     },
     {
      "v": 27,
-     "text": "“So now, mortal one, speak to Israel’s people. Tell them the Lord Yahweh says: ‘Your ancestors insulted Me in one more way. They were unfaithful to Me."
+     "text": "Therefore, mortal one, speak to the house of Israel and tell them: This is what Lord Yahweh says: In this too your ancestors insulted me, acting faithlessly toward me."
     },
     {
      "v": 28,
-     "text": "I had sworn with My raised hand to give them a land, and I took them there. But whenever they spotted a tall hill or a leafy tree, they offered sacrifices there. They brought gifts there that made Me angry. They burned sweet-smelling offerings there and poured out drinks there."
+     "text": "I brought them into the land I had sworn to give them. They saw every high hill and every thickly branching tree and sacrificed there. There they presented their offerings that provoked me, sent up the aroma of their sacrifices, and poured out their drink offerings."
     },
     {
      "v": 29,
-     "text": "I asked them, “What is this high place you keep going to?” People still call it Bamah{c} today.’"
+     "text": "I asked them, ‘What is this high place you keep going to?’ It has been called Bamah to this day.{d}"
     },
     {
      "v": 30,
-     "text": "“Tell Israel’s people that the Lord Yahweh says: ‘Will you make yourselves unclean the way your ancestors did? Will you chase after their ugly idols?"
+     "text": "Therefore tell the house of Israel: This is what Lord Yahweh says: Are you making yourselves unclean in the same way your ancestors did? Are you chasing after their detestable things like unfaithful lovers?{e}"
     },
     {
      "v": 31,
-     "text": "You bring gifts and burn your own sons in the fire. You are still making yourselves unclean with idols today. Should I then answer your questions, people of Israel? I swear by My own life, says the Lord Yahweh, that I will not answer your questions."
+     "text": "You present your offerings and make your children pass through fire. You make yourselves unclean with all your idols to this day. And am I to let you consult me, house of Israel? As surely as I live, declares Lord Yahweh, I will not let you consult me."
     },
     {
      "v": 32,
-     "text": "You say, “Let us be like the other nations, like the families of other lands, who worship wood and stone.” That idea will never come true."
+     "text": "What comes into your minds will never happen. You say, ‘We will be like the nations, like the families of other lands, serving wood and stone.’"
     },
     {
      "v": 33,
-     "text": "“‘I swear by My own life, says the Lord Yahweh, that I will be your King. I will rule you with a strong hand, a stretched-out arm, and poured-out anger."
+     "text": "As surely as I live, declares Lord Yahweh, I will reign over you with a strong hand, an outstretched arm, and an outpouring of fury."
     },
     {
      "v": 34,
-     "text": "My strong hand, stretched-out arm, and poured-out anger will pull you out from among the peoples. I will collect you from every country where you were scattered."
+     "text": "I will bring you out from among the peoples and gather you from the lands where you were scattered, with a strong hand, an outstretched arm, and an outpouring of fury."
     },
     {
      "v": 35,
-     "text": "I will take you to the desert of the nations. Face to face with you there, I will pass judgment."
+     "text": "I will bring you into the wilderness of the peoples, and there I will enter into judgment with you face to face."
     },
     {
      "v": 36,
-     "text": "In the desert near Egypt I judged your ancestors. In the same way I will judge you, says the Lord Yahweh."
+     "text": "Just as I entered into judgment with your ancestors in the wilderness of the land of Egypt, so I will enter into judgment with you, declares Lord Yahweh."
     },
     {
      "v": 37,
-     "text": "I will have you walk under My shepherd’s rod, one by one. Then I will hold you to the terms of My agreement.{d}"
+     "text": "I will make you pass under the rod and bring you into the bond of the covenant.{f}"
     },
     {
      "v": 38,
-     "text": "I will remove the rebels who fight against Me. I will bring them out of the countries where they live as outsiders, but they will never enter Israel’s land. Then you will know that I am Yahweh."
+     "text": "I will remove from among you those who rebel and defy me. I will bring them out of the land where they are staying, but they will not enter the soil of Israel. Then you will know that I am Yahweh."
     },
     {
      "v": 39,
-     "text": "“‘As for you, people of Israel, here is what the Lord Yahweh says. Go ahead, each of you, and serve your idols! But afterward, you will surely obey Me. You will stop dishonoring My holy name with your gifts and your idols."
+     "text": "As for you, house of Israel, this is what Lord Yahweh says: Go on, each of you, serve your idols! And afterward, if you will not listen to me … But you will no longer dishonor my holy name with your offerings and your idols.{g}"
     },
     {
      "v": 40,
-     "text": "The Lord Yahweh says that on My holy mountain, Israel’s high mountain, all of Israel will serve Me in their own land. I will be pleased with them there. I will ask for your offerings, the best of your gifts and everything you set apart for Me."
+     "text": "For on my holy mountain, on the lofty mountain of Israel, declares Lord Yahweh, there the entire house of Israel will serve me in the land. There I will accept them. There I will require your contributions and the first of what you bring, along with all your holy gifts."
     },
     {
      "v": 41,
-     "text": "On the day I bring you out from the peoples and collect you from the places you were scattered, I will be pleased with you like the scent of sweet incense. The nations will watch Me show My holiness among you."
+     "text": "I will accept you like a pleasing aroma when I bring you out from among the peoples and gather you from the lands where you were scattered. Through you I will show myself holy in the sight of the nations."
     },
     {
      "v": 42,
-     "text": "When I bring you into Israel’s land, the land I promised with a raised hand to give your ancestors, you will know that I am Yahweh."
+     "text": "You will know that I am Yahweh when I bring you onto Israel’s soil, into the land I raised my hand in an oath to give your ancestors."
     },
     {
      "v": 43,
-     "text": "There you will remember the way you lived and all you did that made you unclean. You will hate yourselves for all the evil you did."
+     "text": "There you will remember how you lived and all the deeds by which you made yourselves unclean. You will loathe yourselves for all the evil you have done."
     },
     {
      "v": 44,
-     "text": "People of Israel, I will treat you well for My name’s sake, not because of your evil ways or your rotten deeds. Then you will know that I am Yahweh, says the Lord Yahweh.’”"
+     "text": "You will know that I am Yahweh when I deal with you for my name’s sake, not as your evil ways and corrupt deeds deserve, house of Israel, declares Lord Yahweh.”"
     },
     {
      "v": 45,
-     "text": "A message from Yahweh came to me again:{e}"
+     "text": "Then Yahweh’s word came to me:{h}"
     },
     {
      "v": 46,
-     "text": "“Mortal one, turn and face south. Preach against the south, and announce disaster for the forest of the Negev.{f}"
+     "text": "“Mortal one, set your face toward the south. Speak out toward the south and prophesy against the forest of the Negev countryside.{i}"
     },
     {
      "v": 47,
-     "text": "Tell the southern forest, ‘Listen to Yahweh’s message. The Lord Yahweh says: Look, I will set you on fire. It will eat up every tree, green or dry. Nothing will stop the blazing flame. From the Negev to the far north, it will scorch every face."
+     "text": "Say to the forest of the Negev: Hear Yahweh’s word. This is what Lord Yahweh says: I am setting a fire in you. It will consume every green tree and every dry tree in you. The blazing flame will not go out, and every face from south to north will be scorched by it."
     },
     {
      "v": 48,
-     "text": "Everyone will see that I, Yahweh, started this fire. No one can put it out.’”"
+     "text": "Everyone will see that I, Yahweh, have lit it. It will not go out.”"
     },
     {
      "v": 49,
-     "text": "Then I said, “Oh, Lord Yahweh! People say about me, ‘He only tells riddles.’”"
+     "text": "I said, “Ah, Lord Yahweh! They keep saying about me, ‘Isn’t he always speaking in parables?’”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "20:1",
-     "text": "In Hebrew the date is “in the fifth month, on the tenth day of the month,” counting from the spring new year. The month was later called Av. The year was 591 BC. The Greek has only “on the fifteenth of the month.”"
+     "ref": "20:9",
+     "text": "Hebrew repeats ‘in their sight.’ The rendering takes Israel as the people to whom Yahweh made himself known and the surrounding nations as witnesses."
     },
     {
      "m": "b",
-     "ref": "20:26",
-     "text": "Or “when they gave up every first son.” Compare 16:21."
+     "ref": "20:25",
+     "text": "The Hebrew explicitly says ‘I gave.’ It does not merely say Yahweh let them adopt these statutes, and it does not name the statutes here. The wording starkly contrasts with verses 11, 13, and 21."
     },
     {
      "m": "c",
-     "ref": "20:29",
-     "text": "Bamah means “high place.” Ezekiel is playing with sounds in the question “What (mah) is the high place to which you go (ba’im)?”"
+     "ref": "20:26",
+     "text": "Literally, ‘when making every opener of the womb pass over.’ This verse does not specify fire; verse 31 expressly names fire with a related expression. The first-person ‘I made them unclean’ and the stated purposes are retained."
     },
     {
      "m": "d",
-     "ref": "20:37",
-     "text": "The Greek has “and I will bring you in by number.” The meaning of the Hebrew word for “terms” is uncertain."
+     "ref": "20:29",
+     "text": "Bamah is the Hebrew word rendered ‘high place.’ The question also echoes the sound of the Hebrew verb ‘going.’"
     },
     {
      "m": "e",
-     "ref": "20:45",
-     "text": "In Hebrew, 20:45–49 is numbered 21:1–5, and 21:1–32 is numbered 21:6–37."
+     "ref": "20:30",
+     "text": "The Hebrew describes pursuing the detestable things with a verb for prostitution, used here as an image of disloyal worship."
     },
     {
      "m": "f",
+     "ref": "20:37",
+     "text": "Passing under the rod can picture a shepherd counting or sorting the flock. The rare word ‘bond’ conveys restraint or obligation."
+    },
+    {
+     "m": "g",
+     "ref": "20:39",
+     "text": "The Hebrew’s short phrase after ‘serve your idols’ is difficult: literally, ‘and afterward, if you are not listening to me.’ The break preserves the unfinished-sounding condition without supplying a consequence."
+    },
+    {
+     "m": "h",
+     "ref": "20:45",
+     "text": "A new oracle begins here. It is Ezekiel 21:1 in the Hebrew source, which explicitly labels it Ezekiel 20:45 in its English-numbering note."
+    },
+    {
+     "m": "i",
      "ref": "20:46",
-     "text": "The Negev is the dry region south of Judah. Here “south” also stands for Judah and Jerusalem (see 21:2)."
+     "text": "The Hebrew uses three terms associated with the south, the last of which also names the Negev."
     }
    ],
    "subheads": {
