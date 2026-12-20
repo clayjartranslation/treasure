@@ -2,7 +2,7 @@
  "id": "song-of-songs",
  "name": "Song of Songs",
  "division": "Old Testament",
- "sourceNote": "Song of Songs reader 1–5: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Song.xml. Raw SHA-256 5cd6ae36d32c059aaf794af5a5eaed914ac643486db3e412eb0b969760db82ca; Git blob 1feee17dd05ab7e51e5f6b684d092ef70e9aa0bc. All 77 source records map directly to stable numbered reader verses; 1:1 retains the numbered superscription, and existing pre-verse headings are editorial display metadata, not additional Hebrew text. The source workflow for reader chapters 6–8 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Song of Songs reader 1–8: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Song.xml. Raw SHA-256 5cd6ae36d32c059aaf794af5a5eaed914ac643486db3e412eb0b969760db82ca; Git blob 1feee17dd05ab7e51e5f6b684d092ef70e9aa0bc. All 117 source records map to stable numbered reader verses; 1:1 retains the numbered superscription, and existing pre-verse headings are editorial display metadata, not additional Hebrew text. WLC 7:1 maps to reader 6:13, and WLC 7:2–14 maps to reader 7:1–13; all other verses map directly. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -29,6 +29,26 @@
    {
     "source": "5:1–16",
     "reader": "5:1–16",
+    "verseOffset": 0
+   },
+   {
+    "source": "6:1–12",
+    "reader": "6:1–12",
+    "verseOffset": 0
+   },
+   {
+    "source": "7:1",
+    "reader": "6:13",
+    "verseOffset": 12
+   },
+   {
+    "source": "7:2–14",
+    "reader": "7:1–13",
+    "verseOffset": -1
+   },
+   {
+    "source": "8:1–14",
+    "reader": "8:1–14",
     "verseOffset": 0
    }
   ]
@@ -567,102 +587,72 @@
    "verses": [
     {
      "v": 1,
-     "text": "“Which way did your beloved go,{a}\nloveliest of women?\nWhere has he turned,\nso we can search for him with you?”"
+     "text": "Where has your beloved gone, loveliest of women?\nWhich way did your beloved turn? We will look for him with you."
     },
     {
      "v": 2,
-     "text": "“My beloved has gone to his own garden,{b}\nto the spice beds,\nto tend his flock there\nand gather lilies."
+     "text": "My beloved went down to his garden, to the beds of spice,\nto graze in the gardens and gather lilies."
     },
     {
      "v": 3,
-     "text": "He is mine, and I am his.\nHis flock feeds among the lilies.”"
+     "text": "I am my beloved’s, and my beloved is mine;\nhe grazes among the lilies."
     },
     {
      "v": 4,
-     "text": "“You are as beautiful as Tirzah,{c} my dearest,\nas lovely as Jerusalem,\nas stunning as an army with its flags.{d}"
+     "text": "You are beautiful as Tirzah, my darling, lovely as Jerusalem,\nawe-inspiring as hosts under their banners.{a}"
     },
     {
      "v": 5,
-     "text": "Look away from me,\nbecause your eyes overpower me.\nYour hair is like a herd of goats\nspilling down from Gilead."
+     "text": "Turn your eyes away from me, for they overwhelm me.\nYour hair is like a flock of goats streaming down from Gilead."
     },
     {
      "v": 6,
-     "text": "Your teeth are like a flock of ewes\nclimbing out of the pool after a washing.\nEvery ewe has twin lambs,\nand not one has lost hers."
+     "text": "Your teeth are like a flock of ewes coming up after washing.\nEvery one has its twin; not one has lost its young."
     },
     {
      "v": 7,
-     "text": "Behind your veil, your cheeks\nlook like pomegranate halves."
+     "text": "Your temple behind your veil\nis like a slice of pomegranate."
     },
     {
      "v": 8,
-     "text": "There may be sixty queens,\neighty other wives,\nand countless young women,"
+     "text": "There are sixty queens and eighty concubines,\nand young women beyond counting."
     },
     {
      "v": 9,
-     "text": "But my dove, my flawless one, has no equal.\nHer mother had no other daughter,\nand she is that woman’s treasure.\nYoung women saw her and said she was blessed.\nQueens and other wives gave her praise:"
+     "text": "My dove, my flawless one, is one alone,\nthe only one to her mother, the cherished one of the woman who bore her.\nYoung women saw her and called her blessed; queens and concubines praised her."
     },
     {
      "v": 10,
-     "text": "‘Who is this woman, shining like the dawn,\nas lovely as the moon,{e}\nas bright as the sun,\nas stunning as an army with its flags?’”"
+     "text": "Who is this looking out like dawn,\nlovely as the moon, bright as the sun,\nawe-inspiring as hosts under their banners?"
     },
     {
      "v": 11,
-     "text": "“I walked down to the nut orchard{f}\nto see what was growing in the valley,\nto see if the grapevines had sprouted\nand the pomegranate trees had bloomed."
+     "text": "I went down to the nut garden to see the fresh growth in the valley,\nto see whether the vine had blossomed and the pomegranates were in bud."
     },
     {
      "v": 12,
-     "text": "Before I knew it, my longing had set me\nin the chariot of my noble people.{g}"
+     "text": "Before I knew it, my desire had set me among the chariots of my noble people.{b}"
     },
     {
      "v": 13,
-     "text": "Return, return, Shulammite!{h}\nReturn, return, so we may gaze at you!”\n“Why would you gaze at the Shulammite\nas she dances between two lines of dancers?”{i}"
+     "text": "Come back, come back, Shulammite! Come back, come back, so we can look at you!\nWhy would you look at the Shulammite as at the dance of the two camps?{c}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "6:1",
-     "text": "The women of Jerusalem speak in verse 1."
+     "ref": "6:4",
+     "text": "Tirzah and Jerusalem are named places. The last expression, repeated at 6:10, refers to bannered ranks; the Hebrew does not state what kind of ranks is meant."
     },
     {
      "m": "b",
-     "ref": "6:2",
-     "text": "She speaks in verses 2–3."
+     "ref": "6:12",
+     "text": "The syntax is exceptionally difficult. The pinned text separates ‘my people’ and ‘noble’; other readings take the words as the name Amminadib. The speaker and exact motion remain uncertain."
     },
     {
      "m": "c",
-     "ref": "6:4",
-     "text": "He speaks in verses 4–10. Tirzah means “she is pleasing.” It was a beautiful city and early capital of the northern kingdom (1 Kings 14:17; 16:23). The Septuagint translates the name as “Pleasure.”"
-    },
-    {
-     "m": "d",
-     "ref": "6:4",
-     "text": "Or “as the stars in the sky.” The Hebrew word nidgaloth is uncertain. It appears again in verse 10."
-    },
-    {
-     "m": "e",
-     "ref": "6:10",
-     "text": "The poetic Hebrew words here are levanah, “the white one,” for the moon, and chammah, “the hot one,” for the sun."
-    },
-    {
-     "m": "f",
-     "ref": "6:11",
-     "text": "It is not clear who speaks verses 11–12. It is probably she, and maybe he."
-    },
-    {
-     "m": "g",
-     "ref": "6:12",
-     "text": "Or “among the chariots of Amminadib,” as a name meaning “my relative is noble.” The Septuagint has “the chariots of Aminadab.” This verse is one of the hardest to read in the whole book."
-    },
-    {
-     "m": "h",
      "ref": "6:13",
-     "text": "In Hebrew this verse is 7:1, and 7:1–13 below are Hebrew 7:2–14. The friends call to her in the first two lines, and she (or he) answers in the last two. Shulammite may mean “woman of Shulem” (perhaps Shunem, as in the Septuagint), or it may be a female form of a name tied to Solomon and shalom."
-    },
-    {
-     "m": "i",
-     "ref": "6:13",
-     "text": "Or “as she dances the dance of Mahanaim.” Mahanaim was a town east of the Jordan River whose name means “two camps” (Genesis 32:2)."
+     "text": "Reader 6:13 is WLC 7:1. The imperatives address the Shulammite; Hebrew does not label the voices. ‘Two camps’ can also be the place name Mahanaim, and the derivation of ‘Shulammite’ is uncertain."
     }
    ],
    "subheads": {
@@ -680,112 +670,72 @@
    "verses": [
     {
      "v": 1,
-     "text": "“How lovely your sandaled feet are,{a}\nnoble daughter!{b}\nYour rounded hips look like jewelry,\ncrafted by an artist’s hands."
+     "text": "How lovely your steps are in sandals, noble daughter!\nThe curves of your hips are like ornaments, the work of a skilled craftsman."
     },
     {
      "v": 2,
-     "text": "Your waist is like a round bowl\nthat always has spiced wine in it.\nYour middle is like a pile of wheat\nfenced in with lilies."
+     "text": "Your navel is a rounded bowl; may it never lack mixed wine.\nYour belly is a heap of wheat encircled by lilies."
     },
     {
      "v": 3,
-     "text": "Your breasts are like twin fawns,\nyoung gazelles."
+     "text": "Your two breasts are like two fawns,\ntwins of a gazelle."
     },
     {
      "v": 4,
-     "text": "Your neck is an ivory tower.\nYour eyes are like the pools of Heshbon{c}\nnear the gate of Bath-rabbim.{d}\nYour nose is like the tower of Lebanon\nthat faces Damascus."
+     "text": "Your neck is like a tower of ivory.\nYour eyes are the pools of Heshbon beside the gate of Bath-rabbim.\nYour nose is like the tower of Lebanon that looks toward Damascus."
     },
     {
      "v": 5,
-     "text": "Your head rises over you like Mount Carmel.{e}\nYour flowing hair shines like purple cloth.{f}\nA king is held captive in its waves."
+     "text": "Your head rises like Carmel, and the hair flowing from it is like purple cloth.\nA king is held captive in its locks."
     },
     {
      "v": 6,
-     "text": "How lovely and pleasant you are,\nmy love, the joy of all joys!{g}"
+     "text": "How beautiful you are, how delightful,\nlove among delights!{a}"
     },
     {
      "v": 7,
-     "text": "You are as tall as a palm tree,\nand your breasts hang like its clusters of dates."
+     "text": "Your stature is like a date palm,\nand your breasts like clusters of its fruit."
     },
     {
      "v": 8,
-     "text": "I told myself, ‘Let me climb that palm.\nI will take hold of its branches of fruit.’\nMay your breasts be like clusters of grapes,\nand your breath smell like apples,"
+     "text": "I said, “I will climb the date palm and take hold of its branches.”\nMay your breasts be like clusters of the vine,\nand the scent of your breath like apples."
     },
     {
      "v": 9,
-     "text": "and your kisses be like the finest wine,\nflowing smoothly for my love,{h}\nmoving over the lips of those who sleep.”{i}"
+     "text": "And your mouth like the finest wine,\ngliding smoothly to my beloved, stirring the lips of sleepers.{b}"
     },
     {
      "v": 10,
-     "text": "“To my love I belong,\nand I am the one he longs for."
+     "text": "I am my beloved’s,\nand his desire is for me."
     },
     {
      "v": 11,
-     "text": "Come, my love.\nLet us walk out to the fields\nand stay the night among the henna shrubs.{j}"
+     "text": "Come, my beloved, let’s go out into the countryside;\nlet’s spend the night among the henna bushes.{c}"
     },
     {
      "v": 12,
-     "text": "We will rise early and walk to the vineyards\nto find out if the grapevines have sprouted,\nif their buds have opened,\nand if the pomegranate trees have flowered.\nI will give you my love there."
+     "text": "Let’s go early to the vineyards to see whether the vine has blossomed,\nwhether its buds have opened and the pomegranates bloomed.\nThere I will give you my caresses."
     },
     {
      "v": 13,
-     "text": "The mandrake plants{k} give off their scent,\nand at our doors are all the best fruits,\nnew ones and old ones,\nthat I have saved for you, my love.”"
+     "text": "The mandrakes send out their fragrance; at our doors is every choice fruit, new and old.\nMy beloved, I have kept them for you."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "7:1",
-     "text": "He speaks in verses 1–9a, or the friends speak in verses 1–5. English 7:1–13 is Hebrew 7:2–14."
+     "ref": "7:6",
+     "text": "The Hebrew compresses its final address, literally ‘love among delights.’ It can address the beloved as love or describe the delight of the love itself."
     },
     {
      "m": "b",
-     "ref": "7:1",
-     "text": "Literally “daughter of a noble” or “prince’s daughter.”"
+     "ref": "7:9",
+     "text": "The clause changes from ‘your mouth’ to ‘my beloved,’ but Hebrew does not label a new speaker. The pointed text describes the lips of sleepers; the exact movement is uncertain."
     },
     {
      "m": "c",
-     "ref": "7:4",
-     "text": "Heshbon means “reckoning.” It was a city east of the Jordan River, now in the country of Jordan, known for its water pools."
-    },
-    {
-     "m": "d",
-     "ref": "7:4",
-     "text": "Bath-rabbim means “daughter of many.” It was probably the name of a city gate."
-    },
-    {
-     "m": "e",
-     "ref": "7:5",
-     "text": "Carmel means “garden land” or “orchard.” It is the tree-covered ridge above the Mediterranean Sea near the modern city of Haifa."
-    },
-    {
-     "m": "f",
-     "ref": "7:5",
-     "text": "Purple dye, made from the murex shell, was the most costly color in the ancient world."
-    },
-    {
-     "m": "g",
-     "ref": "7:6",
-     "text": "Or “loved one, daughter of delights,” following some old copies and dividing the Hebrew letters another way."
-    },
-    {
-     "m": "h",
-     "ref": "7:9",
-     "text": "She takes up his words in the last two lines and speaks in verses 10–13."
-    },
-    {
-     "m": "i",
-     "ref": "7:9",
-     "text": "This follows the Hebrew text. The Septuagint and some other old copies say “over my lips and teeth.”"
-    },
-    {
-     "m": "j",
      "ref": "7:11",
-     "text": "Or “in the villages.” Hebrew kefarim can mean either."
-    },
-    {
-     "m": "k",
-     "ref": "7:13",
-     "text": "Mandrakes are plants with a sweet-smelling yellow fruit. People believed they stirred up love and made families grow (compare Genesis 30:14–16)."
+     "text": "The Hebrew word may mean henna bushes or villages. The same form is associated with henna in the Song’s garden imagery."
     }
    ],
    "subheads": {
@@ -806,136 +756,101 @@
    "verses": [
     {
      "v": 1,
-     "text": "“How I wish you were like a brother to me,{a}\none who nursed at my mother’s breast!\nThen I could kiss you in the street,\nand nobody would think badly of me."
+     "text": "If only you were like a brother to me, one who nursed at my mother’s breast!\nIf I met you outside, I could kiss you and no one would look down on me."
     },
     {
      "v": 2,
-     "text": "I would take your hand and lead you\ninto my mother’s house, and she would teach me.{b}\nI would let you drink spiced wine,\nthe juice of my pomegranates."
+     "text": "I would lead you into my mother’s house; you would teach me.\nI would give you spiced wine to drink, juice from my pomegranate.{a}"
     },
     {
      "v": 3,
-     "text": "His left hand is under my head,\nand his right arm holds me close."
+     "text": "His left hand is beneath my head,\nand his right hand embraces me."
     },
     {
      "v": 4,
-     "text": "I make you promise, women of Jerusalem:\nwhy stir up love or wake it\nbefore it is ready?”{c}"
+     "text": "I put you under oath, daughters of Jerusalem:\nwhy wake love, why stir it before it wishes to rise?{b}"
     },
     {
      "v": 5,
-     "text": "“Who is this woman coming up from the wilderness,{d}\nleaning on her beloved?”\n“I woke you under the apple tree.{e}\nThat is where your mother went into labor with you.\nThat is where she gave birth to you."
+     "text": "Who is this coming up from the wilderness, leaning on her beloved?\nUnder the apple tree I stirred you awake. There your mother labored with you;\nthere she labored, the woman who bore you.{c}"
     },
     {
      "v": 6,
-     "text": "Wear me like a seal over your heart,\nlike a ring on your arm,\nfor love is as strong as death,\nand its passion{f} is as firm as the grave.\nIts sparks are sparks of fire,\na flame of Yah.{g}"
+     "text": "Set me like a seal over your heart, like a seal on your arm,\nfor love is as strong as death, its ardor as unyielding as Sheol.\nIts flashes are flashes of fire, a flame of Yah.{d}"
     },
     {
      "v": 7,
-     "text": "Floods of water cannot put out love,\nand rivers cannot wash it away.\nIf someone offered all the wealth in his house to buy love,\npeople would only laugh at him.”"
+     "text": "Many waters cannot put love out, nor can rivers sweep it away.\nIf someone offered all the wealth of their house for love, they would meet with utter contempt."
     },
     {
      "v": 8,
-     "text": "“We have a little sister,{h}\nand she is not grown yet.\nWhat should we do for our sister\non the day someone asks for her hand?"
+     "text": "We have a little sister, and her breasts have not yet grown.\nWhat shall we do for our sister on the day she is spoken for?{e}"
     },
     {
      "v": 9,
-     "text": "If she is a wall,\nwe will put a silver tower on top of her.\nIf she is a gate,\nwe will lock her in with cedar boards.”"
+     "text": "If she is a wall, we will build on her a silver battlement.\nIf she is a door, we will enclose her with a cedar plank."
     },
     {
      "v": 10,
-     "text": "“I have been a wall,{i}\nand my breasts have been towers.\nSo he now looks at me\nas one who has found peace.{j}"
+     "text": "I am a wall, and my breasts are like towers.\nThen in his eyes I was like someone who finds peace.{f}"
     },
     {
      "v": 11,
-     "text": "Solomon owned a vineyard at Baal-hamon.{k}\nHe rented the vineyard to farmers.\nEach one had to pay him\ntwenty-five pounds of silver for its fruit.{l}"
+     "text": "Solomon had a vineyard at Baal-hamon. He handed the vineyard over to keepers;\neach was to bring a thousand in silver for its fruit.{g}"
     },
     {
      "v": 12,
-     "text": "My own vineyard is mine to give.\nSolomon, you may have the twenty-five pounds,\nand the farmers who tend its fruit may have five pounds.”{m}"
+     "text": "My own vineyard is before me.\nThe thousand are yours, Solomon, and two hundred go to those who keep its fruit."
     },
     {
      "v": 13,
-     "text": "“You who sit in the gardens,{n}\nfriends are waiting to hear your voice.\nLet me be the one who hears it!”"
+     "text": "You who sit in the gardens, companions listen for your voice.\nLet me hear it.{h}"
     },
     {
      "v": 14,
-     "text": "“Run away, my beloved,{o}\nand be like a gazelle\nor a young deer\non the spice mountains.”"
+     "text": "Run, my beloved, and be like a gazelle or a young stag\nupon the mountains of spices."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "8:1",
-     "text": "She speaks in verses 1–4."
+     "ref": "8:2",
+     "text": "‘You would teach me’ renders a verb that can also be read ‘she would teach me,’ referring to the mother. The WLC does not say ‘the room of the woman who bore me’ here."
     },
     {
      "m": "b",
-     "ref": "8:2",
-     "text": "Or, following the Septuagint and some other old copies, “into the room of the one who gave birth to me” (compare 3:4)."
+     "ref": "8:4",
+     "text": "Unlike 2:7 and 3:5, this version omits the animals in the oath and asks why love should be awakened."
     },
     {
      "m": "c",
-     "ref": "8:4",
-     "text": "This is the same line as in 2:7 and 3:5, but here it leaves out the promise by the gazelles and deer, and it is a question."
+     "ref": "8:5",
+     "text": "The first line refers to someone in the feminine singular; the person addressed after it is masculine. No speaker names or further staging are supplied in Hebrew."
     },
     {
      "m": "d",
-     "ref": "8:5",
-     "text": "The friends speak in the first two lines."
+     "ref": "8:6",
+     "text": "Ardor can also be jealousy or zeal. Yah is the short form of Yahweh’s name. WLC marks the word division as exegetical; the phrase can also be read as an intensifier, ‘a mighty flame.’"
     },
     {
      "m": "e",
-     "ref": "8:5",
-     "text": "She speaks in verses 5b–7. In the Hebrew, “you” in this verse is male. The Septuagint begins this verse, “Who is this who comes up all in white?”"
+     "ref": "8:8",
+     "text": "Literally ‘when she is spoken about.’ In context this can refer to discussion of marriage; the speakers identify her as their sister but are not otherwise named."
     },
     {
      "m": "f",
-     "ref": "8:6",
-     "text": "Or “jealousy.” Hebrew qinah, the strong feeling of love."
+     "ref": "8:10",
+     "text": "The word for peace is shalom; its sound may echo Solomon’s name. The Hebrew does not identify ‘his’ directly."
     },
     {
      "m": "g",
-     "ref": "8:6",
-     "text": "Hebrew shalhevetyah. The ending -yah may be the short form of God’s name, “a flame of Yahweh.” It may also only make the word stronger, “a mighty flame,” since Hebrew sometimes uses God’s name that way. This may be the only mention of God in the Song."
+     "ref": "8:11",
+     "text": "Baal-hamon is named but not securely located. ‘A thousand in silver’ and the two hundred in verse 12 do not name a weight unit in the Hebrew."
     },
     {
      "m": "h",
-     "ref": "8:8",
-     "text": "Her brothers speak in verses 8–9 (compare 1:6)."
-    },
-    {
-     "m": "i",
-     "ref": "8:10",
-     "text": "She speaks in verses 10–12."
-    },
-    {
-     "m": "j",
-     "ref": "8:10",
-     "text": "Hebrew shalom. It may be a word game on Solomon (Shelomoh) and the Shulammite (6:13)."
-    },
-    {
-     "m": "k",
-     "ref": "8:11",
-     "text": "Baal-hamon means “owner of plenty” or “lord of a crowd.” Nobody knows where it was. The name may be a symbol."
-    },
-    {
-     "m": "l",
-     "ref": "8:11",
-     "text": "Hebrew “a thousand of silver,” meaning a thousand shekels. A shekel weighs about 0.4 ounce, so this is about 25 pounds (11.5 kilograms)."
-    },
-    {
-     "m": "m",
-     "ref": "8:12",
-     "text": "Hebrew “two hundred,” meaning two hundred shekels of silver, about 5 pounds (2.3 kilograms)."
-    },
-    {
-     "m": "n",
      "ref": "8:13",
-     "text": "He speaks in verse 13. “You” is female."
-    },
-    {
-     "m": "o",
-     "ref": "8:14",
-     "text": "She speaks in verse 14 (compare 2:17)."
+     "text": "The opening participle addresses a woman; it does not name either voice. The final line in 8:14 answers without assigning cast labels."
     }
    ],
    "subheads": {
