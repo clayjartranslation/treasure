@@ -2,7 +2,8 @@
  "id": "ezekiel",
  "name": "Ezekiel",
  "division": "Old Testament",
- "sourceNote": "Written freshly, thought for thought, from the oldest Hebrew, Greek, and Aramaic witnesses (the Masoretic Text with the Dead Sea Scrolls, the Septuagint, and the Samaritan Pentateuch). © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Ezekiel reader 1–10: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ezek.xml. Raw SHA-256 90bf8adfa66b2f6695c702263fe668755c99c6afc386202c12de4f704f5d4e46; Git blob 2b9cdaab9f434201f69d5a0d747d8a567f4b9432. All 191 numbered source records map directly to stable reader verses without offsets. Existing editorial headings and paragraphs remain separate from the verse text. © 2026 Jose Santiago. All rights reserved. Reader chapters 11–48 remain the prior draft and are outside this source verification.",
+ "sourceVerseMap": {"basis":"WLC (Open Scriptures OSIS)","ranges":[{"source":"1:1–28","reader":"1:1–28","verseOffset":0},{"source":"2:1–10","reader":"2:1–10","verseOffset":0},{"source":"3:1–27","reader":"3:1–27","verseOffset":0},{"source":"4:1–17","reader":"4:1–17","verseOffset":0},{"source":"5:1–17","reader":"5:1–17","verseOffset":0},{"source":"6:1–14","reader":"6:1–14","verseOffset":0},{"source":"7:1–27","reader":"7:1–27","verseOffset":0},{"source":"8:1–18","reader":"8:1–18","verseOffset":0},{"source":"9:1–11","reader":"9:1–11","verseOffset":0},{"source":"10:1–22","reader":"10:1–22","verseOffset":0}]},
  "chapters": [
   {
    "n": 1,
@@ -16,187 +17,197 @@
    "verses": [
     {
      "v": 1,
-     "text": "On the fifth day of the fourth month (in June–July),{a} in the thirtieth year,{b} I sat among the exiles near the Chebar canal.{c} Heaven split open, and God showed me visions."
+     "text": "In the thirtieth year, on the fifth day of the fourth month, I was with the exiles beside the Chebar Canal. The heavens opened, and I saw visions of God.{a}"
     },
     {
      "v": 2,
-     "text": "The fifth day of that month fell in the fifth year since King Jehoiachin had been taken away as a captive.{d}"
+     "text": "It was the fifth day of the month, in the fifth year of King Jehoiachin’s exile."
     },
     {
      "v": 3,
-     "text": "There in Chaldean country, by the Chebar canal, Yahweh spoke to the priest Ezekiel,{e} the son of Buzi.{f} The power of Yahweh came on him there."
+     "text": "Yahweh’s word did indeed come to Ezekiel son of Buzi, the priest, in the land of the Chaldeans beside the Chebar Canal. Yahweh’s hand was on him there.{b}"
     },
     {
      "v": 4,
-     "text": "A storm wind swept down from the north. I saw a giant cloud flashing with fire, ringed by bright light. Deep inside the fire, something glowed like shining metal.{g}"
+     "text": "I looked, and a storm wind was coming from the north. There was a great cloud flashing with fire, with light all around it. Deep in the fire was something that looked like gleaming metal.{c}"
     },
     {
      "v": 5,
-     "text": "Out of the fire came four creatures that were alive. They looked something like people,"
+     "text": "From within it appeared the likeness of four living creatures. Their shape was like that of a human being."
     },
     {
      "v": 6,
-     "text": "Each of them owned four faces, and each owned four wings."
+     "text": "Each one had four faces and four wings."
     },
     {
      "v": 7,
-     "text": "The legs were straight. The feet looked like calf hooves, and they sparkled like polished bronze."
+     "text": "Their legs were straight. The soles of their feet were like the sole of a calf’s hoof, and they shone like polished bronze."
     },
     {
      "v": 8,
-     "text": "Under the wings, on each of the four sides, were hands like human hands. All four creatures had faces and wings,"
+     "text": "They had human hands beneath their wings on all four sides. All four had their faces and their wings.{d}"
     },
     {
      "v": 9,
-     "text": "Wing touched wing from one creature to the next. As they traveled, they never turned. Each simply moved forward."
+     "text": "Their wings touched one another. They did not turn as they moved. Each went straight ahead in the direction it faced."
     },
     {
      "v": 10,
-     "text": "Look at the four faces. A human face looked out the front. A lion’s face was on the right. An ox’s face was on the left. An eagle’s face was at the back."
+     "text": "Each of the four had a human face, a lion’s face on the right, an ox’s face on the left, and an eagle’s face.{e}"
     },
     {
      "v": 11,
-     "text": "That described their faces. Above, each creature stretched out two wings to meet the wings of its neighbors. It used its other pair to cover its own body."
+     "text": "Such were their faces. Their wings spread apart above them: two wings of each creature touched those of another, and two covered its own body.{f}"
     },
     {
      "v": 12,
-     "text": "Wherever the spirit{h} led, the creatures followed, straight ahead, with no turning."
+     "text": "Each went straight ahead. Wherever the spirit was to go, they went, without turning as they moved.{g}"
     },
     {
      "v": 13,
-     "text": "Among the creatures moved what seemed to be burning coals or flaming torches. They drifted back and forth. The fire glowed bright, and bolts of lightning shot out of it."
+     "text": "The living creatures looked like burning coals, like torches. Something with that fiery appearance moved among them. The fire shone, and lightning came out of it.{h}"
     },
     {
      "v": 14,
-     "text": "The creatures themselves raced back and forth, as fast as lightning flashes.{i}"
+     "text": "The living creatures darted back and forth, like a flash of lightning."
     },
     {
      "v": 15,
-     "text": "While I was looking at the creatures, I saw a wheel on the ground beside each of the four of them."
+     "text": "As I watched the living creatures, I saw a wheel on the ground beside each of the four-faced creatures.{i}"
     },
     {
      "v": 16,
-     "text": "The wheels were made like this. They sparkled like a gem of golden-green color.{j} All four looked the same. Each wheel seemed to have a second wheel crossing through its middle."
+     "text": "The wheels and the way they were made looked like the gleam of a tarshish stone. All four looked alike: each appeared to be a wheel within a wheel.{j}"
     },
     {
      "v": 17,
-     "text": "They could roll in any of the four directions without turning around."
+     "text": "When they moved, they could go in any of the four directions. They did not turn as they went."
     },
     {
      "v": 18,
-     "text": "The rims were very high, and they were frightening. All around, the rims of the four wheels were full of eyes."
+     "text": "Their rims were lofty and daunting. All four had eyes all the way around their rims."
     },
     {
      "v": 19,
-     "text": "As the creatures traveled, the wheels traveled beside them. As the creatures lifted off the ground, the wheels lifted too."
+     "text": "When the creatures went, the wheels went alongside them. When the creatures rose from the ground, the wheels rose too."
     },
     {
      "v": 20,
-     "text": "Wherever the spirit led, they went, and the wheels were lifted up beside them, for the creature’s spirit lived in the wheels.{k}"
+     "text": "They went wherever the spirit was to go, wherever it was that the spirit would go. The wheels rose beside them, because the spirit of the living creature was in the wheels.{k}"
     },
     {
      "v": 21,
-     "text": "The wheels copied the creatures. If the creatures went, the wheels went. If the creatures paused, the wheels paused. If the creatures rose, the wheels rose, since the creature’s spirit lived in the wheels."
+     "text": "When the creatures went, the wheels went. When the creatures stood still, the wheels stood still. When the creatures rose above the ground, the wheels rose alongside them, because the spirit of the living creature was in the wheels."
     },
     {
      "v": 22,
-     "text": "Above the creatures’ heads was something like a dome. It glittered like ice and was awesome to see.{l} It spread out over their heads."
+     "text": "Over the heads of the living creatures was something like a broad expanse, stretched out above their heads and shining like awe-inspiring ice.{l}"
     },
     {
      "v": 23,
-     "text": "Under the dome, the creatures held out their wings straight, so that each touched the next. Each creature also used two wings to cover its body."
+     "text": "Under the expanse their wings stretched out straight toward one another. Each creature had two wings covering its body.{m}"
     },
     {
      "v": 24,
-     "text": "When they moved, I could hear their wings. The sound was like rushing floodwater, like the voice of Shaddai,{m} or like the noise of a great army. When they stopped, they folded their wings."
+     "text": "As they went, I heard their wings: it was like the roar of many waters and like the voice of Shaddai. It was a tumult like the sound of an army camp. When they stood still, they lowered their wings.{n}"
     },
     {
      "v": 25,
-     "text": "Then a voice sounded from above the dome over their heads, while they stood with their wings folded."
+     "text": "A voice came from above the expanse over their heads. When they stood still, they lowered their wings."
     },
     {
      "v": 26,
-     "text": "High over the dome there was a throne that looked like deep blue stone.{n} Seated on it was a shape like a man."
+     "text": "Above the expanse over their heads was something like a throne, with the appearance of a deep blue stone. High on that likeness of a throne was a figure with the appearance of a human being.{o}"
     },
     {
      "v": 27,
-     "text": "Above His waist, He gleamed like shining metal, as if flames were wrapped around Him. Below His waist, He looked like fire. A bright glow surrounded Him."
+     "text": "From what looked like his waist upward, I saw a gleam like shining metal, with an appearance like fire all around within it. From what looked like his waist downward, I saw what looked like fire, and light shone all around him.{p}"
     },
     {
      "v": 28,
-     "text": "Think of a rainbow after rain, shining in the clouds. That is how bright the glow around Him was. This was the glory of Yahweh as I saw it. I dropped to the ground on my face, and then I heard a voice speak."
+     "text": "The light around him looked like a rainbow in the clouds on a rainy day. This was the appearance of the likeness of Yahweh’s glory. When I saw it, I fell facedown and heard a voice speaking."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "1:1",
-     "text": "The Hebrew says “in the fourth month, on the fifth day of the month.” Months here are counted from spring."
+     "text": "The starting point of the thirtieth year is not stated; verse 2 gives a separate date by Jehoiachin’s exile. The Hebrew term for Chebar can be rendered ‘river’ or ‘canal.’"
     },
     {
      "m": "b",
-     "ref": "1:1",
-     "text": "It is not clear what year this counts. It may be Ezekiel’s age, since priests began their work at thirty. It may be some other starting point."
+     "ref": "1:3",
+     "text": "The Hebrew shifts to third person and names Ezekiel, then returns to first person in verse 4. ‘The hand of Yahweh’ is retained as the prophet’s expression."
     },
     {
      "m": "c",
-     "ref": "1:1",
-     "text": "The Hebrew word can also mean “river.” The Chebar was a canal near Nippur in Babylonia."
+     "ref": "1:4",
+     "text": "The Hebrew hashmal is a rare material or gleam of uncertain identity. The same word occurs in verse 27. No specific alloy is named."
     },
     {
      "m": "d",
-     "ref": "1:2",
-     "text": "This was in 593 BC. Jehoiachin was taken to Babylon in 597 BC."
+     "ref": "1:8",
+     "text": "The Masoretic reading tradition points to plural ‘hands,’ and the Hebrew repeats that all four had the faces and wings just described."
     },
     {
      "m": "e",
-     "ref": "1:3",
-     "text": "Ezekiel means “God makes strong” or “may God make strong.”"
+     "ref": "1:10",
+     "text": "The Hebrew gives the right and left positions for lion and ox. It does not explicitly assign front or back positions to the human and eagle faces."
     },
     {
      "m": "f",
-     "ref": "1:3",
-     "text": "Buzi may mean “my scorn.” The meaning is not certain."
+     "ref": "1:11",
+     "text": "The Hebrew joins ‘their faces’ and ‘their wings’ in an abrupt construction. The two joining wings and the two covering wings are distinct."
     },
     {
      "m": "g",
-     "ref": "1:4",
-     "text": "The Hebrew word is hashmal, a rare word of uncertain meaning. The Greek has “amber.” The same word is in verse 27."
+     "ref": "1:12",
+     "text": "The word rendered ‘spirit’ can also mean ‘wind’ or ‘breath.’ The vision does not explicitly identify this referent here."
     },
     {
      "m": "h",
-     "ref": "1:12",
-     "text": "The word can also mean “wind.” This is also true in verse 20."
+     "ref": "1:13",
+     "text": "The Hebrew shifts to a feminine singular verb, ‘it moved about.’ The English keeps the moving fiery appearance without identifying a particular creature or object as its subject."
     },
     {
      "m": "i",
-     "ref": "1:14",
-     "text": "Verse 14 is not found in the Greek (Septuagint)."
+     "ref": "1:15",
+     "text": "The Hebrew has ‘one wheel’ beside the living creatures and ends ‘for its four faces.’ The relation is compressed; verse 16 explicitly speaks of four matching forms."
     },
     {
      "m": "j",
      "ref": "1:16",
-     "text": "The Hebrew word is tarshish, a gem of uncertain kind, maybe beryl or topaz."
+     "text": "Tarshish is the Hebrew name of a gemstone whose identification is uncertain. ‘Wheel within a wheel’ describes the appearance without specifying its construction."
     },
     {
      "m": "k",
      "ref": "1:20",
-     "text": "The Hebrew has “the spirit of the living creature.” The word “creature” is singular here."
+     "text": "The Hebrew repeats the spirit’s movement and then uses the singular, ‘the spirit of the living creature.’ That singular can describe the living creatures collectively; no more specific identity is given."
     },
     {
      "m": "l",
      "ref": "1:22",
-     "text": "The Hebrew word for “dome” can also mean “platform” or “expanse.” It is the same word as in Genesis 1:6."
+     "text": "The overhead expanse is compared with bright or awe-inspiring ice. The text does not identify its material as glass."
     },
     {
      "m": "m",
-     "ref": "1:24",
-     "text": "Shaddai is a name for God. It is often translated “the Almighty.” Its first meaning is uncertain."
+     "ref": "1:23",
+     "text": "The Hebrew repeats ‘for each, two covering’ in an awkward sequence. Verse 11 already distinguishes the matching two extended wings and two covering wings."
     },
     {
      "m": "n",
+     "ref": "1:24",
+     "text": "Shaddai is the divine title often rendered ‘the Almighty.’ The source compares the wings’ sound to waters, to Shaddai’s voice, and to the noise of a camp."
+    },
+    {
+     "m": "o",
      "ref": "1:26",
-     "text": "The Hebrew word is sappir, probably lapis lazuli, a deep blue stone."
+     "text": "Sappir names a valued blue stone, often identified as lapis lazuli. The vision repeats ‘likeness’ and ‘appearance’ rather than directly identifying the visible form."
+    },
+    {
+     "m": "p",
+     "ref": "1:27",
+     "text": "The fire phrase above the waist is difficult, literally fire with something like a ‘house’ or enclosure around it. Hashmal is the same word as in verse 4."
     }
    ],
    "subheads": {
@@ -215,50 +226,60 @@
    "verses": [
     {
      "v": 1,
-     "text": "God spoke to me: “Mortal one,{a} get up on your feet. I have words for you.”"
+     "text": "He said to me, “Mortal one, stand on your feet, and I will speak with you.”{a}"
     },
     {
      "v": 2,
-     "text": "While He was still speaking, the Spirit came into me. I was set upright, and I listened closely."
+     "text": "As he spoke to me, a spirit entered me and set me on my feet. I heard him speaking to me."
     },
     {
      "v": 3,
-     "text": "“Mortal one,” He said, “Israel is where I am sending you. That people has turned on Me. Their fathers fought against Me, and so do their children, right up to this day."
+     "text": "He said, “Mortal one, I am sending you to the Israelites, to rebellious nations that have rebelled against me. They and their ancestors have defied me to this very day.{b}"
     },
     {
      "v": 4,
-     "text": "Their faces are hard, and their hearts will not bend. You are going to them with this message: ‘The Lord Yahweh says so.’"
+     "text": "The children are brazen in the face and stubborn at heart. I am sending you to them. Say to them, ‘This is what Lord Yahweh says.’"
     },
     {
      "v": 5,
-     "text": "Maybe they will listen, and maybe not, for they rebel against Me. Either way they will learn that a prophet has been among them."
+     "text": "Whether they listen or refuse, for they are a rebellious house, they will know that a prophet has been among them."
     },
     {
      "v": 6,
-     "text": "Do not fear them, mortal one. Do not fear their talk, even if you seem to be sitting in thorn bushes or on scorpions. Their words need not frighten you, and their glares need not shake you. They rebel against Me."
+     "text": "And you, mortal one, do not fear them or their words, though thorns and briers are all around you and you sit among scorpions. Do not fear what they say or be dismayed by their faces, for they are a rebellious house.{c}"
     },
     {
      "v": 7,
-     "text": "Speak My words to them, listening or not. They are rebels."
+     "text": "Speak my words to them whether they listen or refuse, for they are rebellion itself."
     },
     {
      "v": 8,
-     "text": "As for you, mortal one, hear what I say. Do not rebel like those rebels. Open your mouth and eat the food I hand you.”"
+     "text": "But you, mortal one, listen to what I am telling you. Do not rebel like that rebellious house. Open your mouth and eat what I give you.”"
     },
     {
      "v": 9,
-     "text": "Then I saw a hand reaching toward me. Inside it lay a scroll."
+     "text": "I looked, and there was a hand stretched out toward me. In the hand was a scroll."
     },
     {
      "v": 10,
-     "text": "He unrolled it before my eyes. Both sides were covered in writing. It was all sad songs, weeping, and warnings of disaster."
+     "text": "He spread it out in front of me. There was writing on the front and the back: songs of mourning, groans, and cries of woe."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "2:1",
-     "text": "The Hebrew is ben adam, “son of a human being.” It means “human one” or “mortal.” It reminds Ezekiel that he is only a man, and God is God. God calls him this about ninety times in this book."
+     "text": "The Hebrew expression ben adam is literally ‘son of a human being.’ ‘Mortal one’ conveys the human address and is used consistently here."
+    },
+    {
+     "m": "b",
+     "ref": "2:3",
+     "text": "The WLC calls the recipients Israelites and then uses the plural ‘rebellious nations’; the English retains both."
+    },
+    {
+     "m": "c",
+     "ref": "2:6",
+     "text": "The two plant terms are difficult; the source imagery is thorny growth and scorpions, not an assertion that the prophet is literally sitting on them."
     }
    ],
    "subheads": {
@@ -279,133 +300,148 @@
    "verses": [
     {
      "v": 1,
-     "text": "God said to me, “Son of man, eat what you have been given. Eat this scroll. Then go and speak to Israel.”"
+     "text": "He said to me, “Mortal one, eat what you find. Eat this scroll, then go and speak to the house of Israel.”"
     },
     {
      "v": 2,
-     "text": "I opened wide, and He put the scroll in my mouth."
+     "text": "So I opened my mouth, and he fed me that scroll."
     },
     {
      "v": 3,
-     "text": "“Mortal one,” He said, “let this scroll I am handing over feed your stomach until you are full.” So I swallowed it, and honey could not have tasted sweeter."
+     "text": "He said to me, “Mortal one, feed your belly and fill yourself inside with this scroll I am giving you.” I ate it, and it tasted as sweet as honey in my mouth."
     },
     {
      "v": 4,
-     "text": "He said, “Son of man, go to Israel now. Tell them My words."
+     "text": "He said to me, “Mortal one, go to the house of Israel and speak my words to them."
     },
     {
      "v": 5,
-     "text": "I am not sending you to people with a strange speech or a language that is hard to learn. I am sending you to Israel."
+     "text": "You are not being sent to people whose speech is hard to understand and whose tongue is difficult, but to the house of Israel."
     },
     {
      "v": 6,
-     "text": "You are not going to many nations whose words you could not follow. If I had sent you to them, they would have listened to you."
+     "text": "You are not being sent to many peoples whose speech is hard to understand and whose tongue is difficult, whose words you cannot comprehend. If I had sent you to them, they would listen to you.{a}"
     },
     {
      "v": 7,
-     "text": "Israel, however, will not listen to you, because Israel will not listen to Me. Every one of them is stubborn and hard-hearted."
+     "text": "But the house of Israel will not listen to you because they will not listen to me. The whole house of Israel has a stubborn forehead and an unyielding heart."
     },
     {
      "v": 8,
-     "text": "So I will make you just as tough as they are. Your face will be as hard as theirs."
+     "text": "Look, I have made your face firm against their faces and your forehead hard against their foreheads."
     },
     {
      "v": 9,
-     "text": "I will make your forehead like a diamond,{a} harder than flint rock. Do not fear them. Do not let their stares scare you. They are a rebel people.”"
+     "text": "I have made your forehead like an adamant stone, harder than flint. Do not be afraid of them or be dismayed by their faces, for they are a rebellious house.”{b}"
     },
     {
      "v": 10,
-     "text": "He went on, “Son of man, keep in your heart every word I tell you. Listen well."
+     "text": "Then he said to me, “Mortal one, take to heart every word I speak to you and hear it with your own ears."
     },
     {
      "v": 11,
-     "text": "Go to the exiles, your own people, and give them the message: ‘The Lord Yahweh says so.’ Do this whether they listen or refuse.”"
+     "text": "Go to the exiles, to your own people. Speak to them and say, ‘This is what Lord Yahweh says,’ whether they listen or refuse.”"
     },
     {
      "v": 12,
-     "text": "Then the Spirit lifted me. Behind me came a loud rumbling: “Yahweh’s glory is to be praised in the place where He lives!”{b}"
+     "text": "Then a spirit lifted me, and I heard a great rumbling behind me: “Blessed be Yahweh’s glory from his place!”{c}"
     },
     {
      "v": 13,
-     "text": "It was the sound of the creatures’ wings brushing against each other. It was also the wheels beside them, turning with a loud roar."
+     "text": "I heard the wings of the living creatures touching one another and the wheels alongside them, a great rumbling sound."
     },
     {
      "v": 14,
-     "text": "The Spirit raised me and took me away. I traveled with a bitter heart and a burning spirit, while Yahweh’s hand pressed down hard on me."
+     "text": "A spirit lifted me and took me away. I went bitter, with my spirit burning within me, and Yahweh’s hand was strong upon me.{d}"
     },
     {
      "v": 15,
-     "text": "At Tel-abib{c} I found the exiles who lived beside the Chebar canal. Seven days went by while I sat among them, stunned."
+     "text": "I came to the exiles at Tel Abib, who were living beside the Chebar Canal. I sat where they were living and stayed there among them for seven days, overwhelmed.{e}"
     },
     {
      "v": 16,
-     "text": "When the seven days ended, a message from Yahweh came to me."
+     "text": "At the end of seven days, Yahweh’s word came to me:"
     },
     {
      "v": 17,
-     "text": "“Mortal one, I am putting you on watch over Israel. Whenever you hear a word from My mouth, pass it on to them as My warning."
+     "text": "“Mortal one, I have appointed you as a lookout for the house of Israel. When you hear a word from my mouth, give them my warning."
     },
     {
      "v": 18,
-     "text": "Say I tell a wicked man, ‘You are going to die.’ If you stay quiet and do not warn him to leave his evil road, he will die in his sin. His blood, though, will be on your hands."
+     "text": "If I say to someone who does evil, ‘You will surely die,’ and you do not warn that person or speak to warn them away from their evil course so they may live, that person will die for their guilt. But I will hold you answerable for their blood."
     },
     {
      "v": 19,
-     "text": "But if you warn him and he still will not leave his evil road, he will die in his sin. Your own life, however, will be safe."
+     "text": "But if you warn someone who does evil and they do not turn from their evil or their evil course, they will die for their guilt, but you will have saved your own life."
     },
     {
      "v": 20,
-     "text": "Or say a good man turns from what is right and does evil. I may set a stumbling block in front of him, and he will die. If you gave no warning, he dies in his sin, and none of his earlier good deeds will count. His blood will be on your hands."
+     "text": "If someone who does right turns away from doing right and acts unjustly, and I put an obstacle in their path, they will die. Because you did not warn them, they will die for their sin. Their righteous deeds will not be remembered, and I will hold you answerable for their blood.{f}"
     },
     {
      "v": 21,
-     "text": "If instead you warn that good man to stop sinning, and he stops, he will live, because he listened. You will have rescued yourself as well.”"
+     "text": "But if you warn someone who does right not to sin, and that person does not sin, they will surely live because they took warning. You will have saved your own life.”"
     },
     {
      "v": 22,
-     "text": "Yahweh’s hand rested on me there. “Get up,” He told me, “and walk out to the valley.{d} I will talk with you in that place.”"
+     "text": "There Yahweh’s hand came upon me. He said, “Get up and go out to the plain. I will speak with you there.”"
     },
     {
      "v": 23,
-     "text": "So off I went to the valley. Yahweh’s glory stood waiting there, as it had by the Chebar canal. I dropped to the ground, face down."
+     "text": "So I got up and went out to the plain. There stood Yahweh’s glory, like the glory I had seen beside the Chebar Canal. I fell facedown."
     },
     {
      "v": 24,
-     "text": "The Spirit came inside me and lifted me upright. Then He spoke: “Go home and lock yourself in."
+     "text": "A spirit entered me and set me on my feet. He spoke with me and said, “Go, shut yourself inside your house."
     },
     {
      "v": 25,
-     "text": "Mortal one, they will tie you with ropes, and you will not be able to walk out among the people."
+     "text": "As for you, mortal one, they will put ropes on you and tie you up with them, so you will not go out among them.{g}"
     },
     {
      "v": 26,
-     "text": "I will glue your tongue to the roof of your mouth. Not a word will come out, and you cannot scold them, for they rebel against Me."
+     "text": "I will make your tongue stick to the roof of your mouth. You will be unable to speak and will not be able to rebuke them, for they are a rebellious house."
     },
     {
      "v": 27,
-     "text": "Later, when I have something to say to you, I will unlock your lips. Then you will announce: ‘The Lord Yahweh says so.’ Those who choose to hear, will hear. Those who choose to refuse, will refuse. They are rebels.”"
+     "text": "But when I speak with you, I will open your mouth. Then you will say to them, ‘This is what Lord Yahweh says.’ Let anyone who will listen listen, and let anyone who refuses refuse. They are a rebellious house.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "3:9",
-     "text": "The Hebrew word is shamir, a very hard stone. It may be emery or diamond."
+     "ref": "3:6",
+     "text": "The last clause is compressed and can be read as a contrasting hypothetical: if the prophet had been sent to those peoples, they would have listened."
     },
     {
      "m": "b",
-     "ref": "3:12",
-     "text": "With a small change in one Hebrew letter, the text could say, “as the glory of Yahweh rose up from the place where He lives.”"
+     "ref": "3:9",
+     "text": "Shamir designates a very hard point or stone. ‘Adamant stone’ does not identify it as a modern diamond."
     },
     {
      "m": "c",
-     "ref": "3:15",
-     "text": "Tel-abib may mean “hill of new grain.” It was probably a Hebrew form of a Babylonian place name."
+     "ref": "3:12",
+     "text": "The pinned Hebrew has a spoken blessing of Yahweh’s glory ‘from his place’ after the rumbling. The voice is not assigned to a named speaker."
     },
     {
      "m": "d",
-     "ref": "3:22",
-     "text": "The Hebrew word can also mean “plain.”"
+     "ref": "3:14",
+     "text": "The word ruach is used for what lifts the prophet and again, with a possessive, for the prophet’s own spirit. The latter is not the entity that carries him."
+    },
+    {
+     "m": "e",
+     "ref": "3:15",
+     "text": "The Masoretic reading has ‘I sat,’ where the written form can be read ‘and where’; the Hebrew then repeats ‘I sat there.’ Tel Abib is the settlement named in the exile narrative."
+    },
+    {
+     "m": "f",
+     "ref": "3:20",
+     "text": "The Hebrew says ‘I put an obstacle before him,’ preserving Yahweh as the speaker and agent without specifying what the obstacle was."
+    },
+    {
+     "m": "g",
+     "ref": "3:25",
+     "text": "The Hebrew has an unnamed plural subject for placing and tying the ropes. It does not identify the people doing it."
     }
    ],
    "subheads": {
@@ -426,88 +462,118 @@
    "verses": [
     {
      "v": 1,
-     "text": "“Mortal one, get a clay brick and lay it in front of you. Sketch Jerusalem on it."
+     "text": "“As for you, mortal one, take a clay brick and put it in front of you. Etch a city on it, Jerusalem.{a}"
     },
     {
      "v": 2,
-     "text": "Then show the city under attack. Build a wall of siege towers and a ramp against it. Place army camps around it, and set battering rams on every side."
+     "text": "Set a siege against it. Around the model depict a siege wall, an earth ramp, camps, and battering rams.{b}"
     },
     {
      "v": 3,
-     "text": "Next, find an iron cooking sheet and stand it between yourself and the city, like a wall of iron. Aim your face at the city. It is surrounded, and you are the one surrounding it. All this is a sign for Israel."
+     "text": "Take an iron griddle and place it as an iron wall between yourself and the city. Face the city. It will be under siege, and you will besiege it. It is a sign to the house of Israel."
     },
     {
      "v": 4,
-     "text": "Now lie down on your left side. You will carry the guilt of Israel. You will carry it for as many days as you lie there."
+     "text": "Then lie on your left side and put the guilt of the house of Israel on that side. As many days as you lie there, you will bear their guilt.{c}"
     },
     {
      "v": 5,
-     "text": "I am giving you one day for each year of their guilt. That is 390 days.{a} In this way you will carry the guilt of Israel."
+     "text": "I have assigned you as many days as the years of their guilt, three hundred and ninety days. You will bear the guilt of the house of Israel.{d}"
     },
     {
      "v": 6,
-     "text": "After you finish, roll over and lie on your right side. For forty days you will carry Judah’s guilt, one day standing for one year."
+     "text": "When you finish those days, lie down a second time, on your right side, and bear the guilt of the house of Judah for forty days. One day for a year, one day for a year: that is what I have assigned you."
     },
     {
      "v": 7,
-     "text": "Turn your face toward Jerusalem under attack. Bare your arm, and speak against the city as a prophet."
+     "text": "Face the siege of Jerusalem with your arm bare and prophesy against her."
     },
     {
      "v": 8,
-     "text": "I am putting ropes on you. You cannot turn from one side to the other until your days of attack are over."
+     "text": "Look, I will put ropes on you so that you cannot turn from side to side until you complete the days of your siege."
     },
     {
      "v": 9,
-     "text": "Now take wheat, barley, beans, lentils, millet, and spelt. Pour them into one jar, and make bread from them. You will eat this bread for all 390 days that you lie on your side."
+     "text": "Take wheat, barley, beans, lentils, millet, and spelt. Put them in one vessel and make bread from them. Eat it for the three hundred and ninety days you lie on your side.{e}"
     },
     {
      "v": 10,
-     "text": "Your food will be weighed. Eat about eight ounces{b} each day, at set times."
+     "text": "The food you eat is to be weighed out: twenty shekels a day. Eat it at appointed intervals.{f}"
     },
     {
      "v": 11,
-     "text": "Water will be measured too: about two-thirds of a quart{c} a day, sipped at set times."
+     "text": "Drink water by measure, one sixth of a hin. Drink it at appointed intervals.{g}"
     },
     {
      "v": 12,
-     "text": "Bake your bread like a barley cake, and bake it in front of everyone over a fire of human waste.”"
+     "text": "Eat it as a barley cake. Bake it in their sight with human dung as the fuel.”{h}"
     },
     {
      "v": 13,
-     "text": "Yahweh said, “This is how Israel will eat their bread: unclean, among the nations where I will drive them.”"
+     "text": "Yahweh said, “This is how the Israelites will eat their bread, unclean among the nations where I will drive them.”"
     },
     {
      "v": 14,
-     "text": "But I said, “Oh no, Lord Yahweh! I have never made myself unclean. From my youth until now, I have not eaten any animal that died on its own or was killed by wild beasts. Rotten meat has never entered my mouth.”"
+     "text": "But I said, “Ah, Lord Yahweh! I have never defiled myself. From my youth until now, I have not eaten an animal found dead or one torn by beasts. No ritually offensive meat has entered my mouth.”"
     },
     {
      "v": 15,
-     "text": "“Fine,” He said. “You may bake over cow dung and skip the human waste.”"
+     "text": "He said to me, “See, I am allowing you cattle dung instead of human dung. You may bake your bread over that.”"
     },
     {
      "v": 16,
-     "text": "He went on, “Mortal one, I will soon break Jerusalem’s supply of bread. They will weigh their bread and eat it in worry. They will measure their water and drink it in fear."
+     "text": "Then he said to me, “Mortal one, I am breaking the staff of bread in Jerusalem. They will eat bread by weight and in anxiety, and drink water by measure and in dismay.{i}"
     },
     {
      "v": 17,
-     "text": "Bread and water will run short. People will stare at each other in terror, and they will waste away because of their guilt.”"
+     "text": "They will run short of bread and water. They will recoil at one another and waste away because of their guilt.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "4:5",
-     "text": "The Greek has “190 days” here and in verse 9, and “150 days” in verse 4. The Hebrew has 390."
+     "ref": "4:1",
+     "text": "The Hebrew names a brick or tile. The city is drawn on it, and the next verses describe the symbolic siege around it."
     },
     {
      "m": "b",
-     "ref": "4:10",
-     "text": "The Hebrew says “twenty shekels.” That is about 230 grams."
+     "ref": "4:2",
+     "text": "This is the miniature siege around the etched city, not a separate siege event. The source nouns name the depicted wall, ramp, camps, and rams."
     },
     {
      "m": "c",
+     "ref": "4:4",
+     "text": "The Hebrew term can mean guilt or its consequences. The symbolic action is described without identifying a separate historical event behind each day."
+    },
+    {
+     "m": "d",
+     "ref": "4:5",
+     "text": "This number is three hundred and ninety in the pinned Hebrew, distinct from the forty assigned to Judah in verse 6."
+    },
+    {
+     "m": "e",
+     "ref": "4:9",
+     "text": "The Hebrew names six ingredients. The final two are commonly identified as millet and spelt, though the grain identifications are not certain."
+    },
+    {
+     "m": "f",
+     "ref": "4:10",
+     "text": "A shekel here is a unit of weight, not money. Twenty shekels is roughly 230 grams, with historical measures varying."
+    },
+    {
+     "m": "g",
      "ref": "4:11",
-     "text": "The Hebrew says “a sixth of a hin.” That is about 0.6 liter."
+     "text": "A hin is a liquid measure; one sixth of a hin is roughly 0.6 liters using an estimate of 3.7 liters to the hin."
+    },
+    {
+     "m": "h",
+     "ref": "4:12",
+     "text": "Dung is the stated material for the fire in this sign. Verse 15 expressly distinguishes baking over cattle dung, not adding it to the bread."
+    },
+    {
+     "m": "i",
+     "ref": "4:16",
+     "text": "‘Staff of bread’ is the Hebrew image for bread as what keeps people going. The phrase returns at 5:16."
     }
    ],
    "subheads": {
@@ -526,83 +592,103 @@
    "verses": [
     {
      "v": 1,
-     "text": "“Mortal one, pick up a sharp sword and treat it as a barber’s razor. Run it across your head and chin. Then weigh the cut hair on scales and split it into three piles."
+     "text": "“As for you, mortal one, take a sharp sword and use it as a barber’s razor over your head and beard. Then take a set of scales and divide the hair.{a}"
     },
     {
      "v": 2,
-     "text": "When the days of the siege end, set one pile on fire inside the city. Chop the second pile with the sword around the city’s edge. Toss the last pile to the wind, and a drawn sword of Mine will go after it."
+     "text": "Burn a third in the middle of the city when the siege days are complete. Strike a third with the sword around the city, and scatter a third to the wind. I will draw a sword after them."
     },
     {
      "v": 3,
-     "text": "But pick out a few hairs and tie them in the edge of your robe."
+     "text": "Take a small number of hairs from there and tie them in the folds of your garment."
     },
     {
      "v": 4,
-     "text": "Take a few of those again and throw them into the fire. A fire will spread from there to all of Israel.”"
+     "text": "Take some of those again, throw them into the fire, and burn them. From it a fire will go out to the whole house of Israel.{b}"
     },
     {
      "v": 5,
-     "text": "This is what the Lord Yahweh says: “I put Jerusalem in the middle of the nations, with lands all around her."
+     "text": "“This is what Lord Yahweh says: This is Jerusalem. I placed her in the midst of the nations, with countries all around her."
     },
     {
      "v": 6,
-     "text": "She has turned My laws into wicked acts, worse than the nations did. She has done the same with My rules, worse than the lands around her. She has thrown out My laws and has not lived by My rules."
+     "text": "But she rebelled against my rulings more wickedly than the nations and against my statutes more than the countries around her. Her people rejected my rulings and did not live by my statutes."
     },
     {
      "v": 7,
-     "text": "So the Lord Yahweh says: Your trouble-making beats that of every nation near you. You ignored My rules and disobeyed My laws. You did not even match what the nations around you consider right.{a}"
+     "text": "Therefore this is what Lord Yahweh says: Because you have been more unruly than the nations around you, you have not lived by my statutes or done what my rulings require. You have not even followed the rules of the nations around you.{c}"
     },
     {
      "v": 8,
-     "text": "So the Lord Yahweh says: I Myself have turned against you. While the nations look on, I will punish you."
+     "text": "Therefore this is what Lord Yahweh says: Look, I myself am against you. I will carry out judgments in your midst in full view of the nations."
     },
     {
      "v": 9,
-     "text": "Because of all your hateful acts, I will do to you what I have never done and will never do again."
+     "text": "Because of all your detestable acts, I will do to you what I have never done before and will never do again."
     },
     {
      "v": 10,
-     "text": "In your city, mothers and fathers will eat their sons and daughters, and grown children will eat their parents. I will carry out My punishments on you, and I will blow every survivor in all directions."
+     "text": "So fathers among you will eat their children, and children will eat their fathers. I will carry out judgments against you and scatter all who survive to every wind."
     },
     {
      "v": 11,
-     "text": "As surely as I live, says the Lord Yahweh, you filled My holy place with ugly idols and hateful acts, and so I will turn away.{b} I will not pity you or spare you."
+     "text": "Therefore, as surely as I live, declares Lord Yahweh, because you have defiled my sanctuary with all your loathsome things and all your detestable acts, I myself will cut you down. My eye will not spare you, and I will have no pity.{d}"
     },
     {
      "v": 12,
-     "text": "One third of you will die of sickness or hunger inside your city. One third will fall by the sword outside it. I will scatter the last third to every wind and chase them with a drawn sword."
+     "text": "A third of you will die of plague or perish from famine inside you. A third will fall by the sword all around you. A third I will scatter to every wind, and I will draw a sword after them.{e}"
     },
     {
      "v": 13,
-     "text": "Then My anger will be finished. My fury against them will be satisfied, and I will be calm. When I have poured it all out, they will know that I, Yahweh, spoke out of My deep love for My own name."
+     "text": "My anger will spend itself. I will let my fury settle on them and then relent. They will know that I, Yahweh, spoke in my jealous zeal when I have spent my fury on them.{f}"
     },
     {
      "v": 14,
-     "text": "I will make you a ruin and a joke to the nations around you, in the sight of everyone who walks by."
+     "text": "I will make you a ruin and a disgrace among the nations around you, in sight of everyone who passes."
     },
     {
      "v": 15,
-     "text": "You will be shamed and laughed at. You will be a warning and a shock to the nations around you, when I punish you in anger and rage. I, Yahweh, have spoken."
+     "text": "You will be a disgrace and a taunt, a warning and a horror to the surrounding nations, when I carry out judgments on you in anger and fury and with furious rebukes. I, Yahweh, have spoken."
     },
     {
      "v": 16,
-     "text": "I will shoot the arrows of hunger at you. They are arrows that destroy, and I will send them to destroy you. I will make the hunger worse and cut off your bread."
+     "text": "I will send upon them the deadly arrows of famine, meant for destruction. I will send them to destroy you. I will bring more famine on you and break your staff of bread."
     },
     {
      "v": 17,
-     "text": "Hunger and wild animals will come from Me, and they will take your children. Disease and bloodshed will sweep past, and a sword from Me will fall on you. I, Yahweh, have spoken.”"
+     "text": "I will send famine and wild beasts against you, and they will leave you bereaved. Plague and bloodshed will sweep through you, and I will bring the sword against you. I, Yahweh, have spoken.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "5:7",
-     "text": "Some ancient copies leave out the word “not” here. They say, “but have lived by the standards of the nations around you.”"
+     "ref": "5:1",
+     "text": "The hair is the object divided after the shaving. The sword, scales, and the three portions describe the prophet’s symbolic act."
     },
     {
      "m": "b",
+     "ref": "5:4",
+     "text": "The Hebrew says ‘from it’ in the singular. The image links the fire of this sign to what follows without identifying a distinct physical source."
+    },
+    {
+     "m": "c",
+     "ref": "5:7",
+     "text": "The first comparative term is difficult and is understood here as being more unruly. The final clause retains the WLC negative: they did not follow even the surrounding nations’ rules."
+    },
+    {
+     "m": "d",
      "ref": "5:11",
-     "text": "Or “I will cut you down.” The Hebrew verb is uncertain."
+     "text": "The Hebrew verb is ‘diminish’ or ‘take away’ and has no stated object. ‘Cut you down’ takes Jerusalem as the understood object without specifying what is removed."
+    },
+    {
+     "m": "e",
+     "ref": "5:12",
+     "text": "The three outcomes interpret the three portions of hair in verse 2. The first third includes both plague and famine; the second and third are separate."
+    },
+    {
+     "m": "f",
+     "ref": "5:13",
+     "text": "The verb after the fury settles can suggest being appeased, taking satisfaction, or relenting. The text separately describes the anger being exhausted and the people knowing who spoke."
     }
    ],
    "subheads": {
@@ -621,76 +707,86 @@
    "verses": [
     {
      "v": 1,
-     "text": "A message from Yahweh came to me."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 2,
-     "text": "“Mortal one, face the mountains of Israel and prophesy against them."
+     "text": "“Mortal one, turn toward the mountains of Israel and prophesy to them."
     },
     {
      "v": 3,
-     "text": "Tell them: Mountains of Israel, hear what the Lord Yahweh says! He calls to the mountains and hills, to the creek beds and valleys. ‘I am bringing a sword against you. I will tear down your hilltop shrines.{a}"
+     "text": "Say, ‘Mountains of Israel, hear the word of Lord Yahweh. This is what Lord Yahweh says to the mountains and hills, to the ravines and valleys: Look, I myself am bringing a sword against you. I will destroy your worship sites on the heights."
     },
     {
      "v": 4,
-     "text": "Your altars will be wrecked, and your incense stands will be smashed. Your dead will fall right before your idols.{b}"
+     "text": "Your altars will lie deserted, and your incense stands will be broken. I will make your people fall dead in front of your idols.{a}"
     },
     {
      "v": 5,
-     "text": "I will place Israel’s dead bodies before their idols. Around your altars I will spread their bones."
+     "text": "I will lay the bodies of the Israelites in front of their idols and scatter your bones around your altars."
     },
     {
      "v": 6,
-     "text": "Wherever you live, towns will become ruins. Hilltop shrines will be torn down. Altars will be wrecked and left empty. Idols will be broken to pieces. Incense altars will be cut down, and all that your hands made will be wiped out."
+     "text": "Wherever you live, your towns will lie ruined and the worship sites on the heights will be deserted, so that your altars will be ruined and left desolate; your idols will be smashed and brought to an end; your incense stands will be cut down; and the things you made will be wiped away."
     },
     {
      "v": 7,
-     "text": "Dead bodies will lie among you, and you will know that I am Yahweh."
+     "text": "The slain will fall among you, and you will know that I am Yahweh."
     },
     {
      "v": 8,
-     "text": "‘Still, I will keep some of you alive. A few will get away from the sword and live among the nations, scattered across many lands."
+     "text": "But I will leave survivors. Some of you will escape the sword among the nations when you are scattered through the countries."
     },
     {
      "v": 9,
-     "text": "Those who get away will think of Me while they are prisoners among the nations. They will remember how their unfaithful hearts broke My heart, and how their eyes chased after idols. They will be disgusted with themselves over the evil and hateful things they did."
+     "text": "Your survivors will remember me among the nations where they are taken captive. I was broken at their unfaithful heart that turned away from me, and at their unfaithful eyes that went after their idols. They will loathe themselves for the evil they have done, for all their detestable acts.{b}"
     },
     {
      "v": 10,
-     "text": "They will learn that I am Yahweh. My threat to bring this disaster on them was not empty.’"
+     "text": "They will know that I am Yahweh. I did not speak idly when I said I would bring this calamity upon them.’"
     },
     {
      "v": 11,
-     "text": "“This is what the Lord Yahweh says: Clap your hands and stomp your foot. Cry out, ‘How awful!’ Look at all the hateful things Israel has done! They will fall by the sword, by hunger, and by disease."
+     "text": "“This is what Lord Yahweh says: Strike your palm, stamp your foot, and cry, ‘Alas for all the evil and detestable acts of the house of Israel!’ By sword, famine, and plague they will fall."
     },
     {
      "v": 12,
-     "text": "Those far away will die of disease. Those nearby will fall to the sword. Those who survive that will die of hunger. In this way I will pour out all My anger on them."
+     "text": "Whoever is far away will die from plague, and whoever is near will fall by the sword. Whoever remains shut in will die of famine. I will spend my fury on them.{c}"
     },
     {
      "v": 13,
-     "text": "You will know that I am Yahweh when their dead lie among the idols and around the altars. Bodies will lie on each high hill and mountaintop, under every green tree and thick oak, in the very places where they burned sweet incense to their idols."
+     "text": "You will know that I am Yahweh when their dead lie among their idols around their altars, on every high hill and mountain summit, under every leafy tree and every thick terebinth, wherever they offered a pleasing aroma to all their idols.{d}"
     },
     {
      "v": 14,
-     "text": "My hand will stretch out against them. Their land will become a bare wasteland, from the desert to Diblah,{c} in every place they live. That is when they will learn that I am Yahweh.”"
+     "text": "I will stretch out my hand against them and make the land a desolation and a waste, from the wilderness toward Diblah, wherever they live. Then they will know that I am Yahweh.”{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "6:3",
-     "text": "Hilltop shrines were places for worship, often of other gods."
+     "ref": "6:4",
+     "text": "The Hebrew term can refer to incense stands or other cult objects. It is distinct from the word for the altars in this verse and is repeated in verse 6."
     },
     {
      "m": "b",
-     "ref": "6:4",
-     "text": "The Hebrew word for idols is gillulim, a word of contempt. It may mean “dung-gods.” It is used about forty times in Ezekiel."
+     "ref": "6:9",
+     "text": "The pointed WLC uses a first-person passive/reflexive form, literally ‘I was broken.’ The clauses about their heart and eyes are compressed. Some translations instead make Yahweh the one who breaks their hearts; that is not the main reading here."
     },
     {
      "m": "c",
+     "ref": "6:12",
+     "text": "The final group is described as ‘the one remaining and the one shut in.’ The verse keeps far, near, and those still confined distinct."
+    },
+    {
+     "m": "d",
+     "ref": "6:13",
+     "text": "The terebinth is a particular spreading tree named separately from any leafy tree. ‘Pleasing aroma’ is conventional language for an offering; here the offerings are made to the idols."
+    },
+    {
+     "m": "e",
      "ref": "6:14",
-     "text": "No one knows where Diblah was. Many scholars read Riblah, a town in Syria, because the Hebrew letters for d and r look alike."
+     "text": "Diblah is the name in the pinned Hebrew. The exact place is uncertain; the verse has not been made to say Riblah."
     }
    ],
    "subheads": {
@@ -711,143 +807,158 @@
    "verses": [
     {
      "v": 1,
-     "text": "A message from Yahweh came to me."
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 2,
-     "text": "“Mortal one, this is what the Lord Yahweh says about the land of Israel.{a} The end! The end has come to all four corners of the land."
+     "text": "“As for you, mortal one, this is what Lord Yahweh says to the soil of Israel: An end has come. The end has come upon the four corners of the land."
     },
     {
      "v": 3,
-     "text": "Now the end is on you. I will let My anger loose against you. I will judge you by the way you lived, and I will pay you back for all your hateful acts."
+     "text": "Now the end is upon you. I will unleash my anger against you, judge you according to your conduct, and bring all your detestable acts down upon you."
     },
     {
      "v": 4,
-     "text": "I will show no pity. I will charge you for how you lived, and your hateful acts will stay with you. Then you will know that I am Yahweh."
+     "text": "I will not spare you or have pity. I will bring your conduct down upon you, and your detestable acts will remain in your midst. Then you will know that I am Yahweh."
     },
     {
      "v": 5,
-     "text": "This is what the Lord Yahweh says: Disaster after disaster is on its way!"
+     "text": "“This is what Lord Yahweh says: A singular disaster! A disaster is coming.{a}"
     },
     {
      "v": 6,
-     "text": "The end is here. The end is awake and rising against you. It is coming!"
+     "text": "An end is coming. The end is coming! It has awakened against you. Look, it is coming.{b}"
     },
     {
      "v": 7,
-     "text": "Your turn has come,{b} you who live in this land. The time is here. The day is close. On the mountains there will be panic, not happy shouts."
+     "text": "Doom has come upon you, inhabitant of the land. The time has come; the day is near. There will be panic, not a joyful echo on the mountains.{c}"
     },
     {
      "v": 8,
-     "text": "Soon I will pour out My rage on you and use up My anger against you. I will judge you by your ways and charge you for every hateful act."
+     "text": "Now, very soon, I will pour my fury upon you and spend my anger on you. I will judge you according to your conduct and bring all your detestable acts down upon you."
     },
     {
      "v": 9,
-     "text": "I will show no pity. I will charge you for how you lived, and your hateful acts will stay with you. Then you will know that I, Yahweh, am the one who delivers the blow."
+     "text": "I will not spare you or have pity. I will bring your conduct down upon you, and your detestable acts will remain among you. Then you will know that it is I, Yahweh, who strikes."
     },
     {
      "v": 10,
-     "text": "The day is here! It is coming! Your turn has come. Pride has grown into a rod, and it has flowered."
+     "text": "“Look at the day! Look, it is coming! Doom has come forth; the rod has sprouted; arrogance has blossomed."
     },
     {
      "v": 11,
-     "text": "Violence has grown into a rod that punishes evil. Nothing will be left of the crowd, their wealth, or anything of value among them.{c}"
+     "text": "Violence has risen into a rod of wickedness. None of them remains, none of their multitude, none of their mass, and no distinction among them.{d}"
     },
     {
      "v": 12,
-     "text": "The time has come. The day is here. The buyer should not cheer, and the seller should not cry, for anger burns against the whole crowd."
+     "text": "The time has come; the day has arrived. Let the buyer not rejoice or the seller mourn, for fury is upon her whole multitude."
     },
     {
      "v": 13,
-     "text": "A seller will never return to what he sold, as long as both men live. The vision covers the whole crowd, and it will not be undone. Because of their sins, none will hold on to life.{d}"
+     "text": "The seller will not return to what was sold, even while they are still alive. The vision concerns her whole multitude and will not turn back. No one will keep their life secure through their guilt.{e}"
     },
     {
      "v": 14,
-     "text": "The trumpet has sounded and all is ready. Still, nobody goes out to fight, since My anger is on that whole crowd."
+     "text": "“They have blown the trumpet and made everything ready, but no one goes to battle, for my fury is upon her whole multitude."
     },
     {
      "v": 15,
-     "text": "Swords wait outside. Disease and hunger wait inside. Whoever is in the fields will be killed by a sword. Whoever is in the city will be swallowed by hunger and disease."
+     "text": "The sword is outside; plague and famine are inside. Whoever is in the fields will die by the sword. In the city, famine and plague will consume them."
     },
     {
      "v": 16,
-     "text": "Some will escape to the mountains, moaning like doves of the valleys, each one grieving over his own sin."
+     "text": "Those who escape will flee to the mountains. They will moan like doves of the valleys, each one for their own guilt."
     },
     {
      "v": 17,
-     "text": "Every hand will go limp. Every knee will turn to water.{e}"
+     "text": "Every hand will go limp, and every knee will run with water.{f}"
     },
     {
      "v": 18,
-     "text": "They will put on sackcloth and shiver in terror. Shame will cover every face, and every head will be bald."
+     "text": "They will wrap themselves in sackcloth. Shuddering will cover them. Every face will show shame, and every head will be shaved."
     },
     {
      "v": 19,
-     "text": "They will toss their silver on the streets, and gold will become garbage to them. On the day of Yahweh’s anger, neither can save them. Neither can satisfy their hunger or fill their stomachs, because they caused the fall into sin."
+     "text": "They will throw their silver into the streets; their gold will be like something unclean. Their silver and gold cannot rescue them on the day of Yahweh’s fury. It will not satisfy their hunger or fill their bellies, for it was what tripped them into guilt."
     },
     {
      "v": 20,
-     "text": "Their lovely jewelry made them proud. They shaped their hateful idols and ugly statues out of it. So I will turn it into garbage for them."
+     "text": "They turned the beauty of their adornment into a source of pride. From it they made their detestable images, their loathsome things. So I have made it something unclean to them.{g}"
     },
     {
      "v": 21,
-     "text": "Foreigners will carry it off as loot. The earth’s wicked people will win it as a prize. They will make it unclean."
+     "text": "I will give it to foreigners as plunder and to the wicked of the earth as spoil, and they will profane it."
     },
     {
      "v": 22,
-     "text": "I will look away while they ruin My treasured place. Thieves will walk in and make it unclean."
+     "text": "I will turn my face away from them, and they will profane my hidden place. Intruders will enter it and profane it.{h}"
     },
     {
      "v": 23,
-     "text": "Make chains,{f} because murder fills the land and violence fills the city."
+     "text": "“Make the chain, for the land is full of judgments that shed blood, and the city is full of violence.{i}"
     },
     {
      "v": 24,
-     "text": "I will bring the cruelest of the nations to take their homes. The pride of the strong will end, and their holy places will be ruined."
+     "text": "I will bring the worst of the nations, and they will take possession of their houses. I will end the pride of the strong, and their sacred places will be profaned."
     },
     {
      "v": 25,
-     "text": "Terror will arrive! They will search for peace and find nothing."
+     "text": "Anguish is coming. They will look for peace, and there will be none."
     },
     {
      "v": 26,
-     "text": "Trouble will follow trouble, and rumor will follow rumor. They will beg a prophet for a vision. But the priest will have no teaching left, and the elders will have no advice."
+     "text": "Disaster will come on disaster, and report on report. They will seek a vision from a prophet. Instruction will fail from the priest, and counsel from the elders."
     },
     {
      "v": 27,
-     "text": "The king will mourn, and the prince will dress in despair. The common people will tremble. I will treat them as their ways deserve, and I will judge them by their own judgments. That is when they will learn that I am Yahweh.”"
+     "text": "The king will mourn; the ruler will put on desolation like clothing; the hands of the people of the land will tremble. I will deal with them according to their conduct and judge them by their own judgments. Then they will know that I am Yahweh.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "7:2",
-     "text": "The Greek puts verses 3–9 in a different order and in a shorter form."
+     "ref": "7:5",
+     "text": "The WLC literally has ‘one disaster, disaster.’ ‘Singular’ preserves the unusual first phrase without deleting the second occurrence."
     },
     {
      "m": "b",
-     "ref": "7:7",
-     "text": "The Hebrew word is tsephirah, a word of uncertain meaning. It is also in verse 10. Others translate it “doom” or “crown.”"
+     "ref": "7:6",
+     "text": "The Hebrew places similar-sounding words for ‘end’ and ‘has awakened’ beside each other. The repeated ‘coming’ is retained."
     },
     {
      "m": "c",
-     "ref": "7:11",
-     "text": "The Hebrew of verse 11 is hard to understand."
+     "ref": "7:7",
+     "text": "The terms for doom and the sound on the mountains are difficult. The contrast is between panic and a sound the rendering takes as a joyful echo. The word translated ‘doom’ recurs at verse 10."
     },
     {
      "m": "d",
-     "ref": "7:13",
-     "text": "The Hebrew of verse 13 is hard. “Keep his life” may also mean “make himself strong.”"
+     "ref": "7:11",
+     "text": "The negatives are unusually compressed. A difficult expression follows ‘their multitude,’ and the final noun can refer to splendor or distinction. Details of the wordplay are uncertain."
     },
     {
      "m": "e",
-     "ref": "7:17",
-     "text": "That is, they will wet themselves from fear."
+     "ref": "7:13",
+     "text": "The last clause is compressed. The text connects a person’s life and iniquity without spelling out the exact means of failure; the expectation that the vision will not turn back is stated separately."
     },
     {
      "m": "f",
+     "ref": "7:17",
+     "text": "Hebrew says the knees ‘go water,’ an image of fear or helplessness. The line does not specify what makes them wet."
+    },
+    {
+     "m": "g",
+     "ref": "7:20",
+     "text": "The Hebrew shifts to the singular ‘his adornment’ and uses ‘it’ in the following clauses. The context is precious wealth and the images made from it, without naming one particular object."
+    },
+    {
+     "m": "h",
+     "ref": "7:22",
+     "text": "The Hebrew calls the place ‘my hidden thing/place.’ It is often understood as the protected sanctuary or its treasure; the verse does not explicitly identify a particular chamber."
+    },
+    {
+     "m": "i",
      "ref": "7:23",
-     "text": "The meaning of this phrase is uncertain, and the Greek leaves it out."
+     "text": "The object rendered ‘chain’ is a rare Hebrew noun. ‘Judgments that shed blood’ follows the literal construction ‘judgment of bloodshed’ without settling whether unjust verdicts or acts that merit judgment are in view."
     }
    ],
    "subheads": {
@@ -870,107 +981,112 @@
    "verses": [
     {
      "v": 1,
-     "text": "On the fifth day of the sixth month (in August–September),{a} in the sixth year, the Judean leaders came to my house and sat down near me. There the hand of the Lord Yahweh landed on me."
+     "text": "In the sixth year, in the sixth month, on the fifth day of the month, I was sitting in my house, and Judah’s elders were sitting before me. The hand of Lord Yahweh came down upon me there.{a}"
     },
     {
      "v": 2,
-     "text": "I looked and saw a figure like a man made of fire.{b} Below His waist He looked like fire. Above His waist He glowed like shining metal."
+     "text": "I looked, and there was a likeness with the appearance of fire. From what looked like his waist downward was fire. From his waist upward was a brightness like the gleam of shining metal.{b}"
     },
     {
      "v": 3,
-     "text": "He stretched out what seemed to be a hand and took hold of my hair. The Spirit lifted me up high between earth and sky. In visions from God, He carried me to Jerusalem. He set me at the entrance of the north gate of the inner courtyard, where a jealousy-making idol stood."
+     "text": "He stretched out what looked like a hand and took me by a lock of hair on my head. A spirit lifted me between earth and heaven and brought me to Jerusalem in visions of God. I came to the entrance of the inner gate facing north. There stood the image that provokes jealousy.{c}"
     },
     {
      "v": 4,
-     "text": "There too was the glory of Israel’s God, shining as it had in the vision from the valley."
+     "text": "The glory of the God of Israel was there, just like the vision I had seen on the plain."
     },
     {
      "v": 5,
-     "text": "God told me, “Mortal one, look north.” I looked, and there at the entrance north of the altar gate stood the idol that makes God jealous."
+     "text": "He said to me, “Mortal one, look north.” So I looked north, and there, north of the altar gate, stood that image that provokes jealousy, right at the entrance."
     },
     {
      "v": 6,
-     "text": "He asked, “Mortal one, do you see what they are doing? Israel does terrible, hateful things here that drive Me from My holy place. You will see even worse.”"
+     "text": "He said to me, “Mortal one, do you see what they are doing? What the house of Israel is doing here is so detestable that it drives me far from my sanctuary. But you will see more detestable acts.”{d}"
     },
     {
      "v": 7,
-     "text": "He led me on to the courtyard gate, where I noticed a hole in the wall."
+     "text": "He brought me to the entrance of the courtyard. When I looked, I saw a hole in the wall."
     },
     {
      "v": 8,
-     "text": "“Mortal one,” He said, “dig through the wall.” I dug, and I found a doorway."
+     "text": "He said to me, “Mortal one, dig through the wall.” I dug through it, and there was a doorway."
     },
     {
      "v": 9,
-     "text": "He said, “Go in and look at the wicked, hateful things they are doing in there.”"
+     "text": "He said, “Go in and see the evil, detestable things they are doing here.”"
     },
     {
      "v": 10,
-     "text": "Inside, I saw pictures cut into every wall: crawling creatures, unclean animals, and all the idols of Israel."
+     "text": "I went in and looked. All around the wall were carvings of every kind of crawling thing, detestable beast, and all the idols of the house of Israel."
     },
     {
      "v": 11,
-     "text": "Seventy of Israel’s elders stood in front of the pictures. Jaazaniah,{c} son of Shaphan,{d} stood among them. Each man held a pan for burning incense, and a cloud of sweet smoke rose up."
+     "text": "Seventy men from the elders of the house of Israel were standing before these images, with Jaazaniah son of Shaphan standing among them. Each man held his own censer, and a thick cloud of incense was rising.{e}"
     },
     {
      "v": 12,
-     "text": "God asked me, “Mortal one, do you see what Israel’s elders do in the dark? Each man does it in his own room full of carved idols. They say, ‘Yahweh cannot see us. Yahweh has left the land.’”"
+     "text": "He said to me, “Mortal one, have you seen what Israel’s elders do in the dark, each in his own room of images? They say, ‘Yahweh does not see us. Yahweh has abandoned the land.’”"
     },
     {
      "v": 13,
-     "text": "He added, “You will see them do even worse things.”"
+     "text": "Then he said to me, “You will see still more detestable acts that they are doing.”"
     },
     {
      "v": 14,
-     "text": "Next He brought me to the north entrance of Yahweh’s house. Women were sitting there, crying over the god Tammuz.{e}"
+     "text": "He brought me to the entrance of the north gate of Yahweh’s house. There sat women weeping for Tammuz.{f}"
     },
     {
      "v": 15,
-     "text": "He said, “Mortal one, did you see that? You will see worse things than these.”"
+     "text": "He said to me, “Have you seen, mortal one? You will see things still more detestable than these.”"
     },
     {
      "v": 16,
-     "text": "Then He took me into the inner courtyard of Yahweh’s house. Between the porch and the altar, at the door of Yahweh’s temple, stood about twenty-five men. Their backs were to the temple of Yahweh, and they faced east. They were bowing to the rising sun."
+     "text": "He brought me into the inner courtyard of Yahweh’s house. At the entrance to Yahweh’s temple, between the porch and the altar, were about twenty-five men. Their backs were to Yahweh’s temple, and they faced east. They were bowing down toward the east, to the sun."
     },
     {
      "v": 17,
-     "text": "He said, “Mortal one, do you see this? Is it too small a thing for Judah to do these hateful acts here? They also fill the land with violence and keep making Me angry. They even hold a branch to their noses!{f}"
+     "text": "He said to me, “Have you seen, mortal one? Is it such a small thing for the house of Judah to do the detestable things they have done here? They have filled the land with violence and turned back to provoke me again. Look at them putting the branch to their noses!{g}"
     },
     {
      "v": 18,
-     "text": "So I will answer in fury. I will not pity them or spare them. They may shout in My ears, but I will not listen.”"
+     "text": "So I myself will act in fury. I will not spare them or have pity. Even if they cry loudly in my ears, I will not listen to them.”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "8:1",
-     "text": "The Hebrew says “in the sixth year, in the sixth month, on the fifth day of the month.” Months are counted from spring."
+     "text": "The Hebrew supplies the sixth year and the day and month, without repeating the event that begins the count. Compare the exile dating in 1:2."
     },
     {
      "m": "b",
      "ref": "8:2",
-     "text": "The Hebrew says “fire.” The Greek says “a man,” which many scholars prefer. Compare 1:27."
+     "text": "The pointed WLC reads ‘appearance of fire’ at the start, not ‘appearance of a man.’ The rare term for gleaming metal is related to the term in 1:4 and 1:27."
     },
     {
      "m": "c",
-     "ref": "8:11",
-     "text": "Jaazaniah means “Yahweh listens.”"
+     "ref": "8:3",
+     "text": "The text calls the object an image that arouses jealousy but does not name the figure or deity. The spirit’s identity is not specified in this verse."
     },
     {
      "m": "d",
-     "ref": "8:11",
-     "text": "Shaphan means “rock badger.” He was probably the king’s secretary in the time of Josiah."
+     "ref": "8:6",
+     "text": "The Hebrew says ‘to be far from my sanctuary’ without naming a subject in that infinitive. Here the phrase is read as Yahweh being driven away by the acts."
     },
     {
      "m": "e",
-     "ref": "8:14",
-     "text": "Tammuz was a god of Mesopotamia. People mourned his death each summer."
+     "ref": "8:11",
+     "text": "The Hebrew names Jaazaniah son of Shaphan. This is not the son of Azzur with the same given name in 11:1. Each man carries his own vessel for burning incense."
     },
     {
      "m": "f",
+     "ref": "8:14",
+     "text": "Tammuz is the object of the women’s mourning here, not a name for the sixth month given at the start. The Hebrew does not explain the ritual."
+    },
+    {
+     "m": "g",
      "ref": "8:17",
-     "text": "No one is sure what this means. It may describe a ritual gesture for a false god, or an insult."
+     "text": "The Hebrew literally speaks of sending or putting ‘the branch to their nose.’ Whether the gesture was ritual, insulting, or something else is uncertain."
     }
    ],
    "subheads": {
@@ -990,59 +1106,69 @@
    "verses": [
     {
      "v": 1,
-     "text": "God shouted so I could hear: “Bring the city’s punishers here, each with his weapon of ruin in hand!”"
+     "text": "He called out loudly in my hearing, “Come near, those appointed to deal with the city, each holding a weapon of destruction.”{a}"
     },
     {
      "v": 2,
-     "text": "Six men arrived from the direction of the upper north gate. Each one carried a smashing weapon. With them came one more man, dressed in linen, with a writer’s kit hanging at his side. All of them walked in and halted next to the bronze altar."
+     "text": "I saw six men coming from the direction of the upper gate that faces north. Each held a weapon for striking down. Among them was one man dressed in linen, with a scribe’s writing case at his waist. They came in and stood beside the bronze altar.{b}"
     },
     {
      "v": 3,
-     "text": "Up from the winged guardian{a} where it had rested rose the glory of Israel’s God, and it moved to the temple’s threshold. Yahweh then called to the man in linen with the writer’s kit."
+     "text": "The glory of the God of Israel rose from above the cherub where it had been to the threshold of the house. He called to the man dressed in linen, who wore the scribe’s writing case at his waist."
     },
     {
      "v": 4,
-     "text": "Yahweh told him, “Go through Jerusalem, all of it. Draw a mark{b} on the forehead of each person who sighs and cries over the hateful things done there.”"
+     "text": "Yahweh told him, “Go through the city, through Jerusalem, and put a mark on the foreheads of those who groan and cry over all the detestable things being done in it.”{c}"
     },
     {
      "v": 5,
-     "text": "Then I heard Him tell the other men, “Follow him through the city and strike. Do not pity anyone. Do not hold back."
+     "text": "To the others he said within my hearing, “Go through the city after him and strike. Do not spare anyone or have pity."
     },
     {
      "v": 6,
-     "text": "Kill old men, young men, girls, children, and women, until they are all gone. Anyone wearing the mark, you must not touch. My own holy place is where you start.” The elders in front of the temple were the first to fall."
+     "text": "Put the old men, young men, young women, children, and women to death, but do not go near anyone with the mark. Begin at my sanctuary.” So they began with the elders who stood in front of the house."
     },
     {
      "v": 7,
-     "text": "He told them, “Make the temple unclean. Fill its courtyards with the dead. Go!” They went out and struck down people all over the city."
+     "text": "He told them, “Defile the house; fill the courtyards with the dead. Go out.” They went out and struck people down in the city."
     },
     {
      "v": 8,
-     "text": "While they were killing, I was left alone. I threw myself face down and shouted, “Oh no, Lord Yahweh! As You pour out Your anger on Jerusalem, will You wipe out all who remain in Israel?”"
+     "text": "As they went about killing, I was left. I fell facedown and cried, “Ah, Lord Yahweh! Are you destroying all who remain of Israel by pouring your fury out on Jerusalem?”"
     },
     {
      "v": 9,
-     "text": "He replied, “The sin of Israel and Judah is huge. Murder fills the land, and unfairness fills the city. They say, ‘Yahweh has left the land. Yahweh does not see.’"
+     "text": "He said to me, “The guilt of the house of Israel and Judah is exceedingly great. The land is full of bloodshed, and the city is full of injustice. They say, ‘Yahweh has abandoned the land. Yahweh does not see.’"
     },
     {
      "v": 10,
-     "text": "So I will give them no pity and no mercy. I will make them pay for what they have done.”"
+     "text": "But I, for my part, will not spare them or have pity. I will bring what they have done down upon their own heads.”"
     },
     {
      "v": 11,
-     "text": "The man in linen, the writer’s kit at his side, then returned with his report: “I did exactly what You told me.”"
+     "text": "Then the man dressed in linen, with the writing case at his waist, reported back: “I have done everything you commanded me.”{d}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "9:3",
-     "text": "Cherubim were winged beings that guarded holy places. See Genesis 3:24. These are probably the cherubim over the ark in the Most Holy Place."
+     "ref": "9:1",
+     "text": "The plural word can refer to officers or agents assigned to act. The verse does not name them or identify their weapons more specifically."
     },
     {
      "m": "b",
+     "ref": "9:2",
+     "text": "The expression for the scribe’s equipment can refer to a case with writing materials. ‘Among them’ does not settle whether the linen-clad figure is included in the count of six."
+    },
+    {
+     "m": "c",
      "ref": "9:4",
-     "text": "The Hebrew word is taw, the last letter of the Hebrew alphabet. In the writing of that time it looked like an X or a cross."
+     "text": "The Hebrew uses the same root in ‘put a mark’ and ‘mark.’ Taw can also name the last letter of the Hebrew alphabet; the verse itself does not describe the mark’s shape."
+    },
+    {
+     "m": "d",
+     "ref": "9:11",
+     "text": "The Masoretic reading tradition expands the written phrase ‘as you commanded me’ to ‘according to all that you commanded me.’"
     }
    ],
    "subheads": {
@@ -1062,113 +1188,133 @@
    "verses": [
     {
      "v": 1,
-     "text": "I looked at the dome over the cherubim’s heads. Above it was something that looked like a throne of deep blue stone."
+     "text": "I looked. Above the expanse that was over the heads of the cherubim, something like a deep blue stone appeared, in the likeness of a throne."
     },
     {
      "v": 2,
-     "text": "God spoke to the man in linen: “Step between the spinning wheels{a} under the cherubim. Fill both of your hands with burning coals from among the cherubim, and scatter them over the city.” I watched him step in."
+     "text": "He spoke to the man dressed in linen: “Go in among the wheelwork beneath the cherub. Fill both hands with burning coals from among the cherubim and scatter them over the city.” The man went in as I watched.{a}"
     },
     {
      "v": 3,
-     "text": "When the man went in, the cherubim were standing on the south side of the temple, and a cloud filled the inner courtyard."
+     "text": "The cherubim were standing to the right of the house when the man went in, and the cloud filled the inner courtyard."
     },
     {
      "v": 4,
-     "text": "Yahweh’s glory rose from the cherub and moved to the temple’s threshold. The cloud filled the temple, and the bright light of Yahweh’s glory filled the courtyard."
+     "text": "Yahweh’s glory rose from the cherub to the threshold of the house. The house filled with the cloud, and the courtyard was filled with the brightness of Yahweh’s glory."
     },
     {
      "v": 5,
-     "text": "The sound of the cherubim’s wings reached all the way to the outer courtyard. It sounded like El Shaddai{b} speaking."
+     "text": "The sound of the cherubim’s wings was heard as far as the outer courtyard, like the voice of El Shaddai when he speaks.{b}"
     },
     {
      "v": 6,
-     "text": "God ordered the man in linen, “Take fire from between the spinning wheels, from among the cherubim.” The man entered and took his place beside a wheel."
+     "text": "When he gave the man dressed in linen the command, “Take fire from among the wheelwork, from among the cherubim,” the man went in and stood beside a wheel."
     },
     {
      "v": 7,
-     "text": "One cherub stretched out a hand to the fire between them, scooped some up, and put it in the linen man’s hands. The man took it and went out."
+     "text": "The cherub reached its hand from among the cherubim to the fire that was between them. It took some and put it into the cupped hands of the man dressed in linen. The man took it and went out."
     },
     {
      "v": 8,
-     "text": "Under the cherubim’s wings I could see what looked like human hands."
+     "text": "Under the wings of the cherubim appeared the shape of a human hand."
     },
     {
      "v": 9,
-     "text": "Then I saw four wheels beside the cherubim, one next to each cherub. They sparkled like a golden-green gem."
+     "text": "I looked and saw four wheels beside the cherubim, one wheel beside one cherub and another beside another. The wheels shone like tarshish stone.{c}"
     },
     {
      "v": 10,
-     "text": "All four wheels looked the same, as if one wheel crossed through the middle of another."
+     "text": "All four had the same appearance, like a wheel within a wheel."
     },
     {
      "v": 11,
-     "text": "They could roll in any of the four directions. They did not need to turn. They went in the direction the front of the creature faced, and they never turned as they went."
+     "text": "They went in any of their four directions without turning as they moved. Wherever the head faced, they followed in that direction. They did not turn as they moved.{d}"
     },
     {
      "v": 12,
-     "text": "Eyes covered the cherubim’s entire bodies, including their backs, hands, and wings. The wheels were full of eyes all the way around, too, all four of them."
+     "text": "Their whole bodies, backs, hands, and wings, and the wheels belonging to all four, were covered with eyes all around."
     },
     {
      "v": 13,
-     "text": "I heard someone call the wheels “spinning wheels.”{c}"
+     "text": "As I listened, the wheels were called “the wheelwork.”{e}"
     },
     {
      "v": 14,
-     "text": "Each cherub had four faces. One was a cherub’s face. The next was a man’s. The third was a lion’s. The last was an eagle’s.{d}"
+     "text": "Each had four faces. The first was the face of a cherub, the second a human face, the third a lion’s face, and the fourth an eagle’s face.{f}"
     },
     {
      "v": 15,
-     "text": "The cherubim then lifted up. Here were the very beings I had seen beside the Chebar canal."
+     "text": "The cherubim rose. This was the living creature I had seen by the Chebar Canal.{g}"
     },
     {
      "v": 16,
-     "text": "Whenever a cherub moved, a wheel moved at its side. Whenever one opened its wings to leave the ground, the wheels never left it."
+     "text": "When the cherubim moved, the wheels moved beside them. When the cherubim lifted their wings to rise from the ground, the wheels did not turn away from beside them."
     },
     {
      "v": 17,
-     "text": "If a cherub halted, so did the wheels. If a cherub rose, the wheels rose with it, since the creature’s spirit lived in them."
+     "text": "When they stood still, the wheels stood still, and when they rose, the wheels rose with them, because the spirit of the living creature was in them."
     },
     {
      "v": 18,
-     "text": "Then Yahweh’s glory left the temple’s threshold and stopped over the cherubim."
+     "text": "Yahweh’s glory went out from over the threshold of the house and stood over the cherubim."
     },
     {
      "v": 19,
-     "text": "As I watched, the cherubim opened their wings and left the ground, and the wheels went up with them. At the east gate of Yahweh’s house they stopped, and the glory of Israel’s God hovered above."
+     "text": "The cherubim lifted their wings and rose from the ground as I watched them leave, the wheels beside them. They came to a standstill at the entrance of the east gate of Yahweh’s house, and the glory of the God of Israel was over them.{h}"
     },
     {
      "v": 20,
-     "text": "These were the creatures I had seen under Israel’s God by the Chebar canal. Now I knew they were cherubim."
+     "text": "This was the living creature I had seen beneath the God of Israel beside the Chebar Canal. I recognized that they were cherubim."
     },
     {
      "v": 21,
-     "text": "Each had four faces and four wings, with something like human hands under the wings."
+     "text": "Each one had four faces and four wings, and underneath their wings were forms like human hands."
     },
     {
      "v": 22,
-     "text": "Their faces matched the faces I had seen by the Chebar canal. Each went straight ahead."
+     "text": "Their faces were like the faces I had seen beside the Chebar Canal. It was their appearance, the creatures themselves. Each one went straight ahead, in the direction it faced."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "10:2",
-     "text": "The Hebrew word is galgal. It is also in verses 6 and 13."
+     "text": "Hebrew alternates between the singular ‘cherub’ and plural ‘cherubim.’ The term rendered ‘wheelwork’ differs from the ordinary word for an individual wheel, and is heard as its name in verse 13."
     },
     {
      "m": "b",
      "ref": "10:5",
-     "text": "El Shaddai is often translated “God Almighty.” The first meaning of Shaddai is uncertain."
+     "text": "The source says El Shaddai, retaining the title Shaddai heard in 1:24 and adding El (‘God’)."
     },
     {
      "m": "c",
-     "ref": "10:13",
-     "text": "The Hebrew word galgal suggests something that whirls or rolls."
+     "ref": "10:9",
+     "text": "Tarshish is a gemstone of uncertain identification, as in Ezekiel 1:16. No modern mineral is imposed."
     },
     {
      "m": "d",
+     "ref": "10:11",
+     "text": "‘The head’ is singular in the Hebrew. The vision does not say which head leads or explain how the movement works."
+    },
+    {
+     "m": "e",
+     "ref": "10:13",
+     "text": "The Hebrew says the wheels were called galgal, a word for wheelwork or a rolling wheel. Ezekiel hears the name without introducing a speaker."
+    },
+    {
+     "m": "f",
      "ref": "10:14",
-     "text": "Verse 14 is not found in the Greek. Compare 1:10, where an ox’s face takes the place of “the face of a cherub.”"
+     "text": "The WLC reads ‘face of the cherub’ as the first face. Ezekiel 1:10 separately names an ox in its list; this verse is not changed to match it."
+    },
+    {
+     "m": "g",
+     "ref": "10:15",
+     "text": "The Hebrew uses singular ‘living creature’ in verses 15 and 20 as the collective designation for the beings seen earlier. The plural cherubim is also retained."
+    },
+    {
+     "m": "h",
+     "ref": "10:19",
+     "text": "The Hebrew verb for stopping is singular and does not name its subject. The rendering takes the coordinated group to have stopped at the east entrance; the glory is separately said to be above them."
     }
    ],
    "subheads": {
