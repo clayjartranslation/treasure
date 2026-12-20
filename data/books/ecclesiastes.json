@@ -2,7 +2,42 @@
  "id": "ecclesiastes",
  "name": "Ecclesiastes",
  "division": "Old Testament",
- "sourceNote": "Written freshly, thought for thought, from the oldest Hebrew, Greek, and Aramaic witnesses (the Masoretic Text with the Dead Sea Scrolls, the Septuagint, and the Samaritan Pentateuch). © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Ecclesiastes reader 1–5: fresh thought-for-thought English from public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Eccl.xml. Raw SHA-256 2dfc858d19048f6479eca33b9fe781c2d7e9059e9ae3ab0b37b802d3afec02bb; Git blob 8e071f175b233629e75b227da78e407f8fdb2d69. All 102 source records map to stable numbered reader verses; WLC 4:17 opens reader chapter 5, followed by WLC 5:1–19. The source workflow for reader chapters 6–12 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "1:1–18",
+    "reader": "1:1–18",
+    "verseOffset": 0
+   },
+   {
+    "source": "2:1–26",
+    "reader": "2:1–26",
+    "verseOffset": 0
+   },
+   {
+    "source": "3:1–22",
+    "reader": "3:1–22",
+    "verseOffset": 0
+   },
+   {
+    "source": "4:1–16",
+    "reader": "4:1–16",
+    "verseOffset": 0
+   },
+   {
+    "source": "4:17",
+    "reader": "5:1",
+    "verseOffset": -16
+   },
+   {
+    "source": "5:1–19",
+    "reader": "5:2–20",
+    "verseOffset": 1
+   }
+  ]
+ },
  "chapters": [
   {
    "n": 1,
@@ -15,102 +50,112 @@
    "verses": [
     {
      "v": 1,
-     "text": "These are the words of Qoheleth,{a} the son of David{b} and king in Jerusalem."
+     "text": "These are the words of the Teacher, a son of David, king in Jerusalem.{a}"
     },
     {
      "v": 2,
-     "text": "“Breath of breaths,”{c} says Qoheleth.\n“Breath of breaths! It is all a breath.”"
+     "text": "Vapor upon vapor, says the Teacher,\nvapor upon vapor; it is all vapor.{b}"
     },
     {
      "v": 3,
-     "text": "What profit do people make from all their labor\nunder the sun?"
+     "text": "What does anyone gain from all the work\nthey wear themselves out doing under the sun?"
     },
     {
      "v": 4,
-     "text": "One group of people goes and another comes,\nbut the earth stays the same forever."
+     "text": "One generation goes, another comes,\nbut the earth stays where it is, age after age."
     },
     {
      "v": 5,
-     "text": "The sun rises, then it sets,\nthen it hurries back to the spot where it will rise again."
+     "text": "The sun comes up, the sun goes down,\nthen hurries back to the place where it rises."
     },
     {
      "v": 6,
-     "text": "The wind heads south,\nthen swings around to the north.\nRound and round it goes,\nand finally it comes back to its starting point."
+     "text": "The wind heads south, then swings north;\nround and round it goes,\ncoming back along its circuits."
     },
     {
      "v": 7,
-     "text": "Every river runs into the ocean,\nyet the ocean never gets full.\nThe water goes back\nto the source it flowed from, and flows again."
+     "text": "Every stream runs to the sea, but the sea never fills.\nThe streams keep flowing back toward the place they flow to.{c}"
     },
     {
      "v": 8,
-     "text": "Everything is tiring,\nmore than words can describe.\nThe eye is never done with seeing,\nand the ear is never full of hearing."
+     "text": "Everything is wearisome, beyond what anyone can put into words.\nThe eye never sees enough; the ear never hears enough.{d}"
     },
     {
      "v": 9,
-     "text": "What has happened will happen again.\nWhat has been done will be done again.\nNothing under the sun is really new."
+     "text": "What has happened will happen again;\nwhat has been done will be done again.\nThere is nothing new under the sun."
     },
     {
      "v": 10,
-     "text": "Can anyone point at something and say,\n“Look, here is something new!”?\nIt was around long before our day,\nback in earlier ages."
+     "text": "Is there anything someone can point to and say, “Look, this is new”?\nIt was already here in ages before us."
     },
     {
      "v": 11,
-     "text": "No one remembers the people of long ago,\nand people yet to be born\nwill not be remembered\nby those who live after them."
+     "text": "People from earlier times are not remembered,\nand those still to come will not be remembered either\nby the people who come after them.{e}"
     },
     {
      "v": 12,
-     "text": "I, Qoheleth, ruled Israel as king, living in Jerusalem."
+     "text": "I, the Teacher, was king over Israel in Jerusalem."
     },
     {
      "v": 13,
-     "text": "I decided to study and explore, using wisdom, everything people do on earth. God has given people a heavy job to keep them busy."
+     "text": "I put my mind to looking into all that happens under the heavens, using wisdom to examine it.\nWhat a hard occupation God has given human beings to keep them busy."
     },
     {
      "v": 14,
-     "text": "I observed every deed done under the sun. All of it is a breath, like trying to catch the wind.{d}"
+     "text": "I saw all the things done under the sun. Look at it all: vapor and chasing the wind.{f}"
     },
     {
      "v": 15,
-     "text": "A twisted thing cannot be made straight,\nand a shortage cannot be added up."
+     "text": "What is bent cannot be straightened;\nwhat is missing cannot be counted."
     },
     {
      "v": 16,
-     "text": "I thought to myself, “I have become greater than every ruler Jerusalem had before me. I have gathered more wisdom and knowledge than any of them.”"
+     "text": "I said to myself, “Look how much wisdom I have gained, more than anyone who ruled Jerusalem before me. I have seen wisdom and knowledge in abundance.”"
     },
     {
      "v": 17,
-     "text": "So I made up my mind to learn about wisdom, and also about madness and foolishness.{e} I found that this is like chasing the wind too."
+     "text": "I applied myself to understanding wisdom, and also to knowing madness and folly. I learned that this too is a pursuit of wind.{g}"
     },
     {
      "v": 18,
-     "text": "More wisdom brings more sadness,\nand more knowledge brings more pain."
+     "text": "For the more wisdom, the more vexation;\nto increase knowledge is to increase pain."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "1:1",
-     "text": "Hebrew Qoheleth. It comes from qahal, “assembly,” and is a feminine form. It means someone who speaks to a gathering, or maybe someone who collects sayings (12:9). It is usually translated “the Preacher” or “the Teacher.” The Greek title is Ekklesiastes."
+     "text": "Qohelet is rendered ‘Teacher’; it is associated with an assembly. The verse gives a Davidic royal description without naming Solomon."
     },
     {
      "m": "b",
-     "ref": "1:1",
-     "text": "David means “beloved.”"
+     "ref": "1:2",
+     "text": "Hevel literally evokes breath or vapor. It can suggest transience, frustration, or something elusive, rather than simply declaring everything worthless."
     },
     {
      "m": "c",
-     "ref": "1:2",
-     "text": "Hebrew hevel habalim. Hevel means “breath” or “vapor,” something real but short and hard to grab. Depending on the verse it can mean “fleeting,” “pointless,” or “absurd.” It is often translated “vanity.”"
+     "ref": "1:7",
+     "text": "The final clause describes the streams returning to flow; it does not explain by what route the water returns."
     },
     {
      "m": "d",
-     "ref": "1:14",
-     "text": "Or “feeding on wind” or “reaching for wind.” The Hebrew words reut ruach are uncertain. The same words appear in 2:11, 17, 26; 4:4, 6; and 6:9."
+     "ref": "1:8",
+     "text": "The Hebrew word rendered ‘everything’ can also be understood as ‘words’; the line describes weariness beyond expression."
     },
     {
      "m": "e",
+     "ref": "1:11",
+     "text": "‘Earlier ones’ and ‘later ones’ can refer to generations or to things that happened in their time."
+    },
+    {
+     "m": "f",
+     "ref": "1:14",
+     "text": "The Hebrew noun before ‘wind’ can suggest pursuit or tending. ‘Chasing the wind’ is retained where this form recurs."
+    },
+    {
+     "m": "g",
      "ref": "1:17",
-     "text": "The Septuagint says “parables and understanding” instead of “madness and foolishness.”"
+     "text": "This verse uses a related but different noun than the phrase in 1:14; compare 4:16."
     }
    ],
    "subheads": {
@@ -130,129 +175,129 @@
    "verses": [
     {
      "v": 1,
-     "text": "I told myself, “Come on, let me test you with fun. Enjoy yourself.” But that also turned out to be a breath."
+     "text": "I said to myself, “Come on, I’ll test you with pleasure. See what good it brings.” But look, that too was vapor."
     },
     {
      "v": 2,
-     "text": "I said that laughter was crazy, and I asked what good fun really does."
+     "text": "I said of laughter, “Madness!” And of pleasure, “What does it accomplish?”"
     },
     {
      "v": 3,
-     "text": "I wanted to lift my spirits with wine while my mind stayed steady with wisdom. I also tried foolishness, hoping to learn what is worth doing during the short lives people spend under heaven."
+     "text": "I explored how to indulge my body with wine, while still letting wisdom guide my mind, and how to take hold of folly. I wanted to see what is good for people to do under the heavens in the few days they live."
     },
     {
      "v": 4,
-     "text": "I started large projects. I put up houses for myself and planted vineyards for myself."
+     "text": "I undertook great projects. I built houses and planted vineyards for myself."
     },
     {
      "v": 5,
-     "text": "I made gardens and parks{a} and filled them with every kind of fruit tree."
+     "text": "I made gardens and orchards for myself and planted them with every kind of fruit tree."
     },
     {
      "v": 6,
-     "text": "I dug pools to water the groves of young trees."
+     "text": "I made pools of water to irrigate a grove of growing trees."
     },
     {
      "v": 7,
-     "text": "I bought servants, men and women, and others were born in my house. I also owned more cattle and sheep than anyone before me in Jerusalem."
+     "text": "I bought men and women as slaves, and I had others born into my household. My herds and flocks were larger than those of anyone in Jerusalem before me."
     },
     {
      "v": 8,
-     "text": "I stacked up silver and gold for myself, treasure from kings and countries. I hired men and women singers. I also had what people love most, many wives and women to enjoy.{b}"
+     "text": "I gathered silver and gold, treasures from kings and provinces. I acquired male and female singers and the delights of humankind, a concubine, and many more.{a}"
     },
     {
      "v": 9,
-     "text": "So I became greater than everyone in Jerusalem before me, and my wisdom stayed with me."
+     "text": "I grew greater and surpassed everyone in Jerusalem before me. All the while, my wisdom stayed with me."
     },
     {
      "v": 10,
-     "text": "Anything my eyes wanted, I gave them. I held back no pleasure from my heart. My heart took joy in all my work, and that was the pay I received for it all."
+     "text": "Whatever my eyes asked for, I withheld nothing from them. I held my heart back from no pleasure. My heart took delight in all my labor, and that was my share from all my labor."
     },
     {
      "v": 11,
-     "text": "Then I looked at everything my hands had made and all the work it had taken. It was all a breath, like chasing wind. Nothing was gained under the sun."
+     "text": "But I turned to look at everything my hands had done and all the work I had poured into it. Look at it all: vapor and chasing the wind. There was no lasting gain under the sun."
     },
     {
      "v": 12,
-     "text": "Next I turned to compare wisdom with madness and foolishness. What can the person who follows a king do? Only what has been done already.{c}"
+     "text": "Then I turned to look at wisdom, madness, and folly. What can the person who comes after the king do? Only what has already been done.{b}"
     },
     {
      "v": 13,
-     "text": "I saw that wisdom does more good than foolishness, in the way that light does more good than darkness."
+     "text": "I saw that wisdom has an advantage over folly, just as light has an advantage over darkness."
     },
     {
      "v": 14,
-     "text": "A wise person has eyes in his head,\nwhile a fool stumbles around in the dark.\nStill, I learned that the same end comes to both of them."
+     "text": "The wise keep their eyes open,\nbut fools walk in the dark.\nYet I knew that one fate comes to them all."
     },
     {
      "v": 15,
-     "text": "So I thought, “The fool’s fate will come to me as well. Then why have I worked so hard at being wise?” I decided that this was also a breath."
+     "text": "I said to myself, “The fate that meets a fool will meet me too. Why, then, did I become so wise?” And I said to myself that this too was vapor."
     },
     {
      "v": 16,
-     "text": "Wise people and fools alike will soon be forgotten. In the days ahead, both will be long gone. The wise die just like the foolish!"
+     "text": "Neither the wise nor the fool will be remembered forever. In the days to come they will all have been forgotten. How can the wise die just like the fool?"
     },
     {
      "v": 17,
-     "text": "So I came to hate life. What people do under the sun felt like a heavy, bad load. It is all a breath, like chasing wind."
+     "text": "I came to hate life, because what goes on under the sun weighed on me. It was all vapor and chasing the wind."
     },
     {
      "v": 18,
-     "text": "I hated every bit of the labor I had done under the sun, because it will all go to the person who comes after me."
+     "text": "I came to hate all the work I had labored over under the sun. I would have to leave it to the one who came after me."
     },
     {
      "v": 19,
-     "text": "Who knows if that person will be wise or foolish? Yet he will control everything I worked for and gained with my wisdom under the sun. This is a breath too."
+     "text": "Who knows whether that person will be wise or foolish? Yet they will control all I worked for and all I applied my wisdom to under the sun. This too is vapor."
     },
     {
      "v": 20,
-     "text": "So I gave up and sank into despair over every effort I had made under the sun."
+     "text": "So I turned to despair over all the work I had labored over under the sun."
     },
     {
      "v": 21,
-     "text": "A person may work with wisdom, knowledge, and skill, and then have to hand it all over to someone who did not work for it. That is a breath too, and a terrible wrong."
+     "text": "Someone may work with wisdom, knowledge, and skill, then hand over their share to someone who did none of the work. This too is vapor, and a great wrong."
     },
     {
      "v": 22,
-     "text": "What do people gain from their labor and from the worry in their hearts as they toil under the sun?"
+     "text": "What does anyone get from all the work and anxiety of mind that go into their labor under the sun?"
     },
     {
      "v": 23,
-     "text": "All their days are filled with pain, and their work is full of stress. Even at night their minds cannot rest. This is a breath too."
+     "text": "Every day brings pain, and their occupation brings vexation. Even at night their mind cannot rest. This too is vapor."
     },
     {
      "v": 24,
-     "text": "The best thing a person can do is eat, drink, and find enjoyment in his work. I saw that even this comes from God’s hand."
+     "text": "There is no good for people other than to eat, drink, and find some good in their work. I saw that even this comes from God’s hand.{c}"
     },
     {
      "v": 25,
-     "text": "Who can eat well or enjoy anything without him?{d}"
+     "text": "For who can eat, and who can take delight, apart from me?{d}"
     },
     {
      "v": 26,
-     "text": "Anyone who pleases God receives wisdom, knowledge, and joy from him. The sinner, though, is handed the job of gathering and storing up, so it can go to someone who pleases God. That is also a breath, like chasing wind."
+     "text": "To the person who pleases him, God gives wisdom, knowledge, and joy. To the one who does wrong he gives the task of gathering and accumulating, only to pass it on to whoever pleases God. This too is vapor and chasing the wind."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "2:5",
-     "text": "Hebrew pardesim, a Persian word for walled parks or orchards. The English word “paradise” comes from it."
+     "ref": "2:8",
+     "text": "The rare pair shiddah and shiddot is uncertain. ‘A concubine, and many more’ follows one contextual reading; the exact kind of delight cannot be established from the word alone."
     },
     {
      "m": "b",
-     "ref": "2:8",
-     "text": "Hebrew shiddah weshiddoth. This odd phrase appears only here. It is often taken to mean “many concubines.” The Septuagint says “a butler and women who serve wine.”"
+     "ref": "2:12",
+     "text": "The Hebrew leaves the king’s successor question compressed. It can be read as asking what a successor could do that has not already been done."
     },
     {
      "m": "c",
-     "ref": "2:12",
-     "text": "The second half of this verse is hard to read in Hebrew. Literally it says, “What is the man who will come after the king? What they have already done.”"
+     "ref": "2:24",
+     "text": "The opening Hebrew is unusually compressed; the rendering takes the following eating, drinking, and enjoying work as the good available, rather than as a denial of all good."
     },
     {
      "m": "d",
      "ref": "2:25",
-     "text": "This follows the Septuagint and some other old copies. The Hebrew text says “without me.” The word “enjoy” may also mean “worry” or “feel.”"
+     "text": "WLC reads ‘apart from me’ in the Teacher’s first person, not ‘apart from him.’ The second verb is rare in this sense and is taken here as experiencing delight."
     }
    ],
    "subheads": {
@@ -272,31 +317,31 @@
    "verses": [
     {
      "v": 1,
-     "text": "Everything has its own set time.\nEvery activity on earth has its season:"
+     "text": "For everything there is a season,\nand for every undertaking under the heavens there is a time:"
     },
     {
      "v": 2,
-     "text": "a time to be born and a time to die,\na time to plant and a time to dig up the plants,"
+     "text": "a time to give birth and a time to die,\na time to plant and a time to pull up what was planted,"
     },
     {
      "v": 3,
-     "text": "There is a time for killing and a time for healing.\nThere is a time for pulling down and a time for putting up."
+     "text": "a time to kill and a time to heal,\na time to break down and a time to build,"
     },
     {
      "v": 4,
-     "text": "There is a time for crying and a time for laughing.\nThere is a time for grieving and a time for dancing."
+     "text": "a time to weep and a time to laugh,\na time to mourn and a time to dance,"
     },
     {
      "v": 5,
-     "text": "a time to scatter stones and a time to pile them up,{a}\na time to hug and a time to pull away,"
+     "text": "a time to scatter stones and a time to gather stones,\na time to embrace and a time to hold back from embracing,{a}"
     },
     {
      "v": 6,
-     "text": "There is a time for looking and a time for giving up.\nThere is a time for saving and a time for tossing out."
+     "text": "a time to look for things and a time to let them go,\na time to keep and a time to throw away,"
     },
     {
      "v": 7,
-     "text": "There is a time for ripping cloth and a time for sewing it.\nThere is a time for silence and a time for speaking."
+     "text": "a time to tear and a time to sew,\na time to keep quiet and a time to speak,"
     },
     {
      "v": 8,
@@ -304,96 +349,86 @@
     },
     {
      "v": 9,
-     "text": "What does a worker get from all his effort?"
+     "text": "What does a worker gain from all that labor?"
     },
     {
      "v": 10,
-     "text": "I have seen the job God gave people to keep them busy."
+     "text": "I have seen the occupation God has given human beings to keep them busy."
     },
     {
      "v": 11,
-     "text": "God made everything fit well in its time. He also put a sense of forever{b} in human minds. Even so, no one can fully understand what God does from start to finish."
+     "text": "He made everything fitting for its time. He also gave them a sense of eternity, yet no one can discover what God has done from beginning to end.{b}"
     },
     {
      "v": 12,
-     "text": "I know that people can do nothing better than be glad and do good{c} through all their lives."
+     "text": "I know that there is nothing better for them than to rejoice and do good while they live.{c}"
     },
     {
      "v": 13,
-     "text": "Everyone should also eat, drink, and enjoy the results of their work. That is a gift from God."
+     "text": "Whenever people eat and drink and find good in all their hard work, that is God’s gift."
     },
     {
      "v": 14,
-     "text": "I know that everything God does will last for all time. You cannot add a thing to it or subtract a thing from it. God made it so, so that people would respect him."
+     "text": "I know that everything God does will endure. There is nothing to add to it and nothing to take away. God has done it so people will stand in awe of him."
     },
     {
      "v": 15,
-     "text": "What exists now has existed before,\nand what will exist has been before,\nand God goes looking for what has been chased away.{d}"
+     "text": "What is, already was; what is to be, already has been.\nAnd God seeks what has been driven away.{d}"
     },
     {
      "v": 16,
-     "text": "I also noticed something else under the sun. In the place of justice stood evil, and in the place of fairness stood evil."
+     "text": "I saw something else under the sun:\nin the place for justice there was wrongdoing,\nand in the place for righteousness there was wrongdoing."
     },
     {
      "v": 17,
-     "text": "I told myself, “God will judge good people and wicked people, because every matter and every action has its time.”{e}"
+     "text": "I said to myself, “God will judge the righteous and the wicked alike, for there is a time for every undertaking and for every deed.”"
     },
     {
      "v": 18,
-     "text": "About people, I told myself, “God is testing them to show them they are only animals.”"
+     "text": "I said to myself about human beings, “God is testing them so they can see for themselves that they are animals.”"
     },
     {
      "v": 19,
-     "text": "People and animals meet the same end. One dies the way the other dies. All of them have the same breath.{f} People are not better off than animals, because it is all a breath."
+     "text": "One fate meets human beings and animals alike. As the one dies, so does the other. All have the same breath. Human beings have no advantage over the animals, for everything is vapor."
     },
     {
      "v": 20,
-     "text": "Everything goes to the same place. All came from dust, and all go back to dust."
+     "text": "All go to the same place;\nall came from dust and all return to dust."
     },
     {
      "v": 21,
-     "text": "Who knows if the human spirit rises upward while an animal’s spirit sinks down into the earth?{g}"
+     "text": "Who knows whether the human spirit rises upward and the spirit of an animal goes down into the earth?{e}"
     },
     {
      "v": 22,
-     "text": "So I concluded that nothing is better for a person than enjoying his work, since that is what he is given. Who can show him what will happen after he is gone?"
+     "text": "So I saw nothing better than for people to find joy in what they do, for that is their share. Who can bring them to see what will happen after they are gone?"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "3:5",
-     "text": "This pair is uncertain. It may mean clearing a field and building a wall, or it may be a polite way of speaking about married life, as the next line suggests."
+     "text": "The poem names stones without saying whether the action is agricultural, military, or something else."
     },
     {
      "m": "b",
      "ref": "3:11",
-     "text": "Hebrew haolam. It can also mean “a sense of the ages,” or, with different vowels, “ignorance.”"
+     "text": "The Hebrew word rendered ‘eternity’ can refer to a long stretch of time or the whole span of time. The verse sets this awareness beside the limit on human understanding."
     },
     {
      "m": "c",
      "ref": "3:12",
-     "text": "Or “to enjoy themselves.”"
+     "text": "‘Do good’ can be heard as doing good deeds or as faring well and enjoying what is good."
     },
     {
      "m": "d",
      "ref": "3:15",
-     "text": "Or “what has passed.” Literally “what is chased.”"
+     "text": "The closing phrase is literally ‘God seeks what is pursued.’ It may refer to what has passed or been driven away, or to someone being pursued. The rendering leaves the object open."
     },
     {
      "m": "e",
-     "ref": "3:17",
-     "text": "The Hebrew word “there” is unexpected. Some read “he has set a time,” by changing the vowels slightly."
-    },
-    {
-     "m": "f",
-     "ref": "3:19",
-     "text": "Hebrew ruach, “breath” or “spirit.” It is a different word from hevel."
-    },
-    {
-     "m": "g",
      "ref": "3:21",
-     "text": "This follows the Septuagint and some other old copies. The vowels in the Hebrew text read, “Who knows if the spirit of people goes upward?”"
+     "text": "Breath and spirit translate the same Hebrew word used in verse 19. The verse asks a question rather than supplying the answer."
     }
    ],
    "subheads": {
@@ -413,79 +448,84 @@
    "verses": [
     {
      "v": 1,
-     "text": "Again I looked at all the cruelty done under the sun. I saw the tears of people who were hurt, and no one comforted them. Their attackers had power, and no one comforted the victims."
+     "text": "I looked again and saw all the oppression taking place under the sun. There were the tears of the oppressed, and no one to comfort them. Power was in the hands of their oppressors, and no one came to comfort them."
     },
     {
      "v": 2,
-     "text": "So I decided that the dead, who died long ago, are better off than the living, who are still alive."
+     "text": "I counted those who had already died more fortunate than those still alive."
     },
     {
      "v": 3,
-     "text": "Better off than both is the person who has never been born. He has not seen the evil done under the sun."
+     "text": "Better off than either is the one who has not yet come to be, who has never seen the evil done under the sun."
     },
     {
      "v": 4,
-     "text": "I also saw that all hard work and skill come from people competing with each other. That is a breath too, like chasing wind."
+     "text": "I saw that all the labor and skill behind what people accomplish come from rivalry between neighbors. This too is vapor and chasing the wind."
     },
     {
      "v": 5,
-     "text": "The fool sits with folded hands\nand ruins himself."
+     "text": "A fool folds his hands\nand eats his own flesh away.{a}"
     },
     {
      "v": 6,
-     "text": "One hand full of calm\nis better than two hands full of labor and wind-chasing."
+     "text": "Better one palm filled with rest\nthan two fists full of hard work and chasing the wind."
     },
     {
      "v": 7,
-     "text": "I saw another breath under the sun:"
+     "text": "I looked again and saw another kind of vapor under the sun."
     },
     {
      "v": 8,
-     "text": "A man may be completely alone, with no partner, no son and no brother. Still, he works nonstop, and his eyes are never satisfied with money. He asks, “Who am I working for? Why do I deny myself good things?” This is also a breath, a miserable job."
+     "text": "Here is someone all alone, without a second person, with no son or brother. There is no end to his work, yet his eyes never have enough wealth. “For whom am I working and denying myself any good?” This too is vapor and a miserable occupation."
     },
     {
      "v": 9,
-     "text": "Two people are better off than one,\nbecause they get more for their work together."
+     "text": "Two are better off than one: together they get a good return for their labor."
     },
     {
      "v": 10,
-     "text": "If one trips, the other can pull him to his feet.\nBut how sad for the one who trips with nobody to lift him!"
+     "text": "If they fall, one can get the other back on his feet. But pity the one who falls with no one else to help him up."
     },
     {
      "v": 11,
-     "text": "Also, when two lie down together, they stay warm.\nHow can one person alone get warm?"
+     "text": "If two lie down together, they can keep warm, but how does one keep warm alone?"
     },
     {
      "v": 12,
-     "text": "One person alone may be beaten, but two can stand up to an attacker.\nA rope with three strands does not snap quickly."
+     "text": "If one is overpowered, two can stand against the attacker.\nA cord with three strands is not quickly snapped."
     },
     {
      "v": 13,
-     "text": "A poor but wise young person is better than an old, foolish king who will not take advice any more."
+     "text": "A poor young person with wisdom is better than an old, foolish king who no longer knows how to heed a warning."
     },
     {
      "v": 14,
-     "text": "The young man rose from a prison cell to the throne, though he had been born poor in that kingdom.{a}"
+     "text": "For the young man came out of prison to become king, though he was born poor in the kingdom.{b}"
     },
     {
      "v": 15,
-     "text": "I saw all the living people who walk under the sun rush to follow the young man, the second one, who took the king’s place."
+     "text": "I saw all the living who walk under the sun rally around that second young man, who would take the other’s place.{c}"
     },
     {
      "v": 16,
-     "text": "There was no end to the crowds he led,{b} yet those who come later will not like him either. This is a breath too, like chasing wind."
+     "text": "The people he led seemed without end. But those who came later would find no joy in him. This too is vapor and a pursuit of wind."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "4:14",
-     "text": "The Hebrew of verses 13–16 is vague. It is not always clear who “he” is."
+     "ref": "4:5",
+     "text": "The Hebrew uses the image ‘eats his own flesh,’ portraying the self-consuming result of folding one’s hands."
     },
     {
      "m": "b",
-     "ref": "4:16",
-     "text": "Or “all who went before them.” Literally “all who were before them.”"
+     "ref": "4:14",
+     "text": "The Hebrew says ‘in his kingdom’ without settling whose reign or realm is meant; it may refer to the old king or the young man."
+    },
+    {
+     "m": "c",
+     "ref": "4:15",
+     "text": "The Hebrew explicitly calls the young man ‘the second’; how he relates to the other young man and the old king is uncertain."
     }
    ],
    "subheads": {
@@ -506,125 +546,115 @@
    "verses": [
     {
      "v": 1,
-     "text": "Be careful where you walk{a} when you go to God’s house. Going to listen is better than the gift of fools, who do not know they are doing wrong.{b}"
+     "text": "Watch your step when you go to the house of God. Draw near to listen, rather than offering the sort of sacrifice fools bring. They do not realize that they are doing wrong.{a}"
     },
     {
      "v": 2,
-     "text": "Do not be quick to open your mouth.\nDo not hurry to say anything in front of God.\nHe lives in heaven, while you live on the ground,\nso keep your words few."
+     "text": "Do not be rash with your mouth or let your mind rush to utter words before God.\nGod is in heaven, and you are on earth, so keep your words few."
     },
     {
      "v": 3,
-     "text": "A dream comes from lots of activity,\nand a fool’s talk comes from lots of words."
+     "text": "A dream comes with much preoccupation;\na fool’s voice comes with many words."
     },
     {
      "v": 4,
-     "text": "If you make a vow to God, do not put off keeping it. He has no joy in fools. Do what you promised."
+     "text": "When you make a vow to God, do not delay carrying it out. He takes no pleasure in fools. Fulfill what you vowed."
     },
     {
      "v": 5,
-     "text": "Making no promise at all is better than making one and breaking it."
+     "text": "Better to make no vow than to make one and not fulfill it."
     },
     {
      "v": 6,
-     "text": "Do not let what you say drag you{c} into sin. Do not tell the temple messenger{d} it was a mistake. Why make God angry at your words and let him wreck all you have worked for?"
+     "text": "Do not let your mouth lead you into sin. Do not say in front of the messenger, “It was a mistake.” Why should God take offense at your words and ruin what your hands have made?{b}"
     },
     {
      "v": 7,
-     "text": "Many dreams and many words bring only breaths.{e} So respect God."
+     "text": "With many dreams come vapors and a multitude of words. As for you, fear God.{c}"
     },
     {
      "v": 8,
-     "text": "If you see poor people mistreated in a district, and justice and fairness pushed aside, do not be shocked. One official is watched by a higher one, and others are over them."
+     "text": "If you see poor people oppressed and justice and righteousness stolen in a province, do not be astonished at what is happening. One high official watches over another, and higher ones are over them both.{d}"
     },
     {
      "v": 9,
-     "text": "But the produce of the land belongs to everyone. Even a king depends on the farm fields.{f}"
+     "text": "The yield of the land is to everyone’s advantage; even a king depends on cultivated fields.{e}"
     },
     {
      "v": 10,
-     "text": "Anyone who loves silver will never have enough silver.\nAnyone who loves wealth will never have enough income.\nThis is a breath too."
+     "text": "Anyone who loves silver never has enough silver.\nAnyone who loves abundance never has enough income.\nThis too is vapor."
     },
     {
      "v": 11,
-     "text": "When goods multiply,\nthe people who use them multiply too.\nWhat does the owner get out of it\nexcept to look at it all?"
+     "text": "When goods increase, so do those who consume them.\nWhat benefit does an owner receive besides being able to look at them?"
     },
     {
      "v": 12,
-     "text": "A worker sleeps sweetly,\nwhether he has eaten little or much.\nBut a rich person’s full stomach\nwill not let him sleep."
+     "text": "A worker sleeps sweetly whether he eats little or much,\nbut a rich person’s fullness will not let him sleep."
     },
     {
      "v": 13,
-     "text": "I have seen a painful wrong under the sun: wealth stored up by its owner, to his own harm."
+     "text": "Here is a grievous wrong I have seen under the sun: wealth hoarded by its owner to his own harm."
     },
     {
      "v": 14,
-     "text": "That wealth is lost in a bad business deal, and when he has a child, he has nothing to give.{g}"
+     "text": "That wealth is lost in some unfortunate venture; then he fathers a son and has nothing in hand."
     },
     {
      "v": 15,
-     "text": "He came naked from his mother’s womb, and he will go back naked, just as he came. He cannot carry away a single thing from his work."
+     "text": "A person comes naked from the mother’s womb and will leave just as naked. They will carry away nothing from their labor in their hands."
     },
     {
      "v": 16,
-     "text": "This is a painful wrong too: he leaves exactly as he came. What does he get for working for the wind?"
+     "text": "This too is a grievous wrong: exactly as a person came, so they will leave. What gain is there in laboring for the wind?"
     },
     {
      "v": 17,
-     "text": "All his days he eats in the dark, with much frustration, illness, and anger.{h}"
+     "text": "All their days they eat in darkness, with great vexation, sickness, and anger."
     },
     {
      "v": 18,
-     "text": "Here is what I have seen to be good and right: a person should eat, drink, and enjoy the results of his work under the sun during the limited days God gives him, because that is his share."
+     "text": "Here is what I have seen to be good and fitting: eat, drink, and find good in all your labor under the sun during the few days of life God gives you. That is your share."
     },
     {
      "v": 19,
-     "text": "Also, when God gives anyone riches and property, and lets him enjoy them, accept his share, and be happy in his work, that is a gift from God."
+     "text": "When God gives anyone wealth and possessions and the ability to use them, to take their share and rejoice in their work, that is God’s gift."
     },
     {
      "v": 20,
-     "text": "He will not spend much time thinking about the days of his life, because God keeps him busy with joy in his heart."
+     "text": "Such a person will not dwell much on the days of their life, because God keeps them occupied with joy in their heart.{f}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "5:1",
-     "text": "In Hebrew this verse is numbered 4:17, and verses 2–20 are numbered 5:1–19. The written Hebrew text says “your feet.”"
+     "text": "Stable reader 5:1 is WLC 4:17; reader 5:2–20 is WLC 5:1–19. The WLC reading tradition has a singular ‘foot’ against the written plural ‘feet’; ‘watch your step’ preserves the image."
     },
     {
      "m": "b",
-     "ref": "5:1",
-     "text": "Or “because they do not know how to do anything but wrong.”"
+     "ref": "5:6",
+     "text": "The Hebrew calls this figure ‘the messenger.’ The identity is not specified; an officiant connected with the vow is possible."
     },
     {
      "m": "c",
-     "ref": "5:6",
-     "text": "Literally “your flesh.”"
+     "ref": "5:7",
+     "text": "The Hebrew joins many dreams, vapors, and words in a compressed phrase, then turns to the instruction to fear God."
     },
     {
      "m": "d",
-     "ref": "5:6",
-     "text": "This was probably a temple official or priest. The Septuagint says “before God.”"
+     "ref": "5:8",
+     "text": "‘Watches over’ may suggest oversight, mutual protection, or both. The verse does not name the officials."
     },
     {
      "m": "e",
-     "ref": "5:7",
-     "text": "Or “For in many dreams and many words there are breaths.” The Hebrew is uncertain."
+     "ref": "5:9",
+     "text": "This Hebrew line is difficult. It can be taken as the king depending on cultivated land or as a benefit of a king who serves cultivated land."
     },
     {
      "m": "f",
-     "ref": "5:9",
-     "text": "The Hebrew of this verse is hard to read."
-    },
-    {
-     "m": "g",
-     "ref": "5:14",
-     "text": "Hebrew verses 13–17 (English 14–18) are partly kept in 4QQoh-a, the oldest known copy of Ecclesiastes (about 175–150 BC)."
-    },
-    {
-     "m": "h",
-     "ref": "5:17",
-     "text": "The Septuagint says “and mourning” instead of “he eats,” a Hebrew word that looks much like it."
+     "ref": "5:20",
+     "text": "The last verb is understood here as God keeping the person occupied; the wording can also suggest God answering with joy."
     }
    ],
    "subheads": {
