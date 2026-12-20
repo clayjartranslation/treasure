@@ -2,7 +2,7 @@
  "id": "isaiah",
  "name": "Isaiah",
  "division": "Old Testament",
- "sourceNote": "Isaiah reader 1–35: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 676 source records map to stable numbered reader verses. WLC 8:23 maps to reader 9:1 and WLC 9:1–20 maps to reader 9:2–21; other verses are direct. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. Isaiah 13:1, 14:28, and 15:1 retain their numbered pronouncement superscriptions. Isaiah 17:1 and 19:1 retain their numbered pronouncements. Isaiah 30:6 retains its numbered pronouncement. The source workflow for reader chapters 36–66 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Isaiah reader 1–40: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 797 source records map to stable numbered reader verses. WLC 8:23 maps to reader 9:1 and WLC 9:1–20 maps to reader 9:2–21; other verses are direct. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. Isaiah 13:1, 14:28, and 15:1 retain their numbered pronouncement superscriptions. Isaiah 17:1 and 19:1 retain their numbered pronouncements. Isaiah 30:6 retains its numbered pronouncement. Isaiah 38:9 retains the numbered superscription for Hezekiah’s poem. Isaiah 36–39 follows this source’s wording and sequence where the parallel account in 2 Kings differs. The source workflow for reader chapters 41–66 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -184,6 +184,31 @@
    {
     "source": "35:1–10",
     "reader": "35:1–10",
+    "verseOffset": 0
+   },
+   {
+    "source": "36:1–22",
+    "reader": "36:1–22",
+    "verseOffset": 0
+   },
+   {
+    "source": "37:1–38",
+    "reader": "37:1–38",
+    "verseOffset": 0
+   },
+   {
+    "source": "38:1–22",
+    "reader": "38:1–22",
+    "verseOffset": 0
+   },
+   {
+    "source": "39:1–8",
+    "reader": "39:1–8",
+    "verseOffset": 0
+   },
+   {
+    "source": "40:1–31",
+    "reader": "40:1–31",
     "verseOffset": 0
    }
   ]
@@ -4327,128 +4352,113 @@
    "verses": [
     {
      "v": 1,
-     "text": "In King Hezekiah’s fourteenth year, Sennacherib king of Assyria attacked every walled city in Judah and captured them.{a}"
+     "text": "In King Hezekiah’s fourteenth year, Sennacherib king of Assyria marched against all Judah’s fortified cities and captured them."
     },
     {
      "v": 2,
-     "text": "The Assyrian king sent his chief officer, called the Rabshakeh, from Lachish to King Hezekiah in Jerusalem, with a large army. The officer stopped at the water channel from the upper pool, beside the road to the Washer’s Field.{b}"
+     "text": "The Assyrian king sent the Rabshakeh with a large force from Lachish to King Hezekiah at Jerusalem. The Rabshakeh took his stand beside the channel of the Upper Pool, on the road to the Launderer’s Field.{a}"
     },
     {
      "v": 3,
-     "text": "Eliakim son of Hilkiah, who ran the palace, went out to meet him. Shebna the secretary and Joah son of Asaph, the record keeper, went with him.{c}"
+     "text": "Eliakim son of Hilkiah, the palace administrator, went out to him with Shebna the secretary and Joah son of Asaph, the recorder."
     },
     {
      "v": 4,
-     "text": "The Rabshakeh told them, “Give Hezekiah this message from the great king, the king of Assyria: What is this confidence you are leaning on?"
+     "text": "The Rabshakeh told them, “Give Hezekiah this message from the great king, the king of Assyria: ‘What makes you so confident?"
     },
     {
      "v": 5,
-     "text": "You say you have a plan and the strength to fight, but those are only empty words. Who are you counting on, that you dared to rebel against me?{d}"
+     "text": "I say that plans and strength for war are nothing but words on your lips. Who are you counting on, now that you have rebelled against me?{b}"
     },
     {
      "v": 6,
-     "text": "Look, you are counting on Egypt, a snapped reed. If a man leans on it, it jabs into his hand and pierces it. Pharaoh king of Egypt does the same to everyone who trusts him."
+     "text": "Look! What you trust in is Egypt, that broken reed of a walking stick. It pierces the hand of anyone who leans on it. That is what Pharaoh king of Egypt is like for everyone who trusts him."
     },
     {
      "v": 7,
-     "text": "Or maybe you will tell me, ‘We trust in Yahweh our God.’ But is he not the one whose hilltop shrines and altars Hezekiah tore down? Did Hezekiah not tell Judah and Jerusalem, ‘You must worship at this one altar’?"
+     "text": "But perhaps you’ll say to me, “We trust in Yahweh our God.” Isn’t he the one whose high places and altars Hezekiah removed when he told Judah and Jerusalem, “Bow down before this altar”?"
     },
     {
      "v": 8,
-     "text": "Come now, strike a bargain with my master the king of Assyria. I will give you two thousand horses if you can supply enough riders to sit on them."
+     "text": "Come, then, make a wager with my master, the king of Assyria. I will give you two thousand horses if you can find riders to mount them."
     },
     {
      "v": 9,
-     "text": "You could not beat back even one of the lowest officers in my master’s army. Yet you trust Egypt for chariots and riders."
+     "text": "How could you turn away even one governor, one of my master’s least important servants, when you’re counting on Egypt for chariots and horsemen?"
     },
     {
      "v": 10,
-     "text": "And do you think I came up against this land to wreck it without Yahweh? Yahweh himself told me, ‘March on this land and wipe it out.’”"
+     "text": "Do you suppose I came up to ruin this land without Yahweh? Yahweh told me, “Go up against this land and ruin it.”’”"
     },
     {
      "v": 11,
-     "text": "Eliakim, Shebna, and Joah said to the chief officer, “Please talk to us in Aramaic. We understand it. Do not speak in the language of Judah, because the people on the wall can hear you.”{e}"
+     "text": "Eliakim, Shebna and Joah said to the Rabshakeh, “Please speak to your servants in Aramaic. We understand it. Don’t speak to us in Judean where the people on the wall can hear.”{c}"
     },
     {
      "v": 12,
-     "text": "The Rabshakeh answered, “Did my master send me to say these things only to your master and you? Did he not send me to the men sitting on the wall, who will eat their own dung and drink their own urine with you?”"
+     "text": "The Rabshakeh answered, “Did my master send me to give this message only to you and your master? Isn’t it also for the people sitting on the wall, who will eat their own waste and drink their own urine along with you?”"
     },
     {
      "v": 13,
-     "text": "Then the officer stood and shouted in the language of Judah, “Listen to what the great king, the king of Assyria, says!"
+     "text": "Then the Rabshakeh stood and shouted in Judean, “Hear the words of the great king, the king of Assyria!"
     },
     {
      "v": 14,
-     "text": "This is what the king says: Do not let Hezekiah fool you. He cannot save you."
+     "text": "This is the king’s message: ‘Do not let Hezekiah deceive you. He cannot rescue you."
     },
     {
      "v": 15,
-     "text": "Do not let Hezekiah talk you into trusting Yahweh when he says, ‘Yahweh will surely save us. The king of Assyria will not take this city.’"
+     "text": "Do not let Hezekiah persuade you to trust Yahweh by saying, “Yahweh will certainly save us; this city will never fall into the hands of the Assyrian king.”"
     },
     {
      "v": 16,
-     "text": "Do not listen to Hezekiah. Here is the Assyrian king’s offer: ‘Come to terms with me and surrender. Then every one of you will have grapes from his own vine, figs from his own tree, and water from his own well,{f}"
+     "text": "Do not listen to Hezekiah. The king of Assyria says, “Make peace with me and come out to me. Then each of you can eat from your own vine and fig tree and drink water from your own cistern,"
     },
     {
      "v": 17,
-     "text": "until I come and take you to a land like your own, a land of grain and new wine, of bread and vineyards."
+     "text": "until I come and take you to a land like your own, a land of grain and new wine, a land of bread and vineyards.”{d}"
     },
     {
      "v": 18,
-     "text": "Make sure Hezekiah does not mislead you with his claim, “Yahweh will rescue us.” Has any god of any nation rescued his land from the king of Assyria?"
+     "text": "Do not let Hezekiah lure you on by saying, “Yahweh will save us.” Have any of the nations’ gods saved their lands from the power of the king of Assyria?"
     },
     {
      "v": 19,
-     "text": "Where are the gods of Hamath and Arpad? Where are the gods of Sepharvaim? Did they save Samaria from me?{g}"
+     "text": "Where are the gods of Hamath and Arpad? Where are the gods of Sepharvaim? Did they save Samaria from my hand?"
     },
     {
      "v": 20,
-     "text": "Which of the gods of all these lands saved their land from me? So how can Yahweh save Jerusalem from me?’”"
+     "text": "Which of all these lands’ gods ever rescued their land from me, that Yahweh should rescue Jerusalem from me?’”"
     },
     {
      "v": 21,
-     "text": "The people stayed silent and answered not a word, because the king had commanded, “Do not reply to him.”"
+     "text": "They stayed silent and did not answer him a word. The king had ordered, “Do not answer him.”"
     },
     {
      "v": 22,
-     "text": "Then Eliakim son of Hilkiah, who ran the palace, together with Shebna the secretary and Joah son of Asaph, the record keeper, came to Hezekiah with their clothes ripped open. They reported to him what the chief officer had said."
+     "text": "Eliakim son of Hilkiah, the palace administrator, Shebna the secretary and Joah son of Asaph, the recorder, came to Hezekiah with their clothes torn and told him what the Rabshakeh had said."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "36:1",
-     "text": "Hezekiah’s fourteenth year was about 701 BC. Sennacherib means “Sin (the moon god) has replaced the brothers.” Assyria was the great power of northern Mesopotamia. Compare 2 Kings 18:13-19:37."
+     "ref": "36:2",
+     "text": "Rabshakeh is an Assyrian office title, not a personal name. Unlike 2 Kings 18:17, Isaiah names only this official among those sent."
     },
     {
      "m": "b",
-     "ref": "36:2",
-     "text": "“Rabshakeh” is an Assyrian title meaning “chief officer” or “chief cupbearer.” Lachish was a strong city of Judah, southwest of Jerusalem. The Washer’s Field can also be “Fuller’s Field.” Compare 7:3."
+     "ref": "36:5",
+     "text": "The WLC Isaiah has first person “I say”; 2 Kings 18:20 addresses Hezekiah in the second person, “you say.”"
     },
     {
      "m": "c",
-     "ref": "36:3",
-     "text": "Eliakim means “God raises up.” Hilkiah means “my portion is Yahweh.” Shebna may be short for Shebaniah. Joah means “Yahweh is brother.” Asaph means “he gathers.”"
+     "ref": "36:11",
+     "text": "‘Judean’ denotes the language spoken in Judah, as distinct here from the Aramaic used in conversation between officials."
     },
     {
      "m": "d",
-     "ref": "36:5",
-     "text": "Or “mere words of the lips.”"
-    },
-    {
-     "m": "e",
-     "ref": "36:11",
-     "text": "Aramaic was the language used between nations then. “The language of Judah” is Hebrew."
-    },
-    {
-     "m": "f",
-     "ref": "36:16",
-     "text": "Hebrew “make a blessing with me,” which means to make a peace deal."
-    },
-    {
-     "m": "g",
-     "ref": "36:19",
-     "text": "Hamath and Arpad were Syrian cities. Sepharvaim was a city taken by Assyria (compare 2 Kings 17:24). Samaria was the capital of the northern kingdom of Israel."
+     "ref": "36:17",
+     "text": "The Isaiah list stops with bread and vineyards. The longer invitation in 2 Kings 18:32 adds other goods and an appeal."
     }
    ],
    "subheads": {
@@ -4470,59 +4480,59 @@
    "verses": [
     {
      "v": 1,
-     "text": "Hezekiah heard the report and ripped his robe. He wrapped himself in sackcloth and entered Yahweh’s house."
+     "text": "When King Hezekiah heard, he tore his clothes, wrapped himself in sackcloth and went into Yahweh’s house."
     },
     {
      "v": 2,
-     "text": "He also sent Eliakim the palace manager, Shebna the secretary, and the older priests, all dressed in sackcloth, to the prophet Isaiah son of Amoz."
+     "text": "He sent Eliakim the palace administrator, Shebna the secretary and the senior priests, all wearing sackcloth, to Isaiah son of Amoz, the prophet."
     },
     {
      "v": 3,
-     "text": "They said to him, “Hezekiah says: Today is a day of pain, correction, and shame. It is like a woman ready to give birth who has no strength left to push.{a}"
+     "text": "They told Isaiah, “Hezekiah says, ‘This is a day of distress, rebuke and disgrace. Children are ready to be born, but there is no strength to deliver them."
     },
     {
      "v": 4,
-     "text": "Perhaps Yahweh your God heard everything the Rabshakeh said. His boss, the Assyrian king, sent him to curse the living God. Perhaps Yahweh your God will answer those words. Please pray for those of us who are still left.”{b}"
+     "text": "Perhaps Yahweh your God will hear what the Rabshakeh said. His master, the king of Assyria, sent him to taunt the living God. May Yahweh your God rebuke him for the words he heard. Raise a prayer for the remnant still here.’”"
     },
     {
      "v": 5,
-     "text": "When King Hezekiah’s officials came to Isaiah,"
+     "text": "So King Hezekiah’s servants came to Isaiah."
     },
     {
      "v": 6,
-     "text": "Isaiah told them, “Say this to your master: Yahweh says, ‘Do not be afraid because of the words you heard, the insults the Assyrian king’s young men threw at me.{c}"
+     "text": "Isaiah told them, “Tell your master, ‘Yahweh says: Do not be afraid of the words you heard from the king of Assyria’s attendants, the words with which they insulted me."
     },
     {
      "v": 7,
-     "text": "Hear me: a spirit will be sent into him by my doing. He will receive some news and go back to his own land. There I will have him fall by the sword.’”"
+     "text": "Look, I am putting a spirit in him. He will hear a report and return to his own land, and I will cause him to fall by the sword in his own land.’”{a}"
     },
     {
      "v": 8,
-     "text": "The Rabshakeh went back. He found the Assyrian king fighting at Libnah, because he had learned the king had moved on from Lachish.{d}"
+     "text": "The Rabshakeh returned and found the king of Assyria fighting against Libnah. He had heard that the king had left Lachish."
     },
     {
      "v": 9,
-     "text": "Then word reached the king about Tirhakah, the king of Cush: “He has marched out to attack you.” When Sennacherib got this news, he sent messengers to Hezekiah with a letter saying:{e}"
+     "text": "The king heard this about Tirhakah, king of Cush: “He has come out to fight you.” When he heard it, he sent messengers to Hezekiah with this charge:{b}"
     },
     {
      "v": 10,
-     "text": "“Give Hezekiah king of Judah this message: ‘Do not let your God, whom you trust, fool you with the promise that Jerusalem will never fall to the king of Assyria."
+     "text": "“Tell Hezekiah king of Judah: ‘Do not let the God you trust deceive you with the promise that Jerusalem will not fall into the hands of the king of Assyria."
     },
     {
      "v": 11,
-     "text": "You know what the Assyrian kings have done to every land, wiping them off the map. Why would you be the exception?"
+     "text": "You have heard what the kings of Assyria did to all the lands, giving them over to destruction. Will you escape?"
     },
     {
      "v": 12,
-     "text": "Those peoples’ gods did not save them. My forefathers destroyed Gozan, Haran, Rezeph, and the Edenites living at Telassar.{f}"
+     "text": "Did the gods of the nations my ancestors destroyed rescue their own people? What of Gozan, Haran, Rezeph and the people of Eden in Telassar?"
     },
     {
      "v": 13,
-     "text": "Where is Hamath’s king, or Arpad’s? Where are the rulers of Sepharvaim, Hena, and Ivvah?’”{g}"
+     "text": "Where are the king of Hamath, the king of Arpad, and the king of the city of Sepharvaim? What of Hena and Ivvah?’”"
     },
     {
      "v": 14,
-     "text": "From the messengers’ hands Hezekiah took the letter and read it. Then he climbed to Yahweh’s house and unrolled it before Yahweh."
+     "text": "Hezekiah took the letters from the messengers and read the message. He went up to Yahweh’s house and spread it out before Yahweh.{c}"
     },
     {
      "v": 15,
@@ -4530,187 +4540,137 @@
     },
     {
      "v": 16,
-     "text": "“Yahweh of Armies, God of Israel, you sit on your throne above the winged guardians. You alone are God of every kingdom on earth. You made heaven and earth.{h}"
+     "text": "“Yahweh of Armies, God of Israel, enthroned above the cherubim, you alone are God over all the kingdoms of the earth. You made heaven and earth."
     },
     {
      "v": 17,
-     "text": "Bend down your ear, Yahweh, and listen. Open your eyes, Yahweh, and look. Listen to every word Sennacherib sent to insult the living God."
+     "text": "Bend your ear, Yahweh, and hear. Open your eyes, Yahweh, and see. Hear all of Sennacherib’s words, which he sent to taunt the living God."
     },
     {
      "v": 18,
-     "text": "It is a fact, Yahweh, that the Assyrian kings have ruined all these peoples and their lands.{i}"
+     "text": "It is true, Yahweh, that the kings of Assyria have laid waste to all the lands and to their land.{d}"
     },
     {
      "v": 19,
-     "text": "They tossed those peoples’ gods into flames. Those were never gods, just wood and stone carved by hands, so Assyria could smash them."
+     "text": "They put their gods in the fire and destroyed them, because those were not gods at all, only wood and stone made by human hands."
     },
     {
      "v": 20,
-     "text": "Now, Yahweh our God, rescue us from his hand. Then every kingdom on earth will realize you are the only Yahweh.”{j}"
+     "text": "Now, Yahweh our God, rescue us from his hand. Let all the kingdoms of the earth know that you alone are Yahweh.”"
     },
     {
      "v": 21,
-     "text": "Isaiah son of Amoz sent Hezekiah a reply: “Yahweh, the God of Israel, says: ‘You asked me for help against Sennacherib king of Assyria."
+     "text": "Isaiah son of Amoz sent this word to Hezekiah: “Yahweh, the God of Israel, says, ‘You prayed to me about Sennacherib king of Assyria.{e}"
     },
     {
      "v": 22,
-     "text": "here is Yahweh’s word against him:\n“Zion, the young woman,\nscorns you and laughs at you.\nJerusalem, her daughter,\nwags her head as you run away."
+     "text": "This is the word Yahweh has spoken against him:\nDaughter Zion, the virgin, despises you and mocks you;\nDaughter Jerusalem shakes her head behind you."
     },
     {
      "v": 23,
-     "text": "Whom did you mock and insult?\nAgainst whom did you shout\nand look up with such pride?\nAgainst the Holy One of Israel!"
+     "text": "Whom did you taunt and insult?\nAgainst whom did you raise your voice and lift your eyes so high?\nAgainst the Holy One of Israel."
     },
     {
      "v": 24,
-     "text": "You used your servants to mock the Lord.\nYou boasted, ‘With my crowd of chariots\nI have climbed the highest mountains,\nthe far ends of Lebanon.\nI felled its tallest cedars\nand its finest cypresses.\nI went to its farthest peak,\nits thickest woods.{k}"
+     "text": "Through your servants you taunted the Lord.\nYou said, “With my many chariots I climbed the mountain heights, to Lebanon’s farthest slopes.\nI felled its tallest cedars and choice cypresses\nand came to its highest reaches, to its luxuriant forest.{f}"
     },
     {
      "v": 25,
-     "text": "I dug wells and drank water.\nMy feet alone dried up\nevery Egyptian stream.’{l}"
+     "text": "I dug for water and drank it;\nwith the soles of my feet I dried up all Egypt’s canals.”"
     },
     {
      "v": 26,
-     "text": "Have you never been told\nthat I planned this ages ago?\nIn days long past I shaped it.\nNow I have brought it about,\nand you are the one who turns fortified cities\ninto heaps of stones."
+     "text": "Haven’t you heard? I did this long ago;\nin days of old I formed it.\nNow I have brought it to pass: you turned fortified cities into heaps of ruins."
     },
     {
      "v": 27,
-     "text": "Their people had little strength.\nThey were terrified and ashamed.\nThey were like grass in the field, like tender green plants,\nlike grass on the roof,\nscorched before it grows tall.{m}"
+     "text": "Their inhabitants were powerless, dismayed and ashamed.\nThey became like field plants and tender grass,\nlike grass on rooftops and a field before the grain stands tall.{g}"
     },
     {
      "v": 28,
-     "text": "But I know where you sit,\nwhen you go out and when you come home,\nand how you rave against me."
+     "text": "I know when you sit down, when you go out and when you come in,\nand how you rage against me."
     },
     {
      "v": 29,
-     "text": "Since you rave against me,\nand your pride has come to my ears,\nI will hook your nose\nand put a bit between your lips.\nI will haul you back\nby the same road you took.”{n}"
+     "text": "Because your rage against me and your arrogance have reached my ears,\nI will put my hook in your nose and my bit at your lips\nand turn you back the way you came.’"
     },
     {
      "v": 30,
-     "text": "As proof, this is what will happen. This year you will live on whatever sprouts by itself. In year two you will live on what comes up from that. In year three you will sow and reap, and you will plant vineyards and eat their grapes."
+     "text": "“This is the sign for you, Hezekiah: this year, eat what grows on its own; in the second year, what springs up again. In the third year, sow and reap, plant vineyards and eat their fruit."
     },
     {
      "v": 31,
-     "text": "The survivors of Judah’s family will put roots down again below and bear fruit above."
+     "text": "The survivors left from the house of Judah will again put roots down below and bear fruit above."
     },
     {
      "v": 32,
-     "text": "A few will come out of Jerusalem, and survivors from Mount Zion. The passion of Yahweh of Armies will do this.{o}"
+     "text": "For a remnant will go out from Jerusalem and survivors from Mount Zion. The zeal of Yahweh of Armies will do this.”"
     },
     {
      "v": 33,
-     "text": "So here is what Yahweh says about the king of Assyria: He will not set foot in this city. He will not fire an arrow into it. He will not bring a shield up to it or pile up an assault ramp against it."
+     "text": "So Yahweh says about the king of Assyria, “He will not enter this city, shoot an arrow there, approach it with a shield, or raise a siege ramp against it."
     },
     {
      "v": 34,
-     "text": "He will return by the road he used to arrive. He will not set foot in this city, says Yahweh."
+     "text": "He will go back the way he came and will not enter this city,” declares Yahweh."
     },
     {
      "v": 35,
-     "text": "I will defend this city and save it, for my own sake and for the sake of my servant David.’”"
+     "text": "“I will defend this city and rescue it for my own sake and for the sake of David my servant.”"
     },
     {
      "v": 36,
-     "text": "That night Yahweh’s angel went out and struck down 185,000 men in the Assyrian camp. At dawn the survivors rose and saw dead bodies lying all over the ground.{p}"
+     "text": "Then Yahweh’s messenger went out and struck down one hundred eighty-five thousand in the Assyrian camp. When people got up in the morning, they found them all dead.{h}"
     },
     {
      "v": 37,
-     "text": "So Sennacherib king of Assyria broke camp and left. He returned to Nineveh and stayed there.{q}"
+     "text": "Sennacherib king of Assyria left, went back home and stayed in Nineveh."
     },
     {
      "v": 38,
-     "text": "Once, while he was bowing down in the temple of his god Nisroch, his own sons Adrammelech and Sharezer cut him down with swords. Then they escaped into the land of Ararat, and another son, Esarhaddon, took the throne.{r}"
+     "text": "While Sennacherib was bowing down in the temple of his god Nisroch, his sons Adrammelech and Sharezer killed him with the sword and escaped to the land of Ararat. His son Esarhaddon became king in his place."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "37:3",
-     "text": "Hebrew “children have come to birth but there is no strength to bring them out.”"
+     "ref": "37:7",
+     "text": "The source leaves the nature of the spirit unspecified; it can also refer to the disposition the king is given."
     },
     {
      "m": "b",
-     "ref": "37:4",
-     "text": "The Rabshakeh was the Assyrian chief officer (see 36:2)."
+     "ref": "37:9",
+     "text": "Cush is the named kingdom, south of Egypt. This verse uses the verb ‘heard’ twice; 2 Kings 19:9 uses ‘sent again’ for the second action."
     },
     {
      "m": "c",
-     "ref": "37:6",
-     "text": "Hebrew “young men,” meaning the king’s servants."
+     "ref": "37:14",
+     "text": "The WLC begins with the plural ‘letters’ and continues with singular object suffixes, treating the message as a unit in this rendering."
     },
     {
      "m": "d",
-     "ref": "37:8",
-     "text": "Libnah, “white,” was a city of Judah near Lachish. Lachish was the strong city southwest of Jerusalem."
+     "ref": "37:18",
+     "text": "Isaiah’s WLC reads ‘all the lands and their land’; 2 Kings 19:17 instead names ‘the nations and their land.’ The referent of ‘their’ is not specified here."
     },
     {
      "m": "e",
-     "ref": "37:9",
-     "text": "Tirhakah was a Cushite (Nubian) ruler of Egypt. His name is Egyptian Taharqa. Cush was the land south of Egypt. Sennacherib means “Sin (the moon god) has replaced the brothers.”"
+     "ref": "37:21",
+     "text": "Isaiah’s WLC does not have the explicit response ‘I have heard’ found in 2 Kings 19:20."
     },
     {
      "m": "f",
-     "ref": "37:12",
-     "text": "Gozan, Haran, Rezeph, and Telassar were cities in the Assyrian lands of Mesopotamia and Syria. Eden here means Beth-eden, an Aramean kingdom."
+     "ref": "37:24",
+     "text": "Isaiah reads ‘its highest reach’ here; 2 Kings 19:23 has a different noun often rendered ‘its farthest lodge.’"
     },
     {
      "m": "g",
-     "ref": "37:13",
-     "text": "Hamath, Arpad, Sepharvaim, Hena, and Ivvah were cities and lands in Syria and Mesopotamia that Assyria took."
+     "ref": "37:27",
+     "text": "Isaiah’s final image reads ‘a field before standing grain’; the parallel in 2 Kings 19:26 instead speaks of blighted growth."
     },
     {
      "m": "h",
-     "ref": "37:16",
-     "text": "Hebrew “above the cherubim.” Cherubim are winged guardians that stood over the lid of the Ark."
-    },
-    {
-     "m": "i",
-     "ref": "37:18",
-     "text": "Some copies say “all the lands” here."
-    },
-    {
-     "m": "j",
-     "ref": "37:20",
-     "text": "Some ancient copies say “you alone, Yahweh, are God.”"
-    },
-    {
-     "m": "k",
-     "ref": "37:24",
-     "text": "The Hebrew says “the height of Lebanon.” The “far ends” is the farthest part."
-    },
-    {
-     "m": "l",
-     "ref": "37:25",
-     "text": "Hebrew Matsor, a name for Egypt. Compare 2 Kings 19:24."
-    },
-    {
-     "m": "m",
-     "ref": "37:27",
-     "text": "Hebrew “grass before it stands up.” The meaning is clear, but the form of the word is unusual."
-    },
-    {
-     "m": "n",
-     "ref": "37:29",
-     "text": "The picture comes from how Assyria led captives and animals with hooks and rings."
-    },
-    {
-     "m": "o",
-     "ref": "37:32",
-     "text": "In some ancient copies verse 32 reads “the passion of Yahweh” without “of Armies.”"
-    },
-    {
-     "m": "p",
      "ref": "37:36",
-     "text": "The number 185,000 is as written in 2 Kings 19:35."
-    },
-    {
-     "m": "q",
-     "ref": "37:37",
-     "text": "Nineveh was the capital of Assyria, on the Tigris River."
-    },
-    {
-     "m": "r",
-     "ref": "37:38",
-     "text": "Nisroch is the name of an Assyrian god, and the form of the name is uncertain. Adrammelech means “Adrammelech is king” (?). Sharezer means “protect the king” (?). Ararat is the land of Urartu, in the mountains of eastern Turkey. Esarhaddon ruled Assyria from 681 to 669 BC."
+     "text": "The verse gives the number and outcome but leaves the subject of the morning discovery unnamed. Isaiah does not include the explicit timing ‘that night’ found in 2 Kings 19:35."
     }
    ],
    "subheads": {
@@ -4732,163 +4692,143 @@
    "verses": [
     {
      "v": 1,
-     "text": "About then Hezekiah became so sick that he was dying. Isaiah son of Amoz, the prophet, went to him and said, “Yahweh says: Get your house ready, because you will die. You will not get better.”{a}"
+     "text": "In those days Hezekiah became mortally ill. Isaiah son of Amoz, the prophet, went to him and said, “Yahweh says, ‘Put your house in order. You are going to die; you will not recover.’”"
     },
     {
      "v": 2,
-     "text": "Hezekiah turned his face to the wall and prayed to Yahweh."
+     "text": "Hezekiah turned his face toward the wall and prayed to Yahweh."
     },
     {
      "v": 3,
-     "text": "He said, “Yahweh, please remember how I have lived before you, loyal and with all my heart. I have done what you consider good.” Then Hezekiah cried and cried."
+     "text": "He said, “Please, Yahweh, remember how I walked before you faithfully and with a whole heart, and did what you considered good.” And Hezekiah wept bitterly."
     },
     {
      "v": 4,
-     "text": "Yahweh’s word came to Isaiah:"
+     "text": "Then Yahweh’s word came to Isaiah:"
     },
     {
      "v": 5,
-     "text": "“Go to Hezekiah and tell him, ‘Yahweh, the God of your forefather David, says: Your prayer has reached me, and I have watched your tears fall. See, I am giving you fifteen more years."
+     "text": "“Go and tell Hezekiah, ‘Yahweh, the God of David your father, says, “I have heard your prayer and seen your tears. Look, I will add fifteen years to your life."
     },
     {
      "v": 6,
-     "text": "I will also rescue you and this city from the Assyrian king, and I will defend this city.{b}"
+     "text": "I will rescue you and this city from the grip of the king of Assyria. I will defend this city.”’"
     },
     {
      "v": 7,
-     "text": "Here is the sign from Yahweh that he will do what he promised:"
+     "text": "“Here is your sign from Yahweh that he will do what he has said:"
     },
     {
      "v": 8,
-     "text": "Look, I will make the shadow on the steps of Ahaz go back ten steps, the same steps it already went down in the sun.’” And the sunlight went back ten steps on the stairs where it had gone down.{c}"
+     "text": "‘I will make the shadow cast by the sun go back ten steps on Ahaz’s stairway, the way it came down.’” And the sun went back ten steps on the steps it had descended.{a}"
     },
     {
      "v": 9,
-     "text": "This is a poem by Hezekiah king of Judah after he was sick and got well:{d}"
+     "text": "Written words of Hezekiah king of Judah, after he fell sick and recovered:{b}"
     },
     {
      "v": 10,
-     "text": "I said, “Right in the prime of my life\nI have to go through the gates of the grave.\nMy remaining years are being taken from me.”{e}"
+     "text": "I said, “In the midst of my days I must go through the gates of Sheol;\nI have been deprived of the years I had left.”{c}"
     },
     {
      "v": 11,
-     "text": "I said, “I will never see Yah,\nnever see Yah in the land of the living.\nI will not look at any other human being again\namong those who live in this world.”{f}"
+     "text": "I said, “I will not see Yah, Yah in the land of the living;\nI will see no one again among the people of this fleeting world.”{d}"
     },
     {
      "v": 12,
-     "text": "My home is pulled up and carried off,\nlike a shepherd’s tent.\nI have rolled up my life like a weaver rolls up cloth.\nHe cuts me from the loom.\nBetween morning and night you finish me off.{g}"
+     "text": "My dwelling is pulled up and carried away from me like a shepherd’s tent.\nI roll up my life like a weaver; he cuts me from the loom.\nBetween daylight and nightfall you bring me to an end."
     },
     {
      "v": 13,
-     "text": "I cried out until dawn.\nHe crushes all my bones like a lion.\nBetween morning and night you finish me off.{h}"
+     "text": "I steadied myself until morning, but like a lion he breaks all my bones.\nBetween daylight and nightfall you bring me to an end.{e}"
     },
     {
      "v": 14,
-     "text": "I peep like a swift or crane.\nI coo sadly like a dove.\nMy eyes are weak from staring at the sky.\nLord, I am being crushed. Step in for me!{i}"
+     "text": "Like a swallow or crane I chirp; like a dove I moan.\nMy eyes grow weak looking upward.\nLord, I am hard pressed. Stand surety for me!{f}"
     },
     {
      "v": 15,
-     "text": "What can I say? He spoke to me,\nand he is the one who did it.\nI will walk carefully all my years\nbecause of the bitterness I feel.{j}"
+     "text": "What can I say? He spoke to me, and he is the one who acted.\nI will go slowly through all my years because of my bitter distress."
     },
     {
      "v": 16,
-     "text": "Lord, people live because of such things,\nand in all of them my spirit finds life.\nHeal me and keep me alive!{k}"
+     "text": "Lord, by such things people live, and in all of them is the life of my spirit.\nRestore my health and keep me alive!{g}"
     },
     {
      "v": 17,
-     "text": "See, my bitter pain\nturned out to be for my good.\nYou loved me, and so you pulled my soul\nback from the pit of ruin.\nYou flung every one of my sins behind you.{l}"
+     "text": "Look, my anguish was bitter, so bitter, yet it led to peace.\nYou held my life back from the pit of decay,\nfor you threw all my sins behind your back.{h}"
     },
     {
      "v": 18,
-     "text": "The grave cannot give you thanks.\nDeath cannot sing your praise.\nThose who sink into the pit\ncannot hope for your loyalty."
+     "text": "Sheol does not thank you, Death does not praise you.\nThose who go down to the pit do not wait for your faithfulness."
     },
     {
      "v": 19,
-     "text": "Only the living can thank you,\nonly the living, as I do today.\nFathers tell their children\nabout your faithfulness."
+     "text": "The living, the living thank you, as I do today.\nA father tells his children of your faithfulness."
     },
     {
      "v": 20,
-     "text": "Yahweh is ready to rescue me.\nWe will strum my songs on stringed instruments\nevery day of our lives\nin the house of Yahweh.{m}"
+     "text": "Yahweh is ready to save me.\nWe will play my songs on strings all the days of our lives at Yahweh’s house.{i}"
     },
     {
      "v": 21,
-     "text": "Isaiah had said, “Make a paste from a cake of figs and spread it on the boil, so he will get well.”{n}"
+     "text": "Isaiah had said, “Have them take a cake of figs and spread it on the boil, so that he may recover.”"
     },
     {
      "v": 22,
-     "text": "Hezekiah had asked, “What is the sign that I will go up to Yahweh’s house?”"
+     "text": "Hezekiah had said, “What is the sign that I will go up to Yahweh’s house?”{j}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "38:1",
-     "text": "Hezekiah’s illness may have been in about 703 BC. Compare 2 Kings 20:1-11 and 2 Chronicles 32:24."
+     "ref": "38:8",
+     "text": "The Hebrew calls these ‘steps’ or ‘degrees’ of Ahaz and first names the shadow, then the sun. It does not name an instrument such as a sundial. The dialogue and sequence differ from 2 Kings 20:8–11."
     },
     {
      "m": "b",
-     "ref": "38:6",
-     "text": "This verse puts the promise to free the city before the Assyrian crisis in chapters 36-37. The events in chapters 36-39 are not in time order."
+     "ref": "38:9",
+     "text": "This line is the poem’s numbered superscription. The poem in verses 9–20 does not appear in the parallel account in 2 Kings 20."
     },
     {
      "m": "c",
-     "ref": "38:8",
-     "text": "The “steps” may have been stairs used as a sundial. A step could also mean a “degree.” Ahaz was Hezekiah’s father."
+     "ref": "38:10",
+     "text": "The timing term is uncertain; it can also suggest the stillness or interruption of his days. Sheol is the realm of the dead."
     },
     {
      "m": "d",
-     "ref": "38:9",
-     "text": "Verses 9-20 are not in 2 Kings 20. The Hebrew of this poem is hard, and the meaning of some lines is uncertain."
+     "ref": "38:11",
+     "text": "The WLC repeats the short divine name ‘Yah.’ It also reads ḥedel, associated with ceasing; another reading yields ‘world.’"
     },
     {
      "m": "e",
-     "ref": "38:10",
-     "text": "Or “in the quiet of my days.” Hebrew Sheol, the place of the dead."
+     "ref": "38:13",
+     "text": "The verb before ‘until morning’ is difficult. It may indicate steadying oneself, composing oneself, or waiting."
     },
     {
      "m": "f",
-     "ref": "38:11",
-     "text": "Yah is a short form of Yahweh. Some read “I will not see Yah in the land of the living” as “I will not see his face in the land of the living.”"
+     "ref": "38:14",
+     "text": "The cries of two kinds of birds are named before the dove; the exact species are uncertain. The final plea uses the language of acting as a guarantor."
     },
     {
      "m": "g",
-     "ref": "38:12",
-     "text": "Hebrew “between day and night.” It means “quickly,” or “all at once.”"
+     "ref": "38:16",
+     "text": "The Hebrew pronouns in the first two clauses have uncertain antecedents. The final words can be heard as a plea for restored life."
     },
     {
      "m": "h",
-     "ref": "38:13",
-     "text": "Or “I made myself quiet until morning.” The Hebrew is uncertain."
+     "ref": "38:17",
+     "text": "The WLC uses a verb of holding fast, attachment or love. The result is rescue from the pit; the relationship of the bitterness to peace is compressed in Hebrew."
     },
     {
      "m": "i",
-     "ref": "38:14",
-     "text": "Or “I chirp like a swift or a crane.” The birds are uncertain. “Stand up for me” means be my guarantor."
+     "ref": "38:20",
+     "text": "The first Hebrew clause is compressed, ‘Yahweh to save me,’ while the musical line moves from ‘my songs’ to ‘we will play.’"
     },
     {
      "m": "j",
-     "ref": "38:15",
-     "text": "The Hebrew of this verse is uncertain."
-    },
-    {
-     "m": "k",
-     "ref": "38:16",
-     "text": "The Hebrew of this verse is very hard to read."
-    },
-    {
-     "m": "l",
-     "ref": "38:17",
-     "text": "Or “you held my soul from the pit.” Throwing sins “behind the back” means to forgive them."
-    },
-    {
-     "m": "m",
-     "ref": "38:20",
-     "text": "The “stringed instruments” are for singing. Hebrew “my songs.”"
-    },
-    {
-     "m": "n",
-     "ref": "38:21",
-     "text": "Verses 21-22 are out of order in the Hebrew text. Compare 2 Kings 20:7-8."
+     "ref": "38:22",
+     "text": "Isaiah records the fig treatment and question about a sign after the poem, in verses 21–22. In 2 Kings 20:7–8 they occur before the sign. The text order is preserved."
     }
    ],
    "subheads": {
@@ -4905,57 +4845,52 @@
    "verses": [
     {
      "v": 1,
-     "text": "Around that time Merodach-baladan son of Baladan, who ruled Babylon, sent letters and a present to Hezekiah. He had learned that Hezekiah had been ill and was well again.{a}"
+     "text": "At that time, Merodach-baladan son of Baladan, king of Babylon, sent Hezekiah letters and a gift. He had heard that Hezekiah had been sick and had recovered.{a}"
     },
     {
      "v": 2,
-     "text": "Hezekiah was delighted. He took the visitors through his storehouse of valuables, showing them the silver, the gold, the spices, the fine oil, his whole armory, and everything in his treasuries. Nothing in his palace or in all his realm was kept from them.{b}"
+     "text": "Hezekiah was delighted with the visitors and showed them his treasury: the silver, gold, spices and fine oil, his entire armory and everything in his storehouses. There was nothing in his palace or anywhere he ruled that Hezekiah did not show them."
     },
     {
      "v": 3,
-     "text": "Then the prophet Isaiah went to King Hezekiah and questioned him: “What did these men say? Where did they come from?” Hezekiah replied, “From a distant land. They traveled here from Babylon.”"
+     "text": "Isaiah the prophet went to King Hezekiah and asked, “What did these men say? Where did they come from?” Hezekiah replied, “They came to me from far away, from Babylon.”"
     },
     {
      "v": 4,
-     "text": "Isaiah asked, “What did they look at in your palace?” Hezekiah said, “They looked at everything in my palace. I did not hide even one treasure from them.”"
+     "text": "“What did they see in your palace?” Isaiah asked. Hezekiah answered, “They saw everything in my palace. There is nothing in my storerooms I did not show them.”"
     },
     {
      "v": 5,
-     "text": "Isaiah told Hezekiah, “Hear what Yahweh of Armies says:"
+     "text": "Isaiah said to Hezekiah, “Listen to the word of Yahweh of Armies."
     },
     {
      "v": 6,
-     "text": "Days are coming when all that is in your palace, and all that your forefathers have saved to this day, will be hauled off to Babylon. Nothing will remain, says Yahweh."
+     "text": "Yahweh says, ‘Days are coming when everything in your palace and everything your ancestors have stored up to this day will be carried off to Babylon. Nothing will be left."
     },
     {
      "v": 7,
-     "text": "Some of your own descendants, your own sons, will be taken away. They will become palace officials for the king of Babylon.”{c}"
+     "text": "Some of the sons born to you, your own descendants, will be taken away and become eunuchs in the palace of Babylon’s king.’”{b}"
     },
     {
      "v": 8,
-     "text": "Hezekiah said to Isaiah, “The word of Yahweh that you have spoken is good.” For he thought, “At least there will be peace and safety while I am alive.”{d}"
+     "text": "Hezekiah told Isaiah, “The word of Yahweh you have spoken is good.” He said, “For there will be peace and stability in my lifetime.”{c}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "39:1",
-     "text": "Merodach-baladan (Babylonian Marduk-apla-iddina) means “the god Marduk has given an heir.” Babylon is a city on the Euphrates River. He ruled Babylon for periods between 721 and 703 BC."
+     "text": "Isaiah’s WLC has Merodach-baladan. The WLC parallel at 2 Kings 20:12 has Berodach-baladan."
     },
     {
      "m": "b",
-     "ref": "39:2",
-     "text": "The Hebrew for “treasure house” can also be “house of his treasures.” “Fine oil” is olive oil."
+     "ref": "39:7",
+     "text": "The term can denote eunuchs or high court officers; the verse does not describe how they will enter that role."
     },
     {
      "m": "c",
-     "ref": "39:7",
-     "text": "Hebrew saris, “eunuch,” a palace official. It can mean a man who was made a eunuch."
-    },
-    {
-     "m": "d",
      "ref": "39:8",
-     "text": "Hebrew “peace and truth.”"
+     "text": "The Hebrew reports what Hezekiah said without stating whether he felt relief, resignation or some other motive. The parallel in 2 Kings 20:19 uses a different introductory expression."
     }
    ],
    "subheads": {
@@ -4979,234 +4914,179 @@
    "verses": [
     {
      "v": 1,
-     "text": "“Comfort my people. Comfort them,”\nsays your God.{a}"
+     "text": "“Comfort my people, comfort them,” says your God."
     },
     {
      "v": 2,
-     "text": "“Speak warmly to Jerusalem.\nTell her that her time of hard service is over,\nthat her guilt has been paid,\nand that she has received from Yahweh’s hand\ntwice what her sins deserved.”{b}"
+     "text": "Speak tenderly to Jerusalem and cry out to her:\nher hard service is over, her guilt is paid for;\nshe has received double from Yahweh’s hand for all her sins.{a}"
     },
     {
      "v": 3,
-     "text": "A voice cries out:\n“Clear the road for Yahweh in the desert.\nLevel a highway for our God\nacross the wasteland.{c}"
+     "text": "A voice cries, “In the wilderness clear a road for Yahweh;\nmake a level highway for our God across the desert plain.{b}"
     },
     {
      "v": 4,
-     "text": "Every valley is to be filled in,\nand every mountain and hill is to be leveled.\nThe bumpy ground will be smoothed,\nand the rocky ground will be made flat.{d}"
+     "text": "Every valley will rise; every mountain and hill will sink low.\nCrooked ground will become level, and ridges will become a broad valley."
     },
     {
      "v": 5,
-     "text": "Then Yahweh’s glory will appear,\nand everyone alive will see it together.\nYahweh has spoken it with his own mouth.”{e}"
+     "text": "Then Yahweh’s glory will be revealed,\nand all humanity will see it together.\nYahweh’s own mouth has spoken.”"
     },
     {
      "v": 6,
-     "text": "A voice says, “Call out!”\nAnother asks, “What should I call out?”\n“Human beings are like grass,\nand all their loyalty is like wildflowers in the field.{f}"
+     "text": "A voice says, “Cry out!” The reply comes, “What shall I cry?”\nAll humanity is grass, all its constancy like wildflowers in a field.{c}"
     },
     {
      "v": 7,
-     "text": "The grass dries up and the flowers fade\nwhen Yahweh’s breath blows on them.\nThe people really are grass.{g}"
+     "text": "The grass dries, the flowers droop when Yahweh’s breath blows over them.\nYes, the people are grass."
     },
     {
      "v": 8,
-     "text": "The grass dries up and the flowers fade,\nbut our God’s word stands firm forever.”{h}"
+     "text": "The grass dries and the flowers droop,\nbut the word of our God will stand forever."
     },
     {
      "v": 9,
-     "text": "Go up a high mountain,\nZion, bringer of good news.\nRaise your voice and shout,\nJerusalem, bringer of good news.\nShout it, and have no fear.\nAnnounce to Judah’s towns,\n“Your God is here!”{i}"
+     "text": "Climb a high mountain, Zion, bearer of good news.\nLift your voice with strength, Jerusalem, bearer of good news.\nLift it without fear. Tell the towns of Judah, “Here is your God!”{d}"
     },
     {
      "v": 10,
-     "text": "See, the Lord Yahweh arrives with power,\nand his arm rules for him.\nSee, he carries his reward,\nand his payment goes ahead of him.{j}"
+     "text": "See the Lord Yahweh coming in strength, his arm ruling for him.\nSee his reward with him and his recompense before him."
     },
     {
      "v": 11,
-     "text": "Like a shepherd he looks after his flock.\nHe gathers the lambs in his arms\nand carries them next to his heart.\nHe leads the nursing mothers with gentleness."
+     "text": "He tends his flock like a shepherd.\nHe gathers lambs with his arm and carries them against his chest;\nhe leads the nursing ewes along."
     },
     {
      "v": 12,
-     "text": "Who has scooped up the seas in a cupped hand,\nor measured the sky with a hand span?\nWho has packed the earth’s dust in a basket,\nor weighed the mountains on scales\nand the hills on a balance?{k}"
+     "text": "Who measured the waters in the hollow of a hand\nor marked off the heavens with the span of a hand?\nWho measured the dust of the earth in a measure,\nor weighed mountains with a balance beam and hills on scales?{e}"
     },
     {
      "v": 13,
-     "text": "Who has taken the measure of Yahweh’s Spirit,\nor taught him as his adviser?{l}"
+     "text": "Who has measured Yahweh’s spirit?\nWhat adviser has made anything known to him?{f}"
     },
     {
      "v": 14,
-     "text": "Whom did he ask for advice to gain understanding?\nWho taught him the path of justice,\nor gave him knowledge,\nor showed him the way to insight?"
+     "text": "Whom did he consult? Who gave him understanding,\ntaught him the path of justice, taught him knowledge\nor showed him the way to insight?"
     },
     {
      "v": 15,
-     "text": "See, the nations are like a drop from a pail.\nThey count as the film of dust on a scale.\nHe picks up the islands like grains of powder.{m}"
+     "text": "Look, nations are like a drop from a bucket,\ncounted as dust on the scales.\nHe lifts the islands like a speck of dust."
     },
     {
      "v": 16,
-     "text": "Lebanon’s trees would not be enough for the fire,\nand its animals would not be enough for an offering."
+     "text": "Lebanon cannot supply enough wood for the fire,\nnor its animals enough for a burnt offering."
     },
     {
      "v": 17,
-     "text": "All the nations are nothing in front of him.\nTo him they are less than nothing, empty and worthless.{n}"
+     "text": "Before him all nations are nothing;\nhe reckons them as emptiness, less than nothing."
     },
     {
      "v": 18,
-     "text": "So whom will you liken to God?\nWhat image can you put next to him?"
+     "text": "To whom can you compare God?\nWhat image could you set beside him?"
     },
     {
      "v": 19,
-     "text": "An idol? A craftsman casts it,\na goldsmith covers it with a thin layer of gold\nand fits it with silver chains.{o}"
+     "text": "An artisan casts an idol; a metalworker beats gold over it\nand makes silver chains for it."
     },
     {
      "v": 20,
-     "text": "Someone too poor for an expensive gift\nchooses a wood that will not decay.\nHe searches for a skilled carver\nto set up an idol that will not wobble.{p}"
+     "text": "Someone too poor for such an offering chooses wood that will not rot\nand seeks a skilled artisan to set up an idol that won’t wobble.{g}"
     },
     {
      "v": 21,
-     "text": "Do you not know? Have you not heard?\nWere you not told from the beginning?\nHave you not grasped how the earth was founded?"
+     "text": "Don’t you know? Haven’t you heard?\nHasn’t it been told to you from the beginning?\nHaven’t you understood from the founding of the earth?"
     },
     {
      "v": 22,
-     "text": "He is seated above the circle of the earth,\nand its people look like locusts.\nHe spreads out the sky like a sheer cloth\nand stretches it over us like a tent for living in.{q}"
+     "text": "He sits above the circle of the earth; its inhabitants look like grasshoppers.\nHe spreads the heavens like a thin curtain\nand stretches them out like a tent to live in.{h}"
     },
     {
      "v": 23,
-     "text": "He brings princes to nothing\nand makes the earth’s judges worthless.{r}"
+     "text": "He reduces princes to nothing\nand makes the earth’s rulers as empty as a wasteland."
     },
     {
      "v": 24,
-     "text": "They have barely been planted, barely sown,\nbarely sent their roots into the ground,\nand he puffs on them, and they shrivel,\nand a whirlwind lifts them away like chaff."
+     "text": "Hardly planted, hardly sown, scarcely rooted in the soil,\nthey wither when he blows on them;\na storm sweeps them away like straw."
     },
     {
      "v": 25,
-     "text": "“So who will you compare me to?\nWho is my equal?” says the Holy One."
+     "text": "“Who is like me? Who can stand as my equal?” says the Holy One."
     },
     {
      "v": 26,
-     "text": "Lift up your eyes and look.\nWho created all of these?\nHe marches out their army by number\nand calls each by name.\nBecause his strength is so vast and his power so great,\nnot one of them is absent.{s}"
+     "text": "Lift your eyes high and look: who made all these?\nHe brings out their host by number and calls each by name.\nSo great is his vigor, so mighty his power, that not one is missing.{i}"
     },
     {
      "v": 27,
-     "text": "Jacob, why do you grumble?\nIsrael, why do you claim,\n“Yahweh does not see my way,\nand my God ignores my rights”?"
+     "text": "Why do you say, Jacob, why do you declare, Israel,\n“My way is hidden from Yahweh; my God passes over my rightful claim”?"
     },
     {
      "v": 28,
-     "text": "Do you not know? Have you not heard?\nYahweh is the everlasting God,\nthe Creator of the ends of the earth.\nHe does not get tired or worn out.\nNo one can measure his understanding."
+     "text": "Don’t you know? Haven’t you heard?\nYahweh is God forever, the maker of earth’s farthest reaches.\nHe does not tire or wear out; his understanding cannot be searched out."
     },
     {
      "v": 29,
-     "text": "He gives strength to the tired\nand adds power to those with none.{t}"
+     "text": "He gives power to the weary,\nand makes those with no strength strong."
     },
     {
      "v": 30,
-     "text": "Even young people get tired and worn out,\nand young men stumble and fall."
+     "text": "Even the young tire and wear out;\nyoung men stumble and fall."
     },
     {
      "v": 31,
-     "text": "But those who wait for Yahweh will have their strength renewed.\nThey will lift off on wings like eagles.\nThey will run and not tire.\nThey will walk and not grow weary.{u}"
+     "text": "But those who look to Yahweh in hope will find their strength renewed.\nThey will rise on wings like eagles,\nrun without wearing out,\nand walk without tiring.{j}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "40:1",
-     "text": "Chapters 40-66 speak to the people of Judah during and after the exile in Babylon (about 586-539 BC). “Your God” is Hebrew ‘eloheykem."
+     "ref": "40:2",
+     "text": "‘Hard service’ can also be read as warfare. ‘Double’ is an image of recompense; no amount or ratio is specified apart from that expression."
     },
     {
      "m": "b",
-     "ref": "40:2",
-     "text": "Hebrew “twice.” It may mean “the full amount.”"
+     "ref": "40:3",
+     "text": "The Hebrew accenting and the parallel ‘across the desert plain’ connect ‘in the wilderness’ with clearing the road. The phrase can be attached differently in other traditions."
     },
     {
      "m": "c",
-     "ref": "40:3",
-     "text": "Matthew 3:3, Mark 1:3, Luke 3:4-6, and John 1:23 apply verses 3-5 to John the Baptist. They follow the Septuagint, which reads “a voice cries out in the desert.”"
+     "ref": "40:6",
+     "text": "The WLC points the reply in the third person, ‘and one said’; another vocalization reads ‘and I said.’ The word rendered ‘constancy’ may also indicate kindness, loyalty, or a beauty that quickly fades."
     },
     {
      "m": "d",
-     "ref": "40:4",
-     "text": "Hebrew “the bumpy will become level (ground) and the rough places a plain.”"
+     "ref": "40:9",
+     "text": "The feminine messenger can be taken as Zion/Jerusalem herself or as an otherwise unnamed bearer of good news to Zion/Jerusalem."
     },
     {
      "m": "e",
-     "ref": "40:5",
-     "text": "The Septuagint says “and all flesh will see the saving power of God.”"
+     "ref": "40:12",
+     "text": "The Hebrew lists different measures: a hand’s hollow, a handspan, a larger measuring vessel, a balance beam, and scales."
     },
     {
      "m": "f",
-     "ref": "40:6",
-     "text": "Hebrew hesed (“loyal love”). The Septuagint says “all its glory is like a flower of grass.”"
+     "ref": "40:13",
+     "text": "The Hebrew verb continues the measuring language of verse 12 and can also mean direct or regulate; ‘spirit’ can be understood as mind."
     },
     {
      "m": "g",
-     "ref": "40:7",
-     "text": "The Great Isaiah Scroll does not have the last line of verse 7. 1 Peter 1:24-25 quotes verses 6-8."
+     "ref": "40:20",
+     "text": "The opening Hebrew phrase is obscure; poverty in making an offering is one common interpretation, while others take it as specifying the wood or contribution."
     },
     {
      "m": "h",
-     "ref": "40:8",
-     "text": "Some ancient copies read a little differently."
+     "ref": "40:22",
+     "text": "‘Circle’ reflects the word for a circle or vault; the verse gives a poetic vantage point, not a technical statement about the earth’s shape."
     },
     {
      "m": "i",
-     "ref": "40:9",
-     "text": "Or “Zion, bringer of good news” can also be “O messenger of good news to Zion.”"
+     "ref": "40:26",
+     "text": "‘Their host’ points to the stars above, pictured as an assembly counted and called by name."
     },
     {
      "m": "j",
-     "ref": "40:10",
-     "text": "Or “his reward is for him.”"
-    },
-    {
-     "m": "k",
-     "ref": "40:12",
-     "text": "Hebrew shaal (hollow of his hand), zeret (“span”), shalish (“a measure,” about a third). “Width of his hand” is the span, about 9 inches (23 centimeters)."
-    },
-    {
-     "m": "l",
-     "ref": "40:13",
-     "text": "Paul quotes verses 13-14 in Romans 11:34 and 1 Corinthians 2:16 from the Septuagint."
-    },
-    {
-     "m": "m",
-     "ref": "40:15",
-     "text": "Or “coastlands.”"
-    },
-    {
-     "m": "n",
-     "ref": "40:17",
-     "text": "Some ancient copies read a little differently."
-    },
-    {
-     "m": "o",
-     "ref": "40:19",
-     "text": "The Hebrew of verses 19-20 is hard."
-    },
-    {
-     "m": "p",
-     "ref": "40:20",
-     "text": "Hebrew terumah, “offering.”"
-    },
-    {
-     "m": "q",
-     "ref": "40:22",
-     "text": "Or “a tent to live in” is Hebrew “a tent to dwell.”"
-    },
-    {
-     "m": "r",
-     "ref": "40:23",
-     "text": "The Hebrew word for “worthless” is tohu, as in Genesis 1:2 (“empty”)."
-    },
-    {
-     "m": "s",
-     "ref": "40:26",
-     "text": "The Hebrew says “not one is missing.”"
-    },
-    {
-     "m": "t",
-     "ref": "40:29",
-     "text": "Some ancient copies add “and to those with no strength he gives more power.”"
-    },
-    {
-     "m": "u",
      "ref": "40:31",
-     "text": "Hebrew qavah, “to wait” or “to hope.” Some ancient copies say “they will grow new wings.”"
+     "text": "The Hebrew names nesher, a large soaring bird that can mean eagle or a large vulture. The repeated verbs ‘tire’ and ‘wear out’ deliberately recall verses 28 and 30."
     }
    ],
    "subheads": {
