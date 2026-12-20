@@ -2,7 +2,7 @@
  "id": "isaiah",
  "name": "Isaiah",
  "division": "Old Testament",
- "sourceNote": "Isaiah reader 1–10: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 230 source records map to stable numbered reader verses. WLC 8:23 maps to reader 9:1 and WLC 9:1–20 maps to reader 9:2–21; other verses are direct. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. The source workflow for reader chapters 11–66 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Isaiah reader 1–15: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 315 source records map to stable numbered reader verses. WLC 8:23 maps to reader 9:1 and WLC 9:1–20 maps to reader 9:2–21; other verses are direct. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. Isaiah 13:1, 14:28, and 15:1 retain their numbered pronouncement superscriptions. The source workflow for reader chapters 16–66 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -59,6 +59,31 @@
    {
     "source": "10:1–34",
     "reader": "10:1–34",
+    "verseOffset": 0
+   },
+   {
+    "source": "11:1–16",
+    "reader": "11:1–16",
+    "verseOffset": 0
+   },
+   {
+    "source": "12:1–6",
+    "reader": "12:1–6",
+    "verseOffset": 0
+   },
+   {
+    "source": "13:1–22",
+    "reader": "13:1–22",
+    "verseOffset": 0
+   },
+   {
+    "source": "14:1–32",
+    "reader": "14:1–32",
+    "verseOffset": 0
+   },
+   {
+    "source": "15:1–9",
+    "reader": "15:1–9",
     "verseOffset": 0
    }
   ]
@@ -1432,109 +1457,84 @@
    "verses": [
     {
      "v": 1,
-     "text": "A shoot will come up out of Jesse’s cut-off trunk.\nA new branch from his roots will bear fruit.{a}"
+     "text": "A shoot will come out of Jesse’s stump,\nand a branch from his roots will bear fruit."
     },
     {
      "v": 2,
-     "text": "Yahweh’s Spirit will rest on him.\nThe Spirit gives wisdom and understanding,\ngood plans and power,\nknowledge, and a deep respect for Yahweh.{b}"
+     "text": "Yahweh’s spirit will rest on him:\na spirit of wisdom and discernment,\na spirit of counsel and strength,\na spirit of knowledge and reverence for Yahweh."
     },
     {
      "v": 3,
-     "text": "Respect for Yahweh will be his joy.\nHe will not judge by how things look to his eyes,\nand he will not decide by what reaches his ears."
+     "text": "He will delight in reverence for Yahweh.\nHe will not judge by what his eyes see or decide by what his ears hear.{a}"
     },
     {
      "v": 4,
-     "text": "He will give the poor a fair trial.\nHe will make honest decisions for the gentle people of the land.\nHis spoken order will strike the earth like a rod,\nand a breath from his lips will put the wicked to death.{c}"
+     "text": "With righteousness he will judge the poor, and with fairness he will decide for the humble of the land.\nHe will strike the earth with the rod of his mouth and put the wicked to death with the breath of his lips."
     },
     {
      "v": 5,
-     "text": "Right living will be the belt around his waist,\nand truth will be the band around his hips."
+     "text": "Righteousness will be the belt around his waist,\nand faithfulness the belt around his hips."
     },
     {
      "v": 6,
-     "text": "Wolves will be guests of lambs.\nLeopards will curl up beside young goats.\nCalves, lion cubs, and fattened animals will be together,\nand a small child will guide them.{d}"
+     "text": "A wolf will live with a lamb, and a leopard lie down with a young goat.\nCalf, young lion, and fattened animal will be together, and a small child will lead them."
     },
     {
      "v": 7,
-     "text": "Cows will graze beside bears,\nand their babies will sleep next to each other.\nLions will munch hay like oxen."
+     "text": "Cow and bear will graze together, and their young will lie down together.\nThe lion will eat straw like the ox."
     },
     {
      "v": 8,
-     "text": "A baby will play at the hole of a cobra.\nA toddler will put a hand into a nest of vipers."
+     "text": "A nursing child will play by a cobra’s hole,\nand a weaned child will reach toward a viper’s den.{b}"
     },
     {
      "v": 9,
-     "text": "Nobody will hurt or ruin anything\non all of my holy mountain.\nThe earth will overflow with knowing Yahweh,\nas the ocean overflows with water."
+     "text": "No one will do harm or cause ruin anywhere on my holy mountain,\nfor the earth will be filled with knowledge of Yahweh as water covers the sea."
     },
     {
      "v": 10,
-     "text": "In that coming day, Jesse’s root will be a signal flag for the peoples. Nations will seek him out, and his home of rest will be full of glory.{e}"
+     "text": "On that day Jesse’s root will stand as a banner for peoples. Nations will seek him, and his resting place will be glorious."
     },
     {
      "v": 11,
-     "text": "In that coming day the Lord will stretch out his hand once more to reclaim the survivors of his people. They are scattered in Assyria, Egypt, Pathros, Cush, Elam, Shinar, Hamath, and the seacoast lands.{f}"
+     "text": "On that day the Lord will reach out his hand a second time to reclaim the remnant of his people still left in Assyria, Egypt, Pathros, Cush, Elam, Shinar, Hamath, and the coastlands of the sea."
     },
     {
      "v": 12,
-     "text": "He will raise a signal flag to the nations.\nHe will gather up the exiles of Israel\nand collect the scattered ones of Judah\nfrom the earth’s four corners."
+     "text": "He will raise a banner for the nations and gather the outcasts of Israel.\nHe will bring together the scattered people of Judah from the earth’s four corners."
     },
     {
      "v": 13,
-     "text": "Envy between Ephraim and Judah will disappear,\nand those who attack Judah will be cut off.\nEphraim will no longer resent Judah,\nand Judah will no longer bother Ephraim."
+     "text": "Ephraim’s jealousy will disappear, and those hostile to Judah will be cut off.\nEphraim will not envy Judah, and Judah will not harass Ephraim."
     },
     {
      "v": 14,
-     "text": "They will swoop down on the Philistine hillsides in the west.\nSide by side they will plunder the desert tribes to the east.\nEdom and Moab will fall under their power,\nand the Ammonites will take orders from them.{g}"
+     "text": "They will swoop down on the slopes of Philistia toward the sea and together plunder the people of the east.\nEdom and Moab will come under their power, and the Ammonites will obey them."
     },
     {
      "v": 15,
-     "text": "Yahweh will dry up the tongue of the Red Sea.\nHe will swing his hand over the River with a scorching wind\nand break it into seven small streams,\nso people can cross in sandals.{h}"
+     "text": "Yahweh will put an end to the tongue of Egypt’s sea and wave his hand over the River with his fierce wind.\nHe will break it into seven channels and let people cross in sandals.{c}"
     },
     {
      "v": 16,
-     "text": "A road will lead out of Assyria\nfor the rest of his people who are left,\njust as there was a road for Israel\nwhen they came out of Egypt."
+     "text": "There will be a highway for the remnant of his people left in Assyria,\nas there was for Israel on the day it came up from Egypt."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "11:1",
-     "text": "Jesse was David’s father (1 Samuel 16). His name may mean “Yahweh exists” or “gift.” “Branch” is Hebrew netser. Compare Matthew 2:23. The Septuagint says “a rod will come up, and a flower will grow from his root.”"
+     "ref": "11:3",
+     "text": "The Hebrew verb evokes smell or savoring. ‘Delight’ expresses that image without implying that the ruler gauges cases by scent."
     },
     {
      "m": "b",
-     "ref": "11:2",
-     "text": "The Septuagint adds “godliness” after “knowing” and puts “fear of God” in verse 3. This gives the seven gifts of the Spirit in later Christian teaching."
+     "ref": "11:8",
+     "text": "The Hebrew names two dangerous serpents; ‘cobra’ and ‘viper’ are traditional identifications, not precise species claims."
     },
     {
      "m": "c",
-     "ref": "11:4",
-     "text": "The Great Isaiah Scroll says “and with the breath of his lips the wicked will be killed.” Compare 2 Thessalonians 2:8."
-    },
-    {
-     "m": "d",
-     "ref": "11:6",
-     "text": "The Great Isaiah Scroll and the Septuagint say “will graze” in place of “fattened animals.” Compare 65:25."
-    },
-    {
-     "m": "e",
-     "ref": "11:10",
-     "text": "Romans 15:12 quotes this from the Septuagint: “the one who rises to rule the nations; the nations will hope in him.”"
-    },
-    {
-     "m": "f",
-     "ref": "11:11",
-     "text": "Pathros is southern Egypt. Cush is the Nile land south of Egypt (Nubia). Elam is in southwest Iran. Shinar is Babylonia. Hamath is in Syria. The Lord here is ‘Adonai."
-    },
-    {
-     "m": "g",
-     "ref": "11:14",
-     "text": "Edom means “red.” It lay south and east of the Dead Sea. Moab lay east of the Dead Sea. Ammon lay east of the Jordan River, around modern Amman."
-    },
-    {
-     "m": "h",
      "ref": "11:15",
-     "text": "Hebrew “put under the ban” (or “dry up”). The River is the Euphrates. The word for “scorching” is uncertain. “Red Sea” is Hebrew “the sea of Egypt.”"
+     "text": "The ‘tongue’ is a projecting part of Egypt’s sea. The River is conventionally the Euphrates. The rare term modifying the wind makes its exact quality uncertain."
     }
    ],
    "subheads": {
@@ -1551,49 +1551,34 @@
    "verses": [
     {
      "v": 1,
-     "text": "Then you will say,\n“Thank you, Yahweh!\nYou were angry at me,\nyet your anger turned away,\nand you gave me comfort.{a}"
+     "text": "On that day you will say,\n“I thank you, Yahweh. Though you were angry with me,\nyour anger turned away and you comforted me."
     },
     {
      "v": 2,
-     "text": "Look, God is my rescue.\nI will have faith and not tremble.\nYah, Yahweh, is my strength and my song,\nand he has become my rescue.”{b}"
+     "text": "Look, God is my salvation; I will trust and not be afraid.\nYah, Yahweh, is my strength and my song, and he has become my salvation.”{a}"
     },
     {
      "v": 3,
-     "text": "You will happily pull up water\nfrom the wells of salvation."
+     "text": "You will draw water with joy from the springs of salvation."
     },
     {
      "v": 4,
-     "text": "Then you will say,\n“Give thanks to Yahweh and call on his name!\nTell all the nations about his deeds.\nRemind them that his name is lifted high."
+     "text": "On that day you will say,\n“Give thanks to Yahweh; call on his name.\nMake his deeds known among the peoples; proclaim that his name is exalted."
     },
     {
      "v": 5,
-     "text": "Make music for Yahweh, because he has done magnificent things.\nLet the whole earth know this.{c}"
+     "text": "Sing to Yahweh, for he has done majestic things;\nlet this be known throughout the earth."
     },
     {
      "v": 6,
-     "text": "Shout and sing, people of Zion,\nbecause the Holy One of Israel is great, and he is among you.”{d}"
+     "text": "Cry out and sing for joy, you who dwell in Zion,\nfor great in your midst is the Holy One of Israel!”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "12:1",
-     "text": "In verse 1 “you” is singular. In verse 4 it is plural. The Great Isaiah Scroll says “and turned away.”"
-    },
-    {
-     "m": "b",
      "ref": "12:2",
-     "text": "Yah is a short form of the name Yahweh. Compare Exodus 15:2 and Psalm 118:14. The Great Isaiah Scroll says “God, God is my salvation.”"
-    },
-    {
-     "m": "c",
-     "ref": "12:5",
-     "text": "This follows the way the Hebrew is read aloud. The written form uses a different form of the same verb. The Great Isaiah Scroll does not have the words “let the whole earth know this.”"
-    },
-    {
-     "m": "d",
-     "ref": "12:6",
-     "text": "Or “you who live in Zion,” in a feminine form that stands for the city’s people."
+     "text": "The Hebrew has both Yah, the short form of the divine name, and Yahweh. The words for strength, song, and salvation echo Exodus 15:2."
     }
    ],
    "subheads": {
@@ -1611,148 +1596,113 @@
    "verses": [
     {
      "v": 1,
-     "text": "Here is a message about Babylon.{a} Isaiah son of Amoz saw it in a vision."
+     "text": "The pronouncement concerning Babylon that Isaiah son of Amoz saw."
     },
     {
      "v": 2,
-     "text": "Lift a banner on a bald hill.\nShout to the soldiers.\nWave them forward to enter the gates of the great."
+     "text": "Raise a banner on a bare mountain; call out to them.\nWave them on, so they enter the gates of the nobles."
     },
     {
      "v": 3,
-     "text": "I have given orders to the troops I set apart.\nI have summoned my warriors to carry out my anger,\nmy proud and happy fighters.{b}"
+     "text": "“I have commanded those I set apart. I have also called my warriors to carry out my anger, those who exult in my majesty.”"
     },
     {
      "v": 4,
-     "text": "Listen! A sound rumbles on the mountains,\nlike the noise of a vast crowd!\nListen to the uproar of kingdoms,\nnations massing together!\nYahweh of Armies is reviewing\nhis troops for war."
+     "text": "A crowd roars in the mountains, a sound like a numerous people!\nThe din of kingdoms and gathered nations! Yahweh of hosts is mustering an army for battle."
     },
     {
      "v": 5,
-     "text": "They arrive from a faraway country,\nfrom the farthest edge of the sky.\nYahweh and his weapons of rage come\nto ruin the whole land.{c}"
+     "text": "They come from a distant land, from the far end of the heavens,\nYahweh with the instruments of his fury, to bring ruin to the whole land."
     },
     {
      "v": 6,
-     "text": "Cry out in grief, because Yahweh’s day is close!\nIt arrives like ruin sent from Shaddai.{d}"
+     "text": "Wail, for Yahweh’s day is close.\nIt comes like devastation from the Almighty.{a}"
     },
     {
      "v": 7,
-     "text": "Every hand will hang limp,\nand every heart will turn to water."
+     "text": "That is why every hand will go limp and every human heart will melt."
     },
     {
      "v": 8,
-     "text": "They will be frightened.\nCramps and pain will grab them.\nThey will twist like a woman giving birth.\nThey will stare at one another in shock,\nwith faces red as flames."
+     "text": "Terror will seize them, with cramps and pains like a woman in labor.\nThey will stare at one another in shock, their faces aflame."
     },
     {
      "v": 9,
-     "text": "Look, the day of Yahweh is coming.\nIt is a harsh day of rage and burning anger.\nIt will make the land a wasteland\nand wipe the sinners out of it."
+     "text": "Look, Yahweh’s day is coming, cruel, with fury and burning anger,\nto make the land desolate and wipe its sinners out of it."
     },
     {
      "v": 10,
-     "text": "The stars of the sky and their groups, like Orion,\nwill refuse to shine.\nThe rising sun will be black,\nand the moon will give off no glow.{e}"
+     "text": "The stars of heaven and their constellations will not give their light.\nThe sun will be dark at its rising, and the moon will not shed its light.{b}"
     },
     {
      "v": 11,
-     "text": "I will punish the world for its evil\nand the wicked for their sins.\nI will stop the boasting of the proud\nand bring down the pride of cruel people."
+     "text": "“I will call the world to account for its evil, and the wicked for their guilt.\nI will end the arrogance of the insolent and humble the pride of tyrants."
     },
     {
      "v": 12,
-     "text": "I will make human beings harder to find than pure gold,\nrarer than the gold of Ophir.{f}"
+     "text": "I will make human beings scarcer than fine gold, people scarcer than the gold of Ophir."
     },
     {
      "v": 13,
-     "text": "So I will shake the heavens,\nand the earth will rattle loose from its place,\non the day that Yahweh of Armies pours out his fury,\non the day his anger blazes."
+     "text": "That is why I will make the heavens shake, and the earth will tremble out of place,\nat the fury of Yahweh of hosts, on the day of his burning anger.”"
     },
     {
      "v": 14,
-     "text": "Like a gazelle chased by hunters,\nlike sheep that no shepherd collects,\neach person will turn back to his own people,\nand each will run to his own country."
+     "text": "Like a gazelle chased away, like sheep with no one to gather them,\neach will turn to his own people and flee to his own land."
     },
     {
      "v": 15,
-     "text": "Anyone caught will be stabbed,\nand anyone captured will die by the sword."
+     "text": "Whoever is found will be pierced; whoever is caught will fall by the sword."
     },
     {
      "v": 16,
-     "text": "Their babies will be smashed as they watch.\nTheir homes will be stripped bare,\nand their wives will be raped.{g}"
+     "text": "Their little children will be killed before their eyes, their houses plundered, and their wives raped."
     },
     {
      "v": 17,
-     "text": "I am stirring up the Medes to come against Babylon.\nSilver means nothing to them,\nand gold holds no charm.{h}"
+     "text": "“Look, I am stirring up the Medes against them. They give no thought to silver and take no delight in gold."
     },
     {
      "v": 18,
-     "text": "Their arrows will cut down the young men.\nMercy for babies? They have none.\nPity for children? Not a drop."
+     "text": "Their bows will strike down young men. They will have no compassion for the child in the womb and show no pity to children.”"
     },
     {
      "v": 19,
-     "text": "Babylon is the finest of kingdoms,\nthe beauty and pride of the Chaldeans.\nIt will become like Sodom and Gomorrah,\nwhich God turned upside down.{i}"
+     "text": "Babylon, the jewel of kingdoms, the proud splendor of the Chaldeans,\nwill be like Sodom and Gomorrah when God overthrew them."
     },
     {
      "v": 20,
-     "text": "No one will ever live there again,\nnot through all the ages to come.\nNo nomad will set up a tent there.\nNo shepherd will let sheep rest there."
+     "text": "No one will live there again or settle there from generation to generation.\nNo Arab will pitch a tent there; no shepherd will rest his flock there."
     },
     {
      "v": 21,
-     "text": "Desert animals will rest there instead.\nHowling creatures will fill its houses.\nOstriches will live there,\nand wild goats will leap around.{j}"
+     "text": "Desert creatures will lie down there and their houses will fill with howling creatures.\nOstriches will settle there and wild goats will dance there.{c}"
     },
     {
      "v": 22,
-     "text": "Hyenas will cry out in its towers,\nand jackals will call in its fancy palaces.\nIts time is almost here,\nand its days will not be stretched out.{k}"
+     "text": "Hyenas will answer each other in its strongholds, and jackals in its pleasure palaces.\nIts time is close; its days will not be prolonged.{d}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "13:1",
-     "text": "Hebrew massa’, “burden” or “message.” It is the heading for the messages against the nations in chapters 13-23. Babylon (Hebrew Bavel) was the great city on the Euphrates River. Genesis 11:9 connects the name with balal, “to mix up.”"
+     "ref": "13:6",
+     "text": "The Hebrew sounds of ‘devastation’ (shod) and ‘Almighty’ (Shaddai) echo each other."
     },
     {
      "m": "b",
-     "ref": "13:3",
-     "text": "Or “those who are proud of my greatness.”"
+     "ref": "13:10",
+     "text": "The Hebrew uses a plural connected with the name for Orion; ‘constellations’ gives the collective sense without assuming only one named star group."
     },
     {
      "m": "c",
-     "ref": "13:5",
-     "text": "Or “the whole earth.”"
+     "ref": "13:21",
+     "text": "The animal words are difficult. ‘Wild goats’ can also be interpreted as goat-like beings; the text does not explain their dancing."
     },
     {
      "m": "d",
-     "ref": "13:6",
-     "text": "Shaddai is an old name for God, often translated “Almighty.” There is a word play in Hebrew between “ruin” (shod) and Shaddai."
-    },
-    {
-     "m": "e",
-     "ref": "13:10",
-     "text": "The Great Isaiah Scroll uses a different verb, “will not shine.” Compare Matthew 24:29 and Mark 13:24-25. The Hebrew word for “groups” is kesil, which names the star group Orion."
-    },
-    {
-     "m": "f",
-     "ref": "13:12",
-     "text": "Ophir was a far-off land known for gold (1 Kings 9:28). It may have been in southern Arabia or East Africa."
-    },
-    {
-     "m": "g",
-     "ref": "13:16",
-     "text": "The Great Isaiah Scroll does not have the last line."
-    },
-    {
-     "m": "h",
-     "ref": "13:17",
-     "text": "The Medes lived in northwest Iran. They joined the Persians to take Babylon in 539 BC."
-    },
-    {
-     "m": "i",
-     "ref": "13:19",
-     "text": "The Chaldeans were the people of southern Babylonia. Their kings ruled Babylon in the 600s and 500s BC. For Sodom and Gomorrah, see 1:9."
-    },
-    {
-     "m": "j",
-     "ref": "13:21",
-     "text": "Several of the animals in verses 21-22 are uncertain. The word for “wild goats” is Hebrew se’irim. It can also mean “goat spirits.” Compare Leviticus 17:7."
-    },
-    {
-     "m": "k",
      "ref": "13:22",
-     "text": "The Great Isaiah Scroll adds “again” (“will not be stretched out again”)."
+     "text": "The animal species and the word for the first ruined structures are uncertain; ‘hyenas’ and ‘strongholds’ are traditional possibilities."
     }
    ],
    "subheads": {
@@ -1774,213 +1724,168 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh will take pity on Jacob’s people. He will choose Israel again and settle them in their own land. Foreigners who live among them{a} will join them and stay close to Jacob’s family."
+     "text": "Yahweh will have compassion on Jacob and choose Israel again. He will settle them on their own soil, and resident foreigners will join them and attach themselves to Jacob’s house."
     },
     {
      "v": 2,
-     "text": "Nations will lead Israel’s people back to their own place. Then Israel will own those nations as servants, men and women, in Yahweh’s land. They will take captive the ones who held them captive and rule over those who forced them to work.{b}"
+     "text": "Peoples will take them and bring them to their place. On Yahweh’s land the house of Israel will take those peoples as male and female slaves. They will take captive those who held them captive and rule over their oppressors."
     },
     {
      "v": 3,
-     "text": "Yahweh will give you rest from your pain, your trouble, and the cruel slave labor you were forced to do."
+     "text": "When Yahweh gives you rest from your pain and turmoil and from the harsh service imposed on you,"
     },
     {
      "v": 4,
-     "text": "When that day comes, you will recite this mocking poem about Babylon’s king:\n“The bully is finished!\nHis wild rage is over!{c}"
+     "text": "you will take up this taunt against the king of Babylon:\n“How the oppressor has ceased! How his fury has ended!{a}"
     },
     {
      "v": 5,
-     "text": "Yahweh has snapped the stick of the wicked,\nthe royal rod of the rulers."
+     "text": "Yahweh has broken the staff of the wicked, the rod of rulers,"
     },
     {
      "v": 6,
-     "text": "It hit nations in a rage,\nblow after blow without a pause.\nIt ruled nations in anger\nand chased them with no one to stop it."
+     "text": "which struck peoples in fury with blow after blow,\nwhich ruled nations in anger with persecution that never let up."
     },
     {
      "v": 7,
-     "text": "At last the whole world is quiet and at peace,\nand people break out in song."
+     "text": "The whole earth rests and is quiet;\npeople burst into song."
     },
     {
      "v": 8,
-     "text": "Even the cypress trees are glad at your fall,\nand so are the cedars of Lebanon.\nThey say, ‘Since you went down,\nno woodcutter has come to chop us.’"
+     "text": "Even the cypresses celebrate over you, and the cedars of Lebanon say,\n‘Since you lay down, no one comes up to cut us down.’"
     },
     {
      "v": 9,
-     "text": "Down below, the place of the dead{d} stirs itself to meet you when you arrive.\nIt wakes up the ghosts of those who led the earth.\nIt lifts every king of the nations\nright off his throne."
+     "text": "Sheol below is stirred up to greet your arrival.\nIt rouses the shades for you, all who led the earth; it makes all the kings of the nations rise from their thrones."
     },
     {
      "v": 10,
-     "text": "They will all speak up\nand say to you,\n‘You’ve turned as weak as we are!\nYou’ve ended up just like us!’"
+     "text": "They all answer and say to you,\n‘You too have grown weak like us! You have become one of us!’"
     },
     {
      "v": 11,
-     "text": "Your pride was thrown down to the grave,\nalong with the sound of your harps.\nMaggots are the mattress under you,\nand worms are your blanket."
+     "text": "Your grandeur has been brought down to Sheol, along with the sound of your harps.\nMaggots are spread beneath you and worms are your covering."
     },
     {
      "v": 12,
-     "text": "You fell out of the sky,\nbright star, son of the dawn!\nYou were chopped down to the ground,\nyou who once knocked nations flat!{e}"
+     "text": "How you fell from heaven, shining one, son of dawn!\nHow you were cut down to earth, you who laid nations low!{b}"
     },
     {
      "v": 13,
-     "text": "You told yourself,\n‘I will climb up to heaven.\nI will set my throne\nabove the stars of God.\nI will sit on the mountain where the gods meet,\nfar away in the north.{f}"
+     "text": "You said in your heart, ‘I will climb to heaven; above the stars of God I will raise my throne.\nI will sit on the mountain of assembly, in the far reaches of the north.{c}"
     },
     {
      "v": 14,
-     "text": "I will rise over the clouds.\nI will make myself equal to the Most High.’{g}"
+     "text": "I will climb above the heights of the clouds; I will make myself like the Most High.’"
     },
     {
      "v": 15,
-     "text": "But you were dragged down to the grave,\nto the very bottom of the pit."
+     "text": "Yet you are brought down to Sheol, to the farthest depths of the pit."
     },
     {
      "v": 16,
-     "text": "Those who see you will stare.\nThey will think about you and ask,\n‘Is this the man who shook the earth\nand made kingdoms tremble,"
+     "text": "Those who see you stare and look you over:\n‘Is this the man who shook the earth and made kingdoms tremble,"
     },
     {
      "v": 17,
-     "text": "who turned the world into a desert,\nwho tore down its cities,\nand who never let his prisoners go home?’"
+     "text": "who made the world a wilderness and tore down its cities,\nwho would not let his prisoners go home?’"
     },
     {
      "v": 18,
-     "text": "All the other kings of the nations\nlie in honor,\nevery one in his own tomb."
+     "text": "All the kings of the nations lie in honor, each in his own resting place."
     },
     {
      "v": 19,
-     "text": "But you were tossed out of your grave\nlike a worthless branch.\nCorpses killed by the sword cover you,\nthose who sink to the stones of the pit.\nYou are like a dead body that has been stomped on.{h}"
+     "text": "But you have been thrown away from your grave like a loathsome branch,\ncovered with the slain, those pierced by the sword who go down to the stones of the pit,\nlike a corpse trampled underfoot.{d}"
     },
     {
      "v": 20,
-     "text": "You will not join them in a grave,\nbecause you wrecked your land\nand killed your own people.\nThe family line of evildoers\nwill never be named again."
+     "text": "You will not join them in burial, because you destroyed your land and killed your people.\nMay the offspring of evildoers never be named again!"
     },
     {
      "v": 21,
-     "text": "Make ready a killing place for his sons\nbecause of their fathers’ guilt.\nThey must never rise up to take the earth\nor cover the world with cities.”{i}"
+     "text": "Prepare death for his sons because of their ancestors’ guilt, lest they rise to possess the land and fill the face of the world with cities.”"
     },
     {
      "v": 22,
-     "text": "“I will rise up against them,” says Yahweh of Armies. “I will wipe out Babylon’s name and its survivors, its children and grandchildren,” says Yahweh.{j}"
+     "text": "“I will rise against them,” declares Yahweh of hosts; “I will cut off Babylon’s name and remnant, descendants and posterity,” declares Yahweh."
     },
     {
      "v": 23,
-     "text": "“I will turn it into a place for porcupines and a swamp. I will sweep it clean with a broom that destroys,” says Yahweh of Armies.{k}"
+     "text": "“I will make it the possession of the hedgehog, a place of pools.\nI will sweep it with the broom of destruction,” declares Yahweh of hosts.{e}"
     },
     {
      "v": 24,
-     "text": "Yahweh of Armies has made a promise:\n“Just as I planned it,\nit will happen.\nJust as I decided it,\nit will stand."
+     "text": "Yahweh of hosts has sworn, “As I have planned, so it will happen; as I have decided, so it will stand:"
     },
     {
      "v": 25,
-     "text": "I will crush Assyria in my own land.\nI will stomp on him on my mountains.\nHis yoke will slide off my people,\nand his load will come off their shoulders.”{l}"
+     "text": "I will break Assyria in my land and trample it on my mountains.\nIts yoke will come off my people, and its burden will lift from their shoulders.”"
     },
     {
      "v": 26,
-     "text": "This is the plan for the whole earth,\nand this is the hand reaching over all nations."
+     "text": "This is the plan laid over the whole earth, and this is the hand stretched out over all the nations."
     },
     {
      "v": 27,
-     "text": "If Yahweh of Armies has made a plan,\nwho can cancel it?\nIf his hand is reaching out,\nwho can push it back?"
+     "text": "Yahweh of hosts has planned it: who can thwart it?\nHis hand is stretched out: who can turn it back?"
     },
     {
      "v": 28,
-     "text": "The following message arrived the year King Ahaz died:{m}"
+     "text": "This pronouncement came in the year King Ahaz died:"
     },
     {
      "v": 29,
-     "text": "Philistines, don’t celebrate\njust because the stick that struck you has snapped.\nFrom a snake’s roots a viper will come,\nand its young will be a flying, fiery serpent.{n}"
+     "text": "“Do not rejoice, all Philistia, that the rod that struck you is broken.\nFrom a snake’s root a viper will come, and its fruit will be a flying fiery serpent.{f}"
     },
     {
      "v": 30,
-     "text": "The poor will graze on the best food,\nand the needy will lie down in safety.\nBut I will kill your roots with hunger,\nand your survivors will be slaughtered.{o}"
+     "text": "The firstborn of the poor will graze, and the needy will lie down in safety.\nI will kill your root by famine, and it will kill your remnant.{g}"
     },
     {
      "v": 31,
-     "text": "Wail, gate! Scream, city!\nPanic, all you Philistines!\nA cloud of smoke is coming from the north,\nand not one soldier is straggling behind.{p}"
+     "text": "Wail, gate! Cry aloud, city! Melt away, all Philistia!\nSmoke comes from the north, and no one straggles in its ranks.”"
     },
     {
      "v": 32,
-     "text": "What answer will be given to the messengers of that nation?\n“Yahweh built Zion,\nand the poor among his people will find shelter in her.”"
+     "text": "What answer will the messengers of the nation receive?\n“Yahweh founded Zion, and the afflicted among his people will find shelter in her.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "14:1",
-     "text": "Or “the stranger,” meaning a foreigner living among Israel."
+     "ref": "14:4",
+     "text": "The rare word at the end of the line is unsettled; ‘fury’ names the oppressive force in context. The taunt is explicitly addressed to Babylon’s king."
     },
     {
      "m": "b",
-     "ref": "14:2",
-     "text": "The Great Isaiah Scroll adds “many” (“many peoples”) and says “to their land and to their place.”"
+     "ref": "14:12",
+     "text": "Hebrew helel ben shachar is literally ‘shining one, son of dawn,’ an image in the taunt directed to Babylon’s king (14:4). The Hebrew does not give a personal name here."
     },
     {
      "m": "c",
-     "ref": "14:4",
-     "text": "Hebrew madhebah, a word that is not found anywhere else (old translations say “golden city”). The Great Isaiah Scroll has marhebah, “bullying” or “attack.” Many readers choose this reading."
+     "ref": "14:13",
+     "text": "Tsaphon means north, and can also evoke the name of a northern mountain. The Hebrew locates the assembly in its far reaches."
     },
     {
      "m": "d",
-     "ref": "14:9",
-     "text": "Hebrew Sheol. The ghosts are Hebrew repha’im, the dead. “Led the earth” is Hebrew “the he-goats of the earth,” meaning leaders."
+     "ref": "14:19",
+     "text": "The piled-up images are compressed: a rejected branch, the slain as a covering, pit stones, and a trampled body."
     },
     {
      "m": "e",
-     "ref": "14:12",
-     "text": "Hebrew helel ben shahar, “shining one, son of dawn.” It is probably the morning star (the planet Venus). Here it mocks the king of Babylon with a picture from old stories in which a bright god tried to climb to heaven."
+     "ref": "14:23",
+     "text": "The animal called qippod may be a hedgehog or porcupine; other identifications have been proposed."
     },
     {
      "m": "f",
-     "ref": "14:13",
-     "text": "Hebrew Tsaphon, “the north.” It was also the name of a mountain (Mount Zaphon in Syria) that Canaanites thought was the home of the gods. Or “the mountain of meeting.”"
+     "ref": "14:29",
+     "text": "The Hebrew image is a ‘flying fiery one’ in a progression of serpents; it does not identify a species."
     },
     {
      "m": "g",
-     "ref": "14:14",
-     "text": "Hebrew ‘Elyon, “the Most High.”"
-    },
-    {
-     "m": "h",
-     "ref": "14:19",
-     "text": "Or “like a rejected shoot.” Some read “like a hated stillborn baby.”"
-    },
-    {
-     "m": "i",
-     "ref": "14:21",
-     "text": "Or “with ruins.”"
-    },
-    {
-     "m": "j",
-     "ref": "14:22",
-     "text": "Hebrew “name and survivor, child (nin) and grandchild (neked).”"
-    },
-    {
-     "m": "k",
-     "ref": "14:23",
-     "text": "Or “the owl” or “the bittern.” The animal is uncertain."
-    },
-    {
-     "m": "l",
-     "ref": "14:25",
-     "text": "For Assyria see 10:5-19 and 37:36-38."
-    },
-    {
-     "m": "m",
-     "ref": "14:28",
-     "text": "Ahaz died about 715 BC (some date it 727). Hebrew massa’ means “message.” See 13:1."
-    },
-    {
-     "m": "n",
-     "ref": "14:29",
-     "text": "Philistia was the land of the Philistines. Compare 2:6. Hebrew saraph me’opheph, “a flying seraph,” maybe a winged snake. Compare 6:2, 30:6, and Numbers 21:6."
-    },
-    {
-     "m": "o",
      "ref": "14:30",
-     "text": "The Great Isaiah Scroll says “and I will kill your survivors.” Some read “the firstborn of the poor will feed in my pastures.”"
-    },
-    {
-     "m": "p",
-     "ref": "14:31",
-     "text": "Or “no one is alone at his post.” The Hebrew is uncertain."
+     "text": "‘Firstborn of the poor’ is an unusual expression for people in deep poverty. The last verb shifts to the third person without naming its agent, possibly the famine."
     }
    ],
    "subheads": {
@@ -1997,81 +1902,66 @@
    "verses": [
     {
      "v": 1,
-     "text": "This is a message about Moab.\nIn one night Ar in Moab was wrecked,\nand Moab is finished.\nIn one night Kir in Moab was wrecked,\nand Moab is finished.{a}"
+     "text": "The pronouncement concerning Moab.\nIn one night Ar of Moab was devastated and silenced;\nin one night Kir of Moab was devastated and silenced."
     },
     {
      "v": 2,
-     "text": "The people climb up to the temple. Dibon goes to its hilltop shrines to cry.\nMoab wails over Nebo and Medeba.\nHeads are shaved smooth,\nand beards are cut away.{b}"
+     "text": "They went up to the temple, to Dibon and to the high places, to weep.\nMoab wails over Nebo and Medeba. Every head is bald, every beard cut back.{a}"
     },
     {
      "v": 3,
-     "text": "In the streets they dress in sackcloth.\nOn the flat roofs and in the squares\neveryone howls and goes down in tears."
+     "text": "In the streets they put on sackcloth; on the roofs and in the squares\neveryone wails, coming down in tears."
     },
     {
      "v": 4,
-     "text": "Heshbon and Elealeh cry out,\nand their voices reach all the way to Jahaz.\nSo the armed men of Moab shout in fear,\nand their courage trembles.{c}"
+     "text": "Heshbon and Elealeh cry out; their voice is heard as far as Jahaz.\nSo Moab’s armed men cry out, and Moab trembles within.{b}"
     },
     {
      "v": 5,
-     "text": "My heart cries out for Moab.\nHer refugees run as far as Zoar and Eglath-shelishiyah.\nThey climb the slope of Luhith, weeping.\nOn the road to Horonaim\nthey cry out over the ruin.{d}"
+     "text": "My heart cries out for Moab. Its fugitives reach Zoar and Eglath-shelishiyah.\nThey weep as they go up the Ascent of Luhith.\nAlong the road to Horonaim they raise a cry over the ruin.{c}"
     },
     {
      "v": 6,
-     "text": "The waters of Nimrim are dried up.\nThe grass has withered, the young plants are gone,\nand nothing green is left.{e}"
+     "text": "The waters of Nimrim will become desolate.\nThe grass has dried up; new growth is gone, and nothing green remains."
     },
     {
      "v": 7,
-     "text": "So they carry off the wealth they earned\nand the goods they stored up\nacross the Willow Brook.{f}"
+     "text": "So they carry what they have acquired and saved\nacross the ravine of the willows.{d}"
     },
     {
      "v": 8,
-     "text": "The cry has gone all around Moab’s border.\nThe wailing reaches Eglaim,\nand the wailing reaches Beer-elim.{g}"
+     "text": "The cry has gone around the border of Moab.\nIts wailing reaches Eglaim, its wailing reaches Beer-elim."
     },
     {
      "v": 9,
-     "text": "The waters of Dimon are full of blood,\nand I am sending still more to Dimon:\nlions for the Moabites who get away\nand for the ones left in the land.{h}"
+     "text": "The waters of Dimon are full of blood. Yet I will bring more upon Dimon:\na lion for those who escape from Moab and for those left in the land.{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "15:1",
-     "text": "Moab was the kingdom east of the Dead Sea. Genesis 19:37 connects the name with “from father.” Ar and Kir were important cities of Moab. Kir means “wall” or “city.” “Finished” can also be “silenced.”"
+     "ref": "15:2",
+     "text": "The Hebrew ‘house’ can be a temple; the verse separately names Dibon and the high places."
     },
     {
      "m": "b",
-     "ref": "15:2",
-     "text": "Or “to Bayith” (which means “the house”). Dibon, Nebo, and Medeba were towns in Moab. Nebo was also a mountain and the name of a god. Shaving the head and beard were signs of mourning."
+     "ref": "15:4",
+     "text": "The final Hebrew phrase describes Moab’s distress in the singular; it may refer to the collective people or to each person’s inward fear."
     },
     {
      "m": "c",
-     "ref": "15:4",
-     "text": "Heshbon, Elealeh, and Jahaz were towns in northern Moab. The Septuagint says “the waist of Moab cries out.”"
+     "ref": "15:5",
+     "text": "Eglath-shelishiyah may be a place name or may be read ‘a three-year-old heifer.’ The draft keeps the wording as a name beside Zoar."
     },
     {
      "m": "d",
-     "ref": "15:5",
-     "text": "Zoar means “small” and was at the south end of the Dead Sea (Genesis 19:22). Eglath-shelishiyah may mean “the third Eglath.” Luhith and Horonaim (“two caves”) also appear on the Moabite Stone."
+     "ref": "15:7",
+     "text": "The ravine name may refer to willows or poplars; its location is uncertain."
     },
     {
      "m": "e",
-     "ref": "15:6",
-     "text": "Nimrim means “leopards,” a stream in southern Moab."
-    },
-    {
-     "m": "f",
-     "ref": "15:7",
-     "text": "Or “the Brook of Poplars” (or “of the Arabah”). It was probably the Zered, Moab’s southern border."
-    },
-    {
-     "m": "g",
-     "ref": "15:8",
-     "text": "Eglaim means “two pools.” Beer-elim means “well of the mighty ones” or “well of the oaks.”"
-    },
-    {
-     "m": "h",
      "ref": "15:9",
-     "text": "Dimon is probably a play on “Dibon” (verse 2) and dam, “blood.” The Great Isaiah Scroll says “Dibon,” as in the Latin Vulgate."
+     "text": "The pointed Hebrew here reads Dimon, distinct in spelling from Dibon in verse 2. The lion may be literal or an image for the further threat; the text does not explain it."
     }
    ],
    "subheads": {
