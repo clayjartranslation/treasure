@@ -2,7 +2,7 @@
  "id": "isaiah",
  "name": "Isaiah",
  "division": "Old Testament",
- "sourceNote": "Isaiah reader 1–65: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 1267 source records map to 1268 stable numbered reader verses. WLC 8:23 maps to reader 9:1 and WLC 9:1–20 maps to reader 9:2–21; the OSIS-marked WLC 63:19 splits across reader 63:19 and 64:1, and WLC 64:1–11 map to reader 64:2–12. Other covered verses are direct. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. Isaiah 13:1, 14:28, and 15:1 retain their numbered pronouncement superscriptions. Isaiah 17:1 and 19:1 retain their numbered pronouncements. Isaiah 30:6 retains its numbered pronouncement. Isaiah 38:9 retains the numbered superscription for Hezekiah’s poem. Isaiah 36–39 follows this source’s wording and sequence where the parallel account in 2 Kings differs. The servant poem continues from 52:13 through 53:12 across stable reader chapter coordinates. The source workflow for reader chapter 66 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Isaiah reader 1–66: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 1291 source records map to 1292 stable numbered reader verses. WLC 8:23 maps to reader 9:1 and WLC 9:1–20 maps to reader 9:2–21; the OSIS-marked WLC 63:19 splits across reader 63:19 and 64:1, and WLC 64:1–11 map to reader 64:2–12. All other verses are direct. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. Isaiah 13:1, 14:28, and 15:1 retain their numbered pronouncement superscriptions. Isaiah 17:1 and 19:1 retain their numbered pronouncements. Isaiah 30:6 retains its numbered pronouncement. Isaiah 38:9 retains the numbered superscription for Hezekiah’s poem. Isaiah 36–39 follows this source’s wording and sequence where the parallel account in 2 Kings differs. The servant poem continues from 52:13 through 53:12 across stable reader chapter coordinates. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -346,6 +346,11 @@
    {
     "source": "65:1–25",
     "reader": "65:1–25",
+    "verseOffset": 0
+   },
+   {
+    "source": "66:1–24",
+    "reader": "66:1–24",
     "verseOffset": 0
    }
   ]
@@ -8216,151 +8221,141 @@
    "verses": [
     {
      "v": 1,
-     "text": "This is what Yahweh says:\n“The sky is my throne,\nand the earth is my footstool.\nCould you possibly build me a house?\nWhere would my resting place be?{a}"
+     "text": "This is what Yahweh says:\n“Heaven is my throne, and earth is my footstool.\nWhat house could you build for me? Where could my resting place be?"
     },
     {
      "v": 2,
-     "text": "My own hand made all of this,\nand so it all came to be,”\nsays Yahweh.\n“These are the people I notice:\nthe humble, the broken in spirit,\nwho shake when I speak."
+     "text": "My hand made all these things, and so all these things came into being,” declares Yahweh.\n“But this is the one I will look upon: the poor and broken in spirit, who trembles at my word."
     },
     {
      "v": 3,
-     "text": "But the one who kills a bull is like one who kills a person.\nSomeone who gives a lamb is like one who wrings a dog’s neck.\nThe one who brings grain is like one who offers pig’s blood.\nThe one who burns incense as a reminder is like one who blesses an idol.{b}"
+     "text": "One who slaughters an ox is like one who kills a person;\none who sacrifices a lamb, like one who breaks a dog’s neck;\none who brings a grain offering, like one who brings pig’s blood;\none who burns frankincense as a memorial, like one who blesses a false god.\nThey chose their own ways, and their hearts delight in their detestable things.{a}"
     },
     {
      "v": 4,
-     "text": "They have picked their own ways,\nand they enjoy their disgusting habits.\nSo I will pick how to treat them harshly\nand bring on them the very things they fear.\nI called, and no one answered.\nI spoke, and no one listened.\nThey did what I call evil\nand chose what I do not like.”"
+     "text": "I too will choose harsh treatment for them and bring on them what they dread.\nI called and no one answered; I spoke and they did not listen.\nThey did evil in my sight and chose what did not please me.”"
     },
     {
      "v": 5,
-     "text": "Hear the word of Yahweh,\nyou who shake when he speaks:\n“Your own people hate you\nand throw you out because of my name.\nThey say, ‘Let Yahweh show his glory\nso we can see you happy.’\nBut they will be the ones put to shame."
+     "text": "Hear Yahweh’s word, you who tremble at it.\nYour own kin who hate you and drive you out for my name’s sake have said,\n“Let Yahweh be glorified, so we can see you rejoice.”\nBut they will be put to shame."
     },
     {
      "v": 6,
-     "text": "Hear it! A roar from the city!\nA roar from the temple!\nIt is the voice of Yahweh\npaying back his enemies."
+     "text": "A roar from the city! A voice from the temple!\nYahweh’s voice, repaying his enemies what they have earned."
     },
     {
      "v": 7,
-     "text": "“Before labor started,\nshe gave birth.\nBefore the pains came,\nshe delivered a son.{c}"
+     "text": "Before she went into labor, she gave birth;\nbefore the pains came, she delivered a boy."
     },
     {
      "v": 8,
-     "text": "Who ever heard of such a thing?\nWho has ever seen the like?\nIs it possible for a land to be born in a day?\nCan a whole people appear at once?\nYet Zion had barely started labor\nwhen she gave birth to her children."
+     "text": "Who has heard of such a thing? Who has seen anything like it?\nCan a country be brought to birth in a day? Can a nation be born all at once?\nYet Zion went into labor and gave birth to her children."
     },
     {
      "v": 9,
-     "text": "Would I bring a baby to the point of birth and then not let it be born?”\nasks Yahweh.\n“Would I, who deliver babies, shut the womb?”\nasks your God."
+     "text": "“Would I bring her to the point of birth and not bring the child out?” says Yahweh.\n“Would I, who bring forth children, close the womb?” says your God."
     },
     {
      "v": 10,
-     "text": "“Celebrate with Jerusalem and cheer for her,\nall who love her.\nJoin her in her joy,\nall who mourned over her."
+     "text": "Rejoice with Jerusalem and be glad for her, all who love her!\nSing out in joy with her, all who have mourned for her,"
     },
     {
      "v": 11,
-     "text": "You will drink deeply\nfrom her comforting breast.\nYou will drink and be thrilled\nby the flood of her glory.”{d}"
+     "text": "so you may nurse and be satisfied at her comforting breast,\nso you may drink deeply and delight in her abundant glory.{b}"
     },
     {
      "v": 12,
-     "text": "This is what Yahweh says:\n“Look, I will send peace flowing to her like a river\nand the riches of nations like a flood.\nYou will drink as a nursing child, be carried on her hip,\nand rocked on her knees."
+     "text": "For this is what Yahweh says:\n“Look, I will spread peace over her like a river, and the glory of the nations like a river in flood.\nYou will nurse, be carried on the hip and be bounced on the knees."
     },
     {
      "v": 13,
-     "text": "Just like a mother consoling her child,\nI will console you.\nIn Jerusalem you will find comfort."
+     "text": "Like someone comforted by their mother, so I will comfort you.\nIn Jerusalem you will find comfort.”"
     },
     {
      "v": 14,
-     "text": "When you see this, your hearts will be glad,\nand your bones will flourish like fresh grass.\nYahweh’s hand will be known among his servants,\nand his anger among his enemies."
+     "text": "You will see, and your hearts will rejoice. Your bones will sprout like grass.\nYahweh’s hand will become known to his servants, and his fury to his enemies."
     },
     {
      "v": 15,
-     "text": "Look, Yahweh is coming in fire.\nHis chariots are like a storm.\nHe will answer his anger with fury\nand his warning with flames of fire."
+     "text": "Look! Yahweh is coming in fire and his chariots like a whirlwind,\nto bring back his fierce anger and his rebuke in flames of fire."
     },
     {
      "v": 16,
-     "text": "Yahweh will judge the whole earth\nwith fire and with his sword,\nand many will be killed by Yahweh.{e}"
+     "text": "For Yahweh will enter into judgment with all humanity by fire and by his sword;\nmany will be killed by Yahweh."
     },
     {
      "v": 17,
-     "text": "“Some people make themselves holy and clean to enter the gardens,\nwalking behind the one in the center.{f}\nThey eat pig meat, disgusting creatures and mice.\nThey will all come to an end together,” says Yahweh."
+     "text": "“Those who set themselves apart and purify themselves for the gardens,\nfollowing the one in the middle, eating pig’s flesh, unclean things and mice,\nwill all come to an end together,” declares Yahweh.{c}"
     },
     {
      "v": 18,
-     "text": "“I know what they do and what they think.{g}\nI will gather every nation and language to me.\nThey will arrive and see my glory."
+     "text": "“As for me—their deeds and their plans! The time is coming to gather all nations and languages;\nthey will come and see my glory.{d}"
     },
     {
      "v": 19,
-     "text": "I will set a sign among them.\nI will send some of the survivors to far-off lands:\nto Tarshish, Pul and Lud, famous for their bows,{h}\nto Tubal and Javan, and to distant islands\nthat have heard nothing about me and have not seen my glory.\nThey will tell of my glory to the nations."
+     "text": "I will set a sign among them and send survivors from them to the nations:\nTarshish, Pul and Lud, the bowmen, Tubal and Javan, the far coastlands\nthat have not heard of me or seen my glory.\nThey will declare my glory among the nations.{e}"
     },
     {
      "v": 20,
-     "text": "From every nation they will bring all your relatives\nas a gift to Yahweh.\nThey will come on horses and in chariots and wagons,\non mules and camels,\nto my holy mountain, Jerusalem,” says Yahweh.\n“They will come as Israelites bring grain offerings\nin clean dishes to Yahweh’s house."
+     "text": "They will bring all your kin from the nations as an offering to Yahweh,\non horses, in chariots, in litters, on mules and on carriages,\nto Jerusalem my holy mountain,” says Yahweh,\n“as the Israelites bring an offering in a clean vessel to Yahweh’s house.{f}"
     },
     {
      "v": 21,
-     "text": "And I will pick some of them as well\nto be priests and Levites,” says Yahweh.{i}"
+     "text": "From among them I will also take some to be priests and Levites,” says Yahweh.{g}"
     },
     {
      "v": 22,
-     "text": "“Just as the new sky and new earth\nthat I am making\nwill last in front of me,” says Yahweh,\n“so your children and your name will last."
+     "text": "“For as the new heavens and the new earth I am making will stand before me,” declares Yahweh,\n“so your offspring and your name will stand."
     },
     {
      "v": 23,
-     "text": "Every month on the new moon\nand every week on the Sabbath,\neveryone will come to bow down to me,”\nsays Yahweh."
+     "text": "From new moon to new moon and Sabbath to Sabbath,\nall humanity will come to bow down before me,” says Yahweh."
     },
     {
      "v": 24,
-     "text": "“They will go out and gaze\non the corpses of the people\nwho turned against me.\nTheir worm will not die,\ntheir fire will not go out,\nand everyone will be sickened by them.”{j}"
+     "text": "They will go out and see the bodies of those who rebelled against me.\nTheir worm will not die and their fire will not go out;\nthey will be a horror to all humanity.{h}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "66:1",
-     "text": "Stephen quotes verses 1-2 in Acts 7:49-50. Compare 1 Kings 8:27."
+     "ref": "66:3",
+     "text": "The Hebrew places each act beside its counterpart without an explicit comparative word. The rendering understands the four lines as condemnatory comparisons, not new ritual instructions."
     },
     {
      "m": "b",
-     "ref": "66:3",
-     "text": "Or “like one who worships evil.”"
+     "ref": "66:11",
+     "text": "The final word for the abundance the nursing figure supplies is rare. The parallel with a comforting breast guides the reading."
     },
     {
      "m": "c",
-     "ref": "66:7",
-     "text": "Compare Revelation 12:5."
+     "ref": "66:17",
+     "text": "The WLC has a written/read gender difference in ‘one in the middle.’ The verse does not identify the person or thing being followed."
     },
     {
      "m": "d",
-     "ref": "66:11",
-     "text": "The Hebrew word ziz is uncertain. It can mean “abundance.”"
+     "ref": "66:18",
+     "text": "The opening Hebrew is a fragment: ‘And I, their deeds and their plans,’ followed by a feminine verb ‘is coming.’ No verb explaining Yahweh’s relation to their deeds appears in the first fragment."
     },
     {
      "m": "e",
-     "ref": "66:16",
-     "text": "Some ancient copies read a little differently here."
+     "ref": "66:19",
+     "text": "The WLC names Pul, not Put. The phrase ‘drawers of the bow’ follows Lud, though its precise scope is open. Javan and the far coastlands are also named separately."
     },
     {
      "m": "f",
-     "ref": "66:17",
-     "text": "The Hebrew text has “one,” perhaps a female priest or goddess."
+     "ref": "66:20",
+     "text": "Two of the Hebrew terms for transport are rare; litters and carriages are possible identifications. The source lists five forms of transport."
     },
     {
      "m": "g",
-     "ref": "66:18",
-     "text": "The Hebrew is short here: “And I, their deeds and their thoughts.”"
+     "ref": "66:21",
+     "text": "The Hebrew does not explicitly identify which group is meant by ‘from among them.’"
     },
     {
      "m": "h",
-     "ref": "66:19",
-     "text": "Hebrew “who draw the bow.” The Greek Old Testament has “Put” for Pul."
-    },
-    {
-     "m": "i",
-     "ref": "66:21",
-     "text": "The Great Isaiah Scroll adds “for me.”"
-    },
-    {
-     "m": "j",
      "ref": "66:24",
-     "text": "Jesus uses the last lines for Gehenna in Mark 9:48. When this book is read in a synagogue, verse 23 is read again at the end."
+     "text": "The numbered final verse is retained in full. Some reading traditions repeat the prior verse afterward; the WLC does not number that repetition as a new verse."
     }
    ],
    "subheads": {
