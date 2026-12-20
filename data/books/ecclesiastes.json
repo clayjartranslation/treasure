@@ -2,7 +2,7 @@
  "id": "ecclesiastes",
  "name": "Ecclesiastes",
  "division": "Old Testament",
- "sourceNote": "Ecclesiastes reader 1–10: fresh thought-for-thought English from public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Eccl.xml. Raw SHA-256 2dfc858d19048f6479eca33b9fe781c2d7e9059e9ae3ab0b37b802d3afec02bb; Git blob 8e071f175b233629e75b227da78e407f8fdb2d69. All 198 source records map to stable numbered reader verses; WLC 4:17 opens reader chapter 5, followed by WLC 5:1–19. Reader 6–10 maps directly to WLC 6–10. The source workflow for reader chapters 11–12 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Ecclesiastes reader 1–12: fresh thought-for-thought English from public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Eccl.xml. Raw SHA-256 2dfc858d19048f6479eca33b9fe781c2d7e9059e9ae3ab0b37b802d3afec02bb; Git blob 8e071f175b233629e75b227da78e407f8fdb2d69. All 222 source records map to stable numbered reader verses; WLC 4:17 opens reader chapter 5, followed by WLC 5:1–19. Reader 6–12 maps directly to WLC 6–12. The Teacher’s closing refrain remains in 12:8 and the epilogue remains in 12:9–14. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -59,6 +59,16 @@
    {
     "source": "10:1–20",
     "reader": "10:1–20",
+    "verseOffset": 0
+   },
+   {
+    "source": "11:1–10",
+    "reader": "11:1–10",
+    "verseOffset": 0
+   },
+   {
+    "source": "12:1–14",
+    "reader": "12:1–14",
     "verseOffset": 0
    }
   ]
@@ -1296,27 +1306,27 @@
    "verses": [
     {
      "v": 1,
-     "text": "Throw your bread out on the water,\nbecause after many days you will find it again."
+     "text": "Send your bread out across the water;\nafter many days you will find it again.{a}"
     },
     {
      "v": 2,
-     "text": "Share what you have with seven people, or even eight,\nbecause you do not know what trouble may come to the land."
+     "text": "Give a share to seven, and even to eight,\nfor you do not know what trouble will come upon the land.{b}"
     },
     {
      "v": 3,
-     "text": "When clouds are heavy,\nthey pour rain on the earth.\nAnd when a tree falls, whether to the south or north,\nit stays where it falls."
+     "text": "When clouds fill with rain, they empty it onto the earth.\nWhether a tree falls south or north,\nthere it lies, where it fell."
     },
     {
      "v": 4,
-     "text": "Anyone who keeps checking the wind will never plant.\nAnyone who keeps looking at the clouds will never harvest."
+     "text": "Whoever keeps watching the wind will never sow;\nwhoever keeps looking at the clouds will never reap."
     },
     {
      "v": 5,
-     "text": "You do not know which way the wind{a} blows,\nor how a baby’s bones grow inside a pregnant woman.\nIn the same way, you cannot understand what God is doing,\nfor he makes everything."
+     "text": "You do not know the path of the wind, or how bones take shape in a womb with child.\nJust so, you do not know the work of God, who does all things.{c}"
     },
     {
      "v": 6,
-     "text": "Plant your seed in the morning,\nand do not rest your hands in the evening,\nbecause you do not know which will do well, this one or that one,\nor whether both will do well."
+     "text": "Sow your seed in the morning, and in the evening do not let your hands rest.\nYou do not know which will thrive, this one or that, or whether both will do well."
     },
     {
      "v": 7,
@@ -1324,32 +1334,42 @@
     },
     {
      "v": 8,
-     "text": "However many years someone lives, he should enjoy every one of them. Still, he should keep in mind that dark days will be many. Everything that is coming is a breath."
+     "text": "If a person lives many years, let them rejoice in them all.\nBut let them remember the days of darkness, for there will be many.\nEverything that comes is vapor."
     },
     {
      "v": 9,
-     "text": "Be happy, young man, while you are young.\nLet your heart be glad in your prime.\nFollow what your heart desires\nand what your eyes see.{b}\nJust understand that God will hold you accountable\nfor all of it."
+     "text": "Rejoice, young man, in your youth; let your heart bring you joy in your early days.\nFollow where your heart leads and where your eyes look.\nBut know that for all these things God will bring you to judgment.{d}"
     },
     {
      "v": 10,
-     "text": "Chase sadness out of your heart,\nand keep pain away from your body,\nbecause youth and dark hair{c} are a breath."
+     "text": "Put vexation out of your heart and keep pain away from your body,\nfor youth and the dawn of life are vapor.{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "11:5",
-     "text": "Or “the spirit” or “the breath of life” that enters an unborn child."
+     "ref": "11:1",
+     "text": "The Hebrew leaves the image as bread sent across water, then found again. Giving freely and sending out goods are both possible applications; the saying itself names neither."
     },
     {
      "m": "b",
-     "ref": "11:9",
-     "text": "The Septuagint says, “Walk in the ways of your heart without blame, but not by what your eyes see.”"
+     "ref": "11:2",
+     "text": "The text does not say whether the shares are given to people, assigned to ventures, or otherwise distributed. The point stated is that trouble cannot be predicted."
     },
     {
      "m": "c",
+     "ref": "11:5",
+     "text": "The same Hebrew word can mean wind, breath, or spirit. The line about bones in a pregnant womb may give a second mystery or describe where the breath of life goes. The translation preserves both images without resolving the connection."
+    },
+    {
+     "m": "d",
+     "ref": "11:9",
+     "text": "The Hebrew retains both invitations, to follow the heart and the eyes, and ends with the warning about God’s judgment."
+    },
+    {
+     "m": "e",
      "ref": "11:10",
-     "text": "Hebrew shacharuth. It probably means “the black hair” of youth, or it may mean “the dawn.”"
+     "text": "The rare Hebrew word rendered ‘dawn of life’ may evoke dawn or the dark hair of youth; either way, the paired expression concerns early life."
     }
    ],
    "subheads": {
@@ -1368,96 +1388,106 @@
    "verses": [
     {
      "v": 1,
-     "text": "Remember your Creator{a} while you are young,\nbefore the hard days come,\nand the years arrive when you will say,\n“I get no joy from them.”"
+     "text": "Remember your Creator while you are young, before the days of trouble come and the years draw near when you will say, “I take no pleasure in them,”{a}"
     },
     {
      "v": 2,
-     "text": "Remember him before the sun, the light,\nthe moon, and the stars go dark,\nand the clouds return after the storm."
+     "text": "before the sun and the light grow dark, with the moon and the stars,\nand the clouds return after the rain."
     },
     {
      "v": 3,
-     "text": "Remember him when the guards of the house shake,\nthe strong men bend over,\nthe women who grind grain stop because so few are left,\nand those who look out the windows see only shadows.{b}"
+     "text": "That is the day when the keepers of the house tremble and the strong men stoop,\nwhen the women grinding grain stop because few are left,\nand the women looking through the windows see only dimly.{b}"
     },
     {
      "v": 4,
-     "text": "The doors to the street are shut,\nand the sound of grinding fades.\nPeople wake up at the sound of a bird,\nand all the songs grow quiet."
+     "text": "The doors to the street are shut as the sound of grinding fades.\nSomeone rises at the sound of a bird,\nand all the voices of song sink low.{c}"
     },
     {
      "v": 5,
-     "text": "People fear high places,\nand dangers are on the road.\nThe almond tree is in bloom,{c}\nthe grasshopper drags itself along,\nand desire fades like the caper berry.{d}\nThis is because a person is going to his everlasting home,\nand mourners walk through the streets."
+     "text": "People will fear heights, and terrors will lie along the road.\nThe almond tree blossoms, the grasshopper drags itself along, and the caper berry fails.\nFor a person goes to their lasting home, and mourners circle through the street.{d}"
     },
     {
      "v": 6,
-     "text": "Remember him before the silver cord snaps,{e}\nthe golden bowl breaks,\nthe jar shatters at the spring,\nand the wheel is smashed at the well."
+     "text": "Remember before the silver cord snaps and the golden bowl shatters,\nbefore the pitcher breaks at the spring and the wheel shatters at the cistern,{e}"
     },
     {
      "v": 7,
-     "text": "Then the dust goes back into the ground,\nand the life-giving breath{f} goes home to God, who gave it."
+     "text": "before the dust returns to the earth as it was,\nand the breath returns to God, who gave it.{f}"
     },
     {
      "v": 8,
-     "text": "“Breath of breaths,” says Qoheleth.\n“It is all a breath.”"
+     "text": "Vapor upon vapor, says the Teacher;\nit is all vapor."
     },
     {
      "v": 9,
-     "text": "Qoheleth was wise, and he also taught the people what he knew. He weighed, studied, and arranged many proverbs."
+     "text": "Besides being wise, the Teacher taught the people knowledge. He weighed and examined many proverbs and put them in order."
     },
     {
      "v": 10,
-     "text": "Qoheleth searched for the right words and wrote down true words carefully."
+     "text": "The Teacher sought words that would please, and words of truth were written down plainly and honestly.{g}"
     },
     {
      "v": 11,
-     "text": "The words of wise people are like sticks that prod. Collections of their sayings are like nails driven in tight. They are all given by one Shepherd."
+     "text": "The words of wise people are like goads; collected sayings are like nails driven firmly in.\nThey were given by one shepherd.{h}"
     },
     {
      "v": 12,
-     "text": "Besides these, my child, take this warning: there is no end to making books, and too much study wears out the body."
+     "text": "Beyond these, my son, be warned: there is no end to making many books, and much study wearies the body."
     },
     {
      "v": 13,
-     "text": "Now that everything has been heard, here is the conclusion: respect God and obey his commands, because this is the whole duty of everyone.{g}"
+     "text": "Here is the end of the matter; all has been heard.\nFear God and keep his commandments, for this concerns every person.{i}"
     },
     {
      "v": 14,
-     "text": "God will judge everything people do, including everything hidden, whether good or bad."
+     "text": "God will bring every deed into judgment, including every hidden thing, whether good or evil."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "12:1",
-     "text": "The Hebrew word is plural, probably to show greatness. Some readers hear a word game with bor, “pit” (the grave), or beer, “well” (a man’s wife, as in Proverbs 5:15–18)."
+     "text": "The Hebrew form rendered ‘Creator’ is plural in form. The usual contextual sense is singular; no extra referent is supplied."
     },
     {
      "m": "b",
      "ref": "12:3",
-     "text": "Verses 3–5 are often read as a picture of old age: shaking arms, bent legs, few teeth, and weak eyes. Others read them as a home in mourning."
+     "text": "The house and its workers are left as images. They are often read as a picture of aging, but the poem does not assign a fixed meaning to each detail."
     },
     {
      "m": "c",
-     "ref": "12:5",
-     "text": "Its white blossoms are often taken as a picture of white hair."
+     "ref": "12:4",
+     "text": "The Hebrew calls the low sounds ‘daughters of song’; the singular subject that rises at the bird’s sound is unnamed."
     },
     {
      "m": "d",
      "ref": "12:5",
-     "text": "This is probably the caper plant. People thought its buds made them hungry."
+     "text": "The almond, grasshopper, and caper are named without interpreting them as parts of the body. The line about the caper may also evoke the failing of appetite or desire. ‘Lasting home’ points to death in this context."
     },
     {
      "m": "e",
      "ref": "12:6",
-     "text": "This follows the margin of the Hebrew text. The written text says “removed.”"
+     "text": "The reading tradition has a form taken here as the silver cord snapping or loosening; the written form can be read ‘is removed.’ The spring and cistern are named separately."
     },
     {
      "m": "f",
      "ref": "12:7",
-     "text": "Or “spirit.” Hebrew ruach."
+     "text": "The Hebrew word can also be rendered ‘spirit’; see 3:19–21 and 11:5. The line names God as the giver."
     },
     {
      "m": "g",
+     "ref": "12:10",
+     "text": "The Hebrew speaks of what is written with uprightness or straightforwardness and calls the words true; it does not explicitly name the writer of that clause."
+    },
+    {
+     "m": "h",
+     "ref": "12:11",
+     "text": "The phrase rendered ‘collected sayings’ literally uses language for ‘masters of collections,’ which could point to the sayings or their collectors. The ‘one shepherd’ is not expressly identified."
+    },
+    {
+     "m": "i",
      "ref": "12:13",
-     "text": "Literally “for this is all of humanity” or “this is every person’s duty.”"
+     "text": "Literally, ‘for this is all of the human being’ or ‘for this is the whole of humanity.’ The conclusion may express what is incumbent on a person or whom the instruction concerns."
     }
    ],
    "subheads": {
