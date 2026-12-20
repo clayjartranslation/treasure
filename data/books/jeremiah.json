@@ -2,7 +2,7 @@
  "id": "jeremiah",
  "name": "Jeremiah",
  "division": "Old Testament",
- "sourceNote": "Jeremiah reader 1–15: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew and Aramaic, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Jer.xml. Raw SHA-256 0b54894a01c30c0d88b56c5e4fd6432688ef234e50227959cccb8c0a9209d762; Git blob aef38ee68cc7ad5cd5c6c6a956e7b4aa7d174775. All 390 numbered WLC source records map one-to-one to 390 stable numbered reader verses. WLC 8:23 maps to reader 9:1; WLC 9:1–25 map to reader 9:2–26, following the OSIS English-numbering notes. Other covered records map directly. Reader 10:11 is Aramaic; the surrounding verses are Hebrew. The numbered book opening remains in verses 1:1–3. Existing editorial headings remain separate from source verse text. Reader chapters 16–52 are unchanged; this source attribution applies only to chapters 1–15. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Jeremiah reader 1–20: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew and Aramaic, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Jer.xml. Raw SHA-256 0b54894a01c30c0d88b56c5e4fd6432688ef234e50227959cccb8c0a9209d762; Git blob aef38ee68cc7ad5cd5c6c6a956e7b4aa7d174775. All 494 numbered WLC source records map one-to-one to 494 stable numbered reader verses. WLC 8:23 maps to reader 9:1; WLC 9:1–25 map to reader 9:2–26, following the OSIS English-numbering notes. Other covered records map directly. Reader 10:11 is Aramaic; the surrounding verses are Hebrew. The numbered book opening remains in verses 1:1–3. Existing editorial headings remain separate from source verse text. Reader chapters 21–52 are unchanged; this source attribution applies only to chapters 1–20. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -84,6 +84,31 @@
    {
     "source": "15:1–21",
     "reader": "15:1–21",
+    "verseOffset": 0
+   },
+   {
+    "source": "16:1–21",
+    "reader": "16:1–21",
+    "verseOffset": 0
+   },
+   {
+    "source": "17:1–27",
+    "reader": "17:1–27",
+    "verseOffset": 0
+   },
+   {
+    "source": "18:1–23",
+    "reader": "18:1–23",
+    "verseOffset": 0
+   },
+   {
+    "source": "19:1–15",
+    "reader": "19:1–15",
+    "verseOffset": 0
+   },
+   {
+    "source": "20:1–18",
+    "reader": "20:1–18",
     "verseOffset": 0
    }
   ]
@@ -2388,104 +2413,104 @@
    "verses": [
     {
      "v": 1,
-     "text": "Then Yahweh spoke to me again. He said,"
+     "text": "Yahweh’s word came to me:"
     },
     {
      "v": 2,
-     "text": "“You must not take a wife. You must not raise a family in this place."
+     "text": "“Do not take a wife for yourself or have sons or daughters in this place."
     },
     {
      "v": 3,
-     "text": "I am telling you what will happen to the children born here, to their mothers, and to their fathers in this land."
+     "text": "For this is what Yahweh says about the sons and daughters born here and about the mothers who bear them and the fathers who have children in this land:"
     },
     {
      "v": 4,
-     "text": "They will die of terrible diseases. Not a single person will mourn them or give them a grave. Their corpses will be left lying in the open like manure. Sword and starvation will finish them off, and vultures and wild beasts will feed on what remains.”"
+     "text": "They will die of terrible diseases. No one will mourn or bury them; they will lie like dung on the ground. Others will perish by sword or famine, and the dead will become food for the birds of the sky and the animals of the land."
     },
     {
      "v": 5,
-     "text": "Yahweh says, “Do not go into a house where people are holding a funeral meal.{a} Do not go there to weep or to comfort them. My peace has been taken from this people,” Yahweh announces. “I have taken away My faithful love and My kindness.{b}"
+     "text": "This is what Yahweh says: Do not enter a house of mourning. Do not go to lament or grieve for them. For I have withdrawn my peace, faithful love, and compassion from this people, declares Yahweh.{a}"
     },
     {
      "v": 6,
-     "text": "The great and the small alike will die in this land, and they will lie unburied. Nobody will mourn. Nobody will gash his body or shave his head in grief for them."
+     "text": "Great and small alike will die in this land. No one will bury them, mourn them, or cut themselves or shave their heads in grief for them.{b}"
     },
     {
      "v": 7,
-     "text": "Nobody will bring food to comfort those who are grieving over the dead. Nobody will give them a drink to comfort them, not even when a father or a mother dies."
+     "text": "No one will break bread to comfort a mourner for the dead or offer a cup of consolation to someone grieving a father or mother."
     },
     {
      "v": 8,
-     "text": "“And stay away from any house where a feast is going on. Do not join them at the table for food and wine."
+     "text": "You must not enter a house of feasting either, to sit with them and eat and drink."
     },
     {
      "v": 9,
-     "text": "Yahweh of Armies, the God of Israel, says this: Pay attention! While you are still alive, you will see Me put an end to every happy sound in this place. There will be no more laughing and celebrating. There will be no more cheerful voices of a groom and his bride."
+     "text": "For this is what Yahweh of armies, the God of Israel, says: In your lifetime and before your eyes, I will bring the sounds of joy and celebration to an end in this place, the voices of bridegroom and bride."
     },
     {
      "v": 10,
-     "text": "“You will tell these people all this. Then they will ask you, ‘Why has Yahweh threatened us with such a terrible disaster? What is our crime? What have we ever done to offend Yahweh our God?’"
+     "text": "When you tell this people all these things, they will ask you, ‘Why has Yahweh threatened us with so great a disaster? What have we done wrong? What sin have we committed against Yahweh our God?’"
     },
     {
      "v": 11,
-     "text": "Then tell them this: ‘Yahweh says, “It is because your ancestors left Me. They chased after other gods. They worshiped and served them. They walked away from Me and did not obey My teaching."
+     "text": "Then tell them, ‘It is because your ancestors abandoned me, declares Yahweh. They followed other gods, served them and bowed down to them. They abandoned me and did not keep my instruction."
     },
     {
      "v": 12,
-     "text": "And each of you has acted even worse than they did. You stubbornly follow your own evil hearts, and none of you listens to Me."
+     "text": "You have done worse than your ancestors. Look how each of you follows the stubbornness of an evil heart instead of listening to me."
     },
     {
      "v": 13,
-     "text": "That is why I will hurl you out of this country into a land unknown to you and to your ancestors. There you will serve other gods day and night, because I will show you no kindness.”’"
+     "text": "So I will throw you out of this land into one that neither you nor your ancestors have known. There you will serve other gods day and night, because I will show you no favor.’"
     },
     {
      "v": 14,
-     "text": "“But a day is coming,” Yahweh announces, “when people will stop making promises by saying, ‘As sure as Yahweh lives, the One who led the Israelites out of Egypt.’"
+     "text": "So the days are coming,” declares Yahweh, “when people will no longer say, ‘As surely as Yahweh lives, who brought the Israelites up from the land of Egypt.’"
     },
     {
      "v": 15,
-     "text": "Instead, they will say, ‘As sure as Yahweh lives, the One who led the Israelites out of the north country and out of every other land where He had scattered them.’ Yes, I will return them to their own soil, which I gave to their ancestors."
+     "text": "Instead they will say, ‘As surely as Yahweh lives, who brought the Israelites up from the north country and from all the lands where he had driven them.’ I will bring them back to their own soil, which I gave to their ancestors."
     },
     {
      "v": 16,
-     "text": "“But for now I am sending for many fishermen,” Yahweh announces. “They will catch these people like fish. After that I will send for many hunters. They will track them down on every mountain and every hill and in the cracks of the rocks."
+     "text": "I am sending for many fishers,” declares Yahweh, “and they will catch them. After that I will send for many hunters, and they will hunt them from every mountain and hill and from the cracks in the rocks."
     },
     {
      "v": 17,
-     "text": "I watch everything they do. Nothing they do is hidden from Me. Their sin cannot be kept out of My sight."
+     "text": "My eyes are on all their ways. None is hidden from me, and their wrongdoing is not concealed from my sight."
     },
     {
      "v": 18,
-     "text": "First{c} I will make them pay twice over for their wrong and their sin. They have made My land unclean with the lifeless shapes of their disgusting idols. They have filled the land that belongs to Me with their hateful gods.”"
+     "text": "First I will make them pay double for their wrongdoing and sin. They have profaned my land with the carcasses of their detestable things and filled my inheritance with their abominations.”{c}"
     },
     {
      "v": 19,
-     "text": "Yahweh, You give me strength and keep me safe like a fortress.\nWhen trouble comes, I run to You.\nNations from the ends of the earth will come to You.\nThey will say, “Our ancestors owned nothing but lies,\nfalse gods that were useless and empty."
+     "text": "Yahweh, my strength, my stronghold, my refuge when trouble comes,\nnations will come to you from the ends of the earth and say,\n“Our ancestors left us nothing but lies, empty things of no use.”"
     },
     {
      "v": 20,
-     "text": "Can people make their own gods?\nThings like that are no gods!”"
+     "text": "Can people make gods for themselves?\nThose things are not gods at all."
     },
     {
      "v": 21,
-     "text": "“So I will teach them,” Yahweh says.\n“This time I will make them understand\nhow strong and mighty My hand is.\nThen they will know that My name is Yahweh.”"
+     "text": "“So I will make them know. This time I will make them know my hand and my might.\nThey will know that my name is Yahweh.”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "16:5",
-     "text": "Hebrew marzeach, a special meal held to mourn the dead."
+     "text": "The Hebrew names a house used for a communal gathering. Here lament and condolence identify the kind of gathering; verse 8 names a house of feasting."
     },
     {
      "m": "b",
-     "ref": "16:5",
-     "text": "The Septuagint does not have “My faithful love and My kindness” or the first half of verse 6."
+     "ref": "16:6",
+     "text": "The text lists ancient mourning customs, not commands to perform them."
     },
     {
      "m": "c",
      "ref": "16:18",
-     "text": "The Septuagint does not have the word “First.”"
+     "text": "The Hebrew calls the detestable objects ‘carcasses’; the wording keeps the image of dead things defiling the land."
     }
    ],
    "subheads": {
@@ -2512,158 +2537,153 @@
    "verses": [
     {
      "v": 1,
-     "text": "“Judah’s sin has been cut into stone with an iron tool. A point of hard diamond{a} scraped it into their hearts. It is carved on the horns of their altars too.{b}"
+     "text": "Judah’s sin is written with an iron stylus,\ncut with a tip of hard stone on the tablet of their hearts\nand on the horns of your altars.{a}"
     },
     {
      "v": 2,
-     "text": "Their children even think about those altars. They remember the Asherah poles{c} under every green tree and on the high hills."
+     "text": "Their children remember their altars and their sacred poles\nbeside leafy trees, on the high hills.{b}"
     },
     {
      "v": 3,
-     "text": "My mountain in the open country, I will give away your wealth and all your treasures as loot. I will do the same to your hilltop shrines, because of the sin spread across your land."
+     "text": "My mountain in the open country! Your wealth and all your treasures I will hand over as plunder,\nyour worship heights as well, because of sin throughout your territory.{c}"
     },
     {
      "v": 4,
-     "text": "The land I gave you will slip from your grasp, and you will have caused it. In a country you have never seen, you will be slaves to your enemies. My anger is a fire that you lit, and it will never go out.”"
+     "text": "You yourself will let go of the inheritance I gave you.\nI will make you serve your enemies in a land you do not know.\nFor you have kindled a fire in my anger that will burn forever."
     },
     {
      "v": 5,
-     "text": "Yahweh says: “Anyone who trusts in human strength is under a curse. That person leans on weak flesh, and his heart turns away from Yahweh."
+     "text": "This is what Yahweh says: “Cursed is the one who trusts in human beings,\nwho takes mortal flesh for strength and whose heart turns away from Yahweh."
     },
     {
      "v": 6,
-     "text": "He will be like a desert bush{d} in the dry plain. Good times will pass him by and he will not notice. He will live on baked ground in the wasteland, in salty soil where nobody can live."
+     "text": "That person will be like a scrub bush in the dry plain, unable to see good when it comes.\nThey will live among the scorched places of the wilderness, in a salt land where no one lives."
     },
     {
      "v": 7,
-     "text": "“But the person who trusts in Yahweh is happy. Yahweh Himself is the one he counts on."
+     "text": "Blessed is the one who trusts in Yahweh,\nwho makes Yahweh their security."
     },
     {
      "v": 8,
-     "text": "He is like a tree growing next to a river, sending its roots toward the water. When heat comes, it is not afraid. Its leaves stay green. When no rain falls, it does not fret, and the fruit keeps coming.”"
+     "text": "They will be like a tree planted by water, sending out its roots beside a stream.\nIt does not notice when heat comes; its foliage stays green.\nIt is not anxious in a year of drought and never stops bearing fruit.{d}"
     },
     {
      "v": 9,
-     "text": "Nothing is as crooked{e} as the human heart. It is sick past healing. Who could ever know it?"
+     "text": "The heart is more deceitful than anything else, and desperately sick.\nWho can understand it?"
     },
     {
      "v": 10,
-     "text": "“I, Yahweh, search every heart. I test the deepest thoughts. I give each person what his life has earned, the result of what he has done.”"
+     "text": "I, Yahweh, search the heart and test the deepest thoughts,\nto give each person what their ways deserve, the fruit of their deeds.”"
     },
     {
      "v": 11,
-     "text": "A bird may sit on eggs it never laid. A man who gets rich by cheating is like that bird. His wealth leaves him in the middle of his life, and in the end he looks like a fool."
+     "text": "Like a partridge brooding over what it did not lay\nis someone who grows rich dishonestly.\nHalfway through their life it leaves them, and in the end they turn out to be a fool.{e}"
     },
     {
      "v": 12,
-     "text": "From the beginning, our holy place has been a glorious throne raised up high."
+     "text": "A throne of glory, high from the beginning,\nis the place of our sanctuary."
     },
     {
      "v": 13,
-     "text": "Yahweh, You are Israel’s hope. All who leave You will be ashamed. Those who turn away from You{f} will have their names written in the dust. They have left Yahweh, the fountain of fresh water."
+     "text": "Yahweh, hope of Israel, all who abandon you will be put to shame.\n“Those who turn away from me will be written in the earth,”\nfor they have abandoned Yahweh, the spring of living water.{f}"
     },
     {
      "v": 14,
-     "text": "Yahweh, make me whole, and I will be whole. Save me, and I will be saved. My praise belongs to You alone."
+     "text": "Heal me, Yahweh, and I will be healed.\nSave me, and I will be saved, for you are my praise."
     },
     {
      "v": 15,
-     "text": "Listen to what people say to me. “Where is the message from Yahweh? Let it happen now!”"
+     "text": "Look what they say to me: “Where is Yahweh’s word?\nLet it come, then!”"
     },
     {
      "v": 16,
-     "text": "I never begged You to send a disaster.{g} I never wanted that terrible day to come. You know this. You heard every word that came from my mouth."
+     "text": "But I have not hurried away from being a shepherd who follows you,\nnor have I longed for the day of calamity. You know all that passed my lips; it was right before you.{g}"
     },
     {
      "v": 17,
-     "text": "Do not frighten me. You are my safe place when trouble comes."
+     "text": "Do not become a terror to me.\nYou are my refuge when disaster comes."
     },
     {
      "v": 18,
-     "text": "Make those who chase me feel shame, but not me. Let them be terrified, but not me. Bring the day of trouble on them. Break them again and again!"
+     "text": "Let my pursuers be shamed, not me. Let them be terrified, not me.\nBring the day of disaster upon them, and break them with a double blow."
     },
     {
      "v": 19,
-     "text": "Yahweh said to me, “Take your place in the People’s Gate.{h} Kings of Judah walk through it when they leave the city and when they return. Go to every other gate of Jerusalem too."
+     "text": "This is what Yahweh told me: “Go stand at the People’s Gate, where the kings of Judah enter and leave, and at all the gates of Jerusalem."
     },
     {
      "v": 20,
-     "text": "Say this to them: ‘Kings of Judah, listen to Yahweh’s message. So must all of Judah and everyone in Jerusalem who comes through these gates."
+     "text": "Tell them: Listen to Yahweh’s word, kings of Judah, all Judah and all Jerusalem’s people who enter through these gates."
     },
     {
      "v": 21,
-     "text": "Yahweh says: Watch yourselves! On the Sabbath day you must not haul any burden, and you must not carry one into Jerusalem through its gates."
+     "text": "This is what Yahweh says: For your own lives’ sake, take care not to carry a load on the Sabbath day and bring it through Jerusalem’s gates."
     },
     {
      "v": 22,
-     "text": "Do not take a load out of your houses on the Sabbath. Do no work of any kind. Make the Sabbath day holy, just as I ordered your ancestors."
+     "text": "Do not carry a load out of your houses on the Sabbath day or do any work. Keep the Sabbath day holy, as I commanded your ancestors."
     },
     {
      "v": 23,
-     "text": "But they would not listen. They paid no attention. They were stubborn and refused to hear Me or learn from Me."
+     "text": "But they would not listen or give ear. They stiffened their necks so as not to listen or accept correction."
     },
     {
      "v": 24,
-     "text": "But if you truly obey Me,” Yahweh announces, “and you stop bringing burdens through this city’s gates on the Sabbath, and you set that day apart by not working,"
+     "text": "If you truly listen to me, declares Yahweh, and do not bring loads through the city gates on the Sabbath day, but keep the Sabbath day holy by doing no work on it,"
     },
     {
      "v": 25,
-     "text": "then kings who sit on David’s throne will come through these gates, and so will their officials. They will ride in chariots or on horses. The men of Judah and the people living in Jerusalem will come with them. This city will have people in it for all time."
+     "text": "then through the gates of this city will come kings and officials who sit on David’s throne, riding in chariots and on horses, they and their officials, the people of Judah and the inhabitants of Jerusalem. This city will be inhabited forever.{h}"
     },
     {
      "v": 26,
-     "text": "People will arrive from the towns of Judah, from the villages around Jerusalem, from Benjamin’s land, from the Shephelah,{i} from the hills, and from the Negev. They will carry burnt offerings and other sacrifices to Yahweh’s house. Some will bring grain gifts and incense. Others will bring thank offerings."
+     "text": "People will come from Judah’s towns, the land around Jerusalem, the territory of Benjamin, the foothills, the hill country and the Negev. They will bring burnt offerings, sacrifices, grain offerings, frankincense and gifts of thanksgiving to Yahweh’s house."
     },
     {
      "v": 27,
-     "text": "“But if you refuse to listen, and you will not keep the Sabbath day holy, and you carry loads through the gates of Jerusalem on that day, then I will start a fire at those gates. It will burn up the palaces of Jerusalem, and nobody will put it out.’”"
+     "text": "But if you do not listen to me, if you fail to keep the Sabbath day holy and carry a load through the gates of Jerusalem on that day, I will set fire to her gates. It will consume Jerusalem’s fortified houses and will not go out.”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "17:1",
-     "text": "Hebrew shamir, a very hard stone, perhaps emery or diamond."
+     "text": "The Hebrew names an iron pen and a tip of shamir, an extremely hard material whose exact mineral identity is uncertain. The verse shifts from ‘their hearts’ to ‘your altars.’"
     },
     {
      "m": "b",
-     "ref": "17:1",
-     "text": "The Septuagint does not have verses 1-4. Verses 3-4 partly repeat 15:13-14."
+     "ref": "17:2",
+     "text": "The Hebrew begins ‘as their children remember.’ The attachment to the preceding sentence is difficult. The sacred poles are Asherah objects."
     },
     {
      "m": "c",
-     "ref": "17:2",
-     "text": "Asherah was a Canaanite goddess. Her symbol was a wooden pole or a carved tree."
+     "ref": "17:3",
+     "text": "The Hebrew can be read as ‘my mountain in the field’; where the phrase belongs and how it relates to the worship heights are uncertain."
     },
     {
      "m": "d",
-     "ref": "17:6",
-     "text": "Hebrew ar’ar, a desert shrub, perhaps a juniper or a small tamarisk. The Septuagint has “wild tamarisk.”"
+     "ref": "17:8",
+     "text": "The WLC read form means ‘it does not see’ and echoes verse 6. The unpointed written form can be read ‘it does not fear’; the following line speaks of not being anxious."
     },
     {
      "m": "e",
-     "ref": "17:9",
-     "text": "Hebrew aqov, “crooked, tricky.” It sounds like the name Jacob."
+     "ref": "17:11",
+     "text": "The bird is traditionally identified as a partridge. The Hebrew picture is of brooding over what it did not lay; the image is not a claim about how all partridges behave."
     },
     {
      "m": "f",
      "ref": "17:13",
-     "text": "Hebrew “from Me.”"
+     "text": "‘Those who turn away from me’ follows the WLC reading tradition in its shift of person. ‘Written in the earth’ retains the image without supplying what is written or how long it lasts."
     },
     {
      "m": "g",
      "ref": "17:16",
-     "text": "Or, with a small change, “I never ran away from being a shepherd who follows You.” The Hebrew is hard to understand."
+     "text": "The opening Hebrew is difficult, literally something like ‘I did not hurry away from shepherding after you.’ The main line keeps the shepherd and the act of following."
     },
     {
      "m": "h",
-     "ref": "17:19",
-     "text": "Or “the Gate of the Sons of the People.” Nobody knows where it stood."
-    },
-    {
-     "m": "i",
-     "ref": "17:26",
-     "text": "Shephelah means “lowland.” It is the low hills between Judah’s hill country and the coastal plain."
+     "ref": "17:25",
+     "text": "The Hebrew associates both ‘kings and officials’ with coming through the gates, then speaks of sitting on David’s throne and repeats ‘their officials.’ The exact grouping is compressed."
     }
    ],
    "subheads": {
@@ -2685,117 +2705,117 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh gave Jeremiah a message."
+     "text": "This is the word Yahweh gave Jeremiah:"
     },
     {
      "v": 2,
-     "text": "“Go at once to the house of a potter. I will give you My words when you get there.”"
+     "text": "“Get up and go down to the potter’s house. There I will let you hear what I have to say.”"
     },
     {
      "v": 3,
-     "text": "I went to the potter’s shop. He was sitting at his work, spinning a two-part wheel.{a}"
+     "text": "I went down to the potter’s house and found him working at the wheel.{a}"
     },
     {
      "v": 4,
-     "text": "A pot he was making from clay came out ruined in his hands. So he squeezed the clay into a lump and shaped a different pot, one that pleased him."
+     "text": "The clay vessel he was making spoiled in his hands, so he worked it again into a different vessel, whatever seemed right to him."
     },
     {
      "v": 5,
-     "text": "Then a message from Yahweh came to me."
+     "text": "Then Yahweh’s word came to me:"
     },
     {
      "v": 6,
-     "text": "“People of Israel, am I not free to do with you what this potter did?” Yahweh asks. “You are in My hands the way clay is in the potter’s hands."
+     "text": "“House of Israel, can I not do with you as this potter has done?” declares Yahweh. “Look, you are in my hand, house of Israel, as clay is in the potter’s hand."
     },
     {
      "v": 7,
-     "text": "Sometimes I announce that I will pull up a nation or a kingdom, tear it down, and wipe it out."
+     "text": "One moment I may speak about uprooting, tearing down and destroying a nation or a kingdom."
     },
     {
      "v": 8,
-     "text": "If that nation gives up its wicked ways after My warning, I change My mind. I do not send the disaster I had planned."
+     "text": "If the nation I spoke about turns from its evil, I will relent concerning the disaster I planned to bring upon it."
     },
     {
      "v": 9,
-     "text": "Other times I announce that I will build up a nation or a kingdom and plant it."
+     "text": "Another moment I may speak about building up and planting a nation or a kingdom."
     },
     {
      "v": 10,
-     "text": "If that nation does evil in My eyes and will not obey Me, I change My mind about the good I promised it."
+     "text": "If it does evil in my sight and refuses to listen to my voice, I will relent concerning the good I promised to do for it."
     },
     {
      "v": 11,
-     "text": "So now, speak to Judah’s men and to everyone in Jerusalem: ‘Yahweh says this. Right now I am forming a disaster against you, and I am drawing up plans to hit you. Each of you, leave your evil road. Fix how you live and what you do.’"
+     "text": "Now tell the people of Judah and the inhabitants of Jerusalem: ‘This is what Yahweh says: I am shaping a disaster against you and laying plans against you. Please turn, every one of you, from your evil ways. Change the way you live and what you do.’{b}"
     },
     {
      "v": 12,
-     "text": "But they will say, ‘Forget it! We will follow our own plans. Each one of us will do whatever his stubborn, wicked heart wants.’”"
+     "text": "But they will say, ‘There is no point. We will follow our own plans, each of us doing what our stubborn, evil heart dictates.’”"
     },
     {
      "v": 13,
-     "text": "So Yahweh says this:\n“Ask the nations around you.\nHas any of them heard of this before?\nVirgin Israel has done a horrible thing."
+     "text": "So this is what Yahweh says: “Ask among the nations; who has heard anything like this?\nVirgin Israel has done a deeply shocking thing."
     },
     {
      "v": 14,
-     "text": "Do the snows of Lebanon ever melt from its rocky heights?{b}\nDo the cold streams that flow from far away ever dry up?{c}"
+     "text": "Does the snow of Lebanon leave the rock out in the open country?\nDo cold waters flowing from afar ever fail?{c}"
     },
     {
      "v": 15,
-     "text": "Yet My people have forgotten Me.\nThey burn incense to empty idols.\nThose idols made them stumble on the old, ancient roads.\nNow they walk on side paths,\nnot on a road that has been built up."
+     "text": "Yet my people have forgotten me. They burn offerings to what is empty.\nThey have been made to stumble in their ways, in the ancient paths,\nand to walk on byways, on a road no one has prepared.{d}"
     },
     {
      "v": 16,
-     "text": "Their land will turn into a sight that makes travelers gasp. People will whistle at it for all time. Everyone walking by will stand stunned and shake their heads."
+     "text": "They are making their land a wasteland, something people will hiss at forever.\nEveryone who passes by will recoil and shake their head."
     },
     {
      "v": 17,
-     "text": "I will scatter them before their enemies as an east wind scatters dust. When their day of ruin arrives, they will see My back and not My face.”{d}"
+     "text": "I will scatter them before the enemy like an east wind.\nI will show them my back, not my face, on the day of their ruin.”"
     },
     {
      "v": 18,
-     "text": "Some people said, “Come on, let’s make plans against Jeremiah. We will always have priests to teach us, wise men to advise us, and prophets to speak for God. Let’s tear him down with our words. Let’s not listen to any of his messages.”"
+     "text": "Then they said, “Come, let’s make plans against Jeremiah. Instruction will not disappear from the priest, nor counsel from the wise, nor a word from the prophet. Come, let’s strike him with our tongues and pay no attention to anything he says.”"
     },
     {
      "v": 19,
-     "text": "Yahweh, pay attention to me!\nHear what my opponents say about me."
+     "text": "Pay attention to me, Yahweh,\nand hear what my opponents are saying."
     },
     {
      "v": 20,
-     "text": "Is evil the right reward for kindness?\nYet they have dug a pit to catch me.\nRemember, I stood in Your presence\nand spoke up for them,\nhoping Your fury would leave them alone."
+     "text": "Is evil supposed to be paid back for good? They dug a pit to take my life.\nRemember how I stood before you to speak on their behalf, to turn your fury away from them."
     },
     {
      "v": 21,
-     "text": "So let their children go hungry.\nGive them over to the power of the sword.\nLet wives lose their sons and their husbands.\nLet death strike down the men,\nand let the sword cut down the young soldiers in battle."
+     "text": "So give their children over to famine and hand them over to the sword.\nLet their wives lose their children and become widows.\nLet their men be put to death, their young men killed by the sword in battle."
     },
     {
      "v": 22,
-     "text": "Let screams ring out from their homes\nwhen You suddenly send raiders against them.\nThey dug a pit to catch me.\nThey hid traps for my feet."
+     "text": "Let a cry be heard from their houses when you bring a band of raiders on them without warning.\nFor they dug a pit to catch me and hid traps for my feet."
     },
     {
      "v": 23,
-     "text": "But You know, Yahweh,\nevery plan they have made to kill me.\nDo not forgive their guilt.\nDo not wipe their sin from Your sight.\nLet them fall down in front of You.\nDeal with them when You are angry."
+     "text": "You, Yahweh, know every plan they have made to kill me.\nDo not forgive their wrongdoing or erase their sin from your sight.\nLet them fall before you. Deal with them in the time of your anger."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "18:3",
-     "text": "Hebrew “the two stones,” the upper and lower wheels of a potter’s wheel. His feet turned it."
+     "text": "The Hebrew calls the potter’s wheel apparatus ‘the two stones’; the term refers to the equipment on which the potter was working."
     },
     {
      "m": "b",
-     "ref": "18:14",
-     "text": "The Hebrew of this line is uncertain. Perhaps “the rock of Sirion,” another name for Mount Hermon."
+     "ref": "18:11",
+     "text": "‘Shaping’ uses the same Hebrew verb family as ‘potter’ in verses 2–6."
     },
     {
      "m": "c",
      "ref": "18:14",
-     "text": "Or “Do foreign, cold, flowing waters ever get pulled up?” The Hebrew is hard."
+     "text": "Both questions are difficult. The Hebrew speaks of Lebanon’s snow, a rock of the open country, and flowing cold waters described as foreign or from afar. The wording does not supply a place name for the rock."
     },
     {
      "m": "d",
-     "ref": "18:17",
-     "text": "The Hebrew letters can also be read with other vowels. Some ancient copies read “I will look at them.”"
+     "ref": "18:15",
+     "text": "The Hebrew introduces an unnamed plural subject in ‘they made them stumble’; here it remains open who or what caused the stumbling."
     }
    ],
    "subheads": {
@@ -2814,80 +2834,75 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh told me, “Go to a potter and buy a clay jar.{a} Ask a few elders of the people and a few of the senior priests to come with you."
+     "text": "This is what Yahweh said: “Go buy an earthenware flask from a potter, and take some of the elders of the people and some of the elders of the priests with you."
     },
     {
      "v": 2,
-     "text": "Walk to the Ben-Hinnom Valley, where the Potsherd Gate{b} opens onto it. Call out there the words I give you."
+     "text": "Go out to the Valley of Ben-hinnom, at the entrance to the Potsherd Gate. There proclaim the words I will give you.{a}"
     },
     {
      "v": 3,
-     "text": "Say, ‘You kings of Judah, and all you who live in Jerusalem, hear what Yahweh of Armies, Israel’s God, declares. A disaster is coming to this place. It will be so awful that anyone who hears of it will feel his ears ring."
+     "text": "Say: ‘Hear Yahweh’s word, kings of Judah and inhabitants of Jerusalem. This is what Yahweh of armies, the God of Israel, says: I am bringing disaster upon this place. The ears of everyone who hears of it will ring."
     },
     {
      "v": 4,
-     "text": "These people turned away from Me. They treated this place as if it belonged to strangers. They sent incense up to gods that they, their ancestors, and Judah’s kings had never even heard of. They stained this place with the blood of people who did no wrong."
+     "text": "They abandoned me. They made this place foreign to me and burned offerings here to other gods that neither they, their ancestors nor the kings of Judah had known. They filled this place with innocent blood."
     },
     {
      "v": 5,
-     "text": "They built places to worship Baal. There they burned their sons in fire as gifts to Baal. I never gave that order. I never even mentioned it. The idea never came into My thoughts."
+     "text": "They built worship heights for Baal to burn their sons as burnt offerings to him. I did not command it, speak of it or ever consider it."
     },
     {
      "v": 6,
-     "text": "So listen. The time is coming,” Yahweh announces, “when nobody will use the names Topheth or Ben-Hinnom Valley for this place any longer. It will be known as the Valley of Killing."
+     "text": "So the days are coming, declares Yahweh, when this place will no longer be called Topheth or the Valley of Ben-hinnom, but the Valley of Slaughter."
     },
     {
      "v": 7,
-     "text": "Right here I will empty out{c} the plans of Judah and Jerusalem, the way water is emptied from a jar. Their enemies will make them fall by the sword. Those hunting for their lives will find them. I will give their corpses to the birds of the sky and the animals of the land to eat."
+     "text": "Here I will empty out the plans of Judah and Jerusalem. I will make them fall by the sword before their enemies, at the hands of those seeking their lives. I will give their bodies to the birds of the sky and the animals of the land for food.{b}"
     },
     {
      "v": 8,
-     "text": "I will turn this city into a shocking wreck. Everyone passing by will gasp and hiss when they see all its wounds."
+     "text": "I will make this city a place of desolation and scorn. Everyone who passes by will recoil and hiss at all the blows it has suffered."
     },
     {
      "v": 9,
-     "text": "Enemies will close in and press hard on the city. The people inside will be so hungry that they will turn to the bodies of their sons and daughters for food. Neighbors will even eat each other.’"
+     "text": "Under the siege and distress brought on by their enemies, by those seeking their lives, I will make them eat even their own sons and daughters, and they will eat one another.’”"
     },
     {
      "v": 10,
-     "text": "“Then break the jar while the men who came with you are watching."
+     "text": "Then break the flask in front of the people who have gone with you."
     },
     {
      "v": 11,
-     "text": "Tell them, ‘Yahweh of Armies says: I will break this people and this city, the way a person breaks a clay pot that can never be mended. The dead will be buried in Topheth until no more space is left."
+     "text": "Tell them: “This is what Yahweh of armies says: I will break this people and this city just as a potter’s vessel is broken beyond repair. They will bury their dead in Topheth because there is no other place to bury them."
     },
     {
      "v": 12,
-     "text": "This is how I will treat this place and everyone who lives in it,” Yahweh announces. “I will make this city just like Topheth."
+     "text": "This is what I will do to this place and its people,” declares Yahweh. “I will make this city like Topheth."
     },
     {
      "v": 13,
-     "text": "Every house in Jerusalem will be unclean, and so will the royal palaces of Judah. They will be like Topheth. On those rooftops people made smoke for the stars of the sky and poured out wine for other gods.’”"
+     "text": "The houses of Jerusalem and the houses of the kings of Judah will be unclean like Topheth. This applies to every house where they burned offerings to all the stars of heaven on the rooftops and poured out drink offerings to other gods.”"
     },
     {
      "v": 14,
-     "text": "Jeremiah went back from Topheth, where Yahweh had sent him to speak. He stood in the yard of Yahweh’s house and told all the people,"
+     "text": "Jeremiah came back from Topheth, where Yahweh had sent him to prophesy. He stood in the courtyard of Yahweh’s house and told all the people:"
     },
     {
      "v": 15,
-     "text": "“Yahweh of Armies, the God of Israel, says: Listen! I am about to bring on this city and on every town around it each disaster I promised. They have been stubborn and would not listen to My words.”"
+     "text": "“This is what Yahweh of armies, the God of Israel, says: I am bringing on this city and all its towns every disaster I spoke against it, because they stiffened their necks and refused to listen to my words.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "19:1",
-     "text": "Hebrew baqbuq, a flask with a narrow neck. The word sounds like the gurgle of pouring water."
+     "ref": "19:2",
+     "text": "The gate’s Hebrew name has differing written and traditional read forms. ‘Potsherd Gate’ conveys the association with pottery; its location has not been fixed by the wording."
     },
     {
      "m": "b",
-     "ref": "19:2",
-     "text": "Hebrew Harsith, perhaps the gate where broken pottery was thrown away."
-    },
-    {
-     "m": "c",
      "ref": "19:7",
-     "text": "Hebrew baqqothi, a word play on baqbuq, “jar” (verse 1)."
+     "text": "The Hebrew verb for emptying or undoing the plans sounds like the word for ‘flask’ in verse 1; the translation keeps the emptying image."
     }
    ],
    "subheads": {
@@ -2906,92 +2921,102 @@
    "verses": [
     {
      "v": 1,
-     "text": "The priest Pashhur son of Immer was the officer in charge of Yahweh’s house. He heard Jeremiah announce these things."
+     "text": "Pashhur son of Immer, the priest who was chief officer in Yahweh’s house, heard Jeremiah prophesying these things."
     },
     {
      "v": 2,
-     "text": "So Pashhur had Jeremiah the prophet beaten. Then he fastened him into the stocks{a} at the Upper Gate of Benjamin, beside Yahweh’s house."
+     "text": "Pashhur struck Jeremiah the prophet and put him in the stocks at the Upper Benjamin Gate in Yahweh’s house.{a}"
     },
     {
      "v": 3,
-     "text": "The next day Pashhur let him out. Jeremiah said to him, “Yahweh has given you a new name. It is no longer Pashhur. It is Magor-Missabib.{b}"
+     "text": "The next day, when Pashhur brought Jeremiah out of the stocks, Jeremiah said to him, “Yahweh has named you not Pashhur but Terror All Around.{b}"
     },
     {
      "v": 4,
-     "text": "Yahweh says: You will see terror yourself, and so will all your friends. Enemy swords will cut them down while you look on. I will hand all Judah over to the king of Babylon. He will march them off to Babylon and kill many with the sword."
+     "text": "For this is what Yahweh says: I will make you a terror to yourself and all your friends. They will fall by the sword of their enemies before your eyes. I will put all Judah into the hands of the king of Babylon. He will deport them to Babylon and kill them with the sword."
     },
     {
      "v": 5,
-     "text": "I will give away everything valuable in this city. All its goods, its fine things, and every treasure of the kings of Judah will go to the enemy. They will grab it all and carry it to Babylon."
+     "text": "I will hand over all the wealth of this city, all it has earned, its precious things and all the treasures of Judah’s kings to their enemies. They will plunder these and carry them away to Babylon."
     },
     {
      "v": 6,
-     "text": "And you, Pashhur, will be taken prisoner with everyone in your house. You will go to Babylon. You will die there and be buried there, you and all the friends to whom you spoke lies in My name.”"
+     "text": "And you, Pashhur, and everyone in your house will go into captivity. You will come to Babylon, and there you will die and be buried, you and all the friends to whom you prophesied lies.”"
     },
     {
      "v": 7,
-     "text": "Yahweh, You tricked me,{c} and I let myself be tricked.\nYou were stronger than I was, and You won.\nEverybody laughs at me all day long.\nThey all make fun of me."
+     "text": "You enticed me, Yahweh, and I let myself be drawn in.\nYou seized me and prevailed.\nI have become a laughingstock all day long; everyone mocks me.{c}"
     },
     {
      "v": 8,
-     "text": "Every time I speak, I have to shout,\n“Violence! Destruction!”\nYahweh’s message has brought me nothing\nbut insults and jokes, day after day."
+     "text": "Whenever I speak, I have to cry out. I call out, “Violence and ruin!”\nYahweh’s word has brought me disgrace and ridicule all day long."
     },
     {
      "v": 9,
-     "text": "I tell myself, “I will not think about Him.\nI will never speak in His name again.”\nBut then it feels like a fire burning in my heart,\nshut up inside my bones.\nHolding it back wears me out,\nand I just cannot."
+     "text": "If I tell myself, “I will not mention him or speak in his name anymore,”\nthere is something like a burning fire in my heart, shut up in my bones.\nI wear myself out holding it in, and I cannot."
     },
     {
      "v": 10,
-     "text": "I hear a lot of whispering.\n“Terror on every side!\nReport him! Yes, let’s report him!”\nEven my close friends\nare waiting for me to fall.\nThey say, “Maybe we can fool him.\nThen we can win over him\nand get even.”"
+     "text": "I have heard the whispering of many: “Terror all around!\nReport him! Let’s report him!”\nAll those who were on friendly terms with me watch for me to stumble.\n“Perhaps he will be enticed, and we will prevail against him and take our revenge.”{d}"
     },
     {
      "v": 11,
-     "text": "But Yahweh stands beside me like a fierce, powerful fighter.\nSo those who chase me will trip and fail.\nThey will be badly shamed because they did not succeed.\nTheir disgrace will last forever and never be forgotten."
+     "text": "But Yahweh is with me like a formidable warrior.\nSo my pursuers will stumble and will not prevail.\nThey will be utterly ashamed because they did not succeed; their lasting disgrace will not be forgotten."
     },
     {
      "v": 12,
-     "text": "Yahweh of Armies, You test good people.\nYou see into their minds and hearts.\nLet me watch You punish them,\nbecause I have placed my case in Your hands."
+     "text": "Yahweh of armies, you test the righteous and see the deepest thoughts and the heart.\nLet me see how you repay them, for I have brought my case before you."
     },
     {
      "v": 13,
-     "text": "Sing to Yahweh!\nGive Yahweh praise!\nHe has saved the life of the poor\nfrom the grip of wicked people."
+     "text": "Sing to Yahweh! Praise Yahweh!\nHe has rescued the life of the needy from the hand of evildoers."
     },
     {
      "v": 14,
-     "text": "Cursed be the day\nI was born!\nMay the day my mother had me\nnever be called a blessing!"
+     "text": "Cursed be the day I was born!\nLet the day my mother gave birth to me never be blessed."
     },
     {
      "v": 15,
-     "text": "Cursed be the man who brought my father the news,\n“A baby boy has been born to you!”\nHe made my father so happy."
+     "text": "Cursed be the man who brought my father the news that made him so glad:\n“A son has been born to you!”"
     },
     {
      "v": 16,
-     "text": "May that man end up like the towns\nYahweh wiped out and did not pity.\nMay he hear screams at dawn\nand battle cries at midday,"
+     "text": "Let that man become like the cities Yahweh overturned without relenting.\nLet him hear a cry in the morning and an alarm at noon."
     },
     {
      "v": 17,
-     "text": "He did not let me die before birth.\nMy mother’s body could have been my grave,\nand she would have stayed pregnant forever."
+     "text": "For he did not put me to death before I was born;\notherwise my mother would have been my grave, and her womb forever pregnant.{e}"
     },
     {
      "v": 18,
-     "text": "Why did I come out into the light at all?\nAll I see is trouble and sorrow.\nMy days will end in shame."
+     "text": "Why did I come out of the womb only to see trouble and grief\nand live out my days in shame?"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "20:2",
-     "text": "Hebrew mahpeketh, perhaps a device that held a body bent in a twisted position."
+     "text": "The Hebrew names a restraining device without specifying its construction."
     },
     {
      "m": "b",
      "ref": "20:3",
-     "text": "Magor-Missabib means “terror all around.” The Septuagint has “Exile” in place of this name."
+     "text": "The Hebrew name is Magor-missabib, ‘Terror All Around.’ The same phrase returns at verse 10."
     },
     {
      "m": "c",
      "ref": "20:7",
-     "text": "Or “You fooled me, and I was fooled.” The Hebrew verb pathah is used for luring someone, as in Exodus 22:16."
+     "text": "The Hebrew verb can mean entice, persuade, or deceive. The wording keeps the language close to verse 10, where the same root describes what Jeremiah’s opponents hope will happen."
+    },
+    {
+     "m": "d",
+     "ref": "20:10",
+     "text": "‘Those who were on friendly terms with me’ is literally ‘people of my peace.’ ‘Watch for me to stumble’ keeps the likely sense of ‘watching my limp.’"
+    },
+    {
+     "m": "e",
+     "ref": "20:17",
+     "text": "The Hebrew does not restate the subject of ‘did not put me to death’; it follows a curse on the messenger and a reference to Yahweh. The lament does not settle the antecedent."
     }
    ],
    "subheads": {
