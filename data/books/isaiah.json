@@ -2,7 +2,37 @@
  "id": "isaiah",
  "name": "Isaiah",
  "division": "Old Testament",
- "sourceNote": "Written freshly, thought for thought, from the oldest Hebrew, Greek, and Aramaic witnesses (the Masoretic Text with the Dead Sea Scrolls, the Septuagint, and the Samaritan Pentateuch). © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Isaiah reader 1–5: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 115 source records map directly to stable numbered reader verses. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. The source workflow for reader chapters 6–66 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "1:1–31",
+    "reader": "1:1–31",
+    "verseOffset": 0
+   },
+   {
+    "source": "2:1–22",
+    "reader": "2:1–22",
+    "verseOffset": 0
+   },
+   {
+    "source": "3:1–26",
+    "reader": "3:1–26",
+    "verseOffset": 0
+   },
+   {
+    "source": "4:1–6",
+    "reader": "4:1–6",
+    "verseOffset": 0
+   },
+   {
+    "source": "5:1–30",
+    "reader": "5:1–30",
+    "verseOffset": 0
+   }
+  ]
+ },
  "chapters": [
   {
    "n": 1,
@@ -17,199 +47,159 @@
    "verses": [
     {
      "v": 1,
-     "text": "Isaiah{a} son of Amoz saw a vision about Judah and Jerusalem. It came during the reigns of Uzziah, Jotham, Ahaz, and Hezekiah over Judah."
+     "text": "This is the vision Isaiah son of Amoz saw about Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah."
     },
     {
      "v": 2,
-     "text": "Sky, hear this! Earth, lean in close!\nYahweh has something to say:\n“Sons and daughters were fed and raised in my home.\nNow they have fought against their own father."
+     "text": "Listen, heavens, and give ear, earth, for Yahweh has spoken:\n“I raised children and brought them up, but they rebelled against me."
     },
     {
      "v": 3,
-     "text": "An ox recognizes the one who owns it.\nA donkey finds the feeding box of its master.\nBut Israel{b} does not recognize me.\nMy own people do not understand.”"
+     "text": "An ox knows its owner, a donkey its master’s feeding trough;\nIsrael does not know, my people do not understand.”"
     },
     {
      "v": 4,
-     "text": "Shame on this sinful nation,\nweighed down by its wrongs,\na brood of troublemakers,\nsons who destroy.\nThey left Yahweh behind.\nThey sneered at the Holy One of Israel\nand walked off in the other direction."
+     "text": "Ah, nation steeped in sin, people weighed down with guilt,\noffspring of evildoers, children who spread ruin!\nThey abandoned Yahweh, scorned the Holy One of Israel, and turned away."
     },
     {
      "v": 5,
-     "text": "Where else will I strike you?\nYou keep on turning against me.\nEvery part of your head aches,\nand every beat of your heart is faint."
+     "text": "Where can you be struck again, with rebellion still increasing?\nThe whole head is sick and the whole heart faint."
     },
     {
      "v": 6,
-     "text": "You have no healthy spot at all,\nnot from your toes up to your scalp.\nIt is all bruises, gashes, and raw wounds,\nnot wiped clean, not wrapped,\nnot eased with oil."
+     "text": "From the sole of the foot to the head there is no sound spot,\nonly wounds, bruises, and fresh injuries,\nnot pressed clean, not bandaged, not softened with oil."
     },
     {
      "v": 7,
-     "text": "Your land lies in ruins.\nFire has destroyed your cities.\nStrangers eat the crops of your fields\nwhile you stand and watch.\nThe land is as bare as a place that foreigners have wrecked."
+     "text": "Your land lies desolate; your cities have been burned.\nForeigners consume the produce of your ground in front of you;\nit lies desolate as when strangers have laid it waste.{a}"
     },
     {
      "v": 8,
-     "text": "The city of Zion{c} is left standing alone,\nlike a shed in a vineyard,\nlike a hut in a field of cucumbers,\nlike a town surrounded by enemies."
+     "text": "Daughter Zion is left like a shelter in a vineyard,\nlike a hut in a cucumber field, like a city under siege."
     },
     {
      "v": 9,
-     "text": "Yahweh of Armies{d} left a few of us alive.\nIf he had not,\nwe would have ended up like Sodom,\nand we would be just like Gomorrah.{e}"
+     "text": "Had Yahweh of hosts not left us a few survivors,\nwe would have been like Sodom, we would have resembled Gomorrah."
     },
     {
      "v": 10,
-     "text": "Listen to what Yahweh says,\nyou chiefs who rule like Sodom.\nHear our God’s instruction,{f}\nyou crowd who act like Gomorrah."
+     "text": "Hear Yahweh’s word, you rulers of Sodom!\nListen to our God’s instruction, you people of Gomorrah!"
     },
     {
      "v": 11,
-     "text": "“What good are your many offerings to me?” Yahweh asks.\n“I have had enough of rams burned whole\nand of the fat from fattened calves.\nBlood from bulls, lambs, and goats does not please me."
+     "text": "“What use to me are your many sacrifices?” says Yahweh.\n“I have had my fill of burnt offerings of rams and the fat of fattened animals.\nI take no pleasure in the blood of bulls, lambs, or male goats."
     },
     {
      "v": 12,
-     "text": "Who told you to come and tramp through my courtyards\nevery time you appear before me?"
+     "text": "When you come to appear before me,\nwho asked you to come trampling through my courts?"
     },
     {
      "v": 13,
-     "text": "Stop bringing worthless gifts.\nYour incense disgusts me.\nI cannot stand your New Moon feasts, your Sabbaths,\nor your meetings,\nbecause you mix them with wickedness."
+     "text": "Bring no more empty offerings; incense is abhorrent to me.\nNew moon, Sabbath, the calling of a meeting:\nI cannot bear wrongdoing and solemn assembly together."
     },
     {
      "v": 14,
-     "text": "Your feasts at the new moon and your appointed holidays\nare things my whole being despises.\nThey have turned into a load on my back.\nI am worn out from holding it up."
+     "text": "I hate your new moons and your appointed festivals.\nThey have become a burden to me; I am weary of carrying them."
     },
     {
      "v": 15,
-     "text": "You spread out your hands toward heaven,\nbut I will cover my eyes.\nYou may offer prayer after prayer,\nyet I will not hear one,\nfor blood drips from your hands.{g}"
+     "text": "When you spread your hands, I turn my eyes away from you.\nHowever many prayers you say, I will not listen.\nYour hands are full of blood."
     },
     {
      "v": 16,
-     "text": "Scrub yourselves until you are clean.\nRemove your wicked actions from in front of me.\nQuit doing evil."
+     "text": "Wash yourselves; make yourselves clean.\nTake your evil deeds out of my sight; stop doing wrong."
     },
     {
      "v": 17,
-     "text": "Learn to do good.\nLook for what is fair.\nHelp those who are being crushed.{h}\nStand up for children who have no father.\nSpeak for the widow in her fight.”"
+     "text": "Learn to do good; seek justice; set oppression right.\nGive the orphan a fair hearing; argue the widow’s case.{b}"
     },
     {
      "v": 18,
-     "text": "“Come now, let us talk this over,” says Yahweh.\n“Your sins are as red as dark red cloth,\nbut they can become as white as snow.\nThey are as bright as crimson dye,\nbut they can become like clean wool.{i}"
+     "text": "Come, let us settle this,” says Yahweh.\n“Though your sins are scarlet, they will turn white as snow.\nThough they are red as crimson dye, they will become like wool."
     },
     {
      "v": 19,
-     "text": "Say yes and listen,\nand you will feast on the land’s finest food."
+     "text": "If you are willing and listen,\nyou will eat the good things of the land."
     },
     {
      "v": 20,
-     "text": "Say no and fight me,\nand swords will feast on you.”\nYahweh’s own mouth has spoken."
+     "text": "But if you refuse and rebel,\nthe sword will eat you.”\nYahweh himself has spoken it.{c}"
     },
     {
      "v": 21,
-     "text": "Look at the loyal city!\nShe has become like a woman who sells herself.\nShe used to be full of justice,\nand fairness made its home in her.\nNow killers live there."
+     "text": "How the faithful city has become a prostitute!\nOnce full of justice, with righteousness lodging in her,\nnow she houses murderers."
     },
     {
      "v": 22,
-     "text": "Your silver has turned into waste metal.\nYour wine has been watered down."
+     "text": "Your silver has become dross;\nyour strong drink is diluted with water."
     },
     {
      "v": 23,
-     "text": "Your leaders are rebels who go around with thieves.\nEach one loves gifts\nand runs after payments.\nThey do not stand up for children who have no father.\nThe widow’s case never even reaches them."
+     "text": "Your rulers are rebels and companions of thieves.\nEach loves a bribe and pursues a payoff.\nThey give no hearing to the orphan, and the widow’s case never reaches them."
     },
     {
      "v": 24,
-     "text": "So the Lord, Yahweh of Armies,\nthe Strong One of Israel,{j} says:\n“I will get relief from my opponents\nand settle accounts with my foes."
+     "text": "Therefore the Lord, Yahweh of hosts, the Mighty One of Israel, declares:\n“Ah, I will find relief from my foes and take vengeance on my enemies."
     },
     {
      "v": 25,
-     "text": "I will turn my hand against you.\nI will melt away your waste as with strong soap,\nand I will remove all your impure metal.{k}"
+     "text": "I will turn my hand against you and smelt away your dross as with lye;\nI will remove all the metal mixed in with you.{d}"
     },
     {
      "v": 26,
-     "text": "I will give you judges again, as you had at the start,\nand advisers as you had long ago.\nAfter that you will be called the City of Justice,\nthe Loyal City.”"
+     "text": "I will restore your judges as they were at first, and your counselors as at the beginning.\nThen you will be called City of Righteousness, Faithful City.”"
     },
     {
      "v": 27,
-     "text": "Zion will be bought back by fairness.\nThose in her who turn back will be saved by doing right.{l}"
+     "text": "Zion will be redeemed by justice,\nand those who turn back in her by righteousness.{e}"
     },
     {
      "v": 28,
-     "text": "Rebels and sinners will all be shattered together,\nand anyone who abandons Yahweh will be finished."
+     "text": "Rebels and sinners will be broken together,\nand those who abandon Yahweh will come to an end."
     },
     {
      "v": 29,
-     "text": "The sacred oaks you cherished will bring you shame,\nand the gardens you picked will make you blush.{m}"
+     "text": "They will be ashamed of the oaks you desired,\nand you will blush for the gardens you chose.{f}"
     },
     {
      "v": 30,
-     "text": "You will be like an oak whose leaves dry up,\nlike a garden without any water."
+     "text": "You will become like an oak whose leaves wither,\nlike a garden that has no water."
     },
     {
      "v": 31,
-     "text": "The mighty one will become tinder,\nand what he made will become the spark.\nBoth will go up in flames at once,\nand nobody will be there to put it out.{n}"
+     "text": "The strong one will become tinder, and his handiwork a spark.\nBoth will burn together, with no one to put out the fire."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "1:1",
-     "text": "“Isaiah” in Hebrew means “Yahweh saves.” Amoz means “strong.” He is not the same as the prophet Amos. These kings ruled from about 790 to 686 BC."
+     "ref": "1:7",
+     "text": "The final phrase is literally ‘like an overthrow by strangers.’ Its unusual repetition of ‘foreigners’ is retained in sense rather than substituting a different place name."
     },
     {
      "m": "b",
-     "ref": "1:3",
-     "text": "Israel means “he struggles with God” or “God fights.” Here it means the whole people."
+     "ref": "1:17",
+     "text": "The Hebrew object can be understood as oppression, the oppressed, or the oppressor. ‘Set oppression right’ states the call to justice without settling precisely whom the imperative addresses."
     },
     {
      "m": "c",
-     "ref": "1:8",
-     "text": "Zion is the hill in Jerusalem where the Temple stood. Its meaning is uncertain. “City of Zion” is a poetic way to speak of the people of Jerusalem."
+     "ref": "1:20",
+     "text": "Verses 19 and 20 turn on the same Hebrew verb: the willing eat the land’s good, but the sword eats the rebellious."
     },
     {
      "m": "d",
-     "ref": "1:9",
-     "text": "Hebrew YHWH Tseva’ot, often translated “the LORD of hosts.” It means Yahweh is the commander of all armies, both on earth and in heaven."
+     "ref": "1:25",
+     "text": "The comparison has been understood as lye used for cleansing or as refining to purity. The substance removed in the second line is tin or another metal mixed into the silver."
     },
     {
      "m": "e",
-     "ref": "1:9",
-     "text": "Sodom and Gomorrah were the cities that God destroyed in Genesis 19. Their names’ meanings are uncertain."
+     "ref": "1:27",
+     "text": "‘Those who turn back’ can also be understood as Zion’s returning people; the Hebrew does not separately identify the group."
     },
     {
      "m": "f",
-     "ref": "1:10",
-     "text": "Hebrew torah, which can mean “teaching” or “law.” Here it is the message of the prophet."
-    },
-    {
-     "m": "g",
-     "ref": "1:15",
-     "text": "The Great Isaiah Scroll (one of the Dead Sea Scrolls) adds “and your fingers are full of guilt,” as in 59:3."
-    },
-    {
-     "m": "h",
-     "ref": "1:17",
-     "text": "Or “correct those who are cruel.” The Septuagint says “rescue the one who is wronged.” The Hebrew word is unclear."
-    },
-    {
-     "m": "i",
-     "ref": "1:18",
-     "text": "The Hebrew can also be read as a question: “Though your sins are red, can they become white as snow?”"
-    },
-    {
-     "m": "j",
-     "ref": "1:24",
-     "text": "The first title is Hebrew ha’adon, “the master” or “the Lord.” “Strong One of Israel” is Hebrew ‘avir Yisra’el. Compare “Strong One of Jacob” in Genesis 49:24."
-    },
-    {
-     "m": "k",
-     "ref": "1:25",
-     "text": "Or “wash away your waste with lye.” The base metals mixed into silver, such as tin or lead, were removed when it was refined."
-    },
-    {
-     "m": "l",
-     "ref": "1:27",
-     "text": "Or “those in her who repent.”"
-    },
-    {
-     "m": "m",
      "ref": "1:29",
-     "text": "The oaks and gardens were places where people worshiped false gods and asked for good harvests."
-    },
-    {
-     "m": "n",
-     "ref": "1:31",
-     "text": "Or “the strong man.” With different vowels some read “your strength” and “your work.” The Great Isaiah Scroll reads it that way."
+     "text": "The Hebrew shifts from ‘they’ to ‘you’ in this line. The oaks and gardens are named without detailing their use."
     }
    ],
    "subheads": {
@@ -233,153 +223,113 @@
    "verses": [
     {
      "v": 1,
-     "text": "This is the message that Isaiah son of Amoz received about Judah and Jerusalem."
+     "text": "This is the word Isaiah son of Amoz saw about Judah and Jerusalem."
     },
     {
      "v": 2,
-     "text": "In the last days\nthe mountain that holds Yahweh’s house\nwill stand taller than every other mountain.\nIt will rise above all the hills,\nand people from every nation will stream toward it.{a}"
+     "text": "In days to come, the mountain of Yahweh’s house will stand firm as the highest of the mountains,\nraised above the hills, and all the nations will stream toward it."
     },
     {
      "v": 3,
-     "text": "Many peoples will set out, saying,\n“Come, let us go up Yahweh’s mountain,\nto the house of Jacob’s God.{b}\nHe will show us his ways,\nand we will walk the paths he marks out.”\nZion will send out his teaching,\nand Jerusalem will send out Yahweh’s word.{c}"
+     "text": "Many peoples will go and say, “Come, let’s climb Yahweh’s mountain, to the house of Jacob’s God.\nHe will teach us his ways, so we can walk along his paths.”\nFor instruction will go out from Zion, Yahweh’s word from Jerusalem."
     },
     {
      "v": 4,
-     "text": "He will settle quarrels between nations\nand decide cases for many peoples.\nThey will pound their swords into plow blades\nand turn their spears into tools for trimming vines.\nNations will stop attacking each other,\nand no one will train for war anymore."
+     "text": "He will judge between nations and settle disputes for many peoples.\nThey will hammer their swords into plow blades and their spears into pruning knives.\nNation will no longer lift sword against nation, and they will not train for war anymore."
     },
     {
      "v": 5,
-     "text": "People of Jacob, come!\nLet us walk in the light of Yahweh."
+     "text": "Come, house of Jacob,\nlet’s walk in Yahweh’s light."
     },
     {
      "v": 6,
-     "text": "You have abandoned your people, the family of Jacob.\nThey are loaded with beliefs imported from the east.\nThey read signs like the Philistines,{d}\nand they shake hands on deals with outsiders.{e}"
+     "text": "You have abandoned your people, the house of Jacob.\nThey are filled with customs from the east, with fortune-tellers like the Philistines,\nand they clasp hands with foreigners.{a}"
     },
     {
      "v": 7,
-     "text": "Their land is full of silver and gold,\nand their treasure never runs out.\nTheir land is full of horses,\nand their chariots cannot be counted."
+     "text": "Their land is full of silver and gold; their treasures have no end.\nTheir land is full of horses; their chariots are beyond counting."
     },
     {
      "v": 8,
-     "text": "Their land is full of idols.\nThey bow down to things their own hands made,\nthings their own fingers shaped.{f}"
+     "text": "Their land is full of idols.\nThey bow before what their hands have made, before what their fingers shaped."
     },
     {
      "v": 9,
-     "text": "So people are bent low,\nand everyone is brought down.\nDo not forgive them!{g}"
+     "text": "People bow down; each one makes himself low.\nDo not forgive them.{b}"
     },
     {
      "v": 10,
-     "text": "Go into the rocks.\nHide in the dirt\nfrom the terror of Yahweh\nand the shining glory of his greatness.{h}"
+     "text": "Go into the rock and hide in the dust\nfrom the terror of Yahweh and the splendor of his majesty."
     },
     {
      "v": 11,
-     "text": "Proud eyes will be lowered.\nArrogant people will be brought down.\nOn that day only Yahweh will be lifted high."
+     "text": "Human eyes lifted in pride will be lowered, and human loftiness will bow down;\nYahweh alone will be exalted on that day."
     },
     {
      "v": 12,
-     "text": "Yahweh of Armies has a day planned\nagainst everything proud and high,\nagainst everything that lifts itself up,\nand it will be brought low."
+     "text": "For Yahweh of hosts has a day against all that is proud and high,\nagainst all that is raised up, and it will be brought low:"
     },
     {
      "v": 13,
-     "text": "It is against all the cedars of Lebanon, tall and lofty,\nand against all the oak trees of Bashan.{i}"
+     "text": "against all the towering cedars of Lebanon\nand all the oaks of Bashan,"
     },
     {
      "v": 14,
-     "text": "It is against all the high mountains\nand all the raised-up hills."
+     "text": "against every high mountain\nand every lofty hill,"
     },
     {
      "v": 15,
-     "text": "It is against every tall tower\nand every strong wall."
+     "text": "against every tall tower\nand every fortified wall,"
     },
     {
      "v": 16,
-     "text": "It is against all the ships of Tarshish{j}\nand every beautiful boat."
+     "text": "against all the ships of Tarshish\nand all the lovely vessels.{c}"
     },
     {
      "v": 17,
-     "text": "Human pride will be bent down,\nand arrogant people will be brought low.\nOn that day only Yahweh will be lifted high."
+     "text": "Human pride will bow down and human loftiness will be lowered;\nYahweh alone will be exalted on that day."
     },
     {
      "v": 18,
-     "text": "The idols will disappear completely."
+     "text": "The idols will pass away altogether."
     },
     {
      "v": 19,
-     "text": "People will slip into rock caves\nand burrow into pits in the dust,\nrunning from the terror of Yahweh\nand his majestic glory\non the day he gets up and makes the earth tremble."
+     "text": "People will go into caves in the rock and holes in the ground,\naway from the terror of Yahweh and the splendor of his majesty,\nwhen he rises to make the earth tremble."
     },
     {
      "v": 20,
-     "text": "When that day comes, everyone will fling away\nthe silver and gold statues\nthey had crafted for worship.\nThey will leave them for moles and bats.{k}"
+     "text": "On that day people will throw their silver idols and their gold idols to the burrowing animals and the bats,\nthe idols made for them to bow down to.{d}"
     },
     {
      "v": 21,
-     "text": "They will squeeze into cracks in the rocks\nand holes in the cliffs,\nrunning from the terror of Yahweh\nand his majestic glory,\non the day he gets up and makes the earth tremble."
+     "text": "They will go into clefts in the rock and cracks in the cliffs,\naway from the terror of Yahweh and the splendor of his majesty,\nwhen he rises to make the earth tremble."
     },
     {
      "v": 22,
-     "text": "Quit putting your faith in mortals,\nwho live on one breath through their nostrils.\nOf what value are they?{l}"
+     "text": "Stop putting your trust in a human being whose breath is in his nostrils.\nWhat is he worth?"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "2:2",
-     "text": "Verses 2-4 are almost the same as Micah 4:1-3."
+     "ref": "2:6",
+     "text": "The line is elliptical after ‘full from the east,’ and the verb behind ‘clasp hands’ is uncertain. The comparison with Philistine diviners appears explicitly."
     },
     {
      "m": "b",
-     "ref": "2:3",
-     "text": "Jacob means “he grabs the heel” or “he cheats.” Here it means the people who came from him."
+     "ref": "2:9",
+     "text": "The bowing can point back to worship in 2:8 or anticipate the humiliation in 2:11. The last clause addresses God directly without naming him again."
     },
     {
      "m": "c",
-     "ref": "2:3",
-     "text": "Or “instruction” (Hebrew torah)."
+     "ref": "2:16",
+     "text": "The second phrase is rare; it has been understood as fine vessels or as lovely objects in general. Ships of Tarshish are named in the preceding line."
     },
     {
      "m": "d",
-     "ref": "2:6",
-     "text": "The Philistines lived on the southern coast of Canaan."
-    },
-    {
-     "m": "e",
-     "ref": "2:6",
-     "text": "Hebrew “they clap hands with the children of foreigners.” It means making agreements. The first line may also be “full of fortune-tellers from the east.” Some words may have dropped out."
-    },
-    {
-     "m": "f",
-     "ref": "2:8",
-     "text": "Hebrew ‘elilim, a scornful word for idols. It sounds like ‘elohim (“God”) and means “nothings.”"
-    },
-    {
-     "m": "g",
-     "ref": "2:9",
-     "text": "Or “and you cannot lift them up.” The Great Isaiah Scroll leaves out the last line of verse 9 and all of verse 10. The Septuagint has both."
-    },
-    {
-     "m": "h",
-     "ref": "2:10",
-     "text": "Compare Revelation 6:15-16."
-    },
-    {
-     "m": "i",
-     "ref": "2:13",
-     "text": "Lebanon means “white,” a snowy mountain range north of Israel. Bashan was the green highland east of the Sea of Galilee."
-    },
-    {
-     "m": "j",
-     "ref": "2:16",
-     "text": "Tarshish was a far-off port in the west, maybe in Spain. “Ships of Tarshish” were large ships that sailed the open sea."
-    },
-    {
-     "m": "k",
      "ref": "2:20",
-     "text": "The Hebrew words are uncertain. They probably mean moles or shrews."
-    },
-    {
-     "m": "l",
-     "ref": "2:22",
-     "text": "The Septuagint does not have this verse. The Great Isaiah Scroll does."
+     "text": "The animal expression conventionally rendered ‘moles’ or ‘burrowing creatures’ is uncertain; bats are explicitly named."
     }
    ],
    "subheads": {
@@ -400,154 +350,134 @@
    "verses": [
     {
      "v": 1,
-     "text": "Watch! The Lord, Yahweh of Armies,\nwill remove from Jerusalem and Judah\nevery prop that holds them up:\nthe whole stock of bread\nand the whole stock of water.{a}"
+     "text": "Look, the Lord, Yahweh of hosts, is taking every support away from Jerusalem and Judah,\nevery supply of bread and every supply of water:"
     },
     {
      "v": 2,
-     "text": "He will remove the hero and the warrior,\nthe prophet, the judge,\nthe fortune reader, and the elder,"
+     "text": "the warrior and the soldier,\nthe judge and the prophet, the diviner and the elder,"
     },
     {
      "v": 3,
-     "text": "the captain of fifty and the respected man,\nthe adviser, the skilled craftsman,\nand the expert in spells."
+     "text": "the captain of fifty and the person of standing,\nthe counselor, skilled craftsman, and expert in whispered spells."
     },
     {
      "v": 4,
-     "text": "“I will make boys their rulers,\nand childish people will govern them.”{b}"
+     "text": "“I will put boys over them as rulers,\nand capricious children will govern them.”{a}"
     },
     {
      "v": 5,
-     "text": "The people will pick on each other,\none man against another, neighbor against neighbor.\nYoung people will be rude to their elders,\nand nobodies will insult the honored."
+     "text": "People will oppress one another, each one his neighbor;\nthe young will defy the old, and the lowly will defy those held in honor."
     },
     {
      "v": 6,
-     "text": "A man will take hold of his own brother inside the family home and say,\n“You have a coat, so you can lead us.\nThis pile of broken stones will be under your command.”"
+     "text": "A man will seize his brother in his father’s house and say,\n“You have a cloak. Be our leader, and take charge of this ruin!”"
     },
     {
      "v": 7,
-     "text": "Right then the brother will cry out,\n“I refuse to be a healer!\nMy house has no bread and no coat.\nYou will not make me the people’s ruler.”"
+     "text": "On that day he will protest,\n“I will not be your healer. I have neither bread nor cloak in my house.\nDo not make me leader of the people!”"
     },
     {
      "v": 8,
-     "text": "Jerusalem has tripped, and Judah has fallen.\nTheir words and their actions go against Yahweh\nand spit in the face of his glory.{c}"
+     "text": "Jerusalem has stumbled and Judah has fallen.\nThey direct their words and deeds against Yahweh, defying him in his glorious presence."
     },
     {
      "v": 9,
-     "text": "Their faces speak against them.\nThey show off their sin like Sodom and never cover it.\nIt is awful for them.\nThey are bringing disaster on their own heads."
+     "text": "The look on their faces testifies against them.\nThey proclaim their sin like Sodom; they make no attempt to hide it.\nWoe to them! They have brought harm upon themselves."
     },
     {
      "v": 10,
-     "text": "Tell good people it will go well for them,\nbecause they will enjoy the fruit of what they did."
+     "text": "Say of the righteous that it will go well,\nfor they will eat the fruit of what they do."
     },
     {
      "v": 11,
-     "text": "How horrible for the wicked!\nDisaster is coming,\nbecause they will be paid back for what their hands did.{d}"
+     "text": "Woe to the wicked! It will go badly,\nfor what their hands have done will be done to them."
     },
     {
      "v": 12,
-     "text": "Kids bully my people,\nand women boss them around.\nO my people, those who guide you send you the wrong way,\nand they erase the road under your feet.{e}"
+     "text": "My people, a child oppresses them and women rule over them.\nMy people, those who guide you lead you astray and swallow up the road you should take.{b}"
     },
     {
      "v": 13,
-     "text": "Yahweh takes his place to argue the case.\nHe stands up to judge the nations.{f}"
+     "text": "Yahweh takes his stand to bring a charge;\nhe rises to judge the peoples."
     },
     {
      "v": 14,
-     "text": "Yahweh comes to put the elders and leaders of his people on trial.\nHe says, “You are the ones who ate up the vineyard.\nWhat you took from the poor is in your houses."
+     "text": "Yahweh will enter into judgment against the elders and chiefs of his people:\n“You are the ones who devoured the vineyard; what you stole from the poor is in your houses."
     },
     {
      "v": 15,
-     "text": "How can you crush my people\nand rub the faces of poor people in the dirt?”\nThe Lord, Yahweh of Armies, has spoken."
+     "text": "What do you mean by crushing my people and grinding down the faces of the poor?”\ndeclares the Lord, Yahweh of hosts."
     },
     {
      "v": 16,
-     "text": "Yahweh also said:\n“The daughters of Zion are stuck up.\nThey stroll along with chins held high,\nrolling their eyes at men,\nmincing with tiny steps,\ntheir anklets tinkling."
+     "text": "Yahweh said, “Because the daughters of Zion are proud, because they walk with necks stretched high and eyes that flirt,\ntaking dainty steps and jingling ornaments on their feet,"
     },
     {
      "v": 17,
-     "text": "So the Lord will cover the heads of Zion’s women with sores,\nand Yahweh will leave them bald.”{g}"
+     "text": "the Lord will afflict the scalps of Zion’s daughters,\nand Yahweh will expose their nakedness.”{c}"
     },
     {
      "v": 18,
-     "text": "On that day the Lord will strip away their fancy things:\nthe ankle bells, the headbands, and the moon-shaped necklaces,{h}"
+     "text": "On that day the Lord will strip away the finery of the anklets, headbands, and crescent pendants,"
     },
     {
      "v": 19,
-     "text": "the earrings, the bracelets, and the veils,"
+     "text": "the earrings, bracelets, and veils,"
     },
     {
      "v": 20,
-     "text": "the headdresses, the ankle chains, the belts, the perfume bottles, and the lucky charms,"
+     "text": "the headdresses, ankle chains, sashes, perfume cases, and amulets,"
     },
     {
      "v": 21,
-     "text": "the finger rings and the nose rings,"
+     "text": "the signet rings and nose rings,"
     },
     {
      "v": 22,
-     "text": "the party dresses, the cloaks, the shawls, and the purses,"
+     "text": "the festival robes, mantles, wraps, and purses,"
     },
     {
      "v": 23,
-     "text": "the mirrors, the linen clothes, the turbans, and the cloaks."
+     "text": "and the mirrors, linen garments, turbans, and shawls.{d}"
     },
     {
      "v": 24,
-     "text": "Perfume will give way to a rotten smell.\nA rope will take the place of a belt.\nA bald head will replace fancy hair.\nA scratchy sackcloth will replace a rich dress.\nA scar from a burn will stand where beauty was.{i}"
+     "text": "Instead of perfume there will be a stink, instead of a sash a rope,\ninstead of dressed hair a bald head, instead of a fine gown a sackcloth belt,\na brand instead of beauty.{e}"
     },
     {
      "v": 25,
-     "text": "Your men will fall to the sword,\nand your warriors will fall in the fight."
+     "text": "Your men will fall by the sword,\nand your warriors in battle."
     },
     {
      "v": 26,
-     "text": "Jerusalem’s gates will cry and mourn,\nand she will sit on the ground, stripped bare."
+     "text": "Her gates will lament and mourn,\nand stripped of all she had, she will sit on the ground."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "3:1",
-     "text": "Hebrew ha’adon, “the Lord” (the master). “Everything they lean on” is two forms of one word in Hebrew, meaning “every kind of support.”"
+     "ref": "3:4",
+     "text": "The rare plural rendered ‘capricious children’ can describe immature rulers or their arbitrary behavior."
     },
     {
      "m": "b",
-     "ref": "3:4",
-     "text": "Or “babies” or “cruel rule.” The Hebrew word ta’alulim is uncertain."
+     "ref": "3:12",
+     "text": "The pointed Hebrew contrasts a child or childlike oppressor with women who rule. Different readings of the consonants have been proposed; the rendering follows the pointed source."
     },
     {
      "m": "c",
-     "ref": "3:8",
-     "text": "Or “to rebel against his glorious presence.”"
+     "ref": "3:17",
+     "text": "The Hebrew describes scalp affliction and humiliating exposure, but the exact part exposed is uncertain."
     },
     {
      "m": "d",
-     "ref": "3:11",
-     "text": "The Great Isaiah Scroll says the payment “will return to him.”"
+     "ref": "3:23",
+     "text": "Several items in the inventory from verses 18–23 are rare garment or jewelry terms. English descriptions are approximate."
     },
     {
      "m": "e",
-     "ref": "3:12",
-     "text": "The Septuagint says “tax collectors strip you, and money lenders rule you.” This may come from reading the Hebrew word for “lenders” instead of “women.”"
-    },
-    {
-     "m": "f",
-     "ref": "3:13",
-     "text": "The Septuagint says “his people.” The Hebrew says “peoples.”"
-    },
-    {
-     "m": "g",
-     "ref": "3:17",
-     "text": "Or “their foreheads.” The Hebrew word is uncertain. The Great Isaiah Scroll mixes up “Lord” and “Yahweh” in verses 17-18."
-    },
-    {
-     "m": "h",
-     "ref": "3:18",
-     "text": "Many of the items in verses 18-23 are rare words, so the exact meaning is uncertain."
-    },
-    {
-     "m": "i",
      "ref": "3:24",
-     "text": "The Great Isaiah Scroll adds “instead of beauty, shame.” The Hebrew word ki may mean a slave’s brand, or it may just mean “because.”"
+     "text": "The ending is extremely short in the pinned text. ‘Brand’ takes the first of its remaining consonants as the noun in the ‘instead of’ pattern; the word and the clause’s exact force remain uncertain."
     }
    ],
    "subheads": {
@@ -565,39 +495,39 @@
    "verses": [
     {
      "v": 1,
-     "text": "Seven women will latch onto a single man when that day arrives.\nThey will say, “We will pay for our own meals and our own clothing.\nWe only ask to be known as your wives.\nTake our disgrace away.”"
+     "text": "On that day seven women will take hold of one man and say,\n“We will eat our own bread and wear our own clothes.\nJust let your name be called over us; take away our disgrace.”"
     },
     {
      "v": 2,
-     "text": "When that day comes, the Branch of Yahweh will be lovely and full of glory.\nThe land’s harvest will be the pride and delight\nof Israel’s survivors.{a}"
+     "text": "On that day Yahweh’s sprouting growth will be beautiful and glorious,\nand the fruit of the land will be the pride and splendor of Israel’s survivors.{a}"
     },
     {
      "v": 3,
-     "text": "Those still left in Zion and those who remain in Jerusalem will be called holy. This means everyone in Jerusalem whose name is written down for life."
+     "text": "Whoever is left in Zion and remains in Jerusalem will be called holy,\neveryone recorded among the living in Jerusalem."
     },
     {
      "v": 4,
-     "text": "The Lord will wash the dirt from the women of Zion. He will scrub the blood stains out of Jerusalem. He will do it with a spirit of judgment and a spirit of fire.{b}"
+     "text": "This will be when the Lord has washed away the filth of Zion’s daughters\nand rinsed the bloodshed from Jerusalem’s midst,\nwith a spirit of judgment and a spirit of burning.{b}"
     },
     {
      "v": 5,
-     "text": "Then Yahweh will place a cloud by day over all of Mount Zion and over those who gather there. At night he will place a glowing blaze of flame. A canopy will cover everything glorious."
+     "text": "Yahweh will create over every dwelling place on Mount Zion and over her gatherings\na cloud by day, and smoke and the glow of flaming fire by night.\nOver all the glory there will be a canopy."
     },
     {
      "v": 6,
-     "text": "It will be a shed that shades people from the daytime heat. It will be a hiding place for shelter from the storm and the downpour."
+     "text": "There will be a shelter for shade from the heat by day,\na refuge and hiding place from downpour and rain."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "4:2",
-     "text": "Or “the sprout of Yahweh.” Compare 11:1, Jeremiah 23:5, and Zechariah 3:8. The Great Isaiah Scroll adds “and Judah” after “Israel.”"
+     "text": "The Hebrew speaks of what Yahweh causes to sprout alongside the land’s fruit. It does not name an individual or settle whether the language should also be read as a title."
     },
     {
      "m": "b",
      "ref": "4:4",
-     "text": "Or “of destruction.” The Great Isaiah Scroll says “of storm.”"
+     "text": "The Hebrew word translated ‘spirit’ can also mean wind or breath. ‘Burning’ follows the image without turning it into an added promise or identity."
     }
    ],
    "subheads": {
@@ -618,170 +548,155 @@
    "verses": [
     {
      "v": 1,
-     "text": "Let me sing for my dear friend\na song about my friend and his vineyard.\nMy friend owned a vineyard\non a rich, fertile hillside.{a}"
+     "text": "Let me sing for my beloved, my beloved’s song about his vineyard.\nMy beloved had a vineyard on a fertile hillside."
     },
     {
      "v": 2,
-     "text": "He dug up the soil and cleared away the stones.\nHe planted the best grapevines in it.\nHe built a watchtower in the middle\nand carved out a place to crush grapes.\nThen he waited for sweet grapes,\nbut the vines gave only sour, rotten ones.{b}"
+     "text": "He dug it up and cleared its stones, and planted it with choice vines.\nHe built a watchtower within it and cut out a winepress there.\nHe waited for grapes, but it produced foul grapes."
     },
     {
      "v": 3,
-     "text": "“You who live in Jerusalem and you men of Judah,\nbe the judges between my vineyard and me."
+     "text": "“Now, residents of Jerusalem and people of Judah,\njudge between me and my vineyard."
     },
     {
      "v": 4,
-     "text": "Was there anything left to do for my vineyard\nthat I skipped?\nI expected good grapes.\nWhy did I get bitter ones?"
+     "text": "What more could I have done for my vineyard that I did not do?\nWhy did it produce foul grapes when I waited for grapes?"
     },
     {
      "v": 5,
-     "text": "Now I will tell you\nwhat I will do to my vineyard.\nI will pull out its hedge, and animals will graze it.\nI will knock down its wall, and feet will trample it."
+     "text": "Now let me tell you what I am doing to my vineyard:\nI will take away its hedge and it will be devoured;\nI will break down its wall and it will be trampled."
     },
     {
      "v": 6,
-     "text": "I will make it a wasteland.\nNo one will trim it or dig around it.\nWeeds and thorns will grow there.\nI will even order the clouds\nto hold back their rain.”"
+     "text": "I will make it a wasteland, neither pruned nor hoed, where thorns and briars grow.\nAnd I will order the clouds not to rain on it.”"
     },
     {
      "v": 7,
-     "text": "Yahweh of Armies owns a vineyard, and it is the nation of Israel.\nThe men of Judah are the plants he enjoyed.\nHe wanted fair courts and saw spilled blood.\nHe wanted people to do right and heard people scream.{c}"
+     "text": "The vineyard of Yahweh of hosts is the house of Israel,\nand the people of Judah are the planting he delighted in.\nHe waited for justice, but look, bloodshed;\nfor righteousness, but look, a cry of distress!{a}"
     },
     {
      "v": 8,
-     "text": "How horrible for you who buy up one house after another\nand one field after another,\nuntil nothing is left for anyone else,\nand you live alone in the land."
+     "text": "Woe to those who join house to house and add field to field,\nuntil there is no room left and you live alone in the middle of the land."
     },
     {
      "v": 9,
-     "text": "I heard Yahweh of Armies swear this:\n“Many houses will end up empty,\nbig and beautiful ones with nobody living in them.{d}"
+     "text": "Yahweh of hosts spoke in my hearing:\n“Surely many houses will lie desolate, large and splendid houses with no one living there."
     },
     {
      "v": 10,
-     "text": "A ten-acre vineyard will make only about six gallons.\nA sowing of six bushels of seed will bring in a half bushel.”{e}"
+     "text": "Ten yoke of vineyard will yield one bath,\nand a homer of seed will yield only an ephah.”{b}"
     },
     {
      "v": 11,
-     "text": "How horrible for you who get up early in the morning\nto chase after strong drink,\nand stay up late into the night\nuntil wine sets you on fire."
+     "text": "Woe to those who get up early to hunt for strong drink\nand linger late into twilight until wine sets them aflame."
     },
     {
      "v": 12,
-     "text": "You have harps and lyres, drums and flutes, and wine at your parties.\nBut you pay no attention to what Yahweh is doing.\nYou do not see what his hands have made."
+     "text": "Harp and lyre, tambourine and flute, and wine are at their feasts.\nThey pay no attention to Yahweh’s work and do not see what his hands have done."
     },
     {
      "v": 13,
-     "text": "So my people will be taken away as prisoners\nbecause they do not know me.\nTheir leaders will starve,\nand their crowds will be dry with thirst."
+     "text": "Therefore my people go into exile for lack of understanding.\nTheir honored men are hungry; their throng is parched with thirst."
     },
     {
      "v": 14,
-     "text": "So the grave{f} opens its throat wide\nand stretches its mouth without limit.\nDown go Jerusalem’s nobles and its crowds,\nits noisy parties and all who cheer in them."
+     "text": "Therefore Sheol has enlarged its appetite and opened its mouth without limit.\nDown go the city’s glory, its crowds and uproar, and those who revel in it.{c}"
     },
     {
      "v": 15,
-     "text": "People are bent low, and everyone is brought down.\nProud eyes are lowered."
+     "text": "People bow down; each one is brought low.\nProud eyes are lowered."
     },
     {
      "v": 16,
-     "text": "Yahweh of Armies is lifted up when he judges fairly.\nThe holy God proves how holy he is by acting rightly."
+     "text": "But Yahweh of hosts rises high in justice,\nand the holy God shows himself holy in righteousness."
     },
     {
      "v": 17,
-     "text": "Then lambs will graze as if in their own field,\nand wandering kids will eat in the broken places where the rich lived.{g}"
+     "text": "Lambs will graze as in their pasture,\nand strangers will eat among the ruins of the well-fed.{d}"
     },
     {
      "v": 18,
-     "text": "How horrible for you who drag your sin behind you\nwith ropes of lies,\nwho pull your guilt along like a cart on thick cords."
+     "text": "Woe to those who drag guilt along with cords of falsehood\nand pull sin along as with the ropes of a cart!"
     },
     {
      "v": 19,
-     "text": "You say, “Let him rush!\nLet him get his work done now so we can watch.\nLet the plan of Israel’s Holy One arrive,\nso we can find out what it is!”"
+     "text": "They say, “Let him hurry, let him speed up his work so we can see it.\nLet the plan of the Holy One of Israel draw near and come about, so we can know it!”"
     },
     {
      "v": 20,
-     "text": "How horrible for you who label evil as good\nand good as evil,\nwho swap light for darkness\nand darkness for light,\nwho trade sweet for sour\nand sour for sweet."
+     "text": "Woe to those who call evil good and good evil,\nwho put darkness in place of light and light in place of darkness,\nwho put bitter in place of sweet and sweet in place of bitter!"
     },
     {
      "v": 21,
-     "text": "How horrible for you who think you are wise\nand believe you are clever."
+     "text": "Woe to those who are wise in their own eyes\nand discerning in their own sight!"
     },
     {
      "v": 22,
-     "text": "How horrible for you heroes at drinking wine,\nyou champions at mixing strong drink,"
+     "text": "Woe to the heroes at drinking wine,\nthe champions at mixing strong drink!"
     },
     {
      "v": 23,
-     "text": "who let the guilty go free for a bribe\nand take away justice from the innocent."
+     "text": "They acquit the guilty for a bribe\nand strip the innocent of what is rightfully theirs."
     },
     {
      "v": 24,
-     "text": "So as fire eats straw\nand dry grass shrivels in flames,\ntheir roots will rot,\nand their flowers will blow away like dust.\nThey threw out the teaching of Yahweh of Armies.\nThey hated the word of the Holy One of Israel.{h}"
+     "text": "Therefore, as a tongue of fire consumes stubble and dry grass collapses in the flame,\ntheir root will rot and their blossom rise like dust.\nThey rejected the instruction of Yahweh of hosts and scorned the word of the Holy One of Israel."
     },
     {
      "v": 25,
-     "text": "This is why Yahweh is burning with anger at his people.\nHe swung his arm and hit them.\nThe mountains shook,\nand corpses lay like garbage on the roads.\nIn spite of all this, his anger is not over,\nand his arm is still swinging.{i}"
+     "text": "That is why Yahweh’s anger burned against his people; he stretched out his hand against them and struck them.\nThe mountains shook, and their dead lay like refuse in the streets.\nFor all this, his anger has not turned back; his hand is stretched out still."
     },
     {
      "v": 26,
-     "text": "He lifts a flag for a nation far away.\nHe gives a whistle for them at the edge of the earth.\nLook how quickly they come, in a rush."
+     "text": "He will raise a banner for nations far away and whistle for a force at the end of the earth.\nLook how swiftly it comes!{e}"
     },
     {
      "v": 27,
-     "text": "No one is tired, and no one stumbles.\nNo one naps or dozes.\nNo belt comes undone,\nand no sandal strap snaps."
+     "text": "No one in it grows weary or stumbles; no one dozes or sleeps.\nNo belt comes undone and no sandal strap breaks."
     },
     {
      "v": 28,
-     "text": "Their arrows are sharp,\nand every bow is strung.\nThe horses’ hooves are like hard stone,\nand the chariot wheels are like a whirlwind."
+     "text": "Their arrows are sharp and all their bows drawn.\nTheir horses’ hooves are like flint and their wheels like a whirlwind."
     },
     {
      "v": 29,
-     "text": "They roar as a lion roars.\nThey roar as young lions do.\nThey snarl as they seize their victim\nand drag it away, with no one to save it."
+     "text": "They roar like a lion, growl like young lions,\nseize their prey and carry it off, with no one to rescue it."
     },
     {
      "v": 30,
-     "text": "In those days they will snarl at Israel\nlike the sea crashing.\nA person looking over the land will see only dark and distress,\nand the light itself will go black behind clouds."
+     "text": "On that day they will roar over it with a roar like the sea.\nLook toward the land: darkness and distress!\nEven the light goes dark in its clouds.{f}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "5:1",
-     "text": "Or “the song of my dear friend.” The Hebrew says “on a horn, a son of oil,” which means a rich hillside."
+     "ref": "5:7",
+     "text": "Isaiah pairs similar-sounding Hebrew words: mishpat, justice, with mispach, usually taken as bloodshed; tsedaqah, righteousness, with tse‘aqah, a distress cry."
     },
     {
      "m": "b",
-     "ref": "5:2",
-     "text": "The Hebrew word means “stinking things,” so rotten or worthless grapes."
+     "ref": "5:10",
+     "text": "A yoke here is a land measure (related to what a pair of oxen could work); bath measures liquid, while homer and ephah measure grain, an ephah being one tenth of a homer."
     },
     {
      "m": "c",
-     "ref": "5:7",
-     "text": "This is a play on words in Hebrew. “Justice” is mishpat, but he found “killing,” mispach. “Right living” is tsedaqah, but he heard “cries of pain,” tse’aqah."
+     "ref": "5:14",
+     "text": "Sheol is the realm of the dead. The Hebrew personifies it with an appetite and mouth; the city whose crowds descend is implicit."
     },
     {
      "m": "d",
-     "ref": "5:9",
-     "text": "Hebrew “In my ears, Yahweh of Armies.” The words “swear this” are added. Compare 22:14. The Septuagint says “these things came to the ears of the Lord of Armies.”"
+     "ref": "5:17",
+     "text": "The closing line is difficult. WLC can be read with ‘strangers’ and the ruins of the well-fed; other readings differ about who feeds there."
     },
     {
      "m": "e",
-     "ref": "5:10",
-     "text": "Hebrew “ten teams of vineyard will give one bath, and a homer of seed will give an ephah.” A team was the land two oxen could plow in a day. A bath was about 6 gallons (22 liters). A homer was about 6 bushels (220 liters). An ephah was about 3/5 of a bushel (22 liters)."
+     "ref": "5:26",
+     "text": "The Hebrew begins with plural ‘nations’ then speaks of the arriving force in the singular."
     },
     {
      "m": "f",
-     "ref": "5:14",
-     "text": "Hebrew Sheol, the place of the dead. The Septuagint says Hades."
-    },
-    {
-     "m": "g",
-     "ref": "5:17",
-     "text": "Hebrew gerim, “strangers.” Some read gedayim, “young goats.” The Septuagint says “lambs will feed in the empty places of those taken away.”"
-    },
-    {
-     "m": "h",
-     "ref": "5:24",
-     "text": "The Great Isaiah Scroll says “and flaming fire” in place of “dry grass in the flame.”"
-    },
-    {
-     "m": "i",
-     "ref": "5:25",
-     "text": "This line comes back at 9:12, 17, 21 and 10:4."
+     "ref": "5:30",
+     "text": "The pronouns do not explicitly name the one over whom the force roars. The word rendered ‘clouds’ is rare and uncertain."
     }
    ],
    "subheads": {
