@@ -1,0 +1,706 @@
+{
+  "id": "jeremiah",
+  "name": "Jeremiah",
+  "division": "Old Testament",
+  "sourceNote": "Jeremiah reader 36–40: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Jer.xml. Raw SHA-256 0b54894a01c30c0d88b56c5e4fd6432688ef234e50227959cccb8c0a9209d762; Git blob aef38ee68cc7ad5cd5c6c6a956e7b4aa7d174775. All 115 source records map directly to stable numbered reader verses without offsets, including the transition ending at 38:28. Existing editorial paragraphs and headings remain separate from source verse text. © 2026 Jose Santiago. All rights reserved.",
+  "sourceVerseMap": {
+    "basis": "WLC (Open Scriptures OSIS)",
+    "ranges": [
+      {
+        "source": "36:1–32",
+        "reader": "36:1–32",
+        "verseOffset": 0
+      },
+      {
+        "source": "37:1–21",
+        "reader": "37:1–21",
+        "verseOffset": 0
+      },
+      {
+        "source": "38:1–28",
+        "reader": "38:1–28",
+        "verseOffset": 0
+      },
+      {
+        "source": "39:1–18",
+        "reader": "39:1–18",
+        "verseOffset": 0
+      },
+      {
+        "source": "40:1–16",
+        "reader": "40:1–16",
+        "verseOffset": 0
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "n": 36,
+      "paras": [
+        1,
+        4,
+        9,
+        11,
+        20,
+        27
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "In the fourth year of Jehoiakim son of Josiah, king of Judah, this word came to Jeremiah from Yahweh:"
+        },
+        {
+          "v": 2,
+          "text": "“Get a scroll and write on it everything I have spoken to you concerning Israel, Judah and all the nations, from the first day I spoke to you in Josiah’s time until today."
+        },
+        {
+          "v": 3,
+          "text": "Perhaps the house of Judah will hear about all the disaster I mean to bring on them, and each will turn from their evil way. Then I will forgive their wrongdoing and their sin.”"
+        },
+        {
+          "v": 4,
+          "text": "Jeremiah called for Baruch son of Neriah. As Jeremiah dictated, Baruch wrote on a scroll everything Yahweh had spoken to Jeremiah."
+        },
+        {
+          "v": 5,
+          "text": "Jeremiah gave Baruch this instruction: “I am under restraint and cannot go into Yahweh’s house.{a}"
+        },
+        {
+          "v": 6,
+          "text": "You go and read Yahweh’s words from the scroll you wrote as I dictated. Read them where the people can hear you in Yahweh’s house on a fast day. Read them also where all the people of Judah coming in from their towns can hear."
+        },
+        {
+          "v": 7,
+          "text": "Perhaps they will bring their plea before Yahweh, and each will turn from their evil way. For Yahweh has declared great anger and fury against this people.”"
+        },
+        {
+          "v": 8,
+          "text": "Baruch son of Neriah did exactly as Jeremiah the prophet instructed him. He read the words of Yahweh from the scroll in Yahweh’s house."
+        },
+        {
+          "v": 9,
+          "text": "In the ninth month of the fifth year of Jehoiakim son of Josiah, king of Judah, a fast was proclaimed before Yahweh for all the people of Jerusalem and everyone who came in from the towns of Judah."
+        },
+        {
+          "v": 10,
+          "text": "Baruch read Jeremiah’s words from the scroll in Yahweh’s house in the hearing of all the people. He read from the room of Gemariah son of Shaphan the scribe, in the upper courtyard at the entrance to the New Gate of Yahweh’s house.{b}"
+        },
+        {
+          "v": 11,
+          "text": "Micaiah son of Gemariah son of Shaphan heard all Yahweh’s words read from the scroll."
+        },
+        {
+          "v": 12,
+          "text": "He went down to the palace, to the scribe’s room. There all the officials were sitting: Elishama the scribe, Delaiah son of Shemaiah, Elnathan son of Achbor, Gemariah son of Shaphan, Zedekiah son of Hananiah and all the other officials."
+        },
+        {
+          "v": 13,
+          "text": "Micaiah told them everything he heard Baruch read from the scroll in front of the people."
+        },
+        {
+          "v": 14,
+          "text": "All the officials sent Jehudi son of Nethaniah son of Shelemiah son of Cushi to tell Baruch, “Take the scroll from which you read to the people, and come.” Baruch son of Neriah took the scroll with him and came to them."
+        },
+        {
+          "v": 15,
+          "text": "“Sit down, please,” they said, “and read it to us.” Baruch read it to them."
+        },
+        {
+          "v": 16,
+          "text": "When they heard all these words, they looked at one another in fear and told Baruch, “We must report all of this to the king.”"
+        },
+        {
+          "v": 17,
+          "text": "Then they asked Baruch, “Tell us, please. How did you write all these words? Was it from Jeremiah’s own mouth?”"
+        },
+        {
+          "v": 18,
+          "text": "Baruch told them, “He dictated all these words to me, and I wrote them in ink on the scroll.”"
+        },
+        {
+          "v": 19,
+          "text": "The officials told Baruch, “Go into hiding, you and Jeremiah. Do not let anyone know where you are.”"
+        },
+        {
+          "v": 20,
+          "text": "They left the scroll in Elishama the scribe’s room, went in to the king in the courtyard and reported everything to him."
+        },
+        {
+          "v": 21,
+          "text": "The king sent Jehudi to get the scroll. Jehudi took it from Elishama the scribe’s room and read it aloud to the king and to all the officials standing around him."
+        },
+        {
+          "v": 22,
+          "text": "The king was sitting in the winter house. It was the ninth month, and a fire was burning in the brazier in front of him."
+        },
+        {
+          "v": 23,
+          "text": "Whenever Jehudi finished reading three or four columns, the king cut that portion off with a scribe’s knife and threw it into the fire in the brazier, until the fire had consumed the whole scroll.{c}"
+        },
+        {
+          "v": 24,
+          "text": "Neither the king nor any of his servants who heard these words showed fear or tore their clothes."
+        },
+        {
+          "v": 25,
+          "text": "Even when Elnathan, Delaiah and Gemariah pleaded with the king not to burn the scroll, he would not listen to them."
+        },
+        {
+          "v": 26,
+          "text": "Then the king ordered Jerahmeel, the king’s son, Seraiah son of Azriel and Shelemiah son of Abdeel to arrest Baruch the scribe and Jeremiah the prophet. But Yahweh hid them.{d}"
+        },
+        {
+          "v": 27,
+          "text": "After the king burned the scroll with the words Baruch had written at Jeremiah’s dictation, Yahweh’s word came to Jeremiah:"
+        },
+        {
+          "v": 28,
+          "text": "“Get another scroll and write on it all the words that were on the first scroll, the one King Jehoiakim of Judah burned."
+        },
+        {
+          "v": 29,
+          "text": "Concerning King Jehoiakim of Judah, say, ‘This is what Yahweh says: You burned this scroll and asked, “Why did you write that the king of Babylon will certainly come and ruin this land and remove people and animals from it?”"
+        },
+        {
+          "v": 30,
+          "text": "So this is what Yahweh says about King Jehoiakim of Judah: He will have no one to sit on David’s throne, and his body will be left out in the heat by day and the frost by night."
+        },
+        {
+          "v": 31,
+          "text": "I will call him, his descendants and his servants to account for their wrongdoing. I will bring upon them, upon Jerusalem’s inhabitants and upon the people of Judah all the disaster I announced to them, but they would not listen.’”"
+        },
+        {
+          "v": 32,
+          "text": "Jeremiah took another scroll and gave it to Baruch son of Neriah, the scribe. At Jeremiah’s dictation he wrote on it everything that was in the scroll King Jehoiakim of Judah had burned. Many other words of the same kind were added to them."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "36:5",
+          "text": "Jeremiah says he is restrained or prevented. The verse does not identify the reason he cannot enter Yahweh’s house."
+        },
+        {
+          "m": "b",
+          "ref": "36:10",
+          "text": "This is Gemariah son of Shaphan, distinct from Gemariah son of Hilkiah in 29:3. The scribe designation follows Shaphan’s name here."
+        },
+        {
+          "m": "c",
+          "ref": "36:23",
+          "text": "The Hebrew calls the scroll sections ‘doors,’ a way to refer to its columns. Jehudi is the reader; the chapter identifies the king as the one who burned the scroll."
+        },
+        {
+          "m": "d",
+          "ref": "36:26",
+          "text": "‘King’s son’ can designate a royal family member or an official of the royal household. This Shelemiah has Abdeel as his father."
+        }
+      ],
+      "subheads": {
+        "1": "Yahweh’s Words Are Written Down",
+        "9": "Baruch Reads the Scroll",
+        "20": "The King Burns the Scroll",
+        "27": "A New Scroll"
+      }
+    },
+    {
+      "n": 37,
+      "paras": [
+        1,
+        3,
+        6,
+        11,
+        17
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Zedekiah son of Josiah became king in place of Coniah son of Jehoiakim. Nebuchadrezzar king of Babylon made Zedekiah king in the land of Judah."
+        },
+        {
+          "v": 2,
+          "text": "But neither he nor his servants nor the people of the land heeded the words Yahweh spoke through the prophet Jeremiah."
+        },
+        {
+          "v": 3,
+          "text": "King Zedekiah sent Jehucal son of Shelemiah and the priest Zephaniah son of Maaseiah to the prophet Jeremiah, asking, “Please pray for us to Yahweh our God.”{a}"
+        },
+        {
+          "v": 4,
+          "text": "Jeremiah was still coming and going among the people, since they had not yet put him in prison."
+        },
+        {
+          "v": 5,
+          "text": "Pharaoh’s army came out of Egypt. When the Chaldeans besieging Jerusalem heard the news, they withdrew from Jerusalem."
+        },
+        {
+          "v": 6,
+          "text": "Then Yahweh’s word came to the prophet Jeremiah:"
+        },
+        {
+          "v": 7,
+          "text": "“This is what Yahweh, the God of Israel, says: Tell the king of Judah who sent you to consult me, ‘Pharaoh’s army came out to help you, but it is going back to its own land, Egypt."
+        },
+        {
+          "v": 8,
+          "text": "The Chaldeans will return, fight against this city, capture it and burn it.’"
+        },
+        {
+          "v": 9,
+          "text": "This is what Yahweh says: Do not deceive yourselves by saying the Chaldeans have gone away for good. They have not."
+        },
+        {
+          "v": 10,
+          "text": "Even if you struck down the whole Chaldean army fighting against you, leaving only wounded men, those men would rise from their tents and burn this city.”"
+        },
+        {
+          "v": 11,
+          "text": "After the Chaldean army had withdrawn from Jerusalem because of Pharaoh’s army,"
+        },
+        {
+          "v": 12,
+          "text": "Jeremiah left Jerusalem to go to the land of Benjamin, to receive his share of an inheritance there among his people.{b}"
+        },
+        {
+          "v": 13,
+          "text": "When he reached the Benjamin Gate, the officer on duty there, Irijah son of Shelemiah son of Hananiah, seized the prophet Jeremiah and said, “You are going over to the Chaldeans!”"
+        },
+        {
+          "v": 14,
+          "text": "Jeremiah said, “That’s a lie. I’m not going over to the Chaldeans.” But Irijah would not listen. He arrested Jeremiah and took him to the officials."
+        },
+        {
+          "v": 15,
+          "text": "The officials were furious with Jeremiah. They beat him and put him in the house of Jonathan the scribe, which had been turned into a prison."
+        },
+        {
+          "v": 16,
+          "text": "Jeremiah entered the dungeon and its cells and stayed there many days.{c}"
+        },
+        {
+          "v": 17,
+          "text": "King Zedekiah sent for Jeremiah and brought him to his palace. There the king asked him privately, “Is there any word from Yahweh?” “There is,” Jeremiah answered. “You will be handed over to the king of Babylon.”"
+        },
+        {
+          "v": 18,
+          "text": "Then Jeremiah asked King Zedekiah, “What wrong have I done to you, your servants or this people, that you have put me in prison?"
+        },
+        {
+          "v": 19,
+          "text": "Where are your prophets who told you that the king of Babylon would not come against you or against this land?"
+        },
+        {
+          "v": 20,
+          "text": "Now please listen, my lord the king. Please grant my request. Do not send me back to the house of Jonathan the scribe to die there.”"
+        },
+        {
+          "v": 21,
+          "text": "King Zedekiah ordered Jeremiah placed in the guard courtyard. He was given one loaf of bread a day from the bakers’ street until all the bread in the city ran out. So Jeremiah remained in the guard courtyard."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "37:3",
+          "text": "Jehucal son of Shelemiah appears in the next chapter with his name shortened to Jucal. Zephaniah son of Maaseiah is the priest also named in 21:1 and 29:25–29."
+        },
+        {
+          "m": "b",
+          "ref": "37:12",
+          "text": "The Hebrew says ‘to receive a share from there.’ An inheritance or other property share is in view, but no particular transaction or field is named."
+        },
+        {
+          "m": "c",
+          "ref": "37:16",
+          "text": "The second location term is rare and may denote cells or vaulted spaces. The narrative does not describe their design."
+        }
+      ],
+      "subheads": {
+        "1": "Zedekiah Does Not Listen",
+        "11": "Jeremiah Is Arrested",
+        "17": "Zedekiah Questions Jeremiah in Secret"
+      }
+    },
+    {
+      "n": 38,
+      "paras": [
+        1,
+        7,
+        14,
+        24
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Shephatiah son of Mattan, Gedaliah son of Pashhur, Jucal son of Shelemiah and Pashhur son of Malchijah heard what Jeremiah was telling all the people:{a}"
+        },
+        {
+          "v": 2,
+          "text": "“This is what Yahweh says: The one who remains in this city will die by sword, famine or plague. The one who goes out to the Chaldeans will live; that person will carry away their life as spoil and survive."
+        },
+        {
+          "v": 3,
+          "text": "This is what Yahweh says: This city will certainly be handed over to the army of the king of Babylon, and he will take it.”"
+        },
+        {
+          "v": 4,
+          "text": "Then the officials told the king, “Please put this man to death. Speaking this way to them disheartens the soldiers left in this city and all the people. This man is not seeking their well-being, but their harm.”"
+        },
+        {
+          "v": 5,
+          "text": "King Zedekiah answered, “He is in your hands. The king can do nothing against you.”"
+        },
+        {
+          "v": 6,
+          "text": "They took Jeremiah and lowered him on ropes into the cistern of Malchijah the king’s son, in the guard courtyard. There was no water in the cistern, only mud, and Jeremiah sank into it.{b}"
+        },
+        {
+          "v": 7,
+          "text": "Ebed-melech the Cushite, a eunuch at the royal palace, heard that they had put Jeremiah in the cistern. The king was sitting at the Benjamin Gate.{c}"
+        },
+        {
+          "v": 8,
+          "text": "Ebed-melech left the palace and spoke to the king:"
+        },
+        {
+          "v": 9,
+          "text": "“My lord the king, these men have acted wickedly in everything they did to the prophet Jeremiah. They threw him into the cistern. He will die of hunger where he is, because there is no bread left in the city.”"
+        },
+        {
+          "v": 10,
+          "text": "The king ordered Ebed-melech the Cushite, “Take thirty men from here under your charge and get the prophet Jeremiah out of the cistern before he dies.”{d}"
+        },
+        {
+          "v": 11,
+          "text": "Ebed-melech took the men with him into the palace, to a spot below the treasury. He took some old rags and worn cloth from there and let them down to Jeremiah in the cistern on ropes."
+        },
+        {
+          "v": 12,
+          "text": "Ebed-melech the Cushite told Jeremiah, “Put the rags and worn cloth under your armpits, underneath the ropes.” Jeremiah did so."
+        },
+        {
+          "v": 13,
+          "text": "They pulled Jeremiah up with the ropes and brought him out of the cistern. Jeremiah stayed in the guard courtyard."
+        },
+        {
+          "v": 14,
+          "text": "King Zedekiah sent for Jeremiah the prophet and brought him to the third entrance of Yahweh’s house. The king told Jeremiah, “I have something to ask you. Hide nothing from me.”"
+        },
+        {
+          "v": 15,
+          "text": "Jeremiah said to Zedekiah, “If I tell you, won’t you put me to death? If I give you advice, you won’t listen to me.”"
+        },
+        {
+          "v": 16,
+          "text": "King Zedekiah swore privately to Jeremiah, “As Yahweh lives, who gave us this life, I will not put you to death or hand you over to these men who seek your life.”"
+        },
+        {
+          "v": 17,
+          "text": "Then Jeremiah told Zedekiah, “This is what Yahweh, God of armies, the God of Israel, says: If you go out and surrender to the king of Babylon’s officials, you will live and this city will not be burned. You and your household will live."
+        },
+        {
+          "v": 18,
+          "text": "But if you do not go out to the king of Babylon’s officials, this city will be handed over to the Chaldeans. They will burn it, and you will not escape from their hands.”"
+        },
+        {
+          "v": 19,
+          "text": "King Zedekiah told Jeremiah, “I’m afraid of the Judeans who have gone over to the Chaldeans. They may hand me over to them, and they will mistreat me.”"
+        },
+        {
+          "v": 20,
+          "text": "Jeremiah answered, “They won’t hand you over. Please heed Yahweh’s voice in what I’m telling you. Things will go well for you, and you will live."
+        },
+        {
+          "v": 21,
+          "text": "But if you refuse to go out, this is what Yahweh has shown me:"
+        },
+        {
+          "v": 22,
+          "text": "All the women left in the royal house of Judah will be taken out to the king of Babylon’s officials. They will say,\n‘Your trusted friends led you astray and got the better of you.\nYour feet sank in the mud, and they turned their backs and left.’{e}"
+        },
+        {
+          "v": 23,
+          "text": "All your wives and children will be taken out to the Chaldeans. You will not escape from their hands. The king of Babylon will take you prisoner, and you will cause this city to be burned.”{f}"
+        },
+        {
+          "v": 24,
+          "text": "Zedekiah told Jeremiah, “Let no one know what we said, and you will not die."
+        },
+        {
+          "v": 25,
+          "text": "If the officials hear that I spoke with you and come to ask, ‘Tell us what you said to the king. Keep nothing from us, and we won’t kill you. And what did the king tell you?’"
+        },
+        {
+          "v": 26,
+          "text": "then tell them, ‘I was begging the king not to send me back to the house of Jonathan to die there.’”"
+        },
+        {
+          "v": 27,
+          "text": "All the officials came to Jeremiah and questioned him. He told them just what the king had instructed him to say. They stopped questioning him because no one had overheard the conversation."
+        },
+        {
+          "v": 28,
+          "text": "Jeremiah remained in the guard courtyard until the day Jerusalem was captured. And this is what happened when Jerusalem was captured:{g}"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "38:1",
+          "text": "Pashhur son of Malchijah is also in 21:1, distinct from Pashhur son of Immer in chapter 20. Gedaliah son of Pashhur is distinct from Gedaliah son of Ahikam in chapters 39–40."
+        },
+        {
+          "m": "b",
+          "ref": "38:6",
+          "text": "The phrase ‘king’s son’ can denote royal family or court status; this verse does not identify the king who was his father."
+        },
+        {
+          "m": "c",
+          "ref": "38:7",
+          "text": "Ebed-melech can mean ‘servant of the king.’ The source names his Cushite origin and gives a court title that can also be translated ‘court officer.’"
+        },
+        {
+          "m": "d",
+          "ref": "38:10",
+          "text": "The pinned WLC says thirty; the number is kept without adjustment."
+        },
+        {
+          "m": "e",
+          "ref": "38:22",
+          "text": "‘Trusted friends’ is literally ‘men of your peace.’ Their desertion is pictured alongside feet sunk in mud."
+        },
+        {
+          "m": "f",
+          "ref": "38:23",
+          "text": "The pointed WLC addresses Zedekiah in the second person: ‘you will burn.’ This attributes responsibility to the king even though the Chaldeans carry out the burning in 38:18."
+        },
+        {
+          "m": "g",
+          "ref": "38:28",
+          "text": "The final clause belongs to the numbered WLC verse 38:28 and introduces the account that follows; it has not been moved into reader 39:1."
+        }
+      ],
+      "subheads": {
+        "1": "Jeremiah in the Pit",
+        "7": "Ebed-Melech Rescues Jeremiah",
+        "14": "Zedekiah’s Secret Meeting"
+      }
+    },
+    {
+      "n": 39,
+      "paras": [
+        1,
+        4,
+        11,
+        15
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "In the tenth month of the ninth year of Zedekiah king of Judah, Nebuchadrezzar king of Babylon and his whole army came against Jerusalem and besieged it."
+        },
+        {
+          "v": 2,
+          "text": "In the eleventh year of Zedekiah, on the ninth day of the fourth month, the city was breached."
+        },
+        {
+          "v": 3,
+          "text": "All the king of Babylon’s officers entered and sat at the Middle Gate: Nergal-sharezer of Samgar, Nebo-sarsekim the chief court official, Nergal-sharezer the Rab-mag, and all the rest of the king of Babylon’s officers.{a}"
+        },
+        {
+          "v": 4,
+          "text": "When Zedekiah king of Judah and all the soldiers saw them, they fled. They left the city at night by the royal garden, through the gate between the two walls, and the king went toward the Arabah."
+        },
+        {
+          "v": 5,
+          "text": "The Chaldean army pursued them and caught Zedekiah on the plains of Jericho. They took him up to Nebuchadrezzar king of Babylon at Riblah in the land of Hamath, and the king pronounced judgment on him."
+        },
+        {
+          "v": 6,
+          "text": "At Riblah the king of Babylon killed Zedekiah’s sons in front of him and killed all the nobles of Judah as well."
+        },
+        {
+          "v": 7,
+          "text": "Then he blinded Zedekiah and bound him in bronze shackles to take him to Babylon."
+        },
+        {
+          "v": 8,
+          "text": "The Chaldeans burned the royal palace and the houses of the people, and tore down Jerusalem’s walls."
+        },
+        {
+          "v": 9,
+          "text": "Nebuzaradan, the captain of the guard, deported to Babylon the people left in the city, those who had gone over to him, and the rest who remained.{b}"
+        },
+        {
+          "v": 10,
+          "text": "But Nebuzaradan, captain of the guard, left some of the poorest people, who owned nothing, in Judah. At that time he gave them vineyards and plots of land.{c}"
+        },
+        {
+          "v": 11,
+          "text": "King Nebuchadrezzar of Babylon gave Nebuzaradan, captain of the guard, instructions concerning Jeremiah:"
+        },
+        {
+          "v": 12,
+          "text": "“Take him and look after him. Do him no harm; do for him whatever he asks you.”"
+        },
+        {
+          "v": 13,
+          "text": "So Nebuzaradan, the captain of the guard, Nebushazban the chief court official, Nergal-sharezer the Rab-mag and all the king of Babylon’s senior officers sent orders.{d}"
+        },
+        {
+          "v": 14,
+          "text": "They sent for Jeremiah, took him out of the guard courtyard and put him in the care of Gedaliah son of Ahikam son of Shaphan to take him home. Jeremiah lived among the people.{e}"
+        },
+        {
+          "v": 15,
+          "text": "While Jeremiah was still confined in the guard courtyard, Yahweh’s word had come to him:"
+        },
+        {
+          "v": 16,
+          "text": "“Go tell Ebed-melech the Cushite: This is what Yahweh of armies, the God of Israel, says: I am about to bring my words against this city to pass for disaster, not good. They will come true before your eyes on that day."
+        },
+        {
+          "v": 17,
+          "text": "But I will rescue you on that day,” declares Yahweh, “and you will not be left in the hands of the men you fear."
+        },
+        {
+          "v": 18,
+          "text": "I will certainly bring you to safety. You will not fall by the sword; you will carry away your life as spoil, because you trusted me,” declares Yahweh."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "39:3",
+          "text": "The Hebrew grouping of personal names, places and offices is difficult. ‘Rab-mag’ is retained as a title; the list distinguishes two occurrences of Nergal-sharezer."
+        },
+        {
+          "m": "b",
+          "ref": "39:9",
+          "text": "The Hebrew twice counts people who were left or remained, with those who had gone over to the Babylonians named between the two groups."
+        },
+        {
+          "m": "c",
+          "ref": "39:10",
+          "text": "The Hebrew term after ‘vineyards’ is rare; ‘plots of land’ retains an allotment without specifying a particular crop."
+        },
+        {
+          "m": "d",
+          "ref": "39:13",
+          "text": "Nebushazban is named in this verse alongside his title; the earlier list uses the same title with a different name. This verse’s Rab-mag matches the title given with Nergal-sharezer in 39:3."
+        },
+        {
+          "m": "e",
+          "ref": "39:14",
+          "text": "The Hebrew says ‘to the house/home’ without naming the owner. The narrative gives Gedaliah’s full lineage and does not identify him with the official in 38:1."
+        }
+      ],
+      "subheads": {
+        "1": "Jerusalem Falls",
+        "11": "Jeremiah Is Treated Kindly",
+        "15": "A Promise for Ebed-Melech"
+      }
+    },
+    {
+      "n": 40,
+      "paras": [
+        1,
+        7,
+        13
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "This is the word that came to Jeremiah from Yahweh after Nebuzaradan, captain of the guard, released him at Ramah. When Nebuzaradan took charge of Jeremiah, Jeremiah was bound in chains among the captives from Jerusalem and Judah being deported to Babylon.{a}"
+        },
+        {
+          "v": 2,
+          "text": "The captain of the guard took Jeremiah aside and said to him, “Yahweh your God pronounced this disaster against this place."
+        },
+        {
+          "v": 3,
+          "text": "Now Yahweh has brought it about and done as he said. This happened to you all because you sinned against Yahweh and did not listen to his voice."
+        },
+        {
+          "v": 4,
+          "text": "Today I am taking the chains off your hands. If you want to come with me to Babylon, come, and I will look after you. If you do not want to come with me to Babylon, don’t. Look, the whole land is before you. Go wherever it seems good and right to you.”"
+        },
+        {
+          "v": 5,
+          "text": "While Jeremiah still had not turned to go, the captain said, “Go back to Gedaliah son of Ahikam son of Shaphan, whom the king of Babylon placed over the towns of Judah. Live with him among the people, or go wherever you think right.” The captain of the guard gave him provisions and a gift and sent him on his way.{b}"
+        },
+        {
+          "v": 6,
+          "text": "Jeremiah went to Gedaliah son of Ahikam at Mizpah and lived with him among the people left in the land."
+        },
+        {
+          "v": 7,
+          "text": "The officers of the troops still in the open country and their men heard that the king of Babylon had put Gedaliah son of Ahikam in charge of the land. They heard he had put in Gedaliah’s care the men, women and children, including the poorest people of the land, who had not been deported to Babylon."
+        },
+        {
+          "v": 8,
+          "text": "They came to Gedaliah at Mizpah: Ishmael son of Nethaniah; Johanan and Jonathan, sons of Kareah; Seraiah son of Tanhumeth; the sons of Ephai the Netophathite; and Jezaniah son of the Maacathite. They and their men all came.{c}"
+        },
+        {
+          "v": 9,
+          "text": "Gedaliah son of Ahikam son of Shaphan swore to them and their men, “Do not be afraid to serve the Chaldeans. Stay in the land and serve the king of Babylon, and things will go well for you."
+        },
+        {
+          "v": 10,
+          "text": "As for me, I will live in Mizpah to stand before the Chaldeans who come to us. You gather wine, summer fruit and oil, store them in your jars and live in the towns you have occupied.”{d}"
+        },
+        {
+          "v": 11,
+          "text": "The Judeans in Moab, among the Ammonites, in Edom and in all the other countries also heard that the king of Babylon had left a remnant in Judah and appointed Gedaliah son of Ahikam son of Shaphan over them."
+        },
+        {
+          "v": 12,
+          "text": "The Judeans returned from all the places they had been driven and came to Gedaliah at Mizpah in the land of Judah. They gathered a great abundance of wine and summer fruit."
+        },
+        {
+          "v": 13,
+          "text": "Johanan son of Kareah and all the officers of the troops still in the open country came to Gedaliah at Mizpah."
+        },
+        {
+          "v": 14,
+          "text": "They asked him, “Do you know for certain that Baalis king of the Ammonites has sent Ishmael son of Nethaniah to kill you?” But Gedaliah son of Ahikam did not believe them."
+        },
+        {
+          "v": 15,
+          "text": "Then Johanan son of Kareah spoke to Gedaliah in private at Mizpah. “Please let me go and kill Ishmael son of Nethaniah. No one will know. Why should he kill you? All Judah gathered around you would be scattered, and what is left of Judah would perish.”"
+        },
+        {
+          "v": 16,
+          "text": "But Gedaliah son of Ahikam told Johanan son of Kareah, “Do not do that. What you are saying about Ishmael is false.”"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "40:1",
+          "text": "The chapter opens as a word from Yahweh and immediately tells of the release and the captain’s speech. The embassy orders of 39:11–14 and this Ramah account are retained without an added explanation of how Jeremiah came to be among the captives."
+        },
+        {
+          "m": "b",
+          "ref": "40:5",
+          "text": "The opening clause is compressed (‘he had not yet turned back’), without an explicit subject. The scene does not describe an extra trip between release and Jeremiah’s arrival at Mizpah."
+        },
+        {
+          "m": "c",
+          "ref": "40:8",
+          "text": "The WLC traditional reading gives Ephai. Johanan and Jonathan are distinct people and both are called sons of Kareah."
+        },
+        {
+          "m": "d",
+          "ref": "40:10",
+          "text": "‘Stand before’ can mean represent the people in dealings with the Chaldean authorities; the phrase does not specify a formal title for that role."
+        }
+      ],
+      "subheads": {
+        "1": "Jeremiah Is Set Free",
+        "7": "Gedaliah Is Governor",
+        "13": "A Warning About Ishmael"
+      }
+    }
+  ]
+}
