@@ -2,7 +2,37 @@
  "id": "lamentations",
  "name": "Lamentations",
  "division": "Old Testament",
- "sourceNote": "Written freshly, thought for thought, from the oldest Hebrew, Greek, and Aramaic witnesses (the Masoretic Text with the Dead Sea Scrolls, the Septuagint, and the Samaritan Pentateuch). © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Lamentations reader 1–5: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Lam.xml. Raw SHA-256 be68fc6a913313367280c2596e28733ee8cf877c12a65227237733b40d0248c4; Git blob c971eb03fbe9562c19e206e013bf657cfba948e8. All 154 numbered source records map directly to stable reader verses. Chapter 1 follows ordinary Hebrew alphabetic order; 2–4 place Pe before Ayin, and chapter 3 uses 22 three-verse groups. Chapter 5 has 22 verses but is not an acrostic. Existing editorial subheads and paragraph divisions remain separate from source verse text. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "1:1–22",
+    "reader": "1:1–22",
+    "verseOffset": 0
+   },
+   {
+    "source": "2:1–22",
+    "reader": "2:1–22",
+    "verseOffset": 0
+   },
+   {
+    "source": "3:1–66",
+    "reader": "3:1–66",
+    "verseOffset": 0
+   },
+   {
+    "source": "4:1–22",
+    "reader": "4:1–22",
+    "verseOffset": 0
+   },
+   {
+    "source": "5:1–22",
+    "reader": "5:1–22",
+    "verseOffset": 0
+   }
+  ]
+ },
  "chapters": [
   {
    "n": 1,
@@ -15,143 +45,128 @@
    "verses": [
     {
      "v": 1,
-     "text": "Once her streets teemed with crowds.{a}\nToday the city sits alone, and how quiet she is!{b}\nNations used to look up to her.\nNow she is as helpless as a widow.\nProvinces once paid her tribute.\nNow she herself is made to serve."
+     "text": "How lonely the city sits, once so full of people!\nOnce great among the nations, she has become like a widow.\nA princess among the provinces, she now labors under tribute.{a}"
     },
     {
      "v": 2,
-     "text": "She weeps through the night, with tears wetting her face.\nNo one who loved her is left to offer comfort.\nHer own friends betrayed her\nand became her enemies."
+     "text": "She weeps and weeps at night, tears on her cheeks.\nNot one of her lovers comes to comfort her.\nAll her friends betrayed her; they became her enemies."
     },
     {
      "v": 3,
-     "text": "Judah{c} has been dragged away in misery, in hard labor.\nNow she lives among strangers and finds no home.\nHer chasers caught up with her\nwhere the road was too narrow to escape."
+     "text": "Judah went into exile under misery and harsh labor.\nShe lives among the nations and has found no place to rest.\nHer pursuers all caught up with her where there was no way out."
     },
     {
      "v": 4,
-     "text": "The roads leading to Zion{d} mourn, since nobody travels them to reach the festivals.\nHer gates stand empty, and her priests sigh.\nHer young women are grieving, and she tastes only bitterness."
+     "text": "Zion’s roads mourn because no one comes to the festival.\nAll her gates lie deserted. Her priests groan.\nHer young women grieve, and her own grief is bitter."
     },
     {
      "v": 5,
-     "text": "Her opponents now give the orders, and they are relaxed and safe.\nYahweh sent this pain because her sins were so many.\nHer small children walked away in front of the enemy,\ntaken as prisoners."
+     "text": "Her adversaries have gained the upper hand; her enemies live undisturbed.\nYahweh has made her suffer because of her many rebellions.\nHer little ones marched into captivity ahead of the foe."
     },
     {
      "v": 6,
-     "text": "Everything lovely has drained out of Zion’s daughter.\nHer officials are like starving stags that wander without any pasture.\nThey stumbled away with no power,\nwhile the hunters stayed on their heels."
+     "text": "All the splendor has gone from daughter Zion.\nHer leaders became like deer unable to find pasture.\nThey went on without strength before their pursuer."
     },
     {
      "v": 7,
-     "text": "Jerusalem remembers, in these days of pain and wandering,\nevery good thing she had long ago.\nHer people fell into enemy hands, and no one helped her.\nHer enemies looked at her ruin and laughed.{e}"
+     "text": "In her days of suffering and wandering Jerusalem remembers\nall the treasures she had long ago.\nWhen her people fell into the foe’s hands, she had no one to help.\nHer foes saw her and laughed at her downfall."
     },
     {
      "v": 8,
-     "text": "Jerusalem sinned terribly, so she has become a thing people shun.{f}\nThose who once honored her now look down on her.\nThey have seen her shame.\nShe groans and turns her face away."
+     "text": "Jerusalem sinned grievously and so has become unclean.\nThose who honored her now despise her because they saw her nakedness.\nShe herself groans and turns away.{b}"
     },
     {
      "v": 9,
-     "text": "Her filth clings to her clothes.\nShe never thought about how it would end.\nHer fall was shocking, and no one is there to comfort her.\nShe prays, “Yahweh, see how I suffer! The enemy acts so proud.”"
+     "text": "Her uncleanness was on the hem of her clothes; she gave no thought to where this would end.\nHer fall was astounding, and she had no one to comfort her.\n‘Look, Yahweh, at my misery! The enemy has made himself great.’"
     },
     {
      "v": 10,
-     "text": "The enemy reached out his hand\nand took all her treasures.\nShe saw foreign nations walk into Your holy place,\npeople You had told never to enter Your assembly.{g}"
+     "text": "The foe stretched out his hand over all her treasures.\nShe saw nations entering her sanctuary,\nthough you commanded that they not enter your assembly."
     },
     {
      "v": 11,
-     "text": "All her people sigh while they look for something to eat.\nThey give up their valuables for a bite, to keep breathing.\n“Yahweh, notice me and think about it: I am treated as if I were nothing.”"
+     "text": "All her people groan as they look for bread.\nThey traded their treasures for food to keep themselves alive.\n‘Look, Yahweh, and see how despised I have become.’"
     },
     {
      "v": 12,
-     "text": "“Does this mean nothing to you who walk by?{h}\nLook closely. Has anyone ever hurt like this?\nYahweh brought this pain on me\non the day His anger burned hot."
+     "text": "‘Is this nothing to you, all you who pass along the road?\nLook and see whether any pain is like the pain dealt to me,\nthe pain Yahweh brought on the day his anger burned.{c}"
     },
     {
      "v": 13,
-     "text": "He sent fire from high up, and it sank into my bones.\nHe laid a net for my feet and forced me backward.\nHe left me desolate, ill from morning to night."
+     "text": "From high above he sent fire into my bones and made it master over them.\nHe spread a net for my feet and turned me back.\nHe left me desolate, sick all day long.{d}"
     },
     {
      "v": 14,
-     "text": "My sins were tied together like a heavy yoke,{i}\nand His hand fastened it on my neck.\nMy strength gave out.\nThe Lord handed me over to people I cannot fight."
+     "text": "The yoke of my rebellions was fastened by his hand.\nThey were twisted together and rose around my neck.\nHe made my strength fail. The Lord gave me into hands I cannot rise against.{e}"
     },
     {
      "v": 15,
-     "text": "The Lord rejected all the mighty men inside my walls.\nHe summoned a crowd against me to break my young fighters.\nThe Lord stepped on Judah’s virgin daughter\nthe way workers tread grapes in a winepress."
+     "text": "The Lord brushed aside all my mighty men in my midst.\nHe called a gathering against me to crush my young men.\nThe Lord trod a winepress for virgin daughter Judah.{f}"
     },
     {
      "v": 16,
-     "text": "For these things I weep.\nMy eyes overflow with tears.\nThe one who could comfort and revive me is far away.\nMy children are shattered, since the enemy has the upper hand.”"
+     "text": "This is why I weep. My eyes, my eyes run with water.\nFar from me is anyone to comfort me and revive me.\nMy children are desolate because the enemy prevailed.’"
     },
     {
      "v": 17,
-     "text": "Zion holds out her hands, but no one comforts her.\nYahweh has ordered the neighbors of Jacob{j} to be his enemies.\nJerusalem has become something unclean among them."
+     "text": "Zion stretches out her hands but has no one to comfort her.\nYahweh commanded that Jacob’s neighbors become his foes.\nJerusalem has become unclean among them."
     },
     {
      "v": 18,
-     "text": "“Yahweh is right,” she says, “because I would not listen to what He told me.\nHear me, peoples everywhere, and look at my pain.\nMy girls and my young men\nhave been marched away as captives."
+     "text": "‘Yahweh is in the right, for I rebelled against what he said.\nListen, all you peoples, and see my pain.\nMy young women and young men have gone into captivity."
     },
     {
      "v": 19,
-     "text": "I called to my allies, but they let me down.\nMy priests and elders died in the city\nwhile they searched for food to stay alive."
+     "text": "I called to my lovers, but they deceived me.\nMy priests and elders died in the city\nwhile looking for food to keep themselves alive."
     },
     {
      "v": 20,
-     "text": "Look, Yahweh, how upset I am!\nMy stomach is in knots, and my heart is turned upside down,\nbecause I have rebelled so badly.\nOutside, the sword kills my children.\nInside the house, death is waiting."
+     "text": "Look, Yahweh, how deeply I am distressed.\nMy insides churn; my heart is overturned within me, for I have rebelled bitterly.\nOutside, the sword leaves me bereaved; at home it is like death."
     },
     {
      "v": 21,
-     "text": "People heard me groan, but no one comforted me.\nAll my enemies heard about my trouble, and they are glad You did it.\nBring on the day You promised,\nand let them end up just like me."
+     "text": "They heard me groan, but there was no one to comfort me.\nAll my enemies heard of my calamity. They rejoiced because you did it.\nBring the day you announced, and let them become like me.{g}"
     },
     {
      "v": 22,
-     "text": "Let all their wickedness come before You,\nand deal with them the way You dealt with me\nfor my many acts of rebellion.\nI sigh again and again, and my heart is weak.”"
+     "text": "Let all their evil come before you, and deal with them\nas you dealt with me for all my rebellions.\nFor my groans are many, and my heart is sick.’"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "1:1",
-     "text": "This chapter is an acrostic poem. Each verse begins with the next letter of the Hebrew alphabet. English cannot copy that pattern."
+     "text": "Chapter 1 is a Hebrew alphabetic poem: each of the 22 verses begins with the next letter in ordinary alphabet order. The English retains the order and verse shapes rather than manufacturing English initials. ‘Tribute’ here can include obligatory labor."
     },
     {
      "m": "b",
-     "ref": "1:1",
-     "text": "The Hebrew word is Eykah, “How!” It is the cry of someone at a funeral, and it is the Hebrew name of this book."
+     "ref": "1:8",
+     "text": "The rare noun can denote impurity or a state of being shunned. Jerusalem is portrayed as a woman; the poem neither identifies a literal woman nor spells out how she was exposed."
     },
     {
      "m": "c",
-     "ref": "1:3",
-     "text": "Judah means “praise.” Here it stands for the people of the southern kingdom."
+     "ref": "1:12",
+     "text": "The Hebrew begins with a compressed phrase, literally ‘not to you.’ The question here follows one common way of reading the appeal to passersby."
     },
     {
      "m": "d",
-     "ref": "1:4",
-     "text": "Zion is another name for Jerusalem or its hill. The meaning is uncertain."
+     "ref": "1:13",
+     "text": "The verb following ‘fire’ is difficult. The line is read here as the fire taking control, without changing the separate images of fire and net."
     },
     {
      "m": "e",
-     "ref": "1:7",
-     "text": "The Hebrew word is rare. It may mean “her ending” or “her ruin.”"
+     "ref": "1:14",
+     "text": "The first verb is rare and uncertain. The next clause depicts the rebellions as twisted together to form a yoke."
     },
     {
      "m": "f",
-     "ref": "1:8",
-     "text": "Hebrew nidah. It may mean “something people shake their heads at” or “unclean.”"
+     "ref": "1:15",
+     "text": "The word for the ‘gathering’ is also used for an appointed day or festival. Here the gathering is against the city, and the following line pictures the judgment as treading a winepress."
     },
     {
      "m": "g",
-     "ref": "1:10",
-     "text": "See Deuteronomy 23:3."
-    },
-    {
-     "m": "h",
-     "ref": "1:12",
-     "text": "The Hebrew of this line is hard to read. It may also mean “May this not happen to you.”"
-    },
-    {
-     "m": "i",
-     "ref": "1:14",
-     "text": "A yoke is a wooden bar that fits over the necks of work animals. The Hebrew of this verse is uncertain."
-    },
-    {
-     "m": "j",
-     "ref": "1:17",
-     "text": "Jacob means “he grasps the heel.” Here it means the people of Israel."
+     "ref": "1:21",
+     "text": "The Hebrew form ‘you brought’ can also be translated as a completed act. It is read here as an appeal in light of the following wish that the enemies become like Jerusalem."
     }
    ],
    "subheads": {
@@ -172,108 +187,123 @@
    "verses": [
     {
      "v": 1,
-     "text": "The Lord was so angry that He covered Zion’s daughter with a dark cloud.{a}\nHe threw Israel’s glory down from heaven to the ground.\nOn the day of His anger He forgot His own footstool.{b}"
+     "text": "How the Lord in his anger has covered daughter Zion with cloud!\nHe hurled Israel’s glory from heaven to earth\nand did not remember his footstool on the day of his anger.{a}"
     },
     {
      "v": 2,
-     "text": "Without pity the Lord swallowed up every home in Jacob.\nIn His fury He knocked down the strong towns of Judah’s daughter.\nHe threw her kingdom and her rulers to the ground and shamed them."
+     "text": "The Lord swallowed up all Jacob’s dwellings without pity.\nIn his fury he tore down daughter Judah’s fortresses.\nHe brought them to the ground and dishonored the kingdom and its leaders."
     },
     {
      "v": 3,
-     "text": "In burning anger He cut off every strong horn of Israel.{c}\nHe pulled back His right hand when the enemy came.\nHe burned in Jacob like a fire that eats everything around it."
+     "text": "In burning anger he cut off every horn of Israel.\nHe withdrew his right hand before the enemy.\nHe burned in Jacob like a blazing fire that devours everything around it.{b}"
     },
     {
      "v": 4,
-     "text": "Like an enemy, He pulled back His bow and held His right hand ready like a foe.\nEveryone who was a joy to look at, He struck down.\nOn Zion’s daughter’s tent He emptied His fury like a fire."
+     "text": "He bent his bow like an enemy, his right hand poised like an adversary.\nHe killed all who were dear to the eye.\nOn daughter Zion’s tent he poured out his fury like fire."
     },
     {
      "v": 5,
-     "text": "The Lord acted like an enemy and swallowed up Israel.\nHe swallowed all her palaces and wrecked her strong towns.\nHe piled up mourning and crying in Judah’s daughter."
+     "text": "The Lord has become like an enemy. He swallowed up Israel.\nHe swallowed all her palaces and ruined his fortresses.\nHe multiplied mourning and lament in daughter Judah."
     },
     {
      "v": 6,
-     "text": "He ripped apart His own booth as if it were a garden shed and ruined the place where He met His people.\nIn Zion, Yahweh made festivals and Sabbaths slip from memory.\nIn hot anger He cast off king and priest alike."
+     "text": "He tore down his shelter like a garden booth and ruined his meeting place.\nYahweh made Zion forget festival and Sabbath;\nin his raging anger he rejected king and priest.{c}"
     },
     {
      "v": 7,
-     "text": "The Lord pushed His altar away and disowned His sanctuary.\nZion’s palace walls He put into enemy hands.\nThe enemy shouted inside Yahweh’s house as though it were a feast day."
+     "text": "The Lord rejected his altar and disowned his sanctuary.\nHe gave the walls of her palaces into the enemy’s hands.\nThey raised their voices in Yahweh’s house as if it were a festival day."
     },
     {
      "v": 8,
-     "text": "Yahweh planned to tear down the wall of Zion’s daughter.\nHe measured it out and did not stop until it was wrecked.\nHe made the outer wall and the inner wall cry together, and both fell apart."
+     "text": "Yahweh planned to destroy daughter Zion’s wall.\nHe stretched out a measuring line and did not draw back his hand from bringing it down.\nHe made rampart and wall mourn; they languished together."
     },
     {
      "v": 9,
-     "text": "Her gates have sunk into the ground.\nHe snapped her bars in pieces.\nHer king and princes are scattered among the nations, and there is no teaching.\nHer prophets cannot get a vision from Yahweh any longer."
+     "text": "Her gates sank into the earth; he destroyed and broke their bars.\nHer king and leaders are among the nations. There is no instruction.\nHer prophets find no vision from Yahweh either."
     },
     {
      "v": 10,
-     "text": "The elders of Zion’s daughter sit silently on the ground,\nwith dust on their heads and rough cloth around their bodies.\nThe girls of Jerusalem hang their heads low."
+     "text": "Daughter Zion’s elders sit mute on the ground.\nThey put dust on their heads and wrapped themselves in sackcloth.\nJerusalem’s young women lowered their heads to the ground."
     },
     {
      "v": 11,
-     "text": "I have cried until my eyes are tired, and my stomach is churning.\nMy heart spills out onto the ground over the ruin of my people,\nas little ones and nursing babies pass out in the town squares."
+     "text": "My eyes are spent with weeping. My insides churn.\nMy very life is poured out on the ground over the ruin of the daughter of my people,\nas child and nursing infant collapse in the city squares.{d}"
     },
     {
      "v": 12,
-     "text": "They cry to their mothers, “Is there any grain or wine?”\nThey collapse like wounded soldiers in the city squares.\nTheir lives drain away on their mothers’ laps."
+     "text": "They ask their mothers, ‘Where are grain and wine?’\nThey collapse in the city squares like the wounded;\ntheir life ebbs away in their mothers’ arms."
     },
     {
      "v": 13,
-     "text": "What can I say to you? What can I compare you to, Jerusalem’s daughter?\nWho can I match you with, to comfort you, virgin daughter of Zion?\nYour wound is as huge as the sea. Who can heal you?"
+     "text": "What can I say for you? What can I compare you to, daughter Jerusalem?\nWhat could I liken you to, to comfort you, virgin daughter Zion?\nYour ruin is vast as the sea. Who could heal you?"
     },
     {
      "v": 14,
-     "text": "Your prophets saw only false and empty visions.\nThey never pointed out your sin so that you could change.\nTheir messages were lies that led you astray."
+     "text": "Your prophets saw false and worthless visions for you.\nThey did not uncover your guilt so that your fortunes could be restored.\nWhat they saw for you were false and misleading oracles."
     },
     {
      "v": 15,
-     "text": "All who pass by clap at you in scorn.\nThey hiss, and they shake their heads over Jerusalem’s daughter:\n“Was this the city people called the most beautiful,\nthe delight of all lands?”"
+     "text": "All who pass on the road clap at you.\nThey hiss and shake their heads at daughter Jerusalem: ‘Is this the city\nthey called perfect in beauty, the joy of the whole earth?’"
     },
     {
      "v": 16,
-     "text": "Every enemy of yours sneers at you with a wide mouth.\nThey hiss and grind their teeth, saying, “We have gobbled her up!\nWe waited for exactly this day, and now we see it.”"
+     "text": "All your enemies gape at you; they hiss and grind their teeth.\nThey say, ‘We have swallowed her up! This is the day we waited for.\nWe have found it. We have seen it.’{e}"
     },
     {
      "v": 17,
-     "text": "Yahweh carried out His plan.\nHe finished the word He ordered in ancient days.\nHe broke you down and showed no mercy.\nHe let your enemy celebrate and made your opponents strong."
+     "text": "Yahweh did what he planned. He carried out the word he commanded long ago.\nHe tore down without pity and made the enemy rejoice over you.\nHe raised the horn of your foes."
     },
     {
      "v": 18,
-     "text": "Their hearts call out to the Lord.\nO wall of Zion’s daughter, let tears pour down like a flowing stream by day and by night.\nGive yourself no break, and let your eyes have no rest."
+     "text": "Their heart cried out to the Lord.\nWall of daughter Zion, let tears run like a torrent day and night.\nGive yourself no rest; let the pupil of your eye have no pause.{f}"
     },
     {
      "v": 19,
-     "text": "Rise up! Call out through the night as each watch begins.\nEmpty out your heart like water before the Lord’s face.\nReach out your palms to Him to save your little ones’ lives,\nthose who are fainting with hunger on every street corner."
+     "text": "Rise and cry out in the night at the start of the watches.\nPour out your heart like water before the Lord.\nLift your hands to him for the lives of your little ones,\nwho collapse from hunger at every street corner."
     },
     {
      "v": 20,
-     "text": "“Look, Yahweh, and think: have You ever done this to anyone?\nMust mothers eat the fruit of their own wombs, the babies they held?\nShould a priest and a prophet be cut down inside the Lord’s own sanctuary?"
+     "text": "‘Look, Yahweh, and see! To whom have you ever done this?\nShould women eat their own children, the little ones they nurtured?\nShould priest and prophet be killed in the Lord’s sanctuary?"
     },
     {
      "v": 21,
-     "text": "Boys and old men lie in the dust of the lanes.\nMy girls and my young men fell to swords.\nYou put them to death when Your anger came. You slaughtered and did not spare."
+     "text": "Young and old lie on the ground in the streets.\nMy young women and young men fell by the sword.\nOn the day of your anger you killed; you put them to death without pity."
     },
     {
      "v": 22,
-     "text": "You called terrors against me from every side, as if to a festival.\nOn the day of Yahweh’s anger no one escaped or survived.\nThe children I raised and cared for, my enemy has destroyed.”"
+     "text": "You summoned terrors from every side as if for a festival day.\nOn the day of Yahweh’s anger there was no escapee or survivor.\nMy enemy wiped out the ones I had nurtured and raised.’"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "2:1",
-     "text": "This is another acrostic poem, with verses starting in Hebrew alphabet order. Here the order of two letters is swapped, as in chapters 3 and 4."
+     "text": "This 22-verse Hebrew acrostic puts Pe before Ayin, unlike chapter 1. It begins with the same Hebrew lament word as chapters 1 and 4. The ‘footstool’ is not named more specifically here."
     },
     {
      "m": "b",
-     "ref": "2:1",
-     "text": "The footstool most likely means the Ark of the Covenant, or the temple."
+     "ref": "2:3",
+     "text": "The horn is an image of strength. The right hand in the next line is Yahweh’s; the poem then compares his action to a spreading flame."
     },
     {
      "m": "c",
-     "ref": "2:3",
-     "text": "A horn stands for strength, like the horn of a bull."
+     "ref": "2:6",
+     "text": "The first clause is compressed, likening the Lord’s shelter to something in a garden; ‘booth’ renders the word for his shelter. Meeting place and festival echo one Hebrew term."
+    },
+    {
+     "m": "d",
+     "ref": "2:11",
+     "text": "Hebrew says ‘my liver,’ an image of grief felt in the body. The ‘daughter of my people’ is the community pictured as a woman."
+    },
+    {
+     "m": "e",
+     "ref": "2:16",
+     "text": "This verse begins with Pe; the preceding verse begins with Samekh. Ayin follows at verse 17. The verse divisions and the order of the Hebrew are retained."
+    },
+    {
+     "m": "f",
+     "ref": "2:18",
+     "text": "The first clause says ‘their heart,’ then the poem speaks directly to daughter Zion’s wall in the feminine singular. The ‘pupil’ of the eye is literally the ‘daughter’ of the eye."
     }
    ],
    "subheads": {
@@ -297,289 +327,324 @@
    "verses": [
     {
      "v": 1,
-     "text": "I am the man who has seen suffering under the rod of Yahweh’s anger.{a}"
+     "text": "I am the man who has seen suffering\nunder the rod of his fury.{a}"
     },
     {
      "v": 2,
-     "text": "He drove me away and made me walk in darkness, not in light."
+     "text": "He drove me on and made me walk\nin darkness, with no light."
     },
     {
      "v": 3,
-     "text": "Again and again, all day long, He has turned His hand against me."
+     "text": "Against me alone he keeps turning his hand\nagain and again all day."
     },
     {
      "v": 4,
-     "text": "He has made my skin and flesh wear out. He has broken my bones."
+     "text": "He has worn away my flesh and skin\nand broken my bones."
     },
     {
      "v": 5,
-     "text": "He has built a wall of bitter pain and hardship around me."
+     "text": "He has built up against me\nand surrounded me with poison and hardship."
     },
     {
      "v": 6,
-     "text": "He has made my home a dark place, the kind where the long-dead rest."
+     "text": "He has made me sit in dark places\nlike those long dead."
     },
     {
      "v": 7,
-     "text": "He has fenced me in, and I cannot walk out. He has weighed me down with heavy chains."
+     "text": "He has walled me in so I cannot get out;\nhe has made my bronze shackles heavy."
     },
     {
      "v": 8,
-     "text": "Even when I shout for help, my prayer is blocked from reaching Him."
+     "text": "Even when I cry out and call for help,\nhe shuts out my prayer."
     },
     {
      "v": 9,
-     "text": "He has blocked my road with cut stones and made my paths twist and turn."
+     "text": "He has blocked my roads with dressed stone;\nhe has twisted my paths."
     },
     {
      "v": 10,
-     "text": "He is like a bear waiting for me, like a lion hiding in the brush."
+     "text": "He is a bear lying in wait for me,\na lion in hiding."
     },
     {
      "v": 11,
-     "text": "He dragged me off my path, tore me apart, and left me ruined."
+     "text": "He turned me from my paths and tore me apart;\nhe left me desolate."
     },
     {
      "v": 12,
-     "text": "He drew His bow and set me up as the target for His arrows."
+     "text": "He drew his bow\nand set me up as the target for his arrow."
     },
     {
      "v": 13,
-     "text": "He shot arrows from His quiver deep inside me."
+     "text": "He drove the arrows from his quiver\ninto my inmost parts.{b}"
     },
     {
      "v": 14,
-     "text": "I have become a joke to everyone. They sing mocking songs about me all day."
+     "text": "I have become the joke of all my people,\ntheir song all day long."
     },
     {
      "v": 15,
-     "text": "He has stuffed me with bitter food and made me drink bitter poison.{b}"
+     "text": "He has filled me with bitter things\nand made me drink my fill of wormwood."
     },
     {
      "v": 16,
-     "text": "He ground my teeth into gravel and pushed my face into the ashes."
+     "text": "He has ground my teeth on gravel\nand pressed me down into ashes."
     },
     {
      "v": 17,
-     "text": "Peace has been taken from me. I cannot remember what it feels like to be happy."
+     "text": "Peace has been banished from my life;\nI have forgotten what it is to fare well.{c}"
     },
     {
      "v": 18,
-     "text": "So I said, “My strength is finished. Everything I hoped for from Yahweh has gone.”"
+     "text": "So I said, ‘My endurance is gone,\nand so is the hope I had from Yahweh.’"
     },
     {
      "v": 19,
-     "text": "Remember how I suffer and wander, how bitter and poisonous it is."
+     "text": "Remember my suffering and my wandering,\nthe wormwood and the poison."
     },
     {
      "v": 20,
-     "text": "I think about it constantly, and I feel crushed."
+     "text": "My soul keeps remembering\nand sinks low within me."
     },
     {
      "v": 21,
-     "text": "But one thing I remember gives me hope again:"
+     "text": "But there is something I call back to mind,\nand for this reason I still hope:"
     },
     {
      "v": 22,
-     "text": "Yahweh’s faithful love never runs out.{c} His compassion never comes to an end."
+     "text": "Because of Yahweh’s acts of faithful love, we have not come to an end;\nhis compassion has not run out.{d}"
     },
     {
      "v": 23,
-     "text": "They are new every morning. How great is Your faithfulness!"
+     "text": "Each morning they are new.\nHow great is your faithfulness!"
     },
     {
      "v": 24,
-     "text": "“Yahweh is my share in life,” I tell myself. “So I will keep waiting for Him.”"
+     "text": "‘Yahweh is my portion,’ I tell myself.\n‘So I will put my hope in him.’"
     },
     {
      "v": 25,
-     "text": "Yahweh is good to those who wait for Him, to the one who looks to Him."
+     "text": "Yahweh is good to those who wait for him,\nto the person who seeks him."
     },
     {
      "v": 26,
-     "text": "It is good to be quiet and wait while Yahweh brings rescue."
+     "text": "It is good to wait in silence\nfor Yahweh to save."
     },
     {
      "v": 27,
-     "text": "A young man does well to learn to carry a yoke."
+     "text": "It is good for a man to bear the yoke\nwhile he is young."
     },
     {
      "v": 28,
-     "text": "Let him sit by himself and say nothing, because Yahweh has put this load on him."
+     "text": "Let him sit alone and keep quiet,\nfor it has been laid upon him.{e}"
     },
     {
      "v": 29,
-     "text": "Let him put his face in the dust. There may still be hope."
+     "text": "Let him put his mouth in the dust;\nperhaps there is hope."
     },
     {
      "v": 30,
-     "text": "Let him offer his cheek to the one who strikes him and take all the shame."
+     "text": "Let him offer his cheek to whoever strikes him\nand take his fill of disgrace."
     },
     {
      "v": 31,
-     "text": "The Lord does not reject people forever."
+     "text": "For the Lord does not reject forever."
     },
     {
      "v": 32,
-     "text": "Even when He causes pain, He then shows compassion, because His faithful love is huge."
+     "text": "Even if he causes grief, he will show compassion\nin keeping with the abundance of his faithful love."
     },
     {
      "v": 33,
-     "text": "He does not enjoy making people suffer or causing them grief."
+     "text": "For he does not willingly bring suffering\nor grieve human beings."
     },
     {
      "v": 34,
-     "text": "To crush all the prisoners of the land under foot,"
+     "text": "When all the prisoners of the land\nare crushed underfoot,"
     },
     {
      "v": 35,
-     "text": "to deny a person his rights before the Most High,"
+     "text": "when a person is denied justice\nbefore the Most High,"
     },
     {
      "v": 36,
-     "text": "to cheat someone in court: the Lord does not approve of any of this."
+     "text": "when someone is wronged in a dispute,\ndoes the Lord not see it?{f}"
     },
     {
      "v": 37,
-     "text": "Who can give an order and see it done, unless the Lord commanded it?"
+     "text": "Who can speak and have it happen\nwhen the Lord has not commanded it?"
     },
     {
      "v": 38,
-     "text": "Do hard times and good times not both come from the mouth of the Most High?{d}"
+     "text": "Do not both calamity and good\ncome from the mouth of the Most High?"
     },
     {
      "v": 39,
-     "text": "So why should any living person complain when he is paying for his sins?"
+     "text": "Why should anyone still alive complain?\nLet a person reckon with their own sins.{g}"
     },
     {
      "v": 40,
-     "text": "Let us look closely at how we live and come back to Yahweh."
+     "text": "Let us examine and search out our ways\nand turn back to Yahweh."
     },
     {
      "v": 41,
-     "text": "Let us lift up our hearts along with our hands to God in heaven."
+     "text": "Let us lift our hearts along with our hands\nto God in the heavens."
     },
     {
      "v": 42,
-     "text": "“We have turned against You and refused to obey, and You have not pardoned us."
+     "text": "We have transgressed and rebelled;\nyou have not forgiven us."
     },
     {
      "v": 43,
-     "text": "You covered Yourself in anger and ran after us. You cut us down and showed no pity."
+     "text": "You wrapped yourself in anger and pursued us.\nYou killed without pity."
     },
     {
      "v": 44,
-     "text": "You wrapped Yourself in a cloud, so no prayer could pass through."
+     "text": "You wrapped yourself in a cloud\nso that no prayer could get through."
     },
     {
      "v": 45,
-     "text": "You made us scraps and rubbish among the nations.”"
+     "text": "You have made us refuse and rubbish\namong the peoples."
     },
     {
      "v": 46,
-     "text": "All our enemies speak against us with mouths stretched wide."
+     "text": "All our enemies\nopen their mouths against us."
     },
     {
      "v": 47,
-     "text": "Fear and traps have come on us, with ruin and destruction."
+     "text": "Terror and pit have come upon us,\ndevastation and ruin.{h}"
     },
     {
      "v": 48,
-     "text": "My eyes shed streams of water over the destruction of my people."
+     "text": "Streams of water pour from my eyes\nover the ruin of my people."
     },
     {
      "v": 49,
-     "text": "My eyes will pour out tears and will not stop,"
+     "text": "My eyes pour out tears and do not cease;\nthere is no pause"
     },
     {
      "v": 50,
-     "text": "until Yahweh looks down from heaven and sees."
+     "text": "until Yahweh looks down\nand sees from heaven."
     },
     {
      "v": 51,
-     "text": "What I see makes my soul ache over all the young women of my city."
+     "text": "What my eyes see grieves my soul\nbecause of all the daughters of my city.{i}"
     },
     {
      "v": 52,
-     "text": "Enemies who hated me for no cause chased me like a bird."
+     "text": "My enemies hunted me down like a bird\nfor no reason."
     },
     {
      "v": 53,
-     "text": "They shut me alive in a pit and threw stones over me."
+     "text": "They cut off my life in a pit\nand threw a stone at me.{j}"
     },
     {
      "v": 54,
-     "text": "The flood rose above my head, and I said to myself, “I am finished.”"
+     "text": "Water closed over my head.\nI said, ‘I am cut off.’"
     },
     {
      "v": 55,
-     "text": "From the deepest part of the pit, Yahweh, I cried out to You by name."
+     "text": "I called on your name, Yahweh,\nfrom the deepest pit."
     },
     {
      "v": 56,
-     "text": "You listened when I spoke. You did not turn Your ears away from my plea for help."
+     "text": "You heard my voice: ‘Do not close your ears\nto my plea for relief, to my cry for help.’"
     },
     {
      "v": 57,
-     "text": "You came near on the day I called, and You said, “Do not be afraid.”"
+     "text": "You drew near when I called on you.\nYou said, ‘Do not be afraid.’"
     },
     {
      "v": 58,
-     "text": "Lord, You argued my case and rescued my life."
+     "text": "Lord, you took up my cause;\nyou redeemed my life."
     },
     {
      "v": 59,
-     "text": "Yahweh, You have seen the wrong people did to me. Take up my cause."
+     "text": "Yahweh, you have seen the wrong done to me.\nJudge my case."
     },
     {
      "v": 60,
-     "text": "You saw how they took revenge and made plans against me."
+     "text": "You have seen all their vengeance,\neverything they have planned against me."
     },
     {
      "v": 61,
-     "text": "Yahweh, You heard their insults and every plan they made against me."
+     "text": "Yahweh, you have heard their taunts,\nall their plans against me,"
     },
     {
      "v": 62,
-     "text": "What my attackers whisper and mutter against me goes on all day."
+     "text": "the words of those who rise up against me\nand what they mutter about me all day long."
     },
     {
      "v": 63,
-     "text": "Look at them! Sitting down or standing up, I am the subject of their songs."
+     "text": "Look at them when they sit and when they rise.\nI am the song they sing."
     },
     {
      "v": 64,
-     "text": "Yahweh, give them back what they deserve for the things they have done."
+     "text": "Pay them back, Yahweh,\naccording to what their hands have done."
     },
     {
      "v": 65,
-     "text": "Put a hard heart on them, and let Your curse fall on them."
+     "text": "Give them a hardened heart;\nlet your curse be upon them.{k}"
     },
     {
      "v": 66,
-     "text": "Chase them in Your anger and wipe them out from under Yahweh’s sky."
+     "text": "Pursue them in anger and destroy them\nfrom under Yahweh’s heavens."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "3:1",
-     "text": "This chapter is an acrostic too. Each group of three verses starts with the same Hebrew letter, so there are 22 groups."
+     "text": "Chapter 3 is a Hebrew acrostic in 22 successive triplets: all three verses of each triplet begin with the same letter. Pe (46–48) precedes Ayin (49–51). The English keeps the 66 distinct verses and poetic lines without forcing new initials or changing display paragraph divisions. The speaker calls himself ‘the man’ and is not named."
     },
     {
      "m": "b",
-     "ref": "3:15",
-     "text": "The Hebrew names a bitter plant, wormwood. It may also mean a poison."
+     "ref": "3:13",
+     "text": "Literally ‘the sons of his quiver’ into ‘my kidneys,’ an image of a deeply felt blow."
     },
     {
      "m": "c",
-     "ref": "3:22",
-     "text": "Hebrew chesed, a faithful love that stays loyal to a promise."
+     "ref": "3:17",
+     "text": "The Hebrew can be read as ‘you have shut my soul away from peace’ or with ‘my soul’ as the subject of the verb. The line here expresses the loss of peace without naming the subject."
     },
     {
      "m": "d",
-     "ref": "3:38",
-     "text": "The Hebrew has “evil” and “good.” Here it means troubles and blessings."
+     "ref": "3:22",
+     "text": "The WLC reads ‘we have not come to an end’ in the first person plural. Some readings take the first line to say Yahweh’s faithful love never ends; that is not the grammar of the pointed WLC here."
+    },
+    {
+     "m": "e",
+     "ref": "3:28",
+     "text": "The Hebrew only says that ‘he laid [it] upon him.’ The yoke comes from the preceding verse; the one who imposes it is not named in this verse."
+    },
+    {
+     "m": "f",
+     "ref": "3:36",
+     "text": "The Hebrew says ‘the Lord has not seen’ without an explicit question marker. The line may be a rhetorical question or be understood as saying the Lord does not look on such acts with approval."
+    },
+    {
+     "m": "g",
+     "ref": "3:39",
+     "text": "The Hebrew ends with a short phrase, ‘a man over his sins,’ which can continue the question (‘why complain over his sins?’) or direct attention to the person’s own sins."
+    },
+    {
+     "m": "h",
+     "ref": "3:47",
+     "text": "The Hebrew uses closely paired sounds for terror and pit, then for devastation and ruin. Compare, but do not conflate with, the three-part wordplay in Jeremiah 48:43."
+    },
+    {
+     "m": "i",
+     "ref": "3:51",
+     "text": "The Hebrew can mean the women or girls of the city, or the ‘daughters’ as dependent communities. The text does not identify them more specifically."
+    },
+    {
+     "m": "j",
+     "ref": "3:53",
+     "text": "Hebrew describes the speaker’s life as cut off in a pit, and says the enemies threw one stone ‘at’ or ‘against’ him. The poem does not explain whether the stone covered the pit."
+    },
+    {
+     "m": "k",
+     "ref": "3:65",
+     "text": "The expression rendered ‘hardened heart’ is rare and may suggest a covering or dullness of heart. The line requests a curse, rather than identifying a named punishment."
     }
    ],
    "subheads": {
@@ -603,108 +668,133 @@
    "verses": [
     {
      "v": 1,
-     "text": "The gold has lost its shine. The best metal has turned dull.\nSacred gems lie spilled at the head of every street.{a}"
+     "text": "How gold has grown dim, how the fine gold has changed!\nThe sacred stones lie scattered at every street corner.{a}"
     },
     {
      "v": 2,
-     "text": "The precious people of Zion were as valuable as pure gold.\nNow they are counted as clay pots, the work of a potter."
+     "text": "The precious children of Zion, worth their weight in pure gold,\nhow they have come to be treated like clay jars, the work of a potter’s hands!"
     },
     {
      "v": 3,
-     "text": "Even wild jackals bare their breasts to feed their pups.\nMy people’s daughter has become harsh, like the ostrich in the wilderness."
+     "text": "Even jackals offer the breast and nurse their young.\nBut my people have become cruel, like ostriches in the wilderness.{b}"
     },
     {
      "v": 4,
-     "text": "The nursing baby’s tongue clings to his mouth for thirst.\nLittle ones beg for bread, and nobody breaks any for them."
+     "text": "The nursing infant’s tongue sticks to the roof of its mouth from thirst.\nLittle children ask for bread, but no one breaks any for them."
     },
     {
      "v": 5,
-     "text": "Those who ate the best food are starving in the streets.\nThose who grew up in royal purple now lie on piles of ashes."
+     "text": "Those who ate delicacies lie desolate in the streets.\nThose raised in scarlet now cling to refuse heaps."
     },
     {
      "v": 6,
-     "text": "The punishment of my people is greater than the sin of Sodom,\nwhich was wrecked in a flash, with no hands to help."
+     "text": "The guilt of my people was greater than the sin of Sodom,\nwhich was overturned in an instant without hands laid on her.{c}"
     },
     {
      "v": 7,
-     "text": "Her princes were cleaner than snow and brighter than milk.\nTheir skin was ruddier than rubies, and their looks were like sapphire."
+     "text": "Her consecrated ones were purer than snow, brighter than milk.\nTheir limbs were redder than coral; they had the appearance of sapphire.{d}"
     },
     {
      "v": 8,
-     "text": "Now their faces are darker than soot, and no one recognizes them on the street.\nTheir skin hangs tight over their bones, dry like old wood."
+     "text": "Now they look darker than soot; no one recognizes them in the streets.\nTheir skin clings to their bones, dry as wood."
     },
     {
      "v": 9,
-     "text": "Death by sword was better than death by hunger.\nThe hungry slowly fade away, with nothing from the fields to keep them alive."
+     "text": "Those killed by the sword were better off than those killed by hunger,\nwhose lives drained away, pierced by the lack of produce from the fields.{e}"
     },
     {
      "v": 10,
-     "text": "Compassionate women cooked their own children with their own hands.\nThe little ones became their mothers’ meal when my people fell."
+     "text": "Even women known for compassion made food of their own children.\nThe children sustained them in the ruin of my people."
     },
     {
      "v": 11,
-     "text": "Yahweh poured out all His rage and burning anger.\nHe lit a fire in Zion that burned down her foundations."
+     "text": "Yahweh spent his fury and poured out his burning anger.\nHe lit a fire in Zion, and it devoured her foundations."
     },
     {
      "v": 12,
-     "text": "The kings of the earth did not believe it, and neither did anyone in the world,\nthat enemies could march through the gates of Jerusalem."
+     "text": "The kings of the earth did not believe it, nor did any who live in the world,\nthat a foe or enemy might enter Jerusalem’s gates."
     },
     {
      "v": 13,
-     "text": "It happened because of the sins of her prophets and the guilt of her priests,\nwho spilled the blood of good people inside her walls."
+     "text": "It happened because of her prophets’ sins and her priests’ guilt,\nfor they shed the blood of the righteous in her midst."
     },
     {
      "v": 14,
-     "text": "They wandered blind through the streets, so stained with blood\nthat no one dared touch their clothes."
+     "text": "They wandered blindly through the streets, defiled with blood,\nso that people could not touch their clothing."
     },
     {
      "v": 15,
-     "text": "People shouted at them, “Go away! You are unclean! Go! Do not touch us!”\nSo they ran off and wandered. Among the nations they heard, “You cannot stay with us.”"
+     "text": "‘Away! Unclean!’ people shouted at them. ‘Away, away! Do not touch!’\nWhen they fled and wandered, people among the nations said, ‘They cannot stay here any longer.’{f}"
     },
     {
      "v": 16,
-     "text": "Yahweh Himself scattered them and no longer looks after them.\nNo one respects the priests or shows kindness to the elders."
+     "text": "Yahweh himself scattered them and will look upon them no more.\nNo regard was shown to priests, no favor to elders."
     },
     {
      "v": 17,
-     "text": "Our eyes wore out looking for help that never came.\nFrom our tower we watched for a nation that could not save us."
+     "text": "Our eyes were still wearing out looking for help that came to nothing.\nFrom our lookout we watched for a nation that could not save."
     },
     {
      "v": 18,
-     "text": "They hunted our steps, and we could not walk in our own streets.\nOur end came near, our days ran out, and the end had come."
+     "text": "They hunted our steps so that we could not walk in our own squares.\nOur end was near; our days were full. Our end had come."
     },
     {
      "v": 19,
-     "text": "Those who chased us were swifter than eagles flying overhead.\nThey hounded us over the hills and lay in wait for us in the wilderness."
+     "text": "Our pursuers were swifter than the eagles of the sky.\nThey chased us over the mountains and lay in wait for us in the wilderness."
     },
     {
      "v": 20,
-     "text": "Yahweh’s anointed king, the breath of our lives, was caught in their traps.\nWe had said, “Under his shadow we will live among the nations.”"
+     "text": "The very breath in our nostrils, Yahweh’s anointed, was caught in their pits,\nthe one of whom we said, ‘Under his shade we will live among the nations.’{g}"
     },
     {
      "v": 21,
-     "text": "Be happy and celebrate, Edom’s daughter,{b} you who settle in Uz.{c}\nThe cup is coming around to you as well. You will drink until you are drunk, and then you will be uncovered."
+     "text": "Rejoice and be glad, daughter Edom, who live in the land of Uz.\nThe cup will pass to you too; you will become drunk and bare yourself."
     },
     {
      "v": 22,
-     "text": "Daughter of Zion, your punishment is over. He will not keep you in exile.\nBut Edom’s daughter, He will deal with your guilt and expose your sins."
+     "text": "Your guilt is at an end, daughter Zion. He will not send you into exile again.\nHe will call your guilt to account, daughter Edom, and lay your sins bare.{h}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "4:1",
-     "text": "The stones may be the temple’s stones or the jewels of the temple treasure. The Hebrew is unclear."
+     "text": "Chapter 4 has 22 Hebrew alphabetic verses, with Pe (verse 16) before Ayin (verse 17). The first lines distinguish ordinary ‘gold’ from ‘fine gold’ before describing scattered sacred stones."
     },
     {
      "m": "b",
-     "ref": "4:21",
-     "text": "Edom means “red.” The Edomites were the people descended from Esau, Israel’s neighbors to the south."
+     "ref": "4:3",
+     "text": "The rendering follows the Masoretic reading tradition: ‘jackals’ in the first line and ‘like ostriches’ in the second. The verse contrasts their care for their young."
     },
     {
      "m": "c",
-     "ref": "4:21",
-     "text": "Uz may be near Edom. The meaning of the name is uncertain."
+     "ref": "4:6",
+     "text": "The Hebrew terms for guilt and sin can also include the consequences borne for them. The phrase about hands is difficult and can mean that no human hands took part."
+    },
+    {
+     "m": "d",
+     "ref": "4:7",
+     "text": "The word for these people can refer to consecrated ones, including Nazirites, or to distinguished people. The red comparison is possibly coral, and the stone rendered ‘sapphire’ may be lapis lazuli."
+    },
+    {
+     "m": "e",
+     "ref": "4:9",
+     "text": "The last line is compressed. Those weakened by hunger are described in language that can also evoke being pierced, though the verse names missing food from the fields, not a weapon, as the cause."
+    },
+    {
+     "m": "f",
+     "ref": "4:15",
+     "text": "The Hebrew changes rapidly between the outcasts and the people who shout at them. The movement described may mean fleeing or wandering."
+    },
+    {
+     "m": "g",
+     "ref": "4:20",
+     "text": "The poem calls the captured figure Yahweh’s anointed, ‘the breath of our nostrils,’ but does not name him. ‘Shade’ pictures his protection."
+    },
+    {
+     "m": "h",
+     "ref": "4:22",
+     "text": "‘Guilt is at an end’ can mean that the punishment has run its course. The poem contrasts Zion’s ending exile with Edom’s guilt being brought to account."
     }
    ],
    "subheads": {
@@ -724,118 +814,123 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh, remember what has come over us.{a}\nLook, and notice how we are shamed."
+     "text": "Remember, Yahweh, what has happened to us.\nLook and see our disgrace.{a}"
     },
     {
      "v": 2,
-     "text": "Strangers have taken our land,\nand foreigners live in our houses."
+     "text": "Our inheritance has passed to strangers,\nour homes to foreigners."
     },
     {
      "v": 3,
-     "text": "We have lost our fathers, so we are orphans.\nOur mothers have lost their husbands."
+     "text": "We have become orphans, without a father;\nour mothers are like widows."
     },
     {
      "v": 4,
-     "text": "Our drinking water comes only if we pay silver for it.\nEven our firewood has a price."
+     "text": "We drink our own water for money;\nour firewood comes at a price."
     },
     {
      "v": 5,
-     "text": "Pursuers are right behind us, with their hands on our necks.{b}\nWe are worn out and get no rest."
+     "text": "Our pursuers are at our necks.\nWe are worn out and are given no rest."
     },
     {
      "v": 6,
-     "text": "We made deals with Egypt and Assyria\nto get enough food to eat."
+     "text": "We gave our hand to Egypt and Assyria\nto have enough bread to eat.{b}"
     },
     {
      "v": 7,
-     "text": "Our ancestors sinned and are gone,\nand now we are carrying the weight of their guilt."
+     "text": "Our ancestors sinned, and they are gone;\nwe have borne their guilt."
     },
     {
      "v": 8,
-     "text": "Slaves are our rulers now,\nand no one can free us from their hands."
+     "text": "Slaves rule over us;\nthere is no one to pull us from their hands."
     },
     {
      "v": 9,
-     "text": "We risk our lives to find food,\nbecause of the sword in the desert."
+     "text": "At the risk of our lives we get our bread\nbecause of the sword in the wilderness."
     },
     {
      "v": 10,
-     "text": "Our skin is burning like an oven\nfrom the fever of hunger."
+     "text": "Our skin burns like an oven\nfrom the ravages of hunger."
     },
     {
      "v": 11,
-     "text": "Women are attacked in Zion,\nand girls in the towns of Judah."
+     "text": "Women were sexually violated in Zion,\nand young women in the towns of Judah."
     },
     {
      "v": 12,
-     "text": "Princes are hanged by their hands,\nand no one respects the elders."
+     "text": "Leaders were hung by their hands;\nelders were shown no respect.{c}"
     },
     {
      "v": 13,
-     "text": "Young men must grind grain at the mill,{c}\nand boys fall down under loads of wood."
+     "text": "Young men were made to do the grinding,\nand boys stumbled under loads of wood.{d}"
     },
     {
      "v": 14,
-     "text": "Elders no longer gather at the gate,\nand the young have put away their music."
+     "text": "The elders are no longer at the gate,\nand the young men have left off their music."
     },
     {
      "v": 15,
-     "text": "The joy in our hearts is gone.\nOur dancing has turned into mourning."
+     "text": "The joy of our hearts has ceased;\nour dancing has turned into mourning."
     },
     {
      "v": 16,
-     "text": "The crown has dropped from our heads.\nWoe to us, because we have sinned!"
+     "text": "The crown has fallen from our heads.\nGrief to us, for we have sinned!"
     },
     {
      "v": 17,
-     "text": "For this reason our hearts are weak,\nand for this our eyes have grown dim:"
+     "text": "Because of this our hearts are sick,\nbecause of these things our eyes have darkened:"
     },
     {
      "v": 18,
-     "text": "Mount Zion is empty and in ruins,\nand jackals{d} walk around on it."
+     "text": "Mount Zion lies desolate,\nand foxes walk over it.{e}"
     },
     {
      "v": 19,
-     "text": "But You, Yahweh, are King forever.\nYour throne stands through every age."
+     "text": "But you, Yahweh, are enthroned forever;\nyour throne endures from generation to generation."
     },
     {
      "v": 20,
-     "text": "Why do You forget us for good?\nWhy have You left us alone so long?"
+     "text": "Why do you forget us forever\nand leave us for so many days?"
     },
     {
      "v": 21,
-     "text": "Yahweh, bring us back to You, and we will come back.\nMake our days new again, like in the past,"
+     "text": "Bring us back to yourself, Yahweh, and we will return.\nMake our days new as they were long ago."
     },
     {
      "v": 22,
-     "text": "unless You have turned us down completely\nand are too angry with us to forgive.{e}"
+     "text": "Or have you utterly rejected us\nand become exceedingly angry with us?{f}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "5:1",
-     "text": "This chapter has 22 verses, the same number as Hebrew letters, but it is not an acrostic."
+     "text": "Chapter 5 has 22 verses, the same number as the letters of the Hebrew alphabet, but its opening letters do not form an acrostic. The English does not add one."
     },
     {
      "m": "b",
-     "ref": "5:5",
-     "text": "The Hebrew is uncertain. It may be “A yoke is on our necks.”"
+     "ref": "5:6",
+     "text": "‘Gave our hand’ expresses yielding, reaching out, or making terms. The verse gives the purpose as obtaining enough food, without specifying the arrangement."
     },
     {
      "m": "c",
-     "ref": "5:13",
-     "text": "The Septuagint says, “The chosen men lifted up their voice in weeping.”"
+     "ref": "5:12",
+     "text": "The Hebrew expression can mean hung by their hands or hung by the hands of their captors. The first reading is retained without adding a means or result."
     },
     {
      "m": "d",
-     "ref": "5:18",
-     "text": "Or “foxes.”"
+     "ref": "5:13",
+     "text": "The expression combines bearing a burden with grinding. It can also be read as physically carrying grinding equipment. The same verse mentions boys staggering under wood."
     },
     {
      "m": "e",
+     "ref": "5:18",
+     "text": "The Hebrew animal name may refer to foxes or jackals. The image is of wild animals moving through the deserted sanctuary hill."
+    },
+    {
+     "m": "f",
      "ref": "5:22",
-     "text": "The Hebrew of this last verse is hard to understand. Some read it as a hopeful prayer, and others as a sad question."
+     "text": "The Hebrew connector can introduce an exception (‘unless you have utterly rejected us’) or a final protest/question, as here. Some reading traditions repeat verse 21 afterward; the WLC ends with verse 22, and no verse is added or repeated."
     }
    ],
    "subheads": {
