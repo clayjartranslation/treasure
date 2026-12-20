@@ -2,7 +2,7 @@
  "id": "isaiah",
  "name": "Isaiah",
  "division": "Old Testament",
- "sourceNote": "Isaiah reader 1–20: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 381 source records map to stable numbered reader verses. WLC 8:23 maps to reader 9:1 and WLC 9:1–20 maps to reader 9:2–21; other verses are direct. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. Isaiah 13:1, 14:28, and 15:1 retain their numbered pronouncement superscriptions. Isaiah 17:1 and 19:1 retain their numbered pronouncements. The source workflow for reader chapters 21–66 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Isaiah reader 1–25: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 476 source records map to stable numbered reader verses. WLC 8:23 maps to reader 9:1 and WLC 9:1–20 maps to reader 9:2–21; other verses are direct. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. Isaiah 13:1, 14:28, and 15:1 retain their numbered pronouncement superscriptions. Isaiah 17:1 and 19:1 retain their numbered pronouncements. The source workflow for reader chapters 26–66 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -109,6 +109,31 @@
    {
     "source": "20:1–6",
     "reader": "20:1–6",
+    "verseOffset": 0
+   },
+   {
+    "source": "21:1–17",
+    "reader": "21:1–17",
+    "verseOffset": 0
+   },
+   {
+    "source": "22:1–25",
+    "reader": "22:1–25",
+    "verseOffset": 0
+   },
+   {
+    "source": "23:1–18",
+    "reader": "23:1–18",
+    "verseOffset": 0
+   },
+   {
+    "source": "24:1–23",
+    "reader": "24:1–23",
+    "verseOffset": 0
+   },
+   {
+    "source": "25:1–12",
+    "reader": "25:1–12",
     "verseOffset": 0
    }
   ]
@@ -2444,133 +2469,98 @@
    "verses": [
     {
      "v": 1,
-     "text": "A word about the Desert by the Sea.\nIt sweeps in like storm winds across the Negev,\nout of the wilderness,\nfrom a land that spreads terror.{a}"
+     "text": "The pronouncement concerning the Wilderness of the Sea.\nLike whirlwinds sweeping through the Negev, it comes from the wilderness, from a fearsome land.{a}"
     },
     {
      "v": 2,
-     "text": "I was shown a grim vision:\nthe betrayer keeps betraying,\nand the plunderer keeps plundering.\nGo to war, Elam! Surround her, Media!\nI am putting an end to all the sighing she caused.{b}"
+     "text": "A harsh vision was announced to me. The traitor betrays; the destroyer destroys.\nGo up, Elam! Lay siege, Media! I have silenced all her groaning.{b}"
     },
     {
      "v": 3,
-     "text": "Because of this my stomach twists in pain.\nPangs grip me,\nlike the pangs of a woman in labor.\nWhat I hear bends me over.\nWhat I see terrifies me."
+     "text": "That is why my body is full of trembling. Pains grip me like the pains of childbirth.\nI am too shaken to hear, too terrified to see."
     },
     {
      "v": 4,
-     "text": "My mind is spinning. Horror has swamped me.\nThe evening I longed for\nhas turned into shaking and shivering.{c}"
+     "text": "My heart reels; horror overwhelms me.\nThe twilight I longed for has become a terror to me."
     },
     {
      "v": 5,
-     "text": "The table is laid.\nThe carpets are rolled out.\nPeople are feasting and drinking.\nOn your feet, officers!\nGrease the shields!{d}"
+     "text": "The table is set, the rugs spread, people eat and drink.\nUp, you officers! Oil the shield!{c}"
     },
     {
      "v": 6,
-     "text": "The Lord said to me:\n“Go and station a sentry.\nHe is to tell what he sees."
+     "text": "For this is what the Lord said to me: “Go, post a lookout to report what he sees."
     },
     {
      "v": 7,
-     "text": "When he spots riders,\nhorsemen two by two,\nmen on donkeys,\nmen on camels,\nhe should watch closely,\nvery closely.”{e}"
+     "text": "When he sees riders in pairs, riders on donkeys and riders on camels,\nhe must listen closely, listen very closely.”"
     },
     {
      "v": 8,
-     "text": "The sentry shouted like a lion:{f}\n“Lord, all day long I stand on the tower,\nand every night I stay on guard."
+     "text": "He called out like a lion: “On the watchtower, Lord, I stand continually by day,\nand at my station I keep watch every night.{d}"
     },
     {
      "v": 9,
-     "text": "Look, a chariot is coming with a driver and a pair of horsemen!” Then the man announced,\n“Babylon is down! It is down!\nThe carved gods of the city\nlie broken on the ground!”{g}"
+     "text": "Look, here comes a man riding with a pair of horsemen!” Then he answered, “Babylon has fallen, has fallen!\nAll the carved images of her gods he has smashed to the ground.”"
     },
     {
      "v": 10,
-     "text": "My people, threshed and crushed on the floor,\nI am telling you\nwhat I heard from Yahweh of Armies,\nthe God of Israel.{h}"
+     "text": "My threshed people, the grain of my threshing floor,\nI have told you what I heard from Yahweh of hosts, the God of Israel."
     },
     {
      "v": 11,
-     "text": "A word about Dumah.\nA voice calls out to me from Seir:\n“Sentry, how late is it in the night?\nSentry, how late is it in the night?”{i}"
+     "text": "The pronouncement concerning Dumah.\nSomeone calls to me from Seir, “Watchman, how much of the night is left? Watchman, how much of the night is left?”{e}"
     },
     {
      "v": 12,
-     "text": "The sentry replies,\n“Morning is coming, and night too.\nAsk again if you want to ask.\nThen come back.”"
+     "text": "The watchman says, “Morning is coming, and night as well.\nIf you want to ask, ask; come back again.”"
     },
     {
      "v": 13,
-     "text": "A word about Arabia.\nYou Dedanite caravans,\nyou spend your nights in the brush of Arabia.{j}"
+     "text": "The pronouncement concerning Arabia.\nSpend the night in the Arabian scrub, caravans of the Dedanites."
     },
     {
      "v": 14,
-     "text": "Carry water out to the thirsty.\nPeople of Tema,\ngreet the refugees with food.{k}"
+     "text": "Bring water to meet the thirsty. People of the land of Tema, meet the fugitive with bread."
     },
     {
      "v": 15,
-     "text": "They fled from swords,\nfrom the sword pulled from its sheath,\nfrom the bow pulled tight,\nand from the thick of the fight."
+     "text": "For they have fled from swords, from the drawn sword and the bent bow, from the weight of war."
     },
     {
      "v": 16,
-     "text": "The Lord told me, “One year from now, counted as a hired worker counts it, all the glory of Kedar will be gone.{l}"
+     "text": "For the Lord told me this: “Within a year, counted like a hired worker’s year, all of Kedar’s glory will be gone."
     },
     {
      "v": 17,
-     "text": "Only a few archers, the warriors of Kedar, will be left.” Yahweh, the God of Israel, has spoken."
+     "text": "The archers left among Kedar’s warriors will be few.”\nYahweh, the God of Israel, has spoken."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "21:1",
-     "text": "The “Desert by the Sea” is probably southern Babylonia near the Persian Gulf (the “Sealand”). The Negev is the dry land in the south of Judah."
+     "text": "The Hebrew title literally joins ‘wilderness’ and ‘sea.’ Babylon appears in verse 9, but the title does not expressly identify a location."
     },
     {
      "m": "b",
      "ref": "21:2",
-     "text": "Elam and Media were peoples of Iran who helped attack Babylon in 539 BC. Compare 13:17."
+     "text": "The voice shifts to first person in the last clause, and the feminine pronoun ‘her’ is not named here."
     },
     {
      "m": "c",
-     "ref": "21:4",
-     "text": "Or “my mind spins.”"
+     "ref": "21:5",
+     "text": "The middle expression may describe spreading coverings or setting a watch. The second line abruptly addresses the officers."
     },
     {
      "m": "d",
-     "ref": "21:5",
-     "text": "That means to oil the leather shields for battle."
+     "ref": "21:8",
+     "text": "The pinned Hebrew reads ‘lion.’ The rendering treats it as an image for the watcher’s call; some readings instead identify the watcher by title."
     },
     {
      "m": "e",
-     "ref": "21:7",
-     "text": "Or “chariots,” as in verse 9. Hebrew rekhev means a team or riders, as well as a chariot."
-    },
-    {
-     "m": "f",
-     "ref": "21:8",
-     "text": "Hebrew “And he called out, a lion.” The Great Isaiah Scroll says haro’eh, “the watchman,” in place of ‘aryeh, “a lion.”"
-    },
-    {
-     "m": "g",
-     "ref": "21:9",
-     "text": "Compare Revelation 14:8 and 18:2."
-    },
-    {
-     "m": "h",
-     "ref": "21:10",
-     "text": "This means Israel, beaten like grain on a threshing floor."
-    },
-    {
-     "m": "i",
      "ref": "21:11",
-     "text": "Dumah means “silence.” It may be an oasis in northern Arabia (Genesis 25:14). The Septuagint says Idumea (Edom). Seir was the hill country of Edom."
-    },
-    {
-     "m": "j",
-     "ref": "21:13",
-     "text": "Dedan was a trading people in Arabia (Genesis 10:7 and Ezekiel 27:20)."
-    },
-    {
-     "m": "k",
-     "ref": "21:14",
-     "text": "Tema was an oasis in northwest Arabia (modern Tayma)."
-    },
-    {
-     "m": "l",
-     "ref": "21:16",
-     "text": "Kedar means “dark.” They were northern Arabian nomads (Genesis 25:13). The Great Isaiah Scroll says “three years” (compare 16:14)."
+     "text": "Dumah can mean ‘silence’ and can be a place name. The following call is explicitly from Seir."
     }
    ],
    "subheads": {
@@ -2588,160 +2578,130 @@
    "verses": [
     {
      "v": 1,
-     "text": "A word about the Valley of Vision.{a}\nWhat has come over you,\nthat every one of you has gone up to the roofs,"
+     "text": "The pronouncement concerning the Valley of Vision.\nWhat is wrong with you now, that all of you have gone up onto the rooftops?"
     },
     {
      "v": 2,
-     "text": "you noisy city, packed with uproar,\nyou town that loves to celebrate?\nThose of you who fell did not fall to swords,\nand they did not die in a battle."
+     "text": "You city full of noise, uproarious town, jubilant city!\nYour dead were not killed by the sword; they did not die in battle."
     },
     {
      "v": 3,
-     "text": "All your rulers ran away together.\nThey were captured without a single bow drawn.\nEveryone found in you was tied up together,\nthough they had fled far off.{b}"
+     "text": "All your commanders fled together; they were captured without a bow.\nAll who were found were captured together, though they had fled far away.{a}"
     },
     {
      "v": 4,
-     "text": "So I said, “Look away from me.\nLet me sob bitterly.\nDo not try to console me\nabout the ruin of my own people.”"
+     "text": "So I said, “Look away from me. Let me weep bitterly.\nDo not rush to comfort me over the ruin of my people’s daughter.”"
     },
     {
      "v": 5,
-     "text": "This is a day of panic, trampling, and confusion,\nsent by the Lord, Yahweh of Armies,\nin the Valley of Vision.\nWalls are broken down,\nand cries for help echo off the mountain.{c}"
+     "text": "The Lord Yahweh of hosts has a day of panic, trampling, and confusion in the Valley of Vision,\na day of walls breaking down and cries rising to the mountain."
     },
     {
      "v": 6,
-     "text": "Elam picked up the quiver,\nwith chariots, riders, and horses.\nKir took the cover off the shield.{d}"
+     "text": "Elam took up the quiver, with chariots and horsemen; Kir uncovered its shield."
     },
     {
      "v": 7,
-     "text": "Your best valleys filled with chariots,\nand horsemen lined up at the gate."
+     "text": "Your finest valleys filled with chariots, and horsemen took up positions at the gate."
     },
     {
      "v": 8,
-     "text": "The enemy tore down Judah’s defenses.\nOn that day you looked\nto the weapons in the House of the Forest.{e}"
+     "text": "Judah’s defenses were stripped away. On that day you looked to the weapons in the House of the Forest.{b}"
     },
     {
      "v": 9,
-     "text": "You saw how many cracks the walls of David’s city had.\nYou collected water in the lower pool."
+     "text": "You saw how many breaches there were in the City of David, and gathered the water of the Lower Pool."
     },
     {
      "v": 10,
-     "text": "You counted the houses of Jerusalem,\nand you tore houses down to strengthen the wall."
+     "text": "You counted the houses of Jerusalem and tore houses down to strengthen the wall."
     },
     {
      "v": 11,
-     "text": "You built a tank between the two walls\nfor water from the old pool.\nBut you never looked to the one who did this.\nYou never noticed the one who planned it long ago.{f}"
+     "text": "You made a reservoir between the two walls for the water from the old pool.\nBut you did not look to the one who made it, or see the one who formed it long ago."
     },
     {
      "v": 12,
-     "text": "On that day the Lord, Yahweh of Armies,\ncalled for crying and mourning,\nfor shaved heads and sackcloth."
+     "text": "On that day the Lord Yahweh of hosts called for weeping and mourning, for shaved heads and sackcloth."
     },
     {
      "v": 13,
-     "text": "Instead there was joy and partying.\nPeople killed cattle and slaughtered sheep,\nate meat and drank wine.\nThey said, “Let’s eat and drink,\nfor tomorrow we die.”{g}"
+     "text": "But look: rejoicing and gladness, cattle killed and sheep slaughtered, meat eaten and wine drunk!\n“Let us eat and drink; tomorrow we die.”"
     },
     {
      "v": 14,
-     "text": "Yahweh of Armies told me this in secret:\n“You will never be forgiven for this sin until you die,”\nsays the Lord, Yahweh of Armies."
+     "text": "Yahweh of hosts spoke this in my hearing: “This guilt will not be atoned for as long as you live,” says the Lord Yahweh of hosts.{c}"
     },
     {
      "v": 15,
-     "text": "This is what the Lord, Yahweh of Armies, says: “Go to this manager, Shebna, who runs the palace, and tell him:{h}"
+     "text": "The Lord Yahweh of hosts says, “Go to this steward, Shebna, who is in charge of the palace."
     },
     {
      "v": 16,
-     "text": "‘What are you doing here, and who gave you a right to be here,\nthat you dug a tomb for yourself here,\ncutting your grave high on the hill\nand carving a resting place in the rock?"
+     "text": "What are you doing here, and who do you have here, that you have cut yourself a tomb? You cut your tomb high up, carving a resting place for yourself in the rock."
     },
     {
      "v": 17,
-     "text": "Listen, you man. Yahweh is about to throw you far away,\nand he will grab you tight."
+     "text": "Look, Yahweh is about to throw you down hard, strong man! He will seize you tightly,"
     },
     {
      "v": 18,
-     "text": "He will wind you up tightly like a ball\nand fling you into a broad country.\nYou will die there,\nand there your showy chariots will sit,\nyou disgrace to your master’s house."
+     "text": "roll you up like a ball, and hurl you into a broad land. There you will die, and there your splendid chariots will be left, you disgrace to your master’s house."
     },
     {
      "v": 19,
-     "text": "I will shove you out of your office,\nand he will drag you down from your place.’"
+     "text": "I will thrust you from your office; you will be pulled down from your position.{d}"
     },
     {
      "v": 20,
-     "text": "When that day comes, I will summon my servant Eliakim, Hilkiah’s son.{i}"
+     "text": "On that day I will call my servant Eliakim son of Hilkiah."
     },
     {
      "v": 21,
-     "text": "I will dress him in your robe\nand wrap your belt around him.\nI will give him your authority.\nHe will be a father figure for the people of Jerusalem\nand for Judah’s household."
+     "text": "I will dress him in your robe, fasten your sash around him, and place your authority in his hand. He will be a father to those living in Jerusalem and to Judah’s house."
     },
     {
      "v": 22,
-     "text": "David’s family key will rest on his shoulder.\nWhatever he opens will stay open,\nand whatever he locks will stay locked.{j}"
+     "text": "I will lay the key of David’s house on his shoulder. When he opens, no one will shut; when he shuts, no one will open."
     },
     {
      "v": 23,
-     "text": "I will drive him in like a peg in solid ground,\nand he will be a seat of honor for his father’s family.{k}"
+     "text": "I will drive him like a peg into a firm place, and he will be a seat of honor for his father’s house."
     },
     {
      "v": 24,
-     "text": "They will hang all the weight of his father’s family on him: the children and the grandchildren, all the small dishes, from bowls to jars."
+     "text": "They will hang on him all the honor of his father’s house, its offspring and offshoots, every small vessel from bowls to jars.”"
     },
     {
      "v": 25,
-     "text": "When that day comes,” says Yahweh of Armies, “the peg that was driven into solid ground will work loose. It will be chopped off and drop, and everything hanging on it will be wrecked.” Yahweh has said it."
+     "text": "“On that day,” declares Yahweh of hosts, “the peg fastened in a firm place will give way. It will be cut down and fall, and the load on it will be cut off.” Yahweh has spoken.{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "22:1",
-     "text": "The Valley of Vision seems to be Jerusalem itself, perhaps the Hinnom or Kidron valley, where prophets saw visions."
+     "ref": "22:3",
+     "text": "The short expression with ‘bow’ may mean captured without a bow or captured away from their bows. The text does not specify a new captor in that phrase."
     },
     {
      "m": "b",
-     "ref": "22:3",
-     "text": "Or “without a bow being drawn.”"
+     "ref": "22:8",
+     "text": "The Hebrew does not name the actor who strips away Judah’s covering. The House of the Forest is named as the place with weapons."
     },
     {
      "m": "c",
-     "ref": "22:5",
-     "text": "The Great Isaiah Scroll differs in the last two lines. It may say “tearing down his holy place on the mountain.”"
+     "ref": "22:14",
+     "text": "This is an emphatic oath: the guilt will not be atoned for up to the time of their death. The verse does not spell out what comes after."
     },
     {
      "m": "d",
-     "ref": "22:6",
-     "text": "Elam: see 21:2. Kir was a land whose location is uncertain. Compare 2 Kings 16:9 and Amos 9:7."
+     "ref": "22:19",
+     "text": "The second verb changes to third person in Hebrew without naming a new actor; the English uses a passive clause to preserve that openness."
     },
     {
      "m": "e",
-     "ref": "22:8",
-     "text": "The House of the Forest of Lebanon was Solomon’s weapon storehouse (1 Kings 7:2 and 10:17)."
-    },
-    {
-     "m": "f",
-     "ref": "22:11",
-     "text": "Compare 2 Kings 20:20 and 2 Chronicles 32:3-5, 30, about Hezekiah’s water projects. The “old pool” may be the Pool of Siloam."
-    },
-    {
-     "m": "g",
-     "ref": "22:13",
-     "text": "Paul quotes this in 1 Corinthians 15:32."
-    },
-    {
-     "m": "h",
-     "ref": "22:15",
-     "text": "Shebna was an official under King Hezekiah and later his secretary (36:3). His name may be short for Shebaniah, “Yahweh has returned” (?). “Manager” is Hebrew soken."
-    },
-    {
-     "m": "i",
-     "ref": "22:20",
-     "text": "Eliakim means “God raises up.” Hilkiah means “my portion is Yahweh.” Compare 36:3."
-    },
-    {
-     "m": "j",
-     "ref": "22:22",
-     "text": "Compare Revelation 3:7."
-    },
-    {
-     "m": "k",
-     "ref": "22:23",
-     "text": "Or “a nail,” a tent peg or wall peg for hanging things."
+     "ref": "22:25",
+     "text": "The text repeats ‘peg fastened in a firm place,’ linking back to verse 23 without naming the person here."
     }
    ],
    "subheads": {
@@ -2759,122 +2719,97 @@
    "verses": [
     {
      "v": 1,
-     "text": "Here is a word about Tyre.{a}\nCry out, you ships from Tarshish!\nYour home port is gone, with no house and no harbor.\nThe news reached you from the land of Kittim."
+     "text": "The pronouncement concerning Tyre.\nWail, ships of Tarshish! It is devastated, without house or entrance.\nThe news reached them from the land of Kittim.{a}"
     },
     {
      "v": 2,
-     "text": "Hush, you who live along the coast,\nyou traders of Sidon,\nwhose sailors crossed the sea\nand made you rich.{b}"
+     "text": "Fall silent, you inhabitants of the coast, whom Sidon’s seafaring merchants made rich."
     },
     {
      "v": 3,
-     "text": "Across the deep seas came Shihor’s grain,\nthe Nile’s harvest.\nThat was Tyre’s profit,\nand she was the nations’ trading post.{c}"
+     "text": "Across great waters came grain from Shihor, the Nile’s harvest; that was Tyre’s revenue.\nShe became the market of the nations."
     },
     {
      "v": 4,
-     "text": "Be ashamed, Sidon, for the ocean has spoken,\nthe sea’s own stronghold says:\n“I never went into labor or gave birth.\nI never raised sons\nor brought up daughters.”"
+     "text": "Be ashamed, Sidon, for the sea, the fortress of the sea, has said,\n“I have not gone into labor or given birth. I have raised no young men or brought up young women.”"
     },
     {
      "v": 5,
-     "text": "When Egypt hears the news,\nthey will writhe in pain over Tyre’s fate."
+     "text": "When word reaches Egypt, they will writhe at what they hear of Tyre."
     },
     {
      "v": 6,
-     "text": "Cross over to Tarshish.\nWail, all you who live on the coast."
+     "text": "Cross over to Tarshish! Wail, you inhabitants of the coast!"
     },
     {
      "v": 7,
-     "text": "Is this the happy city you knew,\nwhose roots go back to ancient times,\nwhose own feet carried her to settle in far countries?"
+     "text": "Is this your jubilant city, whose beginnings go back to ancient days,\nwhose own feet carried her far away to settle?"
     },
     {
      "v": 8,
-     "text": "Who planned this against Tyre,\nthe city that handed out crowns,\nwhose traders were princes,\nwhose merchants were the great of the earth?"
+     "text": "Who planned this against Tyre, the bestower of crowns,\nwhose merchants were princes, whose traders were honored throughout the earth?"
     },
     {
      "v": 9,
-     "text": "Yahweh of Armies planned it.\nHe meant to dirty the pride of every splendid thing\nand to bring shame on all the honored of the earth."
+     "text": "Yahweh of hosts planned it, to disgrace the pride of all splendor and bring down all who were honored on earth."
     },
     {
      "v": 10,
-     "text": "Spread over your land like the Nile,\ndaughter of Tarshish.\nNothing holds you back now.{d}"
+     "text": "Spread across your land like the Nile, Daughter Tarshish;\nthere is no restraint left.{b}"
     },
     {
      "v": 11,
-     "text": "Yahweh stretched his hand over the sea\nand shook its kingdoms.\nHe gave an order about Canaan\nto wreck its fortresses.{e}"
+     "text": "He stretched his hand over the sea and shook kingdoms.\nYahweh commanded the destruction of Canaan’s strongholds."
     },
     {
      "v": 12,
-     "text": "He said, “You will never celebrate again,\ncrushed daughter of Sidon.\nGet up and cross over to Kittim.\nEven there you will find no rest.”{f}"
+     "text": "He said, “You will rejoice no more, oppressed virgin daughter of Sidon. Get up and cross to Kittim; even there you will find no rest.”"
     },
     {
      "v": 13,
-     "text": "Look at the land of the Chaldeans!\nThese were people who were nobody.\nAssyria turned it into a home for desert animals.\nAssyria built siege towers,\nstripped her palaces,\nand turned her into rubble.{g}"
+     "text": "Look at the land of the Chaldeans, a people now no more. Assyria made it a place for desert creatures.\nThey raised siege towers, stripped its palaces, and turned it into ruins.{c}"
     },
     {
      "v": 14,
-     "text": "Cry out, you ships from Tarshish,\nfor your fortress is wrecked."
+     "text": "Wail, ships of Tarshish, for your stronghold has been ruined."
     },
     {
      "v": 15,
-     "text": "On that day Tyre will be forgotten for seventy years, which is the lifetime of one king. After seventy years, Tyre will be like the woman in the song about the prostitute:{h}"
+     "text": "On that day Tyre will be forgotten for seventy years, like the days of a single king. At the end of seventy years, what happens to Tyre will be like the prostitute’s song:"
     },
     {
      "v": 16,
-     "text": "“Take up your harp\nand stroll through the town,\nyou forgotten prostitute.\nPlay it well.\nSing song after song,\nso people will remember you.”"
+     "text": "“Take a lyre and walk about the city, forgotten prostitute!\nPlay well, sing many songs, so you will be remembered.”"
     },
     {
      "v": 17,
-     "text": "When the seventy years end, Yahweh will turn to Tyre. She will go back to earning her pay, selling herself to all the kingdoms of the earth."
+     "text": "At the end of seventy years Yahweh will attend to Tyre. She will go back to her earnings, trading like a prostitute with all the kingdoms on the face of the earth."
     },
     {
      "v": 18,
-     "text": "But her profits and her pay will be set apart for Yahweh. They will not be saved up or stored. Her earnings will go to those who live in Yahweh’s presence, to buy plenty of food and fine clothes.{i}"
+     "text": "Her merchandise and her earnings will be holy to Yahweh. They will not be stored or hoarded. Her trade will provide food in abundance and fine clothing for those who dwell before Yahweh.{d}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "23:1",
-     "text": "Tyre was a rich harbor city on the coast of what is now Lebanon. The name means “rock.”"
+     "text": "Kittim denotes an eastern Mediterranean place or people, often associated with Cyprus. The clipped Hebrew can refer to houses and entry to the city or harbor."
     },
     {
      "m": "b",
-     "ref": "23:2",
-     "text": "Sidon, “fishing” (?), was the sister port city of Tyre."
+     "ref": "23:10",
+     "text": "The rare noun can signify a restraint, belt, or something that holds back the flow. The Nile comparison is explicit."
     },
     {
      "m": "c",
-     "ref": "23:3",
-     "text": "Shihor is a name for the Nile, from Egyptian “waters of Horus.”"
+     "ref": "23:13",
+     "text": "This is a compressed line. It first names the Chaldeans and then Assyria; the following subjects and the land or city referred to are not all explicit."
     },
     {
      "m": "d",
-     "ref": "23:10",
-     "text": "Tarshish was a far-off port in the west, probably Spain. The Hebrew of this verse is hard to read."
-    },
-    {
-     "m": "e",
-     "ref": "23:11",
-     "text": "Canaan here means Phoenicia, the coast of Tyre and Sidon."
-    },
-    {
-     "m": "f",
-     "ref": "23:12",
-     "text": "Kittim means Cyprus. Hebrew calls the city “daughter of Sidon,” and “virgin” is used as a poetic title."
-    },
-    {
-     "m": "g",
-     "ref": "23:13",
-     "text": "Some ancient copies read a little differently. The Chaldeans were the people of southern Babylonia. The Hebrew is hard to read."
-    },
-    {
-     "m": "h",
-     "ref": "23:15",
-     "text": "Seventy years may be a round number for the length of time of a king’s rule. The song is not found elsewhere."
-    },
-    {
-     "m": "i",
      "ref": "23:18",
-     "text": "Hebrew “holy to Yahweh.” The Hebrew word for “pay” can mean the wages of a prostitute."
+     "text": "The adjective modifying the clothing is rare and can suggest fine, lasting, or ample clothing."
     }
    ],
    "subheads": {
@@ -2892,147 +2827,122 @@
    "verses": [
     {
      "v": 1,
-     "text": "Look! Yahweh is about to strip the earth bare and ruin it.\nHe will twist its surface\nand scatter those who live there.{a}"
+     "text": "Look, Yahweh is emptying the earth and laying it waste.\nHe twists its surface and scatters its inhabitants."
     },
     {
      "v": 2,
-     "text": "It will be the same for everyone:\nthe priest and the people,\nthe servant and his master,\nthe maid and her mistress,\nthe buyer and the seller,\nthe lender and the borrower,\nthe one owed and the one who owes."
+     "text": "The people and the priest alike, the slave and the master, the maid and her mistress,\nbuyer and seller, lender and borrower, creditor and debtor: it will be the same for all."
     },
     {
      "v": 3,
-     "text": "The earth will be swept totally empty and stripped of everything,\nbecause Yahweh has said so."
+     "text": "The earth will be emptied out and thoroughly plundered, for Yahweh has spoken this word."
     },
     {
      "v": 4,
-     "text": "The earth dries up and mourns.\nThe world droops and fades.\nThe greatest people on earth droop too."
+     "text": "The earth mourns and withers; the world languishes and fades.\nEven the highest of earth’s people languish."
     },
     {
      "v": 5,
-     "text": "The earth is spoiled by those who live on it,\nbecause they broke the laws,\nignored the rules,\nand shattered the lasting agreement.{b}"
+     "text": "The earth lies defiled beneath its inhabitants, because they have violated laws, altered the statute, and broken the lasting covenant.{a}"
     },
     {
      "v": 6,
-     "text": "So a curse eats up the earth,\nand its people must pay for their guilt.\nThose who live on earth burn up,\nand only a few are left alive."
+     "text": "Therefore a curse devours the earth, and those living on it bear their guilt.\nTherefore earth’s inhabitants are scorched, and few people remain."
     },
     {
      "v": 7,
-     "text": "The new wine is gone, and the vines wilt.\nAll the merrymakers groan."
+     "text": "New wine mourns, the vine languishes,\nand every glad heart sighs."
     },
     {
      "v": 8,
-     "text": "The happy sound of tambourines has stopped.\nThe noise of the partying has ended.\nThe cheerful harp is silent."
+     "text": "The joy of tambourines has ceased, the clamor of revelers is gone,\nand the joy of the lyre is silent."
     },
     {
      "v": 9,
-     "text": "No one drinks wine while singing.\nStrong drink tastes bitter to those who sip it."
+     "text": "No one drinks wine with a song;\nstrong drink tastes bitter to those who drink it."
     },
     {
      "v": 10,
-     "text": "The city of confusion lies in pieces.\nEach house is barred shut, so no one can enter.{c}"
+     "text": "The city of chaos is shattered;\nevery house is shut so no one can enter.{b}"
     },
     {
      "v": 11,
-     "text": "People cry in the streets for wine.\nAll joy has turned to gloom.\nThe happiness of the land has gone away."
+     "text": "In the streets a cry rises for wine.\nAll gladness has darkened; the joy of the earth has gone into exile."
     },
     {
      "v": 12,
-     "text": "Only ruin is left in the city,\nand its gate is smashed to bits."
+     "text": "Desolation is left in the city,\nand the gate is battered into ruins."
     },
     {
      "v": 13,
-     "text": "This is how it will be everywhere on earth and among the nations,\nlike when olive trees are beaten,\nlike the few grapes left when the harvest is over."
+     "text": "So it will be throughout the earth, among the peoples,\nas when an olive tree is beaten, as when grapes are gleaned after the harvest."
     },
     {
      "v": 14,
-     "text": "Some raise their voices and sing for joy.\nFrom the west they shout about the greatness of Yahweh.{d}"
+     "text": "They will raise their voices and sing for joy;\nfrom the sea they cry out at Yahweh’s majesty."
     },
     {
      "v": 15,
-     "text": "So in the east, give honor to Yahweh.\nOn the seacoasts, praise the name of Yahweh, the God of Israel.{e}"
+     "text": "So in the regions of light honor Yahweh;\non the shores of the sea honor the name of Yahweh, the God of Israel.{c}"
     },
     {
      "v": 16,
-     "text": "From the farthest corners of the earth we hear singing:\n“Glory belongs to the Righteous One!”\nBut I said, “I am fading away! I am fading away! Woe to me!\nTraitors betray,\nand traitors keep on betraying.”{f}"
+     "text": "From the ends of the earth we have heard songs: “Glory to the righteous one!”\nBut I said, “I waste away, I waste away! Woe to me!\nTraitors have betrayed; with treachery the traitors have betrayed.”{d}"
     },
     {
      "v": 17,
-     "text": "Terror, pit, and trap\nwait for you who live on earth.{g}"
+     "text": "Terror, a pit, and a trap await you, you who live on the earth."
     },
     {
      "v": 18,
-     "text": "Whoever flees at the sound of terror will drop into the pit.\nWhoever scrambles out of the pit will be snared by the trap.\nThe floodgates of the sky burst open,\nand the earth’s foundations rock."
+     "text": "The one who runs from the sound of terror will fall into the pit; the one who climbs out of the pit will be caught in the trap.\nThe windows of the heights have opened, and the foundations of the earth shake."
     },
     {
      "v": 19,
-     "text": "The earth is split open.\nThe earth is torn apart.\nThe earth is shaken to pieces."
+     "text": "The earth breaks apart, the earth splits open,\nthe earth shakes violently."
     },
     {
      "v": 20,
-     "text": "The earth lurches like a drunkard.\nIt rocks like a shack in the wind.\nIts rebellion is a heavy weight on it.\nIt falls and will not stand up again.{h}"
+     "text": "The earth staggers like a drunkard and sways like a hut.\nIts rebellion weighs it down; it falls and will not rise again."
     },
     {
      "v": 21,
-     "text": "On that day Yahweh will punish the powers in heaven\nand the kings on earth."
+     "text": "On that day Yahweh will call the host of heaven to account in heaven,\nand the kings of the earth on earth.{e}"
     },
     {
      "v": 22,
-     "text": "They will be gathered in a heap like captives in a hole,\nlocked away in a dungeon.\nAfter a long time they will be called to account.{i}"
+     "text": "They will be rounded up like prisoners in a pit and shut up in a prison.\nAfter many days they will be called to account."
     },
     {
      "v": 23,
-     "text": "Then the moon will blush, and the sun will be ashamed,\nbecause Yahweh of Armies will be King\non Mount Zion and in Jerusalem,\nand his elders will see his glory.{j}"
+     "text": "The moon will be abashed and the sun put to shame,\nfor Yahweh of hosts will reign on Mount Zion and in Jerusalem, in glory before his elders."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "24:1",
-     "text": "Or “the land.” The same Hebrew word means earth or land."
+     "ref": "24:5",
+     "text": "The verse names an enduring covenant but does not identify it more narrowly."
     },
     {
      "m": "b",
-     "ref": "24:5",
-     "text": "Or “covenant.”"
+     "ref": "24:10",
+     "text": "The Hebrew calls it ‘city of chaos’ without giving a place name."
     },
     {
      "m": "c",
-     "ref": "24:10",
-     "text": "Or “city of emptiness.”"
+     "ref": "24:15",
+     "text": "The word may refer to regions of light, possibly the east, in contrast with the coastlands. The exact geography is not stated."
     },
     {
      "m": "d",
-     "ref": "24:14",
-     "text": "Or “from the sea.”"
+     "ref": "24:16",
+     "text": "‘The righteous one’ is not named. The doubled words of wasting and betrayal mark a shift from the songs to the speaker’s distress."
     },
     {
      "m": "e",
-     "ref": "24:15",
-     "text": "Or “in the islands of the sea.”"
-    },
-    {
-     "m": "f",
-     "ref": "24:16",
-     "text": "The meaning of “wasting away” (Hebrew raz) is uncertain. “Righteous One” can also be “the righteous.”"
-    },
-    {
-     "m": "g",
-     "ref": "24:17",
-     "text": "There is a word play in Hebrew: pachad, pachath, pach (“terror, pit, trap”)."
-    },
-    {
-     "m": "h",
-     "ref": "24:20",
-     "text": "Or “and will not rise.” Compare Amos 5:2."
-    },
-    {
-     "m": "i",
-     "ref": "24:22",
-     "text": "Or “they will be visited.” The Hebrew can also mean “they will be remembered.”"
-    },
-    {
-     "m": "j",
-     "ref": "24:23",
-     "text": "Or “and before his elders there will be glory.”"
+     "ref": "24:21",
+     "text": "Literally ‘host of the heights in the heights,’ matched by ‘kings of the ground on the ground.’ The heavenly host is not further identified."
     }
    ],
    "subheads": {
@@ -3050,88 +2960,68 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh, you are my God.\nI will raise you up and thank you by name.\nThe wonders you have done are plans from long ago, faithful and true.{a}"
+     "text": "Yahweh, you are my God. I will lift you high and thank your name,\nfor you have done wonders, plans made long ago with perfect faithfulness."
     },
     {
      "v": 2,
-     "text": "You turned a city into a pile of rocks,\na walled town into ruins.\nThe foreigners’ fortress is no city anymore,\nand it will never be rebuilt."
+     "text": "You have turned a city into a heap, a fortified town into ruins.\nThe foreigners’ palace is no longer a city; it will never be rebuilt."
     },
     {
      "v": 3,
-     "text": "So strong peoples will honor you,\nand cities of cruel nations will fear you."
+     "text": "So a strong people will honor you,\nand a city of ruthless nations will fear you."
     },
     {
      "v": 4,
-     "text": "You were a safe place for the weak,\na safe place for the poor in their need,\nshelter from the storm and shade from the heat,\nwhen the blast of the cruel is like a rainstorm beating on a wall"
+     "text": "For you have been a stronghold for the weak, a stronghold for the needy in trouble,\na shelter from the downpour and shade from the heat,\nwhen the blast of the ruthless was like a storm against a wall."
     },
     {
      "v": 5,
-     "text": "or like heat in dry land.\nYou silence the noise of the foreigners.\nAs a cloud’s shade cools the heat,\nthe song of the cruel dies down."
+     "text": "You subdue the clamor of strangers as the shade of a cloud subdues heat in a dry land.\nThe song of the ruthless is brought low."
     },
     {
      "v": 6,
-     "text": "On this mountain Yahweh of Armies will serve\na banquet for every nation,\nwith the finest food and aged wine,\ntender meat full of marrow,\nand wine strained until it sparkles.{b}"
+     "text": "On this mountain Yahweh of hosts will lay out a feast for all peoples,\na feast of rich food and aged wine, of rich food full of marrow and aged wine well strained.{a}"
     },
     {
      "v": 7,
-     "text": "On this mountain he will swallow up\nthe cover that hangs over all peoples\nand the veil that is spread over all nations.{c}"
+     "text": "On this mountain he will swallow up the covering laid over all peoples,\nthe veil spread over every nation."
     },
     {
      "v": 8,
-     "text": "He will swallow up death for good.\nThe Lord Yahweh will wipe away the tears from every face.\nHe will take his people’s shame off the whole earth.\nYahweh himself has said so.{d}"
+     "text": "He will swallow up death forever. The Lord Yahweh will wipe tears from every face\nand remove his people’s disgrace from all the earth.\nYahweh has spoken."
     },
     {
      "v": 9,
-     "text": "When that day comes, they will say,\n“This is our God!\nWe hoped in him, and he rescued us.\nThis is Yahweh. We hoped in him.\nLet us shout with delight at the rescue he brings.”{e}"
+     "text": "On that day it will be said, “Look, this is our God! We waited for him, and he will save us.\nThis is Yahweh; we waited for him. Let us rejoice and be glad in his salvation.”"
     },
     {
      "v": 10,
-     "text": "Yahweh’s hand will rest on this mountain,\nbut Moab will be trampled where it stands,\nlike straw trampled into a manure pit.{f}"
+     "text": "For Yahweh’s hand will rest on this mountain,\nand Moab will be trampled beneath him like straw trampled into the water of a dung pit.{b}"
     },
     {
      "v": 11,
-     "text": "Moab will thrash its arms in the middle of the pit,\nas a swimmer thrashes to swim,\nbut Yahweh will crush its pride\nand the skill of its hands.{g}"
+     "text": "Moab will spread out his hands in it as a swimmer spreads his hands to swim,\nbut Yahweh will bring down his pride, along with all the skill of his hands.{c}"
     },
     {
      "v": 12,
-     "text": "He will bring down your high, walled fortress.\nHe will throw it down and make it hit the ground, the very dust."
+     "text": "He will bring your high fortified walls down, lay them low,\nand level them to the ground, to the dust."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "25:1",
-     "text": "Some ancient copies read a little differently."
+     "ref": "25:6",
+     "text": "The feast’s paired expressions name rich portions and aged wine kept on the lees; the last words describe the wine after straining."
     },
     {
      "m": "b",
-     "ref": "25:6",
-     "text": "The meat is described as “fat with marrow” and the wine as “refined.”"
+     "ref": "25:10",
+     "text": "The written consonants yield ‘in the water of a dung pit’; the reading tradition has ‘in/at a dung pit’ without a distinct noun for water. The image remains a comparison."
     },
     {
      "m": "c",
-     "ref": "25:7",
-     "text": "Or “the shroud.”"
-    },
-    {
-     "m": "d",
-     "ref": "25:8",
-     "text": "Paul quotes the first line in 1 Corinthians 15:54, and Revelation 7:17 and 21:4 echo the second line."
-    },
-    {
-     "m": "e",
-     "ref": "25:9",
-     "text": "Or “Look, this is our God, whom we waited for to save us.”"
-    },
-    {
-     "m": "f",
-     "ref": "25:10",
-     "text": "Moab was the kingdom east of the Dead Sea. See 15:1. “Manure pit” is Hebrew madmenah, as in 10:31."
-    },
-    {
-     "m": "g",
      "ref": "25:11",
-     "text": "The Hebrew words for “tricks” are uncertain."
+     "text": "The Hebrew changes subjects without naming them; Moab and Yahweh supply the likely contrast from verse 10. The term rendered ‘skill’ can also imply stratagems."
     }
    ],
    "subheads": {
