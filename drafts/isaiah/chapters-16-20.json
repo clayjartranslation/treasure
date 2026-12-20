@@ -1,0 +1,479 @@
+{
+ "id": "isaiah",
+ "name": "Isaiah",
+ "division": "Old Testament",
+ "sourceNote": "Isaiah reader 16–20: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 66 source records map directly to stable numbered reader verses without offsets. The numbered pronouncements at 17:1 and 19:1 remain in their own verses. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "16:1–14",
+    "reader": "16:1–14",
+    "verseOffset": 0
+   },
+   {
+    "source": "17:1–14",
+    "reader": "17:1–14",
+    "verseOffset": 0
+   },
+   {
+    "source": "18:1–7",
+    "reader": "18:1–7",
+    "verseOffset": 0
+   },
+   {
+    "source": "19:1–25",
+    "reader": "19:1–25",
+    "verseOffset": 0
+   },
+   {
+    "source": "20:1–6",
+    "reader": "20:1–6",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 16,
+   "paras": [
+    1,
+    6,
+    13
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Send a ram to the ruler of the land, from Sela through the wilderness\nto the mountain of Daughter Zion.{a}"
+    },
+    {
+     "v": 2,
+     "text": "Like birds driven from their nests,\nso are the daughters of Moab at the crossings of the Arnon."
+    },
+    {
+     "v": 3,
+     "text": "“Give counsel; make a decision.\nAt high noon make your shadow as dark as night.\nHide the outcasts; do not give away the fugitive."
+    },
+    {
+     "v": 4,
+     "text": "Let my outcasts lodge with you; as for Moab, be a shelter for them from the plunderer.”{b}\nFor the oppressor will come to an end, destruction will cease, and those who trample will disappear from the land."
+    },
+    {
+     "v": 5,
+     "text": "A throne will be established in faithful love, and in David’s tent someone will sit on it in faithfulness,\na judge who seeks justice and is quick to do what is right."
+    },
+    {
+     "v": 6,
+     "text": "We have heard of Moab’s pride, how very proud he is,\nhis arrogance, his pride, and his rage. His boasting is not true."
+    },
+    {
+     "v": 7,
+     "text": "So Moab will wail for Moab; all of it will wail.\nYou will moan for the raisin cakes of Kir-hareseth, utterly stricken.{c}"
+    },
+    {
+     "v": 8,
+     "text": "Heshbon’s fields languish, as does Sibmah’s vine. The rulers of nations struck down its choice shoots.\nThey reached as far as Jazer and strayed into the wilderness;\nits branches spread and crossed the sea.{d}"
+    },
+    {
+     "v": 9,
+     "text": "So I weep with Jazer for the vines of Sibmah. I drench you with my tears, Heshbon and Elealeh,\nfor a shout has fallen over your summer fruit and your harvest.{e}"
+    },
+    {
+     "v": 10,
+     "text": "Joy and gladness are taken from the fertile fields. In the vineyards no one sings or shouts.\nNo one treads wine in the presses. I have put an end to the shouting."
+    },
+    {
+     "v": 11,
+     "text": "That is why my heart moans like a lyre for Moab,\nand my inmost being for Kir-heres."
+    },
+    {
+     "v": 12,
+     "text": "When Moab appears and wears himself out on the high place and enters his sanctuary to pray, he will gain nothing."
+    },
+    {
+     "v": 13,
+     "text": "That was the word Yahweh spoke to Moab in the past."
+    },
+    {
+     "v": 14,
+     "text": "But now Yahweh has spoken: “Within three years, counted like a hired worker’s years, Moab’s glory will be brought into contempt, for all its vast throng. A very small remnant will remain, of little strength.”"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "16:1",
+     "text": "Sela can name a place or mean ‘rock.’ The Hebrew has a ram and the ruler in a terse construction, understood here as a tribute directed to the ruler."
+    },
+    {
+     "m": "b",
+     "ref": "16:4",
+     "text": "The pointed Hebrew has ‘my outcasts,’ followed by Moab. The line can be punctuated as an address to Moab or as a plea to shelter Moab’s fugitives; the Hebrew does not mark a new speaker."
+    },
+    {
+     "m": "c",
+     "ref": "16:7",
+     "text": "The Hebrew can denote raisin cakes; a different vocalization has led some to understand foundations or ruins. Kir-hareseth in this verse and Kir-heres in 16:11 retain their source forms."
+    },
+    {
+     "m": "d",
+     "ref": "16:8",
+     "text": "The Hebrew shifts from the nations’ rulers to the reaching shoots of the vine. The image extends the branches beyond the named growing places."
+    },
+    {
+     "m": "e",
+     "ref": "16:9",
+     "text": "The Hebrew shout can be a harvest cry or a shout of attack. Here something has fallen on the harvest, while verse 10 removes the customary shout."
+    }
+   ],
+   "subheads": {
+    "1": "Moab Looks for Shelter",
+    "6": "Moab’s Pride and Sorrow"
+   }
+  },
+  {
+   "n": 17,
+   "paras": [
+    1,
+    4,
+    7,
+    12
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "The pronouncement concerning Damascus.\nLook, Damascus will cease to be a city and become a heap of ruins."
+    },
+    {
+     "v": 2,
+     "text": "The towns of Aroer will be deserted. They will be left to flocks, which will lie down there with no one to frighten them."
+    },
+    {
+     "v": 3,
+     "text": "Ephraim will lose its fortress, Damascus its kingdom.\nThe remnant of Aram will be like Israel’s glory, declares Yahweh of hosts."
+    },
+    {
+     "v": 4,
+     "text": "On that day Jacob’s glory will grow thin, and the fat of his body will waste away."
+    },
+    {
+     "v": 5,
+     "text": "It will be as when a reaper gathers standing grain, reaping the heads with his arm,\nor when someone gathers heads of grain in the Valley of Rephaim."
+    },
+    {
+     "v": 6,
+     "text": "A few gleanings will be left, as when an olive tree is beaten: two or three berries on the highest bough, four or five on a fruitful branch, declares Yahweh, the God of Israel."
+    },
+    {
+     "v": 7,
+     "text": "On that day people will look to their Maker, and their eyes will turn to the Holy One of Israel."
+    },
+    {
+     "v": 8,
+     "text": "They will not look to the altars their hands made, nor turn to the things their fingers fashioned: the Asherah poles and the incense stands.{a}"
+    },
+    {
+     "v": 9,
+     "text": "On that day their fortified cities will be like abandoned woodland and heights, left behind in the face of Israel’s people; they will become a desolation.{b}"
+    },
+    {
+     "v": 10,
+     "text": "For you have forgotten the God who saves you and not remembered the Rock who shelters you.\nAnd so, though you plant delightful plants and set out an imported vine,"
+    },
+    {
+     "v": 11,
+     "text": "though you make it grow the day you plant it and bring your seed into bloom in the morning,\nthe harvest vanishes on a day of sickness and incurable pain.{c}"
+    },
+    {
+     "v": 12,
+     "text": "Ah, the roar of many peoples! They roar like the roar of the seas.\nThe din of nations! They thunder like mighty waters."
+    },
+    {
+     "v": 13,
+     "text": "Nations thunder like a roar of abundant waters, but he rebukes them and they flee far away,\ndriven like mountain chaff before the wind, like whirling dust before a storm."
+    },
+    {
+     "v": 14,
+     "text": "At evening, look, terror! Before daybreak it is gone.\nThat is the share of those who plunder us, the lot of those who loot us."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "17:8",
+     "text": "The last object is a cult installation; ‘incense stands’ is one common identification, not a certainty."
+    },
+    {
+     "m": "b",
+     "ref": "17:9",
+     "text": "This difficult WLC line has words associated with woodland and the upper branch or height. Other witnesses have been read as naming peoples; this rendering follows the pointed Hebrew without supplying those names."
+    },
+    {
+     "m": "c",
+     "ref": "17:11",
+     "text": "The harvest word or its connection is compressed in the WLC. The line plainly places the harvest’s loss alongside sickness and incurable pain."
+    }
+   ],
+   "subheads": {
+    "1": "A Message About Damascus",
+    "4": "Israel Thinned Out",
+    "12": "The Roaring Nations"
+   }
+  },
+  {
+   "n": 18,
+   "paras": [
+    1,
+    7
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Ah, land of buzzing wings beyond the rivers of Cush,{a}"
+    },
+    {
+     "v": 2,
+     "text": "which sends envoys across the sea in papyrus boats upon the waters!\nGo, swift messengers, to a people tall and smooth, a people feared far and wide,\na nation mighty and trampling, whose land rivers divide.{b}"
+    },
+    {
+     "v": 3,
+     "text": "All you who inhabit the world and live on the earth, look when a banner is raised on the mountains; listen when a ram’s horn sounds."
+    },
+    {
+     "v": 4,
+     "text": "For Yahweh told me, “I will be still and watch from my dwelling, like clear heat in sunlight,\nlike a cloud of dew in the heat of harvest."
+    },
+    {
+     "v": 5,
+     "text": "Before harvest, when the blossom is spent and the flower turns into a ripening grape,\nhe will cut the shoots with pruning knives; he will remove the spreading branches and lop them off."
+    },
+    {
+     "v": 6,
+     "text": "They will be left together to the birds of prey in the mountains and to the animals of the land.\nThe birds will spend the summer on them, and all the animals of the land will spend the winter on them.”"
+    },
+    {
+     "v": 7,
+     "text": "At that time a gift will be brought to Yahweh of hosts from a people tall and smooth, from a people feared far and wide, a nation mighty and trampling, whose land rivers divide. It will come to Mount Zion, the place of the name of Yahweh of hosts.{c}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "18:1",
+     "text": "The rare expression pictures wing noise or motion. No species of insect or bird is identified."
+    },
+    {
+     "m": "b",
+     "ref": "18:2",
+     "text": "The description of the people is difficult. ‘Tall and smooth’ and ‘mighty and trampling’ are possible readings of terse Hebrew expressions repeated in 18:7."
+    },
+    {
+     "m": "c",
+     "ref": "18:7",
+     "text": "The first description lacks an explicit ‘from’ before ‘people,’ while the next has it. The translation takes both descriptions as the people bringing or sending the gift."
+    }
+   ],
+   "subheads": {
+    "1": "A Message to Cush"
+   }
+  },
+  {
+   "n": 19,
+   "paras": [
+    1,
+    11,
+    16,
+    18,
+    19,
+    23,
+    24
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "The pronouncement concerning Egypt.\nLook, Yahweh rides on a swift cloud and comes into Egypt.\nEgypt’s idols quake before him, and Egypt’s heart melts within it."
+    },
+    {
+     "v": 2,
+     "text": "“I will stir up Egyptians against Egyptians. Brother will fight brother, neighbor against neighbor, city against city, kingdom against kingdom."
+    },
+    {
+     "v": 3,
+     "text": "Egypt’s spirit will drain away within it, and I will bring its counsel to nothing. They will seek idols, the spirits of the dead, mediums, and spiritists.{a}"
+    },
+    {
+     "v": 4,
+     "text": "I will hand Egypt over to a harsh master, and a fierce king will rule over them,” declares the Lord, Yahweh of hosts."
+    },
+    {
+     "v": 5,
+     "text": "Water will vanish from the sea, and the river will dry up and go bare."
+    },
+    {
+     "v": 6,
+     "text": "The channels will stink, the streams of Egypt will dwindle and dry out, and reeds and rushes will wither."
+    },
+    {
+     "v": 7,
+     "text": "The growth beside the Nile, along its banks, and everything sown along the Nile will dry up, blow away, and disappear.{b}"
+    },
+    {
+     "v": 8,
+     "text": "The fishermen will moan; everyone who casts a hook into the Nile will mourn, and those who spread nets on the water will languish."
+    },
+    {
+     "v": 9,
+     "text": "Workers who comb flax and those who weave white cloth will be put to shame."
+    },
+    {
+     "v": 10,
+     "text": "The pillars of Egypt will be crushed, and all who work for wages will be heartsick.{c}"
+    },
+    {
+     "v": 11,
+     "text": "The officials of Zoan are utter fools; Pharaoh’s wisest counselors give foolish counsel. How can you say to Pharaoh, “I am a son of the wise, a son of kings of old”?"
+    },
+    {
+     "v": 12,
+     "text": "Where are your wise men now? Let them tell you and find out what Yahweh of hosts has planned for Egypt."
+    },
+    {
+     "v": 13,
+     "text": "Zoan’s officials have become fools and Memphis’s officials have been deceived. Those who were the cornerstones of its tribes have led Egypt astray."
+    },
+    {
+     "v": 14,
+     "text": "Yahweh has mixed a spirit of confusion into it. They have made Egypt stagger in everything it does, like a drunkard staggering in his vomit."
+    },
+    {
+     "v": 15,
+     "text": "There will be no work Egypt can do, whether head or tail, palm branch or reed."
+    },
+    {
+     "v": 16,
+     "text": "On that day the Egyptians will be like women; they will tremble and fear at the sight of the hand Yahweh of hosts raises over them.{d}"
+    },
+    {
+     "v": 17,
+     "text": "The land of Judah will become a terror to Egypt. Everyone to whom it is mentioned will be afraid because of the plan Yahweh of hosts is making against Egypt."
+    },
+    {
+     "v": 18,
+     "text": "On that day five cities in Egypt will speak the language of Canaan and swear allegiance to Yahweh of hosts. One will be called City of Destruction.{e}"
+    },
+    {
+     "v": 19,
+     "text": "On that day there will be an altar to Yahweh in the midst of Egypt, and a pillar to Yahweh beside its border."
+    },
+    {
+     "v": 20,
+     "text": "It will be a sign and a witness to Yahweh of hosts in the land of Egypt. When they cry to Yahweh because of their oppressors, he will send them a savior, a champion, and rescue them.{f}"
+    },
+    {
+     "v": 21,
+     "text": "Yahweh will make himself known to Egypt, and on that day the Egyptians will know Yahweh. They will worship with sacrifice and offering, make vows to Yahweh, and fulfill them."
+    },
+    {
+     "v": 22,
+     "text": "Yahweh will strike Egypt, striking and healing. They will turn back to Yahweh; he will hear their pleas and heal them."
+    },
+    {
+     "v": 23,
+     "text": "On that day there will be a highway from Egypt to Assyria. Assyria will enter Egypt and Egypt will enter Assyria, and Egypt will worship with Assyria.{g}"
+    },
+    {
+     "v": 24,
+     "text": "On that day Israel will be a third alongside Egypt and Assyria, a blessing in the midst of the earth."
+    },
+    {
+     "v": 25,
+     "text": "Yahweh of hosts will bless them, saying, “Blessed be Egypt my people, Assyria the work of my hands, and Israel my inheritance.”"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "19:3",
+     "text": "Several classes of cultic practitioners or spirits are listed. The rare second word is understood here as referring to spirits of the dead; its exact sense is uncertain."
+    },
+    {
+     "m": "b",
+     "ref": "19:7",
+     "text": "The term rendered ‘growth’ is rare, and the expression for the Nile’s mouth or edge may indicate its banks in this agricultural context."
+    },
+    {
+     "m": "c",
+     "ref": "19:10",
+     "text": "The first noun can refer to foundations or pillars, perhaps the people on whom Egypt’s economy rests. The second half depicts wage workers’ distress."
+    },
+    {
+     "m": "d",
+     "ref": "19:16",
+     "text": "The Hebrew uses an ancient comparison with women to describe Egypt’s fear. The verse’s emphasis is the nation’s trembling before Yahweh’s hand."
+    },
+    {
+     "m": "e",
+     "ref": "19:18",
+     "text": "The pinned WLC reads ‘City of Destruction.’ Another ancient Hebrew reading has ‘City of the Sun’; it is not substituted here."
+    },
+    {
+     "m": "f",
+     "ref": "19:20",
+     "text": "The Hebrew pairs ‘savior’ with a term that can be understood as a champion or defender. The verse leaves the person unnamed."
+    },
+    {
+     "m": "g",
+     "ref": "19:23",
+     "text": "The verb can mean serve or worship. The syntax can also be read ‘Egypt will serve Assyria’; this rendering takes them as worshiping together in the context of 19:21–25."
+    }
+   ],
+   "subheads": {
+    "1": "A Message About Egypt",
+    "11": "Egypt’s Wise Men Fail",
+    "16": "Egypt Turns to Yahweh"
+   }
+  },
+  {
+   "n": 20,
+   "paras": [
+    1
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "In the year the commander came to Ashdod, sent by Sargon king of Assyria, he fought against Ashdod and took it.{a}"
+    },
+    {
+     "v": 2,
+     "text": "At that time Yahweh spoke through Isaiah son of Amoz, saying, “Go, untie the sackcloth from around your waist and take off the sandals from your feet.” He did so, walking naked and barefoot."
+    },
+    {
+     "v": 3,
+     "text": "Yahweh said, “Just as my servant Isaiah has walked naked and barefoot for three years as a sign and a warning concerning Egypt and Cush,"
+    },
+    {
+     "v": 4,
+     "text": "so the king of Assyria will lead away Egypt’s captives and Cush’s exiles, young and old, naked and barefoot, their buttocks exposed: Egypt laid bare."
+    },
+    {
+     "v": 5,
+     "text": "They will be dismayed and ashamed of Cush, to whom they looked, and of Egypt, in whom they took pride."
+    },
+    {
+     "v": 6,
+     "text": "On that day the inhabitants of this coastland will say, ‘Look what has become of the people we looked to, the ones we fled to for help and rescue from the king of Assyria! How shall we escape?’”"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "20:1",
+     "text": "Tartan is the Assyrian commander’s title, not a personal name. The Hebrew explicitly names Sargon and Ashdod."
+    }
+   ],
+   "subheads": {
+    "1": "Isaiah Walks Barefoot"
+   }
+  }
+ ]
+}
