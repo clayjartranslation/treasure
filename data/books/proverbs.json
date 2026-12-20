@@ -2,7 +2,7 @@
  "id": "proverbs",
  "name": "Proverbs",
  "division": "Old Testament",
- "sourceNote": "Proverbs reader 1–30: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Prov.xml. Raw SHA-256 964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161; Git blob c999b67fd1b44bb9474ee9a2b2d66c2453ffdd90. All 884 WLC records map one-to-one to stable numbered reader verses. Proverbs 1:1 remains numbered as the source’s Solomon attribution; no title is added and the existing display headings remain separate. The collection notice ‘Proverbs of Solomon’ remains inside numbered Proverbs 10:1 and is not a separate display title. Proverbs 22:17 and 24:23 mark distinct collections inside numbered verses; 25:1 keeps the numbered attribution to Hezekiah’s men who copied Solomon’s sayings. Proverbs 30:1 keeps Agur’s attribution and address inside the numbered verse. The source workflow for reader chapter 31 has not been independently verified. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Proverbs reader 1–31: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Prov.xml. Raw SHA-256 964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161; Git blob c999b67fd1b44bb9474ee9a2b2d66c2453ffdd90. All 915 WLC records map one-to-one to stable numbered reader verses. Proverbs 1:1 remains numbered as the source’s Solomon attribution; no title is added and the existing display headings remain separate. The collection notice ‘Proverbs of Solomon’ remains inside numbered Proverbs 10:1 and is not a separate display title. Proverbs 22:17 and 24:23 mark distinct collections inside numbered verses; 25:1 keeps the numbered attribution to Hezekiah’s men who copied Solomon’s sayings. Proverbs 30:1 keeps Agur’s attribution and address inside the numbered verse. Proverbs 31:1 keeps Lemuel’s attribution numbered, and 31:10–31 displays the Hebrew acrostic initials separately from the numbered English text. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -154,6 +154,11 @@
    {
     "source": "30:1–33",
     "reader": "30:1–33",
+    "verseOffset": 0
+   },
+   {
+    "source": "31:1–31",
+    "reader": "31:1–31",
     "verseOffset": 0
    }
   ]
@@ -4983,169 +4988,210 @@
    "verses": [
     {
      "v": 1,
-     "text": "These are the words of King Lemuel,{a} a message{b} his mother taught him:"
+     "text": "The words of King Lemuel,\nan oracle his mother taught him:{a}"
     },
     {
      "v": 2,
-     "text": "What should I tell you, my son? What, son I carried?\nWhat, son I promised to God?"
+     "text": "What shall I tell you, my son?\nWhat, child of my womb?\nWhat, son of my vows?"
     },
     {
      "v": 3,
-     "text": "Do not give your strength to women,\nor your life to those who destroy kings."
+     "text": "Do not give your strength to women,\nor your ways to what brings kings to ruin.{b}"
     },
     {
      "v": 4,
-     "text": "It is not for kings, Lemuel, to drink wine.\nKings should not do it.\nRulers should not crave beer,"
+     "text": "Not for kings, Lemuel!\nIt is not for kings to drink wine,\nnor for rulers to ask, “Where is the strong drink?”{c}"
     },
     {
      "v": 5,
-     "text": "or they will drink and forget the law,\nand treat every poor person unfairly."
+     "text": "A ruler might drink and forget what has been decreed\nand overturn the rights of all who suffer."
     },
     {
      "v": 6,
-     "text": "Offer beer to someone who is dying,\nand wine to people who are filled with grief."
+     "text": "Give strong drink to someone who is perishing,\nand wine to those whose lives are bitter."
     },
     {
      "v": 7,
-     "text": "Let them drink and forget how poor they are,\nand not remember their misery."
+     "text": "Let him drink and forget his poverty\nand remember his trouble no more."
     },
     {
      "v": 8,
-     "text": "Speak for people who have no voice,\nand for the rights of everyone who is helpless.{c}"
+     "text": "Open your mouth for those who cannot speak,\nfor the rights of all who are passing away.{d}"
     },
     {
      "v": 9,
-     "text": "Say what is right, judge with fairness,\nand stand up for the poor and those in need."
+     "text": "Open your mouth, give a just verdict,\nand defend the poor and needy."
     },
     {
      "v": 10,
-     "text": "Who can find a wife with strong character?{d}\nHer value is much greater than jewels."
+     "text": "Who can find a woman of strength and skill?\nHer worth is far beyond precious stones.{e}"
     },
     {
      "v": 11,
-     "text": "Her husband puts his full trust in her,\nand he will not lack for gain."
+     "text": "Her husband trusts her from the heart;\nhe is never short of gain."
     },
     {
      "v": 12,
-     "text": "She brings him good, never harm,\nevery day of her life."
+     "text": "She deals him good and not harm\nall the days of her life."
     },
     {
      "v": 13,
-     "text": "She picks out wool and linen\nand works with it happily."
+     "text": "She seeks out wool and flax\nand sets her hands to work with delight."
     },
     {
      "v": 14,
-     "text": "She is like ships that carry trade goods.\nShe brings her food from distant lands."
+     "text": "She is like a fleet of merchant ships;\nshe brings her food from far away."
     },
     {
      "v": 15,
-     "text": "She rises in the dark hours.\nShe feeds her household\nand gives her servant girls their tasks."
+     "text": "She gets up while it is still night,\ngives food to her household,\nand apportions to her servant girls.{f}"
     },
     {
      "v": 16,
-     "text": "She inspects a field and buys it.\nWith her own earnings she plants a vineyard."
+     "text": "She considers a field and acquires it;\nwith the fruit of her hands she plants a vineyard.{g}"
     },
     {
      "v": 17,
-     "text": "She puts on strength like a belt\nand makes her arms powerful."
+     "text": "She wraps strength around her waist\nand makes her arms strong."
     },
     {
      "v": 18,
-     "text": "She sees that her business does well.\nHer lamp burns late into the night."
+     "text": "She can tell that her trade is good;\nher lamp does not go out at night."
     },
     {
      "v": 19,
-     "text": "She grips the spinning stick,\nand her fingers work the spindle."
+     "text": "She reaches her hands to the distaff,\nand her palms take hold of the spindle."
     },
     {
      "v": 20,
-     "text": "She gives freely to the poor\nand reaches out a hand to those in need."
+     "text": "She opens her palm to the poor\nand reaches out her hands to the needy."
     },
     {
      "v": 21,
-     "text": "She does not fear snow for her family,\nbecause everyone at home wears warm red clothing.{e}"
+     "text": "She does not fear snow for her household,\nfor all her household wear scarlet.{h}"
     },
     {
      "v": 22,
-     "text": "She makes bedspreads for her home.\nShe wears fine linen and purple cloth."
+     "text": "She makes coverings for herself;\nher clothes are fine linen and purple."
     },
     {
      "v": 23,
-     "text": "Her husband is well known at the city gate,\nwhere he takes a seat with the country’s leaders."
+     "text": "Her husband is known at the city gates\nwhen he sits with the elders of the land."
     },
     {
      "v": 24,
-     "text": "She sews linen garments to sell.\nShe hands belts to the merchants."
+     "text": "She makes linen garments and sells them;\nshe supplies belts to the trader.{i}"
     },
     {
      "v": 25,
-     "text": "Strength and dignity are her clothes,\nand she laughs about the days ahead."
+     "text": "Strength and dignity are her clothes,\nand she laughs at the day to come."
     },
     {
      "v": 26,
-     "text": "Wisdom comes out when she speaks,\nand kind teaching{f} is on her tongue."
+     "text": "She opens her mouth with wisdom;\ninstruction shaped by kindness is on her tongue.{j}"
     },
     {
      "v": 27,
-     "text": "She watches over everything in her home\nand never eats the bread of laziness."
+     "text": "She watches how her household goes about its work\nand does not eat the bread of idleness."
     },
     {
      "v": 28,
-     "text": "Her children stand and call her blessed.\nHer husband praises her too:"
+     "text": "Her children rise and call her blessed;\nher husband rises and praises her:"
     },
     {
      "v": 29,
-     "text": "“Many women have done noble things,\nbut you have done better than every one.”"
+     "text": "“Many women have acted with strength and skill,\nbut you surpass them all.”"
     },
     {
      "v": 30,
-     "text": "Charm fools people, and beauty fades like a breath.{g}\nA woman who respects Yahweh is the one who deserves praise."
+     "text": "Charm deceives, and beauty is a breath;\na woman who fears Yahweh is the one to praise.{k}"
     },
     {
      "v": 31,
-     "text": "Give her the reward her hands have earned,\nand let her work praise her at the city gate."
+     "text": "Give her the fruit of what her hands have done,\nand let her deeds praise her at the city gates."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "31:1",
-     "text": "Lemuel means “belonging to God.” He is not known from anywhere else. The Septuagint does not read a name here (see the next note)."
+     "text": "The pointed Hebrew can identify the teaching as an ‘oracle’; Massa can also be a place or people’s name. The king’s name and his mother’s role are part of the numbered verse."
     },
     {
      "m": "b",
-     "ref": "31:1",
-     "text": "Hebrew massa. It could also mean “king of Massa,” the north Arabian people named at 30:1. The Septuagint says, “My words were spoken by God, the answer of a king, whom his mother taught.” It also places some of 31:1–9 elsewhere."
+     "ref": "31:3",
+     "text": "The Hebrew ends with a compressed phrase about destroying kings. It does not further specify the means by which kings come to ruin."
     },
     {
      "m": "c",
-     "ref": "31:8",
-     "text": "Or “who are left alone.” Literally “children of passing away.”"
+     "ref": "31:4",
+     "text": "The reading tradition has ‘where?’ before ‘strong drink’; the written consonants may yield ‘or strong drink.’ The question in the translation follows the reading tradition."
     },
     {
      "m": "d",
-     "ref": "31:10",
-     "text": "Hebrew eshet chayil, a woman of strength, skill, and worth. The same phrase is used of Ruth (Ruth 3:11) and in 12:4. Verses 10–31 form an acrostic poem. Each verse starts with the next letter of the 22 Hebrew letters."
+     "ref": "31:8",
+     "text": "Literally ‘sons of passing away.’ The phrase may describe people who are perishing or those left without anyone to protect them."
     },
     {
      "m": "e",
-     "ref": "31:21",
-     "text": "Or, following the Septuagint and some other old copies, “double clothing.”"
+     "ref": "31:10",
+     "text": "Hebrew eshet chayil describes a woman of strength, ability, and worth; compare Ruth 3:11 and Proverbs 12:4. Verses 10–31 follow the Hebrew alphabet. The displayed Hebrew letters mark each source verse’s actual initial and are not part of the English verse or narration."
     },
     {
      "m": "f",
-     "ref": "31:26",
-     "text": "Hebrew torat chesed, which may mean “the teaching of faithful love” or “kindly instruction.”"
+     "ref": "31:15",
+     "text": "The Hebrew gives the servant girls a fixed portion but does not state whether it is a ration or an assigned share of work."
     },
     {
      "m": "g",
+     "ref": "31:16",
+     "text": "The reading tradition explicitly gives the feminine verb ‘she plants’; the written text lacks its final letter."
+    },
+    {
+     "m": "h",
+     "ref": "31:21",
+     "text": "The pointed WLC reads ‘scarlet’; the same consonants could be understood as ‘double’ clothing. The color is retained here."
+    },
+    {
+     "m": "i",
+     "ref": "31:24",
+     "text": "Hebrew kĕnaʿani can name a Canaanite or describe a merchant. Selling and supplying goods favor the trade sense here."
+    },
+    {
+     "m": "j",
+     "ref": "31:26",
+     "text": "The Hebrew expression can describe instruction given with kindness or instruction about faithful love."
+    },
+    {
+     "m": "k",
      "ref": "31:30",
-     "text": "Hebrew hevel, “vapor” or “breath,” the key word of Ecclesiastes."
+     "text": "‘A breath’ renders hevel: something fleeting and insubstantial, not an assertion that beauty does not exist."
     }
    ],
    "subheads": {
     "1": "The Words of King Lemuel",
-    "10": "A Strong and Capable Wife"
+    "10": "A Strong and Capable Wife · Aleph (א)",
+    "11": "Beth (ב)",
+    "12": "Gimel (ג)",
+    "13": "Daleth (ד)",
+    "14": "He (ה)",
+    "15": "Waw (ו)",
+    "16": "Zayin (ז)",
+    "17": "Heth (ח)",
+    "18": "Teth (ט)",
+    "19": "Yodh (י)",
+    "20": "Kaph (כ)",
+    "21": "Lamedh (ל)",
+    "22": "Mem (מ)",
+    "23": "Nun (נ)",
+    "24": "Samekh (ס)",
+    "25": "Ayin (ע)",
+    "26": "Pe (פ)",
+    "27": "Tsadhe (צ)",
+    "28": "Qoph (ק)",
+    "29": "Resh (ר)",
+    "30": "Shin (ש)",
+    "31": "Taw (ת)"
    }
   }
  ]
