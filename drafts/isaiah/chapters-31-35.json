@@ -1,0 +1,552 @@
+{
+ "id": "isaiah",
+ "name": "Isaiah",
+ "division": "Old Testament",
+ "sourceNote": "Isaiah reader 31–35: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 80 source records map directly to stable numbered reader verses without offsets. Existing editorial headings remain separate from numbered source verse text. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "31:1–9",
+    "reader": "31:1–9",
+    "verseOffset": 0
+   },
+   {
+    "source": "32:1–20",
+    "reader": "32:1–20",
+    "verseOffset": 0
+   },
+   {
+    "source": "33:1–24",
+    "reader": "33:1–24",
+    "verseOffset": 0
+   },
+   {
+    "source": "34:1–17",
+    "reader": "34:1–17",
+    "verseOffset": 0
+   },
+   {
+    "source": "35:1–10",
+    "reader": "35:1–10",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 31,
+   "paras": [
+    1,
+    4,
+    6
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Alas for those who go down to Egypt for help.\nThey lean on horses and put their trust in chariots because there are so many,\nand in horsemen because they are so strong.\nBut they neither look to the Holy One of Israel nor seek Yahweh."
+    },
+    {
+     "v": 2,
+     "text": "Yet he too is wise. He brings calamity and does not take back his words.\nHe will rise up against the house of evildoers\nand against the help on which those who do wrong depend."
+    },
+    {
+     "v": 3,
+     "text": "Egyptians are human, not God; their horses are flesh, not spirit.\nWhen Yahweh stretches out his hand,\nthe helper will stumble, the one helped will fall,\nand all will come to an end together."
+    },
+    {
+     "v": 4,
+     "text": "Yahweh said to me, “When a lion, a young lion, growls over its prey,\na whole company of shepherds may be called out against it.\nIt is not frightened by their voices or cowed by their uproar.\nSo Yahweh of Armies will come down to fight upon Mount Zion, upon its hill.{a}"
+    },
+    {
+     "v": 5,
+     "text": "Like birds flying overhead, Yahweh of Armies will shield Jerusalem.\nHe will shield and rescue it; he will pass over and bring it to safety.”{b}"
+    },
+    {
+     "v": 6,
+     "text": "People of Israel, return to the one you have so deeply rebelled against."
+    },
+    {
+     "v": 7,
+     "text": "For on that day each of you will reject your silver idols and your gold idols,\nthe sin your own hands made for you."
+    },
+    {
+     "v": 8,
+     "text": "Assyria will fall by a sword no man wields;\na sword not wielded by a human will consume it.\nAssyria will flee from the sword, and its young men will be put to forced labor."
+    },
+    {
+     "v": 9,
+     "text": "Its rock will pass away in terror;\nits officials will panic at the sight of the banner.{c}\nThis is Yahweh’s declaration:\nhe has a fire in Zion and a furnace in Jerusalem."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "31:4",
+     "text": "The Hebrew pairs “lion” and “young lion” and can mean that Yahweh fights on, over, or against the mountain. The protective image in the next verse helps frame the relationship."
+    },
+    {
+     "m": "b",
+     "ref": "31:5",
+     "text": "“Pass over” renders a Hebrew verb that can also suggest sparing or protecting."
+    },
+    {
+     "m": "c",
+     "ref": "31:9",
+     "text": "The Hebrew has “his rock”; it can refer to the power Assyria depends on. The referent is not named more precisely."
+    }
+   ],
+   "subheads": {
+    "1": "Help from Egypt Is Useless",
+    "4": "Yahweh Protects Jerusalem",
+    "6": "Return to Yahweh"
+   }
+  },
+  {
+   "n": 32,
+   "paras": [
+    1,
+    9
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Look, a king will reign in righteousness,\nand officials will govern with justice."
+    },
+    {
+     "v": 2,
+     "text": "Each will be like shelter from wind and cover from a storm,\nlike watercourses in dry ground\nand the shadow of a great rock in a parched land."
+    },
+    {
+     "v": 3,
+     "text": "Then the eyes of those who see will not be dim,\nand the ears of those who hear will pay attention."
+    },
+    {
+     "v": 4,
+     "text": "The reckless will think clearly enough to understand,\nand stammering tongues will be quick to speak plainly."
+    },
+    {
+     "v": 5,
+     "text": "A fool will no longer be called noble,\nnor a scoundrel called honorable."
+    },
+    {
+     "v": 6,
+     "text": "For a fool speaks folly and sets his heart on harm.\nHe acts without reverence and speaks falsely about Yahweh,\nleaving the hungry unfed and the thirsty without drink."
+    },
+    {
+     "v": 7,
+     "text": "The scoundrel’s means are wicked.\nHe plots to ruin the afflicted with false words,\neven when someone in need pleads a just case."
+    },
+    {
+     "v": 8,
+     "text": "But a noble person plans noble deeds,\nand stands by what is noble."
+    },
+    {
+     "v": 9,
+     "text": "Women at ease, rise and hear my voice!\nConfident daughters, listen to what I say."
+    },
+    {
+     "v": 10,
+     "text": "In a year and some days, you confident women will shake with fear.\nThe grape harvest will fail; the gathering will never come."
+    },
+    {
+     "v": 11,
+     "text": "Tremble, you women at ease; shake, you confident ones!\nStrip off your clothes and wrap a covering around your waists.{a}"
+    },
+    {
+     "v": 12,
+     "text": "Beat your breasts in mourning for the lovely fields,\nfor the vine that bore fruit.{b}"
+    },
+    {
+     "v": 13,
+     "text": "Briers and thorns will grow on my people’s land,\nyes, over every house of rejoicing in the jubilant city."
+    },
+    {
+     "v": 14,
+     "text": "The palace will be forsaken; the crowded city will be abandoned.\nThe fortified hill and lookout will stand as caves for ages,\na delight for wild donkeys, a pasture for flocks.{c}"
+    },
+    {
+     "v": 15,
+     "text": "That will last until a spirit is poured out on us from above.\nThen wilderness will become fruitful ground,\nand fruitful ground will be reckoned a forest."
+    },
+    {
+     "v": 16,
+     "text": "Justice will make its home in the wilderness,\nand righteousness will live in the fruitful ground."
+    },
+    {
+     "v": 17,
+     "text": "What righteousness brings about will be peace;\nwhat righteousness yields will be enduring quiet and security."
+    },
+    {
+     "v": 18,
+     "text": "My people will live in a place of peace,\nin secure dwellings and quiet places to rest."
+    },
+    {
+     "v": 19,
+     "text": "Hail will fall as the forest comes down,\nand the city will be brought very low.{d}"
+    },
+    {
+     "v": 20,
+     "text": "How fortunate you are, sowing by every stream\nand letting the ox and donkey roam free."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "32:11",
+     "text": "The Hebrew calls for stripping and girding the waist. It does not identify the material of the covering."
+    },
+    {
+     "m": "b",
+     "ref": "32:12",
+     "text": "The Hebrew has “for/on breasts, mourning”; beating the breast expresses the likely gesture."
+    },
+    {
+     "m": "c",
+     "ref": "32:14",
+     "text": "The Hebrew names an ophel, an elevated or fortified mound, and a lookout or watchtower; the exact location is not specified."
+    },
+    {
+     "m": "d",
+     "ref": "32:19",
+     "text": "The Hebrew is compressed: “hail at the coming down of the forest”; it then repeats the language of lowering for the city. It does not identify either."
+    }
+   ],
+   "subheads": {
+    "1": "A King Who Rules Fairly",
+    "9": "Warning to Careless Women"
+   }
+  },
+  {
+   "n": 33,
+   "paras": [
+    1,
+    7,
+    10,
+    17
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Alas for you who plunder but have not been plundered,\nwho betray when no one has betrayed you!\nWhen you are done plundering, you will be plundered.\nWhen you finish betraying, others will betray you."
+    },
+    {
+     "v": 2,
+     "text": "Yahweh, be gracious to us. We have waited for you.\nBe their strength morning by morning,\nand be our salvation in a time of trouble.{a}"
+    },
+    {
+     "v": 3,
+     "text": "At the sound of upheaval nations flee;\nwhen you rise in majesty, peoples scatter."
+    },
+    {
+     "v": 4,
+     "text": "Your plunder is gathered as locusts gather a crop;\npeople swarm over it as locusts swarm.{b}"
+    },
+    {
+     "v": 5,
+     "text": "Yahweh stands exalted because he dwells on high;\nhe has filled Zion with justice and righteousness."
+    },
+    {
+     "v": 6,
+     "text": "There will be stability in your times,\na store of salvation, wisdom and knowledge.\nReverence for Yahweh is his treasure.{c}"
+    },
+    {
+     "v": 7,
+     "text": "Look! Their champions cry in the streets;\nthe envoys who came for peace weep bitterly.{d}"
+    },
+    {
+     "v": 8,
+     "text": "The highways lie desolate; travelers have stopped coming.\nHe has broken the covenant, rejected cities, and shown no regard for anyone.{e}"
+    },
+    {
+     "v": 9,
+     "text": "The land mourns and withers.\nLebanon is put to shame and wilts.\nSharon has become like the desert plain;\nBashan and Carmel shed their leaves."
+    },
+    {
+     "v": 10,
+     "text": "“Now I will rise,” Yahweh says.\n“Now I will lift myself up; now I will be exalted."
+    },
+    {
+     "v": 11,
+     "text": "You conceive dry grass and give birth to straw;\nyour breath is a fire that will consume you."
+    },
+    {
+     "v": 12,
+     "text": "Peoples will be burned like lime,\nset alight like thorns cut down."
+    },
+    {
+     "v": 13,
+     "text": "Hear what I have done, you who are far away!\nYou who are near, recognize my strength.”"
+    },
+    {
+     "v": 14,
+     "text": "Sinners in Zion are afraid; trembling has seized the godless.\n“Which of us can live with a consuming fire?\nWhich of us can live with flames that never die?”"
+    },
+    {
+     "v": 15,
+     "text": "The one who walks in righteousness and speaks honestly,\nwho refuses gains pressed out of others and shakes off a bribe,\nwho closes his ears to bloodshed and shuts his eyes to evil."
+    },
+    {
+     "v": 16,
+     "text": "That person will live on the heights, with rocky strongholds as a refuge.\nBread will be provided, and water will not fail."
+    },
+    {
+     "v": 17,
+     "text": "Your eyes will see a king in his beauty\nand look out on a land stretching far away."
+    },
+    {
+     "v": 18,
+     "text": "Your heart will think back on the terror:\n“Where is the one who counted? Where is the one who weighed?\nWhere is the one who counted the towers?”"
+    },
+    {
+     "v": 19,
+     "text": "You will no longer see that insolent people,\nwhose speech is too obscure to follow,\nwhose stammering language cannot be understood."
+    },
+    {
+     "v": 20,
+     "text": "Look at Zion, the city of our appointed festivals!\nYour eyes will see Jerusalem, a quiet home,\na tent that will not be carried away.\nIts stakes will never be pulled up, and none of its ropes will snap."
+    },
+    {
+     "v": 21,
+     "text": "There Yahweh in his majesty will be for us a place of wide rivers and streams.\nNo oar-driven ship will sail there; no mighty vessel will pass through."
+    },
+    {
+     "v": 22,
+     "text": "For Yahweh judges us, Yahweh sets our laws, Yahweh reigns as our king;\nhe will save us."
+    },
+    {
+     "v": 23,
+     "text": "Your ropes hang slack; they cannot hold their mast steady\nor spread the sail.{f}\nThen plentiful spoil will be shared out;\neven those who cannot walk well will take a share."
+    },
+    {
+     "v": 24,
+     "text": "No one who lives there will say, “I am sick.”\nThe people who live in that city will have their guilt lifted."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "33:2",
+     "text": "The WLC reads “their arm,” shifting between “us,” “their,” and “our.” The people meant by “their” are not specified."
+    },
+    {
+     "m": "b",
+     "ref": "33:4",
+     "text": "Two Hebrew locust terms are used; the precise kinds or life stages are uncertain."
+    },
+    {
+     "m": "c",
+     "ref": "33:6",
+     "text": "The Hebrew moves from “your times” to “his treasure”; it leaves the possessor unnamed."
+    },
+    {
+     "m": "d",
+     "ref": "33:7",
+     "text": "The first noun is rare. “Their champions” is a possible sense; the next line explicitly names messengers of peace."
+    },
+    {
+     "m": "e",
+     "ref": "33:8",
+     "text": "The WLC reads “cities”; some witnesses and translations instead read “witnesses.” The treaty breaker is unnamed here."
+    },
+    {
+     "m": "f",
+     "ref": "33:23",
+     "text": "The Hebrew abruptly addresses a feminine “you.” The mast and sail mark a ship image, but the verse does not expressly name its owner."
+    }
+   ],
+   "subheads": {
+    "1": "Yahweh Lifts Himself Up",
+    "7": "The Land Mourns",
+    "10": "Who Can Live with the Fire?",
+    "17": "The King in His Beauty"
+   }
+  },
+  {
+   "n": 34,
+   "paras": [
+    1
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Come near, nations, and hear; pay attention, peoples.\nLet the earth hear, and all it holds;\nthe world, and everything it brings forth."
+    },
+    {
+     "v": 2,
+     "text": "For Yahweh is angry with every nation, furious with all their armies.\nHe has devoted them to destruction, handed them over to slaughter."
+    },
+    {
+     "v": 3,
+     "text": "Their dead will be cast out and a stench will rise from their bodies;\nthe mountains will melt with their blood."
+    },
+    {
+     "v": 4,
+     "text": "The whole host of heaven will dissolve, and the heavens will roll up like a scroll.\nAll their host will wither like a leaf on a vine\nor something shriveled on a fig tree.{a}"
+    },
+    {
+     "v": 5,
+     "text": "“For my sword has drunk its fill in heaven.\nLook, it descends in judgment upon Edom,\nupon the people I have devoted to destruction.”{b}"
+    },
+    {
+     "v": 6,
+     "text": "Yahweh’s sword is filled with blood and coated with fat:\nthe blood of lambs and male goats, the fat from rams’ kidneys.\nFor Yahweh has a sacrifice at Bozrah, a great slaughter in the land of Edom."
+    },
+    {
+     "v": 7,
+     "text": "Wild oxen will fall with them, young bulls with mighty bulls.\nTheir land will drink its fill of blood, and their soil will be rich with fat."
+    },
+    {
+     "v": 8,
+     "text": "For Yahweh has a day of vengeance,\na year of repayment for Zion’s cause."
+    },
+    {
+     "v": 9,
+     "text": "Edom’s streams will turn to pitch, its dust to sulfur,\nand its land to burning pitch."
+    },
+    {
+     "v": 10,
+     "text": "Night and day it will not go out; its smoke will rise forever.\nGeneration after generation it will lie in ruins;\nno one will ever cross it again."
+    },
+    {
+     "v": 11,
+     "text": "Pelican and hedgehog will take it over; owl and raven will live there.\nHe will stretch over it the measuring line of desolation\nand the stones of emptiness.{c}"
+    },
+    {
+     "v": 12,
+     "text": "As for its nobles, no kingdom will be proclaimed there,\nand all its officials will come to nothing.{d}"
+    },
+    {
+     "v": 13,
+     "text": "Thorns will overrun its palaces; nettles and thistles will fill its forts.\nIt will become a home for jackals, a haunt for ostriches."
+    },
+    {
+     "v": 14,
+     "text": "Desert creatures will meet with howling animals; wild goats will call to one another.\nThere Lilith will settle down and find a resting place.{e}"
+    },
+    {
+     "v": 15,
+     "text": "There the arrow snake will nest, lay eggs, hatch them\nand gather its young in its shade.\nThere too the kites will gather, each with its mate.{f}"
+    },
+    {
+     "v": 16,
+     "text": "Search Yahweh’s scroll and read: not one of these is missing;\nnone lacks its mate.\nFor my mouth has given the command, and his breath has gathered them.{g}"
+    },
+    {
+     "v": 17,
+     "text": "He cast the lot for them and measured out their shares with his own hand.\nThey will hold it forever; generation after generation will live there."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "34:4",
+     "text": "“Host of heaven” denotes the celestial company here. The last fig-tree image does not expressly state what falls or shrivels."
+    },
+    {
+     "m": "b",
+     "ref": "34:5",
+     "text": "The first-person sword belongs to the divine speaker, as the following verse makes explicit."
+    },
+    {
+     "m": "c",
+     "ref": "34:11",
+     "text": "The first three creature names are uncertain; pelican, hedgehog and owl are possible identifications. The words for desolation and emptiness recur together in Genesis 1:2."
+    },
+    {
+     "m": "d",
+     "ref": "34:12",
+     "text": "The line naming nobles and a kingdom is compressed; neither any individual nor the ones doing the proclaiming are identified."
+    },
+    {
+     "m": "e",
+     "ref": "34:14",
+     "text": "The named night creature is left as Lilith; its precise nature is not specified. The Hebrew word rendered wild goat can also denote a goat-like being."
+    },
+    {
+     "m": "f",
+     "ref": "34:15",
+     "text": "The first creature name occurs only here in the Hebrew Bible; an egg-laying snake is possible but uncertain. The second is a bird of prey."
+    },
+    {
+     "m": "g",
+     "ref": "34:16",
+     "text": "The WLC shifts from first person “my mouth” to third person “his breath.” The shift is kept rather than harmonized."
+    }
+   ],
+   "subheads": {
+    "1": "Judgment on the Nations and Edom"
+   }
+  },
+  {
+   "n": 35,
+   "paras": [
+    1,
+    3
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Let the wilderness and dry ground be glad;\nlet the desert plain rejoice and bloom like a crocus.{a}"
+    },
+    {
+     "v": 2,
+     "text": "Let it burst into bloom, rejoice and sing.\nThe glory of Lebanon is given to it, the splendor of Carmel and Sharon.\nThey will see Yahweh’s glory, the splendor of our God."
+    },
+    {
+     "v": 3,
+     "text": "Strengthen hands that hang limp,\nsteady knees that buckle."
+    },
+    {
+     "v": 4,
+     "text": "Tell those whose hearts race, “Be strong. Do not be afraid.\nLook, your God is coming with vengeance, with God’s repayment.\nHe himself will come and save you.”"
+    },
+    {
+     "v": 5,
+     "text": "Then blind eyes will open\nand deaf ears will be unstopped."
+    },
+    {
+     "v": 6,
+     "text": "Then the one who cannot walk will leap like a deer,\nand a tongue that could not speak will sing.\nFor waters will burst out in the wilderness,\nand streams in the desert plain."
+    },
+    {
+     "v": 7,
+     "text": "Scorching ground will become a pool and thirsty ground a spring.\nWhere jackals once lay, reeds and papyrus will grow in place of grass.{b}"
+    },
+    {
+     "v": 8,
+     "text": "A highway will be there, a road called the Holy Way.\nNo unclean person will pass along it; it will be for those who walk the way.\nEven fools will not lose their way.{c}"
+    },
+    {
+     "v": 9,
+     "text": "No lion will be there, no fierce beast will go up on it.\nNone will be found there, but the redeemed will walk there."
+    },
+    {
+     "v": 10,
+     "text": "Those Yahweh has ransomed will come back.\nThey will enter Zion singing, with everlasting joy upon their heads.\nGladness and joy will overtake them;\ngrief and sighing will flee."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "35:1",
+     "text": "The flower name is uncertain; crocus is a possible identification."
+    },
+    {
+     "m": "b",
+     "ref": "35:7",
+     "text": "The opening Hebrew term can describe scorching ground or a shimmering mirage. The vegetation clause is compressed and can be read as grass giving way to reeds and papyrus."
+    },
+    {
+     "m": "c",
+     "ref": "35:8",
+     "text": "The middle Hebrew clauses are difficult. The last clause can mean that even fools will not go astray, or that fools will not stray onto the road."
+    }
+   ],
+   "subheads": {
+    "1": "The Desert Blooms",
+    "3": "Yahweh Will Come and Save"
+   }
+  }
+ ]
+}
