@@ -1,0 +1,730 @@
+{
+ "id": "isaiah",
+ "name": "Isaiah",
+ "division": "Old Testament",
+ "sourceNote": "Isaiah reader 61–66: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. The 102 WLC source records map to 103 stable reader verses. The first part of WLC 63:19 stays at reader 63:19; the final plea after the OSIS KJV:Isa.64.1 marker is reader 64:1, and WLC 64:1–11 maps to reader 64:2–12. All other verses map directly. Existing editorial headings remain separate from numbered source verse text. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "61:1–11",
+    "reader": "61:1–11",
+    "verseOffset": 0
+   },
+   {
+    "source": "62:1–12",
+    "reader": "62:1–12",
+    "verseOffset": 0
+   },
+   {
+    "source": "63:1–18",
+    "reader": "63:1–18",
+    "verseOffset": 0
+   },
+   {
+    "source": "63:19",
+    "reader": "63:19",
+    "verseOffset": 0,
+    "sourceSegment": "1 of 2; first two clauses through the phrase ‘on whom your name was never called’"
+   },
+   {
+    "source": "63:19",
+    "reader": "64:1",
+    "verseOffset": -18,
+    "sourceSegment": "2 of 2; from Hebrew לוּא, ‘if only,’ after the OSIS KJV:Isa.64.1 marker"
+   },
+   {
+    "source": "64:1–11",
+    "reader": "64:2–12",
+    "verseOffset": 1
+   },
+   {
+    "source": "65:1–25",
+    "reader": "65:1–25",
+    "verseOffset": 0
+   },
+   {
+    "source": "66:1–24",
+    "reader": "66:1–24",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 61,
+   "paras": [
+    1,
+    4,
+    8,
+    10
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "The spirit of the Lord Yahweh is upon me, because Yahweh has anointed me\nto bring good news to the lowly. He sent me to bind up broken hearts,\nto proclaim freedom for captives and release for those in chains,{a}"
+    },
+    {
+     "v": 2,
+     "text": "to proclaim a year of favor from Yahweh and a day of vengeance from our God,\nto comfort all who mourn,"
+    },
+    {
+     "v": 3,
+     "text": "to provide for those who mourn in Zion,\ngiving them a splendid headdress in place of ashes, oil of joy in place of mourning,\na mantle of praise in place of a despondent spirit.\nThey will be called oaks of righteousness, planted by Yahweh to display his glory.{b}"
+    },
+    {
+     "v": 4,
+     "text": "They will rebuild ancient ruins and raise up what was devastated long ago.\nThey will restore ruined cities, places desolate for generation after generation."
+    },
+    {
+     "v": 5,
+     "text": "Strangers will stand and tend your flocks;\nforeigners will work your fields and vineyards."
+    },
+    {
+     "v": 6,
+     "text": "You yourselves will be called priests of Yahweh and named ministers of our God.\nYou will feed on the wealth of nations and boast in their splendor.{c}"
+    },
+    {
+     "v": 7,
+     "text": "In place of your shame, a double share; in place of disgrace, they will shout for joy over their portion.\nIn their own land they will inherit twice as much. Lasting joy will be theirs."
+    },
+    {
+     "v": 8,
+     "text": "“For I, Yahweh, love justice and hate robbery in a burnt offering.\nI will give them their recompense faithfully and make a lasting covenant with them.{d}"
+    },
+    {
+     "v": 9,
+     "text": "Their offspring will be known among the nations, their descendants among the peoples.\nAll who see them will recognize them as offspring blessed by Yahweh.”"
+    },
+    {
+     "v": 10,
+     "text": "I will rejoice greatly in Yahweh; my whole being will exult in my God.\nHe has clothed me with garments of salvation and wrapped me in a robe of righteousness,\nas a bridegroom puts on a fine headdress and a bride adorns herself with jewels.{e}"
+    },
+    {
+     "v": 11,
+     "text": "As the ground brings forth its shoots and a garden makes what is sown spring up,\nso the Lord Yahweh will make righteousness and praise spring up before all the nations."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "61:1",
+     "text": "The Hebrew expression for opening or release is rare and describes what is proclaimed to prisoners; the Hebrew does not explicitly name blind eyes in this line."
+    },
+    {
+     "m": "b",
+     "ref": "61:3",
+     "text": "The Hebrew has a sound play between the splendid headdress (pe’er) and ashes (’efer). The exchange is kept without forcing an English rhyme."
+    },
+    {
+     "m": "c",
+     "ref": "61:6",
+     "text": "The final verb is rare; it can refer to boasting in the nations’ splendor or assuming that splendor."
+    },
+    {
+     "m": "d",
+     "ref": "61:8",
+     "text": "The WLC points the word as ‘burnt offering’; the same consonants can be pointed to mean wrongdoing. The rendering follows the WLC pointing."
+    },
+    {
+     "m": "e",
+     "ref": "61:10",
+     "text": "The Hebrew describes a bridegroom wearing a splendid headdress in language that evokes a priest’s dress."
+    }
+   ],
+   "subheads": {
+    "1": "Good News for the Poor",
+    "4": "Ruins Rebuilt",
+    "8": "A Lasting Promise",
+    "10": "Dressed for a Wedding"
+   }
+  },
+  {
+   "n": 62,
+   "paras": [
+    1,
+    6,
+    10
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "For Zion’s sake I will not stay silent; for Jerusalem’s sake I will not keep still,\nuntil her vindication shines like daylight and her salvation burns like a torch."
+    },
+    {
+     "v": 2,
+     "text": "Nations will see your vindication; every king will see your glory.\nYou will be called by a new name that Yahweh’s own mouth will give you."
+    },
+    {
+     "v": 3,
+     "text": "You will be a magnificent crown in Yahweh’s hand, a royal turban in the palm of your God."
+    },
+    {
+     "v": 4,
+     "text": "No one will call you Forsaken anymore or call your land Desolate.\nYou will be called My Delight Is in Her, and your land Married.\nFor Yahweh delights in you, and your land will be married.{a}"
+    },
+    {
+     "v": 5,
+     "text": "For as a young man marries a young woman, your sons will marry you.\nAs a bridegroom rejoices over his bride, your God will rejoice over you.{b}"
+    },
+    {
+     "v": 6,
+     "text": "On your walls, Jerusalem, I have stationed watchmen. All day and all night, they will never be silent.\nYou who remind Yahweh, take no rest"
+    },
+    {
+     "v": 7,
+     "text": "and grant him no rest until he establishes Jerusalem\nand makes her the praise of the earth."
+    },
+    {
+     "v": 8,
+     "text": "Yahweh has sworn by his right hand and mighty arm:\n“I will never again give your grain to your enemies for food,\nand foreigners will not drink the new wine for which you labored."
+    },
+    {
+     "v": 9,
+     "text": "Those who harvest the grain will eat it and praise Yahweh;\nthose who gather the grapes will drink the wine in my holy courts.”"
+    },
+    {
+     "v": 10,
+     "text": "Go through, go through the gates! Clear the people’s road.\nBuild up, build up the highway! Clear away its stones.\nRaise a banner over the peoples."
+    },
+    {
+     "v": 11,
+     "text": "Look! Yahweh has sent word to the end of the earth:\n“Tell Daughter Zion, ‘Look, your salvation is coming!\nLook, his reward is with him, his recompense in front of him.’”{c}"
+    },
+    {
+     "v": 12,
+     "text": "They will be called the Holy People, Yahweh’s Redeemed.\nYou will be called Sought Out, a City Not Forsaken."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "62:4",
+     "text": "The Hebrew names are Hephzibah (‘my delight is in her’) and Beulah (‘married’). Their meanings do the work of the contrast in the poem."
+    },
+    {
+     "m": "b",
+     "ref": "62:5",
+     "text": "The WLC points the word as ‘your sons.’ Another vocalization yields ‘your builders.’ The marital metaphor addresses Zion as the city inhabited and restored by her people."
+    },
+    {
+     "m": "c",
+     "ref": "62:11",
+     "text": "The Hebrew first says ‘your salvation’ and then describes its arrival with masculine pronouns. Verse 11 echoes the reward and recompense language of 40:10."
+    }
+   ],
+   "subheads": {
+    "1": "I Will Not Be Quiet",
+    "6": "Watchmen on the Walls",
+    "10": "Your Savior Comes"
+   }
+  },
+  {
+   "n": 63,
+   "paras": [
+    1,
+    7,
+    11,
+    15
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Who is this coming from Edom, from Bozrah in deep-red garments,\nmagnificent in his clothing, striding in the greatness of his strength?\n“It is I, speaking in righteousness, mighty to save.”"
+    },
+    {
+     "v": 2,
+     "text": "Why is your clothing red, your garments like those of someone treading grapes in a winepress?"
+    },
+    {
+     "v": 3,
+     "text": "“I trod the winepress alone; no one from the peoples was with me.\nI trod them in my anger and trampled them in my wrath.\nTheir lifeblood splashed on my garments and stained all my clothes.{a}"
+    },
+    {
+     "v": 4,
+     "text": "For a day of vengeance was in my heart, and my year of redemption had come."
+    },
+    {
+     "v": 5,
+     "text": "I looked, but there was no helper. I was astonished, but there was no one to support me.\nSo my own arm brought me victory, and my wrath kept me going."
+    },
+    {
+     "v": 6,
+     "text": "I trampled peoples in my anger and made them drunk with my wrath;\nI brought their lifeblood down to the earth.”"
+    },
+    {
+     "v": 7,
+     "text": "I will recount Yahweh’s acts of faithful love, the deeds for which Yahweh is praised,\nfor everything Yahweh has given us and the great goodness he showed the house of Israel,\nin keeping with his compassion and the abundance of his faithful love."
+    },
+    {
+     "v": 8,
+     "text": "He said, “Surely they are my people, children who will not deal falsely.”\nAnd he became their savior."
+    },
+    {
+     "v": 9,
+     "text": "In all their distress he shared their distress, and the messenger of his presence rescued them.\nIn his love and mercy he redeemed them;\nhe lifted them up and carried them all the days of old.{b}"
+    },
+    {
+     "v": 10,
+     "text": "But they rebelled and grieved his holy spirit.\nSo he turned against them as an enemy and fought them himself."
+    },
+    {
+     "v": 11,
+     "text": "Then his people remembered the days of old, the days of Moses.\nWhere is the one who brought them up from the sea with the shepherds of his flock?\nWhere is the one who put his holy spirit in their midst,{c}"
+    },
+    {
+     "v": 12,
+     "text": "who sent his glorious arm at Moses’ right hand,\nwho split the waters before them to make himself an enduring name,"
+    },
+    {
+     "v": 13,
+     "text": "who led them through the depths?\nLike a horse in open country, they did not stumble."
+    },
+    {
+     "v": 14,
+     "text": "Like cattle going down into a valley, Yahweh’s spirit gave them rest.\nSo you led your people, to make yourself a glorious name."
+    },
+    {
+     "v": 15,
+     "text": "Look down from heaven, from your holy and glorious dwelling, and see!\nWhere are your zeal and mighty deeds?\nYour deep yearning and compassion are held back from me."
+    },
+    {
+     "v": 16,
+     "text": "Surely you are our father, though Abraham does not know us and Israel does not recognize us.\nYou, Yahweh, are our father; Our Redeemer from Long Ago is your name."
+    },
+    {
+     "v": 17,
+     "text": "Why, Yahweh, do you make us wander from your ways and harden our hearts against fearing you?\nReturn for your servants’ sake, for the tribes that are your inheritance."
+    },
+    {
+     "v": 18,
+     "text": "For only a little while your holy people held it;\nour foes trampled your sanctuary.{d}"
+    },
+    {
+     "v": 19,
+     "text": "We have become like those you never ruled,\nlike people on whom your name was never called."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "63:3",
+     "text": "The Hebrew image continues the winepress comparison. ‘Lifeblood’ represents a word for their life-fluid or juice in this context."
+    },
+    {
+     "m": "b",
+     "ref": "63:9",
+     "text": "The WLC’s traditional reading is ‘distress to him,’ while the consonants as written can give ‘no distress’ or ‘not an adversary.’ ‘Messenger of his presence’ literally refers to the messenger of his face."
+    },
+    {
+     "m": "c",
+     "ref": "63:11",
+     "text": "The Hebrew has a singular verb of remembering and places ‘Moses’ and ‘his people’ close together without an explicit subject marker. The English takes the people collectively as those who remember."
+    },
+    {
+     "m": "d",
+     "ref": "63:18",
+     "text": "The object of taking possession is not expressed here. The following line names the sanctuary."
+    }
+   ],
+   "subheads": {
+    "1": "The Warrior from Edom",
+    "7": "Remembering Yahweh’s Love",
+    "11": "Where Is the One Who Led Us?",
+    "15": "You Are Our Father"
+   }
+  },
+  {
+   "n": 64,
+   "paras": [
+    1,
+    8
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "If only you would tear the heavens open and come down,\nso the mountains would melt before you!{a}"
+    },
+    {
+     "v": 2,
+     "text": "As fire catches in brushwood and fire makes water boil,\nmake your name known to your adversaries, so nations tremble before you."
+    },
+    {
+     "v": 3,
+     "text": "When you did things that filled us with awe, things we did not expect,\nyou came down; the mountains melted before you."
+    },
+    {
+     "v": 4,
+     "text": "From of old no one has heard, no ear has taken in,\nno eye has seen a God besides you, who works for those who wait for him."
+    },
+    {
+     "v": 5,
+     "text": "You meet the one who rejoices and does what is right; in your ways they remember you.\nLook, you were angry, and we sinned.\nWe have long been in them; can we be saved?{b}"
+    },
+    {
+     "v": 6,
+     "text": "We have all become like someone unclean, and all our righteous acts like a bloodstained cloth.\nWe all wither like a leaf, and our wrongdoing carries us off like the wind.{c}"
+    },
+    {
+     "v": 7,
+     "text": "No one calls on your name or rouses himself to take hold of you.\nYou have hidden your face from us and let us melt away in the grip of our guilt."
+    },
+    {
+     "v": 8,
+     "text": "Yet you, Yahweh, are our father.\nWe are the clay and you are our potter; all of us are the work of your hand."
+    },
+    {
+     "v": 9,
+     "text": "Do not be so angry, Yahweh, and do not remember our guilt forever.\nLook, please: we are all your people."
+    },
+    {
+     "v": 10,
+     "text": "Your holy cities have become wilderness. Zion has become wilderness, Jerusalem a desolation."
+    },
+    {
+     "v": 11,
+     "text": "Our holy and splendid house, where our ancestors praised you, has burned in the fire,\nand everything we treasured has been laid waste."
+    },
+    {
+     "v": 12,
+     "text": "After all this, will you hold back, Yahweh?\nWill you stay silent and let us be afflicted beyond measure?"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "64:1",
+     "text": "This opening plea is the second part of WLC 63:19, from the Hebrew ‘if only.’ The stable reader follows the chapter split identified in the OSIS alias. The rest of reader chapter 64 is one verse later than its WLC numbering."
+    },
+    {
+     "m": "b",
+     "ref": "64:5",
+     "text": "The Hebrew closes with the difficult ‘in them forever, and shall we be saved?’ The referent of ‘in them’ and the tone of the last clause are uncertain."
+    },
+    {
+     "m": "c",
+     "ref": "64:6",
+     "text": "The Hebrew comparison is a garment made ritually unclean by menstrual blood."
+    }
+   ],
+   "subheads": {
+    "1": "Tear Open the Sky",
+    "8": "We Are the Clay"
+   }
+  },
+  {
+   "n": 65,
+   "paras": [
+    1,
+    8,
+    11,
+    17
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "“I let myself be consulted by people who did not ask; I let myself be found by people who did not seek me.\nI said, ‘Here I am, here I am,’ to a nation that did not call on my name.{a}"
+    },
+    {
+     "v": 2,
+     "text": "All day long I held out my hands to a rebellious people,\nwho walk on a path that is not good, following their own plans,"
+    },
+    {
+     "v": 3,
+     "text": "a people who provoke me to my face continually,\nsacrificing in gardens and burning incense on bricks,"
+    },
+    {
+     "v": 4,
+     "text": "who sit among graves and spend the night in hidden places,\neat pig’s flesh, and keep broth made from unclean things in their pots,{b}"
+    },
+    {
+     "v": 5,
+     "text": "who say, ‘Stay where you are! Don’t come near me, for I am too holy for you.’\nThese people are smoke in my nostrils, a fire burning all day."
+    },
+    {
+     "v": 6,
+     "text": "Look, it stands written before me. I will not stay silent without repaying them.\nI will repay into their laps"
+    },
+    {
+     "v": 7,
+     "text": "your wrongs and those of your ancestors together,” declares Yahweh.\n“They burned incense on the mountains and insulted me on the hills,\nso I will measure their former deeds back into their laps.”"
+    },
+    {
+     "v": 8,
+     "text": "This is what Yahweh says:\n“As when juice is found in a bunch of grapes and someone says,\n‘Don’t destroy it, for there is a blessing in it,’\nso I will act for my servants’ sake and not destroy them all."
+    },
+    {
+     "v": 9,
+     "text": "I will bring offspring out of Jacob, and from Judah someone to inherit my mountains.\nMy chosen ones will inherit the land; my servants will live there."
+    },
+    {
+     "v": 10,
+     "text": "Sharon will become pasture for flocks and the Valley of Achor a resting place for cattle,\nfor my people who seek me."
+    },
+    {
+     "v": 11,
+     "text": "But you who forsake Yahweh and forget my holy mountain,\nwho lay a table for Gad and fill bowls with mixed wine for Meni,{c}"
+    },
+    {
+     "v": 12,
+     "text": "I will allot you to the sword, and you will all bow down to be slaughtered.\nI called, but you did not answer; I spoke, but you did not listen.\nYou did evil in my sight. You chose what did not please me.”"
+    },
+    {
+     "v": 13,
+     "text": "So this is what the Lord Yahweh says:\n“Look, my servants will eat, but you will go hungry.\nLook, my servants will drink, but you will go thirsty.\nLook, my servants will rejoice, but you will be ashamed."
+    },
+    {
+     "v": 14,
+     "text": "Look, my servants will sing for gladness of heart,\nbut you will cry out in pain of heart and howl with a broken spirit."
+    },
+    {
+     "v": 15,
+     "text": "You will leave your name as a curse for my chosen ones:\n‘May the Lord Yahweh put you to death.’\nBut he will call his servants by another name.{d}"
+    },
+    {
+     "v": 16,
+     "text": "Then whoever invokes a blessing in the land will do so by the God of Amen,\nand whoever swears an oath in the land will swear by the God of Amen.\nFor the former troubles are forgotten, hidden from my eyes.{e}"
+    },
+    {
+     "v": 17,
+     "text": "Look, I am creating new heavens and a new earth.\nFormer things will not be remembered or come back to mind."
+    },
+    {
+     "v": 18,
+     "text": "Instead, rejoice and delight forever in what I am creating.\nLook, I create Jerusalem as a delight and her people as a joy."
+    },
+    {
+     "v": 19,
+     "text": "I will rejoice in Jerusalem and delight in my people.\nThe sound of weeping and cries of distress will be heard there no more."
+    },
+    {
+     "v": 20,
+     "text": "Never again will there be an infant who lives but a few days,\nor an elder who does not live out his days.\nSomeone who dies at a hundred will be counted young;\nthe sinner at a hundred will be cursed.{f}"
+    },
+    {
+     "v": 21,
+     "text": "They will build homes and live in them, plant vineyards and eat their fruit."
+    },
+    {
+     "v": 22,
+     "text": "They will not build for someone else to live there, or plant for someone else to eat.\nMy people’s days will be like the days of a tree,\nand my chosen ones will long enjoy the work of their own hands."
+    },
+    {
+     "v": 23,
+     "text": "They will not toil for nothing or bear children for calamity.\nThey are the offspring of those Yahweh has blessed, and their descendants will be with them."
+    },
+    {
+     "v": 24,
+     "text": "Before they call, I will answer; while they are still speaking, I will hear."
+    },
+    {
+     "v": 25,
+     "text": "Wolf and lamb will graze together, and the lion will eat straw like the ox.\nAs for the serpent, dust will be its food.\nThey will not harm or destroy anywhere on my holy mountain,” says Yahweh."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "65:1",
+     "text": "The passive forms can be rendered ‘I was consulted/found’ or ‘I was available to be consulted/found.’ The last clause also has an ambiguity between calling upon the name and being called by it."
+    },
+    {
+     "m": "b",
+     "ref": "65:4",
+     "text": "The WLC’s reading tradition gives ‘broth’; the written word can suggest pieces or fragments. The text sets these foods beside the activities in graves and hidden places."
+    },
+    {
+     "m": "c",
+     "ref": "65:11",
+     "text": "Gad and Meni are names associated with Fortune and Destiny. The Hebrew ‘I will allot you’ in verse 12 plays on Meni’s name."
+    },
+    {
+     "m": "d",
+     "ref": "65:15",
+     "text": "The Hebrew switches from a plural ‘your name’ to a singular ‘you’ in the death clause; the shift fits its use as a formula of cursing. The verse does not supply the servants’ new name."
+    },
+    {
+     "m": "e",
+     "ref": "65:16",
+     "text": "The Hebrew calls him ‘God of Amen,’ expressing truth, firmness or faithfulness. The same expression occurs twice."
+    },
+    {
+     "m": "f",
+     "ref": "65:20",
+     "text": "The Hebrew uses the ordinary word for ‘sinner.’ Some interpret it in the more literal sense of missing a mark, here falling short of a hundred. The main verse follows the customary sense."
+    }
+   ],
+   "subheads": {
+    "1": "A People Who Did Not Ask",
+    "8": "A Few Grapes Saved",
+    "11": "Servants and Rebels",
+    "17": "New Heavens and a New Earth"
+   }
+  },
+  {
+   "n": 66,
+   "paras": [
+    1,
+    3,
+    5,
+    7,
+    10,
+    15,
+    17,
+    18,
+    22,
+    24
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "This is what Yahweh says:\n“Heaven is my throne, and earth is my footstool.\nWhat house could you build for me? Where could my resting place be?"
+    },
+    {
+     "v": 2,
+     "text": "My hand made all these things, and so all these things came into being,” declares Yahweh.\n“But this is the one I will look upon: the poor and broken in spirit, who trembles at my word."
+    },
+    {
+     "v": 3,
+     "text": "One who slaughters an ox is like one who kills a person;\none who sacrifices a lamb, like one who breaks a dog’s neck;\none who brings a grain offering, like one who brings pig’s blood;\none who burns frankincense as a memorial, like one who blesses a false god.\nThey chose their own ways, and their hearts delight in their detestable things.{a}"
+    },
+    {
+     "v": 4,
+     "text": "I too will choose harsh treatment for them and bring on them what they dread.\nI called and no one answered; I spoke and they did not listen.\nThey did evil in my sight and chose what did not please me.”"
+    },
+    {
+     "v": 5,
+     "text": "Hear Yahweh’s word, you who tremble at it.\nYour own kin who hate you and drive you out for my name’s sake have said,\n“Let Yahweh be glorified, so we can see you rejoice.”\nBut they will be put to shame."
+    },
+    {
+     "v": 6,
+     "text": "A roar from the city! A voice from the temple!\nYahweh’s voice, repaying his enemies what they have earned."
+    },
+    {
+     "v": 7,
+     "text": "Before she went into labor, she gave birth;\nbefore the pains came, she delivered a boy."
+    },
+    {
+     "v": 8,
+     "text": "Who has heard of such a thing? Who has seen anything like it?\nCan a country be brought to birth in a day? Can a nation be born all at once?\nYet Zion went into labor and gave birth to her children."
+    },
+    {
+     "v": 9,
+     "text": "“Would I bring her to the point of birth and not bring the child out?” says Yahweh.\n“Would I, who bring forth children, close the womb?” says your God."
+    },
+    {
+     "v": 10,
+     "text": "Rejoice with Jerusalem and be glad for her, all who love her!\nSing out in joy with her, all who have mourned for her,"
+    },
+    {
+     "v": 11,
+     "text": "so you may nurse and be satisfied at her comforting breast,\nso you may drink deeply and delight in her abundant glory.{b}"
+    },
+    {
+     "v": 12,
+     "text": "For this is what Yahweh says:\n“Look, I will spread peace over her like a river, and the glory of the nations like a river in flood.\nYou will nurse, be carried on the hip and be bounced on the knees."
+    },
+    {
+     "v": 13,
+     "text": "Like someone comforted by their mother, so I will comfort you.\nIn Jerusalem you will find comfort.”"
+    },
+    {
+     "v": 14,
+     "text": "You will see, and your hearts will rejoice. Your bones will sprout like grass.\nYahweh’s hand will become known to his servants, and his fury to his enemies."
+    },
+    {
+     "v": 15,
+     "text": "Look! Yahweh is coming in fire and his chariots like a whirlwind,\nto bring back his fierce anger and his rebuke in flames of fire."
+    },
+    {
+     "v": 16,
+     "text": "For Yahweh will enter into judgment with all humanity by fire and by his sword;\nmany will be killed by Yahweh."
+    },
+    {
+     "v": 17,
+     "text": "“Those who set themselves apart and purify themselves for the gardens,\nfollowing the one in the middle, eating pig’s flesh, unclean things and mice,\nwill all come to an end together,” declares Yahweh.{c}"
+    },
+    {
+     "v": 18,
+     "text": "“As for me—their deeds and their plans! The time is coming to gather all nations and languages;\nthey will come and see my glory.{d}"
+    },
+    {
+     "v": 19,
+     "text": "I will set a sign among them and send survivors from them to the nations:\nTarshish, Pul and Lud, the bowmen, Tubal and Javan, the far coastlands\nthat have not heard of me or seen my glory.\nThey will declare my glory among the nations.{e}"
+    },
+    {
+     "v": 20,
+     "text": "They will bring all your kin from the nations as an offering to Yahweh,\non horses, in chariots, in litters, on mules and on carriages,\nto Jerusalem my holy mountain,” says Yahweh,\n“as the Israelites bring an offering in a clean vessel to Yahweh’s house.{f}"
+    },
+    {
+     "v": 21,
+     "text": "From among them I will also take some to be priests and Levites,” says Yahweh.{g}"
+    },
+    {
+     "v": 22,
+     "text": "“For as the new heavens and the new earth I am making will stand before me,” declares Yahweh,\n“so your offspring and your name will stand."
+    },
+    {
+     "v": 23,
+     "text": "From new moon to new moon and Sabbath to Sabbath,\nall humanity will come to bow down before me,” says Yahweh."
+    },
+    {
+     "v": 24,
+     "text": "They will go out and see the bodies of those who rebelled against me.\nTheir worm will not die and their fire will not go out;\nthey will be a horror to all humanity.{h}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "66:3",
+     "text": "The Hebrew places each act beside its counterpart without an explicit comparative word. The rendering understands the four lines as condemnatory comparisons, not new ritual instructions."
+    },
+    {
+     "m": "b",
+     "ref": "66:11",
+     "text": "The final word for the abundance the nursing figure supplies is rare. The parallel with a comforting breast guides the reading."
+    },
+    {
+     "m": "c",
+     "ref": "66:17",
+     "text": "The WLC has a written/read gender difference in ‘one in the middle.’ The verse does not identify the person or thing being followed."
+    },
+    {
+     "m": "d",
+     "ref": "66:18",
+     "text": "The opening Hebrew is a fragment: ‘And I, their deeds and their plans,’ followed by a feminine verb ‘is coming.’ No verb explaining Yahweh’s relation to their deeds appears in the first fragment."
+    },
+    {
+     "m": "e",
+     "ref": "66:19",
+     "text": "The WLC names Pul, not Put. The phrase ‘drawers of the bow’ follows Lud, though its precise scope is open. Javan and the far coastlands are also named separately."
+    },
+    {
+     "m": "f",
+     "ref": "66:20",
+     "text": "Two of the Hebrew terms for transport are rare; litters and carriages are possible identifications. The source lists five forms of transport."
+    },
+    {
+     "m": "g",
+     "ref": "66:21",
+     "text": "The Hebrew does not explicitly identify which group is meant by ‘from among them.’"
+    },
+    {
+     "m": "h",
+     "ref": "66:24",
+     "text": "The numbered final verse is retained in full. Some reading traditions repeat the prior verse afterward; the WLC does not number that repetition as a new verse."
+    }
+   ],
+   "subheads": {
+    "1": "Heaven Is My Throne",
+    "3": "Empty Worship",
+    "5": "A Nation Born in a Day",
+    "10": "Comfort Like a Mother’s",
+    "15": "Fire and Judgment",
+    "17": "Rebels Come to an End",
+    "18": "All Nations See My Glory",
+    "22": "New Heavens, New Earth"
+   }
+  }
+ ]
+}
