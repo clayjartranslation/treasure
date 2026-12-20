@@ -1,0 +1,829 @@
+{
+  "id": "jeremiah",
+  "name": "Jeremiah",
+  "division": "Old Testament",
+  "sourceNote": "Jeremiah reader 6–10: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Jer.xml. Raw SHA-256 0b54894a01c30c0d88b56c5e4fd6432688ef234e50227959cccb8c0a9209d762; Git blob aef38ee68cc7ad5cd5c6c6a956e7b4aa7d174775. The 137 numbered WLC source records correspond one-to-one with 137 stable reader IDs. WLC 8:23 maps to reader 9:1, and WLC 9:1–25 to reader 9:2–26, as indicated by OSIS English-numbering notes; all other records are direct. Reader 10:11 is Aramaic; surrounding text is Hebrew. Existing editorial headings remain separate from source verse text. © 2026 Jose Santiago. All rights reserved.",
+  "sourceVerseMap": {
+    "basis": "WLC (Open Scriptures OSIS)",
+    "ranges": [
+      {
+        "source": "6:1–30",
+        "reader": "6:1–30",
+        "verseOffset": 0
+      },
+      {
+        "source": "7:1–34",
+        "reader": "7:1–34",
+        "verseOffset": 0
+      },
+      {
+        "source": "8:1–22",
+        "reader": "8:1–22",
+        "verseOffset": 0
+      },
+      {
+        "source": "8:23",
+        "reader": "9:1",
+        "verseOffset": -22
+      },
+      {
+        "source": "9:1–25",
+        "reader": "9:2–26",
+        "verseOffset": 1
+      },
+      {
+        "source": "10:1–25",
+        "reader": "10:1–25",
+        "verseOffset": 0
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "n": 6,
+      "paras": [
+        1,
+        6,
+        9,
+        10,
+        16,
+        22,
+        27
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Flee for safety from Jerusalem, people of Benjamin!\nBlow a horn in Tekoa; raise a signal over Beth-haccherem.\nDisaster is looking down from the north, a great collapse."
+        },
+        {
+          "v": 2,
+          "text": "I will do away with Daughter Zion, so lovely and pampered.{a}"
+        },
+        {
+          "v": 3,
+          "text": "Shepherds will come against her with their flocks.\nThey will pitch their tents all around her; each will graze his own stretch of ground."
+        },
+        {
+          "v": 4,
+          "text": "“Set apart the war against her! Up, let’s attack at midday!”\n“Trouble for us! The day has turned, and the evening shadows are growing long.”"
+        },
+        {
+          "v": 5,
+          "text": "“Up, let’s attack by night and destroy her fortified houses!”"
+        },
+        {
+          "v": 6,
+          "text": "For this is what Yahweh of armies says:\n“Cut down trees and raise an earthwork against Jerusalem.\nThis is the city to call to account; oppression fills it.”"
+        },
+        {
+          "v": 7,
+          "text": "As a cistern keeps its water fresh, so she keeps her evil fresh.{b}\nViolence and ruin are heard inside her; sickness and wounds are always before me."
+        },
+        {
+          "v": 8,
+          "text": "Accept correction, Jerusalem, before I pull away from you,\nbefore I make you a wasteland, a land with no one living there."
+        },
+        {
+          "v": 9,
+          "text": "This is what Yahweh of armies says:\n“They will pick over what remains of Israel as thoroughly as a vine.\nReach back like a grape picker among the baskets.”"
+        },
+        {
+          "v": 10,
+          "text": "To whom can I speak and give warning so that they will hear?\nTheir ears are closed off; they cannot pay attention.{c}\nYahweh’s word is something they scorn. They take no pleasure in it."
+        },
+        {
+          "v": 11,
+          "text": "But I am full of Yahweh’s fury, and I am tired of holding it in.\nPour it out on the child in the street and on the young men gathered together.\nHusband and wife alike will be taken, the old with those who have lived a full life."
+        },
+        {
+          "v": 12,
+          "text": "Their houses will pass to others, their fields and their wives as well,\nfor I will reach out my hand against the people of the land, declares Yahweh."
+        },
+        {
+          "v": 13,
+          "text": "From the least to the greatest, every one of them chases dishonest gain.\nFrom prophet to priest, every one of them practices deceit."
+        },
+        {
+          "v": 14,
+          "text": "They put a light dressing on my people’s wound,\nsaying, “Peace, peace!” when there is no peace."
+        },
+        {
+          "v": 15,
+          "text": "Were they ashamed of the vile things they did?\nThey were not ashamed at all; they did not even know how to blush.\nSo they will fall among the fallen. When I call them to account, they will stumble, says Yahweh."
+        },
+        {
+          "v": 16,
+          "text": "This is what Yahweh says: “Stand at the roads and look. Ask about the ancient paths,\nwhere the good way lies. Walk in it and find rest for yourselves.”\nBut they said, “We will not walk in it.”"
+        },
+        {
+          "v": 17,
+          "text": "I posted lookouts over you: “Listen for the sound of the horn!”\nBut they said, “We will not listen.”"
+        },
+        {
+          "v": 18,
+          "text": "So hear, you nations, and know, you gathered people, what is among them.{d}"
+        },
+        {
+          "v": 19,
+          "text": "Listen, earth! I am bringing disaster on this people, the fruit of their own plans.\nThey did not pay attention to my words, and they rejected my instruction."
+        },
+        {
+          "v": 20,
+          "text": "What use to me is frankincense from Sheba or fragrant cane from a distant country?\nYour burnt offerings are not acceptable, and your sacrifices do not please me."
+        },
+        {
+          "v": 21,
+          "text": "So this is what Yahweh says: I am putting obstacles in this people’s way.\nParents and children will stumble over them together; neighbor and companion will perish."
+        },
+        {
+          "v": 22,
+          "text": "This is what Yahweh says: Look, a people is coming from the land of the north.\nA great nation is stirring at the far ends of the earth."
+        },
+        {
+          "v": 23,
+          "text": "They carry bows and javelins; they are cruel and show no mercy.\nTheir sound roars like the sea. They ride horses,\ndrawn up like one man for battle against you, Daughter Zion."
+        },
+        {
+          "v": 24,
+          "text": "We have heard the news, and our hands have gone limp.\nDistress has gripped us, pain like a woman in labor."
+        },
+        {
+          "v": 25,
+          "text": "Do not go out into the field or walk along the road.\nThe enemy has a sword, and terror is all around."
+        },
+        {
+          "v": 26,
+          "text": "Daughter of my people, wrap yourself in sackcloth and roll in ashes.\nGrieve as for an only child, with bitter lament,\nfor the destroyer will come upon us without warning."
+        },
+        {
+          "v": 27,
+          "text": "I have made you a tester among my people, a fortress,{e}\nso that you may learn and test the way they live."
+        },
+        {
+          "v": 28,
+          "text": "They are rebels through and through, going about spreading slander.\nThey are bronze and iron, all of them corrupt."
+        },
+        {
+          "v": 29,
+          "text": "The bellows blow hard; the fire consumes the lead.{f}\nThe refining goes on for nothing: the evil are not separated out."
+        },
+        {
+          "v": 30,
+          "text": "They are called rejected silver, because Yahweh has rejected them."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "6:2",
+          "text": "The verb can be understood as ‘destroy’ or ‘compare.’ Wording here follows the first sense in the context of the approaching siege."
+        },
+        {
+          "m": "b",
+          "ref": "6:7",
+          "text": "The written and read forms of the Hebrew word differ. A well or cistern supplies the image of evil kept fresh."
+        },
+        {
+          "m": "c",
+          "ref": "6:10",
+          "text": "Hebrew says their ear is ‘uncircumcised,’ a figure for their inability or unwillingness to hear."
+        },
+        {
+          "m": "d",
+          "ref": "6:18",
+          "text": "Hebrew has ‘what is among them’; some understand the reference as what will happen to them."
+        },
+        {
+          "m": "e",
+          "ref": "6:27",
+          "text": "Tester and fortress both occur in the Hebrew; their relationship is difficult. The next verses develop the testing image through metal refining."
+        },
+        {
+          "m": "f",
+          "ref": "6:29",
+          "text": "The written form differs; the read form has ‘from the fire, consumed.’ The image is of refining that fails to separate out what is bad."
+        }
+      ],
+      "subheads": {
+        "1": "Danger Comes Close",
+        "6": "A City Full of Cruelty",
+        "10": "No One Wants to Listen",
+        "16": "The Old Path Refused",
+        "22": "A Cruel Army",
+        "27": "A Tester of People"
+      }
+    },
+    {
+      "n": 7,
+      "paras": [
+        1,
+        8,
+        12,
+        16,
+        21,
+        27,
+        29,
+        30
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "This is the message that came to Jeremiah from Yahweh:"
+        },
+        {
+          "v": 2,
+          "text": "“Stand at the gate of Yahweh’s house and proclaim this message there: ‘Listen to Yahweh’s word, all you people of Judah who come through these gates to bow before Yahweh."
+        },
+        {
+          "v": 3,
+          "text": "This is what Yahweh of armies, the God of Israel, says: Change the way you live and what you do, and I will let you live in this place."
+        },
+        {
+          "v": 4,
+          "text": "Do not put your trust in the lie that says, “Yahweh’s temple! Yahweh’s temple! These are Yahweh’s temple!”{a}"
+        },
+        {
+          "v": 5,
+          "text": "If you really change the way you live and what you do, if you truly see that one person gets justice from another,"
+        },
+        {
+          "v": 6,
+          "text": "if you do not exploit the immigrant, the orphan or the widow, if you do not shed innocent blood here, and if you do not follow other gods to your own harm,"
+        },
+        {
+          "v": 7,
+          "text": "then I will let you live here, in the land I gave your ancestors, from long ago and for all time."
+        },
+        {
+          "v": 8,
+          "text": "Look at you! You put your trust in lies that will do you no good."
+        },
+        {
+          "v": 9,
+          "text": "Will you steal, murder, commit adultery, swear falsely, burn offerings to Baal and follow other gods you have never known,"
+        },
+        {
+          "v": 10,
+          "text": "then come and stand before me in this house that bears my name and say, “We are safe,” so you can go right back to doing all these vile things?"
+        },
+        {
+          "v": 11,
+          "text": "Has this house that bears my name become a cave for robbers in your eyes? I myself have seen it, declares Yahweh."
+        },
+        {
+          "v": 12,
+          "text": "Go now to my place at Shiloh, where I first made my name dwell. Look at what I did to it because of the evil of my people Israel."
+        },
+        {
+          "v": 13,
+          "text": "Now, because you have done all these things, declares Yahweh, because I spoke to you over and over and you did not listen, and I called to you and you did not answer,"
+        },
+        {
+          "v": 14,
+          "text": "I will do to the house that bears my name, the house you trust in, and to the place I gave you and your ancestors what I did to Shiloh."
+        },
+        {
+          "v": 15,
+          "text": "I will throw you out of my sight, just as I threw out all your kindred, all the descendants of Ephraim.’"
+        },
+        {
+          "v": 16,
+          "text": "As for you, do not pray for this people or raise a cry or prayer for them. Do not plead with me. I am not listening to you."
+        },
+        {
+          "v": 17,
+          "text": "Do you not see what they are doing in Judah’s towns and on Jerusalem’s streets?"
+        },
+        {
+          "v": 18,
+          "text": "The children gather wood, the fathers light the fire, and the women knead dough to make cakes for the Queen of Heaven. They pour out drink offerings to other gods to provoke me.{b}"
+        },
+        {
+          "v": 19,
+          "text": "Is it really me they are provoking? declares Yahweh. Is it not themselves, to their own open shame?"
+        },
+        {
+          "v": 20,
+          "text": "So this is what the Lord Yahweh says: My anger and my fury are being poured out on this place, on people and animals, on the trees of the field and the fruit of the ground. It will burn and will not go out."
+        },
+        {
+          "v": 21,
+          "text": "This is what Yahweh of armies, the God of Israel, says: Pile your burnt offerings on top of your other sacrifices and eat the meat yourselves!"
+        },
+        {
+          "v": 22,
+          "text": "For when I brought your ancestors out of Egypt, I did not speak to them or give them a command about burnt offerings and sacrifices.{c}"
+        },
+        {
+          "v": 23,
+          "text": "What I did command them was this: Listen to my voice. I will be your God, and you will be my people. Follow every part of the way I command you, so things may go well for you."
+        },
+        {
+          "v": 24,
+          "text": "But they did not listen or give ear. They followed their own plans and the stubbornness of their evil hearts. They went backward, not forward."
+        },
+        {
+          "v": 25,
+          "text": "From the day your ancestors left Egypt down to this day, I sent all my servants the prophets to you, day after day without giving up."
+        },
+        {
+          "v": 26,
+          "text": "They did not listen to me or give ear. They stiffened their necks and did worse than their ancestors."
+        },
+        {
+          "v": 27,
+          "text": "You will tell them all these things, but they will not listen to you. You will call to them, but they will not answer."
+        },
+        {
+          "v": 28,
+          "text": "So tell them: This is the nation that would not listen to Yahweh its God or accept correction. Faithfulness has died; it has been cut off from their mouths."
+        },
+        {
+          "v": 29,
+          "text": "Shear off your crowning hair and throw it away.\nRaise a lament on the bare heights,\nfor Yahweh has rejected and abandoned the generation that brought on his anger.{d}"
+        },
+        {
+          "v": 30,
+          "text": "The people of Judah have done what is evil in my sight, declares Yahweh. They have put their detestable objects in the house that bears my name and made it unclean."
+        },
+        {
+          "v": 31,
+          "text": "They built the worship heights of Topheth in the Valley of Ben-hinnom to burn their sons and daughters in the fire. I did not command that. It never entered my mind."
+        },
+        {
+          "v": 32,
+          "text": "So the days are coming, declares Yahweh, when it will no longer be called Topheth or the Valley of Ben-hinnom, but the Valley of Slaughter. They will bury people in Topheth because there is no room elsewhere."
+        },
+        {
+          "v": 33,
+          "text": "The dead of this people will be food for the birds of the sky and the animals of the land, with no one to frighten them away."
+        },
+        {
+          "v": 34,
+          "text": "I will still every sound of gladness and joy in Judah’s towns and on Jerusalem’s streets, the voices of bridegroom and bride, for the land will become a ruin.”"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "7:4",
+          "text": "The Hebrew repeats ‘Yahweh’s temple’ three times and ends with a plural ‘these are.’ The reference of the plural is not stated."
+        },
+        {
+          "m": "b",
+          "ref": "7:18",
+          "text": "The title ‘Queen of Heaven’ is retained without identifying the deity by a personal name. The precise form of the cakes is uncertain."
+        },
+        {
+          "m": "c",
+          "ref": "7:22",
+          "text": "The Hebrew states the contrast directly; the verse does not add ‘only’ or ‘chiefly.’ Verse 23 names the command in view."
+        },
+        {
+          "m": "d",
+          "ref": "7:29",
+          "text": "The Hebrew word for the hair also denotes a crown or consecration. The feminine address continues in this lament."
+        }
+      ],
+      "subheads": {
+        "1": "Message at the Temple Gate",
+        "8": "Shiloh as a Warning",
+        "16": "Do Not Pray for Them",
+        "21": "Obedience Over Offerings",
+        "29": "The Valley of Killing"
+      }
+    },
+    {
+      "n": 8,
+      "paras": [
+        1,
+        4,
+        8,
+        14,
+        18
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "“At that time,” declares Yahweh, “they will take the bones of Judah’s kings, its officials, the priests, the prophets and the inhabitants of Jerusalem out of their graves."
+        },
+        {
+          "v": 2,
+          "text": "They will spread them out before the sun, the moon and all the stars of heaven, which those people loved, served, followed, sought and bowed down to. The bones will not be gathered or buried; they will lie like dung on the ground."
+        },
+        {
+          "v": 3,
+          "text": "Everyone left of this evil family will choose death over life in all the places to which I drove them,” declares Yahweh of armies."
+        },
+        {
+          "v": 4,
+          "text": "Tell them this: Yahweh says,\n“When people fall, do they not get up?\nWhen someone turns away, do they not turn back?"
+        },
+        {
+          "v": 5,
+          "text": "Why then has this people, Jerusalem, turned away for good?\nThey cling to deceit and refuse to come back."
+        },
+        {
+          "v": 6,
+          "text": "I paid attention and listened, but they do not speak honestly.\nNo one is sorry for the evil they did or asks, ‘What have I done?’\nEach turns back to the course they were running, like a horse charging into battle."
+        },
+        {
+          "v": 7,
+          "text": "Even the stork in the sky knows its seasons.\nThe turtledove, the swift and the crane keep the times when they come.{a}\nBut my people do not know what Yahweh has decreed."
+        },
+        {
+          "v": 8,
+          "text": "How can you say, ‘We are wise and Yahweh’s instruction is with us’?\nLook, the lying pen of the scribes has produced a lie.{b}"
+        },
+        {
+          "v": 9,
+          "text": "The wise have been put to shame; they are terrified and trapped.\nThey rejected Yahweh’s word. What sort of wisdom do they have?"
+        },
+        {
+          "v": 10,
+          "text": "So I will give their wives to others and their fields to new owners.\nFrom the least to the greatest, every one of them chases dishonest gain.\nFrom prophet to priest, every one of them practices deceit."
+        },
+        {
+          "v": 11,
+          "text": "They put a light dressing on the wound of my people, my daughter,\nsaying, ‘Peace, peace!’ when there is no peace.{c}"
+        },
+        {
+          "v": 12,
+          "text": "Were they ashamed of the vile things they did?\nThey were not ashamed at all; they did not know how to blush.\nSo they will fall among the fallen. When their time of reckoning comes, they will stumble,” says Yahweh."
+        },
+        {
+          "v": 13,
+          "text": "“I will gather them up and sweep them away,” declares Yahweh.\n“There are no grapes on the vine and no figs on the fig tree. Its leaves are withered.\nWhat I gave them will pass away from them.”{d}"
+        },
+        {
+          "v": 14,
+          "text": "“Why are we sitting here? Gather together! Let us go into the fortified towns and fall silent there.\nYahweh our God has silenced us and given us poison to drink,\nbecause we sinned against Yahweh."
+        },
+        {
+          "v": 15,
+          "text": "We hoped for peace, but nothing good came;\nwe hoped for a time of healing, and there was terror instead."
+        },
+        {
+          "v": 16,
+          "text": "From Dan, the snorting of his horses can be heard.\nThe whole land shakes at the neighing of his stallions.\nThey come and consume the land and everything in it, cities and their people.”"
+        },
+        {
+          "v": 17,
+          "text": "“Look, I am sending snakes among you, vipers no spell can charm.\nThey will bite you,” declares Yahweh."
+        },
+        {
+          "v": 18,
+          "text": "My grief is beyond soothing; my heart is sick within me.{e}"
+        },
+        {
+          "v": 19,
+          "text": "Listen! The cry of the daughter of my people comes from a distant land:\n“Is Yahweh not in Zion? Is her king not there?”\n“Why did they provoke me with their carved images and their worthless foreign gods?”"
+        },
+        {
+          "v": 20,
+          "text": "“The harvest has passed, summer is over,\nand we have not been saved.”"
+        },
+        {
+          "v": 21,
+          "text": "I am broken by the wound of the daughter of my people.\nI grieve; horror has taken hold of me."
+        },
+        {
+          "v": 22,
+          "text": "Is there no balm in Gilead? Is there no healer there?\nWhy then has the wound of the daughter of my people not healed?"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "8:7",
+          "text": "Bird identifications are approximate. ‘Swift’ follows the Hebrew reading tradition; ‘crane’ represents the final bird, whose identification is uncertain."
+        },
+        {
+          "m": "b",
+          "ref": "8:8",
+          "text": "The Hebrew ties two uses of ‘lie’ to the scribes’ pen; the object of ‘made’ is unstated."
+        },
+        {
+          "m": "c",
+          "ref": "8:11",
+          "text": "The Hebrew personifies the people as a daughter here; the parallel in 6:14 says simply ‘my people.’"
+        },
+        {
+          "m": "d",
+          "ref": "8:13",
+          "text": "The first verb can suggest gathering and removal; the final clause is also difficult (‘what I gave them, they will pass them’). This rendering retains the image of gifts passing away."
+        },
+        {
+          "m": "e",
+          "ref": "8:18",
+          "text": "The opening Hebrew word is unusually difficult. The line can be read as speaking of comfort for grief or of grief beyond comfort."
+        }
+      ],
+      "subheads": {
+        "1": "Bones Under the Sky",
+        "4": "Birds Know Better",
+        "8": "False Healing",
+        "14": "A Cry from Far Away",
+        "18": "No Medicine in Gilead"
+      }
+    },
+    {
+      "n": 9,
+      "paras": [
+        1,
+        2,
+        7,
+        10,
+        12,
+        17,
+        23,
+        25
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "If only my head were water and my eyes a well of tears!\nI would weep day and night for those of the daughter of my people who were killed.{a}"
+        },
+        {
+          "v": 2,
+          "text": "If only I had somewhere to stay in the wilderness, a shelter for travelers!\nI could leave my people and get away from them.\nThey are all adulterers, a gathering of traitors."
+        },
+        {
+          "v": 3,
+          "text": "“They bend their tongues like a bow for lies.\nIt is not by faithfulness that they grow strong in the land.\nThey go from one evil to another; they do not know me,” declares Yahweh."
+        },
+        {
+          "v": 4,
+          "text": "Watch out for your neighbor and trust no brother.\nEvery brother tries to take your place, and every neighbor goes around spreading slander.{b}"
+        },
+        {
+          "v": 5,
+          "text": "Each deceives the next; no one tells the truth.\nThey have trained their tongues to lie; they wear themselves out doing wrong."
+        },
+        {
+          "v": 6,
+          "text": "“You live in the midst of deceit.\nThrough deceit they refuse to know me,” declares Yahweh."
+        },
+        {
+          "v": 7,
+          "text": "So this is what Yahweh of armies says:\n“I am about to refine them and test them.\nWhat else can I do on account of my people, my daughter?”"
+        },
+        {
+          "v": 8,
+          "text": "Their tongue is a deadly arrow; it speaks deceit.\nWith their mouths they speak peace to their neighbors,\nwhile inside they are setting an ambush."
+        },
+        {
+          "v": 9,
+          "text": "“Should I not call them to account for these things?” declares Yahweh.\n“Should I not take vengeance on a nation like this?”"
+        },
+        {
+          "v": 10,
+          "text": "I will raise weeping and wailing for the mountains and a lament for the wilderness pastures.\nThey are scorched; no one passes through, and no sound of livestock is heard.\nThe birds of the sky and the beasts have all fled."
+        },
+        {
+          "v": 11,
+          "text": "“I will turn Jerusalem into heaps of rubble, a home for jackals.\nI will make Judah’s towns a wasteland where no one lives.”"
+        },
+        {
+          "v": 12,
+          "text": "Who is wise enough to understand this? To whom has Yahweh spoken, so that person can make it known?\nWhy has the land perished, scorched like a wilderness that no one crosses?"
+        },
+        {
+          "v": 13,
+          "text": "Yahweh said, “It is because they abandoned the instruction I set before them.\nThey would not listen to my voice or live by it."
+        },
+        {
+          "v": 14,
+          "text": "They followed the stubbornness of their own hearts\nand went after the Baals, as their ancestors had taught them.”"
+        },
+        {
+          "v": 15,
+          "text": "So this is what Yahweh of armies, the God of Israel, says:\n“I will feed this people wormwood and give them poisoned water to drink."
+        },
+        {
+          "v": 16,
+          "text": "I will scatter them among nations neither they nor their ancestors have known.\nI will send the sword after them until I have brought them to an end.”"
+        },
+        {
+          "v": 17,
+          "text": "This is what Yahweh of armies says: “Think about it. Call for the women who mourn; let them come.\nSend for those skilled at lamenting; let them come.”"
+        },
+        {
+          "v": 18,
+          "text": "Let them hurry and raise a wail for us,\nso that tears run from our eyes and water streams from our eyelids."
+        },
+        {
+          "v": 19,
+          "text": "A sound of wailing is heard from Zion: “How ravaged we are! How deeply shamed!\nWe have left the land because they have thrown down our homes.”"
+        },
+        {
+          "v": 20,
+          "text": "Hear Yahweh’s word, you women; take in what he says.\nTeach your daughters to wail; each of you teach her neighbor a lament."
+        },
+        {
+          "v": 21,
+          "text": "For death has climbed through our windows; it has entered our fortified houses.\nIt has cut off children from the streets and young people from the public squares."
+        },
+        {
+          "v": 22,
+          "text": "Say, “This is what Yahweh declares: The dead will fall like dung in an open field,\nlike cut grain behind the reaper, with no one there to gather it.”"
+        },
+        {
+          "v": 23,
+          "text": "This is what Yahweh says: “The wise must not boast in their wisdom,\nthe strong must not boast in their strength, and the rich must not boast in their wealth."
+        },
+        {
+          "v": 24,
+          "text": "If anyone boasts, let it be about this: that they understand and know me,\nthat I am Yahweh, who practices faithful love, justice and righteousness on the earth.\nThese are the things I delight in,” declares Yahweh."
+        },
+        {
+          "v": 25,
+          "text": "“Days are coming,” declares Yahweh, “when I will call to account all who are circumcised yet uncircumcised.{c}"
+        },
+        {
+          "v": 26,
+          "text": "I mean Egypt, Judah, Edom, the Ammonites, Moab and all the desert dwellers who clip the edges of their hair.\nFor all the nations are uncircumcised, and the whole house of Israel is uncircumcised in heart.”"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "9:1",
+          "text": "This is WLC Jeremiah 8:23, explicitly tagged as Jeremiah 9:1 by the source’s English-numbering note. Reader verses 9:2–26 then follow WLC 9:1–25."
+        },
+        {
+          "m": "b",
+          "ref": "9:4",
+          "text": "The repeated Hebrew root can mean supplant or deceive, and echoes the name Jacob, without naming Jacob in this verse."
+        },
+        {
+          "m": "c",
+          "ref": "9:25",
+          "text": "Hebrew puts ‘circumcised’ beside ‘uncircumcision.’ The next verse distinguishes outward circumcision from the uncircumcised heart."
+        }
+      ],
+      "subheads": {
+        "1": "A Prophet Who Weeps",
+        "2": "Liars and Slanderers",
+        "7": "Refined by Fire",
+        "10": "A Land Left Empty",
+        "12": "Who Is Wise Enough?",
+        "17": "Call the Mourners",
+        "23": "Boast About Knowing Me"
+      }
+    },
+    {
+      "n": 10,
+      "paras": [
+        1,
+        6,
+        11,
+        12,
+        17,
+        19,
+        23
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Listen, house of Israel, to the message Yahweh has spoken to you."
+        },
+        {
+          "v": 2,
+          "text": "This is what Yahweh says: “Do not learn the way of the nations or be frightened by signs in the sky,\neven though the nations are frightened by them."
+        },
+        {
+          "v": 3,
+          "text": "The customs of the peoples are empty: a tree is cut from the forest,\nworked by the hands of a craftsman with an adze."
+        },
+        {
+          "v": 4,
+          "text": "They make it beautiful with silver and gold.\nThey secure it with nails and hammers to keep it from wobbling."
+        },
+        {
+          "v": 5,
+          "text": "They are like scarecrows in a cucumber field and cannot speak.{a}\nThey have to be carried because they cannot walk.\nDo not be afraid of them: they cannot do harm, and doing good is beyond them as well.”"
+        },
+        {
+          "v": 6,
+          "text": "No one compares with you, Yahweh.\nYou are great, and your name is great in power.{b}"
+        },
+        {
+          "v": 7,
+          "text": "Who would not fear you, King of the nations? That is your due.\nAmong all the wise people of the nations and in all their kingdoms, there is no one like you."
+        },
+        {
+          "v": 8,
+          "text": "They are senseless and foolish, all alike.\nWhat do those empty things teach? They are only wood.{c}"
+        },
+        {
+          "v": 9,
+          "text": "Hammered silver is brought from Tarshish and gold from Uphaz.\nThey are the work of a craftsman and a metalworker’s hands.\nBlue and purple cloth dress them; all are the work of skilled people."
+        },
+        {
+          "v": 10,
+          "text": "But Yahweh is the true God, the living God and king forever.\nThe earth shakes at his anger, and the nations cannot endure his fury."
+        },
+        {
+          "v": 11,
+          "text": "Tell them this: “The gods that did not make the heavens and the earth will disappear from the earth and from under these heavens.”{d}"
+        },
+        {
+          "v": 12,
+          "text": "He made the earth by his power, set the world in place by his wisdom\nand stretched out the heavens by his understanding."
+        },
+        {
+          "v": 13,
+          "text": "When he raises his voice, waters roar in the heavens.\nHe brings clouds up from the ends of the earth,\nmakes lightning for the rain and brings wind out of his storehouses."
+        },
+        {
+          "v": 14,
+          "text": "Everyone stands senseless, without understanding.\nEvery metalworker is put to shame by an idol,\nfor the cast image is a lie and has no breath."
+        },
+        {
+          "v": 15,
+          "text": "They are empty, objects of mockery.\nWhen their reckoning comes, they will perish."
+        },
+        {
+          "v": 16,
+          "text": "The Portion of Jacob is not like these, for he shaped everything.\nIsrael is his own tribe, his inheritance. Yahweh of armies is his name."
+        },
+        {
+          "v": 17,
+          "text": "Gather your belongings off the ground,\nyou who live under siege.{e}"
+        },
+        {
+          "v": 18,
+          "text": "For Yahweh says, “This time I am slinging the people of the land out.\nI will press them hard, so they will find out.”{f}"
+        },
+        {
+          "v": 19,
+          "text": "Ah, my injury! My wound is beyond healing!\nYet I said, “This is my sickness, and I must bear it.”"
+        },
+        {
+          "v": 20,
+          "text": "My tent is ruined, and all my cords are torn.\nMy children have gone away from me; they are no longer here.\nNo one is left to pitch my tent or raise its curtains."
+        },
+        {
+          "v": 21,
+          "text": "For the shepherds have become senseless and have not sought Yahweh.\nThat is why they have failed and their whole flock has been scattered."
+        },
+        {
+          "v": 22,
+          "text": "Listen, a report is coming! A great commotion rises from the land of the north,\nto leave Judah’s towns desolate, a home for jackals."
+        },
+        {
+          "v": 23,
+          "text": "I know, Yahweh, that a person’s way is not their own.\nIt is not for the traveler to set their own steps."
+        },
+        {
+          "v": 24,
+          "text": "Correct me, Yahweh, but with justice,\nnot in your anger, or you will reduce me to almost nothing."
+        },
+        {
+          "v": 25,
+          "text": "Pour out your fury on the nations that do not know you\nand on the families that do not call on your name.\nThey have devoured Jacob, devoured and consumed him, and laid waste his home."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "10:5",
+          "text": "Hebrew literally compares the images to something like a ‘palm in a cucumber field’; ‘scarecrows’ conveys a common interpretation, though the phrase is uncertain."
+        },
+        {
+          "m": "b",
+          "ref": "10:6",
+          "text": "This edition follows the full WLC sequence. All the numbered verses remain, including 10:6–8 and 10:10; the English does not adopt a shorter textual form."
+        },
+        {
+          "m": "c",
+          "ref": "10:8",
+          "text": "Hebrew compresses the line as ‘instruction of emptiness: wood is it.’ The question makes the contrast audible without adding a named speaker."
+        },
+        {
+          "m": "d",
+          "ref": "10:11",
+          "text": "This numbered verse is in Aramaic. The surrounding verses are Hebrew. The shift is a feature of the source, not an English heading or inserted line."
+        },
+        {
+          "m": "e",
+          "ref": "10:17",
+          "text": "The Hebrew reading tradition addresses a feminine singular inhabitant, consistent with a city addressed as a person."
+        },
+        {
+          "m": "f",
+          "ref": "10:18",
+          "text": "The final Hebrew verb is ‘they will find,’ with no stated object. The rendering leaves open what they will find out."
+        }
+      ],
+      "subheads": {
+        "1": "Idols Are Scarecrows",
+        "6": "No One Is Like You",
+        "12": "The Maker of Everything",
+        "17": "Pack Up, Besieged City",
+        "19": "A Torn Tent"
+      }
+    }
+  ]
+}
