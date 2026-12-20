@@ -1,0 +1,319 @@
+{
+ "id": "song-of-songs",
+ "name": "Song of Songs",
+ "division": "Old Testament",
+ "sourceNote": "Song of Songs reader 6–8: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Song.xml. Raw SHA-256 5cd6ae36d32c059aaf794af5a5eaed914ac643486db3e412eb0b969760db82ca; Git blob 1feee17dd05ab7e51e5f6b684d092ef70e9aa0bc. All 40 source records map to stable numbered reader verses: WLC 7:1 is reader 6:13 and WLC 7:2–14 is reader 7:1–13. WLC 6:1–12 and 8:1–14 are direct. Existing headings are editorial display metadata, not speaker assignments. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "6:1–12",
+    "reader": "6:1–12",
+    "verseOffset": 0
+   },
+   {
+    "source": "7:1",
+    "reader": "6:13",
+    "verseOffset": 12
+   },
+   {
+    "source": "7:2–14",
+    "reader": "7:1–13",
+    "verseOffset": -1
+   },
+   {
+    "source": "8:1–14",
+    "reader": "8:1–14",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 6,
+   "paras": [
+    1,
+    2,
+    4,
+    11,
+    13
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Where has your beloved gone, loveliest of women?\nWhich way did your beloved turn? We will look for him with you."
+    },
+    {
+     "v": 2,
+     "text": "My beloved went down to his garden, to the beds of spice,\nto graze in the gardens and gather lilies."
+    },
+    {
+     "v": 3,
+     "text": "I am my beloved’s, and my beloved is mine;\nhe grazes among the lilies."
+    },
+    {
+     "v": 4,
+     "text": "You are beautiful as Tirzah, my darling, lovely as Jerusalem,\nawe-inspiring as hosts under their banners.{a}"
+    },
+    {
+     "v": 5,
+     "text": "Turn your eyes away from me, for they overwhelm me.\nYour hair is like a flock of goats streaming down from Gilead."
+    },
+    {
+     "v": 6,
+     "text": "Your teeth are like a flock of ewes coming up after washing.\nEvery one has its twin; not one has lost its young."
+    },
+    {
+     "v": 7,
+     "text": "Your temple behind your veil\nis like a slice of pomegranate."
+    },
+    {
+     "v": 8,
+     "text": "There are sixty queens and eighty concubines,\nand young women beyond counting."
+    },
+    {
+     "v": 9,
+     "text": "My dove, my flawless one, is one alone,\nthe only one to her mother, the cherished one of the woman who bore her.\nYoung women saw her and called her blessed; queens and concubines praised her."
+    },
+    {
+     "v": 10,
+     "text": "Who is this looking out like dawn,\nlovely as the moon, bright as the sun,\nawe-inspiring as hosts under their banners?"
+    },
+    {
+     "v": 11,
+     "text": "I went down to the nut garden to see the fresh growth in the valley,\nto see whether the vine had blossomed and the pomegranates were in bud."
+    },
+    {
+     "v": 12,
+     "text": "Before I knew it, my desire had set me among the chariots of my noble people.{b}"
+    },
+    {
+     "v": 13,
+     "text": "Come back, come back, Shulammite! Come back, come back, so we can look at you!\nWhy would you look at the Shulammite as at the dance of the two camps?{c}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "6:4",
+     "text": "Tirzah and Jerusalem are named places. The last expression, repeated at 6:10, refers to bannered ranks; the Hebrew does not state what kind of ranks is meant."
+    },
+    {
+     "m": "b",
+     "ref": "6:12",
+     "text": "The syntax is exceptionally difficult. The pinned text separates ‘my people’ and ‘noble’; other readings take the words as the name Amminadib. The speaker and exact motion remain uncertain."
+    },
+    {
+     "m": "c",
+     "ref": "6:13",
+     "text": "Reader 6:13 is WLC 7:1. The imperatives address the Shulammite; Hebrew does not label the voices. ‘Two camps’ can also be the place name Mahanaim, and the derivation of ‘Shulammite’ is uncertain."
+    }
+   ],
+   "subheads": {
+    "1": "Where Has He Gone?",
+    "4": "He Praises Her Again",
+    "11": "The Garden of Nuts"
+   }
+  },
+  {
+   "n": 7,
+   "paras": [
+    1,
+    10
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "How lovely your steps are in sandals, noble daughter!\nThe curves of your hips are like ornaments, the work of a skilled craftsman."
+    },
+    {
+     "v": 2,
+     "text": "Your navel is a rounded bowl; may it never lack mixed wine.\nYour belly is a heap of wheat encircled by lilies."
+    },
+    {
+     "v": 3,
+     "text": "Your two breasts are like two fawns,\ntwins of a gazelle."
+    },
+    {
+     "v": 4,
+     "text": "Your neck is like a tower of ivory.\nYour eyes are the pools of Heshbon beside the gate of Bath-rabbim.\nYour nose is like the tower of Lebanon that looks toward Damascus."
+    },
+    {
+     "v": 5,
+     "text": "Your head rises like Carmel, and the hair flowing from it is like purple cloth.\nA king is held captive in its locks."
+    },
+    {
+     "v": 6,
+     "text": "How beautiful you are, how delightful,\nlove among delights!{a}"
+    },
+    {
+     "v": 7,
+     "text": "Your stature is like a date palm,\nand your breasts like clusters of its fruit."
+    },
+    {
+     "v": 8,
+     "text": "I said, “I will climb the date palm and take hold of its branches.”\nMay your breasts be like clusters of the vine,\nand the scent of your breath like apples."
+    },
+    {
+     "v": 9,
+     "text": "And your mouth like the finest wine,\ngliding smoothly to my beloved, stirring the lips of sleepers.{b}"
+    },
+    {
+     "v": 10,
+     "text": "I am my beloved’s,\nand his desire is for me."
+    },
+    {
+     "v": 11,
+     "text": "Come, my beloved, let’s go out into the countryside;\nlet’s spend the night among the henna bushes.{c}"
+    },
+    {
+     "v": 12,
+     "text": "Let’s go early to the vineyards to see whether the vine has blossomed,\nwhether its buds have opened and the pomegranates bloomed.\nThere I will give you my caresses."
+    },
+    {
+     "v": 13,
+     "text": "The mandrakes send out their fragrance; at our doors is every choice fruit, new and old.\nMy beloved, I have kept them for you."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "7:6",
+     "text": "The Hebrew compresses its final address, literally ‘love among delights.’ It can address the beloved as love or describe the delight of the love itself."
+    },
+    {
+     "m": "b",
+     "ref": "7:9",
+     "text": "The clause changes from ‘your mouth’ to ‘my beloved,’ but Hebrew does not label a new speaker. The pointed text describes the lips of sleepers; the exact movement is uncertain."
+    },
+    {
+     "m": "c",
+     "ref": "7:11",
+     "text": "The Hebrew word may mean henna bushes or villages. The same form is associated with henna in the Song’s garden imagery."
+    }
+   ],
+   "subheads": {
+    "1": "He Admires Her",
+    "10": "She Invites Him to the Countryside"
+   }
+  },
+  {
+   "n": 8,
+   "paras": [
+    1,
+    5,
+    8,
+    10,
+    13,
+    14
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "If only you were like a brother to me, one who nursed at my mother’s breast!\nIf I met you outside, I could kiss you and no one would look down on me."
+    },
+    {
+     "v": 2,
+     "text": "I would lead you into my mother’s house; you would teach me.\nI would give you spiced wine to drink, juice from my pomegranate.{a}"
+    },
+    {
+     "v": 3,
+     "text": "His left hand is beneath my head,\nand his right hand embraces me."
+    },
+    {
+     "v": 4,
+     "text": "I put you under oath, daughters of Jerusalem:\nwhy wake love, why stir it before it wishes to rise?{b}"
+    },
+    {
+     "v": 5,
+     "text": "Who is this coming up from the wilderness, leaning on her beloved?\nUnder the apple tree I stirred you awake. There your mother labored with you;\nthere she labored, the woman who bore you.{c}"
+    },
+    {
+     "v": 6,
+     "text": "Set me like a seal over your heart, like a seal on your arm,\nfor love is as strong as death, its ardor as unyielding as Sheol.\nIts flashes are flashes of fire, a flame of Yah.{d}"
+    },
+    {
+     "v": 7,
+     "text": "Many waters cannot put love out, nor can rivers sweep it away.\nIf someone offered all the wealth of their house for love, they would meet with utter contempt."
+    },
+    {
+     "v": 8,
+     "text": "We have a little sister, and her breasts have not yet grown.\nWhat shall we do for our sister on the day she is spoken for?{e}"
+    },
+    {
+     "v": 9,
+     "text": "If she is a wall, we will build on her a silver battlement.\nIf she is a door, we will enclose her with a cedar plank."
+    },
+    {
+     "v": 10,
+     "text": "I am a wall, and my breasts are like towers.\nThen in his eyes I was like someone who finds peace.{f}"
+    },
+    {
+     "v": 11,
+     "text": "Solomon had a vineyard at Baal-hamon. He handed the vineyard over to keepers;\neach was to bring a thousand in silver for its fruit.{g}"
+    },
+    {
+     "v": 12,
+     "text": "My own vineyard is before me.\nThe thousand are yours, Solomon, and two hundred go to those who keep its fruit."
+    },
+    {
+     "v": 13,
+     "text": "You who sit in the gardens, companions listen for your voice.\nLet me hear it.{h}"
+    },
+    {
+     "v": 14,
+     "text": "Run, my beloved, and be like a gazelle or a young stag\nupon the mountains of spices."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "8:2",
+     "text": "‘You would teach me’ renders a verb that can also be read ‘she would teach me,’ referring to the mother. The WLC does not say ‘the room of the woman who bore me’ here."
+    },
+    {
+     "m": "b",
+     "ref": "8:4",
+     "text": "Unlike 2:7 and 3:5, this version omits the animals in the oath and asks why love should be awakened."
+    },
+    {
+     "m": "c",
+     "ref": "8:5",
+     "text": "The first line refers to someone in the feminine singular; the person addressed after it is masculine. No speaker names or further staging are supplied in Hebrew."
+    },
+    {
+     "m": "d",
+     "ref": "8:6",
+     "text": "Ardor can also be jealousy or zeal. Yah is the short form of Yahweh’s name. WLC marks the word division as exegetical; the phrase can also be read as an intensifier, ‘a mighty flame.’"
+    },
+    {
+     "m": "e",
+     "ref": "8:8",
+     "text": "Literally ‘when she is spoken about.’ In context this can refer to discussion of marriage; the speakers identify her as their sister but are not otherwise named."
+    },
+    {
+     "m": "f",
+     "ref": "8:10",
+     "text": "The word for peace is shalom; its sound may echo Solomon’s name. The Hebrew does not identify ‘his’ directly."
+    },
+    {
+     "m": "g",
+     "ref": "8:11",
+     "text": "Baal-hamon is named but not securely located. ‘A thousand in silver’ and the two hundred in verse 12 do not name a weight unit in the Hebrew."
+    },
+    {
+     "m": "h",
+     "ref": "8:13",
+     "text": "The opening participle addresses a woman; it does not name either voice. The final line in 8:14 answers without assigning cast labels."
+    }
+   ],
+   "subheads": {
+    "1": "She Wishes He Were Her Brother",
+    "5": "Love Is Strong as Death",
+    "8": "The Little Sister",
+    "10": "The Vineyard",
+    "13": "The Final Call"
+   }
+  }
+ ]
+}
