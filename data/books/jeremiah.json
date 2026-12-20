@@ -2,7 +2,7 @@
  "id": "jeremiah",
  "name": "Jeremiah",
  "division": "Old Testament",
- "sourceNote": "Jeremiah reader 1–20: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew and Aramaic, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Jer.xml. Raw SHA-256 0b54894a01c30c0d88b56c5e4fd6432688ef234e50227959cccb8c0a9209d762; Git blob aef38ee68cc7ad5cd5c6c6a956e7b4aa7d174775. All 494 numbered WLC source records map one-to-one to 494 stable numbered reader verses. WLC 8:23 maps to reader 9:1; WLC 9:1–25 map to reader 9:2–26, following the OSIS English-numbering notes. Other covered records map directly. Reader 10:11 is Aramaic; the surrounding verses are Hebrew. The numbered book opening remains in verses 1:1–3. Existing editorial headings remain separate from source verse text. Reader chapters 21–52 are unchanged; this source attribution applies only to chapters 1–20. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Jeremiah reader 1–25: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew and Aramaic, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Jer.xml. Raw SHA-256 0b54894a01c30c0d88b56c5e4fd6432688ef234e50227959cccb8c0a9209d762; Git blob aef38ee68cc7ad5cd5c6c6a956e7b4aa7d174775. All 626 numbered WLC source records map one-to-one to 626 stable numbered reader verses. WLC 8:23 maps to reader 9:1; WLC 9:1–25 map to reader 9:2–26, following the OSIS English-numbering notes. Other covered records map directly. Reader 10:11 is Aramaic; the surrounding verses are Hebrew. The numbered book opening remains in verses 1:1–3. Existing editorial headings remain separate from source verse text. Reader chapters 26–52 are unchanged; this source attribution applies only to chapters 1–25. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -109,6 +109,31 @@
    {
     "source": "20:1–18",
     "reader": "20:1–18",
+    "verseOffset": 0
+   },
+   {
+    "source": "21:1–14",
+    "reader": "21:1–14",
+    "verseOffset": 0
+   },
+   {
+    "source": "22:1–30",
+    "reader": "22:1–30",
+    "verseOffset": 0
+   },
+   {
+    "source": "23:1–40",
+    "reader": "23:1–40",
+    "verseOffset": 0
+   },
+   {
+    "source": "24:1–10",
+    "reader": "24:1–10",
+    "verseOffset": 0
+   },
+   {
+    "source": "25:1–38",
+    "reader": "25:1–38",
     "verseOffset": 0
    }
   ]
@@ -3036,81 +3061,81 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh gave Jeremiah a message when King Zedekiah{a} sent two men to him: Pashhur, whose father was Malchiah, and the priest Zephaniah, whose father was Maaseiah. The two men said,"
+     "text": "This is the message that came to Jeremiah from Yahweh when King Zedekiah sent Pashhur son of Malchijah and the priest Zephaniah son of Maaseiah to him.{a}"
     },
     {
      "v": 2,
-     "text": "“Please ask Yahweh for us. Nebuchadrezzar{b} king of Babylon is attacking us. Maybe Yahweh will do one of His amazing acts for us, so that Nebuchadrezzar leaves.”"
+     "text": "“Please ask Yahweh on our behalf,” they said. “Nebuchadrezzar, king of Babylon, is making war on us. Perhaps Yahweh will do a wonder for us like those he has done before, and the king will withdraw.”"
     },
     {
      "v": 3,
-     "text": "Jeremiah told them, “Give Zedekiah this answer:"
+     "text": "Jeremiah answered them, “Tell Zedekiah this:"
     },
     {
      "v": 4,
-     "text": "‘The God of Israel, Yahweh, says: Your soldiers are fighting the king of Babylon and the Chaldeans{c} who have your city surrounded. I will turn the weapons in their hands around. I will pile them up in the middle of this city."
+     "text": "‘This is what Yahweh, the God of Israel, says: I will turn back the weapons in your hands, the ones you are using against the king of Babylon and the Chaldeans besieging you outside the wall. I will gather them right into this city.{b}"
     },
     {
      "v": 5,
-     "text": "I Myself will fight against you. My arm will be strong and My hand held out. I will be furious, burning with great anger."
+     "text": "I myself will fight against you with outstretched hand and mighty arm, with anger, fury and great wrath."
     },
     {
      "v": 6,
-     "text": "I will strike every living thing in this city, people and animals. They will die of a terrible sickness."
+     "text": "I will strike the inhabitants of this city, people and animals alike. They will die of a terrible plague."
     },
     {
      "v": 7,
-     "text": "After that,” Yahweh announces, “I will give King Zedekiah of Judah to King Nebuchadrezzar of Babylon. So will his officials and the rest of the people who survive the sickness, the sword, and the hunger in this city. Their enemies, who are hunting for their lives, will get them. Nebuchadrezzar will kill them with swords. He will not hold back. He will have no pity or mercy.’"
+     "text": "After that, declares Yahweh, I will give King Zedekiah of Judah, his servants, the people and whoever is left in the city after plague, sword and famine into the hands of King Nebuchadrezzar of Babylon, their enemies, those seeking their lives. He will kill them by the sword; he will not spare them, pity them or show them mercy.’"
     },
     {
      "v": 8,
-     "text": "“Now give these people a message. Yahweh says: ‘Look, I am putting two roads in front of you. One leads to life. One leads to death."
+     "text": "Tell this people: ‘This is what Yahweh says: I am setting before you the way to life and the way to death."
     },
     {
      "v": 9,
-     "text": "Whoever stays in this city will die by the sword, by hunger, or by sickness. But whoever goes out and gives up to the Chaldeans who surround you will live. His life will be his only prize.{d}"
+     "text": "Anyone who stays in this city will die by sword, famine or plague. But anyone who goes out and surrenders to the Chaldeans besieging you will live. That person’s life will be the one thing they carry away.{c}"
     },
     {
      "v": 10,
-     "text": "I have turned against this city. I will bring it harm, not good,” Yahweh announces. “The king of Babylon will get it, and he will burn it down.’"
+     "text": "For I have set my face against this city to bring disaster, not good,’ declares Yahweh. ‘It will be handed over to the king of Babylon, and he will burn it.’"
     },
     {
      "v": 11,
-     "text": "“Tell the royal family of Judah: ‘Listen to Yahweh’s message."
+     "text": "And to the royal house of Judah: Hear Yahweh’s word!"
     },
     {
      "v": 12,
-     "text": "Family of David, Yahweh says:\nJudge fairly every morning.\nFree the victim of robbery from the one who took advantage of him.\nOtherwise My anger will burst out like a fire\nthat burns with nobody able to stop it,\nsince your deeds are so evil."
+     "text": "House of David, this is what Yahweh says: Give a just ruling every morning\nand rescue the one who was robbed from the oppressor’s hand.\nOtherwise my fury will go out like fire and burn with no one to put it out,\nbecause of the evil you have done.{d}"
     },
     {
      "v": 13,
-     "text": "I am your enemy, city in the valley,\nrocky town on the plain,” Yahweh announces.\n“You boast, ‘Who would dare come down at us?\nWho could ever get into our hideouts?’"
+     "text": "Look, I stand against you, inhabitant of the valley, rock of the plateau,” declares Yahweh,\n“you who say, ‘Who will come down against us? Who will enter our dwellings?’"
     },
     {
      "v": 14,
-     "text": "You will get what your actions have earned,” Yahweh announces.\n“I will set fire to the forest around the city.\nIt will burn up everything near it.’”"
+     "text": "I will call you to account for the fruit of your deeds,” declares Yahweh.\n“I will set fire to her forest, and it will consume everything around her.”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "21:1",
-     "text": "Zedekiah means “Yahweh is right.” He was the last king of Judah (597-586 B.C.) and a son of Josiah."
+     "text": "This Pashhur is named as the son of Malchijah; the Pashhur in Jeremiah 20:1 is the son of Immer."
     },
     {
      "m": "b",
-     "ref": "21:2",
-     "text": "Nebuchadrezzar is another spelling of Nebuchadnezzar. It is closer to the Babylonian name Nabu-kudurri-usur."
+     "ref": "21:4",
+     "text": "The Hebrew pronoun in ‘gather them’ can be read as pointing back to the weapons or to the besiegers. The translation leaves it open."
     },
     {
      "m": "c",
-     "ref": "21:4",
-     "text": "The Chaldeans (Hebrew Kasdim) were people from southern Babylonia. Their royal family ruled the Babylonian empire at this time."
+     "ref": "21:9",
+     "text": "The Hebrew pictures survival as taking one’s own life as spoil. There is no promise here of keeping possessions."
     },
     {
      "m": "d",
-     "ref": "21:9",
-     "text": "That is, he will escape with nothing but his life."
+     "ref": "21:12",
+     "text": "‘You have done’ follows the WLC reading tradition. The written form has ‘they have done.’"
     }
    ],
    "subheads": {
@@ -3134,175 +3159,165 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh says: “Walk down to the house where Judah’s king lives. Say this there."
+     "text": "This is what Yahweh said: “Go down to the house of Judah’s king and deliver this message there:"
     },
     {
      "v": 2,
-     "text": "‘Hear Yahweh’s message, you who rule from David’s throne. Hear it, officials, and all your people who walk in by these gates."
+     "text": "Hear Yahweh’s word, king of Judah, you who sit on David’s throne, and your servants and your people who come through these gates."
     },
     {
      "v": 3,
-     "text": "Yahweh says: Do what is fair and right. Save the robbed person from his attacker. Never treat the foreigner, the orphan, or the widow badly, and never hurt them. Spill no innocent blood in this place."
+     "text": "This is what Yahweh says: Practice justice and do what is right. Rescue the person who has been robbed from the oppressor’s hand. Do not mistreat or do violence to the immigrant, the orphan or the widow. Do not shed innocent blood in this place."
     },
     {
      "v": 4,
-     "text": "If you really do these things, then kings who sit on David’s throne will keep coming through the gates of this palace. They will ride in chariots and on horses, with their officials and their people."
+     "text": "If you truly carry out this command, kings who sit on David’s throne will enter through the gates of this house, riding in chariots and on horses, the king with his servants and his people."
     },
     {
      "v": 5,
-     "text": "But if you will not obey, I make this promise by My own name,” Yahweh announces. “This palace will become a pile of ruins.’"
+     "text": "But if you do not heed these words, I swear by myself,” declares Yahweh, “that this house will become a ruin."
     },
     {
      "v": 6,
-     "text": "About the palace where the kings of Judah live, Yahweh says:\n“To Me you are as precious as Gilead,\nas the top of Lebanon’s mountains.\nBut I will certainly make you a desert.\nYour towns will have nobody living in them."
+     "text": "For this is what Yahweh says about the royal house of Judah:\nTo me you are Gilead, the summit of Lebanon.\nYet I will surely make you a wilderness, like towns no one lives in."
     },
     {
      "v": 7,
-     "text": "I will send in men to wreck you,\neach one carrying his weapons.\nThey will cut down your best cedar beams\nand toss them into the fire."
+     "text": "I will set apart destroyers against you, each with his tools.\nThey will cut down your choicest cedars and throw them on the fire."
     },
     {
      "v": 8,
-     "text": "“People from many nations will walk past this city. They will ask each other, ‘Why would Yahweh treat so great a city like this?’"
+     "text": "Many nations will pass by this city and ask one another, ‘Why did Yahweh do this to so great a city?’"
     },
     {
      "v": 9,
-     "text": "And the reply will be, ‘Because they broke the agreement{x} with Yahweh their God. They knelt to other gods and served those gods instead.’”"
+     "text": "The answer will be, ‘Because they abandoned the covenant of Yahweh their God, bowed before other gods and served them.’”"
     },
     {
      "v": 10,
-     "text": "Do not cry for the dead king.{a}\nDo not grieve for him.\nCry instead for the one who is leaving.\nHe will never come back\nto see the land where he was born."
+     "text": "Do not weep for the dead man or mourn him.\nWeep bitterly for the one who is going away,\nbecause he will never come back or see the land of his birth again."
     },
     {
      "v": 11,
-     "text": "Yahweh says this about Shallum,{b} Josiah’s son. He became king of Judah after his father Josiah, and then he was taken from this place. “He will never come back here."
+     "text": "This is what Yahweh says about Shallum son of Josiah, king of Judah, who became king after his father Josiah and has left this place: “He will never return here.{a}"
     },
     {
      "v": 12,
-     "text": "In the country where his captors took him, he will die. He will not see this land again.”"
+     "text": "He will die where they took him into exile. He will never see this land again.”"
     },
     {
      "v": 13,
-     "text": "“How terrible for the man who builds his house by cheating,\nand adds rooms upstairs by treating people unfairly!\nHe works his neighbor for free\nand never gives him his pay."
+     "text": "Woe to the one who builds his house without righteousness and its upper rooms without justice,\nwho puts his neighbor to work for nothing and does not pay his wages."
     },
     {
      "v": 14,
-     "text": "He says, ‘I will build myself a huge house\nwith big rooms upstairs.’\nSo he cuts out wide windows,\ncovers the walls with cedar,\nand paints it a bright red."
+     "text": "He says, “I will build myself an imposing house with spacious upper rooms.”\nHe cuts out windows, lines the rooms with cedar and paints them red.{b}"
     },
     {
      "v": 15,
-     "text": "Do you prove you are a king by owning more cedar?{c}\nYour father ate and drank well,\nand he also did what was fair and right.\nSo things went well for him."
+     "text": "Does outdoing others in cedar make you a king?\nYour father ate and drank, but he also practiced justice and did what was right. Then it went well with him."
     },
     {
      "v": 16,
-     "text": "He defended people who were poor and needy.\nSo things went well.\nIs that not what knowing Me means?”\nYahweh asks."
+     "text": "He upheld the cause of the poor and needy. Then things went well.\n“Isn’t that what it means to know me?” declares Yahweh."
     },
     {
      "v": 17,
-     "text": "“But all you look at and care about\nis making a dishonest profit,\nkilling innocent people,\nand bullying and robbing others.”"
+     "text": "But your eyes and heart are set only on your own gain,\non shedding innocent blood, on oppression and on violent abuse."
     },
     {
      "v": 18,
-     "text": "So Yahweh says this about Jehoiakim,{d} Josiah’s son and king of Judah:\n“Nobody will cry for him and say,\n‘My brother, how sad!’ or ‘My sister, how sad!’\nNobody will cry for him and say,\n‘Our master, how sad!’ or ‘Your Majesty, how sad!’"
+     "text": "So this is what Yahweh says about Jehoiakim son of Josiah, king of Judah:\nThey will not mourn him, saying, “Oh, my brother! Oh, my sister!”\nThey will not mourn him, saying, “Oh, my lord! Oh, his splendor!”"
     },
     {
      "v": 19,
-     "text": "His burial will be a donkey’s burial.\nSomeone will haul his body off\nand toss it outside Jerusalem’s gates.”{e}"
+     "text": "He will have a donkey’s burial,\ndragged away and thrown beyond Jerusalem’s gates."
     },
     {
      "v": 20,
-     "text": "“Go up to Lebanon and cry out.\nRaise your voice in Bashan.\nShout from the Abarim mountains,{f}\nbecause all your allies have been crushed."
+     "text": "Go up to Lebanon and cry out. Raise your voice in Bashan.\nCry out from Abarim, for all your lovers have been broken.{c}"
     },
     {
      "v": 21,
-     "text": "I talked to you while things were easy,\nbut you answered, ‘No, I will not listen.’\nThat has been your habit since you were young.\nYou have never once obeyed Me."
+     "text": "I spoke to you when you were at ease, but you said, “I will not listen.”\nThis has been your way from your youth: you have not listened to my voice."
     },
     {
      "v": 22,
-     "text": "The wind will herd away all your leaders,\nand your allies will be taken as prisoners.\nYou will then be ashamed and disgraced\nfor all your wickedness."
+     "text": "The wind will shepherd away all your shepherds, and your lovers will go into captivity.\nThen you will be put to shame and disgraced for all your evil.{d}"
     },
     {
      "v": 23,
-     "text": "You live in Lebanon,\nnested high among the cedars.\nHow you will moan{g} when the pains grab you,\npains like a woman in labor!”"
+     "text": "You who live in Lebanon, nesting among the cedars,\nwhat a pitiable sight you will be when pains come upon you, pangs like those of a woman in labor!{e}"
     },
     {
      "v": 24,
-     "text": "“As surely as I live,” Yahweh announces, “Coniah{h} son of Jehoiakim, king of Judah, could be the seal ring on My right hand, and I would still tear him off."
+     "text": "“As I live,” declares Yahweh, “even if Coniah son of Jehoiakim, king of Judah, were a signet ring on my right hand, I would pull you off from there.{f}"
     },
     {
      "v": 25,
-     "text": "I will hand you over to the men who want your life, the ones you are afraid of. They are Nebuchadnezzar king of Babylon and the Chaldeans."
+     "text": "I will hand you over to the people who seek your life, the ones you fear, to Nebuchadrezzar king of Babylon and to the Chaldeans."
     },
     {
      "v": 26,
-     "text": "I will throw you and your mother out to a different country. You were not born there, but you will die there."
+     "text": "I will throw you and your mother who bore you into another land, where neither of you was born. There you will die."
     },
     {
      "v": 27,
-     "text": "They will long to return to this land, but they will never come back.”"
+     "text": "They will not return to the land they long to come back to.”"
     },
     {
      "v": 28,
-     "text": "Is Coniah a broken, despised jar?\nIs he a pot nobody wants?\nWhy were he and his children thrown out\ninto a country they did not know?"
+     "text": "Is this man Coniah a despised, shattered figure, a vessel no one wants?\nWhy were he and his descendants thrown out and hurled into a land they had never known?{g}"
     },
     {
      "v": 29,
-     "text": "Land, land, land,\nlisten to Yahweh’s message!"
+     "text": "Land, land, land,\nhear Yahweh’s word!"
     },
     {
      "v": 30,
-     "text": "Yahweh says:\n“Write this man down as having no children.\nHe will not do well in his lifetime.\nNone of his children will do well,\nor sit on David’s throne,\nor rule over Judah again.”{i}"
+     "text": "This is what Yahweh says: “Register this man as childless, a man who will not prosper in his lifetime.\nNo one among his descendants will prosper by sitting on David’s throne and ruling Judah again.”{h}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "22:10",
-     "text": "That is, King Josiah, who was killed at Megiddo in 609 B.C. (2 Kings 23:29)."
+     "ref": "22:11",
+     "text": "The verse uses the name Shallum. It describes him by his relationship to Josiah and by his departure, rather than substituting another royal name."
     },
     {
      "m": "b",
-     "ref": "22:11",
-     "text": "Shallum means “payback.” It is the personal name of King Jehoahaz, Josiah’s son, who ruled for three months."
+     "ref": "22:14",
+     "text": "The red paint or pigment is named shashar in Hebrew. Its particular composition is not specified."
     },
     {
      "m": "c",
-     "ref": "22:15",
-     "text": "Or “because you try to beat others at using cedar.”"
+     "ref": "22:20",
+     "text": "The Hebrew says ‘lovers’ in the feminine address to the city; these may represent outside allies."
     },
     {
      "m": "d",
-     "ref": "22:18",
-     "text": "Jehoiakim means “Yahweh raises up.” He ruled 609-598 B.C. (2 Kings 23:34-24:6)."
+     "ref": "22:22",
+     "text": "The Hebrew plays on the same root for ‘shepherd’ and ‘to tend or graze’: the wind will do to the shepherds what shepherds do to a flock, but it will sweep them away."
     },
     {
      "m": "e",
-     "ref": "22:19",
-     "text": "2 Kings 24:6 says only that Jehoiakim “rested with his ancestors.” This message may have come true in a way that book does not describe."
+     "ref": "22:23",
+     "text": "The traditional reading explicitly addresses a feminine singular figure. The final exclamation uses an unusual word, often understood here as pitiable or distressed; some read the exclamation as irony about being favored."
     },
     {
      "m": "f",
-     "ref": "22:20",
-     "text": "The Abarim are the mountains east of the Dead Sea. Mount Nebo is one of them."
+     "ref": "22:24",
+     "text": "Coniah is the royal name used here. Jeremiah 24:1 calls a son of Jehoiakim, king of Judah, Jeconiah."
     },
     {
      "m": "g",
-     "ref": "22:23",
-     "text": "So the Septuagint and other ancient copies. The Hebrew can mean “how you will be pitied.”"
+     "ref": "22:28",
+     "text": "The first noun can denote a figure or image; the next image is a vessel that nobody wants. The question also speaks plainly of his descendants."
     },
     {
      "m": "h",
-     "ref": "22:24",
-     "text": "Coniah is a short form of Jeconiah, also called Jehoiachin, which means “Yahweh makes firm.” He ruled three months."
-    },
-    {
-     "m": "i",
      "ref": "22:30",
-     "text": "Jehoiachin had sons (1 Chronicles 3:17-18), but none of them became king."
-    },
-    {
-     "m": "x",
-     "ref": "22:9",
-     "text": "Hebrew berit, often translated “covenant.”"
+     "text": "The judgment says to register him as childless, then specifies that no descendant will succeed on David’s throne. The previous verse explicitly mentions descendants."
     }
    ],
    "subheads": {
@@ -3326,205 +3341,210 @@
    "verses": [
     {
      "v": 1,
-     "text": "“How terrible for the shepherds who destroy My flock and scatter the sheep in My pasture!” Yahweh announces."
+     "text": "“Woe to the shepherds who destroy and scatter the sheep of my pasture!” declares Yahweh."
     },
     {
      "v": 2,
-     "text": "So Yahweh, the God of Israel, says this to the shepherds who care for My people: “You scattered My sheep. You chased them off. You never looked after them. Now I will look at you, and I will pay you back for your evil deeds,” Yahweh announces."
+     "text": "So this is what Yahweh, the God of Israel, says about the shepherds who tend my people: “You scattered my flock and drove them away without attending to them. Look, I am attending to you for the evil you have done,” declares Yahweh.{a}"
     },
     {
      "v": 3,
-     "text": "“I Myself will gather My sheep who are still alive. I will bring them from every country where I sent them. I will lead them back to their own pasture. There they will have lambs and grow in number."
+     "text": "“I myself will gather what is left of my flock from every land where I drove them. I will bring them back to their own pasture, and they will be fruitful and multiply."
     },
     {
      "v": 4,
-     "text": "I will put new shepherds over them who will care for them. The sheep will not be afraid or terrified again. Not one will go missing,” Yahweh announces."
+     "text": "I will raise up shepherds who will tend them. They will no longer be afraid or terrified, and none will be missing,” declares Yahweh."
     },
     {
      "v": 5,
-     "text": "“Listen, days are coming,” Yahweh announces.\n“From David’s family I will make a good Branch{a} grow.\nA king will rule who uses good sense.\nFairness and justice will mark everything he does in the land."
+     "text": "“Days are coming,” declares Yahweh, “when I will raise up a righteous shoot for David.\nA king will reign with good judgment and will practice justice and righteousness in the land."
     },
     {
      "v": 6,
-     "text": "While he reigns, Judah will be saved.\nIsrael will rest in safety.\nPeople will call him by this name:\n‘Yahweh Is Our Righteousness.’{b}"
+     "text": "In his days Judah will be saved and Israel will live in safety.\nThis is the name they will call him: ‘Yahweh Is Our Righteousness.’{b}"
     },
     {
      "v": 7,
-     "text": "“So listen, days are coming,” Yahweh announces. “People will stop making this vow: ‘By the living Yahweh, who led Israel’s people up from Egypt.’"
+     "text": "So days are coming,” declares Yahweh, “when people will no longer say, ‘As surely as Yahweh lives, who brought the Israelites up from Egypt.’"
     },
     {
      "v": 8,
-     "text": "They will vow this instead: ‘By the living Yahweh, who led the descendants of Israel’s family home from the northern country and from every place I had driven them.’ Then they will settle again on their own soil.”{c}"
+     "text": "Instead they will say, ‘As surely as Yahweh lives, who brought up and brought home the descendants of the house of Israel from the north country and from all the countries where I had driven them.’ They will live on their own soil.”"
     },
     {
      "v": 9,
-     "text": "About the prophets:\nMy heart is crushed inside me.\nAll my bones shake.\nI am like a man who is drunk,\nlike someone overcome by wine,\nbecause of Yahweh\nand His holy words."
+     "text": "Concerning the prophets: My heart is broken within me, all my bones shake.\nI have become like a drunk, like someone overcome by wine,\nbecause of Yahweh and because of his holy words.{c}"
     },
     {
      "v": 10,
-     "text": "The land is full of people who cheat on their husbands and wives.\nBecause of the curse,{d} the whole country mourns.\nThe desert pastures are dry.\nThey walk a wicked path.\nThey use their strength for wrong."
+     "text": "The land is full of adulterers. The land mourns under a curse; its wilderness pastures have dried up.\nTheir course is evil; they use their strength for wrong."
     },
     {
      "v": 11,
-     "text": "“Prophets and priests alike have turned from God.\nI have found their evil even in My own house,” Yahweh announces."
+     "text": "“Both prophet and priest have become corrupt.\nEven in my own house I have found their evil,” declares Yahweh."
     },
     {
      "v": 12,
-     "text": "“So their path will turn\ninto slick ground in the dark.\nThey will be shoved and go down.\nI will send disaster to them\nduring the year of their punishment,” Yahweh announces."
+     "text": "“So the road they walk will be like slippery ground in the dark. They will be driven on and fall there.\nFor I will bring disaster on them in the year they are called to account,” declares Yahweh."
     },
     {
      "v": 13,
-     "text": "“I saw an ugly thing\nin the prophets of Samaria.\nThey prophesied by Baal\nand made My people Israel wander."
+     "text": "“In the prophets of Samaria I saw a disgraceful thing:\nthey prophesied by Baal and led my people Israel astray."
     },
     {
      "v": 14,
-     "text": "In the prophets of Jerusalem\nI have noticed something worse.\nThey are unfaithful and live by lies.\nThey make evildoers stronger,\nso no one quits his wickedness.\nThey are all like Sodom to Me,\nand Jerusalem’s people are like Gomorrah.”"
+     "text": "In the prophets of Jerusalem I have seen something appalling.\nThey commit adultery, live by lies and lend strength to evildoers, so that none turns from their own evil.\nTo me they have all become like Sodom, and the city’s inhabitants like Gomorrah.”"
     },
     {
      "v": 15,
-     "text": "So Yahweh of Armies says this about the prophets:\n“I will feed them bitter wormwood.\nTheir drink will be water mixed with poison.\nGodlessness has gone out from Jerusalem’s prophets\nto spread over the whole country.”"
+     "text": "So this is what Yahweh of armies says about the prophets: “I will feed them wormwood and give them poisoned water to drink,\nfor corruption has spread from Jerusalem’s prophets into the whole land.”"
     },
     {
      "v": 16,
-     "text": "Yahweh of Armies says:\n“Do not listen to what these prophets say to you.\nThey are filling you with empty hopes.{e}\nThey tell visions made up in their own minds.\nThose visions did not come from Yahweh’s mouth."
+     "text": "This is what Yahweh of armies says: “Do not listen to the words of the prophets who prophesy to you. They fill you with empty hopes.\nThey speak visions out of their own hearts, not from Yahweh’s mouth."
     },
     {
      "v": 17,
-     "text": "They keep telling people who hate Me,\n‘Yahweh says you will have peace.’\nAnd they tell everyone who follows his own stubborn heart,\n‘No disaster will touch you.’”"
+     "text": "They keep saying to those who scorn me, ‘Yahweh has spoken: You will have peace.’\nTo everyone who walks in the stubbornness of their own heart, they say, ‘No disaster will come upon you.’{d}"
     },
     {
      "v": 18,
-     "text": "Who has ever stood in Yahweh’s council{f}\nand seen and heard His message?\nWho has listened and paid attention to what He said?"
+     "text": "Who has stood in Yahweh’s council, seeing and hearing his message?\nWho has paid attention to his word and heard it?{e}"
     },
     {
      "v": 19,
-     "text": "Look, a storm from Yahweh!\nHis rage has burst out.\nA twisting wind\nwill come down hard on the wicked."
+     "text": "Look, Yahweh’s storm is breaking out in fury.\nA whirling tempest will burst over the heads of the wicked."
     },
     {
      "v": 20,
-     "text": "Yahweh’s anger will not turn back\nuntil He has done\neverything He set His mind to do.\nLater on,\nyou will see this plainly."
+     "text": "Yahweh’s anger will not turn back until he does what he intends, until he carries out the plans of his heart.\nIn days to come you will understand it clearly."
     },
     {
      "v": 21,
-     "text": "“I never sent these prophets,\nyet they raced off.\nI never spoke to them,\nyet they delivered messages."
+     "text": "I did not send these prophets, yet they ran.\nI did not speak to them, yet they prophesied."
     },
     {
      "v": 22,
-     "text": "If they had stood in My council,\nthey would have announced My words to My people.\nThen My people would have left their evil road\nand given up their wicked actions."
+     "text": "Had they stood in my council, they would have let my people hear my words.\nThey would have turned them away from their evil ways and their evil deeds."
     },
     {
      "v": 23,
-     "text": "“Am I a God who stays close and nowhere else,” Yahweh asks,\n“not a God who is far away too?"
+     "text": "Am I a God only close at hand,” declares Yahweh, “and not a God far away as well?"
     },
     {
      "v": 24,
-     "text": "Can anyone hide in a secret place\nwhere I cannot see him?” Yahweh asks.\n“Do I not fill the sky and the earth?” Yahweh asks."
+     "text": "Can anyone hide in secret places where I cannot see them?” declares Yahweh.\n“Is it not I who fill the heavens and the earth?” declares Yahweh."
     },
     {
      "v": 25,
-     "text": "“I have heard the prophets who lie while using My name. They claim, ‘I dreamed it! I dreamed it!’"
+     "text": "“I have heard what the prophets say as they prophesy lies in my name: ‘I had a dream! I had a dream!’"
     },
     {
      "v": 26,
-     "text": "How long will this go on? Do these lying prophets have anything in their hearts but the tricks of their own minds?"
+     "text": "How long will this be in the hearts of these prophets, who prophesy lies and speak the deceit of their own hearts?{f}"
     },
     {
      "v": 27,
-     "text": "These prophets plan to have My people forget My name through the dreams they swap. Long ago their ancestors lost My name too, when Baal took its place."
+     "text": "They plan to make my people forget my name through the dreams they tell each other, just as their ancestors forgot my name through Baal."
     },
     {
      "v": 28,
-     "text": "A prophet who has a dream should tell it as a dream. A prophet who has My word should give it faithfully. Straw and grain have nothing in common,” Yahweh announces."
+     "text": "Let a prophet who has a dream tell the dream, and let the one who has my word speak my word truthfully.\nWhat has straw to do with grain?” declares Yahweh."
     },
     {
      "v": 29,
-     "text": "“Is My word not like fire,” Yahweh asks, “and like a hammer that smashes rock?"
+     "text": "“Isn’t my word like fire?” declares Yahweh,\n“like a hammer that shatters rock?"
     },
     {
      "v": 30,
-     "text": "“So I am against the prophets,” Yahweh announces, “who steal My words from one another."
+     "text": "So I stand against the prophets,” declares Yahweh, “who steal my words from one another."
     },
     {
      "v": 31,
-     "text": "I am against the prophets,” Yahweh announces, “who wag their tongues and say, ‘Yahweh declares!’"
+     "text": "I stand against the prophets,” declares Yahweh, “who wield their own tongues and declare, ‘A declaration!’{g}"
     },
     {
      "v": 32,
-     "text": "I am against those who prophesy false dreams,” Yahweh announces. “They pass them around and mislead My people with lies and big talk. I never sent them or put them in charge. They give these people no help at all,” Yahweh announces."
+     "text": "I stand against those who prophesy lying dreams,” declares Yahweh. “They recount them and lead my people astray with their lies and recklessness. I did not send or commission them. They do this people no good at all,” declares Yahweh."
     },
     {
      "v": 33,
-     "text": "“If a citizen, a prophet, or a priest asks you, ‘What is Yahweh’s load?’{g} answer, ‘You are the load! And I will drop you,’ Yahweh announces."
+     "text": "“When this people, a prophet or a priest asks you, ‘What is Yahweh’s burden?’ say to them, ‘What burden? I will cast you off,’ declares Yahweh.{h}"
     },
     {
      "v": 34,
-     "text": "If a prophet, a priest, or anyone else says ‘Yahweh’s load,’ I will punish that man and his family."
+     "text": "As for any prophet, priest or member of the people who says, ‘Yahweh’s burden,’ I will call that person and their household to account."
     },
     {
      "v": 35,
-     "text": "Each of you should ask your neighbor or relative, ‘What was Yahweh’s answer?’ or ‘What has Yahweh said?’"
+     "text": "This is what you should say to one another, each to their neighbor or relative: ‘What has Yahweh answered?’ and ‘What has Yahweh said?’"
     },
     {
      "v": 36,
-     "text": "But never say ‘Yahweh’s load’ again. A person’s own words become his load, and you twist the words of the living God, Yahweh of Armies, our God."
+     "text": "Do not mention ‘Yahweh’s burden’ any longer. Each person’s own word will become their burden, for you have twisted the words of the living God, Yahweh of armies, our God."
     },
     {
      "v": 37,
-     "text": "This is what you should ask a prophet: ‘What did Yahweh answer you?’ or ‘What has Yahweh said?’"
+     "text": "Say this to the prophet: ‘What has Yahweh answered you?’ and ‘What has Yahweh said?’"
     },
     {
      "v": 38,
-     "text": "But suppose you keep saying ‘Yahweh’s load.’ Then Yahweh says: ‘I told you not to say “Yahweh’s load.” You said it anyway."
+     "text": "But if you do say ‘Yahweh’s burden,’ this is what Yahweh says: Because you have used these words, ‘Yahweh’s burden,’ when I sent word to you not to say ‘Yahweh’s burden,’"
     },
     {
      "v": 39,
-     "text": "So I will lift you up{h} and hurl you from My sight. The same goes for the city I gave to you and your ancestors."
+     "text": "I will utterly forget you, and I will cast you and the city I gave you and your ancestors away from my presence.{i}"
     },
     {
      "v": 40,
-     "text": "Shame will fall on you and stay forever. People will never forget your disgrace.’”"
+     "text": "I will bring on you lasting disgrace and lasting shame that will not be forgotten.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "23:5",
-     "text": "Hebrew tsemach, “sprout” or “shoot.” It is a title for the future king from David’s family (33:15; Zechariah 3:8)."
+     "ref": "23:2",
+     "text": "The same Hebrew root is used for the shepherds’ failure to attend to the flock and Yahweh’s attending to their wrongdoing. It appears again in verse 4 for sheep being missed."
     },
     {
      "m": "b",
      "ref": "23:6",
-     "text": "Hebrew Yahweh tsidqenu. It may be a play on the name of King Zedekiah, Tsidqiyyahu, “Yahweh is my right.”"
+     "text": "The Hebrew name means ‘Yahweh is our righteousness.’ The preceding line describes the promised king, and this line gives the name as a whole."
     },
     {
      "m": "c",
-     "ref": "23:8",
-     "text": "The Septuagint puts verses 7-8 after verse 40. Verses 7-8 nearly repeat 16:14-15."
+     "ref": "23:9",
+     "text": "‘Concerning the prophets’ appears inside the numbered Hebrew verse; the reader’s editorial subheading is separate."
     },
     {
      "m": "d",
-     "ref": "23:10",
-     "text": "Or, with some ancient copies, “because of these things.”"
+     "ref": "23:17",
+     "text": "Here ‘Yahweh has spoken’ is part of the prophets’ claim, not the narrator’s endorsement."
     },
     {
      "m": "e",
-     "ref": "23:16",
-     "text": "Hebrew hevel, “breath” or “vapor.” They fill you with hopes that are empty."
+     "ref": "23:18",
+     "text": "The WLC reading tradition has ‘his word’ in the last question; the written form has ‘my words.’"
     },
     {
      "m": "f",
-     "ref": "23:18",
-     "text": "Hebrew sod, the council of heavenly beings around Yahweh (compare 1 Kings 22:19-22)."
+     "ref": "23:26",
+     "text": "The Hebrew is compressed and may carry the question directly into verse 27. No named speaker beyond the surrounding divine address is supplied."
     },
     {
      "m": "g",
-     "ref": "23:33",
-     "text": "Hebrew massa means both “load” and “message.” It is something “lifted up.”"
+     "ref": "23:31",
+     "text": "Hebrew repeats the root of the word often rendered ‘declares’ in genuine divine speech. This pointed repetition mocks prophets claiming an oracle of their own."
     },
     {
      "m": "h",
+     "ref": "23:33",
+     "text": "The Hebrew word massa can mean a load or a prophetic pronouncement. This edition reads the written Hebrew as a question, ‘What burden?’ A different division of the same consonants yields ‘You are the burden.’"
+    },
+    {
+     "m": "i",
      "ref": "23:39",
-     "text": "Some Hebrew copies and ancient versions read “I will forget you completely,” which sounds almost the same in Hebrew."
+     "text": "The written Hebrew wording is difficult. ‘Utterly forget’ follows the reading that hears the first verb as ‘forget’; a reading that hears it as ‘lift up’ links it to the ‘burden’ wordplay. Verse 40 also uses ‘forget.’"
     }
    ],
    "subheads": {
@@ -3544,60 +3564,50 @@
    "verses": [
     {
      "v": 1,
-     "text": "Yahweh showed me two baskets of figs placed in front of Yahweh’s temple. Nebuchadnezzar king of Babylon had already carried Jeconiah{a} son of Jehoiakim, king of Judah, off from Jerusalem. Nebuchadnezzar had also seized Judah’s officials, skilled workers, and metalworkers,{b} and taken them all to Babylon."
+     "text": "Yahweh showed me two baskets of figs set in front of his temple. This was after King Nebuchadrezzar of Babylon had taken Jeconiah son of Jehoiakim, king of Judah, into exile, along with Judah’s officials, craftworkers and metalworkers. He took them from Jerusalem to Babylon.{a}"
     },
     {
      "v": 2,
-     "text": "One basket held excellent figs, like the first to ripen. The other held terrible figs, so rotten that nobody could eat them."
+     "text": "One basket contained very good figs, like the first ripe figs. The other contained very bad figs, too spoiled to eat."
     },
     {
      "v": 3,
-     "text": "Yahweh asked me, “Jeremiah, what do you see?” I said, “Figs. The good ones are very good. The bad ones are very bad, too rotten to eat.”"
+     "text": "Yahweh asked me, “What do you see, Jeremiah?” I said, “Figs. The good figs are very good and the bad ones are very bad, too spoiled to eat.”"
     },
     {
      "v": 4,
-     "text": "Next, Yahweh sent me this message."
+     "text": "Then Yahweh’s word came to me:"
     },
     {
      "v": 5,
-     "text": "“Yahweh, the God of Israel, says this: The good figs stand for the people of Judah I sent away from this place to the land of the Chaldeans. I will treat them as good."
+     "text": "“This is what Yahweh, the God of Israel, says: Like these good figs, I will look with favor on the exiles from Judah whom I sent from this place to the land of the Chaldeans."
     },
     {
      "v": 6,
-     "text": "I will keep watch over them for their good and lead them back to this land. I will build them up and never tear them down. I will plant them and never uproot them."
+     "text": "I will watch over them for good and bring them back to this land. I will build them up instead of tearing them down. I will plant them instead of uprooting them."
     },
     {
      "v": 7,
-     "text": "I will give them a heart that knows Me, so they will realize I am Yahweh. They will be My people, and I will be their God. Then they will turn back to Me with all their hearts."
+     "text": "I will give them a heart that knows me, that I am Yahweh. They will be my people, and I will be their God, for they will return to me with their whole heart."
     },
     {
      "v": 8,
-     "text": "“But I will treat King Zedekiah of Judah like the rotten figs that nobody can eat,” Yahweh says. “His officials will be treated the same. So will the survivors left behind in Jerusalem, and the ones who settled in Egypt."
+     "text": "But like the bad figs, too spoiled to eat,” says Yahweh, “so I will deal with Zedekiah king of Judah, his officials, the survivors of Jerusalem still in this land and those living in Egypt."
     },
     {
      "v": 9,
-     "text": "I will make them a horror and a disaster{c} for every kingdom on earth. Wherever I scatter them, people will insult them, joke about them, mock them, and curse them."
+     "text": "I will make them a horror and a calamity to all the kingdoms of the earth, an object of reproach, a byword, a taunt and a curse wherever I drive them."
     },
     {
      "v": 10,
-     "text": "I will send the sword, hunger, and sickness on them until they are gone from the land I gave them and their ancestors.”"
+     "text": "I will send sword, famine and plague against them until they are gone from the soil I gave them and their ancestors.”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "24:1",
-     "text": "Jeconiah is another form of the name Jehoiachin (see the note at 22:24). He was taken away in 597 B.C."
-    },
-    {
-     "m": "b",
-     "ref": "24:1",
-     "text": "Or “the smiths.” The Hebrew word masger may mean “locksmith” or “wall builder.”"
-    },
-    {
-     "m": "c",
-     "ref": "24:9",
-     "text": "Hebrew “a horror for disaster.” The Septuagint reads, “I will scatter them to every kingdom of the earth.”"
+     "text": "The Hebrew titles name skilled craftworkers and another group often understood as metalworkers or locksmiths; their exact trades are uncertain."
     }
    ],
    "subheads": {
@@ -3619,222 +3629,187 @@
    "verses": [
     {
      "v": 1,
-     "text": "In the fourth year that Jehoiakim son of Josiah ruled Judah, Jeremiah received a word about all the people of Judah. That same year was Nebuchadrezzar’s first as king of Babylon.{a}"
+     "text": "This message came to Jeremiah concerning all the people of Judah in the fourth year of Jehoiakim son of Josiah, king of Judah. It was the first year of Nebuchadrezzar, king of Babylon."
     },
     {
      "v": 2,
-     "text": "Jeremiah the prophet gave this word to everybody in Judah and everybody living in Jerusalem."
+     "text": "Jeremiah the prophet spoke it to all the people of Judah and all Jerusalem’s inhabitants:"
     },
     {
      "v": 3,
-     "text": "“Yahweh’s messages have been coming to me for twenty-three years now. They began in the thirteenth year of Josiah son of Amon, king of Judah, and they have not stopped. I rose early again and again to tell you. You refused to listen."
+     "text": "“From the thirteenth year of Josiah son of Amon, king of Judah, until today, twenty-three years in all, Yahweh’s word has come to me. I have spoken to you again and again, but you have not listened."
     },
     {
      "v": 4,
-     "text": "Yahweh also kept sending you His servants the prophets, over and over. You never listened to them. You never even turned your ears their way."
+     "text": "Yahweh has sent you all his servants the prophets, time after time, but you did not listen or even give ear to hear."
     },
     {
      "v": 5,
-     "text": "Their message was this: ‘Each of you, quit your evil life and your wicked deeds. Then you can stay in the land Yahweh gave you and your ancestors, to keep from now on."
+     "text": "They said, ‘Please turn, each of you, from the evil way you live and the evil things you do. Live on the soil Yahweh gave you and your ancestors, from long ago and for all time."
     },
     {
      "v": 6,
-     "text": "Do not chase after other gods to serve and kneel to them. Do not anger Me with figures your hands have made. If you obey, I will do you no harm.’"
+     "text": "Do not follow other gods to serve them and bow to them. Do not provoke me with what your hands have made, and I will not bring harm on you.’"
     },
     {
      "v": 7,
-     "text": "But you ignored Me,” Yahweh announces. “You made Me angry with your idols, and you brought harm on yourselves.{b}"
+     "text": "‘But you did not listen to me,’ declares Yahweh. ‘You provoked me with what your hands made, to your own harm.’"
     },
     {
      "v": 8,
-     "text": "“So Yahweh of Armies says: You would not obey My words."
+     "text": "So this is what Yahweh of armies says: ‘Because you would not heed my words,"
     },
     {
      "v": 9,
-     "text": "Watch Me. I am calling every northern tribe,” Yahweh announces. “I am also calling My servant Nebuchadrezzar king of Babylon.{c} I will lead them to attack this land and everyone in it, and also the nations around it. I will set them apart for destruction.{d} They will become something people stare at in shock, whistle about, and call a ruin forever."
+     "text": "I will send for all the clans of the north, declares Yahweh, and for my servant Nebuchadrezzar, king of Babylon. I will bring them against this land, its inhabitants and all the surrounding nations. I will devote them to destruction and make them a desolation, an object of scorn and ruins that will last.{a}"
     },
     {
      "v": 10,
-     "text": "I will take away the sounds of laughing and singing. I will end the voices of the groom and the bride. There will be no hum of the grinding stone and no light from a lamp."
+     "text": "I will take away the sounds of joy and gladness, the voices of bridegroom and bride, the sound of grinding stones and the light of the lamp."
     },
     {
      "v": 11,
-     "text": "This whole country will turn into a ruined, horrible place. Babylon’s king will be served by these nations for seventy years.{e}"
+     "text": "This whole land will become a desolate ruin, and these nations will serve the king of Babylon for seventy years."
     },
     {
      "v": 12,
-     "text": "After those seventy years end, I will punish the king of Babylon and his nation for their guilt,” Yahweh announces. “I will turn the land of the Chaldeans into a wasteland for all time."
+     "text": "When the seventy years are over, I will call the king of Babylon and that nation to account for their guilt,’ declares Yahweh. ‘I will make the land of the Chaldeans a lasting waste."
     },
     {
      "v": 13,
-     "text": "I will do to that land everything I have spoken against it. Every word written in this book will happen, the book where Jeremiah told about all the nations.{f}"
+     "text": "I will bring on that land everything I spoke against it, everything written in this book that Jeremiah prophesied concerning all the nations."
     },
     {
      "v": 14,
-     "text": "Many nations and mighty kings will make slaves of the Babylonians too. I will pay them back for what they did and for everything their hands made.”{g}"
+     "text": "For many nations and great kings will make slaves of them in turn. I will pay them back for what they did, for the work of their hands.’”"
     },
     {
      "v": 15,
-     "text": "Yahweh, the God of Israel, gave me this order: “Get this cup out of My hand. It holds the wine of My fury. Every nation I send you to must drink from it."
+     "text": "This is what Yahweh, the God of Israel, told me: “Take from my hand this cup of wine, the wine of wrath. Make all the nations to whom I am sending you drink from it."
     },
     {
      "v": 16,
-     "text": "When they drink, they will wobble and act insane. A sword is coming among them, and I am the One who sends it.”"
+     "text": "They will drink, stagger and lose their senses because of the sword I am sending among them.”"
     },
     {
      "v": 17,
-     "text": "I took the cup out of Yahweh’s hand. Then I made every nation drink, one after another, wherever Yahweh sent me."
+     "text": "I took the cup from Yahweh’s hand and made every nation to whom Yahweh sent me drink:"
     },
     {
      "v": 18,
-     "text": "First came Jerusalem and the towns of Judah, with their kings and officials. They would become a ruin, a horror, something to hiss at, and a curse, as they are today."
+     "text": "Jerusalem and Judah’s towns with their kings and officials, to make them a ruin and a desolation, an object of scorn and a curse, as they are today;"
     },
     {
      "v": 19,
-     "text": "Next came Pharaoh king of Egypt, his servants, his leaders, and all his people,"
+     "text": "Pharaoh king of Egypt, his servants, his officials and all his people;"
     },
     {
      "v": 20,
-     "text": "and all the foreign peoples living there.{h} Then came all the kings of the land of Uz.{i} Then came all the Philistine kings, from Ashkelon, Gaza, and Ekron, and the few left in Ashdod."
+     "text": "all the mixed peoples; all the kings of the land of Uz; all the kings of the Philistines’ land; Ashkelon, Gaza, Ekron and what is left of Ashdod;{b}"
     },
     {
      "v": 21,
-     "text": "Then came Edom, Moab, and the Ammonites."
+     "text": "Edom, Moab and the Ammonites;"
     },
     {
      "v": 22,
-     "text": "Then came all the kings of Tyre and of Sidon, and the kings of the coastlands across the sea."
+     "text": "all the kings of Tyre and Sidon and the kings of the coastlands across the sea;"
     },
     {
      "v": 23,
-     "text": "Then came Dedan, Tema, Buz, and everyone who cuts his hair at the temples."
+     "text": "Dedan, Tema, Buz and all those who clip the edges of their hair;"
     },
     {
      "v": 24,
-     "text": "Then came all the kings of Arabia, and all the kings of the foreign peoples camping in the desert."
+     "text": "all the kings of Arabia and all the kings of the mixed peoples living in the wilderness;"
     },
     {
      "v": 25,
-     "text": "Then came all the kings of Zimri,{j} Elam, and Media,"
+     "text": "all the kings of Zimri, Elam and Media;"
     },
     {
      "v": 26,
-     "text": "and every king of the north, near or far, in turn. Every kingdom on earth drank, in fact. After them all, the king of Sheshach{k} would drink."
+     "text": "all the kings of the north, near and far, one after another; and all the kingdoms on the face of the earth. The king of Sheshach will drink after them.{c}"
     },
     {
      "v": 27,
-     "text": "“Then tell them, ‘Yahweh of Armies, the God of Israel, says: Drink until you are drunk. Be sick. Fall and never rise again. I am sending a sword among you.’"
+     "text": "“Tell them this: ‘This is what Yahweh of armies, the God of Israel, says: Drink, become drunk, vomit, and fall without getting up, because of the sword I am sending among you.’"
     },
     {
      "v": 28,
-     "text": "And suppose they refuse to take the cup from you. Then tell them, ‘Yahweh of Armies says: You will drink it, like it or not!"
+     "text": "If they refuse to take the cup from your hand and drink, tell them, ‘This is what Yahweh of armies says: You will certainly drink!"
     },
     {
      "v": 29,
-     "text": "Think about this. I have begun to bring disaster on the city that carries My name. Did you expect to escape? You will not escape. I am calling for a sword against everyone living on earth,’ Yahweh of Armies announces."
+     "text": "Look, I am beginning to bring disaster on the city that bears my name. Will you go unpunished? You will not go unpunished. For I am calling for a sword against everyone who lives on earth,’ declares Yahweh of armies."
     },
     {
      "v": 30,
-     "text": "“Now speak all these words to them as a prophet. Tell them:\n‘Yahweh roars from heaven.\nFrom His holy home His voice thunders.\nHe roars loudly at His own land.\nHe shouts like people stomping on grapes.\nHis shout is aimed at everyone on earth."
+     "text": "Prophesy all these words against them. Say to them:\nYahweh will roar from on high, and from his holy dwelling he will raise his voice.\nHe will roar fiercely over his pasture and shout like those who tread grapes, against all who live on earth.{d}"
     },
     {
      "v": 31,
-     "text": "The noise echoes to the ends of the earth,\nbecause Yahweh has a charge to bring against the nations.\nHe is putting all people on trial.\nHe gives the wicked over to the sword,’\nYahweh announces.”"
+     "text": "The uproar reaches the end of the earth, for Yahweh has a case against the nations.\nHe brings all humanity to judgment; he has handed the wicked over to the sword,” declares Yahweh."
     },
     {
      "v": 32,
-     "text": "Yahweh of Armies says:\n“Look, disaster is spreading\nfrom one nation to the next.\nA huge storm is rising\nfrom the far corners of the earth.”"
+     "text": "This is what Yahweh of armies says: “Disaster is spreading from nation to nation,\nand a great storm is rising from the far ends of the earth."
     },
     {
      "v": 33,
-     "text": "Those Yahweh kills on that day will be found everywhere, from one end of the earth to the other. Nobody will cry over them, collect them, or bury them. They will be like manure spread on the ground."
+     "text": "Those slain by Yahweh on that day will lie from one end of the earth to the other.\nThey will not be mourned, gathered or buried; they will lie like dung on the ground.”"
     },
     {
      "v": 34,
-     "text": "“Howl, you shepherds! Scream!\nRoll in the dirt, you leaders of the flock.\nYour time to be slaughtered has come.\nYou will be scattered{l}\nand fall like a fine clay jar that breaks."
+     "text": "Wail and cry out, you shepherds! Roll in the dust, you leaders of the flock!\nThe days for your slaughter and scattering have come; you will fall like a costly vessel.{e}"
     },
     {
      "v": 35,
-     "text": "The shepherds will have nowhere to run.\nThe leaders of the flock will not escape."
+     "text": "The shepherds will have nowhere to flee,\nand the leaders of the flock will have no escape."
     },
     {
      "v": 36,
-     "text": "Hear the shepherds screaming!\nHear the wailing of the flock’s leaders!\nYahweh is wrecking their pasture."
+     "text": "Listen to the cries of the shepherds and the wailing of the leaders of the flock,\nfor Yahweh is laying their pasture waste."
     },
     {
      "v": 37,
-     "text": "The calm sheep pens are destroyed\nby Yahweh’s burning anger."
+     "text": "The peaceful grazing grounds are silenced\nbecause of Yahweh’s burning anger."
     },
     {
      "v": 38,
-     "text": "He has come out of His hiding place like a lion.\nTheir land is now a desert,\nbecause of the cruel sword{m}\nand Yahweh’s blazing anger.”"
+     "text": "Like a young lion he has left his lair, for their land has become a wasteland\nbecause of the oppressor’s fury and because of his burning anger.{f}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "25:1",
-     "text": "That is, 605 B.C., the year of the battle of Carchemish (46:2). The Septuagint does not have the words in parentheses in the Hebrew text."
+     "ref": "25:9",
+     "text": "The wording keeps Babylon’s king named ‘my servant’ and the severe Hebrew term for devoting people or things to destruction."
     },
     {
      "m": "b",
-     "ref": "25:7",
-     "text": "The Septuagint has most of verse 7 only as “But you did not listen to Me.”"
+     "ref": "25:20",
+     "text": "The Hebrew term describes an assorted or mixed population; it need not be read as a distinct proper name here."
     },
     {
      "m": "c",
-     "ref": "25:9",
-     "text": "The Septuagint does not have “and Nebuchadrezzar king of Babylon, My servant.”"
+     "ref": "25:26",
+     "text": "Sheshach is the name in the Hebrew. Its consonants can be obtained from those of Babel by reversing the order of the Hebrew alphabet in the substitution."
     },
     {
      "m": "d",
-     "ref": "25:9",
-     "text": "Hebrew herem, total destruction set apart for God in holy war."
+     "ref": "25:30",
+     "text": "The Hebrew has the cry of those who tread; the use of the same cry for grape treading elsewhere supplies the picture. ‘His pasture’ can also be read as ‘his dwelling’ or ‘his fold.’"
     },
     {
      "m": "e",
-     "ref": "25:11",
-     "text": "People count the seventy years in different ways: from 605 B.C. to the fall of Babylon in 539 B.C., or from the first Temple’s fall (586 B.C.) to its rebuilding."
+     "ref": "25:34",
+     "text": "The Hebrew ends with a costly or desirable vessel, not a slaughter animal. The compressed phrase before it refers to the leaders being scattered."
     },
     {
      "m": "f",
-     "ref": "25:13",
-     "text": "In the Septuagint, verse 13 ends at “written in this book,” and the next words begin the messages about the nations."
-    },
-    {
-     "m": "g",
-     "ref": "25:14",
-     "text": "The Septuagint does not have verse 14."
-    },
-    {
-     "m": "h",
-     "ref": "25:20",
-     "text": "Or “all the mixed peoples.” Hebrew erev, perhaps foreign soldiers or settlers."
-    },
-    {
-     "m": "i",
-     "ref": "25:20",
-     "text": "The Septuagint does not have “all the kings of the land of Uz.” Uz was a region east or southeast of Israel."
-    },
-    {
-     "m": "j",
-     "ref": "25:25",
-     "text": "Zimri is not known from other places. It may be a code name like Sheshach (verse 26), or a copying mistake."
-    },
-    {
-     "m": "k",
-     "ref": "25:26",
-     "text": "Sheshach is a code word for Babel (Babylon). It uses atbash, a scribe’s trick that swaps each Hebrew letter for its mirror letter in the alphabet."
-    },
-    {
-     "m": "l",
-     "ref": "25:34",
-     "text": "The Hebrew is uncertain. Some read “and I will shatter you.”"
-    },
-    {
-     "m": "m",
      "ref": "25:38",
-     "text": "So some Hebrew copies (compare 46:16; 50:16). The Septuagint has “the great sword.”"
+     "text": "The difficult Hebrew has ‘the fury of the oppressor’ in the first phrase of anger. Other renderings may infer a sword, but none is named in this phrase of the pinned wording."
     }
    ],
    "subheads": {
