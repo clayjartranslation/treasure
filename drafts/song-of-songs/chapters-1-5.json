@@ -1,0 +1,559 @@
+{
+ "id": "song-of-songs",
+ "name": "Song of Songs",
+ "division": "Old Testament",
+ "sourceNote": "Song of Songs reader 1–5: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Song.xml. Raw SHA-256 5cd6ae36d32c059aaf794af5a5eaed914ac643486db3e412eb0b969760db82ca; Git blob 1feee17dd05ab7e51e5f6b684d092ef70e9aa0bc. All 77 source records map directly to stable numbered reader verses; 1:1 retains the numbered superscription, and existing pre-verse headings are editorial display metadata, not additional Hebrew text. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "1:1–17",
+    "reader": "1:1–17",
+    "verseOffset": 0
+   },
+   {
+    "source": "2:1–17",
+    "reader": "2:1–17",
+    "verseOffset": 0
+   },
+   {
+    "source": "3:1–11",
+    "reader": "3:1–11",
+    "verseOffset": 0
+   },
+   {
+    "source": "4:1–16",
+    "reader": "4:1–16",
+    "verseOffset": 0
+   },
+   {
+    "source": "5:1–16",
+    "reader": "5:1–16",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "paras": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12,
+    15,
+    16
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "The song above all songs, belonging to Solomon.{a}"
+    },
+    {
+     "v": 2,
+     "text": "Let him kiss me with kisses from his mouth!\nYour caresses are better than wine."
+    },
+    {
+     "v": 3,
+     "text": "Your oils smell sweet; your name is oil poured out.\nNo wonder the young women love you."
+    },
+    {
+     "v": 4,
+     "text": "Draw me after you; let us run!\nThe king has brought me into his chambers.\nWe will exult and take joy in you; we will praise your caresses more than wine.\nHow rightly they love you!{b}"
+    },
+    {
+     "v": 5,
+     "text": "I am dark and lovely, daughters of Jerusalem,\nlike the tents of Kedar, like the curtains of Solomon."
+    },
+    {
+     "v": 6,
+     "text": "Do not stare at me for being dark, for the sun has looked upon me.\nMy mother’s sons were angry with me; they put me in charge of the vineyards.\nMy own vineyard I did not keep."
+    },
+    {
+     "v": 7,
+     "text": "Tell me, you whom my heart loves, where you pasture your flock, where you rest it at noon.\nWhy should I be like a veiled woman beside the flocks of your companions?{c}"
+    },
+    {
+     "v": 8,
+     "text": "If you do not know, loveliest of women, follow the tracks of the flock.\nGraze your young goats beside the shepherds’ tents."
+    },
+    {
+     "v": 9,
+     "text": "I compare you, my darling, to my mare among Pharaoh’s chariots."
+    },
+    {
+     "v": 10,
+     "text": "Your cheeks are lovely with their ornaments,\nyour neck with its strings of beads."
+    },
+    {
+     "v": 11,
+     "text": "We will make you ornaments of gold\nstudded with silver."
+    },
+    {
+     "v": 12,
+     "text": "While the king was at his banquet,\nmy nard gave off its scent."
+    },
+    {
+     "v": 13,
+     "text": "My beloved is to me a little bundle of myrrh\nthat spends the night between my breasts."
+    },
+    {
+     "v": 14,
+     "text": "My beloved is to me a cluster of henna blossoms\nin the vineyards of En Gedi."
+    },
+    {
+     "v": 15,
+     "text": "How lovely you are, my darling, how lovely!\nYour eyes are doves."
+    },
+    {
+     "v": 16,
+     "text": "How handsome you are, my beloved, how delightful!\nThe couch we share is green."
+    },
+    {
+     "v": 17,
+     "text": "Our houses have cedar beams\nand rafters of cypress.{d}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "1:1",
+     "text": "‘Song above all songs’ is a Hebrew superlative. The relation to Solomon can signify authorship, association, or dedication; the superscription does not assign the poem’s other voices. The existing chapter label remains separate from this numbered verse."
+    },
+    {
+     "m": "b",
+     "ref": "1:4",
+     "text": "The text shifts from singular to plural and names ‘the king’ without explicitly identifying him as the person addressed."
+    },
+    {
+     "m": "c",
+     "ref": "1:7",
+     "text": "The rare form can suggest someone veiled or wrapped; ‘wandering’ has also been proposed. The Hebrew does not say why the speaker would be so described."
+    },
+    {
+     "m": "d",
+     "ref": "1:17",
+     "text": "The building word, taken as ‘rafters,’ follows the Masoretic reading tradition. Identification of the second evergreen is uncertain."
+    }
+   ],
+   "title": "The Song of Songs",
+   "subheads": {
+    "2": "She Longs for Him",
+    "5": "Dark but Lovely",
+    "8": "He Answers",
+    "12": "Love Between Them"
+   }
+  },
+  {
+   "n": 2,
+   "paras": [
+    1,
+    2,
+    3,
+    8,
+    16
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "I am a crocus of Sharon,\na lily of the valleys.{a}"
+    },
+    {
+     "v": 2,
+     "text": "Like a lily among thorns,\nso is my darling among the young women."
+    },
+    {
+     "v": 3,
+     "text": "Like an apple tree among forest trees,\nso is my beloved among the young men.\nI longed for his shade and sat under it; his fruit tasted sweet to me.{b}"
+    },
+    {
+     "v": 4,
+     "text": "He brought me to the house of wine,\nand his banner over me was love.{c}"
+    },
+    {
+     "v": 5,
+     "text": "Strengthen me with raisin cakes; refresh me with apples,\nfor I am sick with love."
+    },
+    {
+     "v": 6,
+     "text": "His left hand is beneath my head,\nand his right hand embraces me."
+    },
+    {
+     "v": 7,
+     "text": "I put you under oath, daughters of Jerusalem, by the gazelles or the does of the field:\ndo not wake love or stir it until it wishes to rise.{d}"
+    },
+    {
+     "v": 8,
+     "text": "The voice of my beloved! Look, here he comes,\nleaping across the mountains, bounding over the hills."
+    },
+    {
+     "v": 9,
+     "text": "My beloved is like a gazelle or a young stag.\nThere he stands behind our wall,\nlooking in through the windows, peering through the lattice."
+    },
+    {
+     "v": 10,
+     "text": "My beloved spoke and said to me,\n“Get up, my darling, my beautiful one. Come away!"
+    },
+    {
+     "v": 11,
+     "text": "Look, the winter has passed;\nthe rain is over and gone."
+    },
+    {
+     "v": 12,
+     "text": "Blossoms have appeared across the land; the season of singing has arrived,\nand the turtledove’s call is heard in our land.{e}"
+    },
+    {
+     "v": 13,
+     "text": "The fig tree ripens its early figs, and blossoming vines release their fragrance.\nGet up, my darling, my beautiful one. Come away!"
+    },
+    {
+     "v": 14,
+     "text": "My dove, in the clefts of the rock, in the shelter of the cliff,\nlet me see your face and hear your voice,\nfor your voice is sweet and your face is lovely.”"
+    },
+    {
+     "v": 15,
+     "text": "Catch the foxes for us, the little foxes that ruin vineyards,\nfor our vineyards are in bloom.{f}"
+    },
+    {
+     "v": 16,
+     "text": "My beloved is mine, and I am his;\nhe grazes among the lilies.{g}"
+    },
+    {
+     "v": 17,
+     "text": "Until the day breathes and the shadows flee, turn, my beloved.\nBe like a gazelle or a young stag on the mountains of Bether.{h}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "2:1",
+     "text": "The first flower may be a crocus or another spring flower. The Hebrew names Sharon and leaves the precise species uncertain."
+    },
+    {
+     "m": "b",
+     "ref": "2:3",
+     "text": "‘Apple tree’ is traditional for tappuach; another fragrant fruit tree is possible. The same fruit recurs in verse 5."
+    },
+    {
+     "m": "c",
+     "ref": "2:4",
+     "text": "Literally ‘house of wine.’ ‘Banner’ reflects the usual sense of the noun here, but its exact force is debated."
+    },
+    {
+     "m": "d",
+     "ref": "2:7",
+     "text": "The oath appeals to gazelles or field does; ‘love’ is personified without specifying which lover must wake. The same refrain recurs in 3:5."
+    },
+    {
+     "m": "e",
+     "ref": "2:12",
+     "text": "The Hebrew word can mean singing or pruning. The next line names the turtledove’s call."
+    },
+    {
+     "m": "f",
+     "ref": "2:15",
+     "text": "The command is plural and the speaker is not expressly identified. The foxes and flowering vineyards remain in the verse without an assigned symbolic meaning."
+    },
+    {
+     "m": "g",
+     "ref": "2:16",
+     "text": "The verb can mean grazing, feeding, or pasturing a flock; the Hebrew names no flock here."
+    },
+    {
+     "m": "h",
+     "ref": "2:17",
+     "text": "The timing is expressed as the day breathing and shadows fleeing, without specifying dawn or evening. Bether may be a place name or refer to divided or rugged mountains."
+    }
+   ],
+   "subheads": {
+    "1": "A Flower and a Lily",
+    "8": "Spring Calls",
+    "16": "I Am His"
+   }
+  },
+  {
+   "n": 3,
+   "paras": [
+    1,
+    6
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Night after night on my bed I searched for the one my heart loves.\nI searched for him but did not find him."
+    },
+    {
+     "v": 2,
+     "text": "“I will get up and go around the city, through the marketplaces and open squares.\nI will look for the one my heart loves.”\nI searched for him but did not find him."
+    },
+    {
+     "v": 3,
+     "text": "The watchmen making their rounds through the city found me.\n“Have you seen the one my heart loves?”"
+    },
+    {
+     "v": 4,
+     "text": "I had scarcely passed them when I found the one my heart loves.\nI held him and would not let him go until I brought him to my mother’s house,\nto the room of the woman who conceived me."
+    },
+    {
+     "v": 5,
+     "text": "I put you under oath, daughters of Jerusalem, by the gazelles or the does of the field:\ndo not wake love or stir it until it wishes to rise."
+    },
+    {
+     "v": 6,
+     "text": "Who is this coming up from the wilderness like columns of smoke,\nscented with myrrh and frankincense, with every fragrant powder a merchant sells?{a}"
+    },
+    {
+     "v": 7,
+     "text": "Look, Solomon’s traveling couch!\nSixty warriors surround it, warriors of Israel."
+    },
+    {
+     "v": 8,
+     "text": "All carry swords and know warfare;\neach has his sword at his side, because of terror in the night."
+    },
+    {
+     "v": 9,
+     "text": "King Solomon made himself a carriage\nfrom the timber of Lebanon.{b}"
+    },
+    {
+     "v": 10,
+     "text": "He made its posts of silver, its support of gold, its seat of purple.\nInside it was inlaid with love by the daughters of Jerusalem.{c}"
+    },
+    {
+     "v": 11,
+     "text": "Come out, daughters of Zion, and look at King Solomon,\nat the crown his mother placed on him the day of his wedding,\nthe day his heart rejoiced."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "3:6",
+     "text": "The Hebrew uses a feminine ‘who is this?’ without naming the figure; the next verse introduces Solomon’s traveling couch."
+    },
+    {
+     "m": "b",
+     "ref": "3:9",
+     "text": "The precise design of the carriage or litter is uncertain; the Hebrew gives no means of transport."
+    },
+    {
+     "m": "c",
+     "ref": "3:10",
+     "text": "The last phrase can mean that the daughters supplied the decoration or that it was made lovingly by them. The link between ‘love’ and the inlay is terse."
+    }
+   ],
+   "subheads": {
+    "1": "Searching at Night",
+    "6": "Solomon’s Carriage"
+   }
+  },
+  {
+   "n": 4,
+   "paras": [
+    1,
+    8,
+    16
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "How lovely you are, my darling, how lovely!\nYour eyes are doves behind your veil.\nYour hair is like a flock of goats streaming down Mount Gilead."
+    },
+    {
+     "v": 2,
+     "text": "Your teeth are like newly shorn sheep coming up after washing.\nEvery one has its twin; not one has lost its young."
+    },
+    {
+     "v": 3,
+     "text": "Your lips are like a scarlet thread, and your speech is lovely.\nYour temple behind your veil is like a slice of pomegranate."
+    },
+    {
+     "v": 4,
+     "text": "Your neck is like David’s tower, built in rows of stone.\nA thousand shields hang upon it, all of them shields of warriors.{a}"
+    },
+    {
+     "v": 5,
+     "text": "Your two breasts are like two fawns, twins of a gazelle,\ngrazing among the lilies."
+    },
+    {
+     "v": 6,
+     "text": "Until the day breathes and the shadows flee,\nI will go to the mountain of myrrh and the hill of frankincense."
+    },
+    {
+     "v": 7,
+     "text": "You are altogether lovely, my darling;\nthere is no flaw in you."
+    },
+    {
+     "v": 8,
+     "text": "Come with me from Lebanon, bride; come with me from Lebanon.\nLook out from the peak of Amana, from the peaks of Senir and Hermon,\nfrom the lions’ dens and the leopards’ mountains.{b}"
+    },
+    {
+     "v": 9,
+     "text": "You have captured my heart, my sister, my bride;\nyou have captured it with a single look, with one jewel from your necklace.{c}"
+    },
+    {
+     "v": 10,
+     "text": "How lovely your caresses are, my sister, my bride!\nYour caresses are better than wine, and your oils more fragrant than any spice."
+    },
+    {
+     "v": 11,
+     "text": "Your lips drip honeycomb, my bride; honey and milk lie under your tongue.\nYour clothes smell like Lebanon."
+    },
+    {
+     "v": 12,
+     "text": "A garden locked up is my sister, my bride,\na spring locked up, a fountain sealed.{d}"
+    },
+    {
+     "v": 13,
+     "text": "Your shoots are an orchard of pomegranates with choice fruit,\nhenna with nard,"
+    },
+    {
+     "v": 14,
+     "text": "nard and saffron, fragrant cane and cinnamon, with every frankincense tree,\nmyrrh and aloes, with all the finest spices."
+    },
+    {
+     "v": 15,
+     "text": "A fountain for gardens, a well of fresh water,\nstreams flowing from Lebanon."
+    },
+    {
+     "v": 16,
+     "text": "Wake up, north wind; come, south wind! Blow on my garden so its spices will flow.\nLet my beloved come into his garden and eat its choice fruit."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "4:4",
+     "text": "The rare building term is often understood as courses, terraces, or a structure equipped for hanging shields. David’s tower and the shields are explicit."
+    },
+    {
+     "m": "b",
+     "ref": "4:8",
+     "text": "The verb translated ‘look out’ can also be read as departing or descending. All four named places are retained without identifying the point of view."
+    },
+    {
+     "m": "c",
+     "ref": "4:9",
+     "text": "‘My sister, my bride’ is the poem’s address; it does not establish a literal family relationship. The Masoretic reading and written consonants differ in the gender of ‘one’ before ‘of your eyes’; here it is taken as a single look."
+    },
+    {
+     "m": "d",
+     "ref": "4:12",
+     "text": "The pointed WLC has two different nouns here: ‘garden’ followed by the uncommon gal, taken here as a spring. The final line independently names a sealed fountain."
+    }
+   ],
+   "subheads": {
+    "1": "He Praises Her Beauty",
+    "8": "A Locked Garden",
+    "16": "She Invites Him"
+   }
+  },
+  {
+   "n": 5,
+   "paras": [
+    1,
+    2,
+    9,
+    10
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "I have come into my garden, my sister, my bride.\nI have gathered my myrrh with my spices, eaten my honeycomb with my honey,\ndrunk my wine with my milk.\nEat, friends; drink, and drink deeply, lovers!{a}"
+    },
+    {
+     "v": 2,
+     "text": "I was asleep, but my heart was awake. The sound of my beloved knocking!\n“Open to me, my sister, my darling, my dove, my flawless one.\nMy head is covered with dew, my locks with the drops of the night.”{b}"
+    },
+    {
+     "v": 3,
+     "text": "“I have taken off my tunic; why should I put it on again?\nI have washed my feet; why should I dirty them?”"
+    },
+    {
+     "v": 4,
+     "text": "My beloved put his hand through the opening,\nand I was stirred deep within for him."
+    },
+    {
+     "v": 5,
+     "text": "I got up to open for my beloved. My hands dripped myrrh,\nmy fingers dripped flowing myrrh onto the handles of the latch."
+    },
+    {
+     "v": 6,
+     "text": "I opened for my beloved, but he had slipped away and gone.\nMy heart went out when he spoke. I looked for him but did not find him;\nI called to him but he did not answer.{c}"
+    },
+    {
+     "v": 7,
+     "text": "The watchmen making their rounds through the city found me.\nThey struck and wounded me; the guards of the walls took my wrap from me."
+    },
+    {
+     "v": 8,
+     "text": "I put you under oath, daughters of Jerusalem, if you find my beloved,\nwhat will you tell him? That I am sick with love."
+    },
+    {
+     "v": 9,
+     "text": "What makes your beloved more than another beloved, loveliest of women?\nWhat makes your beloved more than another, that you put us under such an oath?"
+    },
+    {
+     "v": 10,
+     "text": "My beloved is radiant and ruddy;\nhe stands out among ten thousand."
+    },
+    {
+     "v": 11,
+     "text": "His head is fine gold, pure gold;\nhis curls are wavy, black as a raven."
+    },
+    {
+     "v": 12,
+     "text": "His eyes are like doves by channels of water,\nbathing in milk, perched beside a full pool.{d}"
+    },
+    {
+     "v": 13,
+     "text": "His cheeks are like beds of spice, like mounds of fragrant herbs;\nhis lips are lilies dripping flowing myrrh."
+    },
+    {
+     "v": 14,
+     "text": "His hands are gold cylinders set with beryl;\nhis body is polished ivory overlaid with sapphires.{e}"
+    },
+    {
+     "v": 15,
+     "text": "His legs are pillars of alabaster set on bases of pure gold.\nHis appearance is like Lebanon, choice as the cedars."
+    },
+    {
+     "v": 16,
+     "text": "His mouth is all sweetness, and all of him is desirable.\nThis is my beloved, this is my friend, daughters of Jerusalem."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "5:1",
+     "text": "The final call is plural but its speaker is not identified. The last word can address lovers or refer to love; it is not a cast label."
+    },
+    {
+     "m": "b",
+     "ref": "5:2",
+     "text": "Being asleep while the heart is awake is the speaker’s own description. The verse does not call the following scene a dream."
+    },
+    {
+     "m": "c",
+     "ref": "5:6",
+     "text": "Literally, ‘my life went out when he spoke.’ The verse places this recollection after his departure without adding a new speech."
+    },
+    {
+     "m": "d",
+     "ref": "5:12",
+     "text": "The rare closing word suggests fullness, setting, or a full basin; ‘pool’ develops the water image and is not certain."
+    },
+    {
+     "m": "e",
+     "ref": "5:14",
+     "text": "The named stones are traditionally beryl and sapphire, but their ancient identifications may differ. The Hebrew’s body term can also mean the inward parts."
+    }
+   ],
+   "subheads": {
+    "1": "He Enjoys the Garden",
+    "2": "A Knock at the Door",
+    "9": "She Describes Him"
+   }
+  }
+ ]
+}
