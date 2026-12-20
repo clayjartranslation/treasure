@@ -1,0 +1,1603 @@
+{
+  "id": "jeremiah",
+  "name": "Jeremiah",
+  "division": "Old Testament",
+  "sourceNote": "Jeremiah reader 46–52: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Jer.xml. Raw SHA-256 0b54894a01c30c0d88b56c5e4fd6432688ef234e50227959cccb8c0a9209d762; Git blob aef38ee68cc7ad5cd5c6c6a956e7b4aa7d174775. All 265 numbered Hebrew source records in this draft map directly to stable reader verses without offsets (167 reader 46–50; 98 reader 51–52). Full book check: 1,364 source records map one-to-one to 1,364 stable reader verses; WLC 8:23 maps to reader 9:1, then WLC 9:1–25 to reader 9:2–26. No other seam. The numbered national oracle heading at 46:1, chapter 51 colophon at 51:64, and ensuing historical appendix remain distinct. Existing editorial paragraphs and headings remain separate from source verse text. © 2026 Jose Santiago. All rights reserved.",
+  "sourceVerseMap": {
+    "basis": "WLC (Open Scriptures OSIS)",
+    "ranges": [
+      {
+        "source": "46:1–28",
+        "reader": "46:1–28",
+        "verseOffset": 0
+      },
+      {
+        "source": "47:1–7",
+        "reader": "47:1–7",
+        "verseOffset": 0
+      },
+      {
+        "source": "48:1–47",
+        "reader": "48:1–47",
+        "verseOffset": 0
+      },
+      {
+        "source": "49:1–39",
+        "reader": "49:1–39",
+        "verseOffset": 0
+      },
+      {
+        "source": "50:1–46",
+        "reader": "50:1–46",
+        "verseOffset": 0
+      },
+      {
+        "source": "51:1–64",
+        "reader": "51:1–64",
+        "verseOffset": 0
+      },
+      {
+        "source": "52:1–34",
+        "reader": "52:1–34",
+        "verseOffset": 0
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "n": 46,
+      "paras": [
+        1,
+        2,
+        7,
+        13,
+        20,
+        25,
+        27
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "This is Yahweh’s word that came to Jeremiah the prophet concerning the nations."
+        },
+        {
+          "v": 2,
+          "text": "Concerning Egypt: about the army of Pharaoh Neco king of Egypt, which was at Carchemish by the Euphrates River. Nebuchadnezzar king of Babylon defeated it in the fourth year of Jehoiakim son of Josiah, king of Judah."
+        },
+        {
+          "v": 3,
+          "text": "Set out shield and buckler!\nAdvance to battle!"
+        },
+        {
+          "v": 4,
+          "text": "Harness the horses. Mount up, riders!\nTake your places with helmets on.\nPolish the spears. Put on the armor!"
+        },
+        {
+          "v": 5,
+          "text": "What am I seeing? They are terrified and falling back.\nTheir warriors are beaten down. They flee in panic without looking back.\nTerror is on every side, declares Yahweh."
+        },
+        {
+          "v": 6,
+          "text": "Let the swift not get away or the warrior escape.\nIn the north, beside the Euphrates River, they stumbled and fell."
+        },
+        {
+          "v": 7,
+          "text": "Who is this rising like the Nile,\nits waters churning like rivers?"
+        },
+        {
+          "v": 8,
+          "text": "Egypt rises like the Nile, its waters churning like rivers.\nIt says, ‘I will rise and cover the earth.\nI will destroy the city and those who live in it.’"
+        },
+        {
+          "v": 9,
+          "text": "Charge, horses! Race on, chariots!\nLet the warriors come out: Cush and Put with their shields,\nand the people of Lud holding and drawing their bows."
+        },
+        {
+          "v": 10,
+          "text": "That day belongs to Lord Yahweh of armies,\na day to take vengeance on his enemies.\nThe sword will devour until it has had its fill of their blood.\nFor Lord Yahweh of armies has a sacrifice in the north, by the Euphrates River.{a}"
+        },
+        {
+          "v": 11,
+          "text": "Go up to Gilead and get balm, virgin daughter of Egypt.\nYou have used remedy after remedy for nothing. There is no healing for you."
+        },
+        {
+          "v": 12,
+          "text": "The nations have heard of your disgrace; your cry fills the earth.\nWarrior has stumbled against warrior, and both fell together."
+        },
+        {
+          "v": 13,
+          "text": "This is the word Yahweh spoke to Jeremiah the prophet about Nebuchadnezzar king of Babylon coming to strike Egypt."
+        },
+        {
+          "v": 14,
+          "text": "Announce this in Egypt, proclaim it in Migdol,\nproclaim it in Noph and Tahpanhes:\n‘Take your stand and get ready.\nThe sword has devoured everything around you.’"
+        },
+        {
+          "v": 15,
+          "text": "Why have your strong ones been swept away?\nHe did not stand, because Yahweh drove him down.{b}"
+        },
+        {
+          "v": 16,
+          "text": "He made many stumble. One fell against another.\nThey said, ‘Get up! Let us go back to our own people,\nto the land where we were born, away from the oppressor’s sword.’"
+        },
+        {
+          "v": 17,
+          "text": "There they called Pharaoh king of Egypt ‘Nothing but noise!’\nHe let the appointed time pass."
+        },
+        {
+          "v": 18,
+          "text": "As surely as I live, declares the King, whose name is Yahweh of armies,\nhe will come, as surely as Tabor stands among the mountains\nand Carmel stands by the sea."
+        },
+        {
+          "v": 19,
+          "text": "Pack what you will need for exile, daughter of Egypt, who live there.\nNoph will be laid waste, burned and left without anyone living in it."
+        },
+        {
+          "v": 20,
+          "text": "Egypt is a fine young heifer.\nA biting fly from the north is coming, it is coming!{c}"
+        },
+        {
+          "v": 21,
+          "text": "Even the hired soldiers among her are like stall-fed calves.\nThey too have turned and fled together; they did not hold their ground.\nThe day of disaster came upon them, the time they were called to account."
+        },
+        {
+          "v": 22,
+          "text": "She will make a sound like a snake moving away,\nfor they come in force. They come against her with axes like woodcutters."
+        },
+        {
+          "v": 23,
+          "text": "They cut down her forest, declares Yahweh, though it cannot be searched through.\nThey are more numerous than locusts, too many to count.{d}"
+        },
+        {
+          "v": 24,
+          "text": "Daughter Egypt is put to shame,\nhanded over to a people from the north."
+        },
+        {
+          "v": 25,
+          "text": "Yahweh of armies, the God of Israel, says, ‘I am calling Amon of No to account, along with Pharaoh and Egypt, her gods and her kings. I will call Pharaoh and those who trust him to account.{e}"
+        },
+        {
+          "v": 26,
+          "text": "I will give them over to those who seek their lives, to Nebuchadnezzar king of Babylon and his officers. Afterward Egypt will be inhabited as in former days,’ declares Yahweh."
+        },
+        {
+          "v": 27,
+          "text": "But you, Jacob my servant, do not fear; do not be dismayed, Israel.\nLook, I am rescuing you from far away and your descendants from the land of their captivity.\nJacob will return and have quiet and security. No one will frighten him."
+        },
+        {
+          "v": 28,
+          "text": "Do not fear, Jacob my servant, declares Yahweh, for I am with you.\nI will bring all the nations where I drove you to an end,\nbut I will not bring you to an end.\nI will discipline you justly; I will not leave you unpunished."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "46:10",
+          "text": "This verse treats the sword as if it were eating and drinking and pictures judgment as a sacrifice."
+        },
+        {
+          "m": "b",
+          "ref": "46:15",
+          "text": "The Hebrew begins with a plural or collective expression, ‘your mighty ones,’ then changes to singular. The term can also suggest a mighty bull; the Hebrew here does not name Apis."
+        },
+        {
+          "m": "c",
+          "ref": "46:20",
+          "text": "The rare word for the thing coming against the heifer may refer to a biting insect or a destructive force. The repeated ‘coming’ is retained."
+        },
+        {
+          "m": "d",
+          "ref": "46:23",
+          "text": "The phrase rendered ‘it cannot be searched through’ may describe the forest’s density or the impossibility of numbering what is pictured. The next clause compares the attackers to locusts."
+        },
+        {
+          "m": "e",
+          "ref": "46:25",
+          "text": "No is the name of the Egyptian city usually called Thebes; Amon is named alongside Pharaoh and Egypt’s other gods and kings. The repeated reference to Pharaoh is in the Hebrew."
+        }
+      ],
+      "subheads": {
+        "1": "Messages About the Nations",
+        "2": "Egypt Is Defeated at Carchemish",
+        "13": "Nebuchadrezzar Will Strike Egypt",
+        "27": "A Promise for Jacob"
+      }
+    },
+    {
+      "n": 47,
+      "paras": [
+        1
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "This is Yahweh’s word that came to Jeremiah the prophet concerning the Philistines, before Pharaoh struck Gaza."
+        },
+        {
+          "v": 2,
+          "text": "This is what Yahweh says:\n‘Look, waters are rising out of the north and becoming a sweeping torrent.\nThey will flood the land and all it holds, towns and those who live in them.\nPeople will cry out. Everyone living in the land will wail."
+        },
+        {
+          "v": 3,
+          "text": "At the pounding hooves of his stallions,\nthe rattling chariots and the roar of their wheels,\nfathers will not turn back for their children; their hands go limp."
+        },
+        {
+          "v": 4,
+          "text": "The day is coming to ruin all the Philistines,\nand cut off every remaining helper of Tyre and Sidon.\nFor Yahweh is devastating the Philistines,\nwhat remains of the coastland of Caphtor.’{a}"
+        },
+        {
+          "v": 5,
+          "text": "Gaza has shaved its head. Ashkelon has been silenced.\nYou who remain in their valley, how long will you mark yourselves in grief?{b}"
+        },
+        {
+          "v": 6,
+          "text": "‘Ah, sword of Yahweh, how long until you rest?\nGo back into your sheath! Be still and quiet!’"
+        },
+        {
+          "v": 7,
+          "text": "How can it rest when Yahweh has commanded it?\nHe has assigned it to Ashkelon and the seacoast.{c}"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "47:4",
+          "text": "Caphtor is called an island or coastland. The verse retains the place name rather than identifying it with certainty."
+        },
+        {
+          "m": "b",
+          "ref": "47:5",
+          "text": "The WLC reads ‘what remains of their valley.’ Shaving the head and the marks in the question are signs of mourning."
+        },
+        {
+          "m": "c",
+          "ref": "47:7",
+          "text": "The opening question addresses the sword. The Hebrew then uses a third-person form for the sword as the object of Yahweh’s command."
+        }
+      ],
+      "subheads": {
+        "1": "A Message About the Philistines"
+      }
+    },
+    {
+      "n": 48,
+      "paras": [
+        1,
+        11,
+        14,
+        21,
+        26,
+        40,
+        45
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Concerning Moab. This is what Yahweh of armies, the God of Israel, says:\n‘Grief for Nebo, for it has been ravaged!\nKiriathaim has been disgraced and captured;\nthe stronghold is disgraced and shattered.’{a}"
+        },
+        {
+          "v": 2,
+          "text": "Moab’s renown is gone. In Heshbon they devised disaster for her:\n‘Come, let us cut her off from being a nation.’\nMadmen, you too will be silenced. The sword will follow you.{b}"
+        },
+        {
+          "v": 3,
+          "text": "A cry comes from Horonaim:\n‘Devastation! Great ruin!’"
+        },
+        {
+          "v": 4,
+          "text": "Moab is broken.\nHer little ones give a cry.{c}"
+        },
+        {
+          "v": 5,
+          "text": "At the climb of Luhith they go up weeping, weeping as they climb;\non the descent to Horonaim they have heard the anguished cry of ruin."
+        },
+        {
+          "v": 6,
+          "text": "Run! Save your lives!\nBecome like the scrub in the wilderness.{d}"
+        },
+        {
+          "v": 7,
+          "text": "You trusted in what you made and in your treasures, so you too will be captured.\nChemosh will go into exile, his priests and officials together."
+        },
+        {
+          "v": 8,
+          "text": "The ravager will come to every town; not one will escape.\nThe valley will perish and the plateau be destroyed, as Yahweh said."
+        },
+        {
+          "v": 9,
+          "text": "Give Moab wings, for she must fly away.\nHer towns will lie deserted with no one living in them.{e}"
+        },
+        {
+          "v": 10,
+          "text": "A curse on anyone who does Yahweh’s work carelessly,\na curse on anyone who keeps his sword back from bloodshed!"
+        },
+        {
+          "v": 11,
+          "text": "Moab has been undisturbed from youth, like wine resting on its sediment.\nHe has never been poured from vessel to vessel or gone into exile.\nSo his flavor stayed with him, and his scent did not change."
+        },
+        {
+          "v": 12,
+          "text": "That is why days are coming, declares Yahweh, when I will send people to tip him out.\nThey will empty his vessels and smash their jars."
+        },
+        {
+          "v": 13,
+          "text": "Moab will be ashamed of Chemosh,\nas the house of Israel was ashamed of Bethel, in which it trusted."
+        },
+        {
+          "v": 14,
+          "text": "How can you say, ‘We are warriors, men ready for battle’?"
+        },
+        {
+          "v": 15,
+          "text": "Moab is ravaged; the destroyer has climbed to her towns.\nHer finest young men have gone down to their deaths,\ndeclares the King, whose name is Yahweh of armies.{f}"
+        },
+        {
+          "v": 16,
+          "text": "Moab’s disaster is near;\nthe calamity is coming very fast."
+        },
+        {
+          "v": 17,
+          "text": "Mourn for him, all his neighbors and all who know his name.\nSay, ‘How the strong staff is broken, the splendid rod!’"
+        },
+        {
+          "v": 18,
+          "text": "Come down from your place of honor; sit in thirst, daughter of Dibon.\nMoab’s ravager has come up against you and ruined your fortresses."
+        },
+        {
+          "v": 19,
+          "text": "Stand beside the road and watch, people of Aroer.\nAsk a man who has fled and a woman who has escaped, ‘What happened?’"
+        },
+        {
+          "v": 20,
+          "text": "Moab is disgraced, for she is shattered. Wail and cry out!\nAnnounce by the Arnon that Moab is ravaged."
+        },
+        {
+          "v": 21,
+          "text": "Judgment has reached the plateau:\nHolon, Jahzah, and Mephaath,"
+        },
+        {
+          "v": 22,
+          "text": "Dibon, Nebo, and Beth Diblathaim,"
+        },
+        {
+          "v": 23,
+          "text": "Kiriathaim, Beth Gamul, and Beth Meon,"
+        },
+        {
+          "v": 24,
+          "text": "Kerioth, Bozrah, and all the towns in Moab, far and near."
+        },
+        {
+          "v": 25,
+          "text": "Moab’s horn has been cut off. His arm is broken, declares Yahweh."
+        },
+        {
+          "v": 26,
+          "text": "Make him drunk, for he set himself up against Yahweh.\nMoab will flounder in his vomit, and he too will become a laughingstock."
+        },
+        {
+          "v": 27,
+          "text": "Was Israel not a laughingstock to you? Was he found among thieves?\nEvery time you speak about him, you shake your head in scorn."
+        },
+        {
+          "v": 28,
+          "text": "Leave the towns and live among the rocks, people of Moab.\nBe like a dove nesting on the far side of a ravine’s opening."
+        },
+        {
+          "v": 29,
+          "text": "We have heard of Moab’s pride. He is exceedingly proud:\nhis arrogance, his pride, his conceit, the high opinion he has of himself."
+        },
+        {
+          "v": 30,
+          "text": "I know his rage, declares Yahweh, but it amounts to nothing;\nhis boasts have accomplished nothing."
+        },
+        {
+          "v": 31,
+          "text": "So I wail for Moab and cry aloud for all Moab;\nthere is mourning for the people of Kir Heres.{g}"
+        },
+        {
+          "v": 32,
+          "text": "Vine of Sibmah, I weep for you more than for Jazer.\nYour shoots crossed the sea and reached the sea of Jazer.\nA ravager has fallen on your summer fruit and your grapes.{h}"
+        },
+        {
+          "v": 33,
+          "text": "Gladness and joy have been taken from the orchard land and the land of Moab.\nI have stopped the wine from the presses. No one treads grapes with shouts of joy.\nThere is shouting, but not that kind of shouting."
+        },
+        {
+          "v": 34,
+          "text": "The cry from Heshbon reaches Elealeh and Jahaz.\nTheir voices sound from Zoar to Horonaim and Eglath Shelishiyah.\nEven the waters of Nimrim will become a desolation."
+        },
+        {
+          "v": 35,
+          "text": "I will put an end in Moab, declares Yahweh,\nto anyone who goes up to a high place and burns offerings to his gods."
+        },
+        {
+          "v": 36,
+          "text": "So my heart moans like pipes for Moab;\nmy heart moans like pipes for the people of Kir Heres,\nfor the wealth they gained is gone."
+        },
+        {
+          "v": 37,
+          "text": "Every head is shaved and every beard is clipped.\nEveryone bears marks of mourning and wears sackcloth around the waist."
+        },
+        {
+          "v": 38,
+          "text": "On every roof in Moab and in all her public squares there is nothing but mourning.\nI have broken Moab like a vessel no one wants, declares Yahweh."
+        },
+        {
+          "v": 39,
+          "text": "How she is shattered! Wail!\nHow Moab has turned his back in shame!\nMoab has become a laughingstock and a horror to all around him."
+        },
+        {
+          "v": 40,
+          "text": "For this is what Yahweh says:\nLook, he swoops like an eagle and spreads his wings over Moab."
+        },
+        {
+          "v": 41,
+          "text": "Kerioth is captured; the strongholds are seized.\nOn that day the heart of Moab’s warriors will be like the heart of a woman in distress.{i}"
+        },
+        {
+          "v": 42,
+          "text": "Moab will be destroyed as a people, for he set himself up against Yahweh."
+        },
+        {
+          "v": 43,
+          "text": "Terror, pit, and snare await you, people of Moab, declares Yahweh.{j}"
+        },
+        {
+          "v": 44,
+          "text": "Whoever flees the terror will fall into the pit;\nwhoever climbs from the pit will be caught in the snare.\nFor I will bring upon Moab the year of reckoning, declares Yahweh."
+        },
+        {
+          "v": 45,
+          "text": "Fugitives stand exhausted under Heshbon’s shadow.\nFor a fire has come out from Heshbon, a flame from within Sihon.\nIt has consumed the temples of Moab’s head and the crown of the sons of tumult.{k}"
+        },
+        {
+          "v": 46,
+          "text": "Grief for you, Moab! The people of Chemosh have perished.\nYour sons have been taken captive, and your daughters carried away."
+        },
+        {
+          "v": 47,
+          "text": "Yet I will restore Moab’s fortunes in days to come, declares Yahweh.\nThis is the end of the judgment on Moab."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "48:1",
+          "text": "The Hebrew word for ‘stronghold’ could also be read here as the place name Misgab."
+        },
+        {
+          "m": "b",
+          "ref": "48:2",
+          "text": "Heshbon echoes the Hebrew verb for devising, and Madmen echoes the verb for being silenced."
+        },
+        {
+          "m": "c",
+          "ref": "48:4",
+          "text": "The Masoretic reading tradition points the written consonants as ‘her little ones.’"
+        },
+        {
+          "m": "d",
+          "ref": "48:6",
+          "text": "The Hebrew term is uncertain. It may describe a desert bush or name Aroer. The place called Aroer is named explicitly at verse 19."
+        },
+        {
+          "m": "e",
+          "ref": "48:9",
+          "text": "‘Wings’ is an uncertain rendering of a rare term here. The paired word can suggest flight or being laid waste; the next line clearly speaks of deserted towns."
+        },
+        {
+          "m": "f",
+          "ref": "48:15",
+          "text": "The Hebrew clause about going up to the towns does not name its subject. The destroyer is inferred from the context."
+        },
+        {
+          "m": "g",
+          "ref": "48:31",
+          "text": "The Hebrew changes from first person to third-person singular in the last clause, without naming the one who mourns."
+        },
+        {
+          "m": "h",
+          "ref": "48:32",
+          "text": "The Hebrew includes both ‘sea’ and ‘sea of Jazer’ without identifying either body of water here."
+        },
+        {
+          "m": "i",
+          "ref": "48:41",
+          "text": "The phrase may name Kerioth as in verse 24 or refer to the towns collectively. The Hebrew distress image does not explicitly specify labor here."
+        },
+        {
+          "m": "j",
+          "ref": "48:43",
+          "text": "The Hebrew makes a three-part sound pattern: paḥad, paḥat, paḥ, meaning terror, pit, and snare."
+        },
+        {
+          "m": "k",
+          "ref": "48:45",
+          "text": "‘Temples’ here means the sides of the head, not buildings. The literary imagery recalls Numbers 21:28 and 24:17 without using their wording to fill out this verse."
+        }
+      ],
+      "subheads": {
+        "1": "A Message About Moab",
+        "11": "Moab Has Been Comfortable",
+        "14": "Moab’s Pride",
+        "26": "Moab Will Be Laughed At",
+        "40": "No Escape for Moab"
+      }
+    },
+    {
+      "n": 49,
+      "paras": [
+        1,
+        7,
+        12,
+        23,
+        28,
+        34
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Concerning the Ammonites. This is what Yahweh says:\n‘Does Israel have no sons? Does he have no heir?\nWhy then has Milcom taken possession of Gad,\nand why have his people settled in Gad’s towns?{a}"
+        },
+        {
+          "v": 2,
+          "text": "So days are coming,’ declares Yahweh, ‘when I will make a battle cry sound against Rabbah of the Ammonites.\nIt will become a deserted mound, and its surrounding villages will burn.\nIsrael will take possession of those who took possession of him,’ says Yahweh."
+        },
+        {
+          "v": 3,
+          "text": "Wail, Heshbon! Ai has been ravaged.\nCry out, daughters of Rabbah! Put on sackcloth and mourn.\nWander to and fro among the enclosures,\nfor Milcom will go into exile with his priests and officials.{b}"
+        },
+        {
+          "v": 4,
+          "text": "Why boast about your valleys, your flowing valley, you faithless daughter?\nYou trust in your treasures and say, ‘Who will come against me?’{c}"
+        },
+        {
+          "v": 5,
+          "text": "Look, I am bringing terror upon you from every side, declares Lord Yahweh of armies.\nYou will be scattered, each person straight ahead, and no one will gather the fugitives."
+        },
+        {
+          "v": 6,
+          "text": "But afterward I will restore the fortunes of the Ammonites, declares Yahweh."
+        },
+        {
+          "v": 7,
+          "text": "Concerning Edom. This is what Yahweh of armies says:\n‘Is there no wisdom left in Teman? Have discerning people lost their good counsel?\nHas their wisdom turned rotten?’{d}"
+        },
+        {
+          "v": 8,
+          "text": "Flee! Turn back! Go deep into hiding, people of Dedan,\nfor I am bringing Esau’s disaster upon him, the time when I call him to account."
+        },
+        {
+          "v": 9,
+          "text": "If grape pickers came to you, would they leave no gleanings?\nIf thieves came at night, they would take only as much as they wanted.{e}"
+        },
+        {
+          "v": 10,
+          "text": "But I myself have stripped Esau bare and exposed his hiding places. He cannot hide.\nHis descendants, brothers, and neighbors have been ravaged. He is gone."
+        },
+        {
+          "v": 11,
+          "text": "Leave your orphans behind; I will keep them alive.\nLet your widows trust me."
+        },
+        {
+          "v": 12,
+          "text": "For this is what Yahweh says: ‘Even those who were not sentenced to drink this cup must drink it. Will you really go unpunished? You will not go unpunished. You certainly will drink it."
+        },
+        {
+          "v": 13,
+          "text": "For I have sworn by myself,’ declares Yahweh, ‘that Bozrah will become a horror, a disgrace, a ruin, and a curse. All its towns will be ruins for ages.’"
+        },
+        {
+          "v": 14,
+          "text": "I have heard a report from Yahweh: A messenger has been sent among the nations:\n‘Gather against her and come! Rise up for battle!’"
+        },
+        {
+          "v": 15,
+          "text": "Look, I am making you small among the nations,\ndespised among human beings."
+        },
+        {
+          "v": 16,
+          "text": "The terror you inspire and the arrogance in your heart have deceived you,\nyou who live in clefts of the rock and hold the hilltop.\nEven if you make your nest as high as an eagle’s, I will bring you down from there, declares Yahweh."
+        },
+        {
+          "v": 17,
+          "text": "Edom will become a horror; everyone who passes will shudder and hiss at all the blows she has suffered."
+        },
+        {
+          "v": 18,
+          "text": "As when Sodom and Gomorrah and their neighbors were overthrown, says Yahweh,\nno one will live there. No human being will settle in it."
+        },
+        {
+          "v": 19,
+          "text": "Look, he will come up like a lion from the thickets of the Jordan to a secure pasture.\nIn an instant I will drive him away from it, and I will appoint over it whomever I choose.\nFor who is like me? Who can summon me? What shepherd can stand before me?{f}"
+        },
+        {
+          "v": 20,
+          "text": "So listen to the plan Yahweh has made against Edom and his designs against the people of Teman:\nEven the smallest of the flock will be dragged away;\ntheir pasture will be left desolate because of them.{g}"
+        },
+        {
+          "v": 21,
+          "text": "The earth trembles at the sound of their fall.\nTheir cry is heard as far away as the Sea of Reeds."
+        },
+        {
+          "v": 22,
+          "text": "Look, he will rise and swoop like an eagle, spreading his wings over Bozrah.\nOn that day the heart of Edom’s warriors will be like the heart of a woman in distress."
+        },
+        {
+          "v": 23,
+          "text": "Concerning Damascus. Hamath and Arpad are put to shame because they heard bad news.\nThey melt away in fear. There is unrest on the sea; it cannot be quiet.{h}"
+        },
+        {
+          "v": 24,
+          "text": "Damascus has lost its strength and turned to flee. Trembling has seized her;\nanguish and pain grip her like a woman in labor."
+        },
+        {
+          "v": 25,
+          "text": "How is it that the city of praise has not been abandoned, the town of my joy?{i}"
+        },
+        {
+          "v": 26,
+          "text": "So her young men will fall in her public squares,\nand all her soldiers will be silenced that day, declares Yahweh of armies."
+        },
+        {
+          "v": 27,
+          "text": "I will set fire to the wall of Damascus, and it will consume the palaces of Ben Hadad."
+        },
+        {
+          "v": 28,
+          "text": "Concerning Kedar and the kingdoms of Hazor that Nebuchadnezzar king of Babylon defeated. This is what Yahweh says:\n‘Rise and go up against Kedar; ravage the people of the east."
+        },
+        {
+          "v": 29,
+          "text": "Their tents and flocks will be taken. Their tent curtains, all their gear, and their camels will be carried away.\nPeople will cry over them, “Terror on every side!”"
+        },
+        {
+          "v": 30,
+          "text": "Flee! Go far away and live deep in hiding, people of Hazor,’ declares Yahweh.\n‘For Nebuchadnezzar king of Babylon has laid plans against you and devised what he intends to do to you.{j}"
+        },
+        {
+          "v": 31,
+          "text": "Rise and go up against an undisturbed nation living securely,’ declares Yahweh.\n‘It has no doors or bars; its people live by themselves."
+        },
+        {
+          "v": 32,
+          "text": "Their camels will be taken as spoils and their many livestock as plunder.\nI will scatter those who clip the edges of their hair to every wind;\nI will bring disaster on them from every side,’ declares Yahweh."
+        },
+        {
+          "v": 33,
+          "text": "‘Hazor will become a haunt of jackals, a wasteland for ages.\nNo one will live there. No human being will settle in it.’"
+        },
+        {
+          "v": 34,
+          "text": "This is Yahweh’s word to Jeremiah the prophet concerning Elam, at the beginning of Zedekiah’s reign as king of Judah:"
+        },
+        {
+          "v": 35,
+          "text": "‘This is what Yahweh of armies says: Look, I am breaking Elam’s bow, the foremost of their strength."
+        },
+        {
+          "v": 36,
+          "text": "I will bring four winds against Elam from the four ends of the heavens and scatter them to all those winds. There will be no nation to which Elam’s displaced people do not go.{k}"
+        },
+        {
+          "v": 37,
+          "text": "I will shatter Elam before their enemies and those who seek their lives. I will bring disaster on them, my burning anger,’ declares Yahweh. ‘I will send the sword after them until I have finished them."
+        },
+        {
+          "v": 38,
+          "text": "I will set my throne in Elam and remove king and officials from there,’ declares Yahweh."
+        },
+        {
+          "v": 39,
+          "text": "‘But in days to come I will restore the fortunes of Elam,’ declares Yahweh."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "49:1",
+          "text": "The same consonants can be read as ‘their king’ or as the Ammonite divine name Milcom. The mention of priests in verse 3 favors a divine name."
+        },
+        {
+          "m": "b",
+          "ref": "49:3",
+          "text": "‘Daughters of Rabbah’ can represent women of the city or dependent towns; the Hebrew addresses them in the feminine plural. The Ai mentioned is not otherwise located here."
+        },
+        {
+          "m": "c",
+          "ref": "49:4",
+          "text": "The valley is described as ‘flowing’; the Hebrew does not name what flows."
+        },
+        {
+          "m": "d",
+          "ref": "49:7",
+          "text": "The Hebrew expression rendered ‘discerning people’ is difficult and can look like ‘sons.’ The verse is framed by questions about wisdom and counsel."
+        },
+        {
+          "m": "e",
+          "ref": "49:9",
+          "text": "The first clause may also be read as a direct statement, ‘they would leave no gleanings’; the recollection of gleaning and thieves sets up Yahweh’s own action in verse 10."
+        },
+        {
+          "m": "f",
+          "ref": "49:19",
+          "text": "The lion’s identity is not stated. The WLC then has a singular object, ‘him,’ where the related oracle at 50:44 has plural ‘them.’"
+        },
+        {
+          "m": "g",
+          "ref": "49:20",
+          "text": "The Hebrew clause places ‘the smallest of the flock’ after the verb and its object suffix. Their role in the clause is debated; the rendering preserves them as those dragged away."
+        },
+        {
+          "m": "h",
+          "ref": "49:23",
+          "text": "The WLC reads ‘on the sea.’ The succession from the cities’ fear to unrest at sea is abrupt."
+        },
+        {
+          "m": "i",
+          "ref": "49:25",
+          "text": "The WLC retains the negative ‘not’ and the first-person expression ‘my joy.’ The speaker at this point is not named."
+        },
+        {
+          "m": "j",
+          "ref": "49:30",
+          "text": "The Masoretic reading tradition gives ‘against you’ in the final clause; the written form is ‘against them.’"
+        },
+        {
+          "m": "k",
+          "ref": "49:36",
+          "text": "The Masoretic reading tradition reads ‘Elam’ where the written form could look like ‘forever.’"
+        }
+      ],
+      "subheads": {
+        "1": "A Message About Ammon",
+        "7": "A Message About Edom",
+        "23": "A Message About Damascus",
+        "28": "A Message About Kedar and Hazor",
+        "34": "A Message About Elam"
+      }
+    },
+    {
+      "n": 50,
+      "paras": [
+        1,
+        4,
+        8,
+        11,
+        17,
+        21,
+        28,
+        33,
+        41,
+        44
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "This is the word Yahweh spoke through Jeremiah the prophet concerning Babylon, the land of the Chaldeans."
+        },
+        {
+          "v": 2,
+          "text": "Tell the nations; proclaim it and raise a banner!\nProclaim it! Keep nothing back. Say, ‘Babylon is captured;\nBel is disgraced, Marduk is shattered.\nHer images are disgraced, her idols shattered.’{a}"
+        },
+        {
+          "v": 3,
+          "text": "For a nation has come up against her from the north.\nIt will lay waste her land. No one will live in it.\nPeople and animals alike have fled and gone."
+        },
+        {
+          "v": 4,
+          "text": "In those days and at that time, declares Yahweh,\nthe people of Israel and the people of Judah will come together.\nThey will weep as they go and seek Yahweh their God."
+        },
+        {
+          "v": 5,
+          "text": "They will ask the way to Zion and turn to face it.\n‘Come! Let us join ourselves to Yahweh in an enduring covenant that will not be forgotten.’"
+        },
+        {
+          "v": 6,
+          "text": "My people have been lost sheep. Their shepherds led them astray;\nthey steered them away on the mountains.\nThey went from mountain to hill and forgot their resting place."
+        },
+        {
+          "v": 7,
+          "text": "Anyone who found them devoured them. Their enemies said, ‘We are not guilty,\nfor they sinned against Yahweh, the pasture of righteousness,\nYahweh, the hope of their ancestors.’{b}"
+        },
+        {
+          "v": 8,
+          "text": "Flee from within Babylon, leave the land of the Chaldeans,\nand be like male goats going out in front of the flock."
+        },
+        {
+          "v": 9,
+          "text": "Look, I am stirring up a gathering of great nations from the north and bringing it against Babylon.\nThey will set themselves against her, and from there she will be captured.\nTheir arrows are like a skilled warrior who does not return empty-handed.{c}"
+        },
+        {
+          "v": 10,
+          "text": "The land of the Chaldeans will become plunder;\nall who plunder her will have plenty, declares Yahweh."
+        },
+        {
+          "v": 11,
+          "text": "Though you rejoice, though you exult, you who plunder my inheritance,\nthough you frisk like a heifer threshing grain and neigh like stallions,{d}"
+        },
+        {
+          "v": 12,
+          "text": "your mother will be deeply ashamed; the one who gave birth to you will be disgraced.\nLook at the least of the nations: wilderness, dry land, and desert."
+        },
+        {
+          "v": 13,
+          "text": "Because of Yahweh’s anger she will not be inhabited. She will become completely desolate.\nEveryone who passes Babylon will shudder and hiss at all the blows she has suffered."
+        },
+        {
+          "v": 14,
+          "text": "Take your stand against Babylon on every side, all you who draw the bow.\nLet your arrows fly without holding back, for she has sinned against Yahweh."
+        },
+        {
+          "v": 15,
+          "text": "Raise a shout against her all around! She has surrendered.\nHer foundations have fallen, her walls have been torn down.\nFor this is Yahweh’s vengeance: repay her for what she has done.{e}"
+        },
+        {
+          "v": 16,
+          "text": "Remove the sower from Babylon and the one who wields the sickle at harvest.\nBecause of the oppressor’s sword, each will turn toward their own people and flee to their own land."
+        },
+        {
+          "v": 17,
+          "text": "Israel is a scattered sheep chased by lions.\nThe king of Assyria devoured him first, and last Nebuchadnezzar king of Babylon gnawed his bones."
+        },
+        {
+          "v": 18,
+          "text": "Therefore this is what Yahweh of armies, the God of Israel, says:\n‘Look, I am calling the king of Babylon and his land to account\nas I called the king of Assyria to account."
+        },
+        {
+          "v": 19,
+          "text": "I will bring Israel back to his pasture. He will graze on Carmel and Bashan,\nand eat his fill in the hill country of Ephraim and in Gilead."
+        },
+        {
+          "v": 20,
+          "text": "In those days and at that time,’ declares Yahweh, ‘Israel’s guilt will be sought and none will be found,\nand Judah’s sins will be sought and not be found. For I will pardon those I leave alive."
+        },
+        {
+          "v": 21,
+          "text": "Go up against the land of Merathaim, against those living in Pekod.\nStrike them down and devote them to destruction,’ declares Yahweh.\n‘Do everything I have commanded you.’{f}"
+        },
+        {
+          "v": 22,
+          "text": "The sound of battle is in the land; great ruin!"
+        },
+        {
+          "v": 23,
+          "text": "How the hammer of the whole earth has been cut down and broken!\nWhat a horror Babylon has become among the nations!"
+        },
+        {
+          "v": 24,
+          "text": "I set a trap for you, Babylon. You were caught without knowing it.\nYou were found and seized because you challenged Yahweh."
+        },
+        {
+          "v": 25,
+          "text": "Yahweh has opened his storehouse and brought out the implements of his fury,\nfor Lord Yahweh of armies has work to do in the land of the Chaldeans."
+        },
+        {
+          "v": 26,
+          "text": "Come at her from the farthest border. Open her storehouses.\nPile her up like heaps of grain and devote her to destruction. Let nothing of her remain.{g}"
+        },
+        {
+          "v": 27,
+          "text": "Let all her bulls be struck down; let them go to slaughter.\nGrief for them! Their day has come, the time when they are called to account.{h}"
+        },
+        {
+          "v": 28,
+          "text": "Listen to those fleeing and escaping from the land of Babylon!\nThey tell in Zion how Yahweh our God took vengeance for his temple."
+        },
+        {
+          "v": 29,
+          "text": "Summon archers against Babylon, everyone who draws the bow.\nEncamp against her on every side. Let no one escape.\nPay her back for what she has done. Do to her everything she did to others,\nfor she has acted arrogantly toward Yahweh, the Holy One of Israel.{i}"
+        },
+        {
+          "v": 30,
+          "text": "So her young men will fall in her public squares,\nand all her soldiers will be silenced that day, declares Yahweh."
+        },
+        {
+          "v": 31,
+          "text": "I am against you, Arrogance, declares Lord Yahweh of armies,\nfor your day has come, the time for me to call you to account."
+        },
+        {
+          "v": 32,
+          "text": "Arrogance will stumble and fall with no one to raise him up.\nI will set fire to his towns, and it will consume everything around him."
+        },
+        {
+          "v": 33,
+          "text": "This is what Yahweh of armies says:\nThe people of Israel and the people of Judah are oppressed together.\nAll who took them captive hold them fast and refuse to release them."
+        },
+        {
+          "v": 34,
+          "text": "But their Redeemer is strong; Yahweh of armies is his name.\nHe will surely plead their case, bringing rest to the land and unrest to Babylon’s inhabitants."
+        },
+        {
+          "v": 35,
+          "text": "A sword against the Chaldeans, declares Yahweh,\nagainst the people of Babylon, her officials and her wise men!"
+        },
+        {
+          "v": 36,
+          "text": "A sword against the empty talkers! They will prove foolish.\nA sword against her warriors! They will be shattered.{j}"
+        },
+        {
+          "v": 37,
+          "text": "A sword against his horses and chariots,\nand against all the mixed people within her: they will become like women.\nA sword against her treasures: they will be plundered.{k}"
+        },
+        {
+          "v": 38,
+          "text": "A drought upon her waters: they will dry up.\nFor this is a land of carved images; its people go wild over objects of terror.{l}"
+        },
+        {
+          "v": 39,
+          "text": "So desert beasts will live there among the howling animals, and ostriches will dwell there.\nIt will never again be inhabited, never lived in from generation to generation.{m}"
+        },
+        {
+          "v": 40,
+          "text": "As when God overthrew Sodom and Gomorrah and their neighbors, declares Yahweh,\nno one will live there. No human being will settle in it."
+        },
+        {
+          "v": 41,
+          "text": "Look, a people is coming from the north. A great nation and many kings are stirring from the far reaches of the earth."
+        },
+        {
+          "v": 42,
+          "text": "They grasp bow and javelin. They are cruel and show no mercy.\nTheir voice roars like the sea. Riding horses, they draw up like a man for battle against you, daughter of Babylon."
+        },
+        {
+          "v": 43,
+          "text": "Babylon’s king has heard news of them, and his hands have gone limp.\nDistress has seized him, pain like that of a woman in labor."
+        },
+        {
+          "v": 44,
+          "text": "Look, he will come up like a lion from the thickets of the Jordan toward a secure pasture.\nIn an instant I will drive them away from it and appoint over it whomever I choose.\nFor who is like me? Who can summon me? What shepherd can stand before me?"
+        },
+        {
+          "v": 45,
+          "text": "So hear the plan Yahweh has made against Babylon and his designs against the land of the Chaldeans:\nEven the smallest of the flock will be dragged away;\nhe will make their pasture desolate because of them."
+        },
+        {
+          "v": 46,
+          "text": "At the sound of Babylon being captured, the earth trembles,\nand a cry is heard among the nations."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "50:2",
+          "text": "Bel is a title associated with Marduk. The verse retains both names in separate clauses."
+        },
+        {
+          "m": "b",
+          "ref": "50:7",
+          "text": "The enemies speak the whole claim, including the descriptions of Yahweh. ‘Pasture’ carries forward the sheep image of verse 6."
+        },
+        {
+          "m": "c",
+          "ref": "50:9",
+          "text": "The pointed WLC form is read as ‘skilled’ or ‘successful,’ rather than replacing it with the related-looking word for one who bereaves."
+        },
+        {
+          "m": "d",
+          "ref": "50:11",
+          "text": "The Masoretic reading tradition has plural verbs addressed to the plunderers; the written forms are feminine singular. The first animal is a heifer working at threshing."
+        },
+        {
+          "m": "e",
+          "ref": "50:15",
+          "text": "The Hebrew idiom for surrender is ‘she has given her hand.’ The term rendered ‘foundations’ is rare and may mean supports or defenses."
+        },
+        {
+          "m": "f",
+          "ref": "50:21",
+          "text": "Merathaim and Pekod are place names here. They can evoke words for rebellion and for calling to account. ‘Devote to destruction’ marks a distinct Hebrew verb, not mere conquest."
+        },
+        {
+          "m": "g",
+          "ref": "50:26",
+          "text": "The Hebrew word rendered ‘storehouses’ can refer to places where food or fodder is kept. The following image is of heaping something up like piles of grain."
+        },
+        {
+          "m": "h",
+          "ref": "50:27",
+          "text": "The bulls may picture Babylon’s leaders or strength; the Hebrew leaves the metaphor in animal terms."
+        },
+        {
+          "m": "i",
+          "ref": "50:29",
+          "text": "The summons names bow-drawers. The Hebrew comparison says both ‘repay her according to her deed’ and ‘as she did, do to her’ in immediate succession."
+        },
+        {
+          "m": "j",
+          "ref": "50:36",
+          "text": "The word for the people rendered ‘empty talkers’ can mean boasters or false diviners. No specific office is named."
+        },
+        {
+          "m": "k",
+          "ref": "50:37",
+          "text": "The Hebrew switches from masculine ‘his’ to feminine ‘her.’ ‘Become like women’ is the source’s ancient battle taunt for losing military resolve."
+        },
+        {
+          "m": "l",
+          "ref": "50:38",
+          "text": "The WLC’s vowel points make this ‘drought,’ though it shares its consonants with ‘sword,’ which opens the preceding lines. The last phrase is uncertain; it can refer to idols as terrifying objects."
+        },
+        {
+          "m": "m",
+          "ref": "50:39",
+          "text": "The Hebrew animal terms are not all precise identifications in English; the verse pictures wildlife taking over an abandoned settlement."
+        }
+      ],
+      "subheads": {
+        "1": "A Message About Babylon",
+        "4": "Israel Will Come Home",
+        "8": "Run from Babylon",
+        "17": "Yahweh Will Punish Babylon",
+        "28": "Pay Babylon Back",
+        "33": "Yahweh the Strong Defender",
+        "41": "An Army from the North"
+      }
+    },
+    {
+      "n": 51,
+      "paras": [
+        1,
+        11,
+        15,
+        20,
+        25,
+        27,
+        34,
+        41,
+        45,
+        50,
+        54,
+        58,
+        59
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "This is what Yahweh says:\nI am stirring up a wind of destruction against Babylon\nand against those who live in Leb-kamai.{a}"
+        },
+        {
+          "v": 2,
+          "text": "I will send foreigners to Babylon.\nThey will winnow her and empty her land,\nfor they will be all around her on the day of disaster."
+        },
+        {
+          "v": 3,
+          "text": "Let no archer draw his bow,\nand let no one rise in his armor.\nDo not spare her young men;\ndevote her whole army to destruction.{b}"
+        },
+        {
+          "v": 4,
+          "text": "The dead will fall in the land of the Chaldeans,\nand those struck down will lie in her streets."
+        },
+        {
+          "v": 5,
+          "text": "For Israel and Judah have not been widowed by their God,\nby Yahweh of armies,\nthough their land is full of guilt before the Holy One of Israel.{c}"
+        },
+        {
+          "v": 6,
+          "text": "Flee from Babylon; each of you, escape with your life!\nDo not perish because of her guilt.\nThis is the time of Yahweh’s vengeance;\nhe is paying her back for what she has done."
+        },
+        {
+          "v": 7,
+          "text": "Babylon was a gold cup in Yahweh’s hand,\nmaking the whole earth drunk.\nThe nations drank her wine;\nthat is why they went mad."
+        },
+        {
+          "v": 8,
+          "text": "Suddenly Babylon has fallen and shattered.\nWail over her! Bring balm for her pain;\nperhaps she can be healed."
+        },
+        {
+          "v": 9,
+          "text": "We tried to heal Babylon, but she was not healed.\nLeave her, and let each of us go back to our own land.\nFor her judgment reaches to the heavens\nand rises as high as the clouds."
+        },
+        {
+          "v": 10,
+          "text": "Yahweh has brought our vindication to light.\nCome, let us tell in Zion\nwhat Yahweh our God has done."
+        },
+        {
+          "v": 11,
+          "text": "Polish the arrows; fill the shields!\nYahweh has stirred the spirit of the kings of Media,\nfor his purpose against Babylon is to destroy her.\nThis is Yahweh’s vengeance,\nvengeance for his temple.{d}"
+        },
+        {
+          "v": 12,
+          "text": "Raise a banner against Babylon’s walls.\nStrengthen the watch, post guards, and prepare the ambush.\nYahweh has both planned and carried out\nwhat he spoke against the people of Babylon."
+        },
+        {
+          "v": 13,
+          "text": "You who live beside many waters and abound in treasures,\nyour end has come, the measure of your gain.{e}"
+        },
+        {
+          "v": 14,
+          "text": "Yahweh of armies has sworn by his own life:\nI will fill you with people like a swarm of locusts,\nand they will raise a shout over you."
+        },
+        {
+          "v": 15,
+          "text": "He made the earth by his power,\nset the world in place by his wisdom,\nand stretched out the heavens by his understanding."
+        },
+        {
+          "v": 16,
+          "text": "When he speaks, waters roar in the heavens.\nHe brings up clouds from the ends of the earth,\nmakes lightning for the rain,\nand brings the wind out of his storehouses."
+        },
+        {
+          "v": 17,
+          "text": "Everyone is senseless, without knowledge.\nEvery metalworker is put to shame by an idol.\nHis cast image is a lie;\nthere is no breath in such things."
+        },
+        {
+          "v": 18,
+          "text": "They are hollow, works to be mocked.\nWhen their time comes to be called to account, they will perish."
+        },
+        {
+          "v": 19,
+          "text": "Jacob’s portion is not like these.\nHe is the one who formed all things,\nand Jacob is the tribe he took as his own.\nYahweh of armies is his name.{f}"
+        },
+        {
+          "v": 20,
+          "text": "You are my club, my weapon of war.\nWith you I shatter nations;\nwith you I destroy kingdoms.{g}"
+        },
+        {
+          "v": 21,
+          "text": "With you I shatter horse and rider;\nwith you I shatter chariot and driver."
+        },
+        {
+          "v": 22,
+          "text": "With you I shatter man and woman;\nwith you I shatter old and young;\nwith you I shatter young man and young woman."
+        },
+        {
+          "v": 23,
+          "text": "With you I shatter shepherd and flock;\nwith you I shatter farmer and team of oxen;\nwith you I shatter governors and deputies."
+        },
+        {
+          "v": 24,
+          "text": "Before your eyes I will pay back Babylon and all who live in Chaldea\nfor all the harm they did in Zion, declares Yahweh."
+        },
+        {
+          "v": 25,
+          "text": "I am against you, mountain of destruction, declares Yahweh,\nyou mountain that destroys the whole earth.\nI will stretch out my hand against you,\nroll you down from the crags,\nand turn you into a burned-out mountain."
+        },
+        {
+          "v": 26,
+          "text": "No one will take a stone from you for a corner\nor a stone for a foundation,\nfor you will be desolate forever, declares Yahweh."
+        },
+        {
+          "v": 27,
+          "text": "Raise a banner in the land; blow a ram’s horn among the nations!\nSet apart nations against her; summon against her the kingdoms of Ararat, Minni, and Ashkenaz.\nAppoint a commander against her;\nbring up horses like bristling locusts."
+        },
+        {
+          "v": 28,
+          "text": "Set apart nations against her:\nthe kings of Media, its governors and all its deputies,\nand all the land under its rule."
+        },
+        {
+          "v": 29,
+          "text": "The earth quakes and writhes,\nfor Yahweh’s plans against Babylon stand:\nhe will make the land of Babylon a waste with no one living in it."
+        },
+        {
+          "v": 30,
+          "text": "Babylon’s warriors have stopped fighting;\nthey sit in their strongholds.\nTheir strength has dried up; they have become like women.\nHer dwellings have been set ablaze; her gate bars are broken.{h}"
+        },
+        {
+          "v": 31,
+          "text": "Runner meets runner and messenger meets messenger,\nto tell the king of Babylon his city has been captured from end to end."
+        },
+        {
+          "v": 32,
+          "text": "The crossings have been seized,\nthe reed marshes burned,\nand the soldiers are terrified."
+        },
+        {
+          "v": 33,
+          "text": "For this is what Yahweh of armies, the God of Israel, says:\nDaughter Babylon is like a threshing floor when it is being trodden down.\nIn a little while her harvest time will come.{i}"
+        },
+        {
+          "v": 34,
+          "text": "Nebuchadnezzar king of Babylon has devoured me and thrown me into confusion.\nHe has set me aside like an empty vessel.\nHe swallowed me like a monster,\nfilled his belly with my delicacies, and drove me away.{j}"
+        },
+        {
+          "v": 35,
+          "text": "“May the violence done to me and to my flesh fall on Babylon,”\nsays the inhabitant of Zion.\n“May my blood fall on the people of Chaldea,”\nsays Jerusalem."
+        },
+        {
+          "v": 36,
+          "text": "Therefore this is what Yahweh says:\nI myself will plead your case and avenge you.\nI will dry up Babylon’s sea\nand leave her spring parched."
+        },
+        {
+          "v": 37,
+          "text": "Babylon will become heaps of rubble, a home for jackals,\na desolation people hiss at, with no one living there."
+        },
+        {
+          "v": 38,
+          "text": "They roar together like young lions;\nthey growl like lion cubs."
+        },
+        {
+          "v": 39,
+          "text": "While they are heated, I will lay out their feast\nand make them drunk until they exult.\nThen they will fall into a sleep that never ends\nand will not wake, declares Yahweh."
+        },
+        {
+          "v": 40,
+          "text": "I will bring them down like lambs to slaughter,\nlike rams together with male goats."
+        },
+        {
+          "v": 41,
+          "text": "How Sheshach has been captured!\nHow the pride of the whole earth has been seized!\nHow Babylon has become a horror among the nations!{k}"
+        },
+        {
+          "v": 42,
+          "text": "The sea has risen over Babylon;\nthe roar of its waves has covered her."
+        },
+        {
+          "v": 43,
+          "text": "Her cities have become a waste, a parched land and a desert,\na land where no one dwells and no human being passes through."
+        },
+        {
+          "v": 44,
+          "text": "I will call Bel to account in Babylon\nand bring out of his mouth what he swallowed.\nNations will no longer stream to him.\nBabylon’s very wall has fallen."
+        },
+        {
+          "v": 45,
+          "text": "Come out of her, my people!\nEach of you, save your life from Yahweh’s burning anger."
+        },
+        {
+          "v": 46,
+          "text": "Do not lose heart or be frightened by what is heard in the land.\nOne year a report will come, and the next year another:\nviolence in the land, ruler against ruler."
+        },
+        {
+          "v": 47,
+          "text": "Therefore, days are coming when I will call Babylon’s idols to account.\nHer whole land will be put to shame,\nand all her slain will fall within her."
+        },
+        {
+          "v": 48,
+          "text": "Heaven and earth and all that is in them will shout for joy over Babylon,\nfor those who ravage her will come from the north, declares Yahweh."
+        },
+        {
+          "v": 49,
+          "text": "Babylon too must fall because of Israel’s slain,\njust as the slain of all the earth have fallen because of Babylon.{l}"
+        },
+        {
+          "v": 50,
+          "text": "You who escaped the sword, go on; do not stand still.\nRemember Yahweh from far away,\nand bring Jerusalem to mind."
+        },
+        {
+          "v": 51,
+          "text": "We were ashamed because we heard insults;\ndisgrace covered our faces,\nfor foreigners entered the holy places of Yahweh’s house."
+        },
+        {
+          "v": 52,
+          "text": "Therefore, days are coming, declares Yahweh,\nwhen I will call her idols to account,\nand throughout her land the wounded will groan."
+        },
+        {
+          "v": 53,
+          "text": "Even if Babylon were to climb to heaven\nand fortify her towering stronghold,\nthose who ravage her will come from me, declares Yahweh."
+        },
+        {
+          "v": 54,
+          "text": "A cry comes from Babylon,\na great crash from the land of the Chaldeans."
+        },
+        {
+          "v": 55,
+          "text": "For Yahweh is laying Babylon waste and silencing her great voice.\nTheir waves roar like mighty waters;\nthe din of their voices rises.{m}"
+        },
+        {
+          "v": 56,
+          "text": "A destroyer has come against her, against Babylon.\nHer warriors are captured; their bows are broken.\nFor Yahweh is a God who pays back;\nhe will surely repay."
+        },
+        {
+          "v": 57,
+          "text": "I will make her officials and sages drunk,\nher governors, deputies, and warriors.\nThey will fall into a sleep that never ends and will not wake,\ndeclares the King, whose name is Yahweh of armies."
+        },
+        {
+          "v": 58,
+          "text": "This is what Yahweh of armies says:\nThe walls of sprawling Babylon will be leveled,\nand her high gates set on fire.\nPeoples labor for nothing, nations for what feeds the fire;\nthey exhaust themselves."
+        },
+        {
+          "v": 59,
+          "text": "This is the instruction Jeremiah the prophet gave Seraiah son of Neriah, son of Mahseiah, when Seraiah went with King Zedekiah of Judah to Babylon in the fourth year of the king’s reign. Seraiah was the officer in charge of lodging.{n}"
+        },
+        {
+          "v": 60,
+          "text": "Jeremiah wrote on a single scroll all the disaster that would come upon Babylon, all these words written against Babylon."
+        },
+        {
+          "v": 61,
+          "text": "Jeremiah said to Seraiah, “When you get to Babylon, see to it that you read all these words."
+        },
+        {
+          "v": 62,
+          "text": "Then say, ‘Yahweh, you have spoken against this place, to cut it off so no one lives here, human or animal. It will be desolate forever.’"
+        },
+        {
+          "v": 63,
+          "text": "When you finish reading this scroll, tie a stone to it and throw it into the Euphrates."
+        },
+        {
+          "v": 64,
+          "text": "Then say, ‘This is how Babylon will sink and never rise, because of the disaster I am bringing on her. They will grow weary.’”\nThis is where Jeremiah’s words end.{o}"
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "51:1",
+          "text": "Leb-kamai is commonly read as an alphabetic substitution for Chaldea. The consonants can also suggest ‘heart of those who rise against me.’ The Hebrew word can mean ‘wind’ or ‘spirit.’"
+        },
+        {
+          "m": "b",
+          "ref": "51:3",
+          "text": "The Hebrew has a difficult repeated verb for drawing a bow. The reading tradition sets one occurrence aside. The first two clauses are read here as negatives."
+        },
+        {
+          "m": "c",
+          "ref": "51:5",
+          "text": "Hebrew says ‘their land.’ It could mean the land of Israel and Judah, the nearest named peoples, or refer back to Chaldea, the land named in verse 4."
+        },
+        {
+          "m": "d",
+          "ref": "51:11",
+          "text": "The Hebrew literally says ‘fill the shields.’ The precise sense of the command is uncertain; the shields are retained rather than replaced with quivers."
+        },
+        {
+          "m": "e",
+          "ref": "51:13",
+          "text": "The last phrase pairs ‘measure’ (literally ‘cubit’) with a word for gain, often wrongful gain. Its precise force is uncertain."
+        },
+        {
+          "m": "f",
+          "ref": "51:19",
+          "text": "Hebrew does not repeat a name before ‘the tribe of his inheritance.’ Jacob is supplied from the first line. The parallel in Jeremiah 10:16 names Israel explicitly."
+        },
+        {
+          "m": "g",
+          "ref": "51:20",
+          "text": "The Hebrew does not name the addressee of ‘you’ in this verse. Babylon is named in the third person in verse 24."
+        },
+        {
+          "m": "h",
+          "ref": "51:30",
+          "text": "‘Like women’ conveys the ancient poem’s gendered comparison for the warriors’ loss of fighting strength."
+        },
+        {
+          "m": "i",
+          "ref": "51:33",
+          "text": "‘Trodden down’ can refer to firming the surface for threshing. The verse compares Babylon first to the floor, then speaks of her harvest coming."
+        },
+        {
+          "m": "j",
+          "ref": "51:34",
+          "text": "The Masoretic reading tradition uses singular ‘me’ in these clauses, while the written consonants have plural ‘us.’ The verse also refers to ‘my delicacies.’"
+        },
+        {
+          "m": "k",
+          "ref": "51:41",
+          "text": "Sheshach is an alphabetic substitution for Babylon, named in the last line."
+        },
+        {
+          "m": "l",
+          "ref": "51:49",
+          "text": "The Hebrew is compressed. The rendering takes the first clause as repayment and the second as Babylon’s responsibility. The precise connection is debated."
+        },
+        {
+          "m": "m",
+          "ref": "51:55",
+          "text": "The Hebrew shifts from singular ‘her’ to plural ‘their’ without naming the new referent."
+        },
+        {
+          "m": "n",
+          "ref": "51:59",
+          "text": "Seraiah’s title literally means ‘chief of resting place,’ plausibly the officer who arranged lodging."
+        },
+        {
+          "m": "o",
+          "ref": "51:64",
+          "text": "The Hebrew includes ‘they will grow weary,’ echoing verse 58. The last sentence closes Jeremiah’s words here; the historical account in chapter 52 follows it."
+        }
+      ],
+      "subheads": {
+        "1": "Babylon Will Fall",
+        "11": "Yahweh Plans to Destroy Babylon",
+        "15": "Yahweh the Maker and Empty Idols",
+        "20": "Yahweh’s War Club",
+        "27": "Armies Gather Against Babylon",
+        "34": "Yahweh Will Defend Zion",
+        "45": "Leave Babylon",
+        "59": "The Scroll Thrown into the Euphrates"
+      }
+    },
+    {
+      "n": 52,
+      "paras": [
+        1,
+        4,
+        12,
+        17,
+        24,
+        28,
+        31
+      ],
+      "verses": [
+        {
+          "v": 1,
+          "text": "Zedekiah was twenty-one when he became king, and he reigned eleven years in Jerusalem. His mother was Hamutal daughter of Jeremiah, from Libnah."
+        },
+        {
+          "v": 2,
+          "text": "He did what was evil in Yahweh’s eyes, just as Jehoiakim had done."
+        },
+        {
+          "v": 3,
+          "text": "These things happened in Jerusalem and Judah because of Yahweh’s anger, until he cast them out of his presence. Zedekiah rebelled against the king of Babylon."
+        },
+        {
+          "v": 4,
+          "text": "In the ninth year of Zedekiah’s reign, on the tenth day of the tenth month, King Nebuchadnezzar of Babylon came against Jerusalem with his whole army. They camped against the city and built siegeworks around it."
+        },
+        {
+          "v": 5,
+          "text": "The city remained under siege until the eleventh year of King Zedekiah."
+        },
+        {
+          "v": 6,
+          "text": "On the ninth day of the fourth month, famine had grown so severe in the city that the people of the land had no bread."
+        },
+        {
+          "v": 7,
+          "text": "A breach opened in the city. Though the Chaldeans were all around it, all the soldiers fled by night, leaving through the gate between the two walls beside the king’s garden. They took the road toward the Arabah."
+        },
+        {
+          "v": 8,
+          "text": "The Chaldean army pursued the king and caught up with Zedekiah on the plains of Jericho. His whole army had scattered and left him."
+        },
+        {
+          "v": 9,
+          "text": "They seized the king and brought him before the king of Babylon at Riblah in the land of Hamath. There the king of Babylon pronounced judgment on him."
+        },
+        {
+          "v": 10,
+          "text": "The king of Babylon had Zedekiah’s sons killed before his eyes. He also had all Judah’s officials killed at Riblah."
+        },
+        {
+          "v": 11,
+          "text": "Then the king of Babylon blinded Zedekiah, bound him with bronze shackles, took him to Babylon, and kept him in prison until the day he died."
+        },
+        {
+          "v": 12,
+          "text": "On the tenth day of the fifth month, in the nineteenth year of King Nebuchadnezzar of Babylon, Nebuzaradan came to Jerusalem. He was the captain of the guard, an officer who served in the presence of the king of Babylon.{a}"
+        },
+        {
+          "v": 13,
+          "text": "He burned Yahweh’s house, the royal palace, and all the houses of Jerusalem. He set every large house on fire."
+        },
+        {
+          "v": 14,
+          "text": "The whole Chaldean army with the captain of the guard tore down the walls surrounding Jerusalem."
+        },
+        {
+          "v": 15,
+          "text": "Nebuzaradan, captain of the guard, sent into exile some of the poorest people, the rest of those still in the city, those who had gone over to the king of Babylon, and the rest of the multitude.{b}"
+        },
+        {
+          "v": 16,
+          "text": "But Nebuzaradan, captain of the guard, left some of the poorest people of the land to tend vineyards and work the fields."
+        },
+        {
+          "v": 17,
+          "text": "The Chaldeans broke up the bronze pillars belonging to Yahweh’s house, the stands, and the bronze basin called the Sea that was in Yahweh’s house. They carried all the bronze away to Babylon."
+        },
+        {
+          "v": 18,
+          "text": "They took the pots, shovels, wick trimmers, bowls, and ladles, as well as all the bronze utensils used for service there."
+        },
+        {
+          "v": 19,
+          "text": "The captain of the guard took the basins, firepans, bowls, pots, lampstands, ladles, and pouring vessels, all that were of gold and all that were of silver."
+        },
+        {
+          "v": 20,
+          "text": "There were the two pillars, the one Sea basin, and the twelve bronze oxen beneath the stands that King Solomon had made for Yahweh’s house. The bronze in all these objects was beyond weighing.{c}"
+        },
+        {
+          "v": 21,
+          "text": "As for the pillars, one pillar stood eighteen cubits high. A cord twelve cubits long went around it. Its wall was four fingerbreadths thick, and the pillar was hollow."
+        },
+        {
+          "v": 22,
+          "text": "On it was a bronze capital five cubits high, with latticework and pomegranates all around it, all of bronze. The second pillar had the same work, including the pomegranates.{d}"
+        },
+        {
+          "v": 23,
+          "text": "Ninety-six pomegranates faced outward; altogether there were a hundred pomegranates around the latticework.{e}"
+        },
+        {
+          "v": 24,
+          "text": "The captain of the guard took Seraiah the chief priest, Zephaniah the second priest, and three keepers of the threshold."
+        },
+        {
+          "v": 25,
+          "text": "From the city he took an officer who was in charge of the soldiers, seven men who had access to the king and were found in the city, the army commander’s scribe who enrolled the people of the land, and sixty men of the land who were found in the city.{f}"
+        },
+        {
+          "v": 26,
+          "text": "Nebuzaradan, captain of the guard, took them to the king of Babylon at Riblah."
+        },
+        {
+          "v": 27,
+          "text": "The king of Babylon struck them down and put them to death at Riblah in the land of Hamath. So Judah was sent into exile from its own soil."
+        },
+        {
+          "v": 28,
+          "text": "This is the count of the people Nebuchadnezzar exiled: in his seventh year, 3,023 Judeans;{g}"
+        },
+        {
+          "v": 29,
+          "text": "in Nebuchadnezzar’s eighteenth year, 832 people from Jerusalem;"
+        },
+        {
+          "v": 30,
+          "text": "in Nebuchadnezzar’s twenty-third year, Nebuzaradan, captain of the guard, sent 745 Judeans into exile. The total was 4,600 people."
+        },
+        {
+          "v": 31,
+          "text": "In the thirty-seventh year of the exile of King Jehoiachin of Judah, on the twenty-fifth day of the twelfth month, Evil-merodach king of Babylon, in the year he became king, lifted up Jehoiachin’s head and brought him out of prison.{h}"
+        },
+        {
+          "v": 32,
+          "text": "He spoke kindly to him and placed his seat above the seats of the other kings with him in Babylon."
+        },
+        {
+          "v": 33,
+          "text": "Jehoiachin changed out of his prison clothes, and for the rest of his life he ate regularly in the king’s presence."
+        },
+        {
+          "v": 34,
+          "text": "The king of Babylon provided him a regular allowance, his due each day, until the day he died, for the rest of his life."
+        }
+      ],
+      "notes": [
+        {
+          "m": "a",
+          "ref": "52:12",
+          "text": "Jeremiah gives the tenth day of the month. The parallel in 2 Kings 25:8 gives the seventh."
+        },
+        {
+          "m": "b",
+          "ref": "52:15",
+          "text": "The last group is denoted by a difficult Hebrew word, plausibly ‘multitude.’ A different interpretation is ‘artisans.’ The separate mention of some of the poorest among the deportees is retained alongside those left in verse 16."
+        },
+        {
+          "m": "c",
+          "ref": "52:20",
+          "text": "The WLC places the oxen ‘beneath the stands’ in this inventory. That wording is retained rather than aligning it with the account of the Sea basin resting on oxen in 1 Kings 7:25."
+        },
+        {
+          "m": "d",
+          "ref": "52:22",
+          "text": "Jeremiah gives five cubits for the height of the capital; the parallel in 2 Kings 25:17 gives three."
+        },
+        {
+          "m": "e",
+          "ref": "52:23",
+          "text": "The term translated ‘faced outward’ literally refers to the direction of the wind. The arrangement of these ninety-six relative to the full hundred is not specified."
+        },
+        {
+          "m": "f",
+          "ref": "52:25",
+          "text": "Jeremiah numbers seven men with access to the king; 2 Kings 25:19 numbers five."
+        },
+        {
+          "m": "g",
+          "ref": "52:28",
+          "text": "The three figures and years in verses 28–30 are preserved as given. The text does not specify whether the lists include every person deported or how their years relate to the chronological notices elsewhere."
+        },
+        {
+          "m": "h",
+          "ref": "52:31",
+          "text": "‘Lifted up … head’ is an idiom here for restoring favor. Jeremiah dates the release to the twenty-fifth day; 2 Kings 25:27 gives the twenty-seventh."
+        }
+      ],
+      "subheads": {
+        "1": "Jerusalem Falls",
+        "4": "The City Is Captured",
+        "12": "The Temple Is Burned",
+        "17": "The Temple Treasures Are Taken",
+        "24": "The Leaders Are Killed",
+        "28": "The People Who Were Taken Away",
+        "31": "Jehoiachin Is Freed"
+      }
+    }
+  ]
+}
