@@ -2,7 +2,7 @@
  "id": "isaiah",
  "name": "Isaiah",
  "division": "Old Testament",
- "sourceNote": "Isaiah reader 1–40: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 797 source records map to stable numbered reader verses. WLC 8:23 maps to reader 9:1 and WLC 9:1–20 maps to reader 9:2–21; other verses are direct. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. Isaiah 13:1, 14:28, and 15:1 retain their numbered pronouncement superscriptions. Isaiah 17:1 and 19:1 retain their numbered pronouncements. Isaiah 30:6 retains its numbered pronouncement. Isaiah 38:9 retains the numbered superscription for Hezekiah’s poem. Isaiah 36–39 follows this source’s wording and sequence where the parallel account in 2 Kings differs. The source workflow for reader chapters 41–66 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Isaiah reader 1–45: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Isa.xml. Raw SHA-256 0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2; Git blob b64ca328892a998d0540b5a6bf89ac6a19b574b0. All 932 source records map to stable numbered reader verses. WLC 8:23 maps to reader 9:1 and WLC 9:1–20 maps to reader 9:2–21; other verses are direct. The vision superscription in 1:1 and the word superscription in 2:1 remain separately numbered. Isaiah 13:1, 14:28, and 15:1 retain their numbered pronouncement superscriptions. Isaiah 17:1 and 19:1 retain their numbered pronouncements. Isaiah 30:6 retains its numbered pronouncement. Isaiah 38:9 retains the numbered superscription for Hezekiah’s poem. Isaiah 36–39 follows this source’s wording and sequence where the parallel account in 2 Kings differs. The source workflow for reader chapters 46–66 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -209,6 +209,31 @@
    {
     "source": "40:1–31",
     "reader": "40:1–31",
+    "verseOffset": 0
+   },
+   {
+    "source": "41:1–29",
+    "reader": "41:1–29",
+    "verseOffset": 0
+   },
+   {
+    "source": "42:1–25",
+    "reader": "42:1–25",
+    "verseOffset": 0
+   },
+   {
+    "source": "43:1–28",
+    "reader": "43:1–28",
+    "verseOffset": 0
+   },
+   {
+    "source": "44:1–28",
+    "reader": "44:1–28",
+    "verseOffset": 0
+   },
+   {
+    "source": "45:1–25",
+    "reader": "45:1–25",
     "verseOffset": 0
    }
   ]
@@ -5113,206 +5138,151 @@
    "verses": [
     {
      "v": 1,
-     "text": "“Island peoples, be silent in front of me.\nNations, gather your strength.\nStep forward and speak.\nLet us meet together for the trial.{a}"
+     "text": "Keep silence before me, coastlands. Let the peoples gather fresh strength.\nLet them come close, and then let them speak.\nLet us come together to hear the case."
     },
     {
      "v": 2,
-     "text": "Who woke up a man in the east,\nwhom victory meets at every step?\nHe hands nations over to that man\nand makes him walk over kings.\nHis sword turns them into dust,\nand his bow turns them into blowing straw.{b}"
+     "text": "Who stirred up someone from the east, whom righteousness summons to its feet?\nWho delivers nations before him and brings kings down?\nHis sword reduces them to dust, his bow to straw driven by the wind.{a}"
     },
     {
      "v": 3,
-     "text": "He chases them and moves on safely,\non a road his feet have never walked.{c}"
+     "text": "He pursues them and passes on unharmed,\nalong a road his feet had never traveled."
     },
     {
      "v": 4,
-     "text": "Who did this and made it happen,\ncalling the generations from the very start?\nI, Yahweh, was there first,\nand I will be there with the last. I am the one.”{d}"
+     "text": "Who has brought all this about, calling the generations from the beginning?\nI, Yahweh, am first, and with the last generations I am still the one."
     },
     {
      "v": 5,
-     "text": "The island peoples saw it and were afraid.\nThe ends of the earth shook.\nThey drew near and came.{e}"
+     "text": "The coastlands saw and were afraid; the ends of the earth trembled.\nThey drew near and came on."
     },
     {
      "v": 6,
-     "text": "Each one helps his neighbor,\nand tells his brother, “Be brave!”"
+     "text": "They helped one another, each saying to his fellow, “Be strong!”"
     },
     {
      "v": 7,
-     "text": "The carpenter pats the goldsmith on the back.\nThe man who smooths with a mallet praises the one who hits the anvil.\nOf the soldering he says, “Nice work.”\nThen he nails the idol in place so it cannot topple."
+     "text": "The artisan encouraged the goldsmith; the one smoothing with the hammer encouraged the one striking the anvil.\nHe said of the soldering, “It’s good.”\nHe fastened it with nails so it would not wobble."
     },
     {
      "v": 8,
-     "text": "But you, Israel, are my servant.\nJacob, you are the one I selected,\ndescendants of Abraham, my friend.{f}"
+     "text": "But you, Israel, my servant, Jacob, whom I have chosen,\noffspring of Abraham, who loved me,{b}"
     },
     {
      "v": 9,
-     "text": "I fetched you from the farthest ends of the earth\nand summoned you from its remotest corners.\nI said, “You serve me.\nI picked you, and I have not tossed you aside.”"
+     "text": "I took hold of you from the ends of the earth and called you from its farthest corners.\nI told you, “You are my servant. I chose you, and I have not turned you away.”"
     },
     {
      "v": 10,
-     "text": "Never fear, since I am beside you.\nNever look around in panic, since I am your God.\nMy strength will be yours, and my help will come.\nMy victorious right hand will hold you steady.{g}"
+     "text": "Do not be afraid; I am with you.\nDo not look around in dismay; I am your God.\nI will make you strong, I will help you,\nI will hold you up with my righteous right hand."
     },
     {
      "v": 11,
-     "text": "See, everyone who rages at you\nwill be shamed and embarrassed.\nThose who fight you\nwill be as nothing and will die out.{h}"
+     "text": "Look, everyone seething against you will be ashamed and disgraced.\nThose who bring a case against you will come to nothing and perish."
     },
     {
      "v": 12,
-     "text": "You will hunt for your attackers\nand not find them.\nThe men who make war on you\nwill be nothing, less than nothing."
+     "text": "You will look for those who quarrel with you, but not find them.\nThose who wage war against you will come to nothing at all."
     },
     {
      "v": 13,
-     "text": "I am Yahweh your God.\nI hold your right hand.\nI tell you, “Do not fear.\nI will help you.”"
+     "text": "For I, Yahweh your God, take hold of your right hand.\nI am the one who tells you, “Do not be afraid. I will help you.”"
     },
     {
      "v": 14,
-     "text": "Never fear, tiny worm Jacob,\nyou handful of Israel.\nI will be your help, says Yahweh.\nThe one who buys you back is the Holy One of Israel.{i}"
+     "text": "Do not be afraid, little worm Jacob, you people of Israel.\nI will help you, declares Yahweh; your redeemer is the Holy One of Israel."
     },
     {
      "v": 15,
-     "text": "Now I have turned you into a threshing sledge,\nnew and sharp, with many teeth.\nYou will crush the mountains and grind them fine,\nand you will turn the hills into chaff.{j}"
+     "text": "Look, I have made you a new, sharp threshing sledge with teeth.\nYou will thresh the mountains and crush them,\nand make the hills like chaff."
     },
     {
      "v": 16,
-     "text": "You will toss them up, and the wind will blow them away,\nand a gale will scatter them.\nThen you will celebrate Yahweh\nand boast about Israel’s Holy One."
+     "text": "You will winnow them; wind will carry them off and a storm will scatter them.\nBut you will rejoice in Yahweh and glory in the Holy One of Israel."
     },
     {
      "v": 17,
-     "text": "Poor and needy people hunt for water, and there is none.\nTheir tongues stick to the roofs of their mouths from thirst.\nI, Yahweh, will give them an answer.\nI, Israel’s God, will never walk away from them."
+     "text": "The poor and needy look for water, and there is none. Their tongues are parched with thirst.\nI, Yahweh, will answer them; I, the God of Israel, will not abandon them."
     },
     {
      "v": 18,
-     "text": "I will make rivers flow on bald hills\nand springs bubble up in valleys.\nThe wilderness will become a lake,\nand parched ground will turn to springs."
+     "text": "I will open rivers on bare ridges and springs in the middle of valleys.\nI will turn wilderness into a pool and dry land into fountains."
     },
     {
      "v": 19,
-     "text": "I will plant cedars in the wasteland,\nwith acacia, myrtle, and olive trees.\nI will set juniper in the desert,\nwith plane trees and pines next to it,{k}"
+     "text": "I will plant cedar, acacia, myrtle and oil trees in the wilderness.\nIn the desert plain I will put cypress, plane and box trees together.{c}"
     },
     {
      "v": 20,
-     "text": "so that people will see and know,\nthink about it and understand together,\nthat Yahweh’s hand did this,\nand the Holy One of Israel made it."
+     "text": "Then all together they will see, know, take it to heart and understand:\nYahweh’s hand has done this; the Holy One of Israel has created it."
     },
     {
      "v": 21,
-     "text": "“Present your case,” says Yahweh.\n“Bring your best arguments,” says Jacob’s King."
+     "text": "“Bring your case,” says Yahweh.\n“Present your arguments,” says Jacob’s king."
     },
     {
      "v": 22,
-     "text": "Bring your idols here to tell us\nwhat is going to happen.\nTell us how things began,\nso we can reflect on them\nand find out how they turned out.\nOr let us hear what is coming.{l}"
+     "text": "“Let them bring their case and tell us what is going to happen.\nTell us what the former things were, so we can give them thought and know where they led;\nor let us hear the things to come."
     },
     {
      "v": 23,
-     "text": "Tell us what is coming in the future,\nso we will know you are gods.\nDo something, good or bad,\nso we will be shocked and all see it.{m}"
+     "text": "Tell us what is coming later, and then we will know you are gods.\nDo something, good or bad, so we can look on together in alarm.{d}"
     },
     {
      "v": 24,
-     "text": "Look, you amount to nothing,\nand what you do is worthless.\nAnyone who chooses you is vile.{n}"
+     "text": "Look, you come from nothing and your work amounts to nothing.\nAnyone who chooses you is a thing of disgust."
     },
     {
      "v": 25,
-     "text": "I woke a man in the north, and he has arrived,\none from where the sun rises, who will call on my name.\nHe will march over rulers like wet plaster,\nthe way a potter stomps on clay.{o}"
+     "text": "I stirred up someone from the north, and he came.\nFrom the rising sun he calls on my name.\nHe treads on rulers like mortar, as a potter tramples clay.{e}"
     },
     {
      "v": 26,
-     "text": "Who announced this at the start, so we could know,\nor long ago, so we could say, ‘He is right’?\nNone of you declared it, and none of you announced it.\nNo one heard you say a word."
+     "text": "Who told of this from the beginning so we could know,\nor in advance so we could say, ‘He was right’?\nThere was no one who told it, no one who announced it,\nno one who heard a word from you."
     },
     {
      "v": 27,
-     "text": "I was first to tell Zion, ‘Look, here they come!’\nI give Jerusalem a messenger with good news.{p}"
+     "text": "I was first to tell Zion, ‘Look! There they are!’\nTo Jerusalem I give a messenger with good news.{f}"
     },
     {
      "v": 28,
-     "text": "I look, but no one is there.\nAmong these idols there is no adviser\nwho can answer when I ask."
+     "text": "I look, and there is no one. Not one of these can advise;\nI ask them, and there is no one to give an answer."
     },
     {
      "v": 29,
-     "text": "See, they are all fakes.\nTheir works are nothing.\nTheir metal statues are wind and emptiness.”{q}"
+     "text": "Look, they are all worthless and their works amount to nothing.\nTheir cast idols are wind and emptiness.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "41:1",
-     "text": "“Island peoples” is Hebrew ‘iyyim, “coastlands” or “islands,” meaning far-off lands across the sea."
+     "ref": "41:2",
+     "text": "Hebrew can construe ‘righteousness’ as the one who calls him to its feet, as a description of the summons, or with a sense of victory. The person from the east is not named here; Cyrus is named at 44:28 and 45:1."
     },
     {
      "m": "b",
-     "ref": "41:2",
-     "text": "The “man in the east” is probably Cyrus of Persia. Compare 44:28 and 45:1. Hebrew “whom righteousness calls to its foot.”"
+     "ref": "41:8",
+     "text": "Hebrew speaks of Abraham as ‘the one who loves me,’ a phrase that can also express friendship."
     },
     {
      "m": "c",
-     "ref": "41:3",
-     "text": "Hebrew “on a path with his feet he does not go.”"
+     "ref": "41:19",
+     "text": "The Hebrew lists seven trees in two groups. The exact identities of several, including the oil tree, plane and box, are uncertain."
     },
     {
      "m": "d",
-     "ref": "41:4",
-     "text": "Compare Revelation 1:17 and 22:13."
+     "ref": "41:23",
+     "text": "The WLC written and read forms behind the verbs of response are close but not identical; one reading has seeing, another fearing. The alarm is conveyed by the preceding verb."
     },
     {
      "m": "e",
-     "ref": "41:5",
-     "text": "Hebrew “they drew near and came” can also be “they came together.”"
+     "ref": "41:25",
+     "text": "This verse brings both north and sunrise into the account; it does not name the person or say whether this is the same figure mentioned in verse 2."
     },
     {
      "m": "f",
-     "ref": "41:8",
-     "text": "Abraham means “father of many.” Yahweh calls him “my friend” (see 2 Chronicles 20:7 and James 2:23)."
-    },
-    {
-     "m": "g",
-     "ref": "41:10",
-     "text": "Or “my right hand of victory.”"
-    },
-    {
-     "m": "h",
-     "ref": "41:11",
-     "text": "Hebrew “the men of your quarrel.”"
-    },
-    {
-     "m": "i",
-     "ref": "41:14",
-     "text": "Hebrew go’el, “Redeemer,” a family member who buys back one who is in trouble. “Few people” is Hebrew “men of Israel.”"
-    },
-    {
-     "m": "j",
-     "ref": "41:15",
-     "text": "Hebrew morag, a threshing sledge with sharp stones or iron teeth."
-    },
-    {
-     "m": "k",
-     "ref": "41:19",
-     "text": "Acacia is Hebrew shittah. The names of several of these trees are uncertain."
-    },
-    {
-     "m": "l",
-     "ref": "41:22",
-     "text": "Or “the former things, what were they?”"
-    },
-    {
-     "m": "m",
-     "ref": "41:23",
-     "text": "Or “so we may look at each other in fear.”"
-    },
-    {
-     "m": "n",
-     "ref": "41:24",
-     "text": "The Septuagint says “you are from nothing, and your work is from the earth.”"
-    },
-    {
-     "m": "o",
-     "ref": "41:25",
-     "text": "The man “from the north” and “from the east” is Cyrus. Some ancient copies read a little differently."
-    },
-    {
-     "m": "p",
      "ref": "41:27",
-     "text": "The Hebrew of this verse is hard. Some read “I first said to Zion, ‘Look, look at them.’”"
-    },
-    {
-     "m": "q",
-     "ref": "41:29",
-     "text": "Hebrew tohu, “emptiness.”"
+     "text": "The Hebrew is compressed, ‘First, to Zion, Look, there they are!’ It does not explicitly identify what is indicated."
     }
    ],
    "subheads": {
@@ -5335,180 +5305,125 @@
    "verses": [
     {
      "v": 1,
-     "text": "“Here is my servant, the one I hold up,\nmy chosen one, who pleases me deeply.\nI have put my Spirit on him.\nHe will bring justice to the nations.{a}"
+     "text": "“Here is my servant, whom I uphold, my chosen one, in whom I delight.\nI have put my spirit on him; he will bring justice out to the nations."
     },
     {
      "v": 2,
-     "text": "He will not yell or speak loudly.\nHis voice will not carry down the street."
+     "text": "He will not shout or raise his voice\nor make it heard in the street."
     },
     {
      "v": 3,
-     "text": "He will not snap a bent reed,\nand he will not put out a wick that barely burns.\nHe will bring justice out of faithfulness.{b}"
+     "text": "He will not break a crushed reed or put out a dim flax wick.\nHe will bring justice faithfully."
     },
     {
      "v": 4,
-     "text": "He will not grow dim or be crushed\nuntil he has set justice on the earth.\nFar-off islands wait for his teaching.”{c}"
+     "text": "He will not grow dim and will not be crushed\nuntil he has established justice on earth.\nThe coastlands will wait for his instruction.”"
     },
     {
      "v": 5,
-     "text": "This is what God, Yahweh, says.\nHe made the heavens and stretched them out.\nHe pounded the earth flat, with all that comes from it.\nHe supplies breath for its people\nand life for those who walk on it.{d}"
+     "text": "This is what God, Yahweh, says, the one who created and stretched out the heavens,\nwho spread out the earth and all it brings forth,\nwho gives breath to its people and spirit to those who walk upon it:"
     },
     {
      "v": 6,
-     "text": "“I am Yahweh. I called you to act with justice.\nI will grab your hand and keep you safe.\nI will make you a pledge to the people,\na light for the nations,{e}"
+     "text": "“I, Yahweh, called you in righteousness. I will take hold of your hand and guard you.\nI will give you as a covenant for a people, as a light for nations,{a}"
     },
     {
      "v": 7,
-     "text": "to open eyes that cannot see,\nto lead prisoners out of the dungeon,\nand to bring out of the jail\nthose who sit in the dark."
+     "text": "to open blind eyes, to bring prisoners out from confinement,\nand those sitting in darkness out of the prison house."
     },
     {
      "v": 8,
-     "text": "I am Yahweh. That is my name.\nI will not hand my glory to anyone else,\nor my praise to carved statues."
+     "text": "I am Yahweh; that is my name.\nI will not give my glory to another, nor my praise to carved idols."
     },
     {
      "v": 9,
-     "text": "See, the earlier events have taken place,\nand I now declare new ones.\nI tell you about them\nbefore they spring up.”"
+     "text": "See, the former things have happened; now I announce new things.\nBefore they sprout, I will let you hear of them.”"
     },
     {
      "v": 10,
-     "text": "Sing a new song to Yahweh,\nhis praise from the far corners of the earth.\nSing, you who sail the sea and all that lives in it,\nyou islands and everyone on them.{f}"
+     "text": "Sing Yahweh a new song; let his praise come from the end of the earth,\nfrom those who head out to sea and all that fills it,\nfrom the coastlands and their inhabitants."
     },
     {
      "v": 11,
-     "text": "Let the desert and its towns lift their voices,\nand the camps where the Kedar tribe lives.\nLet the people of Sela sing for joy.\nLet them shout from mountain peaks.{g}"
+     "text": "Let the wilderness and its towns lift up their voices, the settlements where Kedar lives.\nLet the people of Sela sing for joy; let them shout from the mountaintops.{b}"
     },
     {
      "v": 12,
-     "text": "Let them give glory to Yahweh\nand spread his praise across the islands."
+     "text": "Let them give glory to Yahweh and declare his praise in the coastlands."
     },
     {
      "v": 13,
-     "text": "Yahweh marches out like a fighter.\nLike a soldier, he works up his passion.\nHe cries out and roars the war cry.\nHe proves stronger than his enemies.{h}"
+     "text": "Yahweh goes out like a warrior; he stirs his zeal like a man going to battle.\nHe raises a cry, a great shout, and shows his might against his enemies."
     },
     {
      "v": 14,
-     "text": "“I have been silent a long time.\nI have kept quiet and held back.\nNow I will cry out in pain, like a woman giving birth.\nI will pant and gasp for air."
+     "text": "“I have been silent for a long time, keeping quiet and holding myself back.\nNow I will cry out like a woman giving birth, gasping and panting at once."
     },
     {
      "v": 15,
-     "text": "I will make mountains and hills bare\nand dry up all the plants on them.\nI will change rivers into dry islands\nand dry out the pools.{i}"
+     "text": "I will lay waste mountains and hills and dry up all their grass.\nI will turn rivers into islands and dry up pools."
     },
     {
      "v": 16,
-     "text": "I will lead blind people\nalong roads they have never traveled.\nI will steer them down paths unknown to them.\nI will turn darkness ahead of them into light\nand rough ground into level plains.\nI will do all this,\nand I will not leave them behind.”"
+     "text": "I will lead the blind on roads they have never known;\nalong unfamiliar paths I will guide them.\nI will make darkness into light before them and rough ground into a plain.\nThese are the things I will do; I will not abandon them."
     },
     {
      "v": 17,
-     "text": "Those who trust in carved statues will be turned back\nand covered with shame.\nThey tell metal idols,\n“You are our gods.”"
+     "text": "Those who trust in carved idols will turn back and be put to shame,\nthe ones who tell cast images, ‘You are our gods.’"
     },
     {
      "v": 18,
-     "text": "“Hear this, you deaf people!\nLook, you blind people, and see!"
+     "text": "You who are deaf, listen! You who are blind, look and see!"
     },
     {
      "v": 19,
-     "text": "Who is blind except my servant?\nWho is deaf like the messenger I am sending?\nWho is as blind as my partner,\nas blind as Yahweh’s servant?{j}"
+     "text": "Who is blind but my servant? Who is deaf like my messenger whom I send?\nWho is blind like the one at peace with me, blind like Yahweh’s servant?{c}"
     },
     {
      "v": 20,
-     "text": "You see much, but you take in nothing.\nYour ears are wide open, but nothing registers.”{k}"
+     "text": "You see many things but pay no heed.\nHis ears are open, but he does not hear.”{d}"
     },
     {
      "v": 21,
-     "text": "Because Yahweh is just, he was pleased\nto make his teaching great and glorious.{l}"
+     "text": "Yahweh was pleased, for the sake of his righteousness,\nto make his instruction great and glorious."
     },
     {
      "v": 22,
-     "text": "Yet these are people who have been robbed and looted.\nEvery one of them is stuck in a hole\nor hidden in a prison.\nThey have become spoil, and no one rescues them.\nThey have become loot, and no one says, “Send them back!”{m}"
+     "text": "Yet this is a people looted and robbed, all trapped in holes and hidden away in prisons.\nThey became prey with no one to rescue them, plunder with no one to say, “Give it back!”"
     },
     {
      "v": 23,
-     "text": "Which of you will give an ear to this?\nWho will listen closely from now on?"
+     "text": "Which of you will give ear to this?\nWho will pay attention and listen for the days to come?"
     },
     {
      "v": 24,
-     "text": "Who handed Jacob over to be plundered,\nand Israel to robbers?\nWas it not Yahweh, the one we sinned against?\nThey would not walk in his ways\nor obey his teaching.{n}"
+     "text": "Who gave Jacob over as spoil, and Israel to plunderers? Was it not Yahweh, against whom we sinned?\nThey would not walk in his ways or listen to his instruction."
     },
     {
      "v": 25,
-     "text": "So he poured his blazing anger on Israel,\nand the violence of war.\nIt set Israel on fire all around, yet Israel did not realize it.\nIt scorched them, yet they did not take it to heart.{o}"
+     "text": "So he poured out on Jacob the heat of his anger and the fury of war.\nIt blazed all around him, but he did not understand;\nit burned him, but he did not take it to heart."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "42:1",
-     "text": "Matthew 12:18-21 quotes verses 1-4. Some see the servant as Israel, and others as one person."
+     "ref": "42:6",
+     "text": "The Hebrew says ‘a covenant of/for a people,’ making the servant the covenant in the image. The people are not explicitly identified within this line."
     },
     {
      "m": "b",
-     "ref": "42:3",
-     "text": "Hebrew “in truth (or faithfulness) he will bring out justice.”"
+     "ref": "42:11",
+     "text": "Sela can be read as a place name or as ‘the rock.’ Kedar is named separately."
     },
     {
      "m": "c",
-     "ref": "42:4",
-     "text": "Hebrew ‘iyyim, “islands” or “coastlands.”"
+     "ref": "42:19",
+     "text": "The Hebrew title rendered ‘one at peace with me’ is hard to pin down. It can also be understood as one devoted to him, or one made complete."
     },
     {
      "m": "d",
-     "ref": "42:5",
-     "text": "The Septuagint adds “Jacob, my servant, I will help him” at the start of verse 1. The Great Isaiah Scroll has a small difference in verse 5."
-    },
-    {
-     "m": "e",
-     "ref": "42:6",
-     "text": "Or “a covenant for the people.” Hebrew berit ‘am, “agreement for a people.” Compare 49:6."
-    },
-    {
-     "m": "f",
-     "ref": "42:10",
-     "text": "Hebrew “you who go down to the sea.” The Septuagint says “you who sail on the sea.”"
-    },
-    {
-     "m": "g",
-     "ref": "42:11",
-     "text": "Kedar means “dark.” It was a tribe of Arab nomads (Genesis 25:13). Sela means “rock,” a mountain stronghold in Edom."
-    },
-    {
-     "m": "h",
-     "ref": "42:13",
-     "text": "Hebrew “he proves himself mighty against his enemies.”"
-    },
-    {
-     "m": "i",
-     "ref": "42:15",
-     "text": "Or “I will turn rivers into dry land.”"
-    },
-    {
-     "m": "j",
-     "ref": "42:19",
-     "text": "The word for “agreement” is Hebrew meshullam. It is uncertain. It may mean “the one at peace with me” or “the one I have paid.”"
-    },
-    {
-     "m": "k",
      "ref": "42:20",
-     "text": "Some ancient copies read “you see many things, but he does not notice.”"
-    },
-    {
-     "m": "l",
-     "ref": "42:21",
-     "text": "Or “his teaching” (torah)."
-    },
-    {
-     "m": "m",
-     "ref": "42:22",
-     "text": "Hebrew “plunder and no one says, ‘Give back!’”"
-    },
-    {
-     "m": "n",
-     "ref": "42:24",
-     "text": "Or “instruction” (Hebrew torah)."
-    },
-    {
-     "m": "o",
-     "ref": "42:25",
-     "text": "Some ancient copies read a little differently."
+     "text": "The WLC reading begins with second-person ‘you see’ and ends with third-person ‘he does not hear.’ The change in person is retained."
     }
    ],
    "subheads": {
@@ -5531,167 +5446,137 @@
    "verses": [
     {
      "v": 1,
-     "text": "But now Yahweh says this,\nthe one who made you, Jacob,\nand who formed you, Israel:\n“Fear nothing, for I have paid to bring you back.\nI have called you by your name. You are mine."
+     "text": "But now this is what Yahweh says, the one who created you, Jacob, the one who formed you, Israel:\n“Do not be afraid, for I have redeemed you.\nI have called you by name. You are mine."
     },
     {
      "v": 2,
-     "text": "When you pass through the waters, I will go with you.\nWhen you cross rivers, they will not drown you.\nWhen you walk into fire, you will not be burned,\nand the blaze will not singe you."
+     "text": "When you pass through water, I will be with you;\nwhen you cross rivers, they will not sweep you away.\nWhen you walk through fire, you will not be burned;\nthe flame will not set you alight."
     },
     {
      "v": 3,
-     "text": "I am Yahweh your God,\nthe Holy One of Israel, who saves you.\nI gave Egypt to pay for your freedom,\nand Cush and Seba in your place.{a}"
+     "text": "For I am Yahweh your God, the Holy One of Israel, your savior.\nI give Egypt as your ransom, Cush and Seba in your place."
     },
     {
      "v": 4,
-     "text": "You are valuable to me.\nI honor you, and I love you.\nSo I trade other people for you,\nand entire nations for your life."
+     "text": "Because you are precious to me and honored, and because I love you,\nI give people in your place and nations in exchange for your life."
     },
     {
      "v": 5,
-     "text": "Fear nothing, for I am at your side.\nI will bring your offspring from the sunrise,\nand I will round you up from the sunset."
+     "text": "Do not fear; I am with you.\nI will bring your offspring from the east and gather you from the west."
     },
     {
      "v": 6,
-     "text": "I will order the north, ‘Hand them over!’\nand the south, ‘Do not keep them!’\nBring my sons from distant places\nand my daughters from the earth’s far edges,"
+     "text": "I will say to the north, ‘Give them up!’ and to the south, ‘Do not hold them back!’\nBring my sons from far away and my daughters from the end of the earth,"
     },
     {
      "v": 7,
-     "text": "everyone who is called by my name,\nwhom I made for my glory,\nwhom I shaped, yes, whom I formed.’”"
+     "text": "everyone who bears my name, whom I created for my glory,\nwhom I formed and made.”"
     },
     {
      "v": 8,
-     "text": "Call out the blind who have eyes,\nand the deaf who have ears."
+     "text": "Bring out the people who are blind though they have eyes,\nand deaf though they have ears."
     },
     {
      "v": 9,
-     "text": "Let all the nations assemble\nand the peoples come together.\nWhich of their gods could have said this\nor told us about earlier days?"
+     "text": "Let every nation gather and the peoples assemble.\nWho among them can announce this, or make us hear about the former things?\nLet them produce witnesses so they can prove their case,\nand others can hear and say, “It is true.”"
     },
     {
      "v": 10,
-     "text": "“You are my witnesses,” says Yahweh,\n“the servant I selected,\nso that you will know me, put your faith in me,\nand understand that I am the one.\nNo god was made before me,\nand no god will follow me.{b}"
+     "text": "“You are my witnesses,” declares Yahweh, “and my servant whom I have chosen,\nso you may know and trust me, and understand that I am the one.\nNo god was formed before me and none will exist after me."
     },
     {
      "v": 11,
-     "text": "I, I am Yahweh,\nand there is no savior except me."
+     "text": "I, I am Yahweh; apart from me there is no savior."
     },
     {
      "v": 12,
-     "text": "I was the one who spoke, who saved, and who made it known,\nwhen no strange god was among you.\nYou are my witnesses,” says Yahweh. “I am God."
+     "text": "I announced it, I saved, I made it heard.\nNo foreign god among you did it.\nYou are my witnesses,” declares Yahweh, “and I am God."
     },
     {
      "v": 13,
-     "text": "From today on I am the one.\nNo one can take anything out of my hand.\nWhen I act, who can undo it?”{c}"
+     "text": "Even from the first day, I am the one.\nNo one can rescue anyone from my hand.\nI act, and who can undo it?”{a}"
     },
     {
      "v": 14,
-     "text": "Yahweh, your Redeemer,\nthe Holy One of Israel, says this:\n“I have dispatched a force against Babylon for you.\nI will make them all run,\nthe Chaldeans too, who cheer in their ships.{d}"
+     "text": "This is what Yahweh says, your redeemer, the Holy One of Israel:\n“For your sake I have sent to Babylon and brought them all down as fugitives,\neven the Chaldeans in the ships they cheered for.{b}"
     },
     {
      "v": 15,
-     "text": "I am Yahweh, your Holy One,\nthe Creator of Israel, your King.”"
+     "text": "I am Yahweh, your Holy One, Israel’s creator, your king.”"
     },
     {
      "v": 16,
-     "text": "This is what Yahweh says,\nwho makes a road through the sea\nand a path through rushing water,"
+     "text": "This is what Yahweh says, the one who makes a road through the sea\nand a path in mighty waters,"
     },
     {
      "v": 17,
-     "text": "who calls out chariots and horses,\narmy and warriors together.\nThey lie down and cannot get up.\nThey are put out like the flame of a wick:"
+     "text": "who brings out chariot and horse, army and fighting force:\ntogether they lie down, never to rise.\nThey die down, snuffed out like a flax wick."
     },
     {
      "v": 18,
-     "text": "“Do not dwell on the past.\nDo not think about old events."
+     "text": "“Do not keep remembering the former things;\ndo not dwell on things long past."
     },
     {
      "v": 19,
-     "text": "Look, I am doing a new thing.\nIt is already coming up. Can you not see it?\nI will lay a road through the wilderness\nand rivers across the desert.{e}"
+     "text": "Look, I am doing something new. It is springing up now; can’t you see it?\nI will make a road through the wilderness and rivers through the wasteland."
     },
     {
      "v": 20,
-     "text": "Wild animals will honor me,\njackals and ostriches too,\nbecause I give water in the wilderness\nand rivers in the desert,\nto give a drink to my chosen people,"
+     "text": "Wild animals will honor me, jackals and ostriches,\nfor I give water in the wilderness and rivers in the wasteland\nso that my people, my chosen ones, may drink."
     },
     {
      "v": 21,
-     "text": "the people I shaped for myself\nso they would tell of my praise."
+     "text": "The people I formed for myself will tell of my praise."
     },
     {
      "v": 22,
-     "text": "Yet you did not call on me, Jacob.\nYou got sick of me, Israel."
+     "text": "Yet it was not me you called on, Jacob;\nyou grew weary of me, Israel."
     },
     {
      "v": 23,
-     "text": "You brought me no sheep for the fire.\nYou gave me no honor with your sacrifices.\nI never forced you to work with grain offerings,\nor tired you out with incense.{f}"
+     "text": "You did not bring me sheep for burnt offerings or honor me with your sacrifices.\nI did not burden you with grain offerings or wear you out over frankincense."
     },
     {
      "v": 24,
-     "text": "You did not buy fragrant cane for me with your silver.\nYou did not fill me up with the fat of your sacrifices.\nInstead you made me carry your sins.\nYou exhausted me with your wrongs.{g}"
+     "text": "You did not buy me fragrant cane with silver or satisfy me with the fat of your sacrifices.\nInstead you burdened me with your sins; you wore me out with your wrongs."
     },
     {
      "v": 25,
-     "text": "I, I myself, am the one\nwho wipes out your rebellion, for my own sake.\nI will not recall your sins.{h}"
+     "text": "I, I am the one who wipes away your rebellions for my own sake,\nand I will not remember your sins."
     },
     {
      "v": 26,
-     "text": "Remind me. Let us argue the case together.\nSpeak up so that you can be proved right."
+     "text": "Remind me; let us argue the case together.\nMake your own case and see if you can prove yourself right."
     },
     {
      "v": 27,
-     "text": "Your earliest ancestor sinned,\nand your spokesmen turned against me.{i}"
+     "text": "Your first ancestor sinned, and those who spoke for you rebelled against me.{c}"
     },
     {
      "v": 28,
-     "text": "So I will disgrace the priests who lead the holy place.\nI will give Jacob over to destruction\nand Israel to insults.”{j}"
+     "text": "So I profaned the officials of the sanctuary,\ngave Jacob over to destruction and Israel to insults.”{d}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "43:3",
-     "text": "Seba was a land in the upper Nile region, near Cush. Cush was south of Egypt."
+     "ref": "43:13",
+     "text": "The Hebrew is ‘even from the day’; it can point to the beginning or to continuity from a given day. The Hebrew does not specify a date."
     },
     {
      "m": "b",
-     "ref": "43:10",
-     "text": "Some ancient copies read a little differently."
+     "ref": "43:14",
+     "text": "The Hebrew wording about Babylon is compressed. The term rendered ‘fugitives’ can also be read as bars in another vocalization, and the phrase about the Chaldeans’ ships includes a word for a shout or rejoicing."
     },
     {
      "m": "c",
-     "ref": "43:13",
-     "text": "Or “no one can rescue from my hand.”"
+     "ref": "43:27",
+     "text": "The Hebrew names only ‘your first father.’ It does not identify which ancestor is meant. The following speakers may be envoys, interpreters or intermediaries."
     },
     {
      "m": "d",
-     "ref": "43:14",
-     "text": "The Chaldeans were the people of southern Babylonia. The Hebrew of the last line is uncertain. It may be “the Chaldeans, in the ships they were so proud of.”"
-    },
-    {
-     "m": "e",
-     "ref": "43:19",
-     "text": "Compare Revelation 21:5."
-    },
-    {
-     "m": "f",
-     "ref": "43:23",
-     "text": "Hebrew minhah, “grain offering.”"
-    },
-    {
-     "m": "g",
-     "ref": "43:24",
-     "text": "“Sweet cane” is Hebrew qaneh, a fragrant reed used in worship (Exodus 30:23)."
-    },
-    {
-     "m": "h",
-     "ref": "43:25",
-     "text": "Hebrew “I will not remember your sins.”"
-    },
-    {
-     "m": "i",
-     "ref": "43:27",
-     "text": "The “first father” may be Adam, Abraham, or Jacob."
-    },
-    {
-     "m": "j",
      "ref": "43:28",
-     "text": "Or “I will put the leaders of the holy place under the ban (herem).” The word means set apart for destruction."
+     "text": "The Hebrew denotes holy officials or officials of the sanctuary and uses the expression for devoting something to destruction."
     }
    ],
    "subheads": {
@@ -5715,212 +5600,162 @@
    "verses": [
     {
      "v": 1,
-     "text": "“But now listen, Jacob, my servant,\nIsrael, the one I picked."
+     "text": "“Now listen, Jacob my servant, Israel whom I chose."
     },
     {
      "v": 2,
-     "text": "This is what Yahweh says, who made you\nand shaped you in the womb and helps you:\nDo not be afraid, Jacob, my servant,\nJeshurun, the one I picked.{a}"
+     "text": "This is what Yahweh says, the one who made you and formed you from the womb, who will help you:\nDo not be afraid, Jacob my servant, Jeshurun whom I chose.{a}"
     },
     {
      "v": 3,
-     "text": "I will soak the thirsty soil\nand send streams across dry ground.\nMy Spirit will fall on your children,\nand my blessing will rest on your descendants."
+     "text": "I will pour water on thirsty ground, streams on dry earth.\nI will pour my spirit on your offspring and my blessing on your descendants."
     },
     {
      "v": 4,
-     "text": "They will shoot up like grass beside the water,\nlike poplar trees along streams.{b}"
+     "text": "They will spring up among the grass like willows by flowing streams."
     },
     {
      "v": 5,
-     "text": "One will say, ‘I belong to Yahweh.’\nAnother will take the name Jacob.\nAnother will write on his hand, ‘Yahweh’s,’\nand take the name Israel for his own.”{c}"
+     "text": "One will say, ‘I belong to Yahweh’; another will take Jacob’s name.\nAnother will write on his hand, ‘Yahweh’s,’ and take the name Israel.”{b}"
     },
     {
      "v": 6,
-     "text": "This is what Yahweh says, Israel’s King and Redeemer, Yahweh of Armies:\n“I come first, and I come last.\nNo other God exists but me.{d}"
+     "text": "This is what Yahweh says, Israel’s king and its redeemer, Yahweh of Armies:\n“I am first and I am last. Apart from me there is no God."
     },
     {
      "v": 7,
-     "text": "Who is like me? Let that one speak up,\nexplain it, and lay it out before me,\nfrom the time I set up the ancient people.\nLet them tell what is coming\nand what will happen.{e}"
+     "text": "Who is like me? Let that one call out, announce it and lay it before me,\nsince I set in place a people long ago.\nLet them announce what is on the way, the things still to come.{c}"
     },
     {
      "v": 8,
-     "text": "Do not tremble or be afraid.\nDid I not tell you about this ages ago?\nYou are my witnesses!\nDoes another God exist?\nThere is no other Rock. I know of none.”{f}"
+     "text": "Do not tremble or be afraid. Didn’t I announce it to you long ago and tell you?\nYou are my witnesses. Is there a god apart from me?\nThere is no other rock; I know of none.”"
     },
     {
      "v": 9,
-     "text": "People who carve idols are all nothing,\nand the things they treasure help no one.\nThose who speak for the idols see nothing and know nothing,\nso they will be ashamed.{g}"
+     "text": "All who make idols are nothing, and the things they prize do no good.\nTheir witnesses neither see nor know, so they will be ashamed."
     },
     {
      "v": 10,
-     "text": "Who would shape a god or pour a metal statue\nthat cannot help at all?"
+     "text": "Who forms a god or casts an idol that is of no use?"
     },
     {
      "v": 11,
-     "text": "See, all who work with him will be ashamed.\nThe workmen are only human.\nLet them all gather and stand up together.\nThey will be scared and shamed together."
+     "text": "Look, all its companions will be ashamed.\nThe artisans themselves are only human.\nLet them gather and take their stand; together they will tremble and be ashamed."
     },
     {
      "v": 12,
-     "text": "The blacksmith takes a tool\nand labors over the hot coals.\nHe pounds the iron with hammers\nand works it with his strong arm.\nBut he gets hungry and his strength gives out.\nHe skips his water and grows faint."
+     "text": "The ironworker takes a cutting tool, working over coals and shaping it with hammers.\nHe works it with his strong arm, yet grows hungry and loses strength;\nhe drinks no water and grows faint.{d}"
     },
     {
      "v": 13,
-     "text": "The carpenter pulls out a measuring cord\nand draws an outline with a marker.\nHe carves it with chisels\nand outlines it with a compass.\nHe shapes it like a man,\nwith the good looks of a human body,\nto sit inside a shrine.{h}"
+     "text": "The woodworker stretches a measuring line, traces a shape with a marking tool,\nworks it with planes and traces it with a compass.\nHe makes it in human form, with human beauty, to sit inside a house."
     },
     {
      "v": 14,
-     "text": "He cuts down cedars,\nor picks a cypress or an oak\nand lets it get sturdy among the other forest trees.\nOr he plants a pine, and the rain feeds it.{i}"
+     "text": "He cuts cedars for himself, or selects a choice tree and an oak\nand lets it grow strong among the forest trees.\nHe plants a pine, and rain makes it grow.{e}"
     },
     {
      "v": 15,
-     "text": "Later it becomes fuel for people.\nSome of it he uses to keep warm.\nHe also kindles a fire and bakes his bread.\nYet from the same wood he makes a god and worships!\nHe carves an idol and bows low to it."
+     "text": "That wood becomes fuel for a person.\nHe takes some to warm himself, kindles a fire and bakes bread.\nHe also makes a god and bows down; he makes an idol and kneels before it."
     },
     {
      "v": 16,
-     "text": "Half of the wood he burns in a fire.\nOver its coals he roasts meat and eats until he is full.\nHe also warms his hands and says,\n“Ah, that feels good. I can see the flames!”"
+     "text": "Half of it he burns in the fire. Over that half he roasts meat, eats and has his fill.\nHe warms himself and says, “Ah, I am warm! I can see the fire.”"
     },
     {
      "v": 17,
-     "text": "From the rest he makes a god, his own idol.\nHe drops to his knees and worships it.\nHe prays to it and says,\n“Rescue me! You are my god!”"
+     "text": "But he makes the rest into a god, his idol.\nHe bows down, worships it, prays to it and says,\n“Save me, for you are my god!”"
     },
     {
      "v": 18,
-     "text": "They have no knowledge and no understanding.\nTheir eyes are smeared over so they cannot see,\nand their minds are shut so they cannot grasp anything.{j}"
+     "text": "They neither know nor understand: their eyes are smeared shut so they cannot see\nand their hearts so they cannot grasp it.{f}"
     },
     {
      "v": 19,
-     "text": "Nobody stops to reflect.\nNobody has the knowledge or sense to say,\n“I burned half of it in the fire.\nI even baked my loaves on its coals.\nI roasted meat on them and ate it.\nSo why should I turn the rest into something disgusting?\nWhy should I bow to a chunk of wood?”{k}"
+     "text": "No one takes it to heart or has the knowledge or sense to say,\n“I burned half of it in the fire. I baked bread on its coals, roasted meat and ate.\nAm I going to make something detestable from the rest? Bow down to a block of wood?”"
     },
     {
      "v": 20,
-     "text": "He is eating ashes. His fooled mind has misled him.\nHe cannot rescue himself or ask,\n“Is the thing in my right hand not a lie?”{l}"
+     "text": "He feeds on ashes. A deluded heart turns him aside.\nHe cannot rescue himself or ask, “Isn’t this thing in my right hand a lie?”"
     },
     {
      "v": 21,
-     "text": "“Keep these things in mind, Jacob,\nand you, Israel, because you are my servant.\nI shaped you to serve me.\nIsrael, I will never forget you.{m}"
+     "text": "“Remember these things, Jacob; remember, Israel, that you are my servant.\nI formed you; you are my servant. Israel, I will not forget you.{g}"
     },
     {
      "v": 22,
-     "text": "I have swept away your rebellion like a thick cloud\nand your sins like morning mist.\nCome back to me, because I have bought you back.”"
+     "text": "I swept away your rebellions like a thick cloud and your sins like mist.\nCome back to me, for I have redeemed you.”"
     },
     {
      "v": 23,
-     "text": "Sing for joy, heavens, for Yahweh has done this.\nShout, you deep places of the earth.\nBurst into song, you mountains,\nyou forest and every tree in it.\nFor Yahweh has bought Jacob back,\nand he shows his glory in Israel.{n}"
+     "text": "Sing, heavens, for Yahweh has acted! Shout, depths of the earth!\nBreak into song, mountains, forest and all its trees!\nYahweh has redeemed Jacob; through Israel he shows his glory."
     },
     {
      "v": 24,
-     "text": "This is what Yahweh says, the one who buys you back\nand formed you in the womb:\n“I am Yahweh, maker of everything.\nBy myself I stretched out the sky.\nI spread out the earth. Who was with me?{o}"
+     "text": "This is what Yahweh says, your redeemer, who formed you from the womb:\n“I am Yahweh. I make all things, stretching out heaven by myself,\nspreading out the earth. Who was with me?{h}"
     },
     {
      "v": 25,
-     "text": "I make the signs of false prophets fail\nand make fools of fortune-tellers.\nI turn wise men back\nand make their knowledge foolish.{p}"
+     "text": "I frustrate the signs of false prophets and make fools of diviners;\nI turn the wise back and make their knowledge foolish."
     },
     {
      "v": 26,
-     "text": "I make the word of my servant come true\nand carry out the plans of my messengers.\nI say of Jerusalem, ‘People will live there,’\nand of the towns of Judah, ‘They will be rebuilt,\nand I will repair their ruins.’{q}"
+     "text": "I uphold my servant’s word and carry out the counsel of my messengers.\nI say of Jerusalem, ‘It will be lived in,’ and of the towns of Judah, ‘They will be rebuilt.’\nI will raise up their ruins."
     },
     {
      "v": 27,
-     "text": "I tell the deep waters, ‘Be dry.\nI will dry up your rivers.’{r}"
+     "text": "I say to the deep, ‘Dry up,’ and I will dry up your rivers."
     },
     {
      "v": 28,
-     "text": "I tell Cyrus, ‘You are my shepherd.\nYou will carry out all my wishes.’\nI tell Jerusalem, ‘You will be rebuilt,’\nand I tell the Temple, ‘Your foundation will be laid.’”{s}"
+     "text": "I say of Cyrus, ‘My shepherd; he will carry out all that I desire,’\nand say of Jerusalem, ‘It will be rebuilt,’ and of the temple, ‘Its foundation will be laid.’”{i}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "44:2",
-     "text": "Jeshurun means “upright one,” a poetic name for Israel (Deuteronomy 32:15)."
+     "text": "Jeshurun is a poetic name for Israel, traditionally associated with uprightness."
     },
     {
      "m": "b",
-     "ref": "44:4",
-     "text": "Hebrew “poplars by flowing streams.” The Septuagint says “willows.”"
+     "ref": "44:5",
+     "text": "‘Write on his hand’ is one possible reading. The phrase could also mean write with his hand, or sign allegiance."
     },
     {
      "m": "c",
-     "ref": "44:5",
-     "text": "Hebrew “write on his hand,” like a mark of ownership. Jacob is the family name for the people."
+     "ref": "44:7",
+     "text": "The syntax of the first part is compressed, and the expression about a people long ago can also be understood as ‘an enduring people.’"
     },
     {
      "m": "d",
-     "ref": "44:6",
-     "text": "Compare Revelation 1:17 and 22:13."
+     "ref": "44:12",
+     "text": "The opening words literally place ‘cutting tool’ alongside ‘ironworker,’ with no expressed verb fixing exactly how they relate."
     },
     {
      "m": "e",
-     "ref": "44:7",
-     "text": "Or “from the time I set up an ancient people.”"
+     "ref": "44:14",
+     "text": "The Hebrew lists several named kinds of tree. The species of the word rendered ‘choice tree’ and of the one rendered ‘pine’ remain uncertain."
     },
     {
      "m": "f",
-     "ref": "44:8",
-     "text": "“Rock” is Hebrew tsur, a title for God."
+     "ref": "44:18",
+     "text": "The Hebrew has a singular verb for smearing shut but does not explicitly name who does it. The English preserves that lack of a named agent."
     },
     {
      "m": "g",
-     "ref": "44:9",
-     "text": "Some ancient copies read a little differently."
+     "ref": "44:21",
+     "text": "The Hebrew verbal form is difficult; it is commonly understood as ‘you will not be forgotten by me,’ or alternatively as an injunction not to forget."
     },
     {
      "m": "h",
-     "ref": "44:13",
-     "text": "The Hebrew words for the tools in verse 13 are uncertain."
+     "ref": "44:24",
+     "text": "The WLC’s traditional reading is ‘Who was with me?’ The written consonants can also be read as ‘from myself’ or ‘by myself.’"
     },
     {
      "m": "i",
-     "ref": "44:14",
-     "text": "Hebrew ‘oren, probably a kind of pine."
-    },
-    {
-     "m": "j",
-     "ref": "44:18",
-     "text": "Some ancient copies read a little differently."
-    },
-    {
-     "m": "k",
-     "ref": "44:19",
-     "text": "Hebrew to’evah, “something disgusting.”"
-    },
-    {
-     "m": "l",
-     "ref": "44:20",
-     "text": "Hebrew “ashes.” Compare Hosea 12:1."
-    },
-    {
-     "m": "m",
-     "ref": "44:21",
-     "text": "Some ancient copies read “do not forget me” for “I will not forget you.”"
-    },
-    {
-     "m": "n",
-     "ref": "44:23",
-     "text": "Hebrew “he glorifies himself in Israel.”"
-    },
-    {
-     "m": "o",
-     "ref": "44:24",
-     "text": "The Great Isaiah Scroll reads “who was with me?” as “who was by me?” The Hebrew text can be read either way."
-    },
-    {
-     "m": "p",
-     "ref": "44:25",
-     "text": "Hebrew baddim, “boasters” or “false prophets.”"
-    },
-    {
-     "m": "q",
-     "ref": "44:26",
-     "text": "Some ancient copies read a little differently."
-    },
-    {
-     "m": "r",
-     "ref": "44:27",
-     "text": "Hebrew “the deep,” a sea or flood."
-    },
-    {
-     "m": "s",
      "ref": "44:28",
-     "text": "Cyrus (Hebrew Koresh) was king of Persia, who allowed Jews to go home in 538 BC. His name probably means “sun” or “young.” The Septuagint puts “who says to Cyrus” a little differently."
+     "text": "The Hebrew names Cyrus here. The final infinitive ‘and to say’ may continue what Yahweh says or what Cyrus is to do; the rendering continues the speaker from verses 26–27."
     }
    ],
    "subheads": {
@@ -5944,170 +5779,145 @@
    "verses": [
     {
      "v": 1,
-     "text": "Here is what Yahweh says about Cyrus, his anointed one.\nYahweh took hold of his right hand\nto bring nations under his power,\nto take away the belts of kings,\nand to open doors in front of him\nso that no gates stay closed:{a}"
+     "text": "This is what Yahweh says to his anointed, Cyrus: “I have taken hold of your right hand,\nto bring nations down before you and strip kings of their strength,\nto open double doors before you so gates will not close.{a}"
     },
     {
      "v": 2,
-     "text": "“I will go in front of you\nand flatten the hills.\nI will break down bronze gates\nand cut through iron bolts.{b}"
+     "text": "I myself will go before you and level the uneven places.\nI will break bronze doors in pieces and cut through iron bars.{b}"
     },
     {
      "v": 3,
-     "text": "I will give you treasures stored in the dark,\nwealth hidden in secret places,\nso that you will know I am Yahweh,\nthe God of Israel, who calls you by name."
+     "text": "I will give you treasures kept in darkness and wealth stashed in secret places,\nso you will know that I, Yahweh, the God of Israel, call you by name."
     },
     {
      "v": 4,
-     "text": "For the sake of my servant Jacob,\nand Israel, whom I picked,\nI have called you by your name.\nI have given you a title of honor, though you have not known me.{c}"
+     "text": "For the sake of Jacob my servant and Israel my chosen one\nI called you by name and gave you a title, though you did not know me."
     },
     {
      "v": 5,
-     "text": "I am Yahweh, and no one else is.\nNo God exists but me.\nI will make you strong, though you have not known me,"
+     "text": "I am Yahweh. There is no other; apart from me there is no god.\nI arm you with strength, though you do not know me,"
     },
     {
      "v": 6,
-     "text": "so that people from sunrise to sunset will know\nthat no one else exists.\nI am Yahweh, and there is no second."
+     "text": "so that from the rising sun to the west people may know there is none besides me.\nI am Yahweh. There is no other."
     },
     {
      "v": 7,
-     "text": "I form the light and make the dark.\nI bring well-being and send disaster.\nI, Yahweh, do all these things.”{d}"
+     "text": "I shape light and create darkness; I make well-being and create calamity.\nI, Yahweh, do all these things.{c}"
     },
     {
      "v": 8,
-     "text": "“Sky above, drop down your dew.\nClouds, pour down justice.\nEarth, open wide so rescue can sprout\nand justice can grow with it.\nI, Yahweh, have made it happen.”{e}"
+     "text": "Rain down from above, heavens; let the clouds pour out righteousness.\nLet the earth open, let salvation bear fruit and righteousness spring up with it.\nI, Yahweh, have created it.”"
     },
     {
      "v": 9,
-     "text": "What sorrow for anyone who argues with his Maker,\none broken pot among the pots on the ground!\nWill clay ask the potter, “What are you making?”\nWill your work say, “He has no hands”?{f}"
+     "text": "Alas for one who quarrels with its maker, a potsherd among the earth’s potsherds.\nCan clay say to the potter, “What are you making?”\nOr your handiwork say, “He has no hands”?"
     },
     {
      "v": 10,
-     "text": "What sorrow for anyone who tells a father, “What have you brought into the world?”\nor tells a mother, “What have you given birth to?”"
+     "text": "Alas for one who asks a father, “What are you begetting?”\nor a woman, “What are you laboring to give birth to?”"
     },
     {
      "v": 11,
-     "text": "This is what Yahweh says,\nthe Holy One of Israel, who made him:\n“Do you quiz me about things to come?\nDo you boss me around\nabout my children and the work of my hands?{g}"
+     "text": "This is what Yahweh says, Israel’s Holy One and maker:\n“Ask me about the things to come.\nWill you give me orders about my children and the work of my hands?{d}"
     },
     {
      "v": 12,
-     "text": "It was my doing that the earth exists\nand that people live on it.\nMy own hands spread out the sky,\nand I gave orders to all its stars."
+     "text": "I made the earth and created human beings upon it.\nMy own hands stretched out the heavens, and I commanded all their host."
     },
     {
      "v": 13,
-     "text": "I have stirred up Cyrus to do what is right,\nand I will clear every road for him.\nHe will rebuild my city\nand let my exiles go free.\nHe will not do it for payment or a gift,”\nsays Yahweh of Armies."
+     "text": "I stirred him up in righteousness, and I will straighten all his ways.\nHe will rebuild my city and set my exiles free,\nnot for a price or a bribe,” says Yahweh of Armies."
     },
     {
      "v": 14,
-     "text": "This is what Yahweh says:\n“The goods of Egypt and the profits of Cush,\nand the Sabeans, those tall men,\nwill cross over to you and become yours.\nThey will follow behind you.\nThey will cross over in chains\nand bow down to you.\nThey will plead with you,\n‘God is surely with you, and there is no other.\nThere is no other god.’”{h}"
+     "text": "This is what Yahweh says:\n“Egypt’s wealth, Cush’s trade goods, and the tall people of Seba will come over to you and be yours.\nThey will follow you, coming over in chains. They will bow before you and plead with you:\n‘God is surely with you. There is no other; there is no other god.’”{e}"
     },
     {
      "v": 15,
-     "text": "Truly you are a God who hides,\nthe God of Israel, who rescues.{i}"
+     "text": "Truly, you are a God who hides himself, God of Israel, savior."
     },
     {
      "v": 16,
-     "text": "All of them will be shamed and disgraced.\nIdol makers will go off together in confusion."
+     "text": "They are all ashamed and disgraced;\nthe makers of idols walk away in disgrace together."
     },
     {
      "v": 17,
-     "text": "But Yahweh will save Israel\nwith a rescue that lasts forever.\nYou will never be shamed or disgraced,\nfor all time."
+     "text": "Israel is saved by Yahweh with lasting salvation.\nYou will never be ashamed or disgraced, for all ages to come."
     },
     {
      "v": 18,
-     "text": "For this is what Yahweh says,\nwho created the sky (he is God!),\nwho shaped the earth and set it firmly in place\n(he did not make it a wasteland,\nbut formed it as a home for people):\n“I am Yahweh, and no one else is.{j}"
+     "text": "For this is what Yahweh says, creator of heaven, the one who is God,\nwho formed the earth and made it, who set it in place.\nHe did not create it a wasteland; he shaped it to be inhabited.\n“I am Yahweh, and there is no other."
     },
     {
      "v": 19,
-     "text": "I did not whisper in some hidden place,\nin a dark corner of the earth.\nI never told the children of Jacob,\n‘Look for me in a wasteland.’\nI, Yahweh, speak what is true.\nI announce what is right.{k}"
+     "text": "I did not speak in secret, in a dark corner of the earth.\nI did not tell Jacob’s offspring, ‘Look for me in emptiness.’\nI, Yahweh, speak what is right and announce what is just.{f}"
     },
     {
      "v": 20,
-     "text": "Gather and come near, you survivors of the nations!\nPeople who carry their wooden idols around\nand keep praying to a god that cannot save\nknow nothing."
+     "text": "Gather and come; draw near together, you survivors of the nations.\nThose who carry wooden idols and pray to a god that cannot save know nothing."
     },
     {
      "v": 21,
-     "text": "Speak up and present your case.\nYes, let them put their heads together!\nWho predicted this long ago?\nWho foretold it ages back?\nWas it not I, Yahweh?\nNo other god exists besides me,\na just God and a Savior.\nThere is no one but me."
+     "text": "Declare your case and present it; let them consult together.\nWho told of this in days of old, who announced it long ago?\nWas it not I, Yahweh? There is no other god apart from me,\na righteous God and a savior. There is none besides me."
     },
     {
      "v": 22,
-     "text": "Turn to me and be rescued,\nall you at the ends of the earth.\nFor I am God, and there is no other."
+     "text": "Turn to me and be saved, all the ends of the earth,\nfor I am God; there is no other."
     },
     {
      "v": 23,
-     "text": "I have sworn by my own name.\nA true word has gone out of my mouth,\nand it will not be recalled:\n‘Every knee will bend to me.\nEvery tongue will pledge loyalty to me.’{l}"
+     "text": "I have sworn by myself. A righteous word has gone out from my mouth, and it will not turn back:\nevery knee will bend before me and every tongue will swear an oath.{g}"
     },
     {
      "v": 24,
-     "text": "They will say of me, ‘Only in Yahweh\nare there victory and strength.’\nAll who were angry at him\nwill come to him and be ashamed.{m}"
+     "text": "‘Only in Yahweh are righteous deeds and strength,’ they will say of me.\nAll who were burning with anger against him will come to him in shame.{h}"
     },
     {
      "v": 25,
-     "text": "In Yahweh all of Israel’s descendants\nwill be made right and will boast.”"
+     "text": "In Yahweh all Israel’s offspring will be shown to be right,\nand in him they will glory.”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "45:1",
-     "text": "Cyrus II ruled Persia from about 559 to 530 BC and took Babylon in 539 BC. “Anointed” is Hebrew mashiach (“Messiah”), a person chosen for a task. “Strip kings of their belts” means to take away their strength."
+     "text": "The Hebrew title means ‘his anointed one.’ ‘Strip kings of their strength’ renders the image of loosening the kings’ loins."
     },
     {
      "m": "b",
      "ref": "45:2",
-     "text": "The Great Isaiah Scroll reads “the swelling places” (or “the rough places”) for “mountains.” The Septuagint says “I will make the rough places smooth.”"
+     "text": "The Hebrew term for what is leveled is rare. Some traditions understand steep or uneven places; others read mountains."
     },
     {
      "m": "c",
-     "ref": "45:4",
-     "text": "“Honored title” is Hebrew “I give you a surname.” Here it means “my anointed.”"
+     "ref": "45:7",
+     "text": "The Hebrew word rāʿ can mean evil, harm or calamity; the contrast here is with shalom, well-being or peace."
     },
     {
      "m": "d",
-     "ref": "45:7",
-     "text": "Hebrew shalom (“peace”) and ra’ (“evil”), here “disaster.”"
+     "ref": "45:11",
+     "text": "The Hebrew first says ‘ask me’ and then uses a verb meaning ‘you command me.’ The second clause is read here as a rhetorical question in light of verses 9–10."
     },
     {
      "m": "e",
-     "ref": "45:8",
-     "text": "Hebrew tsedeq, “justice” or “righteousness.” The Hebrew word yesha’ means “rescue” or “salvation.”"
+     "ref": "45:14",
+     "text": "The Hebrew addresses a feminine singular ‘you’ without naming her in this verse. The immediate context names Yahweh’s city and exiles; Jerusalem or Zion is a likely referent."
     },
     {
      "m": "f",
-     "ref": "45:9",
-     "text": "Hebrew “a clay piece among the clay pieces of the earth.” Compare Romans 9:20-21."
+     "ref": "45:19",
+     "text": "‘Emptiness’ repeats the word used of the uninhabited wasteland in the previous verse. The expression can also mean seeking in vain."
     },
     {
      "m": "g",
-     "ref": "45:11",
-     "text": "The Hebrew of verse 11 is hard. Some read “Ask me about the things to come.”"
+     "ref": "45:23",
+     "text": "The Hebrew says that every tongue will swear; it does not add the object or words of the oath here."
     },
     {
      "m": "h",
-     "ref": "45:14",
-     "text": "Cush was south of Egypt. Sabeans came from Sheba, in southern Arabia or East Africa. Paul seems to echo verse 23 in Romans 14:11 and Philippians 2:10-11."
-    },
-    {
-     "m": "i",
-     "ref": "45:15",
-     "text": "Or “God who hides himself” means “a God who keeps himself out of sight.”"
-    },
-    {
-     "m": "j",
-     "ref": "45:18",
-     "text": "Hebrew tohu, “empty,” as in Genesis 1:2."
-    },
-    {
-     "m": "k",
-     "ref": "45:19",
-     "text": "Hebrew “I speak righteousness, I announce what is straight.”"
-    },
-    {
-     "m": "l",
-     "ref": "45:23",
-     "text": "Paul quotes verse 23 in Romans 14:11 and Philippians 2:10-11."
-    },
-    {
-     "m": "m",
      "ref": "45:24",
-     "text": "Or “In Yahweh alone, people will say to me, are victory and strength.” The Hebrew of this line is uncertain."
+     "text": "The WLC wording ‘to me he said’ is compressed. The speaker and the construction of ‘righteous deeds and strength’ admit more than one reading."
     }
    ],
    "subheads": {
