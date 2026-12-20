@@ -1,0 +1,869 @@
+{
+ "id": "proverbs",
+ "name": "Proverbs",
+ "division": "ot",
+ "sourceNote": "Proverbs reader 26–30: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, full morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Prov.xml. Raw SHA-256 964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161; Git blob c999b67fd1b44bb9474ee9a2b2d66c2453ffdd90. All 143 source records map directly to stable numbered reader verses. Proverbs 30:1 retains Agur’s attribution and opening address in the numbered source verse. No separate source titles or Selah; existing display headings stay separate. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {
+  "basis": "WLC (Open Scriptures OSIS)",
+  "ranges": [
+   {
+    "source": "26:1–28",
+    "reader": "26:1–28",
+    "verseOffset": 0
+   },
+   {
+    "source": "27:1–27",
+    "reader": "27:1–27",
+    "verseOffset": 0
+   },
+   {
+    "source": "28:1–28",
+    "reader": "28:1–28",
+    "verseOffset": 0
+   },
+   {
+    "source": "29:1–27",
+    "reader": "29:1–27",
+    "verseOffset": 0
+   },
+   {
+    "source": "30:1–33",
+    "reader": "30:1–33",
+    "verseOffset": 0
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 26,
+   "paras": [
+    1
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Snow in summer, rain at harvest:\nhonor suits a fool just as little."
+    },
+    {
+     "v": 2,
+     "text": "Like a bird that flits about or a swallow in flight,\nan undeserved curse never comes to rest.{a}"
+    },
+    {
+     "v": 3,
+     "text": "A whip for the horse, a bridle for the donkey,\nand a rod for the backs of fools."
+    },
+    {
+     "v": 4,
+     "text": "Do not answer a fool on the terms of his folly,\nor you will be like him yourself."
+    },
+    {
+     "v": 5,
+     "text": "Answer a fool on the terms of his folly,\nor he will think himself wise.{b}"
+    },
+    {
+     "v": 6,
+     "text": "Sending a message through a fool\nis like cutting off your own feet and drinking down harm."
+    },
+    {
+     "v": 7,
+     "text": "A proverb in the mouths of fools\nhangs as useless as legs that cannot walk."
+    },
+    {
+     "v": 8,
+     "text": "Honoring a fool\nis like tying a stone into a sling."
+    },
+    {
+     "v": 9,
+     "text": "A proverb in the mouths of fools\nis like a thorn that comes up in a drunkard’s hand.{c}"
+    },
+    {
+     "v": 10,
+     "text": "Like an archer who wounds everyone\nis someone who hires a fool or hires passersby.{d}"
+    },
+    {
+     "v": 11,
+     "text": "A dog goes back to what it vomited;\na fool goes back to the same folly."
+    },
+    {
+     "v": 12,
+     "text": "Have you seen someone who thinks he is wise?\nThere is more hope for a fool than for him."
+    },
+    {
+     "v": 13,
+     "text": "A lazy person says, “There’s a lion on the road!\nA lion’s roaming the streets!”"
+    },
+    {
+     "v": 14,
+     "text": "A door turns back and forth on its hinge;\na lazy person turns back and forth in bed."
+    },
+    {
+     "v": 15,
+     "text": "The lazy person buries a hand in the dish\nand is too weary to raise it to the mouth."
+    },
+    {
+     "v": 16,
+     "text": "In his own eyes the lazy person is wiser\nthan seven people who can give a sensible answer."
+    },
+    {
+     "v": 17,
+     "text": "A passerby who meddles in a quarrel not his own\nis grabbing a dog by the ears."
+    },
+    {
+     "v": 18,
+     "text": "Like someone out of control, hurling firebrands\nand arrows and death,"
+    },
+    {
+     "v": 19,
+     "text": "so is someone who deceives a neighbor\nand asks, “Wasn’t I only joking?”"
+    },
+    {
+     "v": 20,
+     "text": "Without wood the fire goes out;\nwithout a whisperer the quarrel dies down."
+    },
+    {
+     "v": 21,
+     "text": "Charcoal feeds embers, and wood feeds a fire;\na quarrelsome person fans a dispute."
+    },
+    {
+     "v": 22,
+     "text": "A whisperer’s words are like morsels eagerly swallowed;\nthey go down into the innermost parts of the belly.{e}"
+    },
+    {
+     "v": 23,
+     "text": "Like silver dross coating earthenware\nare fervent lips over an evil heart.{f}"
+    },
+    {
+     "v": 24,
+     "text": "A person who hates disguises it with his lips\nand nurses deceit within.{g}"
+    },
+    {
+     "v": 25,
+     "text": "When he makes his voice sound gracious, do not trust him;\nthere are seven loathsome things in his heart."
+    },
+    {
+     "v": 26,
+     "text": "Hatred may hide behind deception,\nbut his wickedness will come to light in the assembly."
+    },
+    {
+     "v": 27,
+     "text": "Whoever digs a pit will fall into it;\nwhoever rolls a stone will have it roll back on him."
+    },
+    {
+     "v": 28,
+     "text": "A lying tongue hates those it crushes;\na smooth mouth brings people down."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "26:2",
+     "text": "The Masoretic reading tradition reads the negative ‘not’; the written consonants can be read ‘to him’ (or ‘to it’)."
+    },
+    {
+     "m": "b",
+     "ref": "26:5",
+     "text": "Read with verse 4: the two sayings use the same phrase about answering according to folly, but the stated risks differ."
+    },
+    {
+     "m": "c",
+     "ref": "26:9",
+     "text": "The image is compressed: a thorn ‘comes up’ in a drunkard’s hand. The saying does not specify exactly what happens with it."
+    },
+    {
+     "m": "d",
+     "ref": "26:10",
+     "text": "The Hebrew is difficult. ‘Archer’ and ‘wounds’ depend on possible senses of the first two words; another reading takes the opening to describe a master worker."
+    },
+    {
+     "m": "e",
+     "ref": "26:22",
+     "text": "The Hebrew repeats Proverbs 18:8 verbatim."
+    },
+    {
+     "m": "f",
+     "ref": "26:23",
+     "text": "The Hebrew juxtaposes silver dross over pottery and fiery lips with a bad heart. ‘Fervent’ reflects the burning image without assuming the speech is sincere."
+    },
+    {
+     "m": "g",
+     "ref": "26:24",
+     "text": "The reading tradition has plural ‘lips’; the written form is singular, ‘his lip.’"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "paras": [
+    1,
+    23
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Do not boast about tomorrow;\nyou do not know what a day will bring to birth."
+    },
+    {
+     "v": 2,
+     "text": "Let a stranger praise you, not your own mouth;\nsomeone you do not know, not your own lips."
+    },
+    {
+     "v": 3,
+     "text": "A stone is heavy and sand is a burden,\nbut a fool’s provocation weighs more than both."
+    },
+    {
+     "v": 4,
+     "text": "Rage is cruel and anger sweeps everything before it,\nbut who can stand up to jealousy?"
+    },
+    {
+     "v": 5,
+     "text": "An open rebuke is better\nthan love kept hidden."
+    },
+    {
+     "v": 6,
+     "text": "Wounds from a friend can be trusted,\nbut an enemy showers you with kisses.{a}"
+    },
+    {
+     "v": 7,
+     "text": "Someone who is full tramples honeycomb underfoot;\nto someone hungry, every bitter thing tastes sweet."
+    },
+    {
+     "v": 8,
+     "text": "Like a bird wandering from its nest\nis someone wandering far from home."
+    },
+    {
+     "v": 9,
+     "text": "Oil and incense gladden the heart;\na friend’s sweetness comes from heartfelt counsel.{b}"
+    },
+    {
+     "v": 10,
+     "text": "Do not abandon your friend or your father’s friend.\nDo not go to your brother’s house on the day disaster strikes you:\na neighbor close by is better than a brother far away."
+    },
+    {
+     "v": 11,
+     "text": "Be wise, my son, and make my heart glad,\nso I can answer the one who taunts me."
+    },
+    {
+     "v": 12,
+     "text": "The prudent see danger and take cover;\nthe naïve go on and pay for it."
+    },
+    {
+     "v": 13,
+     "text": "Take the garment of someone who guarantees a stranger’s debt;\nhold it in pledge for a foreign woman.{c}"
+    },
+    {
+     "v": 14,
+     "text": "Someone who blesses a neighbor in a loud voice first thing in the morning\nwill have the blessing counted as a curse."
+    },
+    {
+     "v": 15,
+     "text": "The incessant drip on a day of driving rain\nand a quarrelsome wife are alike."
+    },
+    {
+     "v": 16,
+     "text": "Trying to keep her in check is like holding back the wind\nor trying to take hold of oil with your right hand.{d}"
+    },
+    {
+     "v": 17,
+     "text": "Iron sharpens iron;\none person sharpens another’s face.{e}"
+    },
+    {
+     "v": 18,
+     "text": "Whoever tends a fig tree eats its fruit;\nwhoever guards the master will be honored."
+    },
+    {
+     "v": 19,
+     "text": "As water reflects a face back to a face,\nso a person’s heart reflects the person.{f}"
+    },
+    {
+     "v": 20,
+     "text": "Sheol and Abaddon are never full;\nthe eyes of people are never full either.{g}"
+    },
+    {
+     "v": 21,
+     "text": "A crucible is for silver and a furnace for gold;\na person is tested by the praise he receives.{h}"
+    },
+    {
+     "v": 22,
+     "text": "Even if you pound a fool in a mortar with a pestle, right among the crushed grain,\nthe folly will not come out of him."
+    },
+    {
+     "v": 23,
+     "text": "Know the condition of your flocks well;\ngive close attention to your herds."
+    },
+    {
+     "v": 24,
+     "text": "Wealth will not last forever;\ndoes a crown endure through every generation?"
+    },
+    {
+     "v": 25,
+     "text": "The grass is cut and new growth appears;\nthe grasses of the hills are gathered in."
+    },
+    {
+     "v": 26,
+     "text": "The lambs give you clothing,\nand the goats are the price of a field."
+    },
+    {
+     "v": 27,
+     "text": "There will be enough goats’ milk to feed you and your household,\nand enough to sustain your servant girls."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "27:6",
+     "text": "The word for the enemy’s kisses is rare. The contrast is between a friend’s trustworthy wounds and a profusion of kisses from someone who hates."
+    },
+    {
+     "m": "b",
+     "ref": "27:9",
+     "text": "The second half is compressed: literally, ‘the sweetness of his friend from counsel of soul.’"
+    },
+    {
+     "m": "c",
+     "ref": "27:13",
+     "text": "This line has the singular feminine ‘foreign woman’; the reading tradition at the parallel Proverbs 20:16 has a plural."
+    },
+    {
+     "m": "d",
+     "ref": "27:16",
+     "text": "The lines about holding or hiding and the oil in the right hand are obscure. The wording expresses the likely force of both images, not a certain reconstruction."
+    },
+    {
+     "m": "e",
+     "ref": "27:17",
+     "text": "The second line literally mentions the face or countenance of a neighbor, without specifying how the sharpening happens."
+    },
+    {
+     "m": "f",
+     "ref": "27:19",
+     "text": "The second half is as compressed as the first. It can be understood as a heart revealing a person or as one heart answering to another."
+    },
+    {
+     "m": "g",
+     "ref": "27:20",
+     "text": "The Hebrew pairs Sheol, the realm of the dead, with Abaddon, meaning destruction."
+    },
+    {
+     "m": "h",
+     "ref": "27:21",
+     "text": "Literally ‘a person according to his praise’; the comparison with refining metal suggests a test. The Hebrew does not spell out whether this is praise received or praise given."
+    }
+   ],
+   "subheads": {
+    "1": "Sayings About Friends and Fools",
+    "23": "Take Care of Your Flocks"
+   }
+  },
+  {
+   "n": 28,
+   "paras": [
+    1
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "The wicked run when no one is chasing them;\nthe righteous are as confident as a young lion."
+    },
+    {
+     "v": 2,
+     "text": "When a land rebels, it has many rulers;\nunder someone with insight and knowledge, it will endure.{a}"
+    },
+    {
+     "v": 3,
+     "text": "A poor man who oppresses the weak\nis like rain that sweeps everything away and leaves no bread."
+    },
+    {
+     "v": 4,
+     "text": "Those who abandon instruction praise the wicked,\nbut those who keep instruction stand against them.{b}"
+    },
+    {
+     "v": 5,
+     "text": "Evildoers do not understand justice;\nthose who seek Yahweh understand it fully."
+    },
+    {
+     "v": 6,
+     "text": "Better to be poor and walk with integrity\nthan to be rich and crooked in the paths you take."
+    },
+    {
+     "v": 7,
+     "text": "A son with insight keeps instruction;\nthe companion of gluttons brings his father shame."
+    },
+    {
+     "v": 8,
+     "text": "Whoever increases wealth through interest and surcharges\namasses it for someone who takes pity on the poor."
+    },
+    {
+     "v": 9,
+     "text": "If someone turns an ear away from instruction,\neven that person’s prayer is loathsome."
+    },
+    {
+     "v": 10,
+     "text": "Whoever leads upright people down an evil road\nwill fall into his own pit,\nbut people of integrity will inherit good things."
+    },
+    {
+     "v": 11,
+     "text": "A rich person considers himself wise,\nbut a poor person with insight sees right through him."
+    },
+    {
+     "v": 12,
+     "text": "When the righteous celebrate, there is great splendor;\nwhen the wicked rise, people are hard to find.{c}"
+    },
+    {
+     "v": 13,
+     "text": "Whoever conceals their offenses will not thrive,\nbut whoever admits them and leaves them behind will receive mercy."
+    },
+    {
+     "v": 14,
+     "text": "Happy is the person who is always wary,\nbut whoever hardens the heart falls into trouble.{d}"
+    },
+    {
+     "v": 15,
+     "text": "A wicked ruler over a poor people\nis a roaring lion or a charging bear."
+    },
+    {
+     "v": 16,
+     "text": "A ruler without insight is a great oppressor;\nwhoever hates dishonest gain will live long."
+    },
+    {
+     "v": 17,
+     "text": "A person weighed down by having shed another’s blood\nwill flee all the way to the pit.\nLet no one support that person.{e}"
+    },
+    {
+     "v": 18,
+     "text": "Whoever walks with integrity will be rescued;\nwhoever twists his way will fall in one of those paths.{f}"
+    },
+    {
+     "v": 19,
+     "text": "Whoever works the soil will have bread enough;\nwhoever chases empty pursuits will have poverty enough."
+    },
+    {
+     "v": 20,
+     "text": "A faithful person will have many blessings,\nbut whoever rushes to get rich will not go unpunished."
+    },
+    {
+     "v": 21,
+     "text": "Showing favoritism is not good,\nyet a person will do wrong for a piece of bread."
+    },
+    {
+     "v": 22,
+     "text": "Someone with a greedy eye rushes after wealth,\nnot knowing that want is about to catch up.{g}"
+    },
+    {
+     "v": 23,
+     "text": "Someone who corrects another will find more favor in the end\nthan someone who flatters with a smooth tongue."
+    },
+    {
+     "v": 24,
+     "text": "Whoever robs father and mother and says, “It’s no wrong,”\nis a companion to the one who destroys."
+    },
+    {
+     "v": 25,
+     "text": "A greedy person stirs up disputes,\nbut whoever trusts Yahweh will prosper."
+    },
+    {
+     "v": 26,
+     "text": "Whoever trusts in his own mind is a fool,\nbut whoever walks in wisdom will escape."
+    },
+    {
+     "v": 27,
+     "text": "Whoever gives to the poor will not go without;\nwhoever shuts his eyes to them will draw many curses."
+    },
+    {
+     "v": 28,
+     "text": "When the wicked rise, people hide;\nwhen they perish, the righteous multiply."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "28:2",
+     "text": "The Hebrew conclusion does not name what is prolonged. The rendering takes it as the land’s endurance under knowledgeable government."
+    },
+    {
+     "m": "b",
+     "ref": "28:4",
+     "text": "Hebrew torah means instruction or law; the same term occurs at 28:7, 28:9, and 29:18."
+    },
+    {
+     "m": "c",
+     "ref": "28:12",
+     "text": "The last clause literally says a person ‘is searched for,’ suggesting people are difficult to find."
+    },
+    {
+     "m": "d",
+     "ref": "28:14",
+     "text": "The text does not name the object of this continual fear; the contrast is with hardening one’s heart."
+    },
+    {
+     "m": "e",
+     "ref": "28:17",
+     "text": "Literally ‘oppressed by the blood of a life.’ The picture is of someone burdened by bloodshed; ‘the pit’ can evoke the grave."
+    },
+    {
+     "m": "f",
+     "ref": "28:18",
+     "text": "The closing expression is literally ‘in one.’ With the two ways mentioned earlier in the line it may mean ‘in one of them’; another reading is ‘all at once.’"
+    },
+    {
+     "m": "g",
+     "ref": "28:22",
+     "text": "Literally ‘an evil eye,’ an expression for greed or stinginess."
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "paras": [
+    1
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "Someone who stiffens his neck after repeated correction\nwill be shattered suddenly, beyond healing."
+    },
+    {
+     "v": 2,
+     "text": "When the righteous multiply, the people rejoice;\nwhen a wicked person rules, the people groan."
+    },
+    {
+     "v": 3,
+     "text": "Someone who loves wisdom gladdens his father;\nsomeone who keeps company with prostitutes squanders his wealth."
+    },
+    {
+     "v": 4,
+     "text": "A king gives a land stability through justice;\na man who exacts contributions tears it down.{a}"
+    },
+    {
+     "v": 5,
+     "text": "Someone who flatters a neighbor\nspreads a net for his steps."
+    },
+    {
+     "v": 6,
+     "text": "An evil person’s offense holds a snare,\nbut the righteous sing and rejoice."
+    },
+    {
+     "v": 7,
+     "text": "The righteous take notice of the poor person’s cause;\nthe wicked do not understand such concerns."
+    },
+    {
+     "v": 8,
+     "text": "Mockers set a city ablaze,\nbut the wise turn anger away."
+    },
+    {
+     "v": 9,
+     "text": "When a wise man takes a fool to court,\nthere is rage and laughter, but no peace.{b}"
+    },
+    {
+     "v": 10,
+     "text": "Men bent on bloodshed hate a person of integrity;\nthe upright seek that person’s life.{c}"
+    },
+    {
+     "v": 11,
+     "text": "A fool lets his whole temper out;\na wise person holds it back and quiets it."
+    },
+    {
+     "v": 12,
+     "text": "If a ruler listens to lies,\nall his attendants become wicked."
+    },
+    {
+     "v": 13,
+     "text": "A poor man and his oppressor meet on this ground:\nYahweh gives light to the eyes of both."
+    },
+    {
+     "v": 14,
+     "text": "A king who judges the poor faithfully\nwill have a throne that stands firm forever."
+    },
+    {
+     "v": 15,
+     "text": "The rod and correction impart wisdom;\na child left to himself brings shame to his mother."
+    },
+    {
+     "v": 16,
+     "text": "When the wicked multiply, offenses multiply;\nthe righteous will see their downfall."
+    },
+    {
+     "v": 17,
+     "text": "Correct your son and he will give you rest;\nhe will bring delight to your soul."
+    },
+    {
+     "v": 18,
+     "text": "Where there is no prophetic vision, people cast off restraint;\nhappy is the person who keeps instruction.{d}"
+    },
+    {
+     "v": 19,
+     "text": "A slave is not corrected by words alone;\nhe understands, but there is no response."
+    },
+    {
+     "v": 20,
+     "text": "Have you seen someone who is hasty with words?\nThere is more hope for a fool than for him."
+    },
+    {
+     "v": 21,
+     "text": "Whoever pampers a slave from childhood\nwill find him acting like a son in the end.{e}"
+    },
+    {
+     "v": 22,
+     "text": "An angry person stirs up disputes;\na hot-tempered person commits many wrongs."
+    },
+    {
+     "v": 23,
+     "text": "Pride brings a person low;\nthe humble in spirit will hold on to honor."
+    },
+    {
+     "v": 24,
+     "text": "Anyone who shares with a thief hates his own life:\nhe hears the oath with its curse, but will not testify.{f}"
+    },
+    {
+     "v": 25,
+     "text": "Fear of people sets a snare;\nwhoever trusts Yahweh is kept beyond its reach."
+    },
+    {
+     "v": 26,
+     "text": "Many seek an audience with a ruler,\nbut a person’s justice comes from Yahweh."
+    },
+    {
+     "v": 27,
+     "text": "The righteous abhor someone who does wrong;\nthe wicked abhor someone whose way is upright."
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "29:4",
+     "text": "The Hebrew says ‘a man of contributions.’ In context these may be demanded gifts, levies, or tribute."
+    },
+    {
+     "m": "b",
+     "ref": "29:9",
+     "text": "The Hebrew does not say explicitly who rages and who laughs."
+    },
+    {
+     "m": "c",
+     "ref": "29:10",
+     "text": "‘Seek his life’ can mean trying to take it or seeking to preserve it. The line has been left open; Hebrew does not explicitly name a new target."
+    },
+    {
+     "m": "d",
+     "ref": "29:18",
+     "text": "The Hebrew word for vision often refers to prophetic revelation. The verse contrasts it with keeping instruction, not with setting a personal goal."
+    },
+    {
+     "m": "e",
+     "ref": "29:21",
+     "text": "The word rendered ‘acting like a son’ is of uncertain meaning; readings such as becoming an heir or causing trouble have been proposed."
+    },
+    {
+     "m": "f",
+     "ref": "29:24",
+     "text": "The curse is part of an oath calling the witness to speak; compare Leviticus 5:1."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "paras": [
+    1,
+    5,
+    7,
+    10,
+    11,
+    15,
+    17,
+    18,
+    20,
+    21,
+    24,
+    29,
+    32
+   ],
+   "verses": [
+    {
+     "v": 1,
+     "text": "The words of Agur son of Jakeh. The oracle.\nThe man’s declaration to Ithiel, to Ithiel and Ucal:{a}"
+    },
+    {
+     "v": 2,
+     "text": "I am more undiscerning than anyone;\nI don’t have human understanding."
+    },
+    {
+     "v": 3,
+     "text": "I have not learned wisdom,\nnor do I know the Holy One.{b}"
+    },
+    {
+     "v": 4,
+     "text": "Who went up to heaven and came down?\nWho gathered the wind in the hollows of his hands?\nWho wrapped up the waters in a cloak?\nWho set all the ends of the earth in place?\nWhat is his name, and what is his son’s name? Surely you know!{c}"
+    },
+    {
+     "v": 5,
+     "text": "Every word God speaks is refined and pure;\nhe is a shield for those who take shelter in him."
+    },
+    {
+     "v": 6,
+     "text": "Add nothing to his words,\nor he will correct you, and you will be exposed as a liar."
+    },
+    {
+     "v": 7,
+     "text": "Two things I ask of you;\ndo not deny them to me before I die."
+    },
+    {
+     "v": 8,
+     "text": "Keep falsehood and lies far from me.\nGive me neither poverty nor riches;\nfeed me the bread allotted to me."
+    },
+    {
+     "v": 9,
+     "text": "Otherwise I might have my fill, then deny you and say, “Who is Yahweh?”\nOr I might become poor, steal,\nand profane the name of my God."
+    },
+    {
+     "v": 10,
+     "text": "Do not slander a slave to his master;\nhe may call down a curse on you, and you will bear the guilt."
+    },
+    {
+     "v": 11,
+     "text": "There is a generation that curses its father\nand has no blessing for its mother,"
+    },
+    {
+     "v": 12,
+     "text": "a generation that sees itself as clean\nthough it has not been washed of its own filth,"
+    },
+    {
+     "v": 13,
+     "text": "a generation whose eyes are so lofty\nand whose eyelids are lifted high,"
+    },
+    {
+     "v": 14,
+     "text": "a generation whose teeth are swords and whose jaws are knives,\ndevouring the poor from the earth\nand the needy from among humankind."
+    },
+    {
+     "v": 15,
+     "text": "The leech has two daughters: “Give!” and “Give!”\nThree things cannot be satisfied;\nfour never say, “Enough!”{d}"
+    },
+    {
+     "v": 16,
+     "text": "Sheol, a womb that cannot conceive,\nland that never gets its fill of water,\nand fire that never says, “Enough!”"
+    },
+    {
+     "v": 17,
+     "text": "The eye that mocks a father and scorns obedience to a mother\nwill be plucked out by the ravens of the valley\nand eaten by the young of eagles."
+    },
+    {
+     "v": 18,
+     "text": "Three things are beyond my grasp;\nfour I do not understand:"
+    },
+    {
+     "v": 19,
+     "text": "the way of an eagle in the sky,\nthe way of a snake on rock,\nthe way of a ship in the heart of the sea,\nand the way of a man with a young woman."
+    },
+    {
+     "v": 20,
+     "text": "This is the way of a woman who commits adultery:\nshe eats, wipes her mouth, and says, “I’ve done nothing wrong.”"
+    },
+    {
+     "v": 21,
+     "text": "Under three things the earth trembles;\nunder four it cannot bear up:"
+    },
+    {
+     "v": 22,
+     "text": "under a slave when he becomes king,\nunder a fool when he has his fill of bread,"
+    },
+    {
+     "v": 23,
+     "text": "under an unloved woman when she marries,\nunder an enslaved woman when she takes her mistress’s place.{e}"
+    },
+    {
+     "v": 24,
+     "text": "Four creatures on earth are small,\nbut their wisdom is extraordinary:"
+    },
+    {
+     "v": 25,
+     "text": "ants are a people without strength,\nyet they prepare their food in summer;"
+    },
+    {
+     "v": 26,
+     "text": "rock hyraxes are a people without power,\nyet they make their homes in the rock;"
+    },
+    {
+     "v": 27,
+     "text": "locusts have no king,\nyet all march out in ranks;"
+    },
+    {
+     "v": 28,
+     "text": "a lizard can be caught in the hands,\nyet there it is in kings’ palaces.{f}"
+    },
+    {
+     "v": 29,
+     "text": "Three have a fine stride;\nfour walk with a fine bearing:"
+    },
+    {
+     "v": 30,
+     "text": "the lion, mightiest of the beasts,\nwhich turns back before nothing;"
+    },
+    {
+     "v": 31,
+     "text": "the strutting one, the he-goat,\nand a king no one rises against.{g}"
+    },
+    {
+     "v": 32,
+     "text": "If you have been foolish enough to exalt yourself,\nor if you have been plotting, put your hand over your mouth."
+    },
+    {
+     "v": 33,
+     "text": "Churning milk produces butter,\npressing a nose draws blood,\nand pressing anger produces a quarrel.{h}"
+    }
+   ],
+   "notes": [
+    {
+     "m": "a",
+     "ref": "30:1",
+     "text": "The pointed Hebrew can read ‘the oracle’; Massa is also a name. Ithiel is repeated and Ucal is taken as a name here. Other divisions of the consonants can yield words of weariness rather than two personal names."
+    },
+    {
+     "m": "b",
+     "ref": "30:3",
+     "text": "The Hebrew form behind ‘the Holy One’ is plural in form and may also be read ‘holy ones.’"
+    },
+    {
+     "m": "c",
+     "ref": "30:4",
+     "text": "The verse poses questions about the creator and his son; it does not name either here. ‘Surely you know’ preserves the pointed challenge."
+    },
+    {
+     "m": "d",
+     "ref": "30:15",
+     "text": "The animal called ʿaluqah is commonly identified as a leech. The daughters personify its demands."
+    },
+    {
+     "m": "e",
+     "ref": "30:23",
+     "text": "The verb for the enslaved woman is ‘inherit’ or ‘take possession’; it need not indicate how she displaces her mistress."
+    },
+    {
+     "m": "f",
+     "ref": "30:28",
+     "text": "The creature traditionally identified as a lizard may be a spider. The hand phrase can refer to being caught or to the creature’s own grasp."
+    },
+    {
+     "m": "g",
+     "ref": "30:31",
+     "text": "The first phrase literally describes something ‘girded at the loins’; the text does not name the creature. Both that expression and the phrase about the king are difficult. The proposed readings are not certain."
+    },
+    {
+     "m": "h",
+     "ref": "30:33",
+     "text": "The Hebrew plays on the same word for nose and anger; the repeated pressing action links all three lines."
+    }
+   ],
+   "subheads": {
+    "1": "The Words of Agur",
+    "5": "God’s Word Is Pure",
+    "7": "Two Requests",
+    "11": "Four Kinds of People",
+    "15": "Things That Are Never Full",
+    "18": "Things Too Amazing",
+    "21": "Four Things the Earth Cannot Bear",
+    "24": "Four Small and Wise Creatures",
+    "29": "Things That Walk Proudly",
+    "32": "Be Quiet and Think"
+   }
+  }
+ ]
+}
