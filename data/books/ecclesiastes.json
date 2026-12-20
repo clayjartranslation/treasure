@@ -2,7 +2,7 @@
  "id": "ecclesiastes",
  "name": "Ecclesiastes",
  "division": "Old Testament",
- "sourceNote": "Ecclesiastes reader 1–5: fresh thought-for-thought English from public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Eccl.xml. Raw SHA-256 2dfc858d19048f6479eca33b9fe781c2d7e9059e9ae3ab0b37b802d3afec02bb; Git blob 8e071f175b233629e75b227da78e407f8fdb2d69. All 102 source records map to stable numbered reader verses; WLC 4:17 opens reader chapter 5, followed by WLC 5:1–19. The source workflow for reader chapters 6–12 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Ecclesiastes reader 1–10: fresh thought-for-thought English from public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Eccl.xml. Raw SHA-256 2dfc858d19048f6479eca33b9fe781c2d7e9059e9ae3ab0b37b802d3afec02bb; Git blob 8e071f175b233629e75b227da78e407f8fdb2d69. All 198 source records map to stable numbered reader verses; WLC 4:17 opens reader chapter 5, followed by WLC 5:1–19. Reader 6–10 maps directly to WLC 6–10. The source workflow for reader chapters 11–12 has not been independently verified in this release. © 2026 Jose Santiago. All rights reserved.",
  "sourceVerseMap": {
   "basis": "WLC (Open Scriptures OSIS)",
   "ranges": [
@@ -35,6 +35,31 @@
     "source": "5:1–19",
     "reader": "5:2–20",
     "verseOffset": 1
+   },
+   {
+    "source": "6:1–12",
+    "reader": "6:1–12",
+    "verseOffset": 0
+   },
+   {
+    "source": "7:1–29",
+    "reader": "7:1–29",
+    "verseOffset": 0
+   },
+   {
+    "source": "8:1–17",
+    "reader": "8:1–17",
+    "verseOffset": 0
+   },
+   {
+    "source": "9:1–18",
+    "reader": "9:1–18",
+    "verseOffset": 0
+   },
+   {
+    "source": "10:1–20",
+    "reader": "10:1–20",
+    "verseOffset": 0
    }
   ]
  },
@@ -674,73 +699,63 @@
    "verses": [
     {
      "v": 1,
-     "text": "There is another wrong I have seen under the sun, and it is heavy on people:"
+     "text": "There is a wrong I have seen under the sun, and it weighs heavily on people."
     },
     {
      "v": 2,
-     "text": "God gives a man riches, property, and honor, so he has everything he could want, yet God does not let him enjoy it. A stranger enjoys it instead. This is a breath and a painful wrong."
+     "text": "God gives someone wealth, possessions, and honor, so that he lacks nothing he desires, but God does not let him enjoy it. A stranger enjoys it instead. This is vapor and a grievous affliction."
     },
     {
      "v": 3,
-     "text": "Imagine a man with a hundred children who lives many years, however long that is. If he never enjoys his good things{a} and is not even laid in a proper grave, then I say a baby who never took a breath is better off."
+     "text": "A man might father a hundred children and live a great many years. But if he never has his fill of anything good and does not even receive a burial, I say a stillborn child is better off than he is."
     },
     {
      "v": 4,
-     "text": "That baby comes in a breath and goes out in darkness, and its name is covered in darkness.{b}"
+     "text": "The child comes in vapor and goes away in darkness;\ndarkness covers its name."
     },
     {
      "v": 5,
-     "text": "It never saw the sun or knew anything, yet it finds more rest than that man."
+     "text": "It never sees the sun or knows anything,\nyet it has more rest than the man."
     },
     {
      "v": 6,
-     "text": "Even if he lived two thousand years without enjoying good things,{c} do they not all end in one place?"
+     "text": "Even if he lives a thousand years twice over, if he never sees anything good, what of it? Do not all go to the same place?"
     },
     {
      "v": 7,
-     "text": "All people work to feed their mouths,\nyet their appetite is never full."
+     "text": "All a person’s work goes to feeding the mouth,\nyet the appetite is never filled."
     },
     {
      "v": 8,
-     "text": "What do wise people have over fools?\nWhat does a poor person gain by knowing how to behave in front of others?"
+     "text": "For what advantage does the wise person have over the fool? What does a poor person gain by knowing how to make his way among the living?"
     },
     {
      "v": 9,
-     "text": "What the eyes see is better\nthan wandering desires.\nThis is a breath too, like chasing wind."
+     "text": "Better what the eyes can see than an appetite that keeps wandering.\nThis too is vapor and chasing the wind.{a}"
     },
     {
      "v": 10,
-     "text": "Whatever exists was named long ago, and what humans are is already known. No one can win an argument against someone stronger."
+     "text": "Whatever exists was named long ago, and it is known what a human being is. No one can contend with someone stronger.{b}"
     },
     {
      "v": 11,
-     "text": "The more words, the more breath. What good does that do anyone?"
+     "text": "The more words there are, the more vapor. What advantage does anyone get from that?"
     },
     {
      "v": 12,
-     "text": "Who knows what is best for a person during the few days of a short life,{d} which passes like a shadow? Who can say what will happen on earth after he is gone?"
+     "text": "Who knows what is good for a person in life during the few days of a life of vapor, spent like a passing shadow? Who can tell anyone what will happen under the sun afterward?"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "6:3",
-     "text": "In 4QQoh-a (about 175–150 BC) the parts of this verse come in a different order, but the meaning is the same."
+     "ref": "6:9",
+     "text": "The two images are ‘the sight of the eyes’ and ‘the wandering of the appetite.’ The contrast is between what is in view and desire that keeps roaming."
     },
     {
      "m": "b",
-     "ref": "6:4",
-     "text": "In 4QQoh-a the first scribe wrote “and in darkness his name is covered,” about the man. A later scribe changed it to match the standard Hebrew text."
-    },
-    {
-     "m": "c",
-     "ref": "6:6",
-     "text": "4QQoh-a uses some different words in this verse, with the same meaning."
-    },
-    {
-     "m": "d",
-     "ref": "6:12",
-     "text": "Literally “the days of the life of his breath.”"
+     "ref": "6:10",
+     "text": "The Hebrew does not name the stronger party."
     }
    ],
    "subheads": {
@@ -760,161 +775,146 @@
    "verses": [
     {
      "v": 1,
-     "text": "A good reputation is worth more than fine perfume,{a}\nand a funeral day is better than a birthday."
+     "text": "Better a good name than fine oil,\nand the day of death than the day of birth.{a}"
     },
     {
      "v": 2,
-     "text": "It is better to visit a home where people are grieving\nthan a home where people are feasting,\nbecause death comes to everyone,\nand the living should think about it."
+     "text": "Better to go to a house in mourning than to a house holding a feast.\nDeath is everyone’s end; let those still alive take it to heart."
     },
     {
      "v": 3,
-     "text": "Sorrow is better than laughter,\nbecause a sad face can make the heart better."
+     "text": "Better sorrow than laughter:\na sad face can do the heart good."
     },
     {
      "v": 4,
-     "text": "The wise person’s heart is in the house of grief,\nwhile the fool’s heart sits in the house of fun."
+     "text": "Wise people give their hearts to the house of mourning;\nfools give theirs to the house of celebration."
     },
     {
      "v": 5,
-     "text": "Hearing a wise person’s warning beats\nhearing the song of fools."
+     "text": "Better to listen to a wise person’s rebuke\nthan to listen to fools sing."
     },
     {
      "v": 6,
-     "text": "The laughing of a fool\nis like thorns crackling under a pot.{b}\nThis is a breath too."
+     "text": "The laughter of a fool is like thorns crackling under a cooking pot.\nThis too is vapor.{b}"
     },
     {
      "v": 7,
-     "text": "Pressure to pay off turns wise people into fools,\nand a bribe ruins the mind.{c}"
+     "text": "Oppression can drive a wise person mad,\nand a bribe ruins the heart."
     },
     {
      "v": 8,
-     "text": "The end of a matter is better than the start.\nPatience is better than pride."
+     "text": "Better the end of a thing than its beginning;\nbetter patience of spirit than pride of spirit."
     },
     {
      "v": 9,
-     "text": "Do not let your spirit get angry quickly,\nbecause anger sits in the lap of fools."
+     "text": "Do not let your spirit hurry into anger;\nanger settles in the lap of fools."
     },
     {
      "v": 10,
-     "text": "Do not ask, “Why were the old days better than now?”\nA wise person does not ask that."
+     "text": "Do not ask, “Why were the earlier days better than these?” You did not ask that out of wisdom."
     },
     {
      "v": 11,
-     "text": "Wisdom is good along with an inheritance.\nIt helps all who live under the sun."
+     "text": "Wisdom is good alongside an inheritance,\nand an advantage to those who see the sun."
     },
     {
      "v": 12,
-     "text": "Wisdom protects, and money protects.\nBut knowledge has this advantage: wisdom keeps its owner alive."
+     "text": "Wisdom offers shade, and money offers shade,\nbut the gain that knowledge brings is this: wisdom keeps its possessor alive."
     },
     {
      "v": 13,
-     "text": "Look at what God has done.\nWho could straighten something he has bent?"
+     "text": "Consider what God has done:\nwho can straighten what he bent?"
     },
     {
      "v": 14,
-     "text": "When times are good, be glad.\nWhen times are bad, think:\nGod made both kinds of days,\nso that no one can find out what will happen after him."
+     "text": "When times are good, enjoy the good; when trouble comes, consider this: God made the one as well as the other, so no one can find out what comes afterward."
     },
     {
      "v": 15,
-     "text": "During my brief life{d} I have seen both: a good person who dies in spite of his goodness, and a wicked person who lives long in spite of his evil."
+     "text": "I have seen it all in the days of my vapor: a righteous person perishes in his righteousness, while a wicked person lives long in his wrongdoing."
     },
     {
      "v": 16,
-     "text": "Do not try to be too good, and do not make yourself too clever. Why ruin yourself?"
+     "text": "Do not be righteous to excess, or make yourself too wise. Why bring ruin on yourself?{c}"
     },
     {
      "v": 17,
-     "text": "Do not be extremely wicked, and do not act like a fool. Why die before your time?"
+     "text": "Do not give yourself over to wickedness, or be a fool. Why die before your time?"
     },
     {
      "v": 18,
-     "text": "It is good to hold on to the first and not let go of the second, because the person who respects God will get through both.{e}"
+     "text": "It is good to hold on to the one and not loosen your grip on the other. The person who fears God comes through them all.{d}"
     },
     {
      "v": 19,
-     "text": "Wisdom makes the wise stronger{f}\nthan ten rulers in a city."
+     "text": "Wisdom makes a wise person stronger\nthan ten rulers in a city."
     },
     {
      "v": 20,
-     "text": "No one on earth is so good\nthat he always does right and never sins."
+     "text": "There is no righteous person on earth who does good\nand never does wrong."
     },
     {
      "v": 21,
-     "text": "Also, do not take every word people say to heart, or you may hear your servant cursing you."
+     "text": "Do not take to heart everything people say, or you may hear your own slave cursing you."
     },
     {
      "v": 22,
-     "text": "Your own heart knows that many times you have cursed others too."
+     "text": "You know in your own heart how often you have cursed others too."
     },
     {
      "v": 23,
-     "text": "I tested all this with wisdom. I said, “I will become wise,” but wisdom stayed out of my reach."
+     "text": "I tested all this by wisdom. I said, “I will become wise,” but wisdom was far from me."
     },
     {
      "v": 24,
-     "text": "What exists is far off and very deep. Who can find it out?"
+     "text": "What has come to be is far away and deep, very deep. Who can find it out?"
     },
     {
      "v": 25,
-     "text": "I turned my mind to learn, to study, and to search for wisdom and the reason for things,{g} and to see how foolish wickedness is and how crazy folly is."
+     "text": "I turned my mind to studying, exploring, and seeking wisdom and an explanation, and to understanding that wickedness is folly and foolishness is madness."
     },
     {
      "v": 26,
-     "text": "What I found is more bitter than death: a woman who is a trap, whose heart is a net and whose hands are chains. A person who pleases God escapes her, but the sinner is caught."
+     "text": "I find more bitter than death the woman who is a snare: her heart is a net and her hands are chains. Whoever pleases God escapes her; whoever does wrong is caught by her."
     },
     {
      "v": 27,
-     "text": "“Look, this is what I found,” says Qoheleth.{h} “I added one thing to another to get the total,"
+     "text": "“See what I found,” says the Teacher. “I put one thing beside another in search of an explanation,"
     },
     {
      "v": 28,
-     "text": "I am still hunting for it and have not found it. I found one honest man among a thousand, but among all the women I did not find one."
+     "text": "which I am still seeking and have not found. One man in a thousand I found, but a woman among them all I did not find.{e}"
     },
     {
      "v": 29,
-     "text": "But I did find this: God made people honest, but they have looked for many schemes.”"
+     "text": "Only this I found: God made humankind upright, but they have sought out all sorts of schemes.”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "7:1",
-     "text": "The Hebrew has a word game: shem, “name,” and shemen, “oil” or “perfume.”"
+     "text": "The Hebrew plays on similar-sounding words for ‘name’ and ‘oil.’"
     },
     {
      "m": "b",
      "ref": "7:6",
-     "text": "This is another word game: sirim, “thorns,” and sir, “pot.”"
+     "text": "The Hebrew makes the sound echo with closely related words for thorns and a pot."
     },
     {
      "m": "c",
-     "ref": "7:7",
-     "text": "Hebrew mattanah means “gift,” here meaning a bribe. 4QQoh-a may have a different verb in the first line."
+     "ref": "7:16",
+     "text": "The prohibition uses a term meaning ‘much’ or ‘excessively’; the closing verb has been read as bringing ruin on oneself or becoming bewildered. The verse does not call every form of righteousness unwise."
     },
     {
      "m": "d",
-     "ref": "7:15",
-     "text": "Hebrew “days of my breath.”"
+     "ref": "7:18",
+     "text": "‘The one’ and ‘the other’ remain unnamed. The closing expression is compressed; it may mean coming through both concerns or attending to both warnings."
     },
     {
      "m": "e",
-     "ref": "7:18",
-     "text": "Or “will avoid both extremes.”"
-    },
-    {
-     "m": "f",
-     "ref": "7:19",
-     "text": "This follows the standard Hebrew text, “makes strong.” 4QQoh-a and the Septuagint say “helps.”"
-    },
-    {
-     "m": "g",
-     "ref": "7:25",
-     "text": "Hebrew heshbon, “account” or “reckoning.” It is also used in verse 27."
-    },
-    {
-     "m": "h",
-     "ref": "7:27",
-     "text": "The Hebrew verb here is feminine: “she says, Qoheleth.” If the letters are divided another way, it reads “says the Qoheleth,” as in 12:8. The Septuagint supports that reading."
+     "ref": "7:28",
+     "text": "The Teacher presents the results of his own search without saying precisely what quality he was looking for in either group. The grammar does not establish a conclusion about all women."
     }
    ],
    "subheads": {
@@ -936,93 +936,93 @@
    "verses": [
     {
      "v": 1,
-     "text": "Who compares with a wise person?\nWho understands how to explain things?\nWisdom brightens a person’s face\nand softens a hard look.{a}"
+     "text": "Who is like the wise, and who knows how to interpret a matter?\nWisdom lights up a person’s face and changes its harsh look."
     },
     {
      "v": 2,
-     "text": "I say this:{b} obey the king’s orders, because of the promise you made before God."
+     "text": "I say: heed the king’s command, because of the oath before God.{a}"
     },
     {
      "v": 3,
-     "text": "Do not hurry away from him. Do not stand up for a bad cause, because he does whatever he wants."
+     "text": "Do not rush out of his presence, and do not stand your ground in a bad cause. He does whatever he wants."
     },
     {
      "v": 4,
-     "text": "The king’s word is the highest power. Who would dare ask him, “What are you doing?”"
+     "text": "A king’s word carries authority. Who can ask him, “What are you doing?”"
     },
     {
      "v": 5,
-     "text": "Anyone who obeys his order will not be harmed. A wise heart understands the right moment and the right way."
+     "text": "Whoever obeys the command will know no harm, and the wise heart knows the right time and course of action."
     },
     {
      "v": 6,
-     "text": "Everything has a right time and a right way, although people’s troubles weigh heavily on them."
+     "text": "There is a time and a right course of action for every undertaking, though a person’s trouble weighs heavily."
     },
     {
      "v": 7,
-     "text": "No one knows what will happen. Who can tell anyone how it will turn out?"
+     "text": "No one knows what will happen. Who can tell anyone how it will come about?"
     },
     {
      "v": 8,
-     "text": "No one has authority over the wind{c} to hold it back, and no one has authority over the day they die. No soldier is released during a war, and evil will not save those who practice it."
+     "text": "No one has power over the breath to keep it in, and no one has power over the day of death. There is no discharge in war, and wickedness will not save those who practice it.{b}"
     },
     {
      "v": 9,
-     "text": "I saw all this when I turned my mind to everything done under the sun, in a time when one person has power over another and hurts him."
+     "text": "I saw all this as I applied my mind to everything done under the sun, in a time when one person dominates another to someone’s harm.{c}"
     },
     {
      "v": 10,
-     "text": "I also saw wicked people buried. They used to go in and out of the holy place, and they were forgotten{d} in the very city where they did these things. This is also a breath."
+     "text": "Then I saw the wicked buried. They had come and gone from the holy place, and in the city where they did their deeds they were forgotten. This too is vapor.{d}"
     },
     {
      "v": 11,
-     "text": "Punishment for a crime is not carried out quickly, so people’s hearts are full of plans to do wrong."
+     "text": "Because a sentence against an evil deed is not swiftly carried out, people’s hearts are set on doing wrong."
     },
     {
      "v": 12,
-     "text": "A sinner may do wrong a hundred times and still live a long life. Yet I know it will go well for those who respect God, because they stand in awe of him."
+     "text": "A sinner can do wrong a hundred times and still live long. Yet I know it will go well for those who fear God, who stand in awe before him."
     },
     {
      "v": 13,
-     "text": "It will not go well for the wicked, and his days will not last, like an evening shadow, because he does not respect God."
+     "text": "It will not go well for the wicked; they will not prolong their shadow-like days, because they do not stand in awe before God."
     },
     {
      "v": 14,
-     "text": "Here is a breath on earth: some good people get what wicked people deserve, and some wicked people get what good people deserve. I said that this too is a breath."
+     "text": "There is a vapor that takes place on earth: righteous people get what would suit the deeds of the wicked, and wicked people get what would suit the deeds of the righteous. I said that this too is vapor."
     },
     {
      "v": 15,
-     "text": "So I recommend joy. Nothing is better for people under the sun than eating, drinking, and having fun. Joy will stay with them in their labor through the life God gives them under the sun."
+     "text": "So I praised joy. Under the sun there is no good for people besides eating, drinking, and rejoicing. Joy will go with them in their labor throughout the days God gives them under the sun."
     },
     {
      "v": 16,
-     "text": "I set my mind to know wisdom and to watch the busy work on earth, even staying awake day and night."
+     "text": "I applied my mind to knowing wisdom and observing the occupation that goes on over the earth, when a person’s eyes see no sleep by day or by night."
     },
     {
      "v": 17,
-     "text": "Then I saw all that God does. No one can figure out what happens under the sun. No matter how hard people try to search, they will not find the answer. Even if a wise person says he knows, he cannot find it out."
+     "text": "I saw all the work of God: no one can discover what goes on under the sun. However hard people work to find it out, they will not find it. Even if the wise claim to know, they cannot find it out."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "8:1",
-     "text": "Literally “and the strength of his face is changed.” The Septuagint says “but a person with a shameless face will be hated.”"
+     "ref": "8:2",
+     "text": "The opening ‘I’ is abrupt. The oath is described in relation to God; whose oath and its precise terms are not stated."
     },
     {
      "m": "b",
-     "ref": "8:2",
-     "text": "The Hebrew word “I” stands alone at the start of the verse. Something may have been lost."
+     "ref": "8:8",
+     "text": "The word for breath can also be ‘wind’ or ‘spirit.’ The next line names death, while the first gives the image of not being able to confine the breath."
     },
     {
      "m": "c",
-     "ref": "8:8",
-     "text": "Or “the spirit” or “the breath of life.”"
+     "ref": "8:9",
+     "text": "The final pronoun can refer to the one who exercises power or the one subject to it."
     },
     {
      "m": "d",
      "ref": "8:10",
-     "text": "This follows the standard Hebrew text. The Septuagint and some other old copies say “praised,” which differs by one Hebrew letter."
+     "text": "The Hebrew syntax in the burial and holy-place sequence is difficult. The pinned Hebrew has ‘they were forgotten,’ not ‘they were praised.’"
     }
    ],
    "subheads": {
@@ -1042,102 +1042,102 @@
    "verses": [
     {
      "v": 1,
-     "text": "I thought about all this and tested it. Good and wise people, and everything they do, are in God’s hands. No one knows whether love or hate is waiting. It is all ahead of them."
+     "text": "I took all this to heart and examined it all: the righteous and the wise and what they do are in God’s hand. No one knows whether love or hatred awaits them. Both lie ahead of them.{a}"
     },
     {
      "v": 2,
-     "text": "The same thing happens to everyone:{a} one fate for the good and the wicked, for the clean and the unclean, for those who offer sacrifices and those who do not. The good person and the sinner are treated alike, and so are the one who swears an oath and the one who is afraid to swear."
+     "text": "The same fate comes to everyone: to the righteous and the wicked, to the good, to the clean and the unclean, to the one who offers sacrifice and the one who does not. The good and the sinner are alike, the one who swears an oath and the one who fears to swear.{b}"
     },
     {
      "v": 3,
-     "text": "This is what is wrong with everything done under the sun: all share one fate. People’s hearts are also full of evil, and craziness lives in them as long as they are alive. Then they join the dead."
+     "text": "This is the wrong in everything done under the sun: one fate comes to all. What is more, human hearts are full of evil, with madness in them throughout their lives. After that they join the dead."
     },
     {
      "v": 4,
-     "text": "But whoever is still counted among the living{b} has hope. A live dog beats a dead lion."
+     "text": "Whoever is still among the living has hope:\na living dog is better than a dead lion.{c}"
     },
     {
      "v": 5,
-     "text": "The living are aware that they will die, but the dead are aware of nothing. They earn no more pay, and even the memory of them is forgotten.{c}"
+     "text": "The living know they will die;\nthe dead know nothing.\nThere is no more reward for them, because their memory is forgotten."
     },
     {
      "v": 6,
-     "text": "Their love, their hate, and their jealousy are already gone. They will never again have a part in anything done under the sun."
+     "text": "Their love, their hatred, and their rivalry are already gone. Never again do they have a share in anything done under the sun."
     },
     {
      "v": 7,
-     "text": "Go on, enjoy your meal and your wine with a happy heart, since God long ago accepted what you do."
+     "text": "Go, eat your bread with joy and drink your wine with a glad heart, for God has already accepted what you do."
     },
     {
      "v": 8,
-     "text": "Keep your clothes white at all times, and never run out of oil for your head."
+     "text": "See that your clothes are always white,\nand let your head never lack oil."
     },
     {
      "v": 9,
-     "text": "Take pleasure in life with the wife you love, through all the brief days God has given you under the sun, all your brief days,{d} because that is your reward in life and for the work you do under the sun."
+     "text": "Enjoy life with the woman you love all the days of your life of vapor that he has given you under the sun, all your days of vapor. That is your share in life and in the work you do under the sun."
     },
     {
      "v": 10,
-     "text": "Put all your strength into whatever work you find to do, because in the grave{e} where you are headed there is no work, no planning, no knowledge, and no wisdom."
+     "text": "Whatever work your hand finds, give it all your strength. There is no work, planning, knowledge, or wisdom in Sheol, where you are going.{d}"
     },
     {
      "v": 11,
-     "text": "I also saw under the sun that fast runners do not always win the race, strong fighters do not always win the battle, wise people do not always have food, smart people do not always get rich, and skilled people do not always get praise. Time and chance catch up with all of them."
+     "text": "I turned and saw under the sun:\nthe race does not go to the swift or the battle to the mighty;\nbread does not go to the wise, riches to the discerning, or favor to the knowledgeable.\nTime and chance overtake them all."
     },
     {
      "v": 12,
-     "text": "Nobody knows when his hour will come. Fish are caught in a cruel net, and birds are caught in a trap. In the same way, people are trapped at a bad time that falls on them suddenly."
+     "text": "No one knows their time. Like fish caught in a cruel net and birds caught in a trap, people are snared by a time of trouble when it falls on them without warning."
     },
     {
      "v": 13,
-     "text": "Here is another lesson in wisdom that I saw under the sun, and it moved me deeply:"
+     "text": "I also saw this instance of wisdom under the sun, and it struck me as something great."
     },
     {
      "v": 14,
-     "text": "A small city had only a few people living in it. A powerful king marched against it, surrounded it, and built great ramps against its walls."
+     "text": "There was a small city with few people in it. A great king came against it, surrounded it, and raised large siegeworks against it."
     },
     {
      "v": 15,
-     "text": "In that city lived a poor man who was wise, and his wisdom saved the city. Yet afterward no one remembered that poor man."
+     "text": "There was a poor, wise man in the city, and he saved it by his wisdom. Yet no one remembered that poor man.{e}"
     },
     {
      "v": 16,
-     "text": "I concluded, “Wisdom is stronger than strength.” Still, the poor man’s wisdom is looked down on, and no one listens to his words."
+     "text": "I said, “Wisdom is better than might.” Yet a poor person’s wisdom is despised, and his words go unheard."
     },
     {
      "v": 17,
-     "text": "Quiet words from the wise are heard\nbetter than the shouts of a foolish ruler."
+     "text": "Words from wise people spoken quietly are better heeded\nthan the shouting of a ruler among fools."
     },
     {
      "v": 18,
-     "text": "Wisdom beats weapons of war,\nbut one sinner can destroy a lot of good."
+     "text": "Better wisdom than weapons of war,\nbut one person who does wrong can destroy much good."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "9:2",
-     "text": "The Septuagint begins this verse with “Everything is a breath,” joining the last word of verse 1 to it and reading hevel (“breath”) for hakkol (“everything”)."
+     "ref": "9:1",
+     "text": "The Hebrew leaves the source or object of love and hatred unstated. ‘Ahead of them’ can indicate what is yet to come or what lies before them."
     },
     {
      "m": "b",
-     "ref": "9:4",
-     "text": "This follows the margin of the Hebrew text. The written text says “chosen.”"
+     "ref": "9:2",
+     "text": "The pinned Hebrew has ‘the good’ without a matching adjective ‘the bad’ at this point in the list. The second ‘the good,’ contrasted with ‘the sinner,’ occurs later in the verse."
     },
     {
      "m": "c",
-     "ref": "9:5",
-     "text": "This is a word game in Hebrew: sakar, “reward,” and zeker, “memory.”"
+     "ref": "9:4",
+     "text": "The Hebrew reading tradition has ‘joined’ to the living; the written consonants can yield ‘chosen.’ Both point to a person still counted with the living."
     },
     {
      "m": "d",
-     "ref": "9:9",
-     "text": "Literally “all the days of the life of your breath … all the days of your breath.” The Septuagint and some other old copies do not have the repeated words."
+     "ref": "9:10",
+     "text": "Sheol is the realm of the dead in Hebrew usage. The verse names what cannot be done there, continuing the contrast with work under the sun."
     },
     {
      "m": "e",
-     "ref": "9:10",
-     "text": "Hebrew Sheol, the place of the dead. The Septuagint says “Hades.”"
+     "ref": "9:15",
+     "text": "The pinned Hebrew uses a finite verb with the poor man as subject. Another contextual reading takes it as what he could have done; the translation follows the direct narrative reading."
     }
    ],
    "subheads": {
@@ -1158,105 +1158,125 @@
    "verses": [
     {
      "v": 1,
-     "text": "Dead flies make a perfume maker’s oil stink and bubble.\nA bit of foolishness can outweigh wisdom and honor."
+     "text": "Dead flies make a perfumer’s oil bubble up and stink;\na little folly outweighs wisdom and honor.{a}"
     },
     {
      "v": 2,
-     "text": "A wise person’s heart leans toward the right side,\nand a fool’s heart leans toward the left.{a}"
+     "text": "The mind of a wise person leans to the right;\nthe mind of a fool leans to the left.{b}"
     },
     {
      "v": 3,
-     "text": "As the fool walks down the road, he has no sense,\nand he shows everyone how foolish he is."
+     "text": "Even as a fool walks down the road, he shows his lack of sense and tells everyone he is a fool.{c}"
     },
     {
      "v": 4,
-     "text": "If a ruler becomes angry with you, do not quit your job.\nStaying calm can settle even serious offenses."
+     "text": "If a ruler’s temper flares up against you, do not leave your post. A calm response can lay great offenses to rest.{d}"
     },
     {
      "v": 5,
-     "text": "I have seen a wrong under the sun, a mistake of the kind rulers make:"
+     "text": "There is a wrong I have seen under the sun, something like a mistake that comes from a ruler:"
     },
     {
      "v": 6,
-     "text": "fools are given high positions, while rich people sit in low ones."
+     "text": "Folly is set in many high places,\nwhile the wealthy sit in low places."
     },
     {
      "v": 7,
-     "text": "I have seen servants riding horses and princes walking like servants."
+     "text": "I have seen slaves on horses\nand princes walking on the ground like slaves."
     },
     {
      "v": 8,
-     "text": "Anyone who digs a pit may fall in.\nAnyone who knocks down a wall may get bitten by a snake."
+     "text": "Someone who digs a pit may fall into it,\nand someone who breaks through a wall may be bitten by a snake."
     },
     {
      "v": 9,
-     "text": "A person who cuts stones may get hurt by them.\nA person who splits logs may be in danger from them."
+     "text": "Someone who moves stones may be hurt by them;\nsomeone who splits wood may be endangered by it."
     },
     {
      "v": 10,
-     "text": "If the ax is dull and no one sharpens the blade,\na person must use more strength.\nBut wisdom helps a person succeed."
+     "text": "If the iron blade is dull and its edge has not been sharpened, you must use more strength.\nWisdom has the advantage of making the work succeed.{e}"
     },
     {
      "v": 11,
-     "text": "If the snake bites before it is charmed,\nthe snake charmer earns nothing.{b}"
+     "text": "If the snake bites before it is charmed,\nthere is no advantage to the charmer.{f}"
     },
     {
      "v": 12,
-     "text": "A wise person’s words bring favor,\nbut a fool’s lips destroy him."
+     "text": "Words from a wise person’s mouth win favor,\nbut a fool’s own lips swallow him up."
     },
     {
      "v": 13,
-     "text": "His words begin with foolishness\nand end with wicked madness."
+     "text": "Folly begins his speech,\nand destructive madness is where it ends."
     },
     {
      "v": 14,
-     "text": "A fool talks and talks, although no one knows what will happen. Who can tell anyone what will come after him?"
+     "text": "A fool multiplies words. Yet no one knows what will happen, and who can tell anyone what will come afterward?"
     },
     {
      "v": 15,
-     "text": "The fool’s work wears him out,\nsince he cannot even find the road to town."
+     "text": "A fool’s work wears him out;\nhe does not even know the way to town."
     },
     {
      "v": 16,
-     "text": "How sad for a country whose king is a boy,{c}\nand whose leaders feast in the morning!"
+     "text": "Pity you, land, when your king is a youth\nand your officials feast in the morning!{g}"
     },
     {
      "v": 17,
-     "text": "How happy is a country whose king comes from a noble family,\nand whose leaders eat at a proper time,\nto gain strength and not to get drunk!"
+     "text": "How fortunate you are, land, when your king is of noble birth\nand your officials eat at the proper time, for strength rather than for drinking!"
     },
     {
      "v": 18,
-     "text": "Laziness makes the roof beams sag,\nand idle hands make the house leak."
+     "text": "Through laziness the rafters sag,\nand through slack hands the house begins to leak."
     },
     {
      "v": 19,
-     "text": "People have feasts to enjoy a laugh.\nWine brightens life,\nand money answers every need."
+     "text": "A feast is made for laughter,\nwine brings joy to life,\nand silver answers everything.{h}"
     },
     {
      "v": 20,
-     "text": "Do not curse a king, not even in your thoughts,{d}\nand never curse the rich, not even in your bedroom,\nbecause a little bird may carry your words,\nand something with wings may repeat them."
+     "text": "Do not curse a king even in your thoughts, or curse a rich person in your own bedroom. A bird of the sky may carry your voice; some winged creature may tell what you said."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "10:2",
-     "text": "The right hand stood for strength and approval. The left stood for weakness or bad luck."
+     "ref": "10:1",
+     "text": "The Hebrew juxtaposes the spoiled oil with a little folly said to ‘weigh more’ or ‘be weightier’ than wisdom and honor."
     },
     {
      "m": "b",
-     "ref": "10:11",
-     "text": "Literally “master of the tongue.”"
+     "ref": "10:2",
+     "text": "Right and left are the directional images in Hebrew; the verse does not refer to modern political categories."
     },
     {
      "m": "c",
-     "ref": "10:16",
-     "text": "Or “a servant.” The Septuagint speaks to a city here."
+     "ref": "10:3",
+     "text": "The last ‘he is a fool’ may refer to the speaker exposing himself or to him calling everyone else foolish. The first half says the one walking is the fool."
     },
     {
      "m": "d",
-     "ref": "10:20",
-     "text": "Or “in your bed.” The Hebrew word madda may mean “knowledge” or, with another reading, “bed.”"
+     "ref": "10:4",
+     "text": "The Hebrew word rendered ‘a calm response’ can suggest soothing, healing, or composure."
+    },
+    {
+     "m": "e",
+     "ref": "10:10",
+     "text": "The second line is compressed; wisdom and making ready or succeeding are explicitly named. ‘Iron blade’ keeps the tool image without specifying an axe."
+    },
+    {
+     "m": "f",
+     "ref": "10:11",
+     "text": "The Hebrew calls the charmer ‘the master of the tongue,’ a phrase that follows the mention of the spoken charm."
+    },
+    {
+     "m": "g",
+     "ref": "10:16",
+     "text": "The word rendered ‘youth’ can indicate a young or inexperienced person; it need not mean a child in the modern sense."
+    },
+    {
+     "m": "h",
+     "ref": "10:19",
+     "text": "The saying literally has silver ‘answer’ everything. It reports a practical observation without saying that money can resolve every human problem."
     }
    ],
    "subheads": {
