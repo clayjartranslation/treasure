@@ -2,7 +2,8 @@
  "id": "daniel",
  "name": "Daniel",
  "division": "Old Testament",
- "sourceNote": "Written freshly, thought for thought, from the oldest Hebrew, Greek, and Aramaic witnesses (the Masoretic Text with the Dead Sea Scrolls, the Septuagint, and the Samaritan Pentateuch). © 2026 Jose Santiago. All rights reserved.",
+ "sourceNote": "Daniel reader 1–10: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Dan.xml. Raw SHA-256 e63592e843bfe907758853affb352f049296cce1df95e747d65a48b29ab486a4; Git blob ec1aa395113e8be5b94713e331e99f11698dd47a. The source is Hebrew through the introduction in 2:4 and switches to Aramaic in the same verse at the Chaldeans' speech; Aramaic continues through reader 7:28; Hebrew resumes at 8:1. Stable reader 4:1–3 correspond to WLC 3:31–33, 4:4–37 to WLC 4:1–34 and reader 5:31 to WLC 6:1. WLC 6:2–29 map to reader 6:1–28. All other verses in this scope map directly. The Greek additions are not inserted; they are separate books in this edition. Existing editorial headings and paragraphs remain separate from verse text. © 2026 Jose Santiago. All rights reserved. Reader chapters 11–12 remain the prior draft and are outside this source verification.",
+ "sourceVerseMap": {"basis":"WLC (Open Scriptures OSIS)","ranges":[{"source":"1:1–21","reader":"1:1–21","verseOffset":0},{"source":"2:1–49","reader":"2:1–49","verseOffset":0},{"source":"3:1–30","reader":"3:1–30","verseOffset":0},{"source":"3:31–33","reader":"4:1–3","verseOffset":-30},{"source":"4:1–34","reader":"4:4–37","verseOffset":3},{"source":"5:1–30","reader":"5:1–30","verseOffset":0},{"source":"6:1","reader":"5:31","verseOffset":30},{"source":"6:2–29","reader":"6:1–28","verseOffset":-1},{"source":"7:1–28","reader":"7:1–28","verseOffset":0},{"source":"8:1–27","reader":"8:1–27","verseOffset":0},{"source":"9:1–27","reader":"9:1–27","verseOffset":0},{"source":"10:1–21","reader":"10:1–21","verseOffset":0}]},
  "chapters": [
   {
    "n": 1,
@@ -16,129 +17,114 @@
    "verses": [
     {
      "v": 1,
-     "text": "In the third year that Jehoiakim ruled Judah,{a} King Nebuchadnezzar of Babylon marched to Jerusalem and surrounded the city."
+     "text": "In the third year of Jehoiakim’s reign over Judah, Nebuchadnezzar king of Babylon came to Jerusalem and besieged it."
     },
     {
      "v": 2,
-     "text": "The Lord let Nebuchadnezzar defeat King Jehoiakim of Judah. The king of Babylon also took some of the cups and bowls from God’s temple. He carried them to the land of Shinar{b} and put them in the treasury of his god’s temple."
+     "text": "The Lord handed Jehoiakim king of Judah over to him, along with some of the vessels of God’s house. He brought them to the land of Shinar, to his god’s temple, and put the vessels in his god’s treasury.{a}"
     },
     {
      "v": 3,
-     "text": "Then the king ordered Ashpenaz, the head of his palace officials,{c} to bring in some young Israelites from the royal family and from the noble families."
+     "text": "The king told Ashpenaz, his chief court official, to bring in some of the Israelites, including members of the royal line and the nobility.{b}"
     },
     {
      "v": 4,
-     "text": "They had to be healthy and handsome young men, with no physical flaws. They had to be skilled in every kind of learning, full of knowledge, quick to understand, and fit to serve in the king’s palace. Ashpenaz was to teach them to read and speak the language of the Chaldeans.{d}"
+     "text": "They were to be young men without physical defect, good-looking and capable in every field of wisdom, knowledgeable, quick to understand and able to serve in the king’s palace. Ashpenaz was to teach them the literature and language of the Chaldeans."
     },
     {
      "v": 5,
-     "text": "Each day the king set aside part of his own rich food and wine for them. They would study for three years. Then they would take their places in the king’s presence."
+     "text": "The king assigned them a daily portion from his own food and the wine he drank. They were to be trained for three years and then enter the king’s service."
     },
     {
      "v": 6,
-     "text": "Four of those chosen came from Judah’s tribe: Daniel, Hananiah, Mishael, and Azariah.{e}"
+     "text": "Among them were four from Judah: Daniel, Hananiah, Mishael and Azariah."
     },
     {
      "v": 7,
-     "text": "The chief official gave them Babylonian names. He named Daniel Belteshazzar. He named Hananiah Shadrach, Mishael Meshach, and Azariah Abednego.{f}"
+     "text": "The chief official gave them new names. He called Daniel Belteshazzar, Hananiah Shadrach, Mishael Meshach and Azariah Abednego."
     },
     {
      "v": 8,
-     "text": "Daniel, however, made up his mind that the king’s rich food and wine would not defile him. He begged the chief official to excuse him from them."
+     "text": "Daniel resolved not to defile himself with the king’s food or with the wine the king drank. He asked the chief official to let him avoid defiling himself.{c}"
     },
     {
      "v": 9,
-     "text": "God had made the chief official kind to Daniel and ready to show him mercy."
+     "text": "God caused the chief official to show Daniel kindness and compassion."
     },
     {
      "v": 10,
-     "text": "Still, the official told Daniel, “My master the king chose your food and drink, and I fear him. Suppose he notices that your faces look thin next to those of other boys your age. The king could have me killed for it.”"
+     "text": "But the official told Daniel, “I am afraid of my lord the king, who assigned your food and drink. Why should he see you looking worse than the other young men your age? You would put my life in danger with the king.”"
     },
     {
      "v": 11,
-     "text": "Daniel then went to the guard{g} who had been placed over him and his three friends, Hananiah, Mishael, and Azariah."
+     "text": "Then Daniel spoke to the attendant whom the chief official had placed over Daniel, Hananiah, Mishael and Azariah."
     },
     {
      "v": 12,
-     "text": "“Try an experiment with us, your servants, for ten days,” he said. “Let vegetables be our meals and water our drink."
+     "text": "“Please test your servants for ten days. Let us have food grown from seed to eat, and water to drink.{d}"
     },
     {
      "v": 13,
-     "text": "Then compare our faces with the faces of the young men who eat the king’s rich food. Decide how to treat us from what you see.”"
+     "text": "Then look at us and at the young men who eat the king’s food. Treat your servants according to what you see.”"
     },
     {
      "v": 14,
-     "text": "The guard agreed to this plan and tried it out for ten days."
+     "text": "The attendant listened to their request and tested them for ten days."
     },
     {
      "v": 15,
-     "text": "When the ten days ended, Daniel and his friends looked stronger and healthier than all the young men eating the king’s food."
+     "text": "At the end of ten days they looked healthier and better nourished than all the young men eating the king’s food."
     },
     {
      "v": 16,
-     "text": "After that, the guard went on removing their rich food and wine and served them vegetables."
+     "text": "So the attendant kept taking away their rations and the wine they were to drink and giving them food grown from seed instead."
     },
     {
      "v": 17,
-     "text": "To these four young men God gave knowledge and skill in all kinds of books and learning. Daniel also had the gift of understanding every sort of vision and dream."
+     "text": "God gave these four young men knowledge and insight into all kinds of literature and wisdom. Daniel could also understand visions and dreams of every kind."
     },
     {
      "v": 18,
-     "text": "When the time set by the king was over, the chief official presented all the young men to Nebuchadnezzar."
+     "text": "At the end of the time the king had set for bringing them in, the chief official presented them to Nebuchadnezzar."
     },
     {
      "v": 19,
-     "text": "The king spoke with each of them. None was a match for Daniel, Hananiah, Mishael, and Azariah. So these four entered the king’s service."
+     "text": "The king spoke with them, and none of the others compared with Daniel, Hananiah, Mishael and Azariah. So they entered the king’s service."
     },
     {
      "v": 20,
-     "text": "Every time the king asked a question that called for wisdom or understanding, he found these four ten times better than all the magicians and fortune tellers in his whole kingdom."
+     "text": "On every matter of wisdom and understanding the king asked about, he found them ten times better than all the ritual specialists and enchanters in his kingdom."
     },
     {
      "v": 21,
-     "text": "Daniel was still there when King Cyrus began to rule.{h}"
+     "text": "Daniel remained until the first year of King Cyrus.{e}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "1:1",
-     "text": "This is 605 BC. Jeremiah 25:1 and 46:2 say Nebuchadnezzar’s first year was Jehoiakim’s fourth year. The two ways of counting a king’s first year probably explain the difference."
+     "ref": "1:2",
+     "text": "Shinar is the Hebrew place name here. The opening speaks of a group brought there and then specifically names the vessels placed in the treasury; the pronoun’s full reference is not explicit."
     },
     {
      "m": "b",
-     "ref": "1:2",
-     "text": "Shinar is an old name for Babylonia (Genesis 10:10; 11:2)."
+     "ref": "1:3",
+     "text": "The Hebrew word can designate a eunuch or a court official. Ashpenaz’s function is stated; the narrative does not specify the physical status of the young men."
     },
     {
      "m": "c",
-     "ref": "1:3",
-     "text": "Hebrew: saris. This word often means a eunuch, but it also means a high palace official in general. The word is used the same way in the verses that follow."
+     "ref": "1:8",
+     "text": "The narrator reports Daniel’s concern about defilement but does not identify a single reason for it."
     },
     {
      "m": "d",
-     "ref": "1:4",
-     "text": "In Daniel, “Chaldeans” usually means a group of learned men who studied the stars and told fortunes. It also means the people of Babylonia."
+     "ref": "1:12",
+     "text": "Hebrew refers broadly to things grown from seed, not to a named vegetable, pulse or other specific food."
     },
     {
      "m": "e",
-     "ref": "1:6",
-     "text": "The Hebrew names mean: Daniel, “God is my judge”; Hananiah, “Yahweh has been kind”; Mishael, probably “Who is what God is?”; Azariah, “Yahweh has helped.”"
-    },
-    {
-     "m": "f",
-     "ref": "1:7",
-     "text": "These new names are Babylonian. Belteshazzar probably means “protect the king’s life” (Daniel 4:8 ties it to the god Bel). The meanings of Shadrach and Meshach are not certain. Abednego probably means “servant of Nabu,” a Babylonian god."
-    },
-    {
-     "m": "g",
-     "ref": "1:11",
-     "text": "Hebrew: melzar. This is probably a job title, “guard” or “steward,” and not a name."
-    },
-    {
-     "m": "h",
      "ref": "1:21",
-     "text": "This is 539 BC, when Cyrus of Persia captured Babylon. Daniel 10:1 tells of a vision in Cyrus’s third year."
+     "text": "This notice marks Daniel’s continuation through a year of Cyrus. Daniel 10:1 separately dates a later vision to Cyrus’s third year."
     }
    ],
    "subheads": {
@@ -160,236 +146,246 @@
    "verses": [
     {
      "v": 1,
-     "text": "Nebuchadnezzar had dreams in the second year of his rule.{a} They shook him so much that sleep was gone. His mind would not rest."
+     "text": "In the second year of Nebuchadnezzar’s reign, he had dreams that disturbed him, and his sleep left him."
     },
     {
      "v": 2,
-     "text": "The king sent for his magicians, fortune tellers, sorcerers, and Chaldeans, so that they could explain what he had dreamed. They arrived and stood in front of him."
+     "text": "He ordered the ritual specialists, enchanters, sorcerers and Chaldeans called in to tell the king his dreams. They came and stood before him."
     },
     {
      "v": 3,
-     "text": "“A dream has upset me,” he told them. “I cannot rest until I know what it was.”"
+     "text": "The king told them, “I had a dream, and I am troubled because I want to understand the dream.”"
     },
     {
      "v": 4,
-     "text": "The Chaldeans replied in Aramaic:{b} “Long live the king! Describe the dream to your servants, and we will give the meaning.”"
+     "text": "The Chaldeans spoke to the king in Aramaic: “May the king live forever! Tell your servants the dream, and we will explain it.”{a}"
     },
     {
      "v": 5,
-     "text": "But the king replied, “My mind is made up:{c} you must give me the dream itself and its meaning. If you fail, you will be chopped to pieces, and your homes will become heaps of rubbish."
+     "text": "The king answered the Chaldeans, “My decision is firm. If you do not tell me both the dream and what it means, you will be executed and your houses turned into ruins.{b}"
     },
     {
      "v": 6,
-     "text": "Give me both, and you will receive gifts, rewards, and high honor from me. Now name the dream and explain it.”"
+     "text": "But if you tell me the dream and what it means, you will receive gifts, rewards and great honor from me. So tell me the dream and what it means.”"
     },
     {
      "v": 7,
-     "text": "Once more they said, “Let the king describe the dream to his servants, and we will give its meaning.”"
+     "text": "They answered again, “Let the king tell his servants the dream, and we will explain it.”"
     },
     {
      "v": 8,
-     "text": "The king shot back, “I can see you are trying to buy time, because you know I will not change my mind."
+     "text": "The king answered, “I know for certain that you are buying time, because you see that my decision is firm."
     },
     {
      "v": 9,
-     "text": "If the dream is not told to me, one punishment awaits you all. You have made a deal to feed me lies and empty words until the situation changes. Name the dream. Then I will believe you can give its meaning.”"
+     "text": "If you do not tell me the dream, there is only one sentence for all of you. You have agreed to tell me lies and trick me until the situation changes. Now tell me the dream, and I will know that you can explain it.”"
     },
     {
      "v": 10,
-     "text": "The Chaldeans said to the king, “No person on earth can do what the king demands! Never has any king, great or strong, asked such a thing from a magician, fortune teller, or Chaldean."
+     "text": "The Chaldeans answered the king, “There is no one on earth who can do what the king asks. No great and powerful king has ever asked such a thing of any ritual specialist, enchanter or Chaldean."
     },
     {
      "v": 11,
-     "text": "The king demands something very hard. Only the gods could show it to the king, and they do not live with humans.”"
+     "text": "What the king asks is too hard. No one could disclose it to the king except the gods, whose dwelling is not among mortals.”"
     },
     {
      "v": 12,
-     "text": "The king flew into a terrible rage. He ordered the death of every wise man in Babylon."
+     "text": "At this the king flew into a rage and ordered all the wise men of Babylon put to death."
     },
     {
      "v": 13,
-     "text": "The order was sent out, and the wise men were to be put to death. The king’s men also searched for Daniel and his friends, to kill them as well."
+     "text": "The decree went out, and the wise men were being put to death. They looked for Daniel and his companions to put them to death as well.{c}"
     },
     {
      "v": 14,
-     "text": "Arioch commanded the king’s guard, and he was on his way to kill Babylon’s wise men. Daniel stopped him and spoke carefully and sensibly."
+     "text": "Daniel spoke with tact and good judgment to Arioch, captain of the king’s guard, who had gone out to put Babylon’s wise men to death.{d}"
     },
     {
      "v": 15,
-     "text": "“Why is the king’s order so harsh?” he asked the king’s officer. Arioch explained everything to Daniel."
+     "text": "Daniel asked Arioch, the king’s officer, “Why is the king’s decree so urgent?” Then Arioch explained the matter to Daniel."
     },
     {
      "v": 16,
-     "text": "Daniel went to the king and asked for time, promising to explain the dream to him."
+     "text": "Daniel went in and asked the king to give him time, so he could tell the king the interpretation."
     },
     {
      "v": 17,
-     "text": "Then Daniel went home and gave the news to his three friends. Their names were Hananiah, Mishael, and Azariah."
+     "text": "Then Daniel went home and explained the matter to his companions Hananiah, Mishael and Azariah."
     },
     {
      "v": 18,
-     "text": "He asked them to plead with the God of heaven to show mercy over this mystery. Then Daniel and his friends would not die along with the rest of Babylon’s wise men."
+     "text": "He asked them to seek mercy from the God of heaven about this mystery, so that he and his companions would not be put to death with the other wise men of Babylon."
     },
     {
      "v": 19,
-     "text": "During the night, the mystery was shown to Daniel in a vision. Daniel praised the God of heaven."
+     "text": "The mystery was revealed to Daniel in a vision at night. Then Daniel blessed the God of heaven."
     },
     {
      "v": 20,
-     "text": "He said:\n“May God’s name be praised\nforever and ever.\nWisdom and power belong to Him alone."
+     "text": "Daniel said, “May the name of God be blessed for ages without end,\nfor wisdom and might belong to him."
     },
     {
      "v": 21,
-     "text": "He changes the times and the seasons.\nKings fall at His word, and kings rise at His word.\nTo the wise He gives wisdom,\nand to the thoughtful He gives knowledge."
+     "text": "He changes the times and seasons.\nHe removes kings and sets kings in place.\nHe gives wisdom to the wise\nand knowledge to those with understanding."
     },
     {
      "v": 22,
-     "text": "He lifts the cover from deep and hidden things.\nHe sees what hides in the darkness,\nand light stays with Him."
+     "text": "He reveals what is deep and hidden.\nHe knows what lies in the darkness,\nand light dwells with him."
     },
     {
      "v": 23,
-     "text": "You are the God of my fathers.\nI thank You and I honor You.\nYou gave me wisdom and strength.\nNow You have answered our prayer\nand shown us the king’s secret.”"
+     "text": "God of my ancestors, I thank and praise you,\nfor you have given me wisdom and strength.\nYou have now shown me what we asked of you,\nfor you have made the king’s matter known to us.”"
     },
     {
      "v": 24,
-     "text": "Daniel then went to Arioch, whom the king had picked to kill Babylon’s wise men. He said, “Please do not kill the wise men. Take me in front of the king, and I will explain the dream.”"
+     "text": "So Daniel went to Arioch, whom the king had appointed to put the wise men of Babylon to death. He said, “Do not put the wise men of Babylon to death. Bring me before the king, and I will tell him what the dream means.”"
     },
     {
      "v": 25,
-     "text": "Arioch hurried Daniel to the king. “Among the captives from Judah,” he said, “I have found a man who can give the king the meaning.”"
+     "text": "Arioch hurried Daniel before the king and said, “I have found a man from the Judean exiles who can tell the king the interpretation.”"
     },
     {
      "v": 26,
-     "text": "The king spoke to Daniel, who was also called Belteshazzar. “Do you have the power to give me the dream I saw, along with its meaning?”"
+     "text": "The king asked Daniel, also named Belteshazzar, “Can you tell me the dream I saw and what it means?”"
     },
     {
      "v": 27,
-     "text": "Daniel said, “No wise man, sorcerer, magician, or stargazer can solve the king’s puzzle."
+     "text": "Daniel answered the king, “No wise man, enchanter, ritual specialist or diviner can disclose the mystery the king is asking about."
     },
     {
      "v": 28,
-     "text": "But in heaven there is a God who makes mysteries known. He has told King Nebuchadnezzar what is going to happen in the last days. Here is the dream, and the pictures in your mind as you lay in your bed."
+     "text": "But there is a God in heaven who reveals mysteries, and he has shown King Nebuchadnezzar what will happen in days to come. This is your dream and the visions that came to you while you lay in bed:"
     },
     {
      "v": 29,
-     "text": "Your Majesty, while you lay on your bed, you wondered about the future. The One who unveils mysteries has shown you what is coming."
+     "text": "As you lay in bed, Your Majesty, you began to think about what would happen afterward. The one who reveals mysteries showed you what is to come."
     },
     {
      "v": 30,
-     "text": "This mystery was not shown to me because I have more wisdom than anyone else living. It was shown so that the king would learn the meaning, and so that you would understand your own thoughts."
+     "text": "This mystery was not revealed to me because I am wiser than any other living person. It was revealed so the interpretation could be made known to the king and so you might understand the thoughts of your own heart."
     },
     {
      "v": 31,
-     "text": "“Your Majesty, you saw a huge statue standing before you. It was very tall and dazzling, and it was terrifying to look at."
+     "text": "Your Majesty, you looked and saw an enormous statue. It stood before you, huge and brilliant, and its appearance was terrifying."
     },
     {
      "v": 32,
-     "text": "Pure gold formed its head. Silver formed its chest and arms. Bronze formed its belly and hips."
+     "text": "The statue’s head was of pure gold, its chest and arms of silver, and its belly and thighs of bronze."
     },
     {
      "v": 33,
-     "text": "Its legs were iron, and its feet were a mix of iron and clay.{d}"
+     "text": "Its legs were iron, and its feet were partly iron and partly clay."
     },
     {
      "v": 34,
-     "text": "As you watched, a stone broke loose, though no hand touched it. It struck the statue on its feet of iron and clay, and they broke into pieces."
+     "text": "As you watched, a stone was cut free, not by hands. It struck the statue on its feet of iron and clay and crushed them.{e}"
     },
     {
      "v": 35,
-     "text": "Then everything fell apart at once: the iron, clay, bronze, silver, and gold. They turned into dust like the chaff that blows off a threshing floor in summer. The wind swept it all away without a trace. But the stone that struck the statue became a giant mountain, and it covered the whole earth."
+     "text": "Then the iron, clay, bronze, silver and gold were crushed together. They became like chaff on summer threshing floors. The wind carried them away, and not a trace of them could be found. But the stone that struck the statue grew into a great mountain and filled the whole earth."
     },
     {
      "v": 36,
-     "text": "“So that is your dream. Now its meaning will be given to the king."
+     "text": "That was the dream. Now we will tell the king what it means.{f}"
     },
     {
      "v": 37,
-     "text": "Your Majesty, you rule over every other king. The God of heaven gave you your kingdom, your power, your strength, and your glory."
+     "text": "Your Majesty, you are a king over kings. The God of heaven has given you the kingdom, might, strength and honor."
     },
     {
      "v": 38,
-     "text": "He placed in your hands people, animals, and birds, wherever they live. You rule over all of them. You are the head of gold."
+     "text": "Wherever people live, he has given the wild animals and the birds of the sky into your hand along with the people, and made you ruler over them all. You are the head of gold."
     },
     {
      "v": 39,
-     "text": "After you, a different kingdom will rise that is lesser than yours. A third kingdom, of bronze, will follow and rule the whole earth."
+     "text": "After you a kingdom inferior to yours will arise. Then a third kingdom, one of bronze, will rule over the whole earth."
     },
     {
      "v": 40,
-     "text": "Then a fourth kingdom will come, strong as iron. Iron shatters and crushes everything. As iron smashes things, so this kingdom will shatter and crush all the others.{e}"
+     "text": "A fourth kingdom will be as strong as iron, because iron crushes and pulverizes everything. Like iron that smashes these materials, that kingdom will crush and shatter."
     },
     {
      "v": 41,
-     "text": "You saw feet and toes of part clay and part iron. That means the kingdom will be split. Yet it will keep some of the toughness of iron, because you saw iron mixed with wet clay."
+     "text": "You saw that the feet and toes were partly potter’s clay and partly iron. The kingdom will be divided, but some of iron’s strength will be in it, just as you saw iron mixed with earthen clay."
     },
     {
      "v": 42,
-     "text": "The toes were part iron and part clay, so the kingdom will be part strong and part fragile."
+     "text": "The toes were partly iron and partly clay. So part of the kingdom will be strong and part of it brittle."
     },
     {
      "v": 43,
-     "text": "You saw iron mixed with wet clay. So the people will join together through marriages,{f} but they will not stay united, just as iron and clay do not stick together."
+     "text": "As you saw iron mixed with earthen clay, so they will mingle through human offspring, but they will not hold together, just as iron does not mix with clay.{g}"
     },
     {
      "v": 44,
-     "text": "In the days of those kings, the God of heaven will set up a kingdom that can never be destroyed. It will never be passed on to a different nation. It will grind all those kingdoms to nothing and end them, yet it will last forever."
+     "text": "In the days of those kings, the God of heaven will establish a kingdom that will never be destroyed. Its rule will not be left to another people. It will crush and put an end to all these kingdoms, but it will stand forever."
     },
     {
      "v": 45,
-     "text": "This is what the stone cut from the mountain without human hands means. Iron, bronze, clay, silver, and gold were all smashed by it. Our great God has now shown the king what will take place later. The dream is true, and you can trust its meaning.”"
+     "text": "You saw a stone cut out of the mountain, not by hands, crushing the iron, bronze, clay, silver and gold. The great God has shown the king what will happen after this. The dream is certain, and its interpretation is trustworthy.”"
     },
     {
      "v": 46,
-     "text": "King Nebuchadnezzar then fell on his face before Daniel and paid him honor. He commanded that a gift of grain and incense be offered to Daniel."
+     "text": "Then King Nebuchadnezzar fell facedown before Daniel and did him homage. He ordered that an offering and incense be presented to him.{h}"
     },
     {
      "v": 47,
-     "text": "The king told Daniel, “Your God is surely the greatest God and the Lord of kings. He makes mysteries known, since you have shown me this one.”"
+     "text": "The king told Daniel, “Your God truly is God over gods, Lord over kings and revealer of mysteries, since you could reveal this mystery.”"
     },
     {
      "v": 48,
-     "text": "The king gave Daniel a high rank and many rich gifts. He placed Daniel over the entire province of Babylon and made him head of all its wise men."
+     "text": "Then the king promoted Daniel and gave him many great gifts. He put him in charge of the whole province of Babylon and made him chief official over all Babylon’s wise men."
     },
     {
      "v": 49,
-     "text": "Daniel asked the king for a favor, and the king gave Shadrach, Meshach, and Abednego charge of the province’s business. Daniel himself remained at the king’s court.{g}"
+     "text": "At Daniel’s request, the king placed Shadrach, Meshach and Abednego in charge of the affairs of the province of Babylon, while Daniel remained at the king’s court.{i}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "2:1",
-     "text": "This is about 603 BC. It seems to fall within the three years of training in 1:5. Part-years may have been counted as whole years. The events of 1:18 to 20 need not come after 2:1."
+     "ref": "2:4",
+     "text": "The language shifts from Hebrew to Aramaic at the opening words of the Chaldeans’ speech in this verse. Aramaic continues through 7:28."
     },
     {
      "m": "b",
-     "ref": "2:4",
-     "text": "Hebrew: aramit, “in Aramaic.” From here through 7:28 the book is written in Aramaic, the common language of the Babylonian and Persian empires. At 8:1 it returns to Hebrew."
+     "ref": "2:5",
+     "text": "The Aramaic phrase can also be read as the word having gone out from the king; this rendering takes it as a firm decree rather than claiming that he forgot his dream."
     },
     {
      "m": "c",
-     "ref": "2:5",
-     "text": "Or “The word has gone out from me.” The Aramaic word azda comes from Persian. It means “certain” or “publicly known.”"
+     "ref": "2:13",
+     "text": "The wording can describe the executions as underway or imminent once the decree went out."
     },
     {
      "m": "d",
-     "ref": "2:33",
-     "text": "Aramaic: khasaf, which means baked clay or pottery. The same word is used in verses 34 to 45."
+     "ref": "2:14",
+     "text": "The title can mean chief of the executioners or bodyguard; the order Arioch is carrying out is stated separately."
     },
     {
      "m": "e",
-     "ref": "2:40",
-     "text": "People disagree about who the four kingdoms are. A traditional Jewish and Christian view is Babylon, Media-Persia, Greece, and Rome. Many modern scholars say Babylon, Media, Persia, and Greece."
+     "ref": "2:34",
+     "text": "The cutting is passive and not by hands. Verse 45 names the mountain; this verse does not."
     },
     {
      "m": "f",
-     "ref": "2:43",
-     "text": "Aramaic: “by the seed of men.” It probably means marriages between ruling families (see 11:6 and 17)."
+     "ref": "2:36",
+     "text": "Daniel uses we here, though he is the named speaker."
     },
     {
      "m": "g",
+     "ref": "2:43",
+     "text": "Aramaic says they will mix with the seed of humanity. Marriage alliances are a possible interpretation, not identified in the verse."
+    },
+    {
+     "m": "h",
+     "ref": "2:46",
+     "text": "The verb can describe bowing in homage or worship; the text also names an offering and fragrant substances directed to Daniel."
+    },
+    {
+     "m": "i",
      "ref": "2:49",
-     "text": "Aramaic: “in the gate of the king.” The gate was the place where the king’s officials worked."
+     "text": "Aramaic says Daniel was at the king’s gate, a way of describing his court position."
     }
    ],
    "subheads": {
@@ -413,165 +409,160 @@
    "verses": [
     {
      "v": 1,
-     "text": "King Nebuchadnezzar had a statue made of gold. It stood about 90 feet tall and measured 9 feet across.{a} He placed it on the plain of Dura in Babylon’s province."
+     "text": "King Nebuchadnezzar made a gold statue, sixty cubits high and six cubits wide. He set it up on the plain of Dura in the province of Babylon."
     },
     {
      "v": 2,
-     "text": "The king sent word to call together his top rulers, chiefs, governors, advisers, treasurers, judges, law officers, and all the other officials of the provinces. They were to come to the opening ceremony for the statue he had set up.{b}"
+     "text": "Then King Nebuchadnezzar summoned the satraps, prefects, governors, counselors, treasurers, judges, magistrates and all the provincial officials to attend the dedication of the statue he had set up.{a}"
     },
     {
      "v": 3,
-     "text": "So the rulers, chiefs, governors, advisers, treasurers, judges, law officers, and all the other officials of the provinces assembled for the opening of the statue. They stood in front of it."
+     "text": "The satraps, prefects, governors, counselors, treasurers, judges, magistrates and all the provincial officials gathered for its dedication. They stood before the statue Nebuchadnezzar had set up."
     },
     {
      "v": 4,
-     "text": "A herald shouted, “People of every nation and language, here is your order:"
+     "text": "The herald shouted, “Peoples of every nation and language, this command is for you:"
     },
     {
      "v": 5,
-     "text": "The moment you hear the horn, flute, lyre, zither, harp, bagpipe,{c} and music of every sort, you must kneel and worship the gold statue of King Nebuchadnezzar."
+     "text": "As soon as you hear the horn, pipe, lyre, trigon, harp, symphonia and all kinds of music, fall down and worship the gold statue King Nebuchadnezzar has set up.{b}"
     },
     {
      "v": 6,
-     "text": "Whoever refuses to kneel and worship will be tossed into a blazing furnace in that very hour.”"
+     "text": "Anyone who does not fall down and worship will be thrown at once into a blazing furnace.”"
     },
     {
      "v": 7,
-     "text": "So when all the peoples heard the horn, flute, lyre, zither, harp, and every other kind of music, they all fell down and worshiped the gold statue. People from every nation and language did it."
+     "text": "So when the peoples heard the horn, pipe, lyre, trigon, harp and all kinds of music, people of every nation and language fell down and worshiped the gold statue King Nebuchadnezzar had set up.{c}"
     },
     {
      "v": 8,
-     "text": "At that time some Chaldeans stepped forward and spoke evil against the Jews.{d}"
+     "text": "Just then some Chaldeans came forward and accused the Jews."
     },
     {
      "v": 9,
-     "text": "Speaking to the king, they began, “Long may you live, O king!"
+     "text": "They said to King Nebuchadnezzar, “May the king live forever!"
     },
     {
      "v": 10,
-     "text": "Your Majesty, you issued a command. Everybody who hears the horn, flute, lyre, zither, harp, bagpipe, and music of every sort has to kneel and worship the gold statue."
+     "text": "You, Your Majesty, issued a decree that everyone who hears the horn, pipe, lyre, trigon, harp, symphonia and all kinds of music must fall down and worship the gold statue."
     },
     {
      "v": 11,
-     "text": "Anyone who refuses has to be thrown into a blazing furnace."
+     "text": "Anyone who does not fall down and worship is to be thrown into a blazing furnace."
     },
     {
      "v": 12,
-     "text": "But some Jews are in charge of the work in Babylon’s province, Your Majesty, because you put them there. Their names are Shadrach, Meshach, and Abednego. These men ignore you. Your gods get no service from them, and the gold statue you set up gets no worship from them.”"
+     "text": "There are some Jewish men you appointed over the affairs of the province of Babylon, Shadrach, Meshach and Abednego. These men pay no attention to you, Your Majesty. They do not serve your gods, and they do not worship the gold statue you set up.”"
     },
     {
      "v": 13,
-     "text": "In a shaking rage, Nebuchadnezzar commanded that the three men be brought in. So they came and stood before the king."
+     "text": "In fury Nebuchadnezzar ordered Shadrach, Meshach and Abednego to be brought in. The men were brought before the king."
     },
     {
      "v": 14,
-     "text": "Nebuchadnezzar demanded, “Shadrach, Meshach, and Abednego, do you really refuse to serve my gods and refuse to worship the gold statue I set up?"
+     "text": "Nebuchadnezzar asked them, “Is it true, Shadrach, Meshach and Abednego, that you do not serve my gods or worship the gold statue I set up?"
     },
     {
      "v": 15,
-     "text": "Now listen. When the horn, flute, lyre, zither, harp, bagpipe, and every other instrument sounds, will you kneel and worship the statue I made? Then all will be well. But if you refuse, you will be thrown straight into the blazing furnace. Which god can pull you out of my hands?”"
+     "text": "Now if you are ready, when you hear the horn, pipe, lyre, trigon, harp, symphonia and all kinds of music, fall down and worship the statue I made. If you refuse, you will be thrown at once into a blazing furnace. What god will rescue you from my hand?”"
     },
     {
      "v": 16,
-     "text": "The three men answered the king, “Nebuchadnezzar, we have no reason to defend ourselves before you on this."
+     "text": "Shadrach, Meshach and Abednego answered King Nebuchadnezzar, “We do not need to give you a defense over this matter."
     },
     {
      "v": 17,
-     "text": "If we are thrown in,{e} our God, whom we serve, is able to save us from the blazing furnace, and He will save us from your power, Your Majesty."
+     "text": "If it comes to that, the God we serve is able to rescue us from the blazing furnace, and he will rescue us from your hand, Your Majesty.{d}"
     },
     {
      "v": 18,
-     "text": "Even if He does not, Your Majesty, understand this: we will never serve your gods, and the gold statue you set up will never get our worship.”"
+     "text": "But even if not, understand this, Your Majesty: we will not serve your gods or worship the gold statue you set up.”"
     },
     {
      "v": 19,
-     "text": "Nebuchadnezzar was boiling with fury at the three men, and his face twisted in anger. He gave an order to make the furnace seven times hotter than normal."
+     "text": "Nebuchadnezzar was filled with rage, and his expression changed toward Shadrach, Meshach and Abednego. He ordered the furnace heated seven times hotter than usual."
     },
     {
      "v": 20,
-     "text": "Some of the strongest soldiers in his army were told to tie the three men up and throw them in."
+     "text": "He ordered some of the strongest men in his army to bind Shadrach, Meshach and Abednego and throw them into the blazing furnace."
     },
     {
      "v": 21,
-     "text": "So the men were tied up in their robes, trousers, turbans, and other clothes,{f} and they were thrown into the blazing furnace."
+     "text": "So they bound the three in their robes, tunics, head coverings and other clothes and threw them into the blazing furnace.{e}"
     },
     {
      "v": 22,
-     "text": "The king’s order was so strict, and the furnace was so hot, that the flames killed the soldiers who carried the three men."
+     "text": "Because the king’s command was so urgent and the furnace so intensely hot, the flames killed the men who carried Shadrach, Meshach and Abednego up to it."
     },
     {
      "v": 23,
-     "text": "Shadrach, Meshach, and Abednego dropped, tied up, into the blazing furnace.{g}"
+     "text": "The three men, Shadrach, Meshach and Abednego, fell into the blazing furnace still bound."
     },
     {
      "v": 24,
-     "text": "Then King Nebuchadnezzar leaped up in shock. He asked his advisers, “We tied up three men and threw them into the fire, did we not?” “Yes, Your Majesty,” they replied."
+     "text": "Then King Nebuchadnezzar leaped to his feet in alarm and asked his advisers, “Didn’t we throw three men into the fire, tied up?” They answered, “Yes, Your Majesty.”"
     },
     {
      "v": 25,
-     "text": "He said, “But look! Four men are walking about in the fire. They are untied, and nothing is hurting them. The fourth looks like a son of the gods!”{h}"
+     "text": "He said, “Look! I see four men walking loose in the fire, and they are not hurt. The fourth looks like a son of the gods.”{f}"
     },
     {
      "v": 26,
-     "text": "Then Nebuchadnezzar moved close to the furnace door and called out, “Servants of the Most High God, Shadrach, Meshach, and Abednego, come out and come here!” And out of the fire they came."
+     "text": "Nebuchadnezzar went to the opening of the blazing furnace and called out, “Shadrach, Meshach and Abednego, servants of the Most High God, come out! Come here!” They came out of the fire."
     },
     {
      "v": 27,
-     "text": "The rulers, chiefs, governors, and royal advisers crowded around and examined the three men. The fire had done nothing to their bodies. Their hair was not even singed. Their robes looked the same as before, and no smell of smoke clung to them."
+     "text": "The satraps, prefects, governors and royal advisers crowded around and saw that the fire had not harmed the men’s bodies. Not a hair on their heads was singed, their robes were unchanged and there was no smell of fire on them."
     },
     {
      "v": 28,
-     "text": "Nebuchadnezzar said, “Blessed be the God of Shadrach, Meshach, and Abednego! His angel came and rescued His servants. They put their trust in Him. They defied the king’s command and offered their lives, refusing to serve or worship any god but their own."
+     "text": "Nebuchadnezzar said, “Blessed be the God of Shadrach, Meshach and Abednego, who sent his messenger and rescued his servants. They trusted him, defied the king’s command and risked their own bodies rather than serve or worship any god but their own.{g}"
     },
     {
      "v": 29,
-     "text": "So here is my law. Anyone from any people, nation, or language who says a word against the God of Shadrach, Meshach, and Abednego will be cut in pieces, and his house will become a heap of rubble. No other god is able to rescue people this way.”"
+     "text": "So I issue a decree: anyone of any people, nation or language who speaks against the God of Shadrach, Meshach and Abednego will be executed and his house turned into ruins, because no other god can rescue like this.”"
     },
     {
      "v": 30,
-     "text": "After that, the king raised the three men to higher positions in the province of Babylon."
+     "text": "Then the king advanced Shadrach, Meshach and Abednego in the province of Babylon."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "3:1",
-     "text": "Aramaic: “sixty cubits high and six cubits wide” (about 27 meters by 2.7 meters). A tall and narrow shape like this may be a stone pillar or an obelisk with a statue on top."
+     "ref": "3:2",
+     "text": "The list preserves seven titles and all provincial officials, though the exact rank of several loanwords is uncertain; verse 3 repeats the list."
     },
     {
      "m": "b",
-     "ref": "3:2",
-     "text": "Several of these titles come from Persian, and what some of the officials did is not certain."
+     "ref": "3:5",
+     "text": "Several instrument identifications are uncertain. Trigon denotes a stringed instrument; symphonia is left as a source term rather than assuming a specific instrument."
     },
     {
      "m": "c",
-     "ref": "3:5",
-     "text": "The names of some of these instruments are not certain. Three of the names come from Greek words: qitharos, “lyre”; pesanterin, “harp”; and sumponyah, “bagpipe” or another instrument."
+     "ref": "3:7",
+     "text": "The WLC list here omits the symphonia named in verses 5, 10 and 15. The shorter list is retained."
     },
     {
      "m": "d",
-     "ref": "3:8",
-     "text": "Aramaic: “ate the pieces of the Jews.” This is a way of saying they spoke evil against them."
+     "ref": "3:17",
+     "text": "The opening Aramaic can be construed as if it is so or if our God is able; the next verse states that refusal does not depend on deliverance."
     },
     {
      "m": "e",
-     "ref": "3:17",
-     "text": "Or “If our God whom we serve is able to save us, He will save us.” The Aramaic can be read either way."
+     "ref": "3:21",
+     "text": "The source lists several garments whose exact forms are uncertain. It does not say their garments were removed."
     },
     {
      "m": "f",
-     "ref": "3:21",
-     "text": "The exact meaning of these words for clothing is uncertain."
+     "ref": "3:25",
+     "text": "The king’s Aramaic description is son of gods; it is not a definite identification. In verse 28 he calls the rescuer God’s messenger."
     },
     {
      "m": "g",
-     "ref": "3:23",
-     "text": "At this point the Greek versions add 68 verses that are not in the Hebrew and Aramaic text. They include the Prayer of Azariah and the Song of the Three Young Men."
-    },
-    {
-     "m": "h",
-     "ref": "3:25",
-     "text": "Or “a divine being.” In Aramaic, “son of the gods” means a being of the divine kind. Verse 28 calls him an angel."
+     "ref": "3:28",
+     "text": "Aramaic says they gave up their bodies, expressing their willingness to face the threatened punishment rather than worship another god."
     }
    ],
    "subheads": {
@@ -596,183 +587,203 @@
    "verses": [
     {
      "v": 1,
-     "text": "King Nebuchadnezzar sends this letter to all peoples, nations, and languages everywhere on earth:{a} May you have much peace!"
+     "text": "From King Nebuchadnezzar to all peoples, nations and languages living throughout the earth: May your peace increase.{a}"
     },
     {
      "v": 2,
-     "text": "The Most High God has worked signs and wonders for me, and I am pleased to report them."
+     "text": "I am glad to tell you about the signs and wonders the Most High God has done for me."
     },
     {
      "v": 3,
-     "text": "How great His signs are!\nHow powerful His wonders!\nHis kingdom will never end,\nand His rule lasts from one age to the next."
+     "text": "How great are his signs!\nHow mighty are his wonders!\nHis kingdom lasts forever,\nand his rule endures from generation to generation."
     },
     {
      "v": 4,
-     "text": "I, Nebuchadnezzar, was at home in my palace, relaxed and doing well."
+     "text": "I, Nebuchadnezzar, was at ease in my home and prospering in my palace."
     },
     {
      "v": 5,
-     "text": "One night a dream terrified me. As I lay on my bed, the pictures in my head filled me with fear."
+     "text": "Then I had a dream that frightened me. The thoughts that came as I lay in bed and the visions in my mind terrified me."
     },
     {
      "v": 6,
-     "text": "So I gave an order that all of Babylon’s wise men be brought to me to explain the dream."
+     "text": "So I issued an order to bring all the wise men of Babylon before me, so they could tell me what the dream meant."
     },
     {
      "v": 7,
-     "text": "The magicians, sorcerers, Chaldeans, and stargazers all came. I described my dream to them, but none could give its meaning."
+     "text": "The ritual specialists, enchanters, Chaldeans and diviners came in. I told them the dream, but they did not make its meaning known to me."
     },
     {
      "v": 8,
-     "text": "At last Daniel came in. His name is Belteshazzar, after my own god,{b} and the spirit of the holy gods is in him. To him I described my dream:"
+     "text": "At last Daniel came before me. He is called Belteshazzar after the name of my god, and the spirit of the holy gods is in him. I told him the dream:{b}"
     },
     {
      "v": 9,
-     "text": "“Belteshazzar, chief of the magicians, I am sure the spirit of the holy gods lives in you and that no secret is too hard for you. Listen to my dream and give me its meaning."
+     "text": "“Belteshazzar, chief of the ritual specialists, I know the spirit of the holy gods is in you and no mystery is too difficult for you. These are the visions I saw in my dream. Tell me what they mean.{c}"
     },
     {
      "v": 10,
-     "text": "Lying on my bed, I saw this in my mind:\nIn the middle of the earth there was a tree.\nIt rose very high."
+     "text": "As I lay in bed, I saw this vision: a tree stood in the middle of the earth, and it was very tall."
     },
     {
      "v": 11,
-     "text": "That tree kept growing, large and strong.\nIts top reached the sky,\nand people at the far corners of the earth could see it."
+     "text": "The tree grew and became strong. Its top reached the sky, and it could be seen to the ends of the earth."
     },
     {
      "v": 12,
-     "text": "Its leaves were lovely, and it was loaded with fruit,\nenough food for all.\nWild animals rested in its shade.\nBirds made their nests in its limbs,\nand every living thing was fed from it."
+     "text": "Its leaves were beautiful, its fruit abundant, and it had food for everyone. The wild animals found shade beneath it, birds nested in its branches, and all living creatures fed from it."
     },
     {
      "v": 13,
-     "text": "“As I lay on my bed, still watching the pictures in my mind, a watcher came down from heaven. He was a holy one.{c}"
+     "text": "As I watched the visions in my mind while lying in bed, a watcher, a holy one, came down from heaven.{d}"
     },
     {
      "v": 14,
-     "text": "He cried out in a loud voice:\n‘Chop the tree down and cut its limbs off!\nShake off the leaves and scatter the fruit!\nMake the animals flee from beneath it\nand the birds leave its branches."
+     "text": "He called out in a loud voice, ‘Cut down the tree and lop off its branches. Strip away its leaves and scatter its fruit. Let the animals flee from beneath it and the birds from its branches."
     },
     {
      "v": 15,
-     "text": "But the stump with its roots must stay in the earth.\nPut a band of iron and bronze around it,\namong the grass of the field.\nLet him be drenched by the dew of heaven,\nand let him share the plants of the ground with the animals."
+     "text": "But leave the stump with its roots in the ground, bound with iron and bronze, in the grass of the field. Let him be soaked with the dew of heaven and share the grass of the earth with the animals.{e}"
     },
     {
      "v": 16,
-     "text": "Take away his human mind\nand give him the mind of an animal,\nuntil seven times{d} go by for him."
+     "text": "Let his human mind be changed and an animal’s mind be given to him. Let seven periods pass over him.{f}"
     },
     {
      "v": 17,
-     "text": "The watchers have declared this verdict.\nThe holy ones have decided it,\nso that every living person will learn\nthat the Most High is ruler of human kingdoms.\nHe hands them to whomever He chooses,\neven the humblest of people.’"
+     "text": "This decision is by decree of the watchers, this ruling by the word of the holy ones, so that the living will know that the Most High rules over human kingdoms. He gives power to whomever he wishes and sets even the lowliest of people over them.’"
     },
     {
      "v": 18,
-     "text": "“That is the dream I, King Nebuchadnezzar, saw. Now you, Belteshazzar, must give its meaning. Not one of the wise men of my kingdom can do it. You alone can, since the spirit of the holy gods is in you.”"
+     "text": "I, King Nebuchadnezzar, saw this dream. Now you, Belteshazzar, tell me what it means, because none of the wise men in my kingdom can explain it to me. But you can, because the spirit of the holy gods is in you.”"
     },
     {
      "v": 19,
-     "text": "Daniel, who was also called Belteshazzar, was shocked and silent for a moment. His own thoughts frightened him. The king said, “Belteshazzar, do not let the dream or its meaning scare you.” Belteshazzar replied, “My lord, I wish this dream were about your haters, and its meaning were for your enemies!"
+     "text": "Then Daniel, whose name was Belteshazzar, was stunned for a while, and his thoughts frightened him. The king said, “Belteshazzar, do not let the dream or its meaning frighten you.” Belteshazzar replied, “My lord, if only the dream were about those who hate you and its meaning were for your enemies!"
     },
     {
      "v": 20,
-     "text": "The tree you saw was large and strong. Its top touched the sky, and everyone on earth could see it."
+     "text": "The tree you saw grow strong, its top reaching the sky and visible to the whole earth,"
     },
     {
      "v": 21,
-     "text": "It had lovely leaves and a great deal of fruit, food for everyone. Animals of the field lived in its shade, and birds of the sky nested in its limbs."
+     "text": "with beautiful leaves and abundant fruit, with food for everyone, under which wild animals lived and in whose branches birds settled,"
     },
     {
      "v": 22,
-     "text": "Your Majesty, you are that tree! You have grown large and strong. Your greatness has grown up to the sky, and your rule reaches to the far ends of the earth."
+     "text": "that tree is you, O king. You have grown great and strong. Your greatness has reached heaven, and your rule extends to the end of the earth."
     },
     {
      "v": 23,
-     "text": "You saw a holy watcher coming down from heaven with this order: ‘Cut down the tree and destroy it. Leave only the stump with its roots in the earth, bound by a band of iron and bronze, among the grass of the field. Let the dew of heaven drench him, and let him share the animals’ food until seven times pass over him.’"
+     "text": "The king saw a watcher, a holy one, come down from heaven and say, ‘Cut down the tree and destroy it. But leave the stump with its roots in the ground, bound with iron and bronze, in the grass of the field. Let him be soaked with the dew of heaven and share the life of the wild animals until seven periods have passed over him.’"
     },
     {
      "v": 24,
-     "text": "Your Majesty, this is the meaning. The Most High has decided this, and it concerns you, my lord the king."
+     "text": "This is the meaning, O king. It is the decree of the Most High that has come upon my lord the king:"
     },
     {
      "v": 25,
-     "text": "You will be chased away from people. You will live among wild animals, eat grass as oxen do, and be soaked by the dew of heaven. Seven times will go by while this happens to you. After that, you will admit that the Most High is ruler over the kingdoms of people and hands them to anyone He chooses."
+     "text": "You will be driven away from other people and live with the wild animals. You will be made to eat grass like cattle and be soaked with the dew of heaven. Seven periods will pass over you, until you know that the Most High rules over human kingdoms and gives power to whomever he wishes."
     },
     {
      "v": 26,
-     "text": "The order to leave the stump and roots means your kingdom will be yours again, once you admit that Heaven{e} is the ruler."
+     "text": "They ordered the stump and roots of the tree to be left. That means your kingdom will remain yours once you recognize that heaven rules.{g}"
     },
     {
      "v": 27,
-     "text": "So, Your Majesty, I beg you to listen to my advice. Turn from your sins and do what is right. Turn from your evil and show kindness to the poor. Perhaps then your good fortune will last.”"
+     "text": "So, O king, I hope you will take my advice. Break with your sins by doing what is right, and with your wrongs by showing mercy to those who suffer. Perhaps your time of peace will be extended.”{h}"
     },
     {
      "v": 28,
-     "text": "All this happened to King Nebuchadnezzar."
+     "text": "All of this happened to King Nebuchadnezzar."
     },
     {
      "v": 29,
-     "text": "A year later, the king was strolling on the roof of his palace in Babylon."
+     "text": "At the end of twelve months, he was walking on the royal palace in Babylon.{i}"
     },
     {
      "v": 30,
-     "text": "Looking over the city, he said, “Look at the great Babylon I have built! It is my royal city, made by my own mighty power to show my splendor.”"
+     "text": "The king spoke: “Isn’t this the great Babylon I built as my royal seat, by my mighty power and for the glory of my splendor?”"
     },
     {
      "v": 31,
-     "text": "He was still speaking when a voice came from heaven: “King Nebuchadnezzar, hear this: your kingdom is gone from you!"
+     "text": "The words were still in his mouth when a voice came down from heaven: “This is the word for you, King Nebuchadnezzar: your kingdom has been taken away from you."
     },
     {
      "v": 32,
-     "text": "People will chase you away. You will live among wild animals and eat grass as oxen do. Seven times will pass over you. After that, you will admit that the Most High is ruler over the kingdoms of people and hands them to anyone He chooses.”"
+     "text": "You will be driven away from other people and live with the wild animals. You will be made to eat grass like cattle. Seven periods will pass over you, until you know that the Most High rules over human kingdoms and gives power to whomever he wishes.”"
     },
     {
      "v": 33,
-     "text": "In that same moment the words about Nebuchadnezzar came true. People chased him away. He ate grass as oxen do, and the dew of heaven drenched his body. His hair grew like eagle feathers, and his nails turned into claws like a bird’s.{f}"
+     "text": "At that very moment the word was fulfilled concerning Nebuchadnezzar. He was driven away from other people, ate grass like cattle, and his body was soaked with the dew of heaven. His hair grew like eagles’ feathers and his nails like birds’ claws.{j}"
     },
     {
      "v": 34,
-     "text": "When the time was over, I, Nebuchadnezzar, lifted my eyes toward heaven, and my mind was clear again. I blessed the Most High. I gave praise and honor to the One who lives forever:\nHis rule never ends,\nand His kingdom goes on from age to age."
+     "text": "At the end of those days, I, Nebuchadnezzar, looked up to heaven, and my understanding returned to me. I blessed the Most High and praised and honored the one who lives forever:\nHis rule lasts forever,\nand his kingdom endures from generation to generation."
     },
     {
      "v": 35,
-     "text": "All who live on earth\ncount for nothing before Him.\nHe acts as He wishes\namong the armies of heaven\nand the people of earth.\nNobody can stop Him\nor ask Him, “What are You doing?”"
+     "text": "All who live on earth are counted as nothing.\nHe does as he wishes among the armies of heaven\nand among those who live on earth.\nNo one can hold back his hand\nor ask him, “What have you done?”"
     },
     {
      "v": 36,
-     "text": "At that time my mind was clear again. For the sake of my kingdom, my honor and splendor came back to me. My advisers and nobles searched for me. I took my throne again, and I was made even more powerful than I had been."
+     "text": "At that time my understanding returned to me. My majesty and splendor came back, restoring the honor of my kingdom. My advisers and nobles sought me out, my kingship was restored, and I became greater than before."
     },
     {
      "v": 37,
-     "text": "Now I, Nebuchadnezzar, praise the King of heaven. I honor Him and give Him glory. He is right in all He does, and fair in all His ways. He can humble anyone who lives in pride."
+     "text": "Now I, Nebuchadnezzar, praise, exalt and honor the King of heaven. All his works are true, and his ways are just. He can bring down those who walk in pride."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "4:1",
-     "text": "In the Aramaic text, verses 1 to 3 are 3:31 to 33, and verses 4 to 37 are 4:1 to 34. The Old Greek of this chapter is quite different from the Aramaic."
+     "text": "The Aramaic proclamation begins with WLC 3:31–33, which map to reader 4:1–3; WLC 4:1–34 continue at reader 4:4–37."
     },
     {
      "m": "b",
      "ref": "4:8",
-     "text": "That is, Bel (Marduk), the chief god of Babylon. The king links the name Belteshazzar to Bel because the names sound alike."
+     "text": "Spirit of the holy gods follows the plural wording in the king’s speech. Belteshazzar is Daniel’s court name, distinct from Belshazzar."
     },
     {
      "m": "c",
-     "ref": "4:13",
-     "text": "Aramaic: ir, “one who stays awake.” It is a heavenly being who keeps watch. The word is used only in this chapter in the Bible."
+     "ref": "4:9",
+     "text": "The wording about the dream visions is compressed. The rendering keeps the introduction to the vision and the request for its meaning."
     },
     {
      "m": "d",
-     "ref": "4:16",
-     "text": "This was probably seven years, as the Old Greek says. The word means “periods of time.”"
+     "ref": "4:13",
+     "text": "Watcher is the Aramaic designation; a holy one describes the same figure. Verse 17 uses both in the plural."
     },
     {
      "m": "e",
-     "ref": "4:26",
-     "text": "This is the only place in the Old Testament where “Heaven” stands for God. This use became common in later Jewish writing."
+     "ref": "4:15",
+     "text": "The imagery shifts from the stump and roots to a masculine figure who shares conditions with animals. The text does not specify the binding’s exact placement or function."
     },
     {
      "m": "f",
+     "ref": "4:16",
+     "text": "The Aramaic time word does not name a unit. Periods, not necessarily years, is also used in verses 23, 25 and 32."
+    },
+    {
+     "m": "g",
+     "ref": "4:26",
+     "text": "The Aramaic says heaven rules, distinct from the explicit Most High in the preceding verse."
+    },
+    {
+     "m": "h",
+     "ref": "4:27",
+     "text": "The verb may mean break off or redeem. The last clause is conditional, not a promise of continued peace."
+    },
+    {
+     "m": "i",
+     "ref": "4:29",
+     "text": "Aramaic says on or over the palace. A roof is often inferred but is not named."
+    },
+    {
+     "m": "j",
      "ref": "4:33",
-     "text": "No Babylonian record tells of this illness of Nebuchadnezzar. A broken Aramaic text found at Qumran, called the Prayer of Nabonidus, tells of a Babylonian king who was sick for seven years."
+     "text": "The hair and nail comparisons name eagles and birds. Feathers and claws make the comparisons explicit without proposing a diagnosis."
     }
    ],
    "subheads": {
@@ -797,164 +808,179 @@
    "verses": [
     {
      "v": 1,
-     "text": "King Belshazzar{a} gave a huge banquet for a thousand of his nobles, and he drank wine with them all."
+     "text": "King Belshazzar threw a great banquet for a thousand of his nobles and drank wine in front of them."
     },
     {
      "v": 2,
-     "text": "Belshazzar was tasting his wine when he gave an order. Bring the gold and silver cups, he said, that Nebuchadnezzar his father took out of the Jerusalem temple! He wanted the king, his nobles, his wives, and the women of his palace{b} to drink from them."
+     "text": "Under the influence of the wine, Belshazzar ordered the gold and silver vessels brought in, the ones his father Nebuchadnezzar had taken from the temple in Jerusalem. The king, his nobles, his wives and his concubines were to drink from them.{a}"
     },
     {
      "v": 3,
-     "text": "So the gold cups from God’s temple in Jerusalem were brought in. The king, his nobles, his wives, and the women of his palace drank from them."
+     "text": "So they brought in the gold vessels taken from the temple, God’s house in Jerusalem, and the king, his nobles, his wives and his concubines drank from them."
     },
     {
      "v": 4,
-     "text": "Wine in hand, they sang praises to idols. These gods were made of gold, silver, bronze, iron, wood, and stone."
+     "text": "They drank wine and praised the gods of gold and silver, bronze and iron, wood and stone."
     },
     {
      "v": 5,
-     "text": "All at once, some fingers that looked like a man’s hand came out and began to write. They wrote on the white plaster of the palace wall, near the lamp stand. The king stared at the moving hand."
+     "text": "Just then the fingers of a human hand appeared and wrote on the palace wall’s plaster, across from the lampstand. The king watched the part of the hand that was writing.{b}"
     },
     {
      "v": 6,
-     "text": "His face turned pale, and fear filled his mind. His legs went weak, and his knees shook against each other."
+     "text": "The king’s face changed. His thoughts terrified him, his legs gave way and his knees knocked together."
     },
     {
      "v": 7,
-     "text": "Calling out loudly, the king ordered the sorcerers, Chaldeans, and stargazers to come. To these Babylonian wise men he said, “Read this writing and explain it to me, and you will wear purple, get a gold chain for your neck, and rule as number three in the kingdom.”{c}"
+     "text": "He shouted for the enchanters, Chaldeans and diviners to be brought in. He told the wise men of Babylon, “Whoever reads this writing and tells me what it means will be dressed in purple and wear a gold chain around his neck. He will rule as third in the kingdom.”{c}"
     },
     {
      "v": 8,
-     "text": "One by one the king’s wise men came in. None of them was able to read the words, and none could explain them to him."
+     "text": "All the king’s wise men came in, but they could not read the writing or tell the king what it meant."
     },
     {
      "v": 9,
-     "text": "King Belshazzar grew even more frightened, and his face went pale. His nobles were confused."
+     "text": "King Belshazzar grew much more alarmed. His face changed, and his nobles were bewildered."
     },
     {
      "v": 10,
-     "text": "Hearing the king and his nobles, the queen{d} walked into the banquet hall. “May you live forever, O king!” she said. “Do not be afraid in your thoughts, and let your face keep its color."
+     "text": "When the queen heard what the king and his nobles were saying, she entered the banquet hall. “May the king live forever!” she said. “Do not let your thoughts frighten you or let your face change.{d}"
     },
     {
      "v": 11,
-     "text": "Your kingdom has a man with the spirit of the holy gods. When your father ruled, this man showed light, understanding, and wisdom like that of the gods. Your father, King Nebuchadnezzar, put him over all the magicians, sorcerers, Chaldeans, and stargazers. Yes, the king your father did that,"
+     "text": "There is a man in your kingdom with the spirit of the holy gods in him. In your father’s days he was found to have clarity, insight and wisdom like the wisdom of the gods. Your father King Nebuchadnezzar put him in charge of the ritual specialists, enchanters, Chaldeans and diviners. Yes, your father the king did that.{e}"
     },
     {
      "v": 12,
-     "text": "for Daniel, whom the king renamed Belteshazzar, had an excellent spirit. He knew how to explain dreams, solve riddles, and untie hard problems.{e} Send for Daniel, and he will give the meaning.”"
+     "text": "Daniel, the man the king named Belteshazzar, was found to have an exceptional spirit, knowledge and insight, able to interpret dreams, explain riddles and untie knots. Send for Daniel now, and he will tell you what it means.”{f}"
     },
     {
      "v": 13,
-     "text": "They brought Daniel to the king, who asked him, “Are you the Daniel who was among the captives from Judah, the ones my father the king took away?"
+     "text": "Daniel was brought before the king. The king said to him, “Are you Daniel, one of the Judean exiles whom my father the king brought here from Judah?"
     },
     {
      "v": 14,
-     "text": "I have heard that the spirit of the gods is in you, and that you have light, understanding, and remarkable wisdom."
+     "text": "I have heard that a spirit of gods is in you, and that clarity, insight and remarkable wisdom have been found in you."
     },
     {
      "v": 15,
-     "text": "Wise men and sorcerers stood here a moment ago. I wanted them to read this writing and give me its meaning, but they failed."
+     "text": "The wise men and enchanters have just been brought before me to read this writing and tell me what it means, but they could not explain the matter."
     },
     {
      "v": 16,
-     "text": "People say you can give meanings and untie hard problems. So read the writing and explain it to me. Then you will be dressed in purple, with a gold chain on your neck, and you will rule as number three in the kingdom.”"
+     "text": "I have heard that you can give interpretations and untie knots. If you can read the writing now and tell me what it means, you will wear purple and a gold chain around your neck and rule as third in the kingdom.”"
     },
     {
      "v": 17,
-     "text": "Daniel replied to the king, “You may keep your gifts. Give your rewards to another man. Still, I will read the writing for the king and explain it."
+     "text": "Daniel answered the king, “Keep your gifts for yourself and give your rewards to someone else. Even so, I will read the writing to the king and tell him what it means."
     },
     {
      "v": 18,
-     "text": "Your Majesty, the Most High God gave your father Nebuchadnezzar a kingdom, greatness, glory, and honor."
+     "text": "Your Majesty, the Most High God gave Nebuchadnezzar your father a kingdom, greatness, honor and splendor."
     },
     {
      "v": 19,
-     "text": "Because God made him great, all peoples and languages shook with fear before him. Whoever he wished, he put to death. Whoever he wished, he let live. He promoted some people and brought others low, just as he pleased."
+     "text": "Because of the greatness God gave him, people of every nation and language trembled in fear before him. He killed whomever he wished and kept alive whomever he wished. He raised up whomever he wished and brought low whomever he wished.{g}"
     },
     {
      "v": 20,
-     "text": "But his heart became proud and hard, and he acted with arrogance. Then he lost his royal throne, and his glory was taken from him."
+     "text": "But when his heart grew proud and his spirit hardened in arrogance, he was brought down from his royal throne, and his honor was taken away."
     },
     {
      "v": 21,
-     "text": "People drove him away. His mind turned into the mind of an animal, and he lived among wild donkeys. Like an ox, he ate grass, and the dew of heaven drenched his body. At last he admitted that the Most High God rules the kingdoms of people and sets over them anyone He chooses."
+     "text": "He was driven from human society, and his mind became like an animal’s. He lived among wild donkeys, ate grass like oxen, and his body was wet with the dew of the sky. This lasted until he learned that the Most High God rules over human kingdoms and appoints whomever he chooses over them."
     },
     {
      "v": 22,
-     "text": "But you, Belshazzar, his son, did not make your heart humble, even though you knew all this."
+     "text": "And you, his son Belshazzar, have not humbled your heart, though you knew all this."
     },
     {
      "v": 23,
-     "text": "You made yourself great in the face of the Lord of heaven. His temple cups were carried in for you. With them you, your nobles, your wives, and the women of your palace drank wine. You gave praise to idols, to silver and gold ones, to bronze and iron ones, to wooden and stone ones. They see nothing, hear nothing, and know nothing. Yet God holds your breath in His hand and rules every path you walk, and you gave Him no honor."
+     "text": "Instead, you set yourself above the Lord of heaven. His temple’s vessels were brought before you, and you, your nobles, your wives and your concubines drank wine from them. You praised the gods of silver and gold, bronze and iron, wood and stone, which cannot see or hear or know. But you did not honor the God who holds your breath in his hand and to whom all your ways belong."
     },
     {
      "v": 24,
-     "text": "So God sent out that hand, and it wrote these words."
+     "text": "That is why the hand was sent from his presence, and this writing was inscribed."
     },
     {
      "v": 25,
-     "text": "Here are the words that were written: MENE, MENE, TEKEL, and PARSIN.{f}"
+     "text": "This is the writing that was inscribed: MENE, MENE, TEKEL, UPHARSIN.{h}"
     },
     {
      "v": 26,
-     "text": "Now hear what they mean. MENE: God has counted the days of your kingdom and ended them."
+     "text": "This is what it means. MENE: God has numbered your reign and brought it to its end."
     },
     {
      "v": 27,
-     "text": "TEKEL means that you have been weighed on the scales and found too light."
+     "text": "TEKEL: You have been weighed on scales and found short."
     },
     {
      "v": 28,
-     "text": "PERES means that your kingdom is split up and given to the Medes and Persians.”"
+     "text": "PERES: Your kingdom has been divided and given to the Medes and Persians.”{i}"
     },
     {
      "v": 29,
-     "text": "Then Belshazzar gave an order, and Daniel was dressed in purple and given a gold chain for his neck. A message was announced that he was now the third ruler in the kingdom."
+     "text": "Then Belshazzar gave the order, and Daniel was clothed in purple, a gold chain was put around his neck, and it was proclaimed that he would rule as third in the kingdom."
     },
     {
      "v": 30,
-     "text": "Belshazzar, king of the Chaldeans, was killed that same night."
+     "text": "That very night Belshazzar, the Chaldean king, was killed."
     },
     {
      "v": 31,
-     "text": "Darius the Mede then received the kingdom. He was about sixty-two years old.{g}"
+     "text": "Darius the Mede received the kingdom at about sixty-two years of age.{j}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "5:1",
-     "text": "Belshazzar is the Babylonian name Bel-sharra-utsur, “Bel, protect the king.” He was the son of Nabonidus, the last king of Babylon. Belshazzar ruled in Babylon while his father was away in Arabia for many years. Nebuchadnezzar is called his “father” in the way Hebrew calls an earlier ruler a father."
+     "ref": "5:2",
+     "text": "The Aramaic says father, and in verse 22 son. Those are also broader dynastic terms. The text does not further define the relationship."
     },
     {
      "m": "b",
-     "ref": "5:2",
-     "text": "Aramaic: “his wives and his concubines.” A concubine was a woman who lived in the king’s house as a secondary wife."
+     "ref": "5:5",
+     "text": "The Aramaic names the palm or visible part of a hand. No whole person is described."
     },
     {
      "m": "c",
      "ref": "5:7",
-     "text": "That is, third after Nabonidus and Belshazzar. Or “as one of three rulers” (see 6:2)."
+     "text": "The designation third is explicit; whether this is third rank or a third share in rule is not stated."
     },
     {
      "m": "d",
      "ref": "5:10",
-     "text": "This was probably the queen mother, because the king’s wives were already at the feast (verses 2 and 3)."
+     "text": "The Aramaic calls her the queen without saying she is the king’s mother, wife, or another royal woman."
     },
     {
      "m": "e",
-     "ref": "5:12",
-     "text": "Aramaic: “loosen knots.” It may also hint at undoing spells. The same words are used in verse 16."
+     "ref": "5:11",
+     "text": "The plural phrase echoes Nebuchadnezzar’s words in 4:8–9. In 5:14 the king says spirit of gods, without holy."
     },
     {
      "m": "f",
-     "ref": "5:25",
-     "text": "These words are Aramaic names of weights or money: the mina (about 1¼ pounds or 570 grams), the shekel (about 0.4 ounce or 11.5 grams), and half-minas (peres, plural parsin). Daniel reads them as verbs: mene, “counted”; tekel, “weighed”; peres, “divided.” Peres also sounds like “Persians.”"
+     "ref": "5:12",
+     "text": "Untying knots is a figure for solving difficult problems. Daniel’s court name Belteshazzar is distinct from King Belshazzar."
     },
     {
      "m": "g",
+     "ref": "5:19",
+     "text": "The verb for keeping alive contrasts with killing. The second pair likewise contrasts raising people up with bringing them low."
+    },
+    {
+     "m": "h",
+     "ref": "5:25",
+     "text": "The four Aramaic words are kept in sequence, including the repetition and the conjunction attached to the final plural upharsin."
+    },
+    {
+     "m": "i",
+     "ref": "5:28",
+     "text": "Peres is the singular form related to pharsin. Daniel links it to divided and to Persia by sound; the two named recipients are Medes and Persians."
+    },
+    {
+     "m": "j",
      "ref": "5:31",
-     "text": "This verse is 6:1 in the Aramaic text. Darius the Mede is not known from writings outside the Bible. Some identify him with Gubaru (Gobryas), the governor of Babylon under Cyrus, or with Cyrus himself."
+     "text": "This line is WLC 6:1. The reader numbering places it at 5:31, following the source’s English-numbering note."
     }
    ],
    "subheads": {
@@ -978,35 +1004,35 @@
    "verses": [
     {
      "v": 1,
-     "text": "Darius chose to appoint one hundred twenty governors{a} to rule across the whole kingdom."
+     "text": "Darius decided to appoint one hundred twenty satraps throughout his kingdom.{a}"
     },
     {
      "v": 2,
-     "text": "Over them he placed three administrators, and Daniel was one of the three. The governors reported to these men so that the king would not lose anything."
+     "text": "Over them he set three administrators, one of whom was Daniel. The satraps were to give them an account so the king would not suffer loss."
     },
     {
      "v": 3,
-     "text": "Because Daniel had an excellent spirit, he soon did better work than the other administrators and governors. So the king was planning to give him charge over everything in the kingdom."
+     "text": "Daniel stood out above the other administrators and the satraps because he had an exceptional spirit. The king considered putting him over the entire kingdom."
     },
     {
      "v": 4,
-     "text": "Then the administrators and governors searched for a reason to accuse Daniel about how he ran the kingdom. But they found nothing. Daniel could be trusted, and they could not find a single mistake or fault in him."
+     "text": "The administrators and satraps looked for grounds to accuse Daniel in the way he conducted the kingdom’s affairs. They found no grounds for a charge and no corruption. He was trustworthy, and they could uncover neither negligence nor corruption in him."
     },
     {
      "v": 5,
-     "text": "So the men said, “We will never find a charge against this Daniel. The only chance is something about the law of his God.”"
+     "text": "So they said, “We will find no charge against this Daniel unless we find something against him in the law of his God.”"
     },
     {
      "v": 6,
-     "text": "The administrators and governors went to the king in a crowd{b} and said, “King Darius, may you live forever!"
+     "text": "The administrators and satraps went as a group to the king and said, “May King Darius live forever!"
     },
     {
      "v": 7,
-     "text": "All the administrators, officials, governors, advisers, and rulers of the kingdom agree. The king should make a strict order. For thirty days, no one may pray to any god or person but you, O king. Whoever does will be thrown into the lions’ den."
+     "text": "All the royal administrators, prefects, satraps, advisers and governors have agreed that the king should issue and enforce an order: for thirty days, whoever makes any request of any god or person other than you, Your Majesty, must be thrown into the lions’ den.{b}"
     },
     {
      "v": 8,
-     "text": "So now, O king, make the order and sign it in writing. Then it cannot be changed, as the law of the Medes and Persians says, and that law can never be canceled.”"
+     "text": "Now, Your Majesty, put the order in force and sign it so that it cannot be changed, in keeping with the law of the Medes and Persians that cannot be revoked.”"
     },
     {
      "v": 9,
@@ -1014,111 +1040,111 @@
     },
     {
      "v": 10,
-     "text": "Daniel learned that the order was signed, and he went home. His upstairs room had windows facing Jerusalem. Three times each day he knelt down there, prayed, and thanked his God, just as he had always done.{c}"
+     "text": "When Daniel learned that the document had been signed, he went home. The windows of his upstairs room opened toward Jerusalem. Three times a day he knelt, prayed and gave thanks before his God, just as he had done before."
     },
     {
      "v": 11,
-     "text": "The men crowded in and found Daniel asking his God for help and praying."
+     "text": "The men came in as a group and found Daniel praying and pleading for mercy before his God."
     },
     {
      "v": 12,
-     "text": "They went to the king and reminded him of his order. “Did you not sign an order?” they asked. “Anyone who prays to any god or person but you, O king, within thirty days will go into the lions’ den.” The king answered, “Yes. The order stands, since no one can cancel a law of the Medes and Persians.”"
+     "text": "Then they went to the king about his order. “Didn’t you sign an order,” they asked, “that for thirty days whoever asks anything of any god or person other than you, Your Majesty, must be thrown into the lions’ den?” The king answered, “The order stands, in keeping with the law of the Medes and Persians that cannot be revoked.”"
     },
     {
      "v": 13,
-     "text": "Then they told the king, “Daniel is one of the captives from Judah, yet he ignores you, O king, and the order you signed. Three times a day he still prays.”"
+     "text": "Then they told the king, “Daniel, one of the Judean exiles, pays no attention to you, Your Majesty, or to the order you signed. He makes his petition three times a day.”"
     },
     {
      "v": 14,
-     "text": "Hearing this, the king became very troubled. He looked for some way to rescue Daniel and kept trying until sunset."
+     "text": "When the king heard this, he was deeply distressed. He set his mind on rescuing Daniel and worked until sunset to save him."
     },
     {
      "v": 15,
-     "text": "But the men crowded in to the king again. “Know this, O king,” they said, “no order or law that a king makes can be changed, under the law of the Medes and Persians.”"
+     "text": "The men went as a group to the king and said, “Remember, Your Majesty, the law of the Medes and Persians: no order or decree the king issues can be changed.”"
     },
     {
      "v": 16,
-     "text": "At last the king gave the command. Daniel was brought out and dropped into the den of lions. The king told him, “Your God, whom you serve all the time, will rescue you!”"
+     "text": "So the king gave the order, and Daniel was brought and thrown into the lions’ den. The king told Daniel, “May your God, whom you serve continually, rescue you.”{c}"
     },
     {
      "v": 17,
-     "text": "A large stone was rolled over the mouth of the den. The king stamped it with his own ring and the rings of his nobles, so that nothing could change Daniel’s fate."
+     "text": "A stone was brought and placed over the mouth of the den. The king sealed it with his signet and with the signets of his nobles so that nothing concerning Daniel could be changed."
     },
     {
      "v": 18,
-     "text": "Back at the palace, the king ate nothing all night. He would have no entertainment{d} brought in, and sleep would not come."
+     "text": "Then the king went back to his palace. He spent the night fasting, no entertainment was brought before him, and sleep deserted him.{d}"
     },
     {
      "v": 19,
-     "text": "As soon as the sky grew light, the king rose and rushed to the den of lions."
+     "text": "At first light the king got up and hurried to the lions’ den."
     },
     {
      "v": 20,
-     "text": "Coming close, he called out to Daniel in a sad voice. “Daniel, servant of the living God,” he said, “your God, whom you serve all the time, could He rescue you from the lions?”"
+     "text": "As he approached the den, he called out to Daniel in a voice full of anguish, “Daniel, servant of the living God, was your God, whom you serve continually, able to save you from the lions?”"
     },
     {
      "v": 21,
-     "text": "Daniel answered the king, “Live forever, O king!"
+     "text": "Daniel answered the king, “May the king live forever!"
     },
     {
      "v": 22,
-     "text": "God sent His angel, and the angel shut the mouths of the lions. They did not hurt me, because God found me innocent. And I have done nothing wrong to you either, O king.”"
+     "text": "My God sent his messenger and shut the lions’ mouths. They have not hurt me, because I was found innocent before him. And I have done you no wrong, Your Majesty.”"
     },
     {
      "v": 23,
-     "text": "The king was full of joy. He ordered Daniel to be lifted out of the den. When Daniel came up, there was no wound on him anywhere, since he had trusted his God."
+     "text": "The king was overjoyed and ordered Daniel lifted out of the den. When Daniel was lifted out, no injury could be found on him, because he trusted his God."
     },
     {
      "v": 24,
-     "text": "So the king gave a command. The men who had spoken against Daniel{e} were dragged in and thrown to the lions. Their wives and children went in with them. Before they hit the floor of the den, the lions grabbed them and crushed all their bones."
+     "text": "At the king’s command, the men who had accused Daniel were brought and thrown into the lions’ den with their children and wives. Before they reached the bottom, the lions overpowered and killed them.{e}"
     },
     {
      "v": 25,
-     "text": "Then King Darius wrote to all the peoples, nations, and languages everywhere on earth: “May you have great peace!"
+     "text": "Then King Darius wrote to all peoples, nations and languages throughout the earth: “May your peace increase!"
     },
     {
      "v": 26,
-     "text": "This is my order: in every part of my kingdom, people must tremble and fear the God of Daniel.\nHe is the living God,\nand He lasts forever.\nHis kingdom cannot be wiped out,\nand His rule has no end."
+     "text": "I decree that people everywhere under my kingdom’s rule must tremble in awe before the God of Daniel.\nFor he is the living God, and he endures forever.\nHis kingdom will never be destroyed.\nHis rule will last to the end."
     },
     {
      "v": 27,
-     "text": "He saves and rescues people.\nIn heaven and on earth,\nHe works signs and wonders.\nIt was He who rescued Daniel\nfrom the lions’ power.”"
+     "text": "He rescues and saves.\nHe does signs and wonders in heaven and on earth.\nHe rescued Daniel from the power of the lions.”"
     },
     {
      "v": 28,
-     "text": "So Daniel did well while Darius was king, and also while Cyrus the Persian was king.{f}"
+     "text": "Daniel prospered during the reign of Darius and the reign of Cyrus the Persian.{f}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "6:1",
-     "text": "Verses 1 to 28 are 6:2 to 29 in the Aramaic text. The number of regions under the Persian kings changed over time; compare Esther 1:1, which has 127 provinces."
+     "text": "Reader chapter 6 starts at WLC 6:2, through WLC 6:29→reader 6:28. The preceding source verse, 6:1, is reader 5:31 and is not repeated."
     },
     {
      "m": "b",
-     "ref": "6:6",
-     "text": "Or “came by agreement.” The same Aramaic word is used again in verses 11 and 15."
+     "ref": "6:7",
+     "text": "All is the officials’ own claim. The narrative does not say Daniel joined the proposal."
     },
     {
      "m": "c",
-     "ref": "6:10",
-     "text": "For praying toward Jerusalem, compare 1 Kings 8:35, 44, 48. For prayer three times a day, compare Psalm 55:17."
+     "ref": "6:16",
+     "text": "The imperfect can be heard as either a wish or confidence that Daniel’s God will deliver him; the rendering takes it as a wish."
     },
     {
      "m": "d",
      "ref": "6:18",
-     "text": "The meaning of the Aramaic word is unclear. Some think it means musicians, women of the palace, or food."
+     "text": "The rare Aramaic term rendered entertainment is uncertain; it may refer to music, diversions or another customary service at court."
     },
     {
      "m": "e",
      "ref": "6:24",
-     "text": "Aramaic: “had eaten the pieces of Daniel,” meaning they had spoken against him. See the note at 3:8."
+     "text": "The verse ascribes the action and its extension to the families to the king; the source depicts their deaths without approval from the narrator."
     },
     {
      "m": "f",
      "ref": "6:28",
-     "text": "Or “during the rule of Darius, that is, the rule of Cyrus the Persian.” See the note at 5:31."
+     "text": "The Aramaic repeats during the reign. The draft does not identify Darius with Cyrus or supply a chronology beyond the wording."
     }
    ],
    "subheads": {
@@ -1144,162 +1170,157 @@
    "verses": [
     {
      "v": 1,
-     "text": "Belshazzar had been king of Babylon for one year{a} when Daniel dreamed. As he lay in bed, visions filled his mind. He wrote the dream down and gave the main points."
+     "text": "In the first year of Belshazzar king of Babylon, Daniel saw a dream and visions in his mind while lying in bed. Then he wrote down the dream and told its main points."
     },
     {
      "v": 2,
-     "text": "Daniel said: “One night I looked into my vision, and the four winds of heaven were whipping up the great sea.{b}"
+     "text": "Daniel said, “In my vision at night I saw the four winds of heaven churning up the great sea."
     },
     {
      "v": 3,
-     "text": "Four huge beasts rose out of the water, and each one was different."
+     "text": "Four huge beasts came up out of the sea, each unlike the others."
     },
     {
      "v": 4,
-     "text": "A lion with eagle’s wings was the first. I kept looking until those wings were pulled off. Then the beast was lifted up and set on two feet, like a man, and a man’s heart was put in it."
+     "text": "The first was like a lion with an eagle’s wings. As I watched, its wings were pulled off. It was lifted from the earth, made to stand on two feet like a human, and given a human mind."
     },
     {
      "v": 5,
-     "text": "A second beast came next, and it was like a bear. One side of its body was higher than the other. Three ribs stuck out between the teeth in its mouth. A voice said to it, ‘Get up! Eat your fill of meat!’"
+     "text": "There was a second beast, like a bear. It was raised up on one side, and between its teeth were three ribs. It was told, ‘Get up and eat plenty of flesh.’{a}"
     },
     {
      "v": 6,
-     "text": "Then another beast appeared, one that looked like a leopard. Four wings, like those of a bird, grew on its back. It also had four heads. The right to rule was handed to it."
+     "text": "After that I saw another beast like a leopard. It had four wings like a bird’s on its back and four heads, and it was given authority to rule."
     },
     {
      "v": 7,
-     "text": "A fourth beast showed up in the night visions, too. Terror and dread came from it, and it was very strong. With big iron teeth it crushed its prey and swallowed it. Whatever was left, it trampled underfoot. It was not like the beasts before it, and it had ten horns."
+     "text": "After that, in my night visions, I saw a fourth beast, dreadful, terrifying and immensely strong. It had great iron teeth. It devoured and crushed, then trampled what remained. It was unlike all the beasts before it, and it had ten horns."
     },
     {
      "v": 8,
-     "text": "While I was thinking about those horns, a different horn came up among them, a little one. To make room for it, three of the older horns were torn out, roots and all. Like a man’s, this horn had eyes. It also had a mouth that bragged and boasted."
+     "text": "While I was examining the horns, another horn, a small one, came up among them. Three of the earlier horns were pulled up in front of it. This horn had eyes like human eyes and a mouth that spoke boastfully."
     },
     {
      "v": 9,
-     "text": "“I kept watching\nas thrones were put in place.\nThe Ancient of Days{c} sat down on one.\nHe wore clothing white as snow,\nand His hair looked like clean wool.\nHis throne was made of flames,\nand its wheels were blazing fire."
+     "text": "I watched as thrones were set in place\nand the Ancient of Days took his seat.\nHis clothes were white as snow\nand the hair of his head like clean wool.\nHis throne was flames of fire,\nand its wheels were blazing fire."
     },
     {
      "v": 10,
-     "text": "A stream of flames\npoured out from before Him.\nThousands and thousands were serving Him.\nTen thousand times ten thousand were standing in His presence.\nThe court sat to judge,\nand books were opened."
+     "text": "A river of fire streamed out before him.\nA thousand thousands served him,\nand ten thousand times ten thousand stood before him.\nThe court sat in judgment,\nand the books were opened."
     },
     {
      "v": 11,
-     "text": "“I went on watching, because the horn kept saying loud, proud things. Then the beast was killed. Its body was destroyed and thrown into the blazing fire."
+     "text": "I kept watching because of the boastful words the horn was speaking. I watched until the beast was killed, its body destroyed and handed over to the fire."
     },
     {
      "v": 12,
-     "text": "The rest of the beasts had their power to rule taken away, though each was given a little more time to live."
+     "text": "The other beasts lost their rule, but their lives were prolonged for a time and a season."
     },
     {
      "v": 13,
-     "text": "“As the night visions went on,\nI saw a figure\nlike a son of man.{d}\nThe clouds of heaven carried Him along.\nHe walked up to the Ancient of Days,\nand they led Him in before Him."
+     "text": "I kept watching in my visions at night.\nThere, with the clouds of heaven, came one like a human being.\nHe reached the Ancient of Days\nand was brought before him.{b}"
     },
     {
      "v": 14,
-     "text": "Rule, glory, and a kingdom\nwere handed to Him,\nso that all peoples, nations, and languages\nwould serve Him.\nHis rule will last forever\nand never fade.\nNo one will ever\ndestroy His kingdom."
+     "text": "Authority, honor and kingship were given to him,\nso that all peoples, nations and languages would serve him.\nHis authority is everlasting and will not pass away;\nhis kingdom will not be destroyed."
     },
     {
      "v": 15,
-     "text": "“I, Daniel, felt troubled inside me,{e} and the visions in my mind frightened me."
+     "text": "I, Daniel, was deeply troubled within, and the visions in my mind terrified me.{c}"
     },
     {
      "v": 16,
-     "text": "Near me stood some attendants. I stepped up to one of them and begged him for the true meaning of all this. He told me and explained it:"
+     "text": "I approached one of those standing there and asked him what all this really meant. He told me and made the meaning known to me:"
     },
     {
      "v": 17,
-     "text": "‘The four huge beasts are four kings who will come up from the earth."
+     "text": "‘These four huge beasts are four kings who will rise from the earth."
     },
     {
      "v": 18,
-     "text": "After that, the holy people{f} of the Most High will take the kingdom. They will keep it forever, yes, forever and ever.’"
+     "text": "But the holy ones of the Most High will receive the kingdom and possess it forever, for ages without end.’{d}"
     },
     {
      "v": 19,
-     "text": "“Next I wanted to learn about the fourth beast, the one unlike the rest. It was very frightening, with iron teeth and bronze claws. It crushed, ate, and trampled whatever was left."
+     "text": "Then I wanted to know the truth about the fourth beast, the one unlike all the others and far more terrifying. It had iron teeth and bronze claws. It devoured and crushed, then trampled what was left."
     },
     {
      "v": 20,
-     "text": "I wanted to know about its ten horns, too, and about the other horn that came up and caused three to fall. Eyes and a bragging mouth belonged to that horn, and it seemed greater than its neighbors."
+     "text": "I also wanted to know about the ten horns on its head and the other one that came up, before which three fell. That horn had eyes and a mouth speaking boastfully, and it looked greater than the others."
     },
     {
      "v": 21,
-     "text": "As I looked, this horn was fighting against God’s holy people and winning,"
+     "text": "As I watched, this horn made war on the holy ones and was prevailing against them"
     },
     {
      "v": 22,
-     "text": "until the Ancient of Days came. Then the holy people of the Most High won their case, and the time came for them to receive the kingdom."
+     "text": "until the Ancient of Days came and ruled in favor of the holy ones of the Most High. The time arrived, and the holy ones took possession of the kingdom.{e}"
     },
     {
      "v": 23,
-     "text": "“This is how he explained it:\n‘The fourth beast is a fourth kingdom to come on earth.\nUnlike every other kingdom,\nit will swallow the whole earth,\nstomp on it, and smash it to bits."
+     "text": "He explained, ‘The fourth beast is a fourth kingdom on earth, unlike all other kingdoms. It will devour the whole earth, trample it and crush it."
     },
     {
      "v": 24,
-     "text": "The ten horns are ten kings\nthat will come out of this kingdom.\nAnother king will come after them,\nunlike the earlier ones.\nHe will bring three kings down."
+     "text": "As for the ten horns, ten kings will rise out of that kingdom. After them another will rise, different from the first ones, and he will bring down three kings."
     },
     {
      "v": 25,
-     "text": "Against the Most High he will speak words of hatred.\nHe will wear out His holy people.\nHe will try to change the holy times and the laws,\nand for a time, times, and half a time,\nthe holy people will be in his hands.{g}"
+     "text": "He will speak against the Most High and wear down the holy ones of the Most High. He will intend to change appointed times and law. They will be handed over to him for a time, times and half a time.{f}"
     },
     {
      "v": 26,
-     "text": "Then the court will sit,\nand he will lose his power.\nIt will be wiped out and ended for all time."
+     "text": "But the court will sit in judgment. His authority will be taken away, destroyed and brought to an end."
     },
     {
      "v": 27,
-     "text": "Every kingdom under heaven has power and greatness.\nAll of that will be given to the holy people of the Most High.\nTheir kingdom is a kingdom without end,\nand every ruler will serve them and listen to them.’{h}"
+     "text": "The kingship, authority and greatness of all the kingdoms under heaven will be given to the people of the holy ones of the Most High. His kingdom will last forever, and all authorities will serve and obey him.’{g}"
     },
     {
      "v": 28,
-     "text": "“That is the end of the matter. As for me, Daniel, my thoughts troubled me greatly, and my face turned pale. But I kept it to myself.”{i}"
+     "text": "That is the end of the account. My thoughts terrified me and my face changed, but I kept the matter in my heart.”{h}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "7:1",
-     "text": "This was about 553 BC, if Belshazzar’s time as ruler is counted from when Nabonidus left for Teima. Chapters 7 to 12 tell visions that Daniel saw, and they are not in order of time with chapters 1 to 6."
+     "ref": "7:5",
+     "text": "The Aramaic says the bear was raised or made to stand on one side, without identifying which side or what the feature represents."
     },
     {
      "m": "b",
-     "ref": "7:2",
-     "text": "In the Bible the sea often stands for the powers of chaos that oppose God (compare Isaiah 27:1; Job 26:12)."
+     "ref": "7:13",
+     "text": "Aramaic has like a son of man: a figure of human appearance. The comparison and the coming with the clouds are retained without settling the figure’s identity in the translation."
     },
     {
      "m": "c",
-     "ref": "7:9",
-     "text": "Aramaic: “one advanced in days,” meaning an aged one. It pictures God as eternal and wise, the judge over all."
+     "ref": "7:15",
+     "text": "The Aramaic phrase can be understood as in the midst of its sheath, an image for Daniel’s body. The wording preserves internal distress."
     },
     {
      "m": "d",
-     "ref": "7:13",
-     "text": "Aramaic: “one like a human being.” Unlike the beasts from the sea, this one comes from heaven. Jesus often called Himself the Son of Man and pointed to this vision (compare Mark 14:62)."
+     "ref": "7:18",
+     "text": "Holy ones of the Most High is the usual sense of the Aramaic phrase, which has a difficult plural form. It recurs in 22, 25 and 27."
     },
     {
      "m": "e",
-     "ref": "7:15",
-     "text": "Aramaic: “in the middle of its sheath,” meaning inside my body."
+     "ref": "7:22",
+     "text": "The expression can also be read as judgment or authority to judge being entrusted to the holy ones. This rendering follows its favorable contextual sense."
     },
     {
      "m": "f",
-     "ref": "7:18",
-     "text": "Probably God’s faithful people (compare verse 27, “the holy people of the Most High”). Some think it also includes angels."
+     "ref": "7:25",
+     "text": "Aramaic does not specify a unit for time, times and half a time, or state who gives them over."
     },
     {
      "m": "g",
-     "ref": "7:25",
-     "text": "Probably three and a half years (compare 9:27; 12:7; Revelation 12:14). Aramaic: “a time, times, and half a time.”"
+     "ref": "7:27",
+     "text": "The singular his and him are preserved. The wording does not make explicit how the enduring kingship relates to the preceding collective people."
     },
     {
      "m": "h",
-     "ref": "7:27",
-     "text": "Or “Their kingdom ... will serve and obey them,” meaning the people. The Aramaic word for “his” can also refer to the Most High."
-    },
-    {
-     "m": "i",
      "ref": "7:28",
-     "text": "This ends the part written in Aramaic that began at 2:4. From 8:1 the book is written in Hebrew again."
+     "text": "This line ends the Aramaic section that began within 2:4. Hebrew resumes in 8:1."
     }
    ],
    "subheads": {
@@ -1321,178 +1342,153 @@
    "verses": [
     {
      "v": 1,
-     "text": "In the third year that King Belshazzar ruled, I, Daniel,{a} had another vision after the first one."
+     "text": "In the third year of King Belshazzar’s reign, a vision came to me, Daniel, after the one I had seen at first."
     },
     {
      "v": 2,
-     "text": "In the vision, I was in Susa, the capital city of the land of Elam. Beside the Ulai Canal{b} I was standing."
+     "text": "As I looked in the vision, I found myself at the citadel of Susa, in the province of Elam. In the vision I was beside the Ulai Canal.{a}"
     },
     {
      "v": 3,
-     "text": "Lifting my eyes, I noticed a ram by the canal. Two long horns rose from its head. One was longer than the other, though the longer one had come up last."
+     "text": "I looked up and saw a ram standing in front of the canal. It had two high horns. One was higher than the other, and the higher one had grown up last."
     },
     {
      "v": 4,
-     "text": "West, north, and south the ram pushed forward. No animal could face it, and no one could pull anything free from its power. Doing whatever it liked, it kept growing greater."
+     "text": "I saw the ram charging west, north and south. No animal could stand before it or be rescued from its power. It did as it pleased and grew great."
     },
     {
      "v": 5,
-     "text": "While I was thinking about this, a male goat came from the west and crossed the whole earth without touching the ground. It had one large horn between its eyes."
+     "text": "While I was thinking about this, a male goat came from the west, sweeping across the whole earth without touching the ground. Between its eyes was a striking horn."
     },
     {
      "v": 6,
-     "text": "It came toward the two-horned ram that I had seen beside the canal, and it ran at the ram in a fierce rage."
+     "text": "It came to the two-horned ram I had seen standing in front of the canal and ran at it in a fury of strength."
     },
     {
      "v": 7,
-     "text": "I saw it get close to the ram. Raging, it hit the ram and snapped both horns. The ram had no strength left to resist. Down to the ground the goat threw it, and trampled it. No one could save the ram."
+     "text": "I saw it reach the ram and turn on it in rage. It struck the ram and broke both its horns. The ram had no strength to stand against it. The goat threw it to the ground and trampled it; no one could rescue the ram from its power."
     },
     {
      "v": 8,
-     "text": "Very strong the goat became. Yet just when it was strongest, the large horn broke off. Four large horns grew where it had been, and they pointed in all four directions of the sky."
+     "text": "The goat grew exceedingly great. At the height of its strength the great horn broke, and four striking horns grew in its place toward the four winds of heaven."
     },
     {
      "v": 9,
-     "text": "Another horn, a little one,{c} sprang from one of those four and became huge. It spread south and east, and also toward the Beautiful Land."
+     "text": "From one of them came a horn, small at first. It grew exceedingly great toward the south, the east and the Beautiful Land.{b}"
     },
     {
      "v": 10,
-     "text": "It rose up all the way to the heavenly army. Some of that army, and some of the stars, it flung down to earth and trampled."
+     "text": "It grew as high as the host of heaven. It cast some of the host and some of the stars to the ground and trampled them."
     },
     {
      "v": 11,
-     "text": "It made itself as great as the Prince of the army. It took away the daily burnt offering{d} that belonged to Him, and it knocked down His holy place."
+     "text": "It magnified itself as high as the commander of the host. The regular offering was taken away from him, and the site of his sanctuary was cast down.{c}"
     },
     {
      "v": 12,
-     "text": "Because of sin, the army was handed over to the horn, along with the daily offering.{e} The horn threw truth to the ground, and it did what it wanted and succeeded."
+     "text": "A host was handed over along with the regular offering because of rebellion. The horn flung truth to the ground; it acted and succeeded.{d}"
     },
     {
      "v": 13,
-     "text": "Then I heard one holy angel speaking. Another holy angel asked the one who was speaking, “How long will this vision last? It is about the daily burnt offering, the sin that brings ruin,{f} and the trampling of the holy place and the army.”"
+     "text": "Then I heard a holy one speaking. Another holy one asked the speaker, “How long will this vision last, with the regular offering, the rebellion that lays waste, and the sanctuary and host handed over to be trampled?”"
     },
     {
      "v": 14,
-     "text": "He told me,{g} “Two thousand three hundred evenings and mornings must pass. After that, the holy place will be set right.”"
+     "text": "He said to me, “For two thousand three hundred evenings and mornings; then the sanctuary will be put right.”{e}"
     },
     {
      "v": 15,
-     "text": "When I, Daniel, had watched this vision, I wanted to understand it. Right then, a figure that looked like a man was standing before me."
+     "text": "When I, Daniel, saw the vision, I sought to understand it. Then someone who looked like a man stood before me."
     },
     {
      "v": 16,
-     "text": "I heard a man call out over the water of the Ulai: “Gabriel,{h} explain the vision to this man.”"
+     "text": "From within the Ulai I heard a human voice calling, “Gabriel, help this man understand the vision.”"
     },
     {
      "v": 17,
-     "text": "Gabriel walked over to where I was standing. As he approached, terror took hold of me, and I dropped facedown on the ground. “Son of man,{i}” he said, “know this: the vision speaks of the end times.”"
+     "text": "He came to where I stood. When he approached, I was terrified and fell facedown. He said to me, “Understand, mortal one: the vision concerns the time of the end.”"
     },
     {
      "v": 18,
-     "text": "He was still speaking when a deep sleep came over me, and my face was in the dust. But his hand touched me and set me upright."
+     "text": "While he spoke with me, I sank into a deep sleep with my face to the ground. He touched me and set me on my feet."
     },
     {
      "v": 19,
-     "text": "“Let me show you,” he said, “what will come at the last stage of God’s anger. The vision is about the end, at the time God has chosen."
+     "text": "He said, “I am going to tell you what will happen at the close of the indignation, for the end has an appointed time."
     },
     {
      "v": 20,
-     "text": "The ram with two horns that you saw stands for the kings of Media and Persia."
+     "text": "The two-horned ram you saw stands for the kings of Media and Persia."
     },
     {
      "v": 21,
-     "text": "The shaggy goat stands for the king of Greece,{j} and the large horn between its eyes stands for the first king."
+     "text": "The shaggy goat is the king of Greece, and the great horn between its eyes is the first king.{f}"
     },
     {
      "v": 22,
-     "text": "The horn broke, and four took its place. This means four kingdoms will rise out of his nation, but none will have his strength."
+     "text": "As for the horn that broke and the four that arose in its place, four kingdoms will arise from that nation, but not with his power."
     },
     {
      "v": 23,
-     "text": "Near the end of their rule, when people have done the worst of their sin, a king will rise up. He will be fierce-looking{k} and good at tricks."
+     "text": "Near the end of their reign, when the rebels have reached their full measure, a fierce-faced king, skilled in riddles, will arise.{g}"
     },
     {
      "v": 24,
-     "text": "Great will be his power, though it will not come from himself.{l} He will bring shocking ruin and succeed at everything he tries. Strong people will fall to him, and so will the holy people of God."
+     "text": "His power will grow strong, though not by power of his own. He will cause astonishing destruction, succeed in what he does and destroy powerful people and the holy people."
     },
     {
      "v": 25,
-     "text": "Clever as he is, he will make lies work for him, and he will think he is great. Many who feel safe will be wiped out by him. He will even rise up against the Prince of princes, but his end will be a breaking that no human hand causes."
+     "text": "With his cunning he will make deceit succeed. He will grow proud in his heart and destroy many while they feel secure. He will rise against the Prince of princes, but he will be broken without a human hand.{h}"
     },
     {
      "v": 26,
-     "text": "The vision of the evenings and mornings that I told you about is true. But keep the vision secret, because it is about a time far away.”"
+     "text": "The vision of the evening and the morning that was told is true. But you must seal up the vision, for it concerns many days to come.”"
     },
     {
      "v": 27,
-     "text": "I, Daniel, was worn out and sick for days. Then I got up and went back to the king’s business. But the vision left me shocked, and no one understood it.{m}"
+     "text": "I, Daniel, was exhausted and ill for days. Then I got up and went about the king’s business. I remained appalled by the vision, and no one understood it."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "8:1",
-     "text": "From here to the end of the book the text is in Hebrew. Old copies found at Qumran show that Daniel was read in both Hebrew and Aramaic."
+     "ref": "8:2",
+     "text": "The verse repeats that this is a vision; it does not settle whether Daniel was physically in Susa."
     },
     {
      "m": "b",
-     "ref": "8:2",
-     "text": "Or “the Ulai Gate.” Susa was the winter capital of the Persian kings (compare Nehemiah 1:1; Esther 1:2)."
+     "ref": "8:9",
+     "text": "Hebrew leaves the referent of one of them compressed after horns and winds. Beautiful Land interprets the beauty as a place."
     },
     {
      "m": "c",
-     "ref": "8:9",
-     "text": "Most people think the little horn is Antiochus IV Epiphanes (175 to 164 BC), a Syrian-Greek king who attacked the Jews and their temple. Some also see in it a picture of later evil rulers."
+     "ref": "8:11",
+     "text": "The reading tradition uses a passive form for the removal. Regular is a substantive and does not name an offering animal here."
     },
     {
      "m": "d",
-     "ref": "8:11",
-     "text": "Hebrew: “the continual offering,” the burnt offering given each morning and evening in the temple (Exodus 29:38-42)."
+     "ref": "8:12",
+     "text": "The host, the relation between it and the regular offering, and whose rebellion is meant are difficult. The party that handed it over is not named."
     },
     {
      "m": "e",
-     "ref": "8:12",
-     "text": "The Hebrew of this verse is very hard, so the meaning is uncertain."
+     "ref": "8:14",
+     "text": "Hebrew says evening, morning without explaining whether to count whole days or individual offering times. The method of setting the sanctuary right is not specified."
     },
     {
      "m": "f",
-     "ref": "8:13",
-     "text": "Hebrew: “the sin that makes desolate.” Compare “the hated thing that causes ruin” in 9:27, 11:31, and 12:11."
+     "ref": "8:21",
+     "text": "Hebrew Yavan refers to Greece; the first king is not named."
     },
     {
      "m": "g",
-     "ref": "8:14",
-     "text": "Most Hebrew copies say “to me.” The Old Greek, Theodotion, and the Syriac say “to him.”"
+     "ref": "8:23",
+     "text": "Hebrew says understanding riddles; it could suggest skill in intrigue."
     },
     {
      "m": "h",
-     "ref": "8:16",
-     "text": "The name Gabriel means “God is my mighty one” or “man of God.” Gabriel and Michael (10:13) are the only angels named in the Old Testament."
-    },
-    {
-     "m": "i",
-     "ref": "8:17",
-     "text": "Hebrew: “son of Adam,” meaning a human being, as in Ezekiel."
-    },
-    {
-     "m": "j",
-     "ref": "8:21",
-     "text": "Hebrew: Yavan (Ionia), the usual Hebrew name for Greece. The first king is Alexander the Great (336 to 323 BC)."
-    },
-    {
-     "m": "k",
-     "ref": "8:23",
-     "text": "Hebrew: “strong of face,” meaning bold and shameless. “Good at tricks” is, word for word, “one who understands riddles.”"
-    },
-    {
-     "m": "l",
-     "ref": "8:24",
-     "text": "The words “but not by his own strength” may have been copied here by mistake from verse 22."
-    },
-    {
-     "m": "m",
-     "ref": "8:27",
-     "text": "Or “and did not understand it.”"
+     "ref": "8:25",
+     "text": "While they feel secure may mean during peace or without warning. Without a hand names no human agent."
     }
    ],
    "subheads": {
@@ -1512,183 +1508,148 @@
    "verses": [
     {
      "v": 1,
-     "text": "Darius was the son of Ahasuerus.{a} By family he was a Mede, and he was made king over the land of the Chaldeans."
+     "text": "It was the first year of Darius son of Ahasuerus, a Mede by descent, who had been made king over the realm of the Chaldeans."
     },
     {
      "v": 2,
-     "text": "During the first year of Darius, I, Daniel, was reading the holy books. In them I noticed the word that Yahweh gave to Jeremiah the prophet. It gave a number of years that Jerusalem would lie in ruins: seventy years.{b}"
+     "text": "In the first year of his reign I, Daniel, learned from the writings how many years Yahweh had spoken of to the prophet Jeremiah for Jerusalem’s ruins to reach their appointed end: seventy years."
     },
     {
      "v": 3,
-     "text": "I turned to the Lord God to ask Him for help with prayer. I fasted, wore rough sackcloth, and sat in ashes."
+     "text": "I turned to the Lord God and sought him in prayer and pleas for mercy, fasting in sackcloth and ashes."
     },
     {
      "v": 4,
-     "text": "I prayed to Yahweh my God and confessed: “O Lord, You are great, and people stand in awe of You. To those who love You and obey Your commands, You keep Your promise and show Your love."
+     "text": "I prayed to Yahweh my God and confessed: “Please hear me, Lord, great and awesome God, who keeps covenant and faithful love with those who love him and keep his commands."
     },
     {
      "v": 5,
-     "text": "We have sinned and done wrong. We have done evil and rebelled. We have walked away from Your commands and Your laws."
+     "text": "We have sinned, done wrong, acted wickedly and rebelled. We have turned aside from your commands and your judgments."
     },
     {
      "v": 6,
-     "text": "Your servants the prophets spoke for You to everyone in the land, from kings and leaders to our fathers. But we would not listen to them."
+     "text": "We did not listen to your servants the prophets, who spoke in your name to our kings, our rulers, our ancestors and all the people of the land."
     },
     {
      "v": 7,
-     "text": "Lord, You are right, but we are covered with shame,{c} as we are today. This is true of the people of Judah, the people of Jerusalem, and all Israel, near and far, in every country where You scattered them because they were unfaithful to You."
+     "text": "Righteousness belongs to you, Lord, but shame covers our faces today: the people of Judah, the inhabitants of Jerusalem and all Israel, near and far, in every land where you drove them for the treachery they committed against you."
     },
     {
      "v": 8,
-     "text": "Yahweh, shame covers our faces, and the faces of our kings, our leaders, and our fathers, for we have sinned against You."
+     "text": "Yahweh, shame covers our faces and the faces of our kings, rulers and ancestors, because we have sinned against you."
     },
     {
      "v": 9,
-     "text": "Mercy and forgiveness belong to the Lord our God, even though we turned against Him."
+     "text": "To the Lord our God belong compassion and forgiveness, though we have rebelled against him."
     },
     {
      "v": 10,
-     "text": "We did not obey Yahweh our God. We did not follow the teachings that He gave us by sending His servants the prophets."
+     "text": "We have not obeyed Yahweh our God by following the instructions he laid before us through his servants the prophets."
     },
     {
      "v": 11,
-     "text": "All Israel broke Your law. They turned away and would not listen to Your voice. So the curse and the oath written in the law of Moses, God’s servant, have fallen on us like rain,{d} because we sinned against Him."
+     "text": "All Israel has broken your instruction and turned aside, refusing to obey you. So the curse and the sworn judgment written in the instruction of Moses, God’s servant, were poured out on us, because we sinned against him."
     },
     {
      "v": 12,
-     "text": "God did what He had said He would do to us and to our rulers.{e} He brought a terrible disaster on us. Nothing under all of heaven has ever been done like what was done to Jerusalem."
+     "text": "He carried out the words he spoke against us and against the judges who governed us, bringing great disaster upon us. Under all heaven nothing has happened like what happened in Jerusalem."
     },
     {
      "v": 13,
-     "text": "Just as the law of Moses says, this whole disaster has come on us. Yet we have not asked Yahweh our God for His kindness. We have not turned from our sins or paid attention to Your truth."
+     "text": "As written in the instruction of Moses, all this disaster has come upon us. Yet we have not sought the favor of Yahweh our God by turning from our guilt and paying attention to your truth."
     },
     {
      "v": 14,
-     "text": "So Yahweh watched and waited, and then He sent the disaster on us. Everything Yahweh our God does is right, but we did not listen to Him."
+     "text": "Yahweh kept watch over the disaster and brought it upon us. Yahweh our God is righteous in all he has done, but we did not obey him.{a}"
     },
     {
      "v": 15,
-     "text": "Now, Lord our God, Your strong hand brought Your people out of Egypt. You gained a famous name, and it is famous still. But we have sinned and done wrong."
+     "text": "Now, Lord our God, you brought your people out of Egypt with a mighty hand and made a name for yourself that endures to this day. We have sinned and acted wickedly."
     },
     {
      "v": 16,
-     "text": "Lord, You always do what is right. Please turn Your hot anger away from Jerusalem, Your city and Your holy mountain. Our sins and our ancestors’ sins have made all the nations around us laugh at Jerusalem and at Your people."
+     "text": "Lord, in keeping with all your righteous acts, please turn your anger and fury away from your city Jerusalem, your holy mountain. Because of our sins and our ancestors’ guilt, Jerusalem and your people have become an object of scorn to all around us."
     },
     {
      "v": 17,
-     "text": "So now, our God, hear Your servant’s prayer and his cries for mercy. For the Lord’s sake,{f} let Your face shine on Your ruined holy place."
+     "text": "So now, our God, listen to your servant’s prayer and his pleas for mercy, and for your own sake, Lord, make your face shine on your desolate sanctuary.{b}"
     },
     {
      "v": 18,
-     "text": "My God, lean close and listen. Open Your eyes and see how we are ruined, and see the city that carries Your name. We do not ask You for help because we are good. We ask because Your mercy is so great."
+     "text": "Bend your ear, my God, and hear. Open your eyes and see our ruins and the city that bears your name. We lay our pleas before you not because of our righteous acts, but because of your abundant compassion."
     },
     {
      "v": 19,
-     "text": "Lord, hear us! Lord, forgive us! Lord, listen and act! Do not wait, my God. Do it for Yourself, because Your city and Your people carry Your name.”"
+     "text": "Lord, hear! Lord, forgive! Lord, pay attention and act! Do not delay, my God, for your own sake, because your city and your people bear your name.”"
     },
     {
      "v": 20,
-     "text": "I was still speaking and praying. I told God about my sin and the sin of my people Israel. Before Yahweh my God, I begged for the holy mountain of my God."
+     "text": "I was still speaking, praying, confessing my sin and the sin of my people Israel, and laying my plea before Yahweh my God for my God’s holy mountain."
     },
     {
      "v": 21,
-     "text": "Gabriel, the man I had seen in the earlier vision, came flying quickly to me while I was still praying.{g} It was about the time of the evening offering."
+     "text": "While I was still praying, the man Gabriel, whom I had seen in the earlier vision, came swiftly to me about the time of the evening offering.{c}"
     },
     {
      "v": 22,
-     "text": "He helped me understand. “Daniel,” he said, “I have come to give you wisdom and understanding."
+     "text": "He gave me understanding and spoke with me. “Daniel,” he said, “I have come now to give you insight and understanding."
     },
     {
      "v": 23,
-     "text": "An answer was given the moment you began to pray. I have come to tell you what it is, since God loves you dearly.{h} So listen to the answer and understand the vision:"
+     "text": "When you began pleading, a word went out. I have come to tell it to you, because you are dearly valued. Consider the word and understand the vision."
     },
     {
      "v": 24,
-     "text": "“Seventy weeks{i} are set for your people and your holy city:\nto stop the rebelling,\nto put an end to sin,{j}\nto pay for the wrong,\nto bring in goodness that lasts forever,\nto seal up vision and prophecy,\nand to anoint the most holy place.{k}"
+     "text": "Seventy sets of seven have been decreed for your people and your holy city: to restrain rebellion, bring sin to an end, make atonement for guilt, bring in lasting righteousness, seal vision and prophet, and anoint something most holy.{d}"
     },
     {
      "v": 25,
-     "text": "Know this and understand it. Seven weeks will pass between the order to restore and rebuild Jerusalem and the coming of an anointed one, a prince.{l} For sixty-two weeks after that, the city will be built again, with streets and a ditch around it, but in hard times."
+     "text": "Know this and understand: from the issuing of a word to restore and rebuild Jerusalem until an anointed ruler, there will be seven sets of seven. For sixty-two sets of seven the city will be restored and rebuilt, with a plaza and a trench, but in troubled times.{e}"
     },
     {
      "v": 26,
-     "text": "An anointed one will be cut off after the sixty-two weeks and will be left with nothing.{m} The people of a coming prince will destroy the city and the holy place. Like a flood, the end will come. War will last until the end, and ruin has been decided."
+     "text": "After the sixty-two sets of seven, an anointed one will be cut off and have nothing. The people of a ruler who is to come will destroy the city and the sanctuary. The end will come in a flood. War will continue to the end, with desolations decreed.{f}"
     },
     {
      "v": 27,
-     "text": "He will make a strong agreement with many people for one week. Halfway through the week, he will end the sacrifices and offerings. On the wing of a hated thing, one who ruins{n} will come, until the end that has been decided falls on the one who ruins.”"
+     "text": "He will make a covenant firm for many for one set of seven. For half of that seven he will put a stop to sacrifice and offering. On a wing of detestable things comes one who lays waste, until the decreed destruction is poured out on the desolator.”{g}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "9:1",
-     "text": "Hebrew: Achashverosh, the name also used for Xerxes (Esther 1:1). For Darius the Mede, see the note at 5:31."
+     "ref": "9:14",
+     "text": "Hebrew uses the image kept watch. Disaster here is the calamity described in verses 12–13."
     },
     {
      "m": "b",
-     "ref": "9:2",
-     "text": "See Jeremiah 25:11-12 and 29:10, and compare 2 Chronicles 36:21."
+     "ref": "9:17",
+     "text": "Hebrew literally says for the Lord’s sake within a direct prayer. The translation retains the address."
     },
     {
      "m": "c",
-     "ref": "9:7",
-     "text": "Hebrew: “shame of face.” The same words are used in verse 8."
+     "ref": "9:21",
+     "text": "The compressed wording is often taken as swift flight, but a sense involving weariness is also possible. Wings are not named."
     },
     {
      "m": "d",
-     "ref": "9:11",
-     "text": "See Leviticus 26:14-39 and Deuteronomy 28:15-68."
+     "ref": "9:24",
+     "text": "Hebrew gives groups of seven without a named unit here. The reading tradition for sin reads bring to an end; the written form permits seal up. The most holy person or thing is not specified."
     },
     {
      "m": "e",
-     "ref": "9:12",
-     "text": "Hebrew: “our judges who judged us.”"
+     "ref": "9:25",
+     "text": "The pointed WLC marks a major break after seven sets; the two intervals are not combined before the anointed ruler. The exact form of the trench is uncertain."
     },
     {
      "m": "f",
-     "ref": "9:17",
-     "text": "The Greek version of Theodotion says “for Your sake, Lord.”"
+     "ref": "9:26",
+     "text": "Hebrew says his or its end, with a masculine possessive whose antecedent is not stated. The coming ruler is one possibility, but the wording does not settle the referent. The phrase and nothing to him is also compressed. Neither the anointed one nor the ruler is named, and the flood is not explained."
     },
     {
      "m": "g",
-     "ref": "9:21",
-     "text": "Or “when I was very tired.” The Hebrew is unclear. The evening offering was made in the late afternoon."
-    },
-    {
-     "m": "h",
-     "ref": "9:23",
-     "text": "Hebrew: chamudot, “precious things, a treasure.” The same word is used at 10:11 and 10:19."
-    },
-    {
-     "m": "i",
-     "ref": "9:24",
-     "text": "Hebrew: shavuim shivim, “seventy sevens,” meaning seventy periods of seven. Most understand these as seven years each, which makes 490 years."
-    },
-    {
-     "m": "j",
-     "ref": "9:24",
-     "text": "The written Hebrew says “to seal up sin.” The reading tradition says “to bring sin to an end,” which is the reading used here."
-    },
-    {
-     "m": "k",
-     "ref": "9:24",
-     "text": "Or “a most holy one.” The Hebrew words qodesh qodashim, “holy of holies,” are used elsewhere for the temple’s most holy place, for the altar, and for holy things."
-    },
-    {
-     "m": "l",
-     "ref": "9:25",
-     "text": "Or “the Anointed One, the Prince” or “Messiah the Prince.” The Hebrew word mashiach means “anointed one.” Christians have long seen Jesus in this promise, though they explain the weeks in different ways."
-    },
-    {
-     "m": "m",
-     "ref": "9:26",
-     "text": "Or “and no one will be left for him.” Many see here the murder of the high priest Onias III in 171 BC. Many Christians see the death of Jesus the Messiah."
-    },
-    {
-     "m": "n",
      "ref": "9:27",
-     "text": "Hebrew: shiqqutsim meshomem, “hated things that ruin.” Compare 11:31 and 12:11."
+     "text": "The masculine subject is unstated. A wing of detestable things and the final term desolator or desolate one are difficult. No unidentified figure is named here."
     }
    ],
    "subheads": {
@@ -1710,144 +1671,129 @@
    "verses": [
     {
      "v": 1,
-     "text": "In the third year that Cyrus was king of Persia,{a} a message was shown to Daniel, who was called Belteshazzar. The message was true, and it was about a great struggle.{b} Daniel understood the message, and the meaning of the vision was made clear to him."
+     "text": "In the third year of Cyrus king of Persia, a message was revealed to Daniel, who was named Belteshazzar. The message was true and concerned a great conflict. He understood the message; understanding came to him in the vision.{a}"
     },
     {
      "v": 2,
-     "text": "At that time I, Daniel, spent three whole weeks in mourning."
+     "text": "In those days I, Daniel, had been mourning for three whole weeks."
     },
     {
      "v": 3,
-     "text": "Rich food I never touched. Meat and wine stayed out of my mouth, and I used no oil on my skin until the three weeks ended."
+     "text": "I ate no choice food. No meat or wine entered my mouth, and I did not anoint myself at all until the three whole weeks had passed."
     },
     {
      "v": 4,
-     "text": "On April 24,{c} I was standing beside the great river, the Tigris.{d}"
+     "text": "On the twenty-fourth day of the first month I was beside the great river, the Tigris."
     },
     {
      "v": 5,
-     "text": "Lifting my eyes, I saw a man in linen clothes. Around his waist was a belt of fine gold from Uphaz.{e}"
+     "text": "I looked up and saw a man dressed in linen, with a belt of fine gold from Uphaz around his waist.{b}"
     },
     {
      "v": 6,
-     "text": "His body gleamed like a precious stone,{f} and lightning seemed to flash from his face. Blazing torches were his eyes, and his arms and legs shone like polished bronze. A roar like that of a huge crowd came with his words."
+     "text": "His body looked like a tarshish stone. His face flashed like lightning, his eyes were like flaming torches, and his arms and feet gleamed like polished bronze. His words sounded like the roar of a crowd.{c}"
     },
     {
      "v": 7,
-     "text": "Only I, Daniel, saw the vision. The men with me did not see it, but a great fear came over them, and they ran off to hide."
+     "text": "I, Daniel, alone saw the vision. The men with me did not see it, but they were seized with fear and ran off to hide."
     },
     {
      "v": 8,
-     "text": "So I was left alone to watch this great vision. My strength drained away, my face turned deathly pale,{g} and I could do nothing."
+     "text": "I was left alone to see this great vision. No strength remained in me. My healthy appearance gave way, and I had no strength left.{d}"
     },
     {
      "v": 9,
-     "text": "I heard the sound of his words, and as I listened, deep sleep took me. I lay with my face to the earth."
+     "text": "I heard the sound of his words, and as I heard him, I fell into a deep sleep, facedown on the ground."
     },
     {
      "v": 10,
-     "text": "A hand touched me and lifted me up, shaking, onto my hands and knees."
+     "text": "Then a hand touched me and set me trembling on my knees and the palms of my hands.{e}"
     },
     {
      "v": 11,
-     "text": "He said, “Daniel, God loves you very much. Hear the words I am about to say. Get up on your feet, for I was sent to you.” As he spoke, I rose, still shaking all over."
+     "text": "He told me, “Daniel, you are dearly valued. Pay attention to the words I speak to you, and stand up, because I have now been sent to you.” When he told me this, I stood trembling."
     },
     {
      "v": 12,
-     "text": "“Daniel, you need not fear,” he said. “From the first day that you decided to understand and to humble yourself before your God, He has heard your words. Your words are why I am here."
+     "text": "He continued, “Do not be afraid, Daniel. From the first day you set your heart on understanding and humbled yourself before your God, your words were heard. I have come because of your words."
     },
     {
      "v": 13,
-     "text": "The prince over the kingdom of Persia{h} blocked my way for twenty-one days. Then Michael,{i} one of the chief princes, came to help me, since I had been held up there with the kings of Persia.{j}"
+     "text": "The prince of Persia’s kingdom opposed me for twenty-one days. Then Michael, one of the chief princes, came to help me, and I remained there beside the kings of Persia.{f}"
     },
     {
      "v": 14,
-     "text": "Now I am here to help you understand what lies ahead for your people. The vision is about a time still to come.”"
+     "text": "I came to help you understand what will happen to your people in days to come, for the vision concerns days still ahead.”"
     },
     {
      "v": 15,
-     "text": "As he said these words, I lowered my face to the ground, and no words came out."
+     "text": "As he said these things to me, I lowered my face to the ground and was unable to speak."
     },
     {
      "v": 16,
-     "text": "Then a being with a human form touched my lips. I opened my mouth and answered the one before me. “Sir,” I said, “this vision has filled me with pain,{k} and my strength is gone."
+     "text": "Then someone like a human being touched my lips. I opened my mouth and told the one standing in front of me, “My lord, this vision has overwhelmed me with pain, and I have no strength left."
     },
     {
      "v": 17,
-     "text": "How could someone like me, your servant, talk with you, my lord? Strength is gone from me, and breath is hard to find.”"
+     "text": "How can your servant speak with you, my lord? There is no strength left in me now, and no breath remains in me.”"
     },
     {
      "v": 18,
-     "text": "The one who looked like a man touched me once more and made me strong."
+     "text": "Again someone with a human appearance touched me and gave me strength."
     },
     {
      "v": 19,
-     "text": "“You are dearly loved, so do not be afraid,” he said. “Peace to you! Be strong, be strong!” While he spoke, I grew strong. I said, “Please speak, my lord, since you have given me strength.”"
+     "text": "He said, “Do not be afraid, you who are dearly valued. Peace to you. Be strong, be strong!” As he spoke, I gained strength and answered, “Speak, my lord, for you have strengthened me.”"
     },
     {
      "v": 20,
-     "text": "He asked, “Do you know why I came to you? I am about to go back and fight the prince of Persia. After I go, the prince of Greece will arrive."
+     "text": "He said, “Do you know why I came to you? Now I will return to fight against the prince of Persia. As I go out, the prince of Greece is coming.{g}"
     },
     {
      "v": 21,
-     "text": "First, though, I will tell you the truth as it is written in the Book of Truth. Michael, your prince, is the only one who stands by my side against them."
+     "text": "But I will tell you what is written in the book of truth. No one stands with me against them except Michael, your prince.”{h}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "10:1",
-     "text": "That is, 536 BC."
+     "text": "The Hebrew expression can mean a great conflict, a great host, or a hard service. The revelation is dated in Cyrus’s third year, distinct from 1:21."
     },
     {
      "m": "b",
-     "ref": "10:1",
-     "text": "Or “and about a great hardship.” Hebrew: tsava gadol, “a great army” or “hard service.”"
+     "ref": "10:5",
+     "text": "Uphaz is the source name associated with the gold. Its location is uncertain."
     },
     {
      "m": "c",
-     "ref": "10:4",
-     "text": "Hebrew: “the first month,” Nisan, which is March to April. The fast in verses 2 and 3 took in Passover and the Feast of Unleavened Bread."
+     "ref": "10:6",
+     "text": "Tarshish here names a gemstone or mineral of uncertain identification. Feet can also encompass the lower limbs in this expression."
     },
     {
      "m": "d",
-     "ref": "10:4",
-     "text": "Hebrew: Chiddekel. The Syriac says “the Euphrates,” which is usually called “the great river.”"
+     "ref": "10:8",
+     "text": "Hebrew describes Daniel’s splendor or healthy appearance turning to ruin; no condition is diagnosed."
     },
     {
      "m": "e",
-     "ref": "10:5",
-     "text": "An unknown place. It may be a copying mistake for Ophir (compare Jeremiah 10:9)."
+     "ref": "10:10",
+     "text": "The source says a hand, without explicitly telling whose hand it is here. It also never names the later humanlike speaker in this chapter."
     },
     {
      "m": "f",
-     "ref": "10:6",
-     "text": "Hebrew: tarshish, a precious stone that is not known for sure, perhaps yellow jasper or topaz."
+     "ref": "10:13",
+     "text": "The WLC says I remained there beside the kings of Persia. It distinguishes the prince, plural kings, and Michael one of the chief princes."
     },
     {
      "m": "g",
-     "ref": "10:8",
-     "text": "Hebrew: “my splendor was turned on me to ruin.”"
+     "ref": "10:20",
+     "text": "Hebrew names the princes of Persia and Yavan (Greece). It does not specify a further identity for either prince here."
     },
     {
      "m": "h",
-     "ref": "10:13",
-     "text": "A heavenly being who stands for Persia, as Michael does for Israel (verse 21; 12:1). Compare Deuteronomy 32:8."
-    },
-    {
-     "m": "i",
-     "ref": "10:13",
-     "text": "The name Michael means “Who is like God?”"
-    },
-    {
-     "m": "j",
-     "ref": "10:13",
-     "text": "So the Hebrew. The Old Greek and Theodotion say “I left him there with the prince of the kingdom of Persia.”"
-    },
-    {
-     "m": "k",
-     "ref": "10:16",
-     "text": "Hebrew: “my pains are turned on me,” a word used for a woman’s pains in giving birth."
+     "ref": "10:21",
+     "text": "Hebrew says your in the plural, relating Michael to Daniel’s people; the speaker remains unnamed."
     }
    ],
    "subheads": {
