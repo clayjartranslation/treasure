@@ -2,8 +2,8 @@
  "id": "ezekiel",
  "name": "Ezekiel",
  "division": "Old Testament",
- "sourceNote": "Ezekiel reader 1–40: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ezek.xml. Raw SHA-256 90bf8adfa66b2f6695c702263fe668755c99c6afc386202c12de4f704f5d4e46; Git blob 2b9cdaab9f434201f69d5a0d747d8a567f4b9432. All 1062 numbered source records map one-to-one to stable reader verses. WLC 21:1–5 map to reader 20:45–49, and WLC 21:6–37 map to reader 21:1–32; all other verses in this range map directly. Existing editorial headings and paragraphs remain separate from the verse text. © 2026 Jose Santiago. All rights reserved. Reader chapters 41–48 remain the prior draft and are outside this source verification.",
- "sourceVerseMap": {"basis":"WLC (Open Scriptures OSIS)","ranges":[{"source":"1:1–28","reader":"1:1–28","verseOffset":0},{"source":"2:1–10","reader":"2:1–10","verseOffset":0},{"source":"3:1–27","reader":"3:1–27","verseOffset":0},{"source":"4:1–17","reader":"4:1–17","verseOffset":0},{"source":"5:1–17","reader":"5:1–17","verseOffset":0},{"source":"6:1–14","reader":"6:1–14","verseOffset":0},{"source":"7:1–27","reader":"7:1–27","verseOffset":0},{"source":"8:1–18","reader":"8:1–18","verseOffset":0},{"source":"9:1–11","reader":"9:1–11","verseOffset":0},{"source":"10:1–22","reader":"10:1–22","verseOffset":0},{"source":"11:1–25","reader":"11:1–25","verseOffset":0},{"source":"12:1–28","reader":"12:1–28","verseOffset":0},{"source":"13:1–23","reader":"13:1–23","verseOffset":0},{"source":"14:1–23","reader":"14:1–23","verseOffset":0},{"source":"15:1–8","reader":"15:1–8","verseOffset":0},{"source":"16:1–63","reader":"16:1–63","verseOffset":0},{"source":"17:1–24","reader":"17:1–24","verseOffset":0},{"source":"18:1–32","reader":"18:1–32","verseOffset":0},{"source":"19:1–14","reader":"19:1–14","verseOffset":0},{"source":"20:1–44","reader":"20:1–44","verseOffset":0},{"source":"21:1–5","reader":"20:45–49","verseOffset":44},{"source":"21:6–37","reader":"21:1–32","verseOffset":-5},{"source":"22:1–31","reader":"22:1–31","verseOffset":0},{"source":"23:1–49","reader":"23:1–49","verseOffset":0},{"source":"24:1–27","reader":"24:1–27","verseOffset":0},{"source":"25:1–17","reader":"25:1–17","verseOffset":0},{"source":"26:1–21","reader":"26:1–21","verseOffset":0},{"source":"27:1–36","reader":"27:1–36","verseOffset":0},{"source":"28:1–26","reader":"28:1–26","verseOffset":0},{"source":"29:1–21","reader":"29:1–21","verseOffset":0},{"source":"30:1–26","reader":"30:1–26","verseOffset":0},{"source":"31:1–18","reader":"31:1–18","verseOffset":0},{"source":"32:1–32","reader":"32:1–32","verseOffset":0},{"source":"33:1–33","reader":"33:1–33","verseOffset":0},{"source":"34:1–31","reader":"34:1–31","verseOffset":0},{"source":"35:1–15","reader":"35:1–15","verseOffset":0},{"source":"36:1–38","reader":"36:1–38","verseOffset":0},{"source":"37:1–28","reader":"37:1–28","verseOffset":0},{"source":"38:1–23","reader":"38:1–23","verseOffset":0},{"source":"39:1–29","reader":"39:1–29","verseOffset":0},{"source":"40:1–49","reader":"40:1–49","verseOffset":0}]},
+ "sourceNote": "Ezekiel reader 1–48: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS Hebrew, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Ezek.xml. Raw SHA-256 90bf8adfa66b2f6695c702263fe668755c99c6afc386202c12de4f704f5d4e46; Git blob 2b9cdaab9f434201f69d5a0d747d8a567f4b9432. All 1273 numbered source records map one-to-one to stable reader verses. WLC 21:1–5 map to reader 20:45–49, and WLC 21:6–37 map to reader 21:1–32; all other verses in this range map directly. Existing editorial headings and paragraphs remain separate from the verse text. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {"basis":"WLC (Open Scriptures OSIS)","ranges":[{"source":"1:1–28","reader":"1:1–28","verseOffset":0},{"source":"2:1–10","reader":"2:1–10","verseOffset":0},{"source":"3:1–27","reader":"3:1–27","verseOffset":0},{"source":"4:1–17","reader":"4:1–17","verseOffset":0},{"source":"5:1–17","reader":"5:1–17","verseOffset":0},{"source":"6:1–14","reader":"6:1–14","verseOffset":0},{"source":"7:1–27","reader":"7:1–27","verseOffset":0},{"source":"8:1–18","reader":"8:1–18","verseOffset":0},{"source":"9:1–11","reader":"9:1–11","verseOffset":0},{"source":"10:1–22","reader":"10:1–22","verseOffset":0},{"source":"11:1–25","reader":"11:1–25","verseOffset":0},{"source":"12:1–28","reader":"12:1–28","verseOffset":0},{"source":"13:1–23","reader":"13:1–23","verseOffset":0},{"source":"14:1–23","reader":"14:1–23","verseOffset":0},{"source":"15:1–8","reader":"15:1–8","verseOffset":0},{"source":"16:1–63","reader":"16:1–63","verseOffset":0},{"source":"17:1–24","reader":"17:1–24","verseOffset":0},{"source":"18:1–32","reader":"18:1–32","verseOffset":0},{"source":"19:1–14","reader":"19:1–14","verseOffset":0},{"source":"20:1–44","reader":"20:1–44","verseOffset":0},{"source":"21:1–5","reader":"20:45–49","verseOffset":44},{"source":"21:6–37","reader":"21:1–32","verseOffset":-5},{"source":"22:1–31","reader":"22:1–31","verseOffset":0},{"source":"23:1–49","reader":"23:1–49","verseOffset":0},{"source":"24:1–27","reader":"24:1–27","verseOffset":0},{"source":"25:1–17","reader":"25:1–17","verseOffset":0},{"source":"26:1–21","reader":"26:1–21","verseOffset":0},{"source":"27:1–36","reader":"27:1–36","verseOffset":0},{"source":"28:1–26","reader":"28:1–26","verseOffset":0},{"source":"29:1–21","reader":"29:1–21","verseOffset":0},{"source":"30:1–26","reader":"30:1–26","verseOffset":0},{"source":"31:1–18","reader":"31:1–18","verseOffset":0},{"source":"32:1–32","reader":"32:1–32","verseOffset":0},{"source":"33:1–33","reader":"33:1–33","verseOffset":0},{"source":"34:1–31","reader":"34:1–31","verseOffset":0},{"source":"35:1–15","reader":"35:1–15","verseOffset":0},{"source":"36:1–38","reader":"36:1–38","verseOffset":0},{"source":"37:1–28","reader":"37:1–28","verseOffset":0},{"source":"38:1–23","reader":"38:1–23","verseOffset":0},{"source":"39:1–29","reader":"39:1–29","verseOffset":0},{"source":"40:1–49","reader":"40:1–49","verseOffset":0},{"source":"41:1–26","reader":"41:1–26","verseOffset":0},{"source":"42:1–20","reader":"42:1–20","verseOffset":0},{"source":"43:1–27","reader":"43:1–27","verseOffset":0},{"source":"44:1–31","reader":"44:1–31","verseOffset":0},{"source":"45:1–25","reader":"45:1–25","verseOffset":0},{"source":"46:1–24","reader":"46:1–24","verseOffset":0},{"source":"47:1–23","reader":"47:1–23","verseOffset":0},{"source":"48:1–35","reader":"48:1–35","verseOffset":0}]},
  "chapters": [
   {
    "n": 1,
@@ -6475,259 +6475,164 @@
    "verses": [
     {
      "v": 1,
-     "text": "Then the man led me into the main hall{a} and measured its side posts. Each post was 10.5 feet thick.{b}{c}"
+     "text": "He brought me into the temple hall and measured the piers. They were six cubits wide on either side, the width of the tent.{a}"
     },
     {
      "v": 2,
-     "text": "The entrance was 17.5 feet wide, and each wall beside it was 8.75 feet thick. He measured the main hall, and its length was 70 feet while its width was 35 feet.{d}"
+     "text": "The entrance was ten cubits wide, and the shoulders of the entrance were five cubits on each side. He measured the hall: forty cubits long and twenty cubits wide."
     },
     {
      "v": 3,
-     "text": "Then he went farther in and measured the posts at the entrance. They were 3.5 feet thick. The doorway was 10.5 feet wide, and the walls beside it were about 12 feet thick.{e}{f}"
+     "text": "He went farther inside and measured the entrance pier at two cubits. The entrance was six cubits, and the width of the entrance was seven cubits.{b}"
     },
     {
      "v": 4,
-     "text": "He measured the room beyond, at the far end of the main hall. Its length was 35 feet and its width was 35 feet.{g} The man told me, “This is the Most Holy Place.”"
+     "text": "He measured the space opposite the temple hall: twenty cubits long and twenty cubits wide. He told me, “This is the Most Holy Place.”"
     },
     {
      "v": 5,
-     "text": "Next he measured the temple wall. It was 10.5 feet thick. Side rooms ran all around the temple, and each one was 7 feet wide.{h}"
+     "text": "He measured the temple wall at six cubits. The side chamber was four cubits wide all the way around the temple."
     },
     {
      "v": 6,
-     "text": "The side rooms were stacked in three floors, with thirty rooms on each floor.{i} Ledges stuck out of the temple wall all around, and the beams of the side rooms rested on them. The beams were not set into the temple wall itself."
+     "text": "The side chambers lay one above another, three levels and thirty times over. They joined the surrounding wall for the side chambers to gain support, but were not fastened into the wall of the temple itself.{c}"
     },
     {
      "v": 7,
-     "text": "The side rooms got wider on each higher floor, because the building around the temple went up in steps. So the temple was wider at the top. A stairway went from the bottom floor to the top floor by way of the middle one.{j}"
+     "text": "The side chambers widened as they wound around the temple upward, level by level. So the temple grew wider toward the top, and one went up from the lowest level through the middle to the highest.{d}"
     },
     {
      "v": 8,
-     "text": "I noticed that the temple sat on a platform that circled it. The platform formed the foundation for the side rooms, and its height was a full rod, 10.5 feet.{k}{l}"
+     "text": "I saw a raised base around the temple. The foundations of the side chambers measured a full reed, six cubits.{e}"
     },
     {
      "v": 9,
-     "text": "The outer wall of the side rooms was 8.75 feet thick.{m} An open space was left between the side rooms of the temple"
+     "text": "The outer wall of the side chambers was five cubits thick. There was an open strip alongside the temple’s side chambers."
     },
     {
      "v": 10,
-     "text": "and the rooms of the priests.{n} That space was 35 feet wide on every side of the temple.{o}"
+     "text": "Between the rooms there was a space twenty cubits wide, all the way around the temple."
     },
     {
      "v": 11,
-     "text": "The side rooms had doors that opened onto the open space, one facing north and one facing south. The open space was 8.75 feet wide all the way around.{p}"
+     "text": "The side chambers opened onto the open strip. One entrance faced north, and the other faced south. The open strip was five cubits wide all the way around."
     },
     {
      "v": 12,
-     "text": "The building that faced the temple yard{q} on the west side was about 123 feet wide. Its wall was 8.75 feet thick all around, and the building was about 158 feet long.{r}"
+     "text": "The building facing the separate area on the west side was seventy cubits wide. Its wall was five cubits thick all the way around, and the building was ninety cubits long."
     },
     {
      "v": 13,
-     "text": "Then he measured the temple. It was 175 feet long. The yard and the building, with its walls, were also 175 feet long.{s}"
+     "text": "He measured the temple at one hundred cubits long. The separate area, its building and walls likewise measured one hundred cubits in length."
     },
     {
      "v": 14,
-     "text": "The front of the temple, with the yard on its east side, was 175 feet wide.{t}"
+     "text": "The front of the temple and its separate area together measured one hundred cubits across on the east."
     },
     {
      "v": 15,
-     "text": "He measured the length of the building that faced the yard at the back, with its balconies{u} on both sides. It was 175 feet.\nThe main hall, the inner room,{v} and the porches of the courtyard,"
+     "text": "He measured the length of the building facing the separate area at the rear, with its galleries on either side: one hundred cubits. As for the inner hall and the vestibules of the court,{f}"
     },
     {
      "v": 16,
-     "text": "The doorways, the narrow windows, and the balconies around all three, across from the doorway, were covered with wood on every side. The wood reached from the floor up to the windows, and the windows had covers too.{w}"
+     "text": "the thresholds, recessed windows and galleries around all three had wood paneling all around from the floor up to the windows opposite the threshold. The windows were covered.{g}"
     },
     {
      "v": 17,
-     "text": "up to the space above the door, and into the inner room and outside it. Carvings in even rows{x} covered every wall all around, inside and outside."
+     "text": "Above the entrance, as far as the inner temple and on the outer side, on every wall all around, inside and outside, there were measured panels.{h}"
     },
     {
      "v": 18,
-     "text": "They showed winged guardians{y} and palm trees in turn, with a palm tree between each pair of guardians. Each guardian had two faces."
+     "text": "Cherubim and palm trees were carved there, with one palm between each pair of cherubim. Each cherub had two faces."
     },
     {
      "v": 19,
-     "text": "On one side, a person’s face looked toward a palm tree. On the other side, a young lion’s face looked toward the next palm tree. These carvings circled the whole temple."
+     "text": "A human face looked toward the palm on one side, and a young lion’s face looked toward the palm on the other. This pattern ran around the entire temple."
     },
     {
      "v": 20,
-     "text": "From the floor to the space above the door, winged guardians and palm trees were carved on the walls of the main hall.{z}"
+     "text": "Cherubim and palms were carved from the ground to above the entrance, on the wall of the temple hall."
     },
     {
      "v": 21,
-     "text": "The main hall had square door frames. In front of the holy place stood an object that looked like"
+     "text": "The doorposts of the temple hall were square. The front of the sanctuary had the same appearance.{i}"
     },
     {
      "v": 22,
-     "text": "an altar made of wood. It was 5.25 feet high and 3.5 feet long.{aa}{ab} Wood formed its corners, its base,{ac} and its sides. The man said, “This is the table that is in Yahweh’s presence.”"
+     "text": "There was a wooden altar three cubits high and two cubits long. Its corners, length and sides were of wood. He told me, “This is the table that stands before Yahweh.”{j}"
     },
     {
      "v": 23,
-     "text": "A double door opened into the main hall, and another into the holy place."
+     "text": "There were two doors, one for the temple hall and one for the sanctuary."
     },
     {
      "v": 24,
-     "text": "Each door had two panels that swung on hinges, two for one door and two for the other."
+     "text": "The doors each had two swinging leaves, two for one door and two for the other."
     },
     {
      "v": 25,
-     "text": "Winged guardians and palm trees were carved on the doors of the main hall, just as they were on the walls. A wooden roof{ad} stood over the front of the porch outside."
+     "text": "The doors of the temple hall were carved with cherubim and palm trees like the walls, and a thick wooden projection stood outside at the front of the vestibule.{k}"
     },
     {
      "v": 26,
-     "text": "Narrow windows and palm trees were on both sides of the porch, on its side walls, and on the temple’s side rooms and roofs."
+     "text": "Recessed windows and palm trees were on both sides along the shoulders of the vestibule, and along the temple’s side chambers and the projections."
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "41:1",
-     "text": "Hebrew: hekal. It is the main hall of the temple, also called “the holy place.”"
+     "text": "The WLC ends with the width of the tent. Its precise reference in these dimensions is uncertain; it has not been omitted."
     },
     {
      "m": "b",
-     "ref": "41:1",
-     "text": "Hebrew: 6 cubits (about 3.2 meters)."
+     "ref": "41:3",
+     "text": "The two measurements are six and seven cubits. Only the second is explicitly called width; the dimensions are not harmonized."
     },
     {
      "m": "c",
-     "ref": "41:1",
-     "text": "The Hebrew adds “the width of the tent.” The Septuagint is different here."
+     "ref": "41:6",
+     "text": "The arrangement is described as three and thirty times, commonly understood as thirty side chambers in each of three tiers. The Hebrew distinguishes two walls or levels of support but does not specify fastenings."
     },
     {
      "m": "d",
-     "ref": "41:2",
-     "text": "Hebrew: 10 cubits (about 5.3 meters); 5 cubits (about 2.6 meters); 40 cubits (about 21 meters); 20 cubits (about 11 meters)."
+     "ref": "41:7",
+     "text": "Hebrew is compressed about what widens and winds upward; it does not explicitly identify stairs or another means of ascent."
     },
     {
      "m": "e",
-     "ref": "41:3",
-     "text": "This follows the Hebrew. The Septuagint says “and the walls beside the entrance were seven cubits on each side.”"
+     "ref": "41:8",
+     "text": "The final Hebrew term is difficult; readings include the large cubit or the base’s outer extent. A full reed of six cubits is explicit."
     },
     {
      "m": "f",
-     "ref": "41:3",
-     "text": "Hebrew: 2 cubits (about 1.1 meters); 6 cubits (about 3.2 meters); 7 cubits (about 3.7 meters)."
+     "ref": "41:15",
+     "text": "Gallery is a conventional rendering of a difficult architectural word. The description continues into the next verse."
     },
     {
      "m": "g",
-     "ref": "41:4",
-     "text": "Hebrew: 20 cubits (about 11 meters); 20 cubits (about 11 meters)."
+     "ref": "41:16",
+     "text": "The Hebrew has the floor, windows and extensive wood paneling, but their exact arrangement is uncertain. Recessed carries forward the window term in 40:16."
     },
     {
      "m": "h",
-     "ref": "41:5",
-     "text": "Hebrew: 6 cubits (about 3.2 meters); 4 cubits (about 2.1 meters)."
+     "ref": "41:17",
+     "text": "The verse ends with measurements or measured sections; paneling is continued from the previous lines."
     },
     {
      "m": "i",
-     "ref": "41:6",
-     "text": "Hebrew: “side room upon side room, three and thirty times.” This is usually understood as three floors of thirty rooms."
+     "ref": "41:21",
+     "text": "Hebrew says the appearance was like the appearance, without identifying the comparison more closely."
     },
     {
      "m": "j",
-     "ref": "41:7",
-     "text": "The Hebrew of this verse is hard to understand."
+     "ref": "41:22",
+     "text": "The WLC repeats its length in this verse. The draft retains that term instead of replacing it with a proposed material feature or a width. The speaker calls the altar a table."
     },
     {
      "m": "k",
-     "ref": "41:8",
-     "text": "Hebrew: 6 cubits (about 3.2 meters)."
-    },
-    {
-     "m": "l",
-     "ref": "41:8",
-     "text": "Or “a full rod of six long cubits.” The Hebrew word atsilah is uncertain."
-    },
-    {
-     "m": "m",
-     "ref": "41:9",
-     "text": "Hebrew: 5 cubits (about 2.6 meters)."
-    },
-    {
-     "m": "n",
-     "ref": "41:10",
-     "text": "These were probably the rooms in 42:1 to 14."
-    },
-    {
-     "m": "o",
-     "ref": "41:10",
-     "text": "Hebrew: 20 cubits (about 11 meters)."
-    },
-    {
-     "m": "p",
-     "ref": "41:11",
-     "text": "Hebrew: 5 cubits (about 2.6 meters)."
-    },
-    {
-     "m": "q",
-     "ref": "41:12",
-     "text": "Hebrew: gizrah, “the separate place.” It was a fenced open area behind the temple. The word is also used in verses 13 and 14."
-    },
-    {
-     "m": "r",
-     "ref": "41:12",
-     "text": "Hebrew: 70 cubits (about 37 meters); 5 cubits (about 2.6 meters); 90 cubits (about 47 meters)."
-    },
-    {
-     "m": "s",
-     "ref": "41:13",
-     "text": "Hebrew: 100 cubits (about 53 meters); 100 cubits (about 53 meters)."
-    },
-    {
-     "m": "t",
-     "ref": "41:14",
-     "text": "Hebrew: 100 cubits (about 53 meters)."
-    },
-    {
-     "m": "u",
-     "ref": "41:15",
-     "text": "The Hebrew word is uncertain. It is also used in verse 16 and in 42:3 and 5. It may mean “terraces” or “balconies.”"
-    },
-    {
-     "m": "v",
-     "ref": "41:15",
-     "text": "Hebrew: “the inner main hall.” It is the Most Holy Place."
-    },
-    {
-     "m": "w",
-     "ref": "41:16",
-     "text": "The Hebrew of verses 15 to 17 is hard to understand."
-    },
-    {
-     "m": "x",
-     "ref": "41:17",
-     "text": "Hebrew: “measures.” It may mean “panels” or “measured.” The sense is uncertain."
-    },
-    {
-     "m": "y",
-     "ref": "41:18",
-     "text": "Hebrew: cherubim. These are winged guardian beings."
-    },
-    {
-     "m": "z",
-     "ref": "41:20",
-     "text": "The Hebrew of the last words is uncertain."
-    },
-    {
-     "m": "aa",
-     "ref": "41:22",
-     "text": "Hebrew: 3 cubits (about 1.6 meters) high; 2 cubits (about 1.1 meters) long."
-    },
-    {
-     "m": "ab",
-     "ref": "41:22",
-     "text": "The Septuagint adds “and two cubits wide” (about 1.1 meters)."
-    },
-    {
-     "m": "ac",
-     "ref": "41:22",
-     "text": "This follows the Septuagint. The Hebrew says “its length.”"
-    },
-    {
-     "m": "ad",
      "ref": "41:25",
-     "text": "Or “doorstep.” The Hebrew word is uncertain."
+     "text": "The wooden projection term is uncertain; the plural in verse 26 is kept distinct from the side chambers."
     }
    ],
    "subheads": {
@@ -6747,165 +6652,125 @@
    "verses": [
     {
      "v": 1,
-     "text": "The man took me out to the outer courtyard along the road going north. He brought me to the rooms across from the fenced yard and across from the building on the north side."
+     "text": "He led me out into the outer court by the northward route. He brought me to the rooms on the north, opposite the separate area and opposite the building.{a}"
     },
     {
      "v": 2,
-     "text": "The building with the north door{a} was 175 feet long and 87.5 feet wide.{b}"
+     "text": "Along the hundred-cubit side was the north entrance. The width was fifty cubits."
     },
     {
      "v": 3,
-     "text": "One side faced the 35-foot space{c} that belonged to the inner courtyard. Across from it lay the paved area of the outer courtyard. The balconies looked at each other across three levels."
+     "text": "Between the twenty cubits belonging to the inner court and the pavement belonging to the outer court, gallery faced gallery on three levels.{b}"
     },
     {
      "v": 4,
-     "text": "In front of the rooms was a walkway 17.5 feet wide on the inner side, with a path 21 inches wide beside it.{d}{e} The doors of the rooms faced north."
+     "text": "In front of the rooms was a walkway ten cubits wide. Inward was a path of one cubit. The room entrances faced north.{c}"
     },
     {
      "v": 5,
-     "text": "The rooms on the top floor were narrower, because the balconies took up more of their space than they did on the lower and middle floors."
+     "text": "The upper rooms were shorter, because the galleries took more space from them than from the lower and middle rooms of the building."
     },
     {
      "v": 6,
-     "text": "The rooms were on three floors and had no pillars like those of the courtyards. For that reason each upper floor was set farther back than the one below it."
+     "text": "The rooms were in three tiers and had no columns like those of the courts. So the upper level was set back from the lower and middle levels above the ground."
     },
     {
      "v": 7,
-     "text": "A wall stood outside, running alongside the rooms toward the outer courtyard. It was 87.5 feet long.{f}"
+     "text": "On the outer-court side, a wall ran along the front of the rooms. It was fifty cubits long."
     },
     {
      "v": 8,
-     "text": "The rooms next to the outer courtyard were 87.5 feet long, but the rooms facing the main hall were 175 feet long.{g}"
+     "text": "The rooms along the outer court were fifty cubits long, while the side facing the main sanctuary was a hundred cubits."
     },
     {
      "v": 9,
-     "text": "Below these rooms was an entrance{h} on the east side, where a person comes in from the outer courtyard."
+     "text": "Below these rooms was the approach from the east for anyone coming to them from the outer court.{d}"
     },
     {
      "v": 10,
-     "text": "There were also rooms along the thickness of the courtyard wall on the south side,{i} across from the fenced yard and the building."
+     "text": "Within the breadth of the court wall, on the east side, were rooms facing the separate area and the building.{e}"
     },
     {
      "v": 11,
-     "text": "A walkway ran in front of them. These rooms looked just like the northern ones, with the same length and width. They had the same exits, plans, and doors."
+     "text": "A passage ran in front of them, like the one at the rooms on the north. Their lengths and widths matched, as did all their exits, layouts and entrances."
     },
     {
      "v": 12,
-     "text": "As with the doors of the southern rooms, there was a door where the walkway began, on the path beside the matching wall to the east, where a person enters.{j}"
+     "text": "The entrances corresponded to those of the rooms on the south. There was an entrance at the head of the passage, which ran along the front of the wall as one came in from the east.{f}"
     },
     {
      "v": 13,
-     "text": "Then he told me, “The north rooms and the south rooms by the fenced yard are holy rooms. The priests who come near to Yahweh will eat the most holy offerings there. They will also set down the most holy offerings there: the grain, the sin offering, and the guilt offering. The place is holy."
+     "text": "He told me, “The rooms to the north and to the south that face the separate area are holy rooms. There the priests who draw near to Yahweh will eat the most holy offerings. There they will set down the most holy offerings, including the grain offering, the sin offering and the guilt offering, because the place is holy."
     },
     {
      "v": 14,
-     "text": "When the priests go in, they must not go out of the holy place into the outer courtyard until they take off the clothes they wore to serve. Those clothes are holy. They must change into different clothes before going near the area that belongs to the people.”"
+     "text": "Once the priests enter, they are not to go out from the holy area into the outer court as they are. They must leave the clothes they minister in there, because those clothes are holy. They must put on other clothes before going near the area for the people.”"
     },
     {
      "v": 15,
-     "text": "After he finished measuring inside the temple, he led me out by way of the east gate. He then measured the whole area around it."
+     "text": "When he finished measuring the interior of the temple complex, he led me out through the east-facing gate and measured the area all around."
     },
     {
      "v": 16,
-     "text": "He measured the east side with the measuring rod.{k} It was 5,250 feet by the rod.{l}"
+     "text": "He measured the east side with the measuring reed: five hundred reeds, as measured with the reed along that side.{g}"
     },
     {
      "v": 17,
-     "text": "He measured the north side. It was also 5,250 feet by the rod.{m}"
+     "text": "He measured the north side: five hundred reeds, as measured with the reed along that side."
     },
     {
      "v": 18,
-     "text": "He measured the south side, and it was 5,250 feet by the rod.{n}"
+     "text": "He measured the south side: five hundred reeds with the measuring reed."
     },
     {
      "v": 19,
-     "text": "On the west side he did the same, and it was 5,250 feet by the rod.{o}"
+     "text": "He went around to the west side and measured five hundred reeds with the measuring reed."
     },
     {
      "v": 20,
-     "text": "He measured the area on all four sides. A wall surrounded it, 5,250 feet long and 5,250 feet wide,{p} to keep the holy things apart from the ordinary."
+     "text": "He measured the area on all four sides. A wall went all around it, five hundred long and five hundred wide, to separate what was holy from what was common.{h}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "42:2",
-     "text": "The Hebrew is hard to understand. It may mean “the rooms with a north door were 175 feet long.” The Septuagint is different."
+     "ref": "42:1",
+     "text": "Separate area renders the same term as in chapter 41 and is distinct from the building."
     },
     {
      "m": "b",
-     "ref": "42:2",
-     "text": "Hebrew: 100 cubits (about 53 meters); 50 cubits (about 26 meters)."
+     "ref": "42:3",
+     "text": "The Hebrew does not repeat the unit for twenty; cubits are understood from the neighboring measurements. Gallery is a conventional rendering of an uncertain architectural term."
     },
     {
      "m": "c",
-     "ref": "42:3",
-     "text": "Hebrew: “the twenty.” That is 20 cubits (about 11 meters), the open space in 41:10."
+     "ref": "42:4",
+     "text": "The WLC gives a walkway ten cubits wide and a path of one cubit. The figures are kept separate; the particular dimension for one cubit is not identified."
     },
     {
      "m": "d",
-     "ref": "42:4",
-     "text": "Hebrew: 10 cubits (about 5.3 meters); 1 cubit (about 53 centimeters)."
+     "ref": "42:9",
+     "text": "The Masoretic reading tradition gives a form suggesting the person who brings someone in. Approach expresses the described access without naming a gate."
     },
     {
      "m": "e",
-     "ref": "42:4",
-     "text": "This follows the Hebrew. The Septuagint says “the length reached to a hundred cubits.”"
+     "ref": "42:10",
+     "text": "The WLC says east here; verses 12–13 describe south-side rooms and the eastern approach. The directions are not harmonized."
     },
     {
      "m": "f",
-     "ref": "42:7",
-     "text": "Hebrew: 50 cubits (about 26 meters)."
+     "ref": "42:12",
+     "text": "The path-and-wall description is compressed, and the wall’s descriptive term is uncertain. No precise wall shape is supplied."
     },
     {
      "m": "g",
-     "ref": "42:8",
-     "text": "Hebrew: 50 cubits (about 26 meters); 100 cubits (about 53 meters)."
+     "ref": "42:16",
+     "text": "The written form says cubits here, but the reading tradition supplies hundred and the following noun gives reeds. The draft follows five hundred reeds as also in 17–19. The reed is defined in 40:5."
     },
     {
      "m": "h",
-     "ref": "42:9",
-     "text": "This follows the written Hebrew. The Hebrew margin says “the one who brings in.”"
-    },
-    {
-     "m": "i",
-     "ref": "42:10",
-     "text": "This follows the Septuagint. The Hebrew says “east.”"
-    },
-    {
-     "m": "j",
-     "ref": "42:12",
-     "text": "The Hebrew of this verse is hard to understand."
-    },
-    {
-     "m": "k",
-     "ref": "42:16",
-     "text": "This follows the Hebrew margin. The written Hebrew says “five cubits, rods.” The Septuagint says “five hundred cubits.”"
-    },
-    {
-     "m": "l",
-     "ref": "42:16",
-     "text": "Hebrew: 500 rods (about 1.6 kilometers)."
-    },
-    {
-     "m": "m",
-     "ref": "42:17",
-     "text": "Hebrew: 500 rods (about 1.6 kilometers)."
-    },
-    {
-     "m": "n",
-     "ref": "42:18",
-     "text": "Hebrew: 500 rods (about 1.6 kilometers)."
-    },
-    {
-     "m": "o",
-     "ref": "42:19",
-     "text": "Hebrew: 500 rods (about 1.6 kilometers)."
-    },
-    {
-     "m": "p",
      "ref": "42:20",
-     "text": "Hebrew: “five hundred long and five hundred wide,” with no unit. Rods fit verses 16 to 19."
+     "text": "The WLC gives five hundred for each dimension without specifying a unit in the summary. Verses 16–19 specify reeds."
     }
    ],
    "subheads": {
@@ -6925,203 +6790,153 @@
    "verses": [
     {
      "v": 1,
-     "text": "The man now walked me over to the gate that looked east."
+     "text": "Then he led me to the gate facing east."
     },
     {
      "v": 2,
-     "text": "From the east came the glory of the God of Israel. Its sound roared like many waters,{a} and the earth glowed with His glory."
+     "text": "The glory of Israel’s God was coming from the east. His voice was like the roar of abundant waters, and the earth shone with his glory."
     },
     {
      "v": 3,
-     "text": "It matched the vision I saw when I{b} came to destroy the city, and the visions I saw by the Kebar River. I dropped to the ground and pressed my face down."
+     "text": "It looked like the vision I had seen when I came to destroy the city, and like the vision I had seen at the Kebar River. I fell facedown.{a}"
     },
     {
      "v": 4,
-     "text": "Through the east gate, the glory of Yahweh entered the temple."
+     "text": "Yahweh’s glory entered the temple through the gate facing east."
     },
     {
      "v": 5,
-     "text": "Then the Spirit raised me up and led me into the inner courtyard. And there it was! The glory of Yahweh filled the temple."
+     "text": "A spirit lifted me and brought me into the inner court. The temple was filled with Yahweh’s glory.{b}"
     },
     {
      "v": 6,
-     "text": "Someone spoke to me from inside the temple, and the man was standing by my side."
+     "text": "I heard someone speaking to me from the temple. A man was standing beside me."
     },
     {
      "v": 7,
-     "text": "The voice said, “Mortal one, here is the place for My throne, and here is the place where I rest My feet. Here I will make My home among Israel’s people forever. The people of Israel and their kings will never again make My holy name unclean. They will not be unfaithful to Me, and they will not set up the dead bodies of their kings{c} at their hilltop shrines.{d}"
+     "text": "The voice said to me, “Mortal one, this is the place of my throne and the place for the soles of my feet, where I will dwell among the Israelites forever. The house of Israel and their kings will never again defile my holy name by their unfaithfulness and by the bodies of their kings at their high places.{c}"
     },
     {
      "v": 8,
-     "text": "They built their doorway right next to My doorway and their door post beside My door post, with only a wall between us. They made My holy name unclean by the disgusting things they did, so I destroyed them in My anger."
+     "text": "They put their threshold beside my threshold and their doorpost beside my doorpost, with only the wall between me and them. They defiled my holy name by the detestable things they did, so I consumed them in my anger."
     },
     {
      "v": 9,
-     "text": "Now let them put their unfaithfulness far away from Me, along with the dead bodies of their kings.{e} Then I will live among them forever."
+     "text": "Now let them put their unfaithfulness and their kings’ bodies far from me, and I will dwell among them forever."
     },
     {
      "v": 10,
-     "text": "“Mortal one, describe the temple to the people of Israel. When they see it, they will feel shame for their sins. Have them study its plan."
+     "text": "Mortal one, describe the temple to the house of Israel. Let them be ashamed of their wrongs and measure out its design."
     },
     {
      "v": 11,
-     "text": "If they feel shame{f} for all they have done, show them the temple’s design and layout, its exits and entrances, its shapes, and all its rules and teachings. Write them down while they watch, so that they can keep the whole plan and obey all its rules."
+     "text": "If they are ashamed of everything they have done, show them the temple’s form and layout, its exits and entrances, all its forms and all its statutes, all its forms and all its instructions. Write it down before their eyes so they may keep to its whole design and all its statutes and put them into practice.{d}"
     },
     {
      "v": 12,
-     "text": "This is the law of the temple: On top of the mountain, all the land around the temple is most holy. That is the law of the temple."
+     "text": "This is the instruction for the temple: all its territory around the mountaintop is most holy. This is the instruction for the temple."
     },
     {
      "v": 13,
-     "text": "“Here are the altar’s sizes, measured in cubits. In this vision a cubit is a cubit plus a handbreadth.{g} A gutter{h} runs around its base. The gutter is 21 inches deep and 21 inches across, and the rim along its edge is 10.5 inches wide.{i} Now this is how tall the altar is:{j}"
+     "text": "These are the altar’s dimensions in cubits, each cubit being one cubit plus a handbreadth. The base channel is a cubit deep and a cubit wide, with a border of one span at its edge all the way around. This is the bottom of the altar.{e}"
     },
     {
      "v": 14,
-     "text": "From the base on the ground to the lower ledge it is 3.5 feet, and the ledge is 21 inches wide. From the smaller ledge to the larger ledge it is 7 feet, and that ledge is also 21 inches wide.{k}"
+     "text": "From the base channel at ground level up to the lower ledge is two cubits, and the ledge is one cubit wide. From the smaller ledge up to the larger ledge is four cubits, and the ledge is a cubit wide."
     },
     {
      "v": 15,
-     "text": "The altar hearth{l} stands 7 feet high,{m} and four horns rise up from it.{n}"
+     "text": "The altar hearth rises four cubits, and four horns project upward from the hearth.{f}"
     },
     {
      "v": 16,
-     "text": "The hearth forms a square, 21 feet on each side,{o} so all four sides are equal."
+     "text": "The hearth is a square, twelve cubits long by twelve cubits wide on its four sides."
     },
     {
      "v": 17,
-     "text": "The upper ledge is square too, 24.5 feet long and 24.5 feet wide, with a rim of 10.5 inches all around it and a gutter of 21 inches all around.{p} Its steps face east.”"
+     "text": "The ledge is fourteen cubits long by fourteen cubits wide on its four sides. It has a half-cubit border all around, and its base channel is a cubit all around. Its steps face east.”"
     },
     {
      "v": 18,
-     "text": "Then he said to me, “Mortal one, the Lord Yahweh says: These are the rules for the altar on the day it is built, for burning offerings on it and for splashing blood on it."
+     "text": "He told me, “Mortal one, Lord Yahweh says: These are the altar regulations for the day it is made, for presenting burnt offerings on it and splashing blood against it."
     },
     {
      "v": 19,
-     "text": "To the priests from the family of Levi, the descendants of Zadok, who come near to Me to serve Me, you must give a young bull for a sin offering, says the Lord Yahweh."
+     "text": "You will give the Levitical priests from Zadok’s line, who come near to serve me, a young bull as a sin offering,” declares Lord Yahweh."
     },
     {
      "v": 20,
-     "text": "Take some of its blood and put it on the four horns of the altar, on the four corners of the ledge, and all around the rim. By doing this you will make the altar clean and cover its sin."
+     "text": "“Take some of its blood and put it on the altar’s four horns, the four corners of the ledge and the border all around. In this way cleanse the altar and make atonement for it."
     },
     {
      "v": 21,
-     "text": "Then take the bull of the sin offering and burn it in the place set aside for it in the temple area, outside the holy place."
+     "text": "Take the bull for the sin offering, and have it burned at the appointed place of the temple complex, outside the sanctuary.{g}"
     },
     {
      "v": 22,
-     "text": "A male goat with no fault{q} must be offered as a sin offering on the second day. The priests will cleanse the altar, the way they cleansed it with the bull."
+     "text": "On the second day present a male goat without defect as a sin offering. They are to cleanse the altar as they cleansed it with the bull."
     },
     {
      "v": 23,
-     "text": "When you finish making it clean, bring a young bull with no fault and a ram from the flock with no fault."
+     "text": "When you finish cleansing it, present a young bull without defect and a ram from the flock without defect."
     },
     {
      "v": 24,
-     "text": "Bring them before Yahweh. Salt will be thrown on them by the priests, and the animals will go up in flames as a burnt offering for Yahweh."
+     "text": "Present them before Yahweh. The priests are to throw salt on them and offer them to Yahweh as a burnt offering."
     },
     {
      "v": 25,
-     "text": "For seven days you must prepare one goat each day as a sin offering. A young bull and a ram from the flock, both with no fault, must also be made ready."
+     "text": "For seven days prepare a goat as a sin offering each day. They are also to prepare a young bull and a ram from the flock, both without defect."
     },
     {
      "v": 26,
-     "text": "For seven days the priests will cover the altar’s sin and make it clean. In this way they will give it to God.{r}"
+     "text": "For seven days they are to make atonement for the altar and cleanse it, and so consecrate it.{h}"
     },
     {
      "v": 27,
-     "text": "When the seven days are over, the priests will lay your burnt offerings and your peace offerings on the altar, beginning on the eighth day. Then I will accept you, says the Lord Yahweh.”"
+     "text": "When the days are complete, from the eighth day onward the priests are to offer your burnt offerings and fellowship offerings on the altar. Then I will accept you,” declares Lord Yahweh."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "43:2",
-     "text": "The Septuagint says “a voice of an army, like the sound of many people shouting.”"
+     "ref": "43:3",
+     "text": "The WLC has the first person when I came, not when he came. The vision by the Kebar River is separately recalled."
     },
     {
      "m": "b",
-     "ref": "43:3",
-     "text": "This follows the Hebrew. Some ancient copies say “he.” The Septuagint says “when I went in to anoint the city.”"
+     "ref": "43:5",
+     "text": "The Hebrew has no possessive or article before spirit in this verse. Compare other scenes where the Spirit lifts the prophet."
     },
     {
      "m": "c",
      "ref": "43:7",
-     "text": "Or “memorial monuments.” The Hebrew word can mean both."
+     "text": "Hebrew can refer to the kings’ high places or, with a different reading, their deaths. Unfaithfulness renders the text’s prostitution metaphor in context."
     },
     {
      "m": "d",
-     "ref": "43:7",
-     "text": "This follows the Hebrew. Some ancient copies say “at their death.”"
+     "ref": "43:11",
+     "text": "The Hebrew repeats forms in its detailed list. Both occurrences are retained; they are not two newly named categories."
     },
     {
      "m": "e",
-     "ref": "43:9",
-     "text": "The Septuagint says “the murders of their princes.”"
+     "ref": "43:13",
+     "text": "The cubit plus a handbreadth matches 40:5. Base channel and bottom are approximate architectural terms. The span at the edge is a different measure."
     },
     {
      "m": "f",
-     "ref": "43:11",
-     "text": "The Septuagint says “and they will carry their punishment.”"
+     "ref": "43:15",
+     "text": "The WLC uses two related forms for the altar hearth in this and the next verse."
     },
     {
      "m": "g",
-     "ref": "43:13",
-     "text": "See the note at 40:5. A handbreadth is about 3 inches (7.5 centimeters)."
+     "ref": "43:21",
+     "text": "Hebrew places the burning at the temple’s assigned site outside the sanctuary. It does not specify a compass direction."
     },
     {
      "m": "h",
-     "ref": "43:13",
-     "text": "Hebrew: “bosom.” It means the gutter or base around the foot of the altar. The word is also used in verses 14 and 17."
-    },
-    {
-     "m": "i",
-     "ref": "43:13",
-     "text": "Hebrew: 1 cubit (about 53 centimeters); 1 cubit (about 53 centimeters); 1 span (about 26 centimeters)."
-    },
-    {
-     "m": "j",
-     "ref": "43:13",
-     "text": "This follows the Septuagint. The Hebrew says “its back” or “its mound.”"
-    },
-    {
-     "m": "k",
-     "ref": "43:14",
-     "text": "Hebrew: 2 cubits (about 1.1 meters); 1 cubit (about 53 centimeters); 4 cubits (about 2.1 meters); 1 cubit (about 53 centimeters)."
-    },
-    {
-     "m": "l",
-     "ref": "43:15",
-     "text": "Hebrew: har’el, which may mean “mountain of God.” In the second half of verse 15 and in verse 16 the written Hebrew says ariel."
-    },
-    {
-     "m": "m",
-     "ref": "43:15",
-     "text": "Hebrew: 4 cubits (about 2.1 meters)."
-    },
-    {
-     "m": "n",
-     "ref": "43:15",
-     "text": "The Septuagint says “and above the horns, one cubit.”"
-    },
-    {
-     "m": "o",
-     "ref": "43:16",
-     "text": "Hebrew: 12 cubits (about 6.3 meters); 12 cubits (about 6.3 meters)."
-    },
-    {
-     "m": "p",
-     "ref": "43:17",
-     "text": "Hebrew: 14 cubits (about 7.4 meters); 14 cubits (about 7.4 meters); half a cubit (about 26 centimeters); 1 cubit (about 53 centimeters)."
-    },
-    {
-     "m": "q",
-     "ref": "43:22",
-     "text": "The Septuagint says “two young goats with no fault.”"
-    },
-    {
-     "m": "r",
      "ref": "43:26",
-     "text": "Hebrew: “fill its hand.” This is a way of saying to set apart for God. The Septuagint says “and they will make it holy.”"
+     "text": "Hebrew has fill its hand, normally an expression of installation or consecration, here applied to the altar."
     }
    ],
    "subheads": {
@@ -7143,204 +6958,154 @@
    "verses": [
     {
      "v": 1,
-     "text": "After that, the man turned me around toward the outer gate of the holy place, the one that looks east. It was closed."
+     "text": "He brought me back to the outer gate of the sanctuary facing east. It was shut."
     },
     {
      "v": 2,
-     "text": "Yahweh told me, “Keep this gate closed. Nobody may open it or walk through it, since Yahweh, the God of Israel, has entered through it. So it must be kept closed."
+     "text": "Yahweh told me, “This gate must stay shut. It must not be opened, and no one may enter through it, because Yahweh, Israel’s God, entered through it. So it must stay shut."
     },
     {
      "v": 3,
-     "text": "Only the prince{a} is allowed to sit inside the gateway and eat a meal in Yahweh’s presence. He must enter through the porch of the gate and leave by that same route.”"
+     "text": "The ruler, because he is the ruler, may sit in the gateway to eat food before Yahweh. He must enter by way of the gate’s vestibule and leave the same way.”{a}"
     },
     {
      "v": 4,
-     "text": "Next the man brought me around to the north gate, facing the temple. I looked up, and Yahweh’s glory was filling Yahweh’s temple! I fell flat on the ground, face down."
+     "text": "Then he brought me through the north gate to the front of the temple. I saw that Yahweh’s glory filled Yahweh’s temple, and I fell facedown."
     },
     {
      "v": 5,
-     "text": "Yahweh said, “Mortal one, concentrate. Use your eyes to look and your ears to listen to everything I tell you about the rules and laws of Yahweh’s temple. Take note of who may go into the temple and who must be kept out of the holy place.{b}"
+     "text": "Yahweh told me, “Mortal one, pay attention. See with your eyes and hear with your ears everything I tell you about all the statutes and instructions of Yahweh’s temple. Pay attention to entering the temple and to every exit from the sanctuary."
     },
     {
      "v": 6,
-     "text": "Tell the rebellious people,{c} the people of Israel, that the Lord Yahweh says: People of Israel, enough of your disgusting practices!"
+     "text": "Say to the rebellious house of Israel: Lord Yahweh says, ‘Enough of all your detestable deeds, house of Israel!"
     },
     {
      "v": 7,
-     "text": "You brought strangers into My holy place, people whose hearts and bodies were not committed to Me. You made My temple unclean while you offered Me My food, the fat and the blood. Those people{d} broke My agreement, on top of all your other disgusting practices."
+     "text": "You brought foreigners uncircumcised in heart and flesh into my sanctuary, profaning my temple while you brought my food offering, fat and blood. They broke my covenant, adding to all your detestable deeds.{b}"
     },
     {
      "v": 8,
-     "text": "My holy things were not guarded by you. Instead you hired others{e} to guard My holy place in your place."
+     "text": "You did not take charge of my holy things yourselves. Instead, you appointed others to take charge of the duties in my sanctuary on your behalf.’"
     },
     {
      "v": 9,
-     "text": "The Lord Yahweh says: No stranger may come into My holy place if his heart and body are not committed to Me. This includes every foreigner who lives among the Israelites."
+     "text": "Lord Yahweh says, ‘No foreigner uncircumcised in heart and flesh may enter my sanctuary. This applies to any foreigner living among the Israelites."
     },
     {
      "v": 10,
-     "text": "“The Levites went far from Me when Israel wandered away. They followed their idols{f} and left Me. They will carry the weight of their guilt."
+     "text": "But the Levites who went far from me when Israel strayed, following their idols away from me, will bear their wrongdoing."
     },
     {
      "v": 11,
-     "text": "They will serve in My holy place as workers. They will watch over the temple gates and do the work of the temple. They will kill the animals for the burnt offering and for the people’s sacrifices. They will stand before the people and serve them."
+     "text": "They will serve in my sanctuary, assigned to guard the temple gates and do temple work. They will slaughter the burnt offering and the sacrifice for the people and stand before the people to serve them."
     },
     {
      "v": 12,
-     "text": "These Levites served the people in front of their idols, and they caused Israel’s people to fall into sin. So I have raised My hand and made a vow against them, says the Lord Yahweh. They will carry the weight of their guilt."
+     "text": "Since they served the people before their idols and became a stumbling block that led the house of Israel into wrongdoing, I have raised my hand in oath against them,’ declares Lord Yahweh. ‘They must bear their wrongdoing."
     },
     {
      "v": 13,
-     "text": "They may not come near Me to serve as My priests. They may not touch My holy things or the most holy ones. They must carry their shame and the disgusting things they did.{g}"
+     "text": "They must not approach me to serve me as priests or approach any of my holy things, the most holy offerings. They will bear their disgrace and the consequences of the detestable things they have done."
     },
     {
      "v": 14,
-     "text": "I will put them in charge of the temple’s daily work, all its jobs and everything that must be done there."
+     "text": "I will put them in charge of temple duties, all the work and all that needs to be done there."
     },
     {
      "v": 15,
-     "text": "“But the priests from the family of Levi, the descendants of Zadok, kept watch over My holy place while Israel’s people were leaving Me. These priests will come near to serve Me. They will stand before Me and present the fat and the blood, says the Lord Yahweh."
+     "text": "But the Levitical priests descended from Zadok, who kept charge of my sanctuary when the Israelites strayed from me, will draw near to serve me. They will stand before me to present fat and blood to me,’ declares Lord Yahweh."
     },
     {
      "v": 16,
-     "text": "They will go into My holy place. Near My table they will serve Me and carry out My orders."
+     "text": "‘They will enter my sanctuary and draw near to my table to serve me and keep charge of what I assign them."
     },
     {
      "v": 17,
-     "text": "Whenever they pass through the gates of the inner courtyard, they must dress in linen. No wool may touch them while they serve at those gates or inside the courtyard."
+     "text": "When they enter the gates of the inner court, they must wear linen clothes. No wool must be on them while they serve inside the gates of the inner court and within the temple."
     },
     {
      "v": 18,
-     "text": "Their turbans will be linen, and their shorts will be linen. Nothing that makes them sweat may be worn.{h}"
+     "text": "They must wear linen head coverings and linen undergarments around their waists. They must not belt themselves with anything that makes them sweat.{c}"
     },
     {
      "v": 19,
-     "text": "Suppose the priests go into the outer courtyard, where the people are.{i} Before they do, their serving clothes must come off. They will store those clothes in the holy rooms and put on different clothes. That way, they will not pass holiness to the people through their clothes."
+     "text": "When they go out to the outer court, the outer court where the people are, they will remove the clothes they wear while serving and leave them in the holy rooms. They will put on other clothes so that they do not make the people holy by means of their garments.{d}"
     },
     {
      "v": 20,
-     "text": "They must not shave their heads or let their hair grow long. Their hair must be cut short."
+     "text": "They must not shave their heads or let their hair grow wild. They must keep their hair neatly trimmed."
     },
     {
      "v": 21,
-     "text": "No priest may drink wine when he goes into the inner courtyard."
+     "text": "No priest may drink wine when entering the inner court."
     },
     {
      "v": 22,
-     "text": "They must not marry a widow or a divorced woman. A priest may choose only a young woman who has never been married, from Israel’s people, or a woman whose husband was a priest and has died.{j}"
+     "text": "They must not marry a widow or a divorced woman, but may marry a virgin from the descendants of the house of Israel or the widow of a priest."
     },
     {
      "v": 23,
-     "text": "They will teach My people how to tell holy things from ordinary things. They will show them how to know unclean from clean."
+     "text": "They will teach my people the difference between holy and common and make known to them the difference between unclean and clean."
     },
     {
      "v": 24,
-     "text": "If there is a dispute,{k} the priests will stand as judges and decide it by My laws. They will obey My laws and rules at all My special feasts, and they will keep My Sabbaths holy."
+     "text": "In a dispute they must stand as judges and decide it by my rulings. They must keep my instructions and statutes at all my appointed festivals and keep my Sabbaths holy."
     },
     {
      "v": 25,
-     "text": "No priest may go near a dead body, or he will become unclean. But he may make himself unclean for a father or mother, a son or daughter, a brother, or a sister who has no husband."
+     "text": "A priest must not go near a dead person and make himself unclean. But they may become unclean for a father, mother, son, daughter, brother or unmarried sister."
     },
     {
      "v": 26,
-     "text": "When a priest has been made clean, seven days must pass.{l}"
+     "text": "After he has been cleansed, seven days must be counted for him."
     },
     {
      "v": 27,
-     "text": "Then he may go into the holy place, to the inner courtyard, to serve. On that day he must bring a sin offering for himself, says the Lord Yahweh."
+     "text": "On the day he returns to the sanctuary, to the inner court to serve in the sanctuary, he must present his sin offering,’ declares Lord Yahweh."
     },
     {
      "v": 28,
-     "text": "“The priests will have this as their inheritance:{m} I am their inheritance. Give them no land in Israel. I am their share."
+     "text": "‘This is to be their inheritance: I am their inheritance. Do not give them landed property in Israel; I am their possession."
     },
     {
      "v": 29,
-     "text": "The grain offerings, the sin offerings, and the guilt offerings will be their food. Whatever is given to God for good{n} in Israel will be theirs."
+     "text": "They may eat the grain offering, the sin offering and the guilt offering. Each thing in Israel devoted irrevocably to Yahweh will belong to them.{e}"
     },
     {
      "v": 30,
-     "text": "The best of all the first harvest and all the special gifts will belong to the priests. You must give the first of your dough{o} to the priest, so that a blessing will rest on your home."
+     "text": "The first of every kind of firstfruits and every contribution of all kinds from your offerings will belong to the priests. Give the priest the first of your dough so that a blessing may rest on your house."
     },
     {
      "v": 31,
-     "text": "The priests must never eat a bird or animal that died by itself or was torn apart by wild animals.”"
+     "text": "The priests must not eat any bird or animal found dead or torn by another animal.’”"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "44:3",
-     "text": "Hebrew: nasi. It means a leader or chief. Ezekiel uses this word instead of “king” for Israel’s future ruler."
+     "text": "The ruler’s access is by way of the gate’s vestibule, without reopening or traversing the closed gate as an ordinary entrance."
     },
     {
      "m": "b",
-     "ref": "44:5",
-     "text": "The Hebrew is hard to understand. It says literally “the entrance of the house with all the exits of the holy place.”"
+     "ref": "44:7",
+     "text": "After addressing you for the people’s actions, Hebrew shifts to they broke my covenant. The precise antecedent of they is not resolved in the draft."
     },
     {
      "m": "c",
-     "ref": "44:6",
-     "text": "This follows the Hebrew. The Septuagint does not have “rebellious” and says “the house that makes Me angry.”"
+     "ref": "44:18",
+     "text": "Hebrew says not gird themselves with sweat, understood here as avoiding clothing that brings on sweat."
     },
     {
      "m": "d",
-     "ref": "44:7",
-     "text": "This follows the Hebrew. The Septuagint says “you.”"
+     "ref": "44:19",
+     "text": "Hebrew repeats the outer court and speaks of rendering the people holy through the garments, not of making the garments unclean. Compare 42:14."
     },
     {
      "m": "e",
-     "ref": "44:8",
-     "text": "This follows the Hebrew. The Septuagint says “you appointed others.”"
-    },
-    {
-     "m": "f",
-     "ref": "44:10",
-     "text": "Hebrew: gillulim. This is a scornful word for idols. It may mean “dung balls.”"
-    },
-    {
-     "m": "g",
-     "ref": "44:13",
-     "text": "This follows the Hebrew. The Septuagint says “for the mistake they made.”"
-    },
-    {
-     "m": "h",
-     "ref": "44:18",
-     "text": "The Septuagint says “they must not tie themselves tightly.”"
-    },
-    {
-     "m": "i",
-     "ref": "44:19",
-     "text": "The Hebrew says “to the outer courtyard” twice. The Septuagint says it once."
-    },
-    {
-     "m": "j",
-     "ref": "44:22",
-     "text": "Hebrew: “a widow who is a widow from a priest.”"
-    },
-    {
-     "m": "k",
-     "ref": "44:24",
-     "text": "The Septuagint says “in a judgment of blood.”"
-    },
-    {
-     "m": "l",
-     "ref": "44:26",
-     "text": "The Hebrew says “for him.” It means that he waits seven more days after he is made clean."
-    },
-    {
-     "m": "m",
-     "ref": "44:28",
-     "text": "This follows the Hebrew. Some ancient copies say “They will have no inheritance.”"
-    },
-    {
-     "m": "n",
      "ref": "44:29",
-     "text": "Hebrew: cherem. It means anything set apart for God that cannot be taken back."
-    },
-    {
-     "m": "o",
-     "ref": "44:30",
-     "text": "The Hebrew word is uncertain. It may mean “coarse flour.”"
+     "text": "Devoted irrevocably describes what is placed under the Hebrew herem restriction, not ordinary donations."
     }
    ],
    "subheads": {
@@ -7366,205 +7131,145 @@
    "verses": [
     {
      "v": 1,
-     "text": "“When you divide the land among the tribes, set aside a holy share for Yahweh. It will be about 8.3 miles long and about 3.3 miles{a} wide.{b} All of it will be holy.{c}"
+     "text": "“When you divide the land as an inheritance, set aside a holy portion of the land for Yahweh. It will be twenty-five thousand long and ten thousand wide. All the territory within its bounds will be holy.{a}"
     },
     {
      "v": 2,
-     "text": "Within it, a square piece 875 feet on each side will belong to the holy place, with a strip of open land 87.5 feet wide all around it.{d}"
+     "text": "Within it there will be a square five hundred by five hundred for the sanctuary, with fifty cubits of open land all around it.{b}"
     },
     {
      "v": 3,
-     "text": "From the measured area, mark off a strip about 8.3 miles long and about 3.3 miles wide.{e} The holy place, the Most Holy Place, will stand in it."
+     "text": "From this measured area mark off twenty-five thousand in length and ten thousand in width. Within it will be the sanctuary, a most holy place."
     },
     {
      "v": 4,
-     "text": "This is a holy part of the land. It is for the priests who work in the holy place and come near to serve Yahweh. It will give them room for their houses and holy ground for the holy place."
+     "text": "It is a holy portion of the land for the priests who serve at the sanctuary and approach Yahweh to serve him. It will provide a place for their houses and a holy area for the sanctuary."
     },
     {
      "v": 5,
-     "text": "Another strip, about 8.3 miles long and about 3.3 miles wide, will go to the Levites who work in the temple.{f} They will own it as places to live.{g}"
+     "text": "A tract twenty-five thousand long and ten thousand wide will belong to the Levites who serve at the temple. It will be their possession, with twenty rooms.{c}"
     },
     {
      "v": 6,
-     "text": "“Beside the holy share, give the city its own land, about 1.7 miles wide and about 8.3 miles long.{h} The whole nation of Israel will own it."
+     "text": "Next to the holy allotment, give the city a tract five thousand wide and twenty-five thousand long. It will belong to the entire house of Israel."
     },
     {
      "v": 7,
-     "text": "The prince will own land on each side of the holy share and the city’s land. It will touch both. On the west it will reach westward, and on the east it will reach eastward. Its length will match one of the tribes’ shares, from the western border to the eastern border."
+     "text": "The ruler will have land on both sides of the holy allotment and the city property, adjoining both. It will extend west from the western side and east from the eastern side. Its length along those sides will match one of the tribal portions, from the western boundary to the eastern boundary."
     },
     {
      "v": 8,
-     "text": "This land will be the prince’s own property in Israel. My princes will no longer crush My people. They will let the people of Israel have the land by their tribes."
+     "text": "This land will be his possession in Israel. My rulers will no longer oppress my people. They will give the land to the house of Israel according to its tribes.”"
     },
     {
      "v": 9,
-     "text": "“The Lord Yahweh says: That is enough, princes of Israel! Stop your violence and stealing. Do what is fair and right. Stop forcing My people off their land, says the Lord Yahweh."
+     "text": "Lord Yahweh says, “Enough, rulers of Israel! Put away violence and plunder. Practice justice and righteousness. Stop driving my people off their land,” declares Lord Yahweh."
     },
     {
      "v": 10,
-     "text": "Your scales must be honest. So must your dry measure and your liquid measure.{i}"
+     "text": "“Use honest scales, an honest ephah and an honest bath."
     },
     {
      "v": 11,
-     "text": "The two measures must be the same size. Each holds one tenth of a homer, and the homer is the standard for both.{j}"
+     "text": "The ephah and the bath must have the same capacity. A bath is a tenth of a homer, and an ephah is a tenth of a homer. Their size must be set by the homer."
     },
     {
      "v": 12,
-     "text": "A shekel must weigh twenty gerahs, which is about 0.4 ounce. Your mina will be made up of twenty shekels, twenty-five shekels, and fifteen shekels, which is about 1.5 pounds.{k}"
+     "text": "A shekel is twenty gerahs. For you a mina is twenty shekels, plus twenty-five shekels, plus fifteen shekels.{d}"
     },
     {
      "v": 13,
-     "text": "“This is the gift you must set aside: one sixtieth of your wheat and one sixtieth of your barley.{l}"
+     "text": "This is the contribution you are to set aside: one sixth of an ephah from each homer of wheat and one sixth of an ephah from each homer of barley."
     },
     {
      "v": 14,
-     "text": "The set share of olive oil is one hundredth of it.{m}"
+     "text": "The required amount of oil, measured by the bath, is a tenth of a bath from each cor. A cor is ten baths, a homer, for ten baths make a homer.{e}"
     },
     {
      "v": 15,
-     "text": "Also give one sheep out of every two hundred in Israel’s well-watered pastures.{n} These gifts are for the grain offerings, burnt offerings, and peace offerings, to cover the people’s sin, says the Lord Yahweh."
+     "text": "Take one animal from the flock for every two hundred from Israel’s well-watered pastures, to go with the grain offerings, burnt offerings and fellowship offerings to make atonement for the people,” declares Lord Yahweh."
     },
     {
      "v": 16,
-     "text": "All the people of the land must join in giving this gift to the prince of Israel."
+     "text": "“All the people of the land must contribute to this offering for the ruler in Israel."
     },
     {
      "v": 17,
-     "text": "The prince will be responsible for the burnt offerings, grain offerings, and drink offerings at the festivals, at the new moons, on the Sabbaths, and for every other special feast of Israel. From him will come the sin offerings, grain offerings, burnt offerings, and peace offerings that cover the sin of the people of Israel."
+     "text": "The ruler is responsible for the burnt offerings, grain offerings and drink offerings at the festivals, new moons and Sabbaths, at all the appointed times of the house of Israel. He must provide the sin offering, grain offering, burnt offering and fellowship offerings to make atonement for the house of Israel.”"
     },
     {
      "v": 18,
-     "text": "“The Lord Yahweh says: On the first day of the first month (in March–April),{o} take a young bull with no fault and make the holy place clean."
+     "text": "Lord Yahweh says, “On the first day of the first month, take a young bull without defect and cleanse the sanctuary."
     },
     {
      "v": 19,
-     "text": "The priest will take blood from the sin offering and smear it on the temple door posts, on the posts of the inner courtyard gate, and on the four corners of the altar’s ledge."
+     "text": "The priest is to take some blood from the sin offering and put it on the temple doorpost, on the four corners of the altar ledge and on the doorpost of the inner court gate."
     },
     {
      "v": 20,
-     "text": "Do the same on the seventh day of the month{p} for anyone who sins by mistake or out of ignorance. In this way you will cover the sin of the temple."
+     "text": "Do the same on the seventh day of the month for anyone who errs or acts without understanding. This is how you are to make atonement for the temple.{f}"
     },
     {
      "v": 21,
-     "text": "“On the fourteenth day of the first month (in March–April),{q} you will celebrate Passover. It is a feast of seven days,{r} and bread made without yeast must be eaten."
+     "text": "On the fourteenth day of the first month you will observe Passover, a seven-day festival during which unleavened bread is to be eaten.{g}"
     },
     {
      "v": 22,
-     "text": "On that day the prince must provide a bull as a sin offering for himself and for everyone in the land."
+     "text": "On that day the ruler is to provide a bull as a sin offering for himself and for all the people of the land."
     },
     {
      "v": 23,
-     "text": "On each of the seven days of the feast he must give Yahweh a burnt offering of seven bulls and seven rams with no fault. He must also give a male goat each day for a sin offering."
+     "text": "On each of the seven festival days he is to provide Yahweh a burnt offering of seven bulls and seven rams without defect, and a male goat each day as a sin offering."
     },
     {
      "v": 24,
-     "text": "For the grain offering he must provide about 3/5 bushel of flour for each bull and for each ram, with about a gallon of olive oil for each 3/5 bushel.{s}"
+     "text": "He is to provide a grain offering of one ephah for each bull and one ephah for each ram, and a hin of oil for every ephah."
     },
     {
      "v": 25,
-     "text": "“The feast begins on the fifteenth day of the seventh month (in September–October).{t} Throughout its seven days he must provide the same kinds of sin offerings, burnt offerings, grain offerings, and oil.”"
+     "text": "At the festival on the fifteenth day of the seventh month, he is to do the same for seven days, making the same provision for the sin offerings, burnt offerings, grain offerings and oil.”{h}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "45:1",
-     "text": "Hebrew: “25,000” (about 13.1 kilometers); “10,000” (about 5.3 kilometers). The unit is not named. It is probably the long cubit."
+     "text": "The WLC gives twenty-five thousand by ten thousand without a named unit. No unit is inserted here or in the comparable tract dimensions."
     },
     {
      "m": "b",
-     "ref": "45:1",
-     "text": "This follows the Hebrew. The Septuagint says “twenty thousand.” Many scholars follow the Septuagint, because verses 3 and 5 give ten thousand each to the priests and the Levites."
+     "ref": "45:2",
+     "text": "Hebrew does not name a unit for five hundred by five hundred, but does specify cubits for the open margin. This draft does not import the reeds of 42:16–19."
     },
     {
      "m": "c",
-     "ref": "45:1",
-     "text": "Ezekiel gives the numbers for the land shares in 45:1 to 8 and 48:8 to 35 without naming the unit. Some think the unit is the rod, as in 42:16 to 20 and in the Septuagint of 45:1 and 2. That would make all the figures six times larger."
+     "ref": "45:5",
+     "text": "The WLC reads twenty rooms. Other readings give property or settlements, but the draft retains the words in the pinned source."
     },
     {
      "m": "d",
-     "ref": "45:2",
-     "text": "Hebrew: “five hundred by five hundred,” with no unit. If it means cubits, it is about 875 feet (263 meters). The Septuagint says “five hundred rods.” The open land is “fifty cubits,” about 87.5 feet (26 meters)."
+     "ref": "45:12",
+     "text": "Hebrew lists three shekel amounts for the mina; the draft retains twenty, twenty-five and fifteen instead of replacing them with their total."
     },
     {
      "m": "e",
-     "ref": "45:3",
-     "text": "Hebrew: “25,000” (about 13.1 kilometers); “10,000” (about 5.3 kilometers). The unit is not named. It is probably the long cubit."
+     "ref": "45:14",
+     "text": "The Hebrew repeats the equivalence of ten baths to a homer. Cor and homer are both retained where named."
     },
     {
      "m": "f",
-     "ref": "45:5",
-     "text": "Hebrew: “25,000” (about 13.1 kilometers); “10,000” (about 5.3 kilometers). The unit is not named. It is probably the long cubit."
+     "ref": "45:20",
+     "text": "The WLC reads on the seventh day of the month; some alternative witnesses give a date in the seventh month."
     },
     {
      "m": "g",
-     "ref": "45:5",
-     "text": "This follows the Septuagint. The Hebrew says “as their possession, twenty rooms.” The two differ by a few letters."
+     "ref": "45:21",
+     "text": "The WLC’s phrase has a difficult plural weeks beside days; verse 23 explicitly names seven days for the festival."
     },
     {
      "m": "h",
-     "ref": "45:6",
-     "text": "Hebrew: “5,000” (about 2.6 kilometers); “25,000” (about 13.1 kilometers). The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "i",
-     "ref": "45:10",
-     "text": "Hebrew: “an honest ephah and an honest bath.” The ephah was a dry measure, and the bath was a liquid measure of the same size, about 3/5 bushel or 6 gallons (22 liters). Ancient standards varied."
-    },
-    {
-     "m": "j",
-     "ref": "45:11",
-     "text": "Hebrew: “The ephah and the bath must be one measure, so that the bath holds a tenth of a homer and the ephah a tenth of a homer.” A homer was about 6 bushels (220 liters)."
-    },
-    {
-     "m": "k",
-     "ref": "45:12",
-     "text": "A shekel was about 0.4 ounce (11.5 grams). A gerah was one twentieth of a shekel. The mina here is sixty shekels, about 1.5 pounds (690 grams). The Septuagint says “your mina must be five shekels, fifteen shekels, and fifty shekels.”"
-    },
-    {
-     "m": "l",
-     "ref": "45:13",
-     "text": "Hebrew: “a sixth of an ephah from a homer of wheat, and a sixth of an ephah from a homer of barley.”"
-    },
-    {
-     "m": "m",
-     "ref": "45:14",
-     "text": "Hebrew: “a tenth of a bath from the kor. Ten baths are a homer, for ten baths are a homer.” A kor was the same as a homer, about 6 bushels (220 liters)."
-    },
-    {
-     "m": "n",
-     "ref": "45:15",
-     "text": "This follows the Hebrew. The Septuagint says “one sheep from the flock out of ten, as an offering from all the tribes of Israel.”"
-    },
-    {
-     "m": "o",
-     "ref": "45:18",
-     "text": "Hebrew: “in the first month, on the first of the month.” The first month is Nisan on the calendar that starts in spring."
-    },
-    {
-     "m": "p",
-     "ref": "45:20",
-     "text": "This follows the Hebrew. The Septuagint says “in the seventh month, on the first day of the month” (September–October)."
-    },
-    {
-     "m": "q",
-     "ref": "45:21",
-     "text": "Hebrew: “in the first month, on the fourteenth day of the month.” This is Nisan."
-    },
-    {
-     "m": "r",
-     "ref": "45:21",
-     "text": "This follows the Septuagint. The Hebrew says “a feast of weeks of days,” which may be a copying slip for “seven days.”"
-    },
-    {
-     "m": "s",
-     "ref": "45:24",
-     "text": "Hebrew: “an ephah for the bull and an ephah for the ram, and a hin of oil for the ephah.” An ephah was about 3/5 bushel (22 liters), and a hin was about 1 gallon (3.7 liters)."
-    },
-    {
-     "m": "t",
      "ref": "45:25",
-     "text": "Hebrew: “in the seventh month, on the fifteenth day of the month.” This is Tishri. It is the Feast of Booths (Leviticus 23:34)."
+     "text": "The verse gives the date and calls it the festival, but does not give the festival a name here."
     }
    ],
    "subheads": {
@@ -7588,166 +7293,136 @@
    "verses": [
     {
      "v": 1,
-     "text": "“Here is what the Lord Yahweh says: The inner courtyard’s east gate must be kept shut during the six work days. On the Sabbath it must be opened, and it must be opened on the day of the new moon."
+     "text": "Lord Yahweh says, “The gate of the inner court facing east must stay closed during the six workdays. It must open on the Sabbath and on the day of the new moon.{a}"
     },
     {
      "v": 2,
-     "text": "The prince will come in from outside through the gate’s porch and stand by the gate post. His burnt offering and peace offerings will be presented by the priests. He will bow down at the gate’s doorway and then go out. But the gate must not be shut until evening."
+     "text": "The ruler will enter through the gate vestibule from outside and stand by the gate’s doorpost. The priests will prepare his burnt offering and his fellowship offerings. He will bow down at the gate threshold and leave. The gate must not be closed until evening."
     },
     {
      "v": 3,
-     "text": "On the Sabbaths and at the new moons, the people of the land will also bow down before Yahweh at the entrance to that gate."
+     "text": "On Sabbaths and new moons the people of the land will bow down before Yahweh at the entrance of that gate."
     },
     {
      "v": 4,
-     "text": "On the Sabbath the prince will bring Yahweh a burnt offering of six lambs with no fault and a ram with no fault."
+     "text": "The ruler’s Sabbath burnt offering to Yahweh is six lambs and a ram, all without defect."
     },
     {
      "v": 5,
-     "text": "With the ram he will bring a grain offering of about 3/5 bushel of flour. With the lambs he will bring whatever grain he wants to give, and about a gallon of olive oil for each 3/5 bushel.{a}"
+     "text": "The grain offering is one ephah for the ram and as much as he wishes to give for the lambs, with one hin of oil per ephah."
     },
     {
      "v": 6,
-     "text": "On the day of the new moon he will bring a young bull, six lambs, and a ram, all with no fault."
+     "text": "On the day of the new moon there will be a young bull, six lambs and a ram, all without defect."
     },
     {
      "v": 7,
-     "text": "With the bull he will bring a grain offering of about 3/5 bushel, and the same with the ram. With the lambs he will bring as much as he can afford, with about a gallon of olive oil for each 3/5 bushel.{b}"
+     "text": "He will provide a grain offering of one ephah for the bull and one ephah for the ram, as much as he can afford for the lambs, and one hin of oil per ephah."
     },
     {
      "v": 8,
-     "text": "Whenever the prince enters, he must go in by the porch of the gate, and he must leave the same way."
+     "text": "When the ruler enters, he must come in by way of the gate vestibule and leave the same way."
     },
     {
      "v": 9,
-     "text": "“When the people of the land come before Yahweh at the special feasts, anyone who comes in by the north gate to worship must leave by the south gate. Anyone who comes in by the south gate must leave by the north gate. Nobody may turn around and leave by the gate he entered. Each person must walk straight ahead.{c}"
+     "text": "When the people of the land come before Yahweh at the appointed festivals, anyone entering by the north gate to bow down must leave by the south gate. Anyone entering by the south gate must leave by the north gate. No one is to go back through the gate by which they came, but must go straight across and out."
     },
     {
      "v": 10,
-     "text": "The prince will be among them. He will go in when they go in and go out when they go out.{d}"
+     "text": "When they enter, the ruler is to enter among them. When they leave, they are to go out together.{b}"
     },
     {
      "v": 11,
-     "text": "At the festivals and special feasts, the grain offering is about 3/5 bushel with a bull and the same with a ram. With the lambs it is whatever he wants to give, with about a gallon of olive oil for each 3/5 bushel."
+     "text": "At the festivals and appointed occasions, the grain offering is one ephah for each bull and one ephah for each ram, as much as he wishes to give for the lambs, with one hin of oil per ephah."
     },
     {
      "v": 12,
-     "text": "“Sometimes the prince gives Yahweh a freewill offering, either a burnt offering or a peace offering. Then someone must open the east gate for him. He will bring his burnt offering and peace offering just as he does on the Sabbath. After he walks out, the gate is closed behind him."
+     "text": "When the ruler makes a voluntary offering to Yahweh, whether a burnt offering or fellowship offerings, the east-facing gate must be opened for him. He will make his burnt offering and fellowship offerings as he does on the Sabbath. Then he will leave, and the gate is to be closed after he goes out.{c}"
     },
     {
      "v": 13,
-     "text": "“Every day you{e} must bring a one-year-old lamb with no fault as a burnt offering to Yahweh. Bring it every morning."
+     "text": "Each day you are to present Yahweh a year-old lamb without defect as a burnt offering. Offer it morning by morning."
     },
     {
      "v": 14,
-     "text": "Every morning you must also bring a grain offering with it. It is about a gallon of flour and about 1.25 quarts of olive oil to mix with the fine flour.{f} This is a grain offering to Yahweh. It is a rule that lasts forever."
+     "text": "With it, morning by morning, prepare a grain offering of one sixth of an ephah and one third of a hin of oil to moisten the fine flour. This is a grain offering to Yahweh, a permanent and continuing statute."
     },
     {
      "v": 15,
-     "text": "So they{g} must bring the lamb, the grain offering, and the oil every morning as a regular burnt offering."
+     "text": "They are to prepare the lamb, grain offering and oil, morning by morning, as a continual burnt offering.”"
     },
     {
      "v": 16,
-     "text": "“The Lord Yahweh says: Suppose the prince gives a gift from his own inheritance{h} to one of his sons. It will belong to his sons, and they will keep it as their own inheritance."
+     "text": "Lord Yahweh says, “If the ruler makes a gift to one of his sons from his inheritance, it will belong to his sons, their property by inheritance."
     },
     {
      "v": 17,
-     "text": "But suppose he gives a gift from his inheritance to one of his servants. Only until the year of freedom{i} does it stay with the servant. Then it goes back to the prince. His inheritance belongs only to his sons. It will stay with them."
+     "text": "But if he gives part of his inheritance to one of his servants, it will belong to that servant until the year of release, then return to the ruler. Only his sons may retain his inheritance.{d}"
     },
     {
      "v": 18,
-     "text": "The prince must not take any of the people’s inheritance and force them off their property. From his own land he must give his sons their inheritance. In this way none of My people will be scattered away from their property.”"
+     "text": "The ruler must not take from the people’s inheritance and drive them from their property. He must give his sons an inheritance from his own property, so that no one among my people is driven from their own holding.”"
     },
     {
      "v": 19,
-     "text": "Then the man brought me through the entrance beside the gate to the holy rooms that faced north, which belonged to the priests. At the far west end of them I noticed an open area.{j}"
+     "text": "He led me through the entrance beside the gate to the holy rooms for the priests, facing north. There was a place at their far western end."
     },
     {
      "v": 20,
-     "text": "He told me, “Here the priests will boil the guilt offering and the sin offering, and here they will bake the grain offering. In this way they will not have to carry them into the outer courtyard and pass holiness to the people.”"
+     "text": "He told me, “This is where the priests will boil the guilt and sin offerings and bake the grain offering, so they do not carry them out to the outer court and thus make the people holy.”{e}"
     },
     {
      "v": 21,
-     "text": "After that he took me into the outer courtyard and walked me past its four corners. Each corner held a smaller courtyard."
+     "text": "Then he led me out into the outer court and brought me around to its four corners. I saw a smaller court in each corner of the court."
     },
     {
      "v": 22,
-     "text": "In all four corners there were walled{k} courtyards, 70 feet long and 52.5 feet wide.{l} All four of the corner courtyards{m} were the same size."
+     "text": "In the four corners of the outer court lay enclosed courts, forty long and thirty wide. All four corner courts had the same measurements.{f}"
     },
     {
      "v": 23,
-     "text": "A row of stones ran around the inside of each of the four, and cooking places were built under the rows all around."
+     "text": "A row ran around each of the four courts, with cooking places built below the rows all around.{g}"
     },
     {
      "v": 24,
-     "text": "He said to me, “These are the kitchens. The temple workers will boil the people’s sacrifices here.”"
+     "text": "He told me, “These are the kitchens where the temple attendants will cook the people’s sacrifices.”"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "46:5",
-     "text": "Hebrew: “an ephah for the ram ... and a hin of oil for the ephah.” An ephah was about 3/5 bushel (22 liters), and a hin was about 1 gallon (3.7 liters). Ancient measures varied. The same measures are used in verses 7 and 11."
+     "ref": "46:1",
+     "text": "The east-facing gate here is the inner court gate. In 44:1–3 the outer sanctuary gate faces east and is closed after Yahweh’s entry."
     },
     {
      "m": "b",
-     "ref": "46:7",
-     "text": "The Septuagint says “and a hin of oil for the cake.”"
+     "ref": "46:10",
+     "text": "The WLC ends the verse with a plural verb for coming out. The wording keeps the ruler with the worshippers without treating this as a replacement for his own vestibule rule in verse 8."
     },
     {
      "m": "c",
-     "ref": "46:9",
-     "text": "This follows the Hebrew margin and the Septuagint. The written Hebrew says “they must go out.”"
+     "ref": "46:12",
+     "text": "Hebrew does not identify the person who opens and closes the gate. It names the ruler as the one who brings the offering and departs. This closure differs from the evening closure in verse 2."
     },
     {
      "m": "d",
-     "ref": "46:10",
-     "text": "This follows the Septuagint. The Hebrew says “and when they go out, they will go out.”"
+     "ref": "46:17",
+     "text": "Year of release renders the Hebrew term for liberty or release. No number of years is supplied here."
     },
     {
      "m": "e",
-     "ref": "46:13",
-     "text": "This follows the Hebrew. The Septuagint says “he.” The Septuagint also does not have “every morning” here and says “in the morning.”"
+     "ref": "46:20",
+     "text": "The reason is to avoid rendering the people holy by contact with the holy offerings; compare the holy garments in 44:19."
     },
     {
      "m": "f",
-     "ref": "46:14",
-     "text": "Hebrew: “a sixth of an ephah, and a third of a hin of oil.” That is about 3.7 liters of flour and 1.2 liters of oil."
+     "ref": "46:22",
+     "text": "The term enclosed is uncertain; some understand these courts as open or as places where smoke could escape. The WLC does not repeat a unit with forty by thirty."
     },
     {
      "m": "g",
-     "ref": "46:15",
-     "text": "This follows the Hebrew. The Septuagint says “you.”"
-    },
-    {
-     "m": "h",
-     "ref": "46:16",
-     "text": "This follows the Septuagint. The Hebrew says “it is his inheritance.”"
-    },
-    {
-     "m": "i",
-     "ref": "46:17",
-     "text": "Hebrew: deror, the year of liberty, which is the Jubilee (Leviticus 25:10)."
-    },
-    {
-     "m": "j",
-     "ref": "46:19",
-     "text": "The Septuagint says “a place set apart.”"
-    },
-    {
-     "m": "k",
-     "ref": "46:22",
-     "text": "The meaning of the Hebrew word is uncertain. The Septuagint says “small.”"
-    },
-    {
-     "m": "l",
-     "ref": "46:22",
-     "text": "Hebrew: “40” (about 21 meters) and “30” (about 16 meters). The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "m",
-     "ref": "46:22",
-     "text": "The Hebrew word here has dots over it in the traditional text, which may show doubt. The meaning is uncertain."
+     "ref": "46:23",
+     "text": "Hebrew’s rare term means a row or circuit; the form and materials of the structures are not specified here."
     }
    ],
    "subheads": {
@@ -7770,192 +7445,132 @@
    "verses": [
     {
      "v": 1,
-     "text": "The man brought me back to the entrance of the temple. Water was flowing out from under the temple doorway toward the east, because the temple faced east. The water ran down from under the south side of the temple, south of the altar."
+     "text": "He brought me back to the temple entrance. Water was flowing east from under the temple threshold, since the temple faced east. It ran down from beneath the temple’s right side, south of the altar."
     },
     {
      "v": 2,
-     "text": "He then led me out of the north gate and around the outer side to the outer gate on the east. A small stream of water was trickling out along the south side."
+     "text": "He led me out through the north gate and around the outside to the outer gate facing east. Water was trickling out on the right side."
     },
     {
      "v": 3,
-     "text": "The man set out eastward, a measuring line in his hand. After 1,750 feet,{a} he had me wade into the water. It reached my ankles."
+     "text": "The man went east with a measuring line in his hand. He measured one thousand cubits, then led me through the water. It came up to my ankles."
     },
     {
      "v": 4,
-     "text": "Another 1,750 feet{b} later he had me wade in again, and the water reached my knees.{c} After 1,750 more feet he had me wade in, and it reached my waist."
+     "text": "He measured another thousand and led me through knee-deep water. He measured another thousand and led me through water up to my waist."
     },
     {
      "v": 5,
-     "text": "After another 1,750 feet, it had become a river I could not cross. The water was too deep for wading. A person would have to swim."
+     "text": "He measured another thousand, and it was a river I could not cross. The water had risen, deep enough to swim in, a river that could not be crossed."
     },
     {
      "v": 6,
-     "text": "He asked me, “Mortal one, did you see this?” Then he led me back to the bank of the river."
+     "text": "He asked me, “Have you seen this, mortal one?” He led me back to the bank of the river."
     },
     {
      "v": 7,
-     "text": "When I came back, I saw very many trees growing along both banks of the river."
+     "text": "When I returned, I saw a great many trees along the riverbank on both sides."
     },
     {
      "v": 8,
-     "text": "He explained, “This water flows east into the countryside and runs down into the Arabah.{d} When it reaches the sea, the sea of salty water,{e} the water there becomes fresh."
+     "text": "He told me, “This water flows to the eastern district, goes down into the Arabah and comes to the sea. When this outflow enters the sea, its waters will be healed.{a}"
     },
     {
      "v": 9,
-     "text": "Wherever the river{f} goes, every kind of living thing that moves will live. Fish will fill it in huge numbers, since the salt water turns fresh when this water arrives. Everything will live wherever the river flows."
+     "text": "Every living creature that swarms wherever the two streams go will live. There will be a great many fish, because this water goes there and the waters will be healed. Everything will live wherever the river goes.{b}"
     },
     {
      "v": 10,
-     "text": "Fishermen will line the shore, from En-gedi{g} to En-eglaim.{h} Nets will be spread out there to dry. The fish will be of many kinds, as many as in the Great Sea.{i}"
+     "text": "Fishers will stand along its shore. From En-gedi to En-eglaim there will be places to spread their nets. The fish will be of many kinds, like the fish of the Great Sea, exceedingly plentiful."
     },
     {
      "v": 11,
-     "text": "But the swamps and pools beside it will not become fresh. They will be left for salt."
+     "text": "But its marshes and pools will not be healed. They have been left for salt."
     },
     {
      "v": 12,
-     "text": "Along both banks of the river, all kinds of fruit trees will grow. Their leaves will never dry up, and their fruit will never run out. Each month they will bear new fruit, because the water that feeds them flows from the holy place. People will eat the fruit, and the leaves will heal.”"
+     "text": "Fruit trees of every kind will grow along both banks of the river. Their leaves will not wither and their fruit will not run out. Month after month they will yield fresh fruit, because their water flows from the sanctuary. Their fruit will be for food and their leaves for healing.”{c}"
     },
     {
      "v": 13,
-     "text": "The Lord Yahweh says: “These{j} are the borders by which you will divide the land among Israel’s twelve tribes. Joseph will receive two shares.{k}"
+     "text": "Lord Yahweh says, “This is the boundary within which you will divide the land among the twelve tribes of Israel. Joseph is to have two portions.{d}"
     },
     {
      "v": 14,
-     "text": "You will divide it equally, each tribe getting the same as the others. In an oath, I lifted My hand to give this land to your ancestors, and now it will become your inheritance."
+     "text": "You will inherit it, each on equal terms with his brother. I raised my hand in oath to give it to your ancestors. This land will fall to you as your inheritance."
     },
     {
      "v": 15,
-     "text": "“This is the border of the land. On the north side, it begins at the Great Sea and follows the road by Hethlon to Lebo-hamath.{l} Then it goes to Zedad,{m}"
+     "text": "This is the boundary of the land: on the north, from the Great Sea along the Hethlon road toward Zedad,{e}"
     },
     {
      "v": 16,
-     "text": "Berothah and Sibraim lie on the border between Damascus and Hamath. It goes on to Hazer-hatticon,{n} next to the border of Hauran."
+     "text": "including Hamath, Berothah and Sibraim, which lies between the border of Damascus and the border of Hamath, and Hazer-hatticon, near the border of Hauran."
     },
     {
      "v": 17,
-     "text": "So the border runs from the sea to Hazar-enon,{o} with the lands of Damascus and Hamath to the north. That makes up{p} the north side."
+     "text": "The boundary runs from the sea to Hazar-enon at the border of Damascus, with the territory of Hamath farther north. This is the north side."
     },
     {
      "v": 18,
-     "text": "“The east side runs between Hauran and Damascus. Then it follows the Jordan River between Gilead and the land of Israel, from the northern border down to the eastern sea, ending at Tamar.{q} That is the east side."
+     "text": "On the east, between Hauran and Damascus, and between Gilead and the land of Israel, the Jordan marks the boundary. Measure from the boundary to the eastern sea. This is the east side.{f}"
     },
     {
      "v": 19,
-     "text": "“The south side runs from Tamar south to the waters of Meribath-kadesh.{r} From there it follows the Brook of Egypt{s} to the Great Sea. This is the south side, facing the Negev."
+     "text": "On the south, from Tamar to the waters of Meriboth-kadesh, then along the wadi to the Great Sea. This is the south side.{g}"
     },
     {
      "v": 20,
-     "text": "“The west side is the Great Sea itself, up to the point across from Lebo-hamath. This is the west side."
+     "text": "On the west, the Great Sea is the boundary, up to a point opposite Lebo-hamath. This is the west side."
     },
     {
      "v": 21,
-     "text": "“You will divide this land among yourselves by the tribes of Israel."
+     "text": "You are to divide this land among yourselves according to the tribes of Israel."
     },
     {
      "v": 22,
-     "text": "You will give it out by lot as an inheritance for yourselves and for the foreigners living among you, who have raised children among you. You will treat them like people born in Israel. They will receive their shares by lot along with you, among the tribes of Israel."
+     "text": "You must allot it as an inheritance for yourselves and for the immigrants living among you who have had children among you. Treat them as native-born Israelites; they are to share your inheritance among the tribes of Israel."
     },
     {
      "v": 23,
-     "text": "In whatever tribe a foreigner lives, give him his share there,” says the Lord Yahweh."
+     "text": "Give the immigrant an inheritance in the tribe in which that person resides,” declares Lord Yahweh."
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "47:3",
-     "text": "Hebrew: 1,000 cubits (about 525 meters)."
+     "ref": "47:8",
+     "text": "The eastward waters run down into the Arabah and reach the sea; the WLC does not name the sea here. The Hebrew repeats sea in a difficult clause."
     },
     {
      "m": "b",
-     "ref": "47:4",
-     "text": "Hebrew: “a thousand,” which is 1,000 cubits (about 525 meters). The same is true in verse 5."
+     "ref": "47:9",
+     "text": "Hebrew has a dual form, two streams, early in the verse and a singular river at its close. No branching point is described."
     },
     {
      "m": "c",
-     "ref": "47:4",
-     "text": "The Septuagint says “thighs.”"
+     "ref": "47:12",
+     "text": "The Hebrew month term here denotes the recurring months. Fresh fruit is connected explicitly to water coming from the sanctuary."
     },
     {
      "m": "d",
-     "ref": "47:8",
-     "text": "The Arabah is the deep valley of the Jordan River and the Dead Sea."
+     "ref": "47:13",
+     "text": "The Hebrew phrase literally gives Joseph portions in the plural; two is understood from the allotted tribes."
     },
     {
      "m": "e",
-     "ref": "47:8",
-     "text": "The Hebrew of this phrase is hard to understand. It may mean “to the sea of the waters brought out.” The Septuagint says “to the outlet of the water.” The sea is the Dead Sea."
+     "ref": "47:15",
+     "text": "This wording follows the WLC sequence Hethlon, Zedad, then Hamath in the next verse, without combining this boundary list with 48:1."
     },
     {
      "m": "f",
-     "ref": "47:9",
-     "text": "This follows the Septuagint. The Hebrew says “two rivers.”"
+     "ref": "47:18",
+     "text": "The phrase about the Jordan and the boundary to the eastern sea is compressed. No modern line or portion of the Jordan is supplied."
     },
     {
      "m": "g",
-     "ref": "47:10",
-     "text": "En-gedi means “spring of the young goat.” It is an oasis on the west shore of the Dead Sea."
-    },
-    {
-     "m": "h",
-     "ref": "47:10",
-     "text": "En-eglaim means “spring of two calves.” No one is sure where it was."
-    },
-    {
-     "m": "i",
-     "ref": "47:10",
-     "text": "That is, the Mediterranean Sea."
-    },
-    {
-     "m": "j",
-     "ref": "47:13",
-     "text": "This follows the Septuagint and some other ancient copies. The Hebrew has an unusual word, probably a copying slip for “this.”"
-    },
-    {
-     "m": "k",
-     "ref": "47:13",
-     "text": "Hebrew: “Joseph, portions.” That is, two shares for Ephraim and Manasseh."
-    },
-    {
-     "m": "l",
-     "ref": "47:15",
-     "text": "Lebo-hamath means “the entrance of Hamath.” The Hebrew order is “Hethlon, to come to Zedad, Hamath.” This follows 48:1. The Septuagint has very different forms of these names."
-    },
-    {
-     "m": "m",
-     "ref": "47:15",
-     "text": "Zedad probably means “side” or “slope.” Here begins a list of northern places. Most of them are hard to locate."
-    },
-    {
-     "m": "n",
-     "ref": "47:16",
-     "text": "Hazer-hatticon means “the middle village.”"
-    },
-    {
-     "m": "o",
-     "ref": "47:17",
-     "text": "Hazar-enon means “village of springs.”"
-    },
-    {
-     "m": "p",
-     "ref": "47:17",
-     "text": "This follows the Septuagint. The Hebrew says “and.” The same is true in verses 18 and 19."
-    },
-    {
-     "m": "q",
-     "ref": "47:18",
-     "text": "This follows the Septuagint. The Hebrew says “you will measure.” Tamar means “palm tree.” The Septuagint translates it “the city of palm trees.”"
-    },
-    {
-     "m": "r",
      "ref": "47:19",
-     "text": "Meribath-kadesh means “the quarrel at Kadesh” (Numbers 20:13)."
-    },
-    {
-     "m": "s",
-     "ref": "47:19",
-     "text": "The Hebrew says only “the wadi.” It is the stream that marks the border with Egypt (Numbers 34:5)."
+     "text": "Hebrew uses the name Meriboth-kadesh here. The watercourse goes to the Great Sea; no additional proper name is stated."
     }
    ],
    "subheads": {
@@ -7978,260 +7593,185 @@
    "verses": [
     {
      "v": 1,
-     "text": "“Here are the tribes by name. In the far north, Dan will have a share. It runs along the Hethlon road toward Lebo-hamath, as far as Hazar-enan,{a} on the border of Damascus, with Hamath to the north. It stretches from the east side to the west side.{b}"
+     "text": "These are the names of the tribes. Starting at the far north, along the Hethlon road toward Lebo-hamath, on to Hazar-enan at the northern border of Damascus beside Hamath, a portion stretches from the east side to the sea. This is Dan’s portion.{a}"
     },
     {
      "v": 2,
-     "text": "Next to Dan, Asher will have one share, running from east to west."
+     "text": "Along Dan’s border, from the east side to the west side, is one portion for Asher."
     },
     {
      "v": 3,
-     "text": "Next to Asher, Naphtali will have one share, running from east to west."
+     "text": "Along Asher’s border, from the east side to the west side, is one portion for Naphtali."
     },
     {
      "v": 4,
-     "text": "Manasseh will have a share beside Naphtali’s, running from east to west."
+     "text": "Along Naphtali’s border, from the east side to the west side, is one portion for Manasseh."
     },
     {
      "v": 5,
-     "text": "Beside Manasseh, Ephraim will have a share, running from east to west."
+     "text": "Along Manasseh’s border, from the east side to the west side, is one portion for Ephraim."
     },
     {
      "v": 6,
-     "text": "Reuben’s share lies next to Ephraim’s, and it too runs from east to west."
+     "text": "Along Ephraim’s border, from the east side to the west side, is one portion for Reuben."
     },
     {
      "v": 7,
-     "text": "Beside Reuben, Judah will have a share that runs from east to west."
+     "text": "Along Reuben’s border, from the east side to the west side, is one portion for Judah."
     },
     {
      "v": 8,
-     "text": "“Next to Judah’s land, from the east side to the west side, will be the holy district you must set aside. Its width will be about 8.3 miles.{c} Its length from east to west will match the length of a tribe’s share. In the middle of it will stand the holy place."
+     "text": "Along Judah’s border, from the east side to the west side, will be the contribution you set apart. It will be twenty-five thousand wide and as long as one of the tribal portions from east to west. The sanctuary will be in its midst.{b}"
     },
     {
      "v": 9,
-     "text": "The share you set apart for Yahweh will be about 8.3 miles long and about 3.3 miles{d} wide.{e}"
+     "text": "The contribution you set apart for Yahweh will measure twenty-five thousand long and ten thousand wide."
     },
     {
      "v": 10,
-     "text": "This holy share will belong to the priests. It will measure about 8.3 miles on the north side, about 3.3 miles on the west side, about 3.3 miles on the east side, and about 8.3 miles on the south side.{f} Yahweh’s holy place will stand in the middle of it."
+     "text": "This holy contribution will belong to the priests: twenty-five thousand on the north, ten thousand across the west, ten thousand across the east, and twenty-five thousand along the south. Yahweh’s sanctuary will be in its midst."
     },
     {
      "v": 11,
-     "text": "It is for the priests who were set apart, the descendants of Zadok. They kept faith with Me and guarded what I gave them to guard. They did not wander away as the Levites did when Israel went astray."
+     "text": "It will belong to the consecrated priests descended from Zadok, who kept my charge. They did not stray when the Israelites strayed, as the Levites did."
     },
     {
      "v": 12,
-     "text": "It will be a special gift for them from the holy share of the land. It is most holy, and it lies next to the Levites’ land."
+     "text": "They will have a portion set apart from the land contribution. It will be most holy, beside the Levites’ boundary."
     },
     {
      "v": 13,
-     "text": "“Beside the land of the priests, the Levites will receive a share about 8.3 miles long and about 3.3 miles wide. The whole length will be about 8.3 miles, and the width about 3.3 miles.{g}{h}"
+     "text": "The Levites will have a tract alongside the priests’ boundary, twenty-five thousand long and ten thousand wide. Its full length will be twenty-five thousand and its width ten thousand."
     },
     {
      "v": 14,
-     "text": "Selling or swapping any part of it is forbidden. This best part of the land may never pass into other hands,{i} because it is holy to Yahweh."
+     "text": "They must not sell any of it or exchange it, and no one may transfer this choice portion of the land, because it is holy to Yahweh.{c}"
     },
     {
      "v": 15,
-     "text": "“The leftover strip, about 1.7 miles wide and about 8.3 miles long,{j} will be for everyday use by the city, for houses and for open land. In the middle of the strip will be the city."
+     "text": "The remaining strip, five thousand across and running along the twenty-five thousand, will be common land for the city, for homes and open ground. The city will be at its center."
     },
     {
      "v": 16,
-     "text": "The city will measure about 1.5 miles on the north side, about 1.5 miles on the south side,{k} about 1.5 miles on the east side, and about 1.5 miles on the west side.{l}"
+     "text": "These are the city’s measurements: the north side, four thousand five hundred; the south side, four thousand five hundred; the east side, four thousand five hundred; the west side, four thousand five hundred.{d}"
     },
     {
      "v": 17,
-     "text": "The open land around the city will be about 438 feet on the north, 438 feet on the south, 438 feet on the east, and 438 feet on the west.{m}"
+     "text": "The city’s open ground will extend two hundred fifty to the north, two hundred fifty to the south, two hundred fifty to the east, and two hundred fifty to the west."
     },
     {
      "v": 18,
-     "text": "What is left along the length of the holy share will be about 3.3 miles on the east and about 3.3 miles on the west.{n} It will run beside the holy share, and its crops will feed the workers of the city."
+     "text": "The remaining length alongside the holy contribution will be ten thousand to the east and ten thousand to the west. It will run alongside the holy contribution, and its produce will feed the city workers."
     },
     {
      "v": 19,
-     "text": "The city’s workers, who come from all the tribes of Israel, will work its fields."
+     "text": "Workers from every tribe of Israel who serve the city will cultivate it."
     },
     {
      "v": 20,
-     "text": "The whole share you set apart will be a square, about 8.3 miles on each side.{o} You will set apart the holy share together with the city’s land.{p}"
+     "text": "The entire contribution will be a square, twenty-five thousand by twenty-five thousand. Set apart the holy contribution together with the city’s property."
     },
     {
      "v": 21,
-     "text": "“Whatever is left on both sides of the holy share and the city’s land will belong to the prince. It will reach east from the 8.3 miles of the holy share to the eastern border, and west from the 8.3 miles to the western border.{q} It lies next to the tribes’ shares, and it will belong to the prince. The holy share, with the temple’s holy place, will be in the middle of it."
+     "text": "What remains on either side of the holy contribution and the city’s property will belong to the ruler. His land will run beside the twenty-five thousand of the contribution to the eastern boundary, and on the west beside the twenty-five thousand to the western boundary, alongside the tribal portions. It will belong to the ruler, with the holy contribution and the temple sanctuary in the midst of the whole tract.{e}"
     },
     {
      "v": 22,
-     "text": "So the Levites’ land and the city’s land will lie in the middle of the prince’s land. The prince’s land will lie between Judah’s land and Benjamin’s land."
+     "text": "The Levites’ property and the city’s property will be within the area between the ruler’s lands. Between Judah’s boundary and Benjamin’s boundary will lie the ruler’s allotment.{f}"
     },
     {
      "v": 23,
-     "text": "“Now for the other tribes. Benjamin will have one share, from the east side to the west side."
+     "text": "As for the remaining tribes, from the east side to the west side is one portion for Benjamin."
     },
     {
      "v": 24,
-     "text": "Simeon will have a share beside Benjamin’s, running from east to west."
+     "text": "Along Benjamin’s border, from the east side to the west side, is one portion for Simeon."
     },
     {
      "v": 25,
-     "text": "Issachar’s share is next to Simeon’s, and it runs from east to west too."
+     "text": "Along Simeon’s border, from the east side to the west side, is one portion for Issachar."
     },
     {
      "v": 26,
-     "text": "Zebulun will receive a share beside Issachar’s, running from east to west."
+     "text": "Along Issachar’s border, from the east side to the west side, is one portion for Zebulun."
     },
     {
      "v": 27,
-     "text": "Beside Zebulun, Gad will have a share that runs from east to west."
+     "text": "Along Zebulun’s border, from the east side to the west side, is one portion for Gad."
     },
     {
      "v": 28,
-     "text": "Gad’s southern border will run from Tamar to the waters of Meribath-kadesh. From there it follows the Brook of Egypt to the Great Sea."
+     "text": "Along Gad’s boundary to the south, the border will run from Tamar to the waters of Meribath-kadesh, then along the wadi to the Great Sea.{g}"
     },
     {
      "v": 29,
-     "text": "“This is the land you will give to the tribes of Israel as their own. These are their shares,” says the Lord Yahweh."
+     "text": "This is the land you will allot as an inheritance to the tribes of Israel, and these are their divisions, declares Lord Yahweh."
     },
     {
      "v": 30,
-     "text": "“These are the exits of the city. The north side measures about 1.5 miles.{r}"
+     "text": "These are the city’s exits, beginning on the north side, which measures four thousand five hundred:"
     },
     {
      "v": 31,
-     "text": "The city’s gates will carry the names of the tribes of Israel. Three gates face north, named for Reuben, Judah, and Levi."
+     "text": "The city’s gates take their names from the tribes of Israel. To the north are three: the Reuben Gate, the Judah Gate and the Levi Gate."
     },
     {
      "v": 32,
-     "text": "The east side, about 1.5 miles long,{s} has three gates, named for Joseph, Benjamin, and Dan."
+     "text": "The east side measures four thousand five hundred and has three gates: the Joseph Gate, the Benjamin Gate and the Dan Gate."
     },
     {
      "v": 33,
-     "text": "The south side, about 1.5 miles long,{t} has three gates, named for Simeon, Issachar, and Zebulun."
+     "text": "The south side measures four thousand five hundred and has three gates: the Simeon Gate, the Issachar Gate and the Zebulun Gate."
     },
     {
      "v": 34,
-     "text": "The west side, about 1.5 miles long,{u} has three gates, named for Gad, Asher, and Naphtali."
+     "text": "The west side measures four thousand five hundred and has three gates: the Gad Gate, the Asher Gate and the Naphtali Gate."
     },
     {
      "v": 35,
-     "text": "Around the city, the distance will be about 6 miles.{v} From that day on, the name of the city will be Yahweh-shammah, which means Yahweh Is There.”{w}"
+     "text": "The distance all the way around is eighteen thousand. From that day on, the name of the city will be “Yahweh Is There.”{h}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "48:1",
-     "text": "Hazar-enan is another spelling of Hazar-enon (47:17). It means “village of springs.”"
+     "text": "Lebo-hamath can mean the approach to Hamath or be read as a place name. The closing boundary phrase literally names the east side and the sea; the following portions make the east-to-west pattern explicit."
     },
     {
      "m": "b",
-     "ref": "48:1",
-     "text": "This follows some ancient copies. The Hebrew says “and it will be his: the east side, the sea,” which seems to be out of order."
+     "ref": "48:8",
+     "text": "No unit is stated for these measurements, those of the city, or the outline of the whole contribution; neither cubits nor reeds have been supplied."
     },
     {
      "m": "c",
-     "ref": "48:8",
-     "text": "Hebrew: “25,000” (about 13.1 kilometers). The unit is not named. It is probably the long cubit."
+     "ref": "48:14",
+     "text": "The written form can mean pass over. The reading tradition uses the causative, transfer."
     },
     {
      "m": "d",
-     "ref": "48:9",
-     "text": "Hebrew: “25,000” (about 13.1 kilometers); “10,000” (about 5.3 kilometers). The unit is not named. It is probably the long cubit."
+     "ref": "48:16",
+     "text": "The written south-side measurement repeats five; the reading tradition omits the extra occurrence and reads four thousand five hundred, as on the other sides."
     },
     {
      "m": "e",
-     "ref": "48:9",
-     "text": "This follows the Hebrew. The Septuagint says “25,000 wide.” Some scholars read “20,000” and count the Levites’ strip in verse 13."
+     "ref": "48:21",
+     "text": "The ending in its midst does not explicitly name the referent. The ruler’s separate holdings flank the contribution and city property; the contribution and sanctuary do not become his property."
     },
     {
      "m": "f",
-     "ref": "48:10",
-     "text": "Hebrew: “25,000” (about 13.1 kilometers); “10,000” (about 5.3 kilometers); “10,000” (about 5.3 kilometers); “25,000” (about 13.1 kilometers). The unit is not named. It is probably the long cubit."
+     "ref": "48:22",
+     "text": "The first Hebrew clause is compressed. The draft understands the Levite and city properties as situated between the ruler’s portions, not granted to him."
     },
     {
      "m": "g",
-     "ref": "48:13",
-     "text": "Hebrew: “25,000” (about 13.1 kilometers); “10,000” (about 5.3 kilometers); “25,000” (about 13.1 kilometers); “10,000” (about 5.3 kilometers). The unit is not named. It is probably the long cubit."
+     "ref": "48:28",
+     "text": "The WLC’s name here is Meribath-kadesh; 47:19 has Meriboth-kadesh. The watercourse leading to the Great Sea is not named here."
     },
     {
      "m": "h",
-     "ref": "48:13",
-     "text": "This follows the Hebrew. The Septuagint ends “and the width 20,000.”"
-    },
-    {
-     "m": "i",
-     "ref": "48:14",
-     "text": "This follows the Hebrew margin. The written Hebrew says “must not cause to pass.”"
-    },
-    {
-     "m": "j",
-     "ref": "48:15",
-     "text": "Hebrew: “5,000” (about 2.6 kilometers); “25,000” (about 13.1 kilometers). The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "k",
-     "ref": "48:16",
-     "text": "This follows the Hebrew margin and the Septuagint. The written Hebrew repeats “five.”"
-    },
-    {
-     "m": "l",
-     "ref": "48:16",
-     "text": "Hebrew: “4,500” (about 2.4 kilometers) for each side. The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "m",
-     "ref": "48:17",
-     "text": "Hebrew: “250” (about 131 meters) for each side. The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "n",
-     "ref": "48:18",
-     "text": "Hebrew: “10,000” (about 5.3 kilometers) on each side. The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "o",
-     "ref": "48:20",
-     "text": "Hebrew: “25,000” (about 13.1 kilometers). The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "p",
-     "ref": "48:20",
-     "text": "Hebrew: “you will set apart the holy share with the city’s land as a fourth.” The meaning is uncertain. The Septuagint says “you will separate again part of it.”"
-    },
-    {
-     "m": "q",
-     "ref": "48:21",
-     "text": "Hebrew: “25,000” (about 13.1 kilometers) each time. The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "r",
-     "ref": "48:30",
-     "text": "Hebrew: “4,500” (about 2.4 kilometers). The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "s",
-     "ref": "48:32",
-     "text": "Hebrew: “4,500” (about 2.4 kilometers). The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "t",
-     "ref": "48:33",
-     "text": "Hebrew: “4,500” (about 2.4 kilometers). The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "u",
-     "ref": "48:34",
-     "text": "Hebrew: “4,500” (about 2.4 kilometers). The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "v",
      "ref": "48:35",
-     "text": "Hebrew: “18,000” (about 9.5 kilometers). The unit is not named. It is probably the long cubit."
-    },
-    {
-     "m": "w",
-     "ref": "48:35",
-     "text": "Hebrew: YHWH shammah. The Septuagint reads the same letters differently: “from the day it comes to be, that will be its name.”"
+     "text": "Yahweh Is There translates the city’s name, Yahweh Shammah. Its gates include Joseph and Levi; the land allotments name Ephraim and Manasseh separately."
     }
    ],
    "subheads": {
