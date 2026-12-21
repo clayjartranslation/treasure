@@ -2,8 +2,8 @@
  "id": "daniel",
  "name": "Daniel",
  "division": "Old Testament",
- "sourceNote": "Daniel reader 1–10: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Dan.xml. Raw SHA-256 e63592e843bfe907758853affb352f049296cce1df95e747d65a48b29ab486a4; Git blob ec1aa395113e8be5b94713e331e99f11698dd47a. The source is Hebrew through the introduction in 2:4 and switches to Aramaic in the same verse at the Chaldeans' speech; Aramaic continues through reader 7:28; Hebrew resumes at 8:1. Stable reader 4:1–3 correspond to WLC 3:31–33, 4:4–37 to WLC 4:1–34 and reader 5:31 to WLC 6:1. WLC 6:2–29 map to reader 6:1–28. All other verses in this scope map directly. The Greek additions are not inserted; they are separate books in this edition. Existing editorial headings and paragraphs remain separate from verse text. © 2026 Jose Santiago. All rights reserved. Reader chapters 11–12 remain the prior draft and are outside this source verification.",
- "sourceVerseMap": {"basis":"WLC (Open Scriptures OSIS)","ranges":[{"source":"1:1–21","reader":"1:1–21","verseOffset":0},{"source":"2:1–49","reader":"2:1–49","verseOffset":0},{"source":"3:1–30","reader":"3:1–30","verseOffset":0},{"source":"3:31–33","reader":"4:1–3","verseOffset":-30},{"source":"4:1–34","reader":"4:4–37","verseOffset":3},{"source":"5:1–30","reader":"5:1–30","verseOffset":0},{"source":"6:1","reader":"5:31","verseOffset":30},{"source":"6:2–29","reader":"6:1–28","verseOffset":-1},{"source":"7:1–28","reader":"7:1–28","verseOffset":0},{"source":"8:1–27","reader":"8:1–27","verseOffset":0},{"source":"9:1–27","reader":"9:1–27","verseOffset":0},{"source":"10:1–21","reader":"10:1–21","verseOffset":0}]},
+ "sourceNote": "Daniel reader 1–12: fresh thought-for-thought English from the public-domain Westminster Leningrad Codex (WLC 4.20), Open Scriptures OSIS, morphology release 2018-12-14, revision 2408955b1f3a1ea8acfdf5f51155674917e491b0 (2022-03-10). Source: https://github.com/openscriptures/morphhb/blob/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Dan.xml. Raw SHA-256 e63592e843bfe907758853affb352f049296cce1df95e747d65a48b29ab486a4; Git blob ec1aa395113e8be5b94713e331e99f11698dd47a. The source is Hebrew through the introduction in 2:4 and switches to Aramaic in the same verse at the Chaldeans' speech; Aramaic continues through reader 7:28; Hebrew resumes at 8:1. Stable reader 4:1–3 correspond to WLC 3:31–33, 4:4–37 to WLC 4:1–34 and reader 5:31 to WLC 6:1. WLC 6:2–29 map to reader 6:1–28. All other verses in this scope map directly. The Greek additions are not inserted; they are separate books in this edition. Existing editorial headings and paragraphs remain separate from verse text. © 2026 Jose Santiago. All rights reserved.",
+ "sourceVerseMap": {"basis":"WLC (Open Scriptures OSIS)","ranges":[{"source":"1:1–21","reader":"1:1–21","verseOffset":0},{"source":"2:1–49","reader":"2:1–49","verseOffset":0},{"source":"3:1–30","reader":"3:1–30","verseOffset":0},{"source":"3:31–33","reader":"4:1–3","verseOffset":-30},{"source":"4:1–34","reader":"4:4–37","verseOffset":3},{"source":"5:1–30","reader":"5:1–30","verseOffset":0},{"source":"6:1","reader":"5:31","verseOffset":30},{"source":"6:2–29","reader":"6:1–28","verseOffset":-1},{"source":"7:1–28","reader":"7:1–28","verseOffset":0},{"source":"8:1–27","reader":"8:1–27","verseOffset":0},{"source":"9:1–27","reader":"9:1–27","verseOffset":0},{"source":"10:1–21","reader":"10:1–21","verseOffset":0},{"source":"11:1–45","reader":"11:1–45","verseOffset":0},{"source":"12:1–13","reader":"12:1–13","verseOffset":0}]},
  "chapters": [
   {
    "n": 1,
@@ -1816,320 +1816,260 @@
    "verses": [
     {
      "v": 1,
-     "text": "“As for me, during the first year of Darius the Mede, I took my place beside him to back him up and keep him safe.{a}"
+     "text": "“As for me, in the first year of Darius the Mede, I stood up to strengthen and defend him.{a}"
     },
     {
      "v": 2,
-     "text": "Here is the truth, which I now reveal. Persia will have three more kings. A fourth will far outdo them in wealth, and when his money has made him strong, he will turn everyone against Greece.{b}"
+     "text": "Now I will tell you the truth. Three more kings will arise in Persia, and the fourth will become richer than all the others. When his wealth has made him strong, he will stir up everyone against the kingdom of Greece."
     },
     {
      "v": 3,
-     "text": "A mighty king will then arise, ruling an enormous kingdom and doing as he pleases.{c}"
+     "text": "Then a mighty king will arise. He will rule a vast domain and do as he pleases."
     },
     {
      "v": 4,
-     "text": "Right after he comes to power, though, his kingdom will break apart and split toward the four winds of heaven. His own children will not get it, and it will lack the power he held. Others will tear it up by the roots and take it."
+     "text": "Once he has risen, his kingdom will break apart and be divided toward the four winds of heaven. It will not go to his descendants or retain the power he once wielded. His kingdom will be uprooted and given to others instead."
     },
     {
      "v": 5,
-     "text": "“Strength will come to the king of the south. One of his army leaders, however, will grow even stronger, and his own kingdom will be larger than the king’s.{d}"
+     "text": "The king of the south will grow strong, but one of his commanders will become stronger than he is and gain a vast domain of his own."
     },
     {
      "v": 6,
-     "text": "Years later the two sides will form an alliance. To seal a peace treaty, the daughter of the southern king will be sent to the northern king. Yet she will lose her power, and he and his strength will not last. She, her escorts, her child,{e} and the man who supported her will all be given up at that time."
+     "text": "After some years they will make an alliance. The daughter of the southern king will come to the northern king to make an agreement. But she will not keep her power, and neither he nor his strength will endure. She will be handed over, along with those who brought her, the one who fathered her and the one who supported her in those days.{b}"
     },
     {
      "v": 7,
-     "text": "But a shoot from her family tree will rise in the king’s place.{f} He will attack the army, enter the northern king’s fort, and fight them, and he will win."
+     "text": "A shoot from her roots will rise in his place. He will come against the northern king’s army and enter his stronghold. He will take action against them and prevail."
     },
     {
      "v": 8,
-     "text": "Their gods, their metal idols, and their precious silver and gold will be carried off by him as loot to Egypt. For some years he will stay away from the northern king."
+     "text": "He will carry their gods, their cast images and their prized silver and gold objects away to Egypt. Then for some years he will leave the northern king alone.{c}"
     },
     {
      "v": 9,
-     "text": "After that, the northern king will invade the southern kingdom, but he will return home."
+     "text": "The northern king will enter the southern king’s realm, then return to his own land."
     },
     {
      "v": 10,
-     "text": "“The sons of the northern king will go to war and gather a huge army. It will rush on like a flood and sweep through, then carry the fight again as far as the southern fort.{g}"
+     "text": "His sons will prepare for war and gather a large army. One of them will advance, sweep through and pass on. He will come back and press the conflict all the way to the stronghold.{d}"
     },
     {
      "v": 11,
-     "text": "The king of the south will be filled with rage and march out to fight the king of the north. The northern king will raise a huge army, but it will be handed over to his enemy.{h}"
+     "text": "The king of the south will go out in fury to fight the king of the north. The northern king will raise a great army, but that army will be handed over to the southern king."
     },
     {
      "v": 12,
-     "text": "With that army hauled away, the southern king will grow proud. Thousands upon thousands he will strike down, yet he will not stay on top."
+     "text": "When the army is carried off, the southern king will grow proud. He will bring down tens of thousands, but his strength will not last."
     },
     {
      "v": 13,
-     "text": "The king of the north will raise another army, bigger than the first. After some years,{i} he will march out with a great army and a lot of supplies."
+     "text": "The king of the north will return and raise an army larger than before. At the end of some years he will come again with a great army and abundant supplies."
     },
     {
      "v": 14,
-     "text": "“During those times, many will turn against the southern king. Violent men from your own people will rise up to make the vision come true, but they will trip and fall."
+     "text": "In those days many will rise against the king of the south. Violent men from your own people will rise to fulfill a vision, but they will stumble."
     },
     {
      "v": 15,
-     "text": "Then the king of the north will come, build ramps against the walls, and capture a strong city. The armies of the south will not hold out. Even their best troops will have no strength to stand.{j}"
+     "text": "The king of the north will come, lay siege and take a fortified city. The forces of the south will not withstand him. Even their finest troops will lack the strength to stand."
     },
     {
      "v": 16,
-     "text": "The invader will do as he pleases, and no one will face him. In the Beautiful Land he will take up his position, holding destruction in his hand."
+     "text": "The one who comes against him will do as he pleases, and no one will stand against him. He will take his stand in the Beautiful Land, and destruction will be in his hand."
     },
     {
      "v": 17,
-     "text": "Setting his mind on it, he will come with all the might of his kingdom. He will make an agreement with the southern king and give him a daughter as a wife{k} so as to ruin his kingdom.{l} Yet it will not hold or help him."
+     "text": "He will set out to come with the full strength of his kingdom and will make an agreement with him. He will give him a woman in order to bring about ruin, but it will not stand or be for him.{e}"
     },
     {
      "v": 18,
-     "text": "Then he will turn to the lands by the sea and take many of them. But a commander will put an end to his pride and will make him pay for it.{m}"
+     "text": "He will turn his attention to the coastlands and take many of them. But a commander will put an end to his contempt and turn it back on him, without suffering that contempt himself.{f}"
     },
     {
      "v": 19,
-     "text": "Then he will turn back toward the forts in his own country. There he will stumble and fall, and no one will find him again."
+     "text": "He will turn back toward the strongholds of his own land, but he will stumble and fall, and he will not be found."
     },
     {
      "v": 20,
-     "text": "“The next ruler will send out a tax collector to squeeze money from the glory of the kingdom.{n} But in a few days that ruler will be destroyed, though not in anger or in battle."
+     "text": "In his place will rise one who sends an exactor through the splendor of the kingdom. But within a few days he will be broken, though not in anger or in battle.{g}"
     },
     {
      "v": 21,
-     "text": "“A hateful man{o} will take his place. He was never given the honor of being king. He will come when no one expects him and take the kingdom by tricks."
+     "text": "In his place will rise a contemptible man to whom royal dignity was not granted. He will come without warning and take hold of the kingdom through intrigue."
     },
     {
      "v": 22,
-     "text": "Armies will be swept away before him like a flood and crushed, and so will the prince of the agreement.{p}"
+     "text": "Forces that sweep like a flood will be swept away before him and broken, and so will a leader of a covenant.{h}"
     },
     {
      "v": 23,
-     "text": "He will make a deal with someone, and then lie to him. With only a small group of people, he will grow strong."
+     "text": "After an alliance is made with him, he will act deceitfully. He will rise to power with only a small following."
     },
     {
      "v": 24,
-     "text": "When no one is watching, he will enter the richest places in the land. He will do what neither his fathers nor his grandfathers did. He will hand out stolen goods and treasure to his followers. He will plan to attack forts, but only for a short time."
+     "text": "Without warning he will enter the richest parts of the province and do what neither his fathers nor their fathers did. He will scatter plunder, spoil and wealth among his followers. He will devise plans against strongholds, but only for a time."
     },
     {
      "v": 25,
-     "text": "“Using a large army, he will rouse his strength and courage against the king in the south. That king will fight back with a very large, mighty army, yet he will not hold out, since others will plot against him.{q}"
+     "text": "He will summon his strength and courage against the king of the south with a large army. The southern king will muster a huge and powerful force for battle, but he will not stand, because people will plot against him."
     },
     {
      "v": 26,
-     "text": "Even those who eat at his table will destroy him. His army will be swept away, and many will fall dead."
+     "text": "Those who eat from his own table will bring him down. His army will be swept away, and many will fall dead."
     },
     {
      "v": 27,
-     "text": "Both kings will have evil in mind. Seated at one table, they will lie to each other. Nothing will come of it, because the end waits for the time God has set."
+     "text": "Both kings will be bent on evil. They will tell lies at the same table, but it will not succeed, because the end is still set for the appointed time."
     },
     {
      "v": 28,
-     "text": "With great riches the northern king will head home. His heart will oppose the holy agreement. After carrying out his plans, he will return to his land.{r}"
+     "text": "He will return to his land with great wealth. His heart will be set against the holy covenant. He will act against it and return to his land."
     },
     {
      "v": 29,
-     "text": "“At the time God has set, he will invade the south again. But this time it will not be like before."
+     "text": "At the appointed time he will return and enter the south, but this later campaign will not turn out like the first."
     },
     {
      "v": 30,
-     "text": "Ships from Kittim{s} will come against him, and he will lose heart and turn back. In fury he will strike out against the holy agreement. When he returns, he will favor those who have left the holy agreement."
+     "text": "Ships of Kittim will come against him, and he will be disheartened. He will turn back, rage against the holy covenant and act on his anger. On returning, he will pay attention to those who abandon the holy covenant.{i}"
     },
     {
      "v": 31,
-     "text": "His soldiers will rise up and make the holy place, the fort of the temple, unclean. They will stop the daily burnt offering. Then they will set up the hated thing that brings ruin.{t}"
+     "text": "Forces sent by him will arise and profane the sanctuary, the stronghold. They will remove the regular offering and set up the abomination that brings desolation.{j}"
     },
     {
      "v": 32,
-     "text": "By smooth talk he will lead into sin those who act wickedly against the agreement. But the people who know their God will be strong and act boldly."
+     "text": "By flattery he will corrupt those who violate the covenant. But the people who know their God will stand firm and act."
     },
     {
      "v": 33,
-     "text": "Many others will be taught by the wise among the people.{u} Yet for a time some of them will fall by sword and fire, or be taken captive and robbed."
+     "text": "Those with insight among the people will give understanding to many. For a time, they will fall by the sword and flame, by captivity and plunder."
     },
     {
      "v": 34,
-     "text": "When they fall, they will get a little help.{v} But many will join them with false hearts."
+     "text": "When they fall, they will receive a little help, and many will join them with insincere words."
     },
     {
      "v": 35,
-     "text": "Some of the wise will fall, so that they will be tested, made clean, and made pure until the time of the end, which will still come at the time God has set."
+     "text": "Some of those with insight will fall, so that through them people may be refined, purified and made clean until the time of the end. It is still set for the appointed time."
     },
     {
      "v": 36,
-     "text": "“The king will do as he pleases. He will make himself greater than every god and claim to be above all of them. Against the God of gods he will speak shocking words. He will succeed until the time of God’s anger has ended, for what has been decided must happen."
+     "text": "The king will do as he pleases. He will raise himself above every god and speak outrageous things against the God of gods. He will succeed until the time of wrath is over, for what has been decreed will be carried out.{k}"
     },
     {
      "v": 37,
-     "text": "The gods of his fathers mean nothing to him, and neither does the one women long for.{w} No god at all will he respect, since he will make himself greater than every one of them."
+     "text": "He will pay no regard to the gods of his fathers, to what women desire or to any god. He will exalt himself above them all.{l}"
     },
     {
      "v": 38,
-     "text": "Instead, he will honor a god of forts, a god his fathers never knew. To this god he will give gold and silver, jewels and costly gifts.{x}"
+     "text": "Instead he will honor a god of strongholds. He will honor a god his fathers did not know with gold, silver, precious stones and costly gifts."
     },
     {
      "v": 39,
-     "text": "With the help of a foreign god, he will attack the strongest forts. He will pile honor on those who accept him. He will put them in charge of many people and divide the land as a payment."
+     "text": "He will act against fortified strongholds with a foreign god. He will heap honor on those he acknowledges, give them rule over many and divide out land for a price.{m}"
     },
     {
      "v": 40,
-     "text": "“At the time of the end, the king of the south will fight him. The king of the north will rush at him with chariots, horsemen, and many ships. He will march into lands, flood over them, and sweep through.{y}"
+     "text": "At the time of the end, the king of the south will clash with him, and the king of the north will storm against him with chariots, horsemen and many ships. He will enter the lands, sweeping through them like a flood.{n}"
     },
     {
      "v": 41,
-     "text": "Into the Beautiful Land he will march, and many{z} will fall. But Edom, Moab, and the main part of Ammon will get away from him."
+     "text": "He will enter the Beautiful Land, and many will fall. But these will escape his grasp: Edom, Moab and the foremost of the Ammonites."
     },
     {
      "v": 42,
-     "text": "He will reach out his hand against many lands, and Egypt will not escape."
+     "text": "He will stretch out his hand against other lands, and Egypt will not escape."
     },
     {
      "v": 43,
-     "text": "He will take control of the hidden gold and silver and all the precious things of Egypt. The Libyans and the Cushites{aa} will follow behind him."
+     "text": "He will take control of the stores of gold and silver and all the treasures of Egypt. Libyans and Cushites will follow in his footsteps."
     },
     {
      "v": 44,
-     "text": "Reports from the east and the north will alarm him. Raging, he will go out to wipe out and destroy many."
+     "text": "But reports from the east and north will alarm him. He will go out in great fury to destroy many, devoting them to destruction."
     },
     {
      "v": 45,
-     "text": "Between the sea and the beautiful holy mountain he will pitch his royal tents. Still, he will come to his end, and no one will come to his help.”"
+     "text": "He will pitch his royal tents between the seas and the beautiful holy mountain. But he will come to his end, and no one will help him.{o}"
     }
    ],
    "notes": [
     {
      "m": "a",
      "ref": "11:1",
-     "text": "The Hebrew is abrupt. “Him” is probably Michael (10:21). The Old Greek and Theodotion say “in the first year of Cyrus.”"
+     "text": "The speaker continues from chapter 10. Him is not named within this verse; the preceding context names Michael, while this line names Darius in its date."
     },
     {
      "m": "b",
-     "ref": "11:2",
-     "text": "The fourth king is probably Xerxes I (486 to 465 BC), who attacked Greece in 480 BC."
+     "ref": "11:6",
+     "text": "Hebrew uses the image of an arm and gives a compressed list of those handed over. The WLC reads the one who fathered her. The people in the alliance are not named."
     },
     {
      "m": "c",
-     "ref": "11:3",
-     "text": "This is Alexander the Great."
+     "ref": "11:8",
+     "text": "This could mean leaving the northern king alone for years or outlasting him by years."
     },
     {
      "m": "d",
-     "ref": "11:5",
-     "text": "This is Ptolemy I of Egypt and Seleucus I, a former general of Alexander, who started the Seleucid kingdom."
+     "ref": "11:10",
+     "text": "The reading tradition begins with his sons in the plural and moves to singular verbs for the advance. The advancing son and possessor of the stronghold are not named."
     },
     {
      "m": "e",
-     "ref": "11:6",
-     "text": "So the old translations. The Hebrew says “the one who fathered her.” This is Berenice, daughter of Ptolemy II, who married Antiochus II in 252 BC."
+     "ref": "11:17",
+     "text": "Literally daughter of women. The pronoun in the ruin clause and the verbs in the closing clause are feminine, but their antecedents are uncertain. The wording leaves open what will not stand or be for him."
     },
     {
      "m": "f",
-     "ref": "11:7",
-     "text": "This is Ptolemy III, brother of Berenice, who invaded the Seleucid kingdom in 246 BC."
+     "ref": "11:18",
+     "text": "The coastlands can include islands. The double reference to contempt is difficult; the reversal is clear, but the precise grammar of the second clause is debated."
     },
     {
      "m": "g",
-     "ref": "11:10",
-     "text": "These are the sons of Seleucus II: Seleucus III and Antiochus III “the Great.”"
+     "ref": "11:20",
+     "text": "An exactor demands payment or tribute. The splendor of the kingdom is not further identified."
     },
     {
      "m": "h",
-     "ref": "11:11",
-     "text": "This is the battle of Raphia in 217 BC, where Ptolemy IV beat Antiochus III."
+     "ref": "11:22",
+     "text": "Hebrew does not give the name of the leader or explicitly name the covenant in this verse."
     },
     {
      "m": "i",
-     "ref": "11:13",
-     "text": "Hebrew: “at the end of the times, years.”"
+     "ref": "11:30",
+     "text": "Kittim can designate Cyprus or western maritime groups more generally. No specific state or commander is named."
     },
     {
      "m": "j",
-     "ref": "11:15",
-     "text": "This is probably the capture of Sidon by Antiochus III around 199 BC."
+     "ref": "11:31",
+     "text": "Regular offering renders the recurring substantive the regular. Sanctuary and stronghold are closely joined, and no specific object is named as the abomination."
     },
     {
      "m": "k",
-     "ref": "11:17",
-     "text": "Hebrew: “the daughter of women.” Antiochus III gave his daughter Cleopatra I to Ptolemy V in marriage in 193 BC."
+     "ref": "11:36",
+     "text": "The text says the king without a personal name or an express introduction of a new ruler. Historical and eschatological readings differ."
     },
     {
      "m": "l",
-     "ref": "11:17",
-     "text": "Or “to destroy him.” The Hebrew word for word is “to destroy her.”"
+     "ref": "11:37",
+     "text": "The Hebrew can mean what women desire or what is dear to women without identifying the object. It does not state the king’s own sexual interests."
     },
     {
      "m": "m",
-     "ref": "11:18",
-     "text": "The Roman leader Lucius Scipio beat Antiochus III at Magnesia in 190 BC. The Hebrew of the last part of this verse is not clear."
+     "ref": "11:39",
+     "text": "The opening clause associates the foreign god with the strongholds. Who receives recognition is inferred from the following plural objects."
     },
     {
      "m": "n",
-     "ref": "11:20",
-     "text": "This is Seleucus IV (187 to 175 BC). His officer Heliodorus tried to take the temple treasure (2 Maccabees 3)."
+     "ref": "11:40",
+     "text": "The pronouns do not securely establish whether the previous king is different from both directional kings. No identity is assigned to the recurring him."
     },
     {
      "m": "o",
-     "ref": "11:21",
-     "text": "This is Antiochus IV Epiphanes (175 to 164 BC), who took the throne from the true heir, his nephew."
-    },
-    {
-     "m": "p",
-     "ref": "11:22",
-     "text": "This is probably the high priest Onias III, who lost his office in 175 BC and was murdered in 171 BC (compare 9:26)."
-    },
-    {
-     "m": "q",
-     "ref": "11:25",
-     "text": "This is the first attack of Antiochus IV on Egypt (170 to 169 BC) against Ptolemy VI."
-    },
-    {
-     "m": "r",
-     "ref": "11:28",
-     "text": "In 169 BC Antiochus robbed the temple in Jerusalem (1 Maccabees 1:20-24)."
-    },
-    {
-     "m": "s",
-     "ref": "11:30",
-     "text": "Kittim first meant Cyprus, then the lands to the west. Here it means the Romans, whose messenger Popilius ordered Antiochus out of Egypt in 168 BC."
-    },
-    {
-     "m": "t",
-     "ref": "11:31",
-     "text": "Hebrew: hashshiqquts meshomem. See the note at 9:27, and compare 8:13; 12:11; 1 Maccabees 1:54; Matthew 24:15."
-    },
-    {
-     "m": "u",
-     "ref": "11:33",
-     "text": "Hebrew: maskilim, “those who have insight” or “who make others wise.” The same word is used in verse 35 and at 12:3 and 12:10."
-    },
-    {
-     "m": "v",
-     "ref": "11:34",
-     "text": "This is often taken as the Maccabee revolt, which began in 167 BC."
-    },
-    {
-     "m": "w",
-     "ref": "11:37",
-     "text": "This is probably the god Tammuz-Adonis (compare Ezekiel 8:14)."
-    },
-    {
-     "m": "x",
-     "ref": "11:38",
-     "text": "This is probably Olympian Zeus, whom Antiochus honored, or Jupiter Capitolinus of Rome."
-    },
-    {
-     "m": "y",
-     "ref": "11:40",
-     "text": "Verses 40 to 45 do not match any known events from the last years of Antiochus, who died in Persia in 164 BC. Many readers see here the end times."
-    },
-    {
-     "m": "z",
-     "ref": "11:41",
-     "text": "Or, with a small change in the vowels, “tens of thousands.”"
-    },
-    {
-     "m": "aa",
-     "ref": "11:43",
-     "text": "That is, the people of the upper Nile region (ancient Nubia)."
+     "ref": "11:45",
+     "text": "Hebrew has a plural form of sea and names neither a body of water nor the mountain here. The verse says he lacks help without saying how he dies."
     }
    ],
    "subheads": {
@@ -2148,87 +2088,77 @@
    "verses": [
     {
      "v": 1,
-     "text": "“In that day Michael will stand up.\nHe is the great prince who watches over your people.\nTrouble will come,\nworse than any since nations began.\nYet in that day your people will be saved,\nall those whose names are written in the book."
+     "text": "At that time Michael will arise, the great prince who stands guard over your people. There will be a time of distress unlike any since nations first came to be. At that time your people will escape, everyone found written in the book."
     },
     {
      "v": 2,
-     "text": "Many who lie sleeping in the dust of the earth will wake.\nSome will rise to endless life,\nand some to endless shame and disgrace.{a}"
+     "text": "Many who sleep in the dusty ground will wake, some to everlasting life and others to shame and everlasting contempt."
     },
     {
      "v": 3,
-     "text": "The wise will glow\nas brightly as the sky above,{b}\nand those who turn many to what is right\nwill glow like the stars for all time."
+     "text": "Those with insight will shine like the brightness of the sky, and those who lead many to live rightly will shine like the stars forever and ever.{a}"
     },
     {
      "v": 4,
-     "text": "As for you, Daniel, shut up these words and seal the book until the time of the end. People will rush about, and knowledge will grow.”{c}"
+     "text": "But you, Daniel, keep these words closed and seal the book until the time of the end. Many will go back and forth, and knowledge will increase.”{b}"
     },
     {
      "v": 5,
-     "text": "Then I, Daniel, looked, and there were two others standing there. One was on this bank of the river, and one was on the other bank."
+     "text": "Then I, Daniel, looked and saw two others standing, one on this bank of the river and one on the opposite bank."
     },
     {
      "v": 6,
-     "text": "One of them spoke to the man in linen, who was above the waters of the river. “How long until these amazing things come to an end?” he asked."
+     "text": "One said to the man dressed in linen, who was above the river’s waters, “How long until these astonishing things come to an end?”"
     },
     {
      "v": 7,
-     "text": "The man in linen, who was above the river’s waters, raised both hands to heaven. Then he made an oath in the name of the One who lives forever: it would last three and a half years.{d} Once the power of the holy people has been completely broken, all these things will be over."
+     "text": "I heard the man dressed in linen above the river’s waters. He raised both his right hand and his left toward heaven and swore by the one who lives forever: “It will be for a time, times and half a time. When the power of the holy people has been completely shattered, all these things will be finished.”{c}"
     },
     {
      "v": 8,
-     "text": "His words reached my ears, but I could not understand them. So I asked, “My lord, how will all this turn out?”"
+     "text": "I heard, but I did not understand. I asked, “My lord, what will be the outcome of these things?”"
     },
     {
      "v": 9,
-     "text": "He answered, “Go on your way, Daniel. These words are closed up and sealed until the time of the end."
+     "text": "He said, “Go, Daniel. The words are closed and sealed until the time of the end."
     },
     {
      "v": 10,
-     "text": "Many will make themselves clean and pure and will be tested. But the wicked will keep on doing wrong. None of the wicked will understand, but the wise will."
+     "text": "Many will make themselves clean, be made white and be refined. The wicked will act wickedly. None of the wicked will understand, but those with insight will understand."
     },
     {
      "v": 11,
-     "text": "After the daily burnt offering is stopped and the hated thing that brings ruin{e} is set up, 1,290 days will pass."
+     "text": "From the time the regular offering is removed and the abomination that brings desolation is set up, there will be one thousand two hundred ninety days."
     },
     {
      "v": 12,
-     "text": "Blessed is the one who waits and lasts until the end of 1,335 days."
+     "text": "Blessed is the one who waits and reaches the one thousand three hundred thirty-five days."
     },
     {
      "v": 13,
-     "text": "As for you, walk on until the end. Rest will be yours, and when the days are over, you will stand up and receive the place that is set aside for you.”{f}"
+     "text": "But you, go on to the end. You will rest, and you will rise to receive your allotted share at the end of the days.”{d}"
     }
    ],
    "notes": [
     {
      "m": "a",
-     "ref": "12:2",
-     "text": "This is the clearest place in the Old Testament that speaks of the dead rising to be judged (compare Isaiah 26:19; John 5:28-29)."
+     "ref": "12:3",
+     "text": "The causative form may also mean make many righteous or vindicate many."
     },
     {
      "m": "b",
-     "ref": "12:3",
-     "text": "Hebrew: raqia, the “expanse” or “sky” of Genesis 1:6-8."
+     "ref": "12:4",
+     "text": "Hebrew uses a movement verb, go back and forth, but gives neither a means of travel nor a stated object of searching."
     },
     {
      "m": "c",
-     "ref": "12:4",
-     "text": "The Old Greek says “until many go mad and the earth is filled with wrong.”"
+     "ref": "12:7",
+     "text": "The Hebrew gives an appointed time, appointed times and a half without naming the unit. The later day counts use an explicit unit and are not equated here."
     },
     {
      "m": "d",
-     "ref": "12:7",
-     "text": "See the note at 7:25."
-    },
-    {
-     "m": "e",
-     "ref": "12:11",
-     "text": "See the notes at 9:27 and 11:31. The numbers 1,290 days here and 1,335 days in verse 12 are both a little longer than the 1,150 days of 8:14, and nobody knows for sure how they fit together."
-    },
-    {
-     "m": "f",
      "ref": "12:13",
-     "text": "Here the Hebrew and Aramaic book of Daniel ends. The Greek versions add the stories of Susanna, Bel and the Dragon, and the Song of the Three Young Men, which are not part of this translation."
+     "text": "Hebrew says stand for your allotment. The assigned share is not identified with specific territory or a date."
     }
    ],
    "subheads": {
