@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "voices": {
+    "narrator": "am_michael",
+    "jesus": "am_adam",
+    "father": "am_fenrir",
+    "woman": "af_heart",
+    "man": "am_puck",
+    "angel": "af_bella"
+  },
+  "model": "hexgrad/Kokoro-82M",
+  "licenseReview": "pending for Scripture production; synthetic smoke test only"
+}
