@@ -48,7 +48,12 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
-    for (const key of await caches.keys()) if (key !== VERSION) await caches.delete(key);
+    // Keep downloaded on-device model files. WebLLM uses webllm/*, transformers.js uses transformers-cache.
+    // Other old caches are still removed when this worker activates.
+    for (const key of await caches.keys()) {
+      if (key === VERSION || key === 'transformers-cache' || key.indexOf('webllm/') === 0) continue;
+      await caches.delete(key);
+    }
     await self.clients.claim();
   })());
 });
