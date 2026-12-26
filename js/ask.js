@@ -558,6 +558,34 @@
   }
 
   // ----- Browser page -----
+
+  // b2d (partial): keep downloaded model files, and let the reader remove them.
+  // WebLLM stores Qwen3 files in Cache Storage under webllm/model, webllm/wasm, and webllm/config.
+  // transformers.js stores the CPU model in transformers-cache. The site's own offline cache is never touched.
+  var MODEL_CACHE_NAMES = ['webllm/model', 'webllm/wasm', 'webllm/config', 'transformers-cache'];
+
+  function isModelCacheName(name) {
+    if (typeof name !== 'string') return false;
+    if (MODEL_CACHE_NAMES.indexOf(name) !== -1) return true;
+    return name.indexOf('webllm/') === 0;
+  }
+
+  async function storedModelCacheNames(cacheStorage) {
+    if (!cacheStorage || typeof cacheStorage.keys !== 'function') return [];
+    var keys = await cacheStorage.keys();
+    return (keys || []).filter(isModelCacheName);
+  }
+
+  async function removeStoredModels(cacheStorage) {
+    var names = await storedModelCacheNames(cacheStorage);
+    var removed = [];
+    for (var i = 0; i < names.length; i++) {
+      var ok = await cacheStorage.delete(names[i]);
+      if (ok !== false) removed.push(names[i]);
+    }
+    return removed;
+  }
+
   function start(win, doc) {
     var $ = function (s) { return doc.querySelector(s); };
     var site = doc.body.getAttribute('data-site');
@@ -667,7 +695,7 @@
       if (msg && msg.focus) msg.focus();
     }
 
-    function showTier() {
+    function renderTier() {
       if (nanoState === 'starting' || qwenPhase === 'working' || wasmPhase === 'working') return;
       var t = detected;
       var box = $('#askTier');
@@ -782,6 +810,7 @@
 
     // Called only from the consent "Download" button, and only for a Qwen3 WebGPU tier.
     function startQwen() {
+      removeNote = '';
       if (qwenPhase === 'working') return;
       unloadEngine(qwenEngine);
       qwenEngine = null;
@@ -920,6 +949,7 @@
 
     // Called only from the consent "Download" button, and only for the CPU (WebAssembly) tier.
     function startWasm() {
+      removeNote = '';
       if (wasmPhase === 'working') return;
       disposeGenerator(wasmGen);
       wasmGen = null;
@@ -969,6 +999,65 @@
     }
 
     // t is the CPU tier when the reader chose "Try the CPU model…"; otherwise the detected tier.
+
+    var storedModels = false;
+    var removeNote = '';
+
+    function cacheStore() {
+      try { return win.caches || null; } catch (e) { return null; }
+    }
+
+    function refreshStoredModels() {
+      return storedModelCacheNames(cacheStore()).then(function (names) {
+        storedModels = names.length > 0;
+        return storedModels;
+      }).catch(function () { return storedModels; });
+    }
+
+    function attachRemoveControl() {
+      if (nanoState === 'starting' || qwenPhase === 'working' || wasmPhase === 'working') return;
+      var box = $('#askTier');
+      if (!box) return;
+      if (removeNote) {
+        box.innerHTML += '<p class="ask-note" id="askRemoveNote">' + esc(removeNote) + '</p>';
+        return;
+      }
+      var ready = qwenPhase === 'ready' || wasmPhase === 'ready' || storedModels;
+      if (!ready) return;
+      box.innerHTML += '<p><button class="btn ghost" type="button" id="askRemoveModel">Remove downloaded model</button></p>';
+      var b = $('#askRemoveModel');
+      if (!b) return;
+      b.addEventListener('click', function () {
+        b.disabled = true;
+        unloadEngine(qwenEngine);
+        qwenEngine = null;
+        disposeGenerator(wasmGen);
+        wasmGen = null;
+        removeStoredModels(cacheStore()).then(function () {
+          return refreshStoredModels();
+        }).then(function (still) {
+          if (still) {
+            removeNote = 'The downloaded model could not be removed from this device.';
+          } else {
+            removeNote = 'The downloaded model was removed from this device. Ask and Prayer still use verse search.';
+            if (qwenPhase === 'ready') qwenPhase = '';
+            if (wasmPhase === 'ready') wasmPhase = '';
+            if (consent === 'yes') consent = '';
+            storedModels = false;
+          }
+          showTier();
+        }).catch(function () {
+          removeNote = 'The downloaded model could not be removed from this device.';
+          showTier();
+        });
+      });
+    }
+
+    function showTier() {
+      renderTier();
+      attachRemoveControl();
+    }
+
     function openConsent(t) {
       t = t && t.id === 'wasm' ? t : detected;
       var box = $('#askConsent');
@@ -1016,7 +1105,7 @@
     var nav = win.navigator || {};
     detectTier({ LanguageModel: win.LanguageModel, ai: win.ai, gpu: nav.gpu, deviceMemory: nav.deviceMemory, WebAssembly: win.WebAssembly })
       .catch(function () { return tier('search'); })
-      .then(function (t) { detected = t; showTier(); });
+      .then(function (t) { detected = t; showTier(); refreshStoredModels().then(function () { showTier(); }); });
   }
 
   return {
@@ -1046,5 +1135,9 @@
     buildPrayer: buildPrayer,
     prayable: prayable,
     start: start,
+    MODEL_CACHE_NAMES: MODEL_CACHE_NAMES,
+    isModelCacheName: isModelCacheName,
+    storedModelCacheNames: storedModelCacheNames,
+    removeStoredModels: removeStoredModels,
   };
 });

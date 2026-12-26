@@ -813,5 +813,23 @@ function mockModel(state, hooks) {
     }
   }
 
+
+  // b2d partial: downloaded model caches can be listed and removed without touching the site cache.
+  {
+    const store = new Map([['site-cache', true], ['webllm/model', true], ['webllm/wasm', true], ['transformers-cache', true]]);
+    const caches = {
+      async keys() { return [...store.keys()]; },
+      async delete(k) { return store.delete(k); },
+    };
+    const names = await A.storedModelCacheNames(caches);
+    assert.deepStrictEqual(names.slice().sort(), ['transformers-cache', 'webllm/model', 'webllm/wasm']);
+    await A.removeStoredModels(caches);
+    assert.ok(store.has('site-cache'), 'site offline cache stays');
+    assert.ok(!store.has('webllm/model') && !store.has('transformers-cache'), 'model caches are removed');
+    const sw = read('sw.js');
+    assert.ok(sw.includes("key === 'transformers-cache'") && sw.includes("key.indexOf('webllm/') === 0"), 'service worker keeps downloaded model caches');
+    assert.ok(read('js/ask.js').includes('Remove downloaded model'), 'remove control is in the Ask script');
+  }
+
   console.log('ask preview tests passed', avail.length, 'books');
 })().catch((e) => { console.error(e); process.exit(1); });
