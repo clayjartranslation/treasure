@@ -1,0 +1,72 @@
+name: Free dramatized audio pilot
+on:
+  push:
+    branches: [audio/free-cloud-pipeline]
+  workflow_dispatch:
+    inputs:
+      book:
+        description: 'Approved book ID (leave empty for synthetic smoke test)'
+        required: false
+        type: string
+      chapter:
+        description: 'Chapter number'
+        required: false
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: free-dramatized-audio
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      BOOK: ${{ inputs.book }}
+      CHAPTER: ${{ inputs.chapter }}
+      CUDA_VISIBLE_DEVICES: ""
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check review gate before downloading models
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m py_compile tools/render_dramatized.py
+          if [[ -n "$BOOK" || -n "$CHAPTER" ]]; then
+            python tools/render_dramatized.py --check --book "$BOOK" --chapter "$CHAPTER"
+          else
+            if gate_output=$(python tools/render_dramatized.py --check --book genesis --chapter 1 2>&1); then
+              echo "Unexpected approval; use an explicitly unapproved book for this negative test."
+              exit 1
+            fi
+            printf '%s\n' "$gate_output"
+            if [[ "$gate_output" != *"ValueError: Book review missing or stale" ]]; then
+              echo "The renderer failed before confirming that the book review is missing or stale."
+              exit 1
+            fi
+          fi
+      - name: Install free CPU synthesis tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends espeak-ng ffmpeg libsndfile1
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
+          python -m pip install 'kokoro==0.9.4' 'soundfile==0.13.1'
+      - name: Render temporary MP3 and decode-check
+        shell: bash
+        run: |
+          set -euo pipefail
+          output="$RUNNER_TEMP/ctb-pilot.mp3"
+          if [[ -n "$BOOK" || -n "$CHAPTER" ]]; then
+            python tools/render_dramatized.py --book "$BOOK" --chapter "$CHAPTER" --output "$output"
+          else
+            python tools/render_dramatized.py --smoke --output "$output"
+          fi
+          ffprobe -v error -show_entries format=duration,size -of json "$output"
+          echo "Temporary MP3 rendered and decoded; no storage or publication enabled." >> "$GITHUB_STEP_SUMMARY"
+          rm -f "$output"
