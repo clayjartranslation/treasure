@@ -1072,7 +1072,7 @@
   // recording's source-text hash matches the text on screen; otherwise the device voice reads it (see /audio README).
   const REC_BASE = 'https://huggingface.co/datasets/pdoggjoe/clay-jar-treasure-audio/resolve/main/';
   const LOCAL_REC_BASE = 'audio/recordings/';
-  const LOCAL_REC_VOICES = ['am_oak', 'af_mica', 'drama_cast'];
+  const LOCAL_REC_VOICES = ['am_oak', 'af_mica']; // Full cast paused pending pronunciation QA.
   const REC_VOICES = { am_oak: 'Single narration (male) · Oak', af_mica: 'Single narration (female) · Mica', drama_cast: 'Dramatized narration · Full cast', af_heart: 'Single narration (female) · Legacy recording', am_michael: 'Single narration (male) · Legacy recording', drama_f: 'Dramatized narration · Female narrator', drama_m: 'Dramatized narration · Male narrator' };
   // A dramatized chapter that is not recorded yet plays in the matching plain recorded voice (and that falls back to the device voice).
   const REC_FALLBACK = { drama_f: 'af_heart', drama_m: 'am_michael' };
@@ -1197,6 +1197,7 @@
     function install(entry, data) {
       entry.voices = data && data.voices;
       const voices = Object.assign({}, remote.voices);
+      for (const voice of Object.keys(voices)) if (/^drama(?:_|$)/.test(voice)) delete voices[voice];
       for (const voice of LOCAL_REC_VOICES) {
         delete voices[voice];
         if (customRecordings.some(({ voices: catalog }) => catalog && catalog[voice] &&
@@ -1233,6 +1234,7 @@
     return '';
   }
   function narrVoice() {
+    if (/^drama(?:_|$)/.test(settings.narr || '')) settings.narr = '';
     if (isDub(settings.narr)) return settings.narr;
     if (!recIndex) return '';
     const c = settings.narr;
@@ -1244,7 +1246,7 @@
   }
   function fillNarr() {
     const sel = $('#plNarr'), wrap = $('#plNarrWrap'); if (!sel || !wrap) return;
-    const vs = Object.keys(REC_VOICES).filter((v) => recIndex && recIndex.voices[v]);
+    const vs = Object.keys(REC_VOICES).filter((v) => !/^drama(?:_|$)/.test(v) && recIndex && recIndex.voices[v]);
     const localized = readerCtx ? (dubs?.available(dubCatalog, readerCtx.id, readerCtx.ch.n) || []) : [];
     const chosen = settings.narr;
     if (isDub(chosen) && !localized.includes(chosen)) localized.push(chosen);
@@ -1259,7 +1261,7 @@
   }
   const chapterHash = (ch) => sha12(ch.verses.map((v) => v.text).join('\n') + (ch.title ? '\n' + ch.title : ''));
   function recFor(bookId, ch, voice) {
-    voice = voice || narrVoice(); if (!voice) return null;
+    voice = voice || narrVoice(); if (!voice || /^drama(?:_|$)/.test(voice)) return null;
     const key = voice + '/' + bookId + '/' + ch.n;
     const cached = recCache.get(key);
     if (cached && (!cached.done || !cached.retry)) return cached;
