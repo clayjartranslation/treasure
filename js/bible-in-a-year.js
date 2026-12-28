@@ -16,24 +16,23 @@
   var CJT_REC = 'https://huggingface.co/datasets/pdoggjoe/clay-jar-translation-audio/resolve/main/';
   var CTB_REC = 'https://huggingface.co/datasets/pdoggjoe/clay-jar-treasure-audio/resolve/main/';
   var CTB_LOCAL_REC = 'audio/recordings/';
-  var CTB_LOCAL_VOICES = ['am_oak', 'af_mica', 'drama_cast'];
+  var CTB_LOCAL_VOICES = ['am_oak', 'af_mica']; // Full cast paused pending pronunciation QA.
   var REC_FALLBACK = { drama_f: 'af_heart', drama_m: 'am_michael' };
   var BIAY_NARRATION_KEY = 'ctb-biay-narration';
   var NARRATION_LABELS = { drama: 'Dramatized narration (when available)', drama_f: 'Dramatized narration · Female narrator', drama_m: 'Dramatized narration · Male narrator', af_heart: 'Single narration (female) · Legacy recording', am_michael: 'Single narration (male) · Legacy recording', am_oak: 'Single narration (male) · Oak', af_mica: 'Single narration (female) · Mica', drama_cast: 'Dramatized narration · Full cast' };
-  var PREFERENCE_LABELS = { drama: 'Dramatized narration (when available)', am_michael: 'Single narration (male) · Oak when available', af_heart: 'Single narration (female) · Mica when available' };
+  var PREFERENCE_LABELS = { am_michael: 'Single narration (male) · Oak when available', af_heart: 'Single narration (female) · Mica when available' };
   var sessionNarration = null;
   function normalizeNarration(value) {
-    return value === 'af_heart' || value === 'am_michael' ? value : 'drama';
+    return value === 'af_heart' || value === 'af_mica' || value === 'drama_f' ? 'af_heart' : 'am_michael';
   }
   function narrationChoices(value) {
     var choice = normalizeNarration(value);
-    return choice === 'drama' ? ['drama_f', 'drama_m', 'af_heart', 'am_michael'] : [choice];
+    return [choice];
   }
   function treasureNarrationChoices(value) {
     var choice = normalizeNarration(value);
     if (choice === 'am_michael') return ['am_oak', 'am_michael'];
-    if (choice === 'af_heart') return ['af_mica', 'af_heart'];
-    return ['drama_cast', 'drama_f', 'drama_m', 'am_oak', 'af_mica', 'af_heart', 'am_michael'];
+    return ['af_mica', 'af_heart'];
   }
   function speechPortion(book, seg) {
     if (!book || !seg) return [];
@@ -49,14 +48,14 @@
   function readBiayNarration() {
     if (sessionNarration !== null) return sessionNarration;
     try { return normalizeNarration(localStorage.getItem(BIAY_NARRATION_KEY)); }
-    catch (e) { return 'drama'; }
+    catch (e) { return 'am_michael'; }
   }
   function saveBiayNarration(value) {
     sessionNarration = normalizeNarration(value);
     try { localStorage.setItem(BIAY_NARRATION_KEY, sessionNarration); } catch (e) {}
   }
   var SETTINGS_KEY = { cjt: 'cjt-settings', ctb: 'ctb-settings' };
-  var CACHE_VERSION = 'ctb-v119';
+  var CACHE_VERSION = 'ctb-v119-solo-qa';
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function nyToday(now) {
@@ -497,7 +496,7 @@
     }
 
     async function resolveOne(seg, which, voice) {
-      if (!voice || !window.crypto || !crypto.subtle) return null;
+      if (!voice || (which === 'ctb' && /^drama(?:_|$)/.test(voice)) || !window.crypto || !crypto.subtle) return null;
       var local = which === 'ctb' && CTB_LOCAL_VOICES.indexOf(voice) >= 0;
       var recordingSource = local ? 'local' : which;
       var idx = await loadIndex(recordingSource);
