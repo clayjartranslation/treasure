@@ -225,8 +225,8 @@ assert.strictEqual(biay.textSource('ctb', { source: 'cjt', fellBackToCjt: true }
 assert.strictEqual(biay.textSource('ctb', { source: 'ctb' }, { ctbPublished: true }), 'ctb');
 assert.strictEqual(biay.textSource('ctb', null, { ctbPublished: true }), 'ctb');
 assert.strictEqual(biay.textSource('ctb', null, { ctbPublished: false }), 'ctb');
-assert.strictEqual(biay.normalizeNarration(null), 'drama');
-assert.deepStrictEqual(biay.narrationChoices('drama'), ['drama_f', 'drama_m', 'af_heart', 'am_michael']);
+assert.strictEqual(biay.normalizeNarration(null), 'am_michael');
+assert.deepStrictEqual(biay.narrationChoices('drama'), ['am_michael']);
 assert.deepStrictEqual(biay.narrationChoices('am_michael'), ['am_michael']);
 assert.deepStrictEqual(biay.narrationChoices('af_heart'), ['af_heart']);
 
@@ -334,9 +334,9 @@ const data = {
 const timings = Object.fromEntries(genesis.chapters.filter(chapter => chapter.n === 2 || chapter.n === 3).map(chapter => {
   const text = chapter.verses.map(verse => verse.text).join('\n') + (chapter.title ? '\n' + chapter.title : '');
   const h = createHash('sha256').update(text).digest('hex').slice(0, 12);
-  return [chapter.n, { h, v: Object.fromEntries(chapter.verses.map(verse => [verse.v, verse.v * 2])), d: chapter.verses.length * 2 + 2 }];
+  return [chapter.n, { h, v: Object.fromEntries(chapter.verses.map(verse => [verse.v, verse.v * 2])), d: chapter.verses.length * 2 + 2, duration: chapter.verses.length * 2 + 2 }];
 }));
-const index = { voices: { drama_f: { genesis: Object.fromEntries(Object.entries(timings).map(([ch, t]) => [ch, t.h])) } } };
+const index = { voices: { am_oak: { genesis: Object.fromEntries(Object.entries(timings).map(([ch, t]) => [ch, t.h])) } } };
 
 class PlayerTestElement extends EventTarget {
   attributes = new Map();
@@ -384,7 +384,7 @@ async function testSeek(failAll, testSleep = false) {
     setTimeout: callback => { sleepWake = callback; return 2; },
     clearTimeout: () => { sleepWake = null; },
     fetch: async url => {
-      const match = url.match(/\/drama_f\/genesis\/(\d+)\.json$/);
+      const match = url.match(/\/am_oak\/genesis\/(\d+)\.json$/);
       const body = data[url] || (url.endsWith('/index.json') ? index : match && timings[match[1]]);
       return { ok: !!body, json: async () => structuredClone(body) };
     },
