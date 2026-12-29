@@ -36,6 +36,62 @@
       "known_engine_phonemes": [
         "lˈaɪv"
       ]
+    },
+    {
+      "id": "job-biblical-answer",
+      "word": "job",
+      "next_words": [
+        "answered"
+      ],
+      "ipa": "dʒoʊb",
+      "kokoro_phonemes": "ʤˈoʊb",
+      "actor_cue": "Biblical person, not employment.",
+      "do_not_apply": [
+        "a job",
+        "good job",
+        "job interview"
+      ],
+      "examples": [
+        {
+          "edition": "Treasure",
+          "passage": "Job 6:1; 9:1; 12:1; 16:1; 19:1; 21:1; 23:1; 26:1; 40:3; 42:1",
+          "short_phrase": "Job answered"
+        }
+      ],
+      "source": "https://www.collinsdictionary.com/dictionary/english/job",
+      "known_engine_phonemes": [
+        "ʤˈɑb",
+        "ʤˈɑːb",
+        "dʒˈɑb",
+        "dʒˈɑːb"
+      ]
+    },
+    {
+      "id": "bow-down-worship",
+      "word": "bow",
+      "next_words": [
+        "down in worship"
+      ],
+      "ipa": "baʊ",
+      "kokoro_phonemes": "bˈaʊ",
+      "actor_cue": "Bend in reverence; not a weapon or ribbon.",
+      "do_not_apply": [
+        "bow and arrows",
+        "a bow",
+        "rainbow"
+      ],
+      "examples": [
+        {
+          "edition": "Treasure",
+          "passage": "Exodus 24:1",
+          "short_phrase": "Bow down in worship"
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/us/pronunciation/english/bow",
+      "known_engine_phonemes": [
+        "bˈoʊ",
+        "bˈəʊ"
+      ]
     }
   ],
   "proper_names": [
