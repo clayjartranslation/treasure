@@ -693,3 +693,23 @@ html[dir="rtl"] .scripture, html[dir="rtl"] .prose, html[dir="rtl"] .legal-page,
 body.biay-has-player { padding-bottom: calc(7.5rem + env(safe-area-inset-bottom)); }
 #biayPlayHint { margin: .15rem 0 0; }
 
+
+/* Compact Bible-in-a-Year dock: keep reading space on small screens. */
+@media (max-width: 600px), (max-height: 500px) {
+  .biay-player-bar:not([hidden]) {
+    box-sizing: border-box;
+    gap: .2rem;
+    padding: .25rem max(.4rem, env(safe-area-inset-right)) calc(.25rem + env(safe-area-inset-bottom)) max(.4rem, env(safe-area-inset-left));
+    max-height: 45vh;
+    max-height: 45dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .biay-player-bar > p { margin: 0; font-size: .75rem; line-height: 1.2; }
+  .biay-player-bar .player-now { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .biay-player-btns { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .25rem; }
+  .biay-player-btns .btn { min-width: 0; min-height: 44px; padding: .2rem .1rem; font-size: .75rem; }
+  .biay-player-bar .pl-sleep { margin: 0; padding: 0; font-size: .8rem; }
+  .biay-player-bar .pl-sleep summary { cursor: pointer; padding: .15rem 0; }
+  .biay-player-bar .pl-sleep p { margin: .2rem 0; }
+}
