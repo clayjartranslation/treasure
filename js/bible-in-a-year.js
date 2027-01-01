@@ -631,12 +631,18 @@
       var bar = barEl();
       var header = document.querySelector('header.bar');
       var top = ((header && header.getBoundingClientRect().bottom) || 70) + 8;
+      var navBar = document.querySelector('.site-nav');
+      if (navBar) top = Math.max(top, navBar.getBoundingClientRect().bottom + 8);
       var bottom = (bar && !bar.hidden ? bar.getBoundingClientRect().top : window.innerHeight) - 8;
       var r = el.getBoundingClientRect();
       if (r.top < top || r.bottom > bottom) {
         var reduce = false;
         try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
-        el.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
+        var nav = document.querySelector('.site-nav');
+        if (nav) top = Math.max(top, nav.getBoundingClientRect().bottom + 8);
+        var available = Math.max(0, bottom - top);
+        var desired = top + Math.max(0, (available - r.height) / 2);
+        window.scrollBy({ top: r.top - desired, behavior: reduce ? 'auto' : 'smooth' });
       }
     }
 
